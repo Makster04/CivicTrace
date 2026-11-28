@@ -51,3 +51,14 @@ test('the money map: a Map / Table switch, money in and out on one scale, PACs b
   assert.ok(mm.includes('<b>Spending &amp; balance</b>'),'cash on hand isn\'t money out');
   assert.ok(app.includes("card.querySelectorAll('.mm2-view').forEach(v=>{v.hidden=v.dataset.view!==b.dataset.mm2;});"));
 });
+
+test('the tab\'s own color follows the party: blue for Democrats, red for Republicans, gray for anyone else; grades unchanged',()=>{
+  assert.ok(app.includes('<div class="st st2" data-score="${key}" data-party="${esc(s.party||\'\')}">'));
+  assert.match(css,/\.st2 \{ --p1: #142338;/);
+  assert.match(css,/\.st2\[data-party="R"\] \{ --p1: #2e171c;[^}]*--p-acc: var\(--rep\);/);
+  assert.match(css,/\.st2:not\(\[data-party="D"\]\):not\(\[data-party="R"\]\) \{[^}]*--p-acc: var\(--neutral\);/);
+  assert.ok(css.includes('background: linear-gradient(135deg, var(--p1) 0%, var(--p2) 55%, var(--p3) 100%);'));
+  const block=css.slice(css.indexOf('.st2-top {'));
+  assert.ok(!/#142338|#2c4a73|#a9c8f5|rgba\(125,181,255/.test(block),'no blue left outside the party colors');
+  assert.ok(block.includes('.st2-meter i.gr-bg-A { background: var(--good); }'),'the grade bar keeps the grade colors');
+});
