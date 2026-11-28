@@ -38,7 +38,7 @@ test('the line breaks where a cycle has no score; a period over several cycles s
 test('the tab: each cycle scored on its own, under the score card, and picking a cycle picks it in the Period menu',()=>{
   assert.match(app,/unboughtFor\(s,inputs,d,cy===current\?'this':`cycle:\$\{cy\}`\)/,'the same score the Period menu gives');
   assert.ok(app.includes("under:s.office?'':unboughtTrendHTML(s,live,trend,period)"));
-  assert.ok(app.includes('<div class="st-maincol">${stCard(key,res,breakdown)}${under}</div>'));
+  assert.ok(app.includes('${lead}${under}</div>'),'under the breakdown card, in the main column');
   assert.ok(app.includes("drawScoreCycles(el,trend,{selected:periodCycles(period,cur,trend.map(p=>p.cycle)),name:'Big Money Independence'})"));
   assert.ok(app.includes("sel.value=v;sel.dispatchEvent(new Event('change'))"));
   assert.ok(app.includes("Earlier cycles appear here once the FEC refresh has read them."));
@@ -49,6 +49,6 @@ test('"How to read this" opens and closes, and stays open when the box is drawn 
   assert.ok(app.includes('<details class="lk-key" data-keep="key"><summary><h4>How to read this</h4></summary>'));
   assert.ok(!app.includes('<div class="lk-key">'));
   // (and "Cause groups", since Nov. 28, 2026): every details[data-keep] open before is open again
-  assert.equal(count(app,/reopenKept\((nb|el),open\)/g),2,'when its box or the score card is redrawn');
+  assert.equal(count(app,/reopenKept\((nb|el),open\)/g),3,'when its box or the score card is redrawn (Big Money Independence and Plays by the Rules)');
   assert.ok(app.includes("const reopenKept=(el,keys)=>{for(const k of keys)el.querySelector(`details[data-keep=\"${k}\"]`)?.setAttribute('open','');};"));
 });
