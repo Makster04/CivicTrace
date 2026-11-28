@@ -10,8 +10,8 @@ const app=read('../public/app.js'),css=read('../public/remake.css');
 
 test('two column heads over the lobbies and over the cause groups',()=>{
   assert.ok(app.includes(`const cols='<div class="lk-cols" aria-hidden="true"><span></span><span>Gave the campaign</span><span>Super PACs spent</span></div>';`));
-  assert.ok(app.includes('<h3>Tracking Lobby Money</h3>${cols}<ul class="lk-list">'));
-  assert.ok(app.includes('${cols}<ul class="lk-list lk-causes">'));
+  assert.ok(app.includes('<div class="lkx-only">${grid(lookouts(inp))}</div><div class="lk-rows-only">${cols}<ul class="lk-list">'),'the table on wide screens, the rows on phones');
+  assert.ok(app.includes('<div class="lk-rows-only">${cols}<ul class="lk-list lk-causes">'));
   assert.ok(!app.includes('No PAC money or gifts from'),'short names: the column head says what is counted');
   assert.ok(!/const (helpLine|spLine)=/.test(app),'the old one-line super PAC sentences are gone');
 });
@@ -30,7 +30,7 @@ test('the second column: + for them, − against them, $0, or — with no super 
 
 test('only the first column sets the mark: super PAC spending never does',()=>{
   assert.equal(trackerMoney(TRACKER.crypto,{pacLines:[]}).status,'none');
-  assert.ok(app.includes('Only this column sets the mark.'));
+  assert.ok(app.includes('Only this sets the mark.'));
 });
 
 test('four columns on every width, the + purple and the − amber',()=>{
