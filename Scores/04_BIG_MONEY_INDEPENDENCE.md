@@ -22,7 +22,7 @@
 **How it's calculated:**
 
 ```text
-75% + Donor − PAC Penalty − PAC Reliance − Earmark Penalty − Stock Penalty − Trade Penalty + Bonuses + Pledges
+75% + Donor − PAC Penalty − PAC Reliance − Bundled Gifts Penalty − Stock Penalty − Trade Penalty + Bonuses + Pledges
 (never below 0% or above 100%)
 ```
 
@@ -31,7 +31,7 @@ Each part adds or takes off percentage points, so the score is a percentage to o
 - **Donor:** up to +16 (House) or +14 (Senate). Smaller gifts earn more; a campaign funded entirely by small gifts gets the full amount.
 - **PAC Penalty:** each PAC dollar times a rate by type, with corporate PACs costing the most and unions the least. For example, $100,000 from corporate PACs costs a House member 1.5 points and a senator 1. Capped at 30.
 - **PAC Reliance:** up to −10, rising with PACs' share of all receipts.
-- **Earmark Penalty:** forwarded gifts × 0.00002, so $50,000 costs 1 point. Capped at 30, like the PAC Penalty (since Nov. 18, 2026; IntegrityIndex.us gives no cap). $3.35M routed through AIPAC would otherwise cost 67 points. When not every group has been searched for someone, the total found is a floor: the tab says "at least" and marks the penalty "so far" (since Nov. 20, 2026).
+- **Bundled Gifts Penalty** (IntegrityIndex.us's Earmark Penalty, renamed Nov. 28, 2026, since "earmark" reads as Congress's spending earmarks): forwarded gifts × 0.00002, so $50,000 costs 1 point. Capped at 30, like the PAC Penalty (since Nov. 18, 2026; IntegrityIndex.us gives no cap). $3.35M routed through AIPAC would otherwise cost 67 points. When not every group has been searched for someone, the total found is a floor: the tab says "at least" and marks the penalty "so far" (since Nov. 20, 2026).
 - **Stock Penalty:** up to −20 for individual stocks held. Nothing for a qualified blind trust.
 - **Trade Penalty:** up to −20, rising with the number of trades. Someone not sitting in Congress (a candidate, a member-elect) files no trade reports, so it is 0 for them (since Nov. 18, 2026). A member's trade reports count once they have all been read; that read stays counted for 14 days while the refresh re-reads them, and the grade says the day it was made (since Nov. 19, 2026; before, it lapsed after 36 hours, so a refresh that fell a day behind put most members back to waiting).
 - **Bonuses:** +5 for no corporate PAC money, +5 for no lobby money, +1 for holding no individual stocks. Since Nov. 28, 2026 the first two are shown as one badge, **No corporate PAC or lobby money** (+10 for both, +5 of 10 for one, shown with ½ and "1 of 2"), with each half's ✓ or ✕ under it: they play the same role, special-interest money given to the campaign, and a lobby's own corporate PAC fails both. The points don't change: each half still counts +5 on its own, as the formula adds them.
@@ -44,7 +44,7 @@ Each part adds or takes off percentage points, so the score is a percentage to o
 
 ## THINGS STILL NOT ADDED, UPDATED, OR CALCULATED YET
 
-- **Ten numbers IntegrityIndex.us's page leaves out** are filled in here and labeled on the tab, for example the PAC penalty's and the Earmark Penalty's caps of 30 and the PAC Reliance midpoint of 20%. They still need confirming.
+- **Ten numbers IntegrityIndex.us's page leaves out** are filled in here and labeled on the tab, for example the PAC penalty's and the Bundled Gifts Penalty's caps of 30 and the PAC Reliance midpoint of 20%. They still need confirming.
 - **Senate candidates' reports** are read only once someone saves them from Senate eFD (`npm run efd:import`); House candidates' are read by the refresh.
 - **Gift sizes from the FEC** are read only for the 45 full profiles. For everyone else, itemized gifts count at the not-yet-sorted rate.
 - **Holdings and trades:**
