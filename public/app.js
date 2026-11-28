@@ -1236,43 +1236,56 @@ const officeLabel=s=>s.office?'PRESIDENT':s.cand?(s.chamber==='H'?'HOUSE CANDIDA
 const placeLabel=s=>s.chamber==='H'&&s.district?`${s.stateName||s.state} · ${s.district}`:(s.stateName||s.state||'United States');
 const pts1=v=>v==null?'—':v===0?'0':(v>0?'+':'−')+Math.abs(Math.round(v*10)/10).toFixed(1);
 const spct1=v=>v==null?'—':(v>0?'+':v<0?'−':'')+pct1(Math.abs(v));
-function stHead(s,key){
-  const m=SIX_BY[key];
-  return `<header class="st-head"><div class="st-title"><div class="st-tag">${esc(m.tag)}</div><h2>${esc(m.name)}</h2><p>${esc(m.q)}</p></div>
-    <div class="st-person" data-party="${esc(s.party)}"><div class="st-photo">${portrait(s)}</div><div class="st-who"><div class="st-office">${officeLabel(s)}</div><div class="st-name">${esc(s.name)}</div><div class="st-place">${esc(partyName(s.party))} · ${esc(placeLabel(s))}</div></div></div></header>`;
-}
-// The score card: the score as a percentage and its letter, or why it isn't graded yet, beside the breakdown.
-function stCard(key,res,breakdown){
-  const m=SIX_BY[key],g=res?.pct==null?null:letter(Math.min(100,res.pct));
-  if(res?.position!=null)return `<section class="st-card" aria-label="${esc(m.name)}"><div class="st-card-h"><h3>Political position (overall)</h3><span class="st-grade">${esc(res.badge)}</span></div><div class="st-card-b st-card-pos">${res.position}${breakdown}</div></section>`;
-  const pv=!g&&res?.provisional;
-  const big=res?.loading?`<div class="st-ng"><b>Reading the records…</b><span>${esc(res.loading)}</span></div>`:pv?`<div class="st-big"><b>${num1(pv.pct)}</b><span>%</span></div><div class="st-letter st-prov"><span>Provisional</span><b>—</b></div>`:g?`<div class="st-big"><b>${num1(res.pct)}</b><span>%</span></div><div class="st-letter"><span>Grade</span><b class="gr-${g}">${g}</b></div>`:`<div class="st-ng"><b>Not graded yet</b><span>${esc(res?.why||'')}</span></div>`;
-  return `<section class="st-card" aria-label="${esc(m.name)} score"><div class="st-card-h"><h3>${esc(m.name)}</h3><span class="st-grade">${g?`${pct1(res.pct)} · Grade <b class="gr-${g}">${g}</b>`:pv?`${pct1(pv.pct)} · Provisional, no grade`:res?.loading?'Loading':'Not graded yet'}</span></div><div class="st-card-b"><div class="st-score">${big}</div><div class="st-break">${breakdown}</div></div></section>`;
-}
 // A breakdown table: head [labels], rows [[cells]]; a cell is text or {v, cls}.
 const stTable=(head,rows,cls='',right=null)=>{const R=i=>right?right.includes(i):i>0;return `<div class="tablewrap"><table class="st-table ${cls}"><thead><tr>${head.map((h,i)=>`<th${R(i)?' class="r"':''}>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>`<td${R(i)?' class="r"':''}>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;};
 // A signed bar for a part's points: green when it adds, red when it takes away, to the scale of the largest part.
 const stBar=(v,max)=>v==null?'':`<span class="st-bar ${v<0?'neg':'pos'}" style="--w:${Math.min(100,Math.abs(v)/(max||1)*100).toFixed(1)}%"></span>`;
-function stSide(sources,needs,notes=[],needsTitle='What we need before grading'){
-  return `<aside class="st-side"><h3>Sources</h3><ul class="st-src">${sources.map(t=>`<li>${t}</li>`).join('')}</ul>
-    <h4>${esc(needsTitle)}</h4><ul class="st-needs">${needs.map(([t,ok])=>`<li class="${ok?'ok':'no'}"><span class="st-tick" aria-hidden="true">${ok?'✓':'○'}</span><span>${esc(t)}<span class="sr-only">${ok?': in hand':': not yet'}</span></span></li>`).join('')}</ul>
-    ${notes.map(([h,t])=>`<p class="st-note"><span aria-hidden="true">ⓘ</span><span><b>${h}</b> ${t}</span></p>`).join('')}</aside>`;
-}
-// side: more boxes under the Sources panel, beside the score card.
-// lead: a column on the left of the position card and its sources (the Ideology tab's compass and DW-NOMINATE).
-// under: more under the score card, in its column (Big Money Independence's score over time).
-function stFrame(s,key,{res,breakdown,sources,needs,notes,needsTitle,evidenceTitle,evidence='',shown='',calc,assumptions,method,side='',lead='',under=''}){
-  const aside=stSide(sources,needs,notes,needsTitle);
-  const top=lead?`<div class="st-lead"><div class="st-lead-l">${lead}</div><div class="st-lead-r">${stCard(key,res,breakdown)}${aside}${side}</div></div>`
-    :`<div class="st-grid">${under?`<div class="st-maincol">${stCard(key,res,breakdown)}${under}</div>`:stCard(key,res,breakdown)}${side?`<div class="st-sidecol">${aside}${side}</div>`:aside}</div>`;
-  return `<div class="st" data-score="${key}">${stHead(s,key)}${top}
-    <h3 class="st-evh">${evidenceTitle}</h3><div class="st-evidence">${evidence}</div>
-    ${shown?`<details class="st-more st-shown"><summary>Shown, not counted in ${esc(SIX_BY[key].name)}</summary><div class="st-more-b">${shown}</div></details>`:''}
-    <details class="st-more"><summary>How it's calculated</summary><div class="st-more-b">${calc}</div></details>
-    <details class="st-more"><summary>Documented assumptions</summary><div class="st-more-b"><ol class="st-assume">${assumptions.map(a=>`<li>${a}</li>`).join('')}</ol></div></details>
-    <p class="small muted st-method">See the <a href="#method-${method}">Methodology page</a> for the full formula, data standards and assumptions.</p></div>`;
-}
 const stF=t=>`<div class="st-formula">${t}</div>`;
+// The score tabs in the card design (since Nov. 28, 2026, from a mockup): a hero with the score's name, what it measures,
+// who it's about and the grade card (the percentage, its letter and a bar in the grade's color; for Ideology, their
+// place from −100 to +100), the formula on one line with the whole calculation under "See calculation", the breakdown
+// in its own card, and "What we need" as a checklist card with the sources, notes and assumptions under it. Everything
+// in .st2-top is drawn again as a tab's records arrive (the period picked, the refresh's records).
+// rows: a grid of parts that open (Big Money Independence); otherwise the tab's own breakdown HTML.
+// lead: more in the main column under the breakdown (Ideology's compass and DW-NOMINATE); under: more under that
+// (Big Money Independence's score over time); side: more under the checklist card.
+// The money map's Map / Table switch (.mm2-card), one listener for every page.
+document.addEventListener('click',e=>{const b=e.target.closest('[data-mm2]');if(!b)return;const card=b.closest('.mm2-card');if(!card)return;
+  card.querySelectorAll('[data-mm2]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));card.querySelectorAll('.mm2-view').forEach(v=>{v.hidden=v.dataset.view!==b.dataset.mm2;});});
+const ptsText=v=>v==null?'waiting':`${v>0?'+':v<0?'−':''}${Math.abs(v).toFixed(1)} pts`;
+function stGrade(key,res){
+  if(res?.position!=null){const v=res.lean,pos=v==null?null:leanPos(v);
+    return `<div class="st2-gc-h"><span>Political position</span></div>${v==null?`<div class="st2-gc-ng"><b>Not placed yet</b><span>${esc(res.why||'')}</span></div>`
+      :`<div class="st2-gc-pct"${leanStyle(v)}><b>${signed(v)}</b></div><div class="st2-gc-label">${esc(res.label||'')}</div><div class="st2-lean" role="img" aria-label="${esc(`${signed(v)} on a scale from −100 (liberal) to +100 (conservative)`)}"><i style="left:${pos}%"></i></div><div class="st2-lean-k"><span>−100 liberal</span><span>+100 conservative</span></div>`}`;}
+  const g=res?.pct==null?null:letter(Math.min(100,res.pct)),pv=!g&&res?.provisional;
+  const head=`<div class="st2-gc-h"><span>Grade</span>${g?`<b class="st2-letter gr-${g}">${g}</b>`:'<b class="st2-letter none">—</b>'}</div>`;
+  if(res?.loading)return `${head}<div class="st2-gc-ng"><b>Reading the records…</b><span>${esc(res.loading)}</span></div><div class="st2-meter"><i style="width:0"></i></div>`;
+  if(g)return `${head}<div class="st2-gc-pct"><b>${num1(res.pct)}</b><span>%</span></div><div class="st2-meter" role="img" aria-label="${pct1(res.pct)} of 100%"><i class="gr-bg-${g}" style="width:${Math.min(100,res.pct)}%"></i></div>`;
+  if(pv)return `${head}<div class="st2-gc-pct st2-prov"><b>${num1(pv.pct)}</b><span>%</span></div><div class="st2-gc-label">Provisional, no grade yet</div><div class="st2-meter"><i class="prov" style="width:${Math.min(100,pv.pct)}%"></i></div>`;
+  return `${head}<div class="st2-gc-ng"><b>Not graded yet</b><span>${esc(String(res?.why||'').replace(/^Not graded yet:\s*/,''))}</span></div><div class="st2-meter"><i style="width:0"></i></div>`;
+}
+const stCardBox=(ico,title,sub,body,extra='',cls='')=>`<section class="st2-card ${cls}"><header class="st2-ch"><span class="st2-ico" aria-hidden="true">${ico}</span><div><h3>${title}</h3>${sub?`<p>${sub}</p>`:''}</div>${extra}</header>${body}</section>`;
+function stFrame(s,key,{res,breakdown='',rows=false,formula='',breakdownTitle='Score breakdown',breakdownNote='',chip='',sources,needs,notes=[],needsTitle='What we need before grading',evidenceTitle,evidence='',shown='',calc,assumptions=[],method,side='',lead='',under=''}){
+  const m=SIX_BY[key],tick=ok=>`<span class="st2-tick ${ok?'ok':'no'}" aria-hidden="true">${ok?'✓':''}</span>`;
+  const body=rows&&res?.parts?.length?unboughtBreakdown(res):`${res?.position!=null?`<div class="st2-pos">${res.position}</div>`:''}${breakdown||(rows?'<p class="muted">The parts show once the records are read.</p>':'')}`;
+  const top=`<div class="st2-top">
+    <section class="st2-hero"><div class="st2-hero-l"><div class="st2-eyebrow"><i></i>${esc(m.tag)}</div><h2>${esc(m.name)}</h2><p>${esc(m.q)}</p>
+      <div class="st2-who" data-party="${esc(s.party)}"><span class="st2-photo">${portrait(s)}</span><span><b>${esc(s.name)}</b><small>${officeLabel(s)} · ${esc(partyName(s.party))} · ${esc(placeLabel(s))}</small></span></div></div>
+      <div class="st2-gc">${stGrade(key,res)}</div></section>
+    <details class="st2-formula"><summary><span class="st2-fx" aria-hidden="true">⇅</span><b>Formula</b><code>${esc(formula)}</code><span class="st2-see">See calculation</span></summary><div class="st2-formula-b">${calc}</div></details>
+    <div class="st2-grid"><div class="st2-main">
+      ${stCardBox(key==='ideology'?'↔':'▥',esc(breakdownTitle),esc(breakdownNote),body,chip?`<span class="st2-chip">${esc(chip)}</span>`:'','st2-break')}
+      ${lead}${under}</div>
+      <div class="st2-side">${stCardBox('⛨',esc(needsTitle),'The records this score reads',`<ul class="st2-checks">${needs.map(([t,ok])=>`<li>${tick(ok)}<span><b>${esc(t)}</b><small>${ok?'On file':'Not read yet'}</small></span></li>`).join('')}</ul>
+        <details class="st2-acc"><summary>Sources</summary><ul class="st-src">${sources.map(t=>`<li>${t}</li>`).join('')}</ul></details>
+        ${notes.length?`<details class="st2-acc"><summary>Notes</summary>${notes.map(([h,t])=>`<p class="st-note"><span aria-hidden="true">ⓘ</span><span><b>${h}</b> ${t}</span></p>`).join('')}</details>`:''}
+        ${assumptions.length?`<details class="st2-acc"><summary>Documented assumptions</summary><ol class="st-assume">${assumptions.map(a=>`<li>${a}</li>`).join('')}</ol></details>`:''}
+        <p class="st2-method"><a href="#method-${method}">Public Ledger methodology</a>${key==='unbought'?'<br><span class="muted">The formula is adapted from IntegrityIndex.us\'s published formula.</span>':''}</p>`,'','st2-needs')}
+      ${side}</div></div></div>`;
+  return `<div class="st st2" data-score="${key}">${top}
+    <h3 class="st-evh">${evidenceTitle}</h3><div class="st-evidence">${evidence}</div>
+    ${shown?`<details class="st-more st-shown"><summary>Shown, not counted in ${esc(m.name)}</summary><div class="st-more-b">${shown}</div></details>`:''}</div>`;
+}
 
 // ----- Ideology -----
 // The issues the group ratings are shown under, in order; each group's side and issue come from public/group-ratings.json.
@@ -1461,7 +1474,8 @@ function paneIdeology(s,pane){
     <div class="st-check"><h4>Ratings lean</h4>${x.ratings.lean==null?'<p class="small muted">Not read yet: the groups\' scorecards are read from their own sites once a year.</p>':`<div class="st-check-n"><b>${signed(x.ratings.lean)}</b></div>`}</div></div>`;
   const measures=stTable(['Measure','Lean','Based on'],[['Category leans (overall)',x.lean==null?'—':`<b>${signed(x.lean)}</b>`,`${x.scored} categor${x.scored===1?'y':'ies'} of questions`],['Ratings lean',x.ratings.lean==null?'<span class="muted">not read yet</span>':`<b>${signed(x.ratings.lean)}</b>`,`${x.ratings.rows.length} group rating${x.ratings.rows.length===1?'':'s'}`],['DW-NOMINATE',x.dw==null?'—':`<b>${signed(x.dw)}</b>`,'Voteview, career']],'st-measures');
   pane.innerHTML=stFrame(s,'ideology',{
-    res:{position,badge:x.lean==null?'Not placed yet':`${signed(x.lean)} · ${x.label}`},breakdown:measures,needsTitle:'What we need to place them',
+    res:{position,badge:x.lean==null?'Not placed yet':`${signed(x.lean)} · ${x.label}`,lean:x.lean,label:x.label,why:x.why},breakdown:measures,needsTitle:'What we need to place them',
+    formula:'Overall lean = the average of the category leans, from −100 (liberal) to +100 (conservative)',breakdownTitle:'Where they stand',breakdownNote:'Their place on the scale and the measures behind it.',
     sources:['<b>Votes:</b> roll calls in Congress, and state votes for state legislators.','<b>Bills:</b> bills they sponsored and cosponsored.','<b>Statements:</b> what they told voters on their campaign websites and in campaign posts, and reviewed speeches, press releases and posts, each tagged by hand to a question with its quote, date and link: 1 point each beside a record of votes or bills on the question, 3 where there is none, at most one per question per campaign, cancelled when a later vote on the question went the other way.','<b>Each vote\'s side:</b> coded and cited on each question (which side of the question a Yea takes).','<b>Voteview:</b> DW-NOMINATE.','<b>Group scorecards:</b> each group\'s own published ratings.'],
     needs:x.needs,
     notes:[['A position, not a grade.','Liberal and conservative are shown neutrally. Keeps Their Word, Shows Up, Big Money Independence, Plays by the Rules and People First are the grades.'],['When the measures disagree,','the gap is shown, not averaged away.']],
@@ -1570,7 +1584,7 @@ function paneWord(s,pane){
   const m={};for(const it of items)m[it.status]=(m[it.status]||0)+1;
   const filters=items.length>1?`<div class="kw-filters" role="group" aria-label="Show promises"><button type="button" class="kw-chip on" data-f="all" aria-pressed="true">All ${items.length}</button>${PORDER.filter(k=>m[k]).map(k=>`<button type="button" class="kw-chip" data-f="${k}" aria-pressed="false">${PSTAT[k][1]} ${esc(PSTAT[k][2].replace(/ · needs review/,''))} ${m[k]}</button>`).join('')}${kinds.length>1?`<span class="kw-sep" aria-hidden="true"></span>${kinds.map(([k,c])=>`<button type="button" class="kw-chip" data-k="${k}" aria-pressed="false">${esc(PKIND[k])} ${c}</button>`).join('')}`:''}</div>`:'';
   pane.innerHTML=stFrame(s,'word',{
-    res:x,breakdown,
+    res:x,breakdown,formula:'100 × (kept + ½ × partially kept) ÷ (kept + partially kept + broken + allegedly broken)',breakdownNote:'How their promises turned out, judged by what they did afterward.',
     sources:[s.basic?'<b>Promises:</b> their own words on the Senate or House floor (the Congressional Record, 2025–26), each tagged by hand to the question it\'s about. Their campaign websites and posts aren\'t read yet.':'<b>Promises:</b> campaign websites (archived copies, dated), campaign posts, speeches, press releases and signed pledges.','<b>Checked against:</b> roll-call votes, and the bills and amendments they sponsored or cosponsored.','<b>Money pledges:</b> FEC filings.',s.office?'<b>A president:</b> PolitiFact\'s promise tracker.':null].filter(Boolean),
     needs:x.needs,
     notes:[['A bill failing','doesn\'t count against them; only their own vote or (co)sponsorship does.'],['Doing nothing','on a promise to act, while others acted on it, reads "Allegedly broken" after '+GRACE_TEXT+' and counts the same as broken. A promise to oppose something waits until something comes up to oppose.'],['Not in Congress yet?','Their promises read "Not tested yet" until they take office.'],['One bill isn\'t enough','to call a promise kept or broken: it reads "Not tested yet" until a second bill on it comes up, unless a reviewer settles it.']],
@@ -1599,7 +1613,7 @@ function paneShowsUp(s,pane){
   const x=sixOf(s).showsup,a=x.parts[0],g=x.parts[1];
   const row=p=>[esc(p.label),pct1(p.value),p.weight?`× ${p.weight}`:'—',p.value==null||!p.weight?'—':pct1(p.value*p.weight)];
   pane.innerHTML=stFrame(s,'showsup',{
-    res:x,
+    res:x,formula:'0.75 × Attendance + 0.25 × Get It Done',breakdownNote:'Each part scores 0% to 100%, then counts by its weight.',
     breakdown:stTable(['Part','Score','Weight','Counts'],[row(a),row(g),['<b>Total</b>','','',x.pct==null?'—':`<b>${pct1(x.pct)}</b>`]])+`<p class="small muted">${esc(a.note||'')}${g.note?` · ${esc(g.note)}`:''}</p>`
       +(x.basis==='attendance'?`<p class="note st-basis"><b>Attendance only.</b> Get It Done isn't available for ${esc(s.short||s.name)}, so this grade is their attendance alone, and Rankings list it apart from grades that have both parts. ${esc(String(g.note||'').replace(/\.?$/,'.'))}</p>`:''),
     sources:['<b>Roll-call record:</b> every recorded roll call from 2018 on, from Voteview.','<b>Sponsored bills:</b> the bills they sponsored and how far each got, from Congress.gov.','<b>Party comparison:</b> the typical advancement rate for their party in their chamber.'],
@@ -1657,14 +1671,15 @@ function unboughtInputs(s,d=null){
 // Sitting in Congress now (the Senate and House directories), so filing stock trade reports. A candidate, a member-elect
 // or a former member isn't, and Big Money Independence doesn't wait on trade reports for them.
 const inCongressNow=s=>!s.office&&!s.elect&&!!s.bioguide&&(SITTING.S.has(s.bioguide)||SITTING.H.has(s.bioguide));
+// Big Money Independence's parts as a grid of rows that open (since Nov. 28, 2026): each part's points in green or red,
+// and under it what it counts (the bonus and pledge lists, or its note).
 function unboughtBreakdown(x){
-  const max=Math.max(1,...x.parts.map(p=>Math.abs(p.points||0)));
   const mark=st=>st==='yes'?'✓':st==='partly'?'½':st==='waiting'?'…':'✕';
   const line=b=>`<li class="${b.status}"><span aria-hidden="true">${mark(b.status)}</span><span><b>${esc(b.label)}</b>${b.status==='yes'?` ${spct1(b.points)}`:''} <span class="muted">${esc(b.status==='waiting'?'waiting: ':'')}${esc(b.why)}</span></span></li>`;
   // (No corporate PAC money and No lobby money as one badge, since Nov. 28, 2026: its halves under it, +5 each as before)
   const badge=g=>`<li class="${g.status} st-badge"><span aria-hidden="true">${mark(g.status)}</span><span><b>${esc(g.label)}</b> ${g.status==='yes'?spct1(g.points):g.status==='waiting'?'<span class="muted">waiting</span>':`${g.points?spct1(g.points):'<span class="muted">+0.0%</span>'} <span class="muted">of ${spct1(g.max).replace(/^\+/,'')}</span>`}<ul class="st-items st-sub">${g.parts.map(line).join('')}</ul></span></li>`;
   const items=p=>p.items?`<ul class="st-items">${bonusBadges(p.items).map(b=>b.parts?badge(b):line(b)).join('')}</ul>`:`<div class="small muted">${esc(p.note||'')}</div>`;
-  return stTable(['Part','Adds or takes off',''],x.parts.map(p=>[`${esc(p.label)}${items(p)}`,p.points==null?'<span class="muted">waiting</span>':`<b class="${p.points<0?'st-neg':p.points>0?'st-pos':''}">${spct1(p.points)}</b>${p.floor?' <span class="muted">so far</span>':''}`,stBar(p.points,max)]),'st-unbought');
+  return `<div class="st2-parts">${x.parts.map(p=>`<details class="st2-part"><summary><span class="st2-part-n">${esc(p.label)}</span><b class="st2-pts ${p.points==null?'muted':p.points<0?'neg':p.points>0?'pos':''}">${ptsText(p.points)}${p.floor?' <small>so far</small>':''}</b><span class="st2-chev" aria-hidden="true"></span></summary><div class="st2-part-b">${items(p)}</div></details>`).join('')}</div>`;
 }
 // "How it's calculated" for Big Money Independence, laid out as IntegrityIndex.us lays out its method: the formula, what goes in, the
 // weights for the House and the Senate, the curves, the bonuses, notes, this person's own numbers, and the sources.
@@ -1878,13 +1893,13 @@ function unboughtCycles(s,inputs,d){
 }
 // The panel under the score card: the chart, the cycles in the period picked on a lighter band, and a table view.
 function unboughtTrendHTML(s,d,pts,period){
-  const head='<section class="mm-panel sc-trend" id="u-trend"><h3>Big Money Independence over time</h3>';
+  const head='<section class="st2-card sc-trend" id="u-trend"><header class="st2-ch"><span class="st2-ico" aria-hidden="true">⟋</span><div><h3>Big Money Independence over time</h3><p>Each two-year cycle on its own</p></div></header>';
   if(d===undefined)return head+'<p class="small muted">Reading their FEC records…</p></section>';
   if(!d)return head+'<p class="small muted">The update service is offline, so their earlier cycles can\'t be read right now.</p></section>';
   if(!pts||pts.length<2)return head+'<p class="small muted">Earlier cycles appear here once the FEC refresh has read them.</p></section>';
   const graded=pts.filter(p=>p.pct!=null&&!p.provisional),first=graded[0],last=graded.at(-1);
   const change=first&&last&&first!==last?` From ${pct1(first.pct)} in ${first.cycle-1}–${first.cycle} to ${pct1(last.pct)} in ${last.cycle-1}–${last.cycle}.`:'';
-  return `${head}<p class="small muted">Each point is one two-year cycle on its own. Stocks held are from the latest annual report in every cycle.${change}</p>
+  return `${head}<p class="small muted">Stocks held are from the latest annual report in every cycle.${change}</p>
     <div class="cx-plot" id="u-trend-plot"></div>
     <p class="small muted sc-key"><span class="sc-ki"><span class="sc-k sc-sel-k"></span>In the period picked above</span><span class="sc-ki"><span class="sc-k sc-none-k"></span>Not graded yet</span><span class="sc-ki">Tap a cycle to show it</span></p>
     ${tableView(['Cycle','Score','Grade'],[...pts].reverse().map(p=>[`${p.cycle-1}–${p.cycle}`,p.pct==null?'—':pct1(p.pct),p.pct==null?esc(p.why?`Not graded yet: ${p.why}`:'Not graded yet'):p.provisional?'Provisional':`<b class="gr-${p.grade}">${p.grade}</b>`]))}</section>`;
@@ -2146,20 +2161,20 @@ function paneUnbought(s,pane){
   // arrive and push it down, so it's brought back into view after each, for the first few seconds only.
   const opened=Date.now(),keepTimeline=()=>{if(Date.now()-opened<4000&&location.hash===`#${s.id}-timeline`)pane.querySelector('#u-timeline')?.scrollIntoView({block:'start'});};
   const fillTrackers=()=>{const el=pane.querySelector('#u-trackers');if(!el)return;const tmp=document.createElement('div');tmp.innerHTML=trackersHTML(s,live,lookoutInputs(s,live,period,sp),sp);el.replaceWith(tmp.firstElementChild);keepTimeline();};
-  const draw=(x,d)=>stFrame(s,'unbought',{side:sideFor(d),under:s.office?'':unboughtTrendHTML(s,live,trend,period),
-    res:x,breakdown:x?.parts?.length?unboughtBreakdown(x):'',
+  const draw=(x,d)=>stFrame(s,'unbought',{side:sideFor(d),rows:true,chip:'75 pt baseline',formula:'75 + Donor − PAC Penalty − PAC Reliance − Earmarks − Stocks − Trades + Bonuses + Pledges',breakdownNote:'Every part adds or takes off percentage points from the 75-point baseline.',under:s.office?'':unboughtTrendHTML(s,live,trend,period),
+    res:x,
     sources:['<b>FEC reports:</b> gifts by size, PAC money by type, and gifts routed through groups.','<b>Financial disclosures:</b> the stocks they hold and the trades they report.','<b>Pledges and bills:</b> pledges they signed and reform bills they sponsored or cosponsored.'],
     needs:x?.needs||[['The cycle\'s FEC report',!!(s.camp&&!s.camp.missing)],[inCongressNow(s)?'Their financial disclosure read (holdings and trades)':'Their candidate financial report read (holdings)',false]],
     notes:[['Unknown is not none.','Missing records stay unknown; the stock terms are never dropped to make a grade possible.'],earmarksSearched(s)?['Earmarks:','every committee the FEC shows forwarding gifts to their campaign.']:['Earmarks are partial.',DATA.bundled?.names?'Not every FEC record of who forwarded gifts to their campaign could be read yet, so the penalty may be too small.':'Gifts routed through 5 groups are collected so far, so the penalty may be too small.'],['Formula:','<a href="https://integrityindex.us/methodology" target="_blank" rel="noopener">IntegrityIndex.us\'s published formula ↗</a>, with House and Senate weights.']],
     evidenceTitle:'Evidence: where the money comes from',
-    evidence:`${s.office?'':moneyMapBlock(s,{...mm,withBundled:false,under:'<div id="u-states-slot"></div>'})}${s.office?'':'<div id="u-trackers"></div>'}<div id="u-fec"></div>${s.office?'':wealthTimelineHTML(s,undefined,null)}${holdingsEvidence(s,d,x)}${pledgesEvidence(s,inputs.pledges)}`,
+    evidence:`${s.office?'':moneyMapBlock(s,{...mm,v2:true,withBundled:false,under:'<div id="u-states-slot"></div>'})}${s.office?'':'<div id="u-trackers"></div>'}<div id="u-fec"></div>${s.office?'':wealthTimelineHTML(s,undefined,null)}${holdingsEvidence(s,d,x)}${pledgesEvidence(s,inputs.pledges)}`,
     shown:`<div id="u-finance"></div><div id="u-connections"></div>`,
     calc:unboughtCalc(s,x),
     assumptions:['PAC penalty: at most 30 points (their page says it is capped but gives no number).','Earmark penalty: at most 30 points, the same as the PAC penalty (their page gives no cap).','Not in Congress (a candidate or a member-elect): no stock trade reports are filed, so the Trade Penalty is 0 and the grade needs only their candidate financial report.','Shown at most 100% (their final score has no upper cap; a grade here is a percentage).','Donor score: 0 to 16 for the House, 0 to 14 for the Senate.','PAC Reliance uses a 20% midpoint.','Stocks: the total of the middle of each individual stock\'s value range on their latest annual report ("avg_value" on their page is read as that total). Funds, bonds, property and cash are left out; a qualified blind trust removes the penalty.','Trade value: their published maximum (0.00001) is copied as published, so trade value barely counts. Trades are those in the campaign\'s reporting period.','The itemized PAC lines read so far give each PAC type\'s share, applied to the FEC\'s PAC total for the period.','When the FEC\'s gift-size split isn\'t read for the period, itemized gifts count at the not-yet-sorted rate, as their formula scores gifts the FEC hasn\'t sorted.','A broken pledge earns no point; a cosponsored bill still can. This is our one deliberate difference from their page.','Joint fundraising: the money a joint fundraising committee passed on is credited to the people who gave it, by the size of each one\'s share on the FEC\'s memo entries; the part no entry lists is shares of $200 or less, counted as small gifts. Committees\' shares and other transfers stay at the joint fundraising weight.','Earlier periods add up each cycle\'s totals, gift sizes, PAC lines (each cycle\'s PAC shares applied to that cycle\'s PAC total), earmarks and joint fundraising; trades count over the whole span; stocks held are from the latest annual report.','PAC money in reports the FEC hasn\'t processed yet is shown with a * and counts once it\'s processed.','Disclosures are read automatically from the official reports; paper filings and open-ended values wait.'],
     method:'unbought'});
   const first=s.office?unbought(s):unbought(s,{...inputs});
   pane.innerHTML=draw(s.office?first:{...first,pct:null,why:null,loading:'the FEC gift sizes and their financial disclosure'},null);
-  if(!s.office)pane.querySelector('.st-grid')?.insertAdjacentHTML('beforebegin',unboughtPeriodBar(s,null));
+  if(!s.office)pane.querySelector('.st2-top')?.insertAdjacentHTML('beforebegin',unboughtPeriodBar(s,null));
   const mountShown=()=>{
     const fin=pane.querySelector('#u-finance'),con=pane.querySelector('#u-connections');
     if(fin){(s.office?paneFinanceOffice:paneFinance)(s,fin);fin.querySelector('h2')?.remove();fin.querySelector('.intro')?.remove();fin.querySelector('.pts')?.remove();fin.querySelector('#f-map')?.remove();}
@@ -2179,8 +2194,7 @@ function paneUnbought(s,pane){
     // The score card and its calculation, for this cycle or the period picked.
     const show=y=>{
       // (the side column is drawn again with the card, so "Cause groups" and "How to read this" stay open if they were)
-      const card=pane.querySelector('.st-grid');if(card){const open=openKept(card),tmp=document.createElement('div');tmp.innerHTML=draw(y,d);const nb=tmp.querySelector('.st-grid');reopenKept(nb,open);card.replaceWith(nb);}
-      const calc=pane.querySelectorAll('.st-more .st-more-b')[1];if(calc)calc.innerHTML=unboughtCalc(s,y);
+      const card=pane.querySelector('.st2-top');if(card){const open=openKept(card),tmp=document.createElement('div');tmp.innerHTML=draw(y,d);const nb=tmp.querySelector('.st2-top');reopenKept(nb,open);card.replaceWith(nb);}
       mountTrend();
     };
     show(x);
@@ -2243,7 +2257,7 @@ function reportPartsHTML(s,d){
 }
 function paneAboveBoard(s,pane){
   const draw=(x)=>stFrame(s,'aboveboard',{
-    res:x,breakdown:aboveBoardBreakdown(x),
+    res:x,breakdown:aboveBoardBreakdown(x),chip:'100 pt start',formula:'100 − (0.35 × Outside Income & Conflicts + 0.20 × Gifts & Travel + 0.25 × Trade Conflicts + 0.20 × Disclosure Dodger) − Legal Trouble',breakdownNote:'Each part takes points off 100%; a part whose records aren\'t read yet drops out.',
     sources:['<b>Financial disclosures:</b> outside pay, board seats, job deals, gifts, paid trips, trades and their filing dates.','<b>Connections:</b> lobbying reports, federal contracts, foreign-agent filings, their committees and their votes.','<b>Legal records:</b> court, ethics and enforcement cases.'],
     needs:x.needs,
     notes:[['Interested organization:','one that lobbies their committees, works in a sector their committees oversee, or holds contracts from an agency they oversee.'],['It shows overlap, not proof.','A confirmed case counts through Legal Trouble.'],['Unknown is not none.','Missing disclosures stay unknown, never a clean record.']],
@@ -2265,8 +2279,7 @@ function paneAboveBoard(s,pane){
     const rp=pane.querySelector('#ab-report');if(rp)rp.innerHTML=reportPartsHTML(s,d);
     if(!d)return;
     const x=aboveBoard(s,{trades:aboveBoardInputs(s,d),conflicts:SIX_CTX.conflicts,asOfYear:SCORER.asOfYear});
-    const grid=pane.querySelector('.st-grid');if(grid){const tmp=document.createElement('div');tmp.innerHTML=draw(x);grid.replaceWith(tmp.querySelector('.st-grid'));}
-    const calc=pane.querySelectorAll('.st-more .st-more-b')[0];if(calc)calc.innerHTML=aboveBoardCalc(x);
+    const top=pane.querySelector('.st2-top');if(top){const open=openKept(top),tmp=document.createElement('div');tmp.innerHTML=draw(x);const nb=tmp.querySelector('.st2-top');reopenKept(nb,open);top.replaceWith(nb);}
   });
 }
 
@@ -2286,7 +2299,7 @@ function panePeopleFirst(s,pane){
   const row=p=>[`${esc(p.label)}<div class="small muted">${esc(p.note||'')}</div>`,(p.key==='cci'?ix1:pct1)(p.value),p.weight?`× ${p.weight}`:'—'];
   const old=personPvp(s);
   pane.innerHTML=stFrame(s,'peoplefirst',{
-    res:x,
+    res:x,formula:'0.75 × Legislative Action + 0.25 × (100 − Corporation Compromised)',breakdownNote:'Each part scores 0 to 100, then counts by its weight.',
     breakdown:stTable(['Part','Score','Weight'],[row(x.parts[0]),row(x.parts[1])])+((x.pct??x.provisional?.pct)!=null?`<p class="small">${x.blended?`0.75 × ${pct1(x.bills)} + 0.25 × (100 − ${ix1(c.index)}) = ${pct1(x.pct??x.provisional.pct)}`:`Legislative Action alone: ${pct1(x.bills)}`}.${x.provisional?` <b>Provisional:</b> ${x.provisional.n} scored action${x.provisional.n===1?'':'s'} on ${x.provisional.bills} bill${x.provisional.bills===1?'':'s'}, under the ${PEOPLE_FIRST.firm.actions} actions on ${PEOPLE_FIRST.firm.bills} bills a grade needs, so it has no letter and isn't ranked.`:''}</p>`:''),
     sources:['<b>Votes and bills,</b> each scored by who gains and which worker and business groups took sides.','<b>Business funders\' positions</b> and the bills they lobbied on (LDA.gov lobbying reports, and the members coalitions list on their registrations).','<b>Party comparison:</b> how they voted against their own party on the votes where business funders took a side.'],
     needs:x.needs,
