@@ -93,8 +93,10 @@ async function updateConflicts(){
   try{
     const exp=await runScript([path.join(root,'scripts','export-disclosures.mjs')],20*60_000);
     if(exp.error){console.error('Disclosure export failed:',String(exp.error.message).split('\n')[0]);return;}
-    const look=await runScript([path.join(root,'scripts','match-conflicts.mjs'),'lookup'],6*60*60_000);
+    // At most 5 hours of lookups a day (each organization asks lda.gov and USAspending.gov several times); the rest go on tomorrow.
+    const look=await runScript([path.join(root,'scripts','match-conflicts.mjs'),'lookup','--minutes','300'],6*60*60_000);
     if(look.error)console.error('Conflict lookups stopped for today (they go on tomorrow):',lastLine(look)||String(look.error.message).split('\n')[0]);
+    else console.log(`Conflict lookups: ${lastLine(look).replace(/ Then: npm run conflicts:build$/,'')}`);
     const build=await runScript([path.join(root,'scripts','match-conflicts.mjs'),'build'],10*60_000);
     if(build.error)console.error('Conflicts of Interest rebuild failed:',String(build.error.message).split('\n')[0]);
     else console.log(`Conflicts of Interest rebuilt. ${lastLine(build)}`);

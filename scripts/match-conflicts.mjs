@@ -89,14 +89,21 @@ export function notAnInterest(name,person){
 }
 const norm=s=>String(s||'').toLowerCase().replace(/&/g,' and ').replace(/\b(inc|llc|llp|lp|corp|corporation|co|company|ltd|the|of|group|holdings?)\b/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
 
-async function getJSON(url,opts={}){
+// Each request gets REQUEST_MS to answer (since Nov. 28, 2026: one that never answered held a whole day's run); a slow,
+// dropped or rate-limited one is asked again after a wait, four times in all, then the organization waits for the next run.
+export const REQUEST_MS=45000;
+// opts.timeoutMs and opts.waitMs (the wait before each retry) are for the tests.
+export async function getJSON(url,{timeoutMs=REQUEST_MS,waitMs=5000,...opts}={}){
+  let last='';
   for(let i=0;i<4;i++){
-    const r=await fetch(url,{...opts,headers:{'User-Agent':'public-ledger-research','Accept':'application/json',...(opts.headers||{})}});
-    if(r.status===429){await new Promise(z=>setTimeout(z,15000*(i+1)));continue;}
+    let r;
+    try{r=await fetch(url,{...opts,signal:AbortSignal.timeout(timeoutMs),headers:{'User-Agent':'public-ledger-research','Accept':'application/json',...(opts.headers||{})}});}
+    catch(e){last=e.name==='TimeoutError'?`no answer in ${timeoutMs/1000} s`:e.message;await new Promise(z=>setTimeout(z,waitMs*(i+1)));continue;}
+    if(r.status===429||r.status>=500){last=`HTTP ${r.status}`;await new Promise(z=>setTimeout(z,waitMs*3*(i+1)));continue;}
     if(!r.ok)throw new Error(`${r.status} ${url}`);
     return r.json();
   }
-  throw new Error(`rate limited ${url}`);
+  throw new Error(`${last||'no answer'} after 4 tries: ${url}`);
 }
 // Lobbying: the LDA filings in the years asked whose client name matches the whole name: issue codes and spending.
 export async function ldaLookup(org,years){
@@ -225,18 +232,21 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     const todo=[...new Set(members.filter(m=>!only||only.has(m.id)).flatMap(m=>m.items.map(it=>orgOf(it.x)).filter(org=>org&&!cache.orgs[org]&&!notAnInterest(org,nameOf[m.id]||m))))];
     const save=()=>fs.writeFileSync(path.join(root,LOOKUPS),JSON.stringify(cache,null,1)+'\n');
     // Saved as it goes: Ctrl+C keeps what's looked up, and the next run goes on from there.
-    const stop=code=>()=>{save();console.log(`\nStopped: saved ${Object.keys(cache.orgs).length} organizations looked up. Run it again to go on.`);process.exit(code);};
+    const stop=code=>()=>{save();fs.writeSync(1,`\nStopped: saved ${Object.keys(cache.orgs).length} organizations looked up. Run it again to go on.\n`);process.exit(code);};
+    // -- --minutes N: start no new organization after N minutes (npm start's daily run), so it ends on its own.
+    const minArg=process.argv.indexOf('--minutes'),until=minArg>0?Date.now()+Number(process.argv[minArg+1])*60000:Infinity;
     process.on('SIGINT',stop(130));process.on('SIGTERM',stop(143));   // SIGTERM: npm start's daily run ran out of time
     console.log(`${members.length} members with a report and committee seats; ${todo.length} organizations to look up (${Object.keys(cache.orgs).length} already looked up).`);
     let n=0,failed=0;
-    for(const org of todo){n++;
+    for(const org of todo){if(Date.now()>until){n--;break;}n++;
       process.stdout.write(`  [${n}/${todo.length}] ${org.slice(0,70)} … `);
       try{cache.orgs[org]={lobbying:await ldaLookup(org,[2024,2025]),contracts:await contractsLookup(org,'2023-10-01','2025-09-30'),checked:new Date().toISOString().slice(0,10)};console.log('ok');}
       catch(e){failed++;console.log(e.message);}
       if(n%10===0)save();
     }
     save();
-    console.log(`Looked up ${n-failed} of ${todo.length}${failed?`; ${failed} failed (run again to retry them)`:''}. Then: npm run conflicts:build`);
+    const left=todo.length-n;
+    console.log(`Looked up ${n-failed} of ${todo.length}${failed?`; ${failed} didn't answer (asked again next run)`:''}${left>0?`; ${left} left for the next run`:''}. Then: npm run conflicts:build`);
     if(process.argv.includes('--show'))for(const m of members.filter(m=>!only||only.has(m.id))){
       const issues=new Set(m.committees.flatMap(c=>COMMITTEE_ISSUES[c]||[]));
       console.log(`\n== ${m.name} (${m.committees.join(', ')}) handles: ${[...issues].join(' ')||'no issue codes'}`);
