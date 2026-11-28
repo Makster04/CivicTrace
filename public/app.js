@@ -1282,7 +1282,7 @@ function stFrame(s,key,{res,breakdown='',rows=false,formula='',breakdownTitle='S
         ${assumptions.length?`<details class="st2-acc"><summary>Documented assumptions</summary><ol class="st-assume">${assumptions.map(a=>`<li>${a}</li>`).join('')}</ol></details>`:''}
         <p class="st2-method"><a href="#method-${method}">Public Ledger methodology</a>${key==='unbought'?'<br><span class="muted">The formula is adapted from IntegrityIndex.us\'s published formula.</span>':''}</p>`,'','st2-needs')}
       ${side}</div></div></div>`;
-  return `<div class="st st2" data-score="${key}">${top}
+  return `<div class="st st2" data-score="${key}" data-party="${esc(s.party||'')}">${top}
     <h3 class="st-evh">${evidenceTitle}</h3><div class="st-evidence">${evidence}</div>
     ${shown?`<details class="st-more st-shown"><summary>Shown, not counted in ${esc(m.name)}</summary><div class="st-more-b">${shown}</div></details>`:''}</div>`;
 }
