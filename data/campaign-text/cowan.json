@@ -1,0 +1,41 @@
+{
+ "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
+ "person": "cowan",
+ "name": "John Cowan",
+ "built": "2026-11-29",
+ "sites": [
+  "https://cowanforcongress.com/"
+ ],
+ "years": [
+  2026
+ ],
+ "campaigns": [
+  {
+   "year": 2026,
+   "electionDay": "2026-11-03",
+   "site": "https://cowanforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103125734/https://www.cowanforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20261103125734/https://www.cowanforcongress.com/",
+     "original": "https://www.cowanforcongress.com/",
+     "date": "2026-11-03",
+     "title": "Dr. John Cowan – Congress",
+     "text": "## Neurosurgeon.\nSmall Business Owner. Conservative Outsider.\nIt’s time someone’s got your back in Washington.\nBy submitting this form and signing up for texts, you consent to receive text messages\n(e.g., campaign information, donation requests, event reminders) from\nFriends of John Cowan at the number provided. Message & data rates may apply.\nMsg frequency varies. Unsubscribe at any time by replying STOP. Reply HELP for help.\nfor more information.\nI’m Dr. John Cowan – As a doctor and a small business owner, I’ve spent my life solving serious problems — not creating them. My career has been spent in operating rooms where there’s no room for excuses. You find solutions when lives are on the line.\nIt’s time to send in the doctor and give a dose of common sense to Washington."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103082421/https://cowanforcongress.com/issues.html",
+     "original": "https://cowanforcongress.com/issues.html",
+     "date": "2026-11-03",
+     "title": "Issues – Dr. John Cowan – Congress",
+     "text": "## Issues\nHealthcare That Puts Americans First\nFix the problems created by Obamacare — lower premiums, expand choices, and put patients\nback in charge of their own care. No more band-aids. Real, lasting solutions.\nAn Economy That Works For American Families\nGet real results on affordability by delivering meaningful tax relief for families and small\nbusinesses, investing in American workers, and strengthening domestic industries — not\nselling our future to foreign adversaries.\nElections Americans Can Trust\nRequire proof of citizenship to vote, secure our election infrastructure, and demand full transparency in how ballots are cast and counted — make it easy to vote and impossible to cheat.\nFreedoms That Define America\nPreserve and protect our constitutional rights to free speech, freedom of worship, and the right to bear arms.\nGovernment That Answers To The People\nClean up Washington by banning Congressional stock trading, strengthening ethics rules, and fighting for term limits — it’s not supposed to be a career."
+    }
+   ],
+   "posts": []
+  }
+ ]
+}

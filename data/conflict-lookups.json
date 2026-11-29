@@ -1884,6 +1884,721 @@
    },
    "contracts": null,
    "checked": "2026-11-29"
+  },
+  "First Louisiana Investment Properties, LLC Madisonville, Louisiana": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "The Oxvirvand Corporation Madisonville, Louisiana": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "The Presken Corporation Madisonville, Louisiana": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "North Parish Development Corporation Madisonville, Louisiana": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "APK Minerals LLC Madisonville, Louisiana": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Allied Builders Supply Inc. Madisonville, Louisiana": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "ALLIED BUILDERS SUPPLY CO.",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "U.S. Public Health Service (U.S. Coast Guard) Topeka, Kansas": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Global Health Institute, LLC Chevy Chase, Maryland": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "GLOBAL HEALTH INSTITUTE",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Aspen Publishing Burlington, MA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "ASPEN PUBLISHING COMPANY INC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Harvard University Cambridge, MA": {
+   "lobbying": {
+    "match": [
+     "HARVARD UNIVERSITY"
+    ],
+    "as": "Harvard University",
+    "description": null,
+    "issues": [
+     "BUD",
+     "EDU",
+     "HCR",
+     "MED",
+     "MMM",
+     "TAX"
+    ],
+    "filings": 8,
+    "spent": 230000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "O'NEILL, ATHY & CASEY, P.C.",
+      "url": "https://lda.gov/filings/public/filing/6cad7136-a223-4302-995d-b56fc19afc0c/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "O'NEILL, ATHY & CASEY, P.C.",
+      "url": "https://lda.gov/filings/public/filing/2d0a7092-69e1-4ff4-9820-a1500edc7012/print/"
+     },
+     {
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "O'NEILL, ATHY & CASEY, P.C.",
+      "url": "https://lda.gov/filings/public/filing/b975c90f-ec89-46ec-bf87-adb88f604707/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "HARVARD UNIVERSITY",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Aspen Publishers (now Aspen Publishing) New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Yale University Press New Haven, CT": {
+   "lobbying": {
+    "match": [
+     "YALE UNIVERSITY"
+    ],
+    "as": "Yale University",
+    "description": "Higher education institution.",
+    "issues": [
+     "BUD",
+     "EDU",
+     "HCR",
+     "SCI",
+     "TAX"
+    ],
+    "filings": 21,
+    "spent": 3180000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "YALE UNIVERSITY",
+      "url": "https://lda.gov/filings/public/filing/00d467b1-2c74-452e-bb78-18719ea2f5ee/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "YALE UNIVERSITY",
+      "url": "https://lda.gov/filings/public/filing/3bb36642-02fe-426b-be91-618b3b00fdbe/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "YALE UNIVERSITY",
+      "url": "https://lda.gov/filings/public/filing/4da7a65b-25b4-4ba3-b955-fc8c0df78463/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "YALE UNIVERSITY",
+    "agencies": {
+     "Department of Veterans Affairs": 2873927
+    }
+   },
+   "checked": "2026-11-29"
+  },
+  "Henry Holt and Company (division of Macmillan Publishing Group LLC) New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Perseus Books Group New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Beard Books Washington, DC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Free Press (now Simon & Schuster) New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Macmillan Publishing Group, LLC (d/b/a Henry Holt and Company) New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Governor’s Redistricting Advisory Commission Baltimore, Maryland": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "University of Maryland Carey Law School Board of Visitors Baltimore, MD": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "University of Maryland College Park, MD": {
+   "lobbying": {
+    "match": [
+     "UNIVERSITY OF MARYLAND"
+    ],
+    "as": "University of Maryland",
+    "description": "Educational institution",
+    "issues": [
+     "AGR",
+     "BUD",
+     "DEF",
+     "EDU",
+     "SCI",
+     "SPO"
+    ],
+    "filings": 17,
+    "spent": 265647,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "UNIVERSITY OF MARYLAND",
+      "url": "https://lda.gov/filings/public/filing/3e6b49b6-8ffc-44d3-af33-7631e8023f4d/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "UNIVERSITY OF MARYLAND",
+      "url": "https://lda.gov/filings/public/filing/988bcf1c-02ff-496b-b4d0-2cf096e67a4f/print/"
+     },
+     {
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "UNIVERSITY OF MARYLAND",
+      "url": "https://lda.gov/filings/public/filing/77826010-fe68-42ce-86c7-92f3ad513e7b/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "UNIVERSITY OF MARYLAND, COLLEGE PARK",
+    "agencies": {
+     "Department of Defense": 205444131,
+     "National Aeronautics and Space Administration": 16541567,
+     "Department of Transportation": 21272747,
+     "National Science Foundation": 5750000,
+     "Agency for International Development": 3510983,
+     "Department of Commerce": 3570976,
+     "Department of the Interior": 1546044,
+     "Department of Health and Human Services": 1398798,
+     "Department of Veterans Affairs": 518382
+    }
+   },
+   "checked": "2026-11-29"
+  },
+  "University of Maryland Shock Trauma Board Baltimore, MD": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Meaningful Impact Consulting LLC Bloomfield Twp, MI": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Metropolitan Life Insurance Co Lexington, KY": {
+   "lobbying": {
+    "match": [
+     "METROPOLITAN LIFE INSURANCE COMPANY"
+    ],
+    "as": "Metropolitan Life Insurance Co",
+    "description": "Insurance and financial products",
+    "issues": [
+     "FIN",
+     "RET",
+     "TAX"
+    ],
+    "filings": 8,
+    "spent": 360000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "MINDSET ADVOCACY, LLC",
+      "url": "https://lda.gov/filings/public/filing/45e34456-9ada-4dd1-8a7e-4274565dcd4a/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "MINDSET ADVOCACY, LLC",
+      "url": "https://lda.gov/filings/public/filing/d95dbae3-8dbc-4333-873f-8eb57b8c95fd/print/"
+     },
+     {
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "MINDSET ADVOCACY, LLC",
+      "url": "https://lda.gov/filings/public/filing/36560a66-dd1b-4861-b849-d34f5c60f757/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "METROPOLITAN LIFE INSURANCE CO",
+    "agencies": {
+     "Securities and Exchange Commission": 54435690,
+     "Department of the Treasury": 19480400,
+     "Consumer Financial Protection Bureau": 9674844,
+     "Commodity Futures Trading Commission": 6717134,
+     "Department of State": 497593,
+     "Department of Veterans Affairs": 0
+    }
+   },
+   "checked": "2026-11-29"
+  },
+  "Pin Point Consultants Holly, Michigan": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "University of Pennsylvania Philadelphia, PA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "UNIVERSITY OF PENNSYLVANIA",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Georgetown University Washington, DC": {
+   "lobbying": {
+    "match": [
+     "GEORGETOWN UNIVERSITY"
+    ],
+    "as": "Georgetown University",
+    "description": "Higher Education",
+    "issues": [
+     "BUD",
+     "CSP",
+     "EDU",
+     "SCI"
+    ],
+    "filings": 23,
+    "spent": 580000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "THORN RUN PARTNERS",
+      "url": "https://lda.gov/filings/public/filing/fa6c3170-893b-43df-accf-a25f0f325b5f/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "THORN RUN PARTNERS",
+      "url": "https://lda.gov/filings/public/filing/02f33a77-3789-40d8-8bfe-d2d974a08ac3/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "GEORGETOWN UNIVERSITY",
+      "url": "https://lda.gov/filings/public/filing/a58b425f-0bb9-4fda-affc-1c5a8f15d3d4/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "GEORGETOWN UNIVERSITY",
+    "agencies": {
+     "Department of Commerce": 1934615,
+     "Department of Defense": 4565965,
+     "Agency for International Development": 1068905,
+     "Department of Health and Human Services": 370957,
+     "Department of Veterans Affairs": 180351,
+     "Smithsonian Institution": 90000,
+     "Department of Justice": 148811,
+     "Department of Transportation": 12596,
+     "Executive Office of the President": 12596,
+     "Department of Homeland Security": 10787
+    }
+   },
+   "checked": "2026-11-29"
+  },
+  "Penguin Random House, LLC (c/o Bertelsmann Global Business Services) Westminster, MD": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Stinson LLP Minneapolis, MN": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Waveland Press, Inc. Long Grove, IL": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "WAVELAND PRESS, INC.",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Henry Holt and Company, LLC (Publisher) and N. S. Bienstock, Inc. (Author's Agent) New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "The Knopf Doubleday Publishing Group (Publisher) (Author's Agent: United Talent Agency LLC/Paul Fedorko) New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Maher Live Inc. Burbank, CA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Charles Schwab & Co., Inc. Minneapolis, MN": {
+   "lobbying": {
+    "match": [
+     "CHARLES SCHWAB & CO INC",
+     "CHARLES SCHWAB & CO., INC."
+    ],
+    "as": "Charles Schwab & Co., Inc.",
+    "description": "Brokerage, banking, and financial advisory services",
+    "issues": [
+     "BAN",
+     "CSP",
+     "FIN",
+     "RET",
+     "TAX"
+    ],
+    "filings": 35,
+    "spent": 1060000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "MCKINNON GROUP. LLC, FORMERLY DOING BUSINESS AS RR&G, LLC",
+      "url": "https://lda.gov/filings/public/filing/88446bfc-7999-4bc5-a92e-c2ef7331a3ce/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "INVARIANT LLC",
+      "url": "https://lda.gov/filings/public/filing/38986d33-a8e2-40b6-9501-48833f91efbd/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "1607 STRATEGIES, LLC",
+      "url": "https://lda.gov/filings/public/filing/22596d54-7b73-45b2-9371-0027d3670588/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "CHARLES SCHWAB & CO., INC",
+    "agencies": {
+     "Department of the Treasury": 688979
+    }
+   },
+   "checked": "2026-11-29"
+  },
+  "Catholic University Washington, DC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Hertog Foundation Washington, DC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Federalist Society Washington, DC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Alliance Defending Freedom Scottsdale, AZ": {
+   "lobbying": {
+    "match": [
+     "ALLIANCE DEFENDING FREEDOM"
+    ],
+    "as": "Alliance Defending Freedom",
+    "description": "Religious Liberty, Life, Parental Rights, Free Speech",
+    "issues": [
+     "BAN",
+     "BUD",
+     "CIV",
+     "CON",
+     "DEF",
+     "EDU",
+     "FAM",
+     "FOR",
+     "GOV",
+     "HCR",
+     "REL"
+    ],
+    "filings": 10,
+    "spent": 190000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "ALLIANCE DEFENDING FREEDOM",
+      "url": "https://lda.gov/filings/public/filing/1d5c3515-86da-444a-9d9c-95a5a8cf4f45/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "ALLIANCE DEFENDING FREEDOM",
+      "url": "https://lda.gov/filings/public/filing/7705b6e4-134d-43c6-8c4d-3a78c8808df0/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "ALLIANCE DEFENDING FREEDOM",
+      "url": "https://lda.gov/filings/public/filing/d6faddc6-6fb0-4c80-b017-e022718662bc/print/"
+     }
+    ]
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "God's World Publications Inc. Asheville, NC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "GOD'S WORLD PUBLICATIONS, INC.",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Regent University Virginia Beach, VA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "REGENT UNIVERSITY",
+    "agencies": {
+     "Department of Defense": 947246
+    }
+   },
+   "checked": "2026-11-29"
+  },
+  "Dr. James Dobson Family Institute Colorado Springs, CO": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "DR JAMES DOBSON FAMILY INSTITUTE",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Guidepoint Global LLC New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "GUIDEPOINT GLOBAL LLC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "University of Missouri Columbia, MO": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "UNIVERSITY OF MISSOURI-COLUMBIA",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "GOLDIE CO LLC Glendale, Missouri": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Diversified Structure Solutions LLC St. Louis, Missouri": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "DIVERSIFIED STRUCTURE SOLUTIONS LLC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Broadside Books thru Javelin Group, LLC Alexandria, Virginia": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Hillsdale College Hillsdale, MI": {
+   "lobbying": {
+    "match": [
+     "HILLSDALE COLLEGE"
+    ],
+    "as": "Hillsdale College",
+    "description": "Higher education institute",
+    "issues": [
+     "CSP",
+     "TAX"
+    ],
+    "filings": 4,
+    "spent": 140000,
+    "sample": [
+     {
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "WILLIAMS AND JENSEN, PLLC",
+      "url": "https://lda.gov/filings/public/filing/70555db2-f2a2-473d-bf81-0de9200b2891/print/"
+     },
+     {
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "WILLIAMS AND JENSEN, PLLC",
+      "url": "https://lda.gov/filings/public/filing/4b284843-ed05-4781-881d-444cf78079bf/print/"
+     },
+     {
+      "year": 2025,
+      "period": "third_quarter",
+      "registrant": "WILLIAMS AND JENSEN, PLLC",
+      "url": "https://lda.gov/filings/public/filing/c4e1ec0b-4c5c-46f0-8368-c9ef16865b30/print/"
+     }
+    ]
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "HarperCollins Publishers New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Vision to Learn Los Angeles, CA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "VISION TO LEARN",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "MS Supplemental Legislative Jackson, MS": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Genesis Partners Bozeman, MT-Montana": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Post Hill Press LLC Brentwood, TN": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "POST HILL PRESS, LLC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
   }
  }
 }
