@@ -28,7 +28,7 @@ import {rangeText} from './net-worth.js';
 import {wealthTimeline,headerWealth} from './wealth-timeline.js';
 import {pledgeCheck} from './pledges.js';
 import {holdingsLead,reviewedHoldingsSummary,assetKind} from './holdings.js';
-import {SIX,UNBOUGHT,UNBOUGHT_PAC_LABEL,unbought,unboughtPledges,lobbySummary,bonusBadges,aboveBoard,leanLabel,PEOPLE_FIRST,tradeCoverage} from './six-scores.js';
+import {SIX,UNBOUGHT,UNBOUGHT_MEANING,UNBOUGHT_PAC_LABEL,unbought,unboughtPledges,lobbySummary,bonusBadges,aboveBoard,leanLabel,PEOPLE_FIRST,tradeCoverage} from './six-scores.js';
 import {METHOD_TREE,BUILT_SECTIONS,topicOf,blurbOf} from './method-tree.js';
 import {keyQuestions,QPOINTS,IMPORTANCE,MIN_POINTS,IDEOLOGY_MIN_CATEGORIES,QFORMULA,LEGACY_ISSUES,personStances,matchFrom,stanceWord,recordRows,stanceNet,questionLean,billLink,rollUrl} from './question-scores.js';
 import {OUTCOME,raceResult,outcomeOf,seatNote,resultCounts,termAfter,tallyOf,sharePct,nomineeKey,seatChange} from './results.js';
@@ -1751,13 +1751,16 @@ function unboughtInputs(s,d=null){
 const inCongressNow=s=>!s.office&&!s.elect&&!!s.bioguide&&(SITTING.S.has(s.bioguide)||SITTING.H.has(s.bioguide));
 // Big Money Independence's parts as a grid of rows that open (since Nov. 28, 2026): each part's points in green or red,
 // and under it what it counts (the bonus and pledge lists, or its note).
+// What each Big Money Independence part means and why it matters (UNBOUGHT_MEANING), in a box shown when the part's name
+// is hovered or its row is focused, and, for phones, at the top of the row once it's opened (remake.css picks which).
+const partDef=k=>{const d=UNBOUGHT_MEANING[k];return d?`<span>${esc(d[0])}</span> <span class="st2-def-why"><b>Why:</b> ${esc(d[1])}</span>`:'';};
 function unboughtBreakdown(x){
   const mark=st=>st==='yes'?'✓':st==='partly'?'½':st==='waiting'?'…':'✕';
   const line=b=>`<li class="${b.status}"><span aria-hidden="true">${mark(b.status)}</span><span><b>${esc(b.label)}</b>${b.status==='yes'?` ${spct1(b.points)}`:''} <span class="muted">${esc(b.status==='waiting'?'waiting: ':'')}${esc(b.why)}</span></span></li>`;
   // (No corporate PAC money and No lobby money as one badge, since Nov. 28, 2026: its halves under it, +5 each as before)
   const badge=g=>`<li class="${g.status} st-badge"><span aria-hidden="true">${mark(g.status)}</span><span><b>${esc(g.label)}</b> ${g.status==='yes'?spct1(g.points):g.status==='waiting'?'<span class="muted">waiting</span>':`${g.points?spct1(g.points):'<span class="muted">+0.0%</span>'} <span class="muted">of ${spct1(g.max).replace(/^\+/,'')}</span>`}<ul class="st-items st-sub">${g.parts.map(line).join('')}</ul></span></li>`;
   const items=p=>p.items?`<ul class="st-items">${bonusBadges(p.items).map(b=>b.parts?badge(b):line(b)).join('')}</ul>`:`<div class="small muted">${esc(p.note||'')}</div>`;
-  return `<div class="st2-parts">${x.parts.map(p=>`<details class="st2-part"><summary><span class="st2-part-n">${esc(p.label)}</span><b class="st2-pts ${p.points==null?'muted':p.points<0?'neg':p.points>0?'pos':''}">${ptsText(p.points)}${p.floor?' <small>so far</small>':''}</b><span class="st2-chev" aria-hidden="true"></span></summary><div class="st2-part-b">${items(p)}</div></details>`).join('')}</div>`;
+  return `<div class="st2-parts">${x.parts.map(p=>`<details class="st2-part"><summary><span class="st2-part-n">${esc(p.label)}${UNBOUGHT_MEANING[p.key]?`<span class="st2-tip" aria-hidden="true">${partDef(p.key)}</span>`:''}</span>${UNBOUGHT_MEANING[p.key]?`<span class="sr-only">: ${esc(UNBOUGHT_MEANING[p.key].join(' '))}</span>`:''}<b class="st2-pts ${p.points==null?'muted':p.points<0?'neg':p.points>0?'pos':''}">${ptsText(p.points)}${p.floor?' <small>so far</small>':''}</b><span class="st2-chev" aria-hidden="true"></span></summary><div class="st2-part-b">${UNBOUGHT_MEANING[p.key]?`<p class="st2-def-touch" aria-hidden="true">${partDef(p.key)}</p>`:''}${items(p)}</div></details>`).join('')}</div>`;
 }
 // "How it's calculated" for Big Money Independence, laid out as IntegrityIndex.us lays out its method: the formula, what goes in, the
 // weights for the House and the Senate, the curves, the bonuses, notes, this person's own numbers, and the sources.

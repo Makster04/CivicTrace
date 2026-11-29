@@ -118,6 +118,17 @@ export const UNBOUGHT={
   bonus:{noCorporatePac:5,noLobby:5,corporatePacPledge:1,noStocks:1},   // noLobby since Nov. 26, 2026
   pledge:1,
 };
+// Each part in plain words, and why it's good or bad (Nov. 29, 2026; shown when the part's name is hovered), by part key.
+export const UNBOUGHT_MEANING={
+  donor:['Points for money from regular people giving small amounts.','It means they answer to lots of everyday voters, not a few big donors.'],
+  pac:['Points off for money from political groups (PACs). Corporate PACs cost the most.','These groups give to get something back, like a vote or a favor.'],
+  reliance:['Points off for leaning heavily on PAC money overall.','The more they depend on PACs, the harder it is to say no to them.'],
+  earmarks:['Points off for donations a group collected from its members and passed along all together.','One group delivering a big pile of money gets noticed and can expect a say.'],
+  stocks:['Points off for owning stock in individual companies.','They may be tempted to vote in ways that help companies they own.'],
+  trades:['Points off for buying and selling stocks while in office.','They hear inside information before the public does and could trade on it.'],
+  bonuses:['Extra points for taking no corporate or lobby money, and for owning no individual stocks.','With no money ties to those interests, there\'s less pulling on their votes.'],
+  pledges:['Extra points for publicly backing anti-big-money reforms, like banning stock trading in Congress.','It shows they want to limit money\'s influence, not just their own.'],
+};
 // The FEC's PAC types (public/pac-types.js) in their formula's groups.
 export const UNBOUGHT_PAC_GROUP={corporate:'corporate',lobbyist:'lobbyist',trade:'trade',membership:'trade',cooperative:'trade',
   leadership:'political',party:'political',candidate:'political',unconnected:'ideological',labor:'union',joint:'other',other:'other'};
