@@ -1,0 +1,111 @@
+{
+ "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
+ "person": "grothman",
+ "name": "Glenn Grothman",
+ "built": "2026-11-29",
+ "sites": [
+  "https://www.glenngrothman.com/"
+ ],
+ "years": [
+  2022,
+  2024,
+  2026
+ ],
+ "campaigns": [
+  {
+   "year": 2022,
+   "electionDay": "2022-11-08",
+   "site": "https://www.glenngrothman.com/",
+   "saved": true,
+   "capture": {
+    "date": "2022-11-08",
+    "url": "https://web.archive.org/web/20221108212618/https://glenngrothman.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20221108212618/https://glenngrothman.com/",
+     "original": "https://glenngrothman.com/",
+     "date": "2022-11-08",
+     "title": "Home - Glenn Grothman",
+     "text": "## Glenn’s Priorities for Our District:\n- Promote skills-based education.\n- Keep open work centers for those with disabilities.\n- Get rid of the marriage penalty for government assistance programs.\n- Refinance student loans.\n- Get more generic medication on the market.\n- Restore integrity to our elections.\n- Secure our borders and fix our broken immigration system.\n## TELL GLENN WHAT ISSUES ARE IMPORTANT TO YOU\nAND MAKE A DIFFERENCE."
+    },
+    {
+     "url": "https://web.archive.org/web/20210122224112/https://www.glenngrothman.com/connect-to-congress-grothman-on-border-wall-spending-issues/",
+     "original": "https://www.glenngrothman.com/connect-to-congress-grothman-on-border-wall-spending-issues/",
+     "date": "2021-01-22",
+     "title": "Connect to Congress: Grothman on border wall, spending issues",
+     "text": "## Connect to Congress: Grothman on border wall, spending issues\nDecember 13, 2018\nWASHINGTON (WLUK) — As he prepares to begin another two-year term in Congress, U.S. Rep. Glenn Grothman, R-6th District, discussed several pressing topics in a Connect to Congress interview.\n## Russia investigation\nOn the ongoing investigation into Russian interference in the 2016 election, Grothman attempted to distance President Donald Trump from the probe.\n“It was a new campaign. He maybe had some people involved in the campaign who didn’t do good things and apparently they’re being brought to justice,” Grothman said.\nThose people include former Trump lawyer Michael Cohen, who was sentenced Wednesday to three years in prison for an array of crimes that included arranging the payment of hush money to two women that Cohen says was done at the direction of Trump.\n## John Kelly’s departure\nGrothman complimented the work John Kelly did as White House Chief of Staff. Kelly is leaving the job at the end of the year, leading observers to focus on who will replace him.\n“There are a variety of people, I’m sure, who want that job — it’s a very powerful job — and I’m sure Donald Trump will find somebody qualified to do that job,” Grothman said.\n## Border wall and possible government shutdown\nGrothman described Tuesday’s meeting between Trump, Senate Minority Leader Chuck Schumer and incoming Speaker of the House Nancy Pelosi as partisan. Grothman lamented the possibility of a government shutdown resulting from a dispute over funding for a wall along the U.S.-Mexico border.\n“It is so important to save money — both all the health care that’s going to the illegal immigrants, the education benefits, mucking up our criminal justice system, welfare benefits, it’s just fiscally irresponsible not to build it,” Grothman said.\n## Looking ahead to 2019\nGrothman laid out his hopes for the next session of Congress, which begins in January.\n“I hope we deal with something in the field of health care. I hope we make some progress toward spending a little bit less money. I hope that we make some progress on welfare reform,” he said. “I hope to make some progress in helping the work centers in Wisconsin stay open.”\nWatch the full interview above.\n## Support Glenn"
+    },
+    {
+     "url": "https://web.archive.org/web/20210123095413/https://www.glenngrothman.com/issues/",
+     "original": "https://www.glenngrothman.com/issues/",
+     "date": "2021-01-23",
+     "title": "Issues",
+     "text": "## Support Glenn"
+    },
+    {
+     "url": "https://web.archive.org/web/20210123112943/https://www.glenngrothman.com/u-s-job-openings-hit-record-high-of-6-7-million-in-april/",
+     "original": "https://www.glenngrothman.com/u-s-job-openings-hit-record-high-of-6-7-million-in-april/",
+     "date": "2021-01-23",
+     "title": "U.S. job openings hit record high of 6.7 million in April",
+     "text": "## U.S. job openings hit record high of 6.7 million in April\nJune 5, 2018\nWASHINGTON (Reuters) – U.S. job openings rose to a record high in April, but hiring continued to lag, pointing to a worsening shortage of workers.\nJob openings, a measure of labor demand, increased to a seasonally adjusted 6.7 million from 6.6 million in March, the Labor Department said on Tuesday in its monthly Job Openings and Labor Turnover Survey, or JOLTS.\nThat was the highest level since the government started tracking the series in December 2000. The number of hires rose to 5.6 million in April from 5.5 million in the prior month.\nThe labor market is viewed as being either near or at full employment, with the jobless rate at an 18-year low of 3.8 percent.\n## Support Glenn"
+    },
+    {
+     "url": "https://web.archive.org/web/20210122211353/https://www.glenngrothman.com/welfare-reform-still-a-priority-for-grothman/",
+     "original": "https://www.glenngrothman.com/welfare-reform-still-a-priority-for-grothman/",
+     "date": "2021-01-22",
+     "title": "Welfare Reform Still a Priority for Grothman",
+     "text": "## Welfare Reform Still a Priority for Grothman\nDecember 27, 2017\nCongressman Glenn Grothman was hoping the House would take up welfare reform this year, but that didn’t happen. Despite that, it is still a priority for Grothman. He says he has heard from representatives of both Donald Trump and Paul Ryan that they intend to take it up next year. Grothman is hoping that means welfare reform will be taken up in the next three to four months. Negotiations didn’t work out with the Senate this year, and Grothman says it will be more difficult to push the issue through now that Roy Moore lost his Senate race in Alabama. He fears some won’t take the stance they should on welfare reform as they get closer to another election.\n## Support Glenn"
+    },
+    {
+     "url": "https://web.archive.org/web/20210122225643/https://www.glenngrothman.com/wisconsin-unemployment-drops-to-record-low-2-8/",
+     "original": "https://www.glenngrothman.com/wisconsin-unemployment-drops-to-record-low-2-8/",
+     "date": "2021-01-22",
+     "title": "Wisconsin unemployment drops to record-low 2.8%",
+     "text": "## Wisconsin unemployment drops to record-low 2.8%\nMay 17, 2018\nMADISON, Wis. — Wisconsin’s unemployment rate has dropped to a record-low 2.8 percent, more good economic news for Gov. Scott Walker as he runs for re-election.\nThe Wisconsin Department of Workforce Development reported the latest figure today for the month of April. It had been at 2.9 percent for the previous two months, which tied the record low set in 1999.\nWalker heralded the latest record-low, saying “we’re not done yet.”\nDemocrats have said Wisconsin’s unemployment rate is riding the wave of the national economy and they’ve pointed to other measurements showing that the state is underperforming its neighbors and lagging the national average in job creation.\nThe unemployment rate dropped despite the state losing 3,100 private sector jobs between March and April. The labor participation rate was nearly 69 percent.\n## Support Glenn"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://www.glenngrothman.com/",
+   "saved": true,
+   "capture": {
+    "date": "2024-11-05",
+    "url": "https://web.archive.org/web/20241105183827/https://glenngrothman.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20241105183827/https://glenngrothman.com/",
+     "original": "https://glenngrothman.com/",
+     "date": "2024-11-05",
+     "title": "Home - Glenn Grothman",
+     "text": "## — Glenn grothman\nBY PROVIDING YOUR MOBILE PHONE NUMBER, YOU ARE GIVING YOUR CONSENT TO RECEIVE CALLS AND SMS/MMS MESSAGES TO THAT NUMBER FROM GLENN GROTHMAN FOR CONGRESS. MSG FREQUENCY VARIES. MSG & DATA RATES MAY APPLY. REPLY \"STOP\" TO STOP AND \"HELP\" FOR HELP.\nSEE PRIVACY POLICY:\n## Glenn’s Priorities for Our District:\n- Promote skills-based education.\n- Keep open work centers for those with disabilities.\n- Get rid of the marriage penalty for government assistance programs.\n- Refinance student loans.\n- Get more generic medication on the market.\n- Restore integrity to our elections.\n- Secure our borders and fix our broken immigration system.\n## TELL GLENN WHAT ISSUES ARE IMPORTANT TO YOU\nAND MAKE A DIFFERENCE."
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2026,
+   "electionDay": "2026-11-03",
+   "site": "https://www.glenngrothman.com/",
+   "saved": true,
+   "capture": {
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103094254/https://glenngrothman.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20261103094254/https://glenngrothman.com/",
+     "original": "https://glenngrothman.com/",
+     "date": "2026-11-03",
+     "title": "Home - Glenn Grothman",
+     "text": "## — Glenn grothman\nBY PROVIDING YOUR MOBILE PHONE NUMBER, YOU ARE GIVING YOUR CONSENT TO RECEIVE CALLS AND SMS/MMS MESSAGES TO THAT NUMBER FROM GLENN GROTHMAN FOR CONGRESS. MSG FREQUENCY VARIES. MSG & DATA RATES MAY APPLY. REPLY \"STOP\" TO STOP AND \"HELP\" FOR HELP.\nSEE PRIVACY POLICY:\n## Glenn’s Priorities for Our District:\n- Promote skills-based education.\n- Keep open work centers for those with disabilities.\n- Get rid of the marriage penalty for government assistance programs.\n- Refinance student loans.\n- Get more generic medication on the market.\n- Restore integrity to our elections.\n- Secure our borders and fix our broken immigration system.\n## TELL GLENN WHAT ISSUES ARE IMPORTANT TO YOU\nAND MAKE A DIFFERENCE."
+    }
+   ],
+   "posts": []
+  }
+ ]
+}
