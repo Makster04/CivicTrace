@@ -37,7 +37,7 @@ test('the first start runs nothing: everything counts as just done until its nex
 
 test('a run: due jobs in order, the FEC wait, a failure waits a day and reminds after the second',async()=>{
   const root=tmp(),ran=[],slept=[];let clock=d('2026-11-29');const logs=[];
-  const opts={now:()=>clock,sleep:async ms=>{slept.push(ms);},log:m=>logs.push(m),notify:false,
+  const opts={now:()=>clock,sleep:async ms=>{slept.push(ms);},log:m=>logs.push(m),notify:false,running:async()=>false,
     run:async step=>{ran.push(step[0]);return step[0].includes('build-group-lean')?{error:new Error('x'),out:'',err:'boom'}:{out:'ok'};}};
   assert.deepEqual(await runDue(root,opts),[],'the first start only turns it on');
   clock=d('2026-12-01');
@@ -55,7 +55,7 @@ test('a run: due jobs in order, the FEC wait, a failure waits a day and reminds 
 
 test('the FEC wait comes only right after an FEC job',async()=>{
   const root=tmp(),slept=[];let clock=d('2026-11-29');
-  const opts={now:()=>clock,sleep:async ms=>{slept.push(ms);},log:()=>{},notify:false,run:async()=>({out:'ok'})};
+  const opts={now:()=>clock,sleep:async ms=>{slept.push(ms);},log:()=>{},notify:false,running:async()=>false,run:async()=>({out:'ok'})};
   await runDue(root,opts);
   const st=JSON.parse(fs.readFileSync(path.join(root,STATE),'utf8'));
   for(const k of Object.keys(st))if(!['state-export','money'].includes(k))st[k].at=d('2026-12-01').toISOString();
@@ -93,4 +93,14 @@ test('the live site: a reminder of what\'s waiting, or with AUTO_PUSH=true a com
   assert.equal(await liveSite(root,{auto:true,notify:false,today:'2026-12-01'}),0,'pushed');
   assert.equal(g(remote,'log','-1','--format=%s','main'),'Automatic data update 2026-12-01');
   assert.ok(!JSON.parse(fs.readFileSync(path.join(root,REMINDERS),'utf8'))['live-site'],'and the reminder is cleared');
+});
+
+test('a job whose script is already running by hand waits for the next day',async()=>{
+  const root=tmp(),ran=[],logs=[];let clock=d('2026-11-29');
+  const opts={now:()=>clock,sleep:async()=>{},log:m=>logs.push(m),notify:false,run:async s=>{ran.push(s[0]);return {out:'ok'};},running:async script=>script.includes('collect-campaign-text')};
+  await runDue(root,opts);clock=d('2026-12-01');const did=await runDue(root,opts);
+  assert.ok(!did.includes('campaign-sites')&&!ran.some(s=>s.includes('collect-campaign-text')),'not started twice');
+  assert.ok(logs.some(l=>/campaign-sites waits: collect-campaign-text\.mjs is already running here/.test(l)));
+  const st=JSON.parse(fs.readFileSync(path.join(root,STATE),'utf8'));assert.ok(!st['campaign-sites'].failures,'not a failure');
+  assert.ok(isDue(JOBS.find(j=>j.key==='campaign-sites'),st['campaign-sites'],d('2026-12-02')),'still due, tried again');
 });

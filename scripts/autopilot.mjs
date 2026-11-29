@@ -8,6 +8,7 @@
 //   steps   the scripts to run, in order, each [script, ...arguments] (or a function of the date that gives them)
 //   wait    minutes to wait first when an FEC job ran just before it in the same run (the FEC's hourly allowance)
 //   hours   how long a step may run before it's stopped (it picks up where it left off next time)
+// A job whose script is already running (started by hand in another window) is left for the next day, never run twice.
 // What a job can't do on its own becomes a reminder: printed, kept in .local/reminders.json, and on a Mac shown as a
 // notification (at most once a day each): a job that failed twice in a row, a one-time setup it needs, and, unless
 // AUTO_PUSH=true, data changed here that isn't on the live site yet. With AUTO_PUSH=true (in .dev.vars) it commits the
@@ -93,14 +94,18 @@ export function remind(root,key,text,{notify=process.platform==='darwin',now=new
 export function clearReminder(root,key){const file=path.join(root,REMINDERS),all=readJSON(file,{});if(all[key]){delete all[key];writeJSON(file,all);}}
 
 // One run: every job that's due, in order. run(step, hours) is runStep unless a test gives its own.
-export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(root,step,hours),sleep=ms=>new Promise(z=>setTimeout(z,ms)),log=console.log,notify}={}){
+// Is a script already running on this computer (pgrep, on a Mac or Linux)?
+export const scriptRunning=script=>new Promise(done=>execFile('pgrep',['-f',path.basename(script)],(error,stdout)=>done(!error&&String(stdout).trim().split('\n').some(p=>Number(p)!==process.pid))));
+export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(root,step,hours),running=scriptRunning,sleep=ms=>new Promise(z=>setTimeout(z,ms)),log=console.log,notify}={}){
   const file=path.join(root,STATE);let state=readJSON(file,null);
   if(!state){state=seed(now());writeJSON(file,state);log('Autopilot: on. Monthly, quarterly and yearly upkeep will run here when each is due.');return [];}
   const jobs=dueJobs(state,now()),ran=[];let fecJustRan=false;
   for(const job of jobs){
+    const steps=typeof job.steps==='function'?job.steps(now()):job.steps,busy=[];for(const [script] of steps)if(await running(script))busy.push(path.basename(script));
+    if(busy.length){log(`Autopilot: ${job.key} waits: ${busy.join(', ')} is already running here (tried again tomorrow).`);continue;}
     if(job.wait&&fecJustRan){log(`Autopilot: waiting ${job.wait} minutes for the FEC's hourly allowance before ${job.key}…`);await sleep(job.wait*60_000);}
     log(`Autopilot: ${job.key} (${job.what})…`);const t0=now();let failed=null;
-    for(const step of typeof job.steps==='function'?job.steps(now()):job.steps){const r=await run(step,job.hours||2);if(r.error){failed=lastLine(r.err)||lastLine(r.out)||String(r.error.message).split('\n')[0];break;}}
+    for(const step of steps){const r=await run(step,job.hours||2);if(r.error){failed=lastLine(r.err)||lastLine(r.out)||String(r.error.message).split('\n')[0];break;}}
     const st=state[job.key]||{};
     if(failed){
       state[job.key]={...st,failedAt:now().toISOString(),failures:(st.failures||0)+1,error:failed.slice(0,300)};
