@@ -13,6 +13,11 @@
 
 **What the tab shows:** each scored action and which side it took, plus Corporation Compromised: how far they side with their business funders, as a number from 0 to 100. Under it, the bills their business donors lobbied on, the side they took on each, and which donors lobbied (directly or through a coalition).
 
+**Each part in plain words** (the breakdown's rows: shown when a part's name is hovered, or on a phone at the top of its row once it's opened; `PART_MEANING` in `public/six-scores.js`):
+
+- **Legislative Action:** How often their votes and bills favor working people over the wealthy and corporations. *Why: It shows whose side they take when the two want different things.*
+- **Corporation Compromised:** How closely their votes follow their business funders' positions and the bills those funders lobbied on. *Why: Siding with your funders over your voters is the warning sign this looks for.*
+
 **How it's calculated:**
 
 ```text

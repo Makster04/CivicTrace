@@ -28,7 +28,7 @@ import {rangeText} from './net-worth.js';
 import {wealthTimeline,headerWealth} from './wealth-timeline.js';
 import {pledgeCheck} from './pledges.js';
 import {holdingsLead,reviewedHoldingsSummary,assetKind} from './holdings.js';
-import {SIX,UNBOUGHT,UNBOUGHT_MEANING,UNBOUGHT_PAC_LABEL,unbought,unboughtPledges,lobbySummary,bonusBadges,aboveBoard,leanLabel,PEOPLE_FIRST,tradeCoverage} from './six-scores.js';
+import {SIX,UNBOUGHT,UNBOUGHT_MEANING,PART_MEANING,UNBOUGHT_PAC_LABEL,unbought,unboughtPledges,lobbySummary,bonusBadges,aboveBoard,leanLabel,PEOPLE_FIRST,tradeCoverage} from './six-scores.js';
 import {METHOD_TREE,BUILT_SECTIONS,topicOf,blurbOf} from './method-tree.js';
 import {keyQuestions,QPOINTS,IMPORTANCE,MIN_POINTS,IDEOLOGY_MIN_CATEGORIES,QFORMULA,LEGACY_ISSUES,personStances,matchFrom,stanceWord,recordRows,stanceNet,questionLean,billLink,rollUrl} from './question-scores.js';
 import {OUTCOME,raceResult,outcomeOf,seatNote,resultCounts,termAfter,tallyOf,sharePct,nomineeKey,seatChange} from './results.js';
@@ -1647,10 +1647,14 @@ function paneWord(s,pane){
   // the Works wait.
   let rated=0;for(const t of s.promiseTrackers||[]){const c=t.counts||{};for(const [k,v] of [['kept',c.kept],['partly',c.compromise],['broken',c.broken],['not-tested',(c.stalled||0)+(c.inTheWorks||0)]])if(v){n[k]=(n[k]||0)+v;rated+=v;}}
   const total=items.length+rated,bar=PORDER.filter(k=>n[k]).map(k=>`<i class="kw-bar-${PSTAT[k][0]}" style="flex:${n[k]}" title="${esc(PSTAT[k][2])}: ${n[k]}"></i>`).join('');
-  const leg=[['kept','Counted'],['partly','Counted ½'],['broken','Counted'],['alleged','Counted as broken'],['alleged-review','Not counted until a reviewer confirms it'],['unclear','Waiting on a reviewer'],['no-action',`Allegedly broken after ${GRACE_TEXT} with none`],['not-tested','Not in office, or one bill so far'],['not-counted','Vague, or said in debate']]
-    .filter(([k])=>n[k]||k==='kept'||k==='broken').map(([k,t])=>`<li><span class="kw-sw kw-bar-${PSTAT[k][0]}"></span><span><b>${n[k]||0}</b> ${esc(PSTAT[k][2].replace(/ · needs review| \([¾½]\)/g,''))}<small>${esc(t)}</small></span></li>`).join('');
-  const breakdown=total?`<p class="small" style="margin:0 0 6px">${items.length?`${items.length} promise${items.length===1?'':'s'} and reviewed check${items.length===1?'':'s'} found`:''}${rated?`${items.length?'; ':''}${rated} promises rated by PolitiFact`:''}${p.clear?`; ${p.clear} decided`:''}.</p><div class="kw-bar" aria-hidden="true">${bar}</div><ul class="kw-leg">${leg}</ul>
-    <p class="small muted" style="margin:0">Kept counts 1, partially kept ½, allegedly broken and broken 0. What each one means is under "Every promise" below. A bill failing doesn't count against them.</p>`
+  const WM=PART_MEANING.word,WAIT=['alleged-review','unclear','no-action','not-tested','not-counted'],nw=WAIT.reduce((t,k)=>t+(n[k]||0),0);
+  const nP=k=>`${n[k]||0} <small>${(n[k]||0)===1?'promise':'promises'}</small>`;
+  const vRow=(k,label,cls)=>{const v=VERDICTS.find(v=>v[0]===k);return {label,tip:WM[k],value:nP(k),cls:n[k]?cls:'muted',
+    body:v?`<p><b>${esc(v[1])} each.</b> ${esc(v[2].replace('GRACE',`${window.PROMISES?.graceMonths||6} months or more in office`))}</p><p class="small muted">${esc(v[3])}</p>`:''};};
+  const kwGrid=partRows([vRow('kept','Kept','pos'),vRow('partly','Partially kept','warnc'),vRow('broken','Broken','neg'),vRow('alleged','Allegedly broken','neg'),
+    {label:'Not counted yet',tip:WM.waiting,value:`${nw} <small>${nw===1?'promise':'promises'}</small>`,cls:'muted',
+      body:`<ul class="st-items">${WAIT.filter(k=>n[k]).map(k=>`<li><b>${n[k]}</b> ${esc(PSTAT[k][2].replace(/ · needs review/,''))}</li>`).join('')||'<li class="muted">None</li>'}</ul><p class="small muted">Waiting on a reviewer, no action or test yet, or too vague to check. None of these count until the record settles them.</p>`}]);
+  const breakdown=total?`<p class="small" style="margin:0 0 6px">${items.length?`${items.length} promise${items.length===1?'':'s'} and reviewed check${items.length===1?'':'s'} found`:''}${rated?`${items.length?'; ':''}${rated} promises rated by PolitiFact`:''}${p.clear?`; ${p.clear} decided`:''}.</p><div class="kw-bar" aria-hidden="true">${bar}</div>${kwGrid}`
     :`<p class="small muted" style="margin:0">No promises found yet: their campaign sites, posts and statements are read for "I will…" commitments.</p>`;
   const steps=`<div class="kw-steps">
     <div class="kw-step"><span class="n">Step 1</span><h5>What they promised</h5><p>Each "I will…" to voters: campaign sites, posts, speeches, press releases and pledges, with the quote, date and link.</p></div>
@@ -1693,11 +1697,15 @@ const efBar=(label,mine,k,n,typ,who,score)=>`<div class="ef-cmp"><div class="ef-
   <p class="small"><b>${k.toLocaleString('en-US')} of ${n.toLocaleString('en-US')}</b> (${(mine*100).toFixed(1)}%) · the typical ${who}: ${(typ*100).toFixed(1)}%</p></div>`;
 function paneShowsUp(s,pane){
   const x=sixOf(s).showsup,[a,l,c]=x.parts,d=x.law?.getItDone||{},ax=x.across||{},who=s.chamber==='S'?'senator':'House member';
-  const row=p=>[esc(p.label),pct1(p.value),p.weight?`× ${p.weight.toFixed(2)}`:'—',p.value==null||!p.weight?'—':pct1(p.value*p.weight)];
-  const sub=(t,v)=>[`<span class="ef-sub">${t}</span>`,v,'',''];
-  const rows=[row(a),row(l),sub('Center for Effective Lawmaking','<span class="ef-wait">waiting for permission</span>'),sub('Get It Done (their bills advanced)',d.complete?pct1(d.value):'—'),row(c),
-    ...(ax.bills?[sub('Their bills with an other-party cosponsor',pct1(ax.bills.value))]:[]),...(ax.cross?[sub('Their cosponsorships on the other party\'s bills',pct1(ax.cross.value))]:[]),
-    ['<b>Total</b>','','',x.pct==null?'—':`<b>${pct1(x.pct)}</b>`]];
+  const EM=PART_MEANING.showsup,wt=p=>p.weight?` <small>× ${p.weight.toFixed(2)}</small>`:'';
+  const counts=p=>p.value!=null&&p.weight&&x.pct!=null?`<p class="small muted">Counts ${pct1(p.value*p.weight)} of the ${pct1(x.pct)}.</p>`:'';
+  const pc=v=>`${(v*100).toFixed(1)}%`;
+  const effGrid=partRows([
+    {label:a.label,tip:EM.attendance,value:a.value==null?'waiting':pct1(a.value)+wt(a),cls:gradeCls(a.value),body:`<p>${esc(a.note||'')}.</p>${counts(a)}`},
+    {label:l.label,tip:EM.lawmaking,value:l.value==null?'waiting':pct1(l.value)+wt(l),cls:gradeCls(l.value),
+      body:`<p><b>Center for Effective Lawmaking:</b> <span class="ef-wait">waiting for permission</span></p><p>${d.complete?`<b>Get It Done:</b> ${d.advanced} of their ${d.sponsored} bills advanced (${pc(d.rate)}); the typical ${esc(partyName(s.party))} in their chamber, ${pc(d.typical)} → ${pct1(d.value)}.`:esc(d.why||'')}</p>${counts(l)}`},
+    {label:c.label,tip:EM.across,value:c.value==null?(ax.leader?'left out':'waiting'):pct1(c.value)+wt(c),cls:gradeCls(c.value),
+      body:ax.complete?`<ul class="st-items">${ax.bills?`<li><b>${ax.bills.k} of ${ax.bills.n}</b> of their bills drew a cosponsor from the other party (${pc(ax.bills.rate)}; typical ${pc(ax.bills.typical)}) → ${pct1(ax.bills.value)}</li>`:''}${ax.cross?`<li><b>${ax.cross.k} of ${ax.cross.n}</b> of their cosponsorships were on the other party's bills (${pc(ax.cross.rate)}; typical ${pc(ax.cross.typical)}) → ${pct1(ax.cross.value)}</li>`:''}</ul>${counts(c)}`:`<p>${esc(ax.why||'')}.</p>`}]);
   const lawCard=stCardBox('⚖','Lawmaking','How far their bills get, compared with what\'s expected of them',`
     <div class="ef-cel"><div class="ef-cmp-h"><b>Center for Effective Lawmaking</b><span class="ef-wait">Waiting for permission</span></div>
       <p class="small">Their Legislative Effectiveness Score for the 118th Congress (2023–24): how many bills they sponsored, how far each got (committee action, passing the ${s.chamber==='S'?'Senate':'House'}, becoming law) and how important each was, against the score expected for their seniority, party and committee roles. Shown here once the Center allows it; until then Lawmaking is Get It Done alone.</p></div>
@@ -1708,7 +1716,7 @@ function paneShowsUp(s,pane){
       <p class="small muted">The marker is the typical ${who}. At or past it scores 100%; half of it scores 50%.</p>`:`<p class="small muted">${esc(ax.why||'')}</p>`,'','ef-card');
   pane.innerHTML=stFrame(s,'showsup',{
     res:x,formula:'0.30 × Attendance + 0.45 × Lawmaking + 0.25 × Working Across the Aisle',breakdownNote:'Each part scores 0% to 100%, then counts by its weight; a part without a record yet drops out and the others count more.',
-    breakdown:stTable(['Part','Score','Weight','Counts'],rows)+(x.basis==='attendance'?`<p class="note st-basis"><b>Attendance only.</b> Lawmaking and Working Across the Aisle aren't available for ${esc(s.short||s.name)}, so this grade is their attendance alone, and Rankings list it apart.</p>`:''),
+    breakdown:effGrid+(x.basis==='attendance'?`<p class="note st-basis"><b>Attendance only.</b> Lawmaking and Working Across the Aisle aren't available for ${esc(s.short||s.name)}, so this grade is their attendance alone, and Rankings list it apart.</p>`:''),
     under:lawCard+acrossCard,
     sources:['<b>Roll-call record:</b> every recorded roll call from 2018 on, from Voteview.','<b>Sponsored bills:</b> the bills they sponsored and how far each got, from Congress.gov.','<b>Cosponsors:</b> every bill and joint resolution in this Congress with its sponsor and cosponsors, from GovInfo\'s bill status files.','<b>Legislative Effectiveness Scores:</b> the Center for Effective Lawmaking (thelawmakers.org), once it allows them; cited as Volden and Wiseman.'],
     needs:x.needs,
@@ -1769,6 +1777,15 @@ const inCongressNow=s=>!s.office&&!s.elect&&!!s.bioguide&&(SITTING.S.has(s.biogu
 // and under it what it counts (the bonus and pledge lists, or its note).
 // What each Big Money Independence part means and why it matters (UNBOUGHT_MEANING), in a box shown when the part's name
 // is hovered or its row is focused, and, for phones, at the top of the row once it's opened (remake.css picks which).
+// Every score's breakdown (Ideology aside) as rows that open, like Big Money Independence's (Nov. 29, 2026): the part's
+// name, its value, and what's behind it; hovering the name shows what it is and why it matters (PART_MEANING in
+// public/six-scores.js), and on a phone that shows at the top of the row once it's opened.
+const tipOf=d=>d?`<span>${esc(d[0])}</span> <span class="st2-def-why"><b>Why:</b> ${esc(d[1])}</span>`:'';
+const gradeCls=v=>v==null?'muted':`gr-${letter(v)}`;
+// rows: [{label, tip: [what, why], value (HTML), cls, style, body (HTML)}]
+function partRows(rows){
+  return `<div class="st2-parts">${rows.map(r=>`<details class="st2-part"><summary><span class="st2-part-n">${esc(r.label)}${r.tip?`<span class="st2-tip" aria-hidden="true">${tipOf(r.tip)}</span>`:''}</span>${r.tip?`<span class="sr-only">: ${esc(r.tip.join(' '))}</span>`:''}<b class="st2-pts ${r.cls||''}"${r.style||''}>${r.value}</b><span class="st2-chev" aria-hidden="true"></span></summary><div class="st2-part-b">${r.tip?`<p class="st2-def-touch" aria-hidden="true">${tipOf(r.tip)}</p>`:''}${r.body||''}</div></details>`).join('')}</div>`;
+}
 const partDef=k=>{const d=UNBOUGHT_MEANING[k];return d?`<span>${esc(d[0])}</span> <span class="st2-def-why"><b>Why:</b> ${esc(d[1])}</span>`:'';};
 function unboughtBreakdown(x){
   const mark=st=>st==='yes'?'✓':st==='partly'?'½':st==='waiting'?'…':'✕';
@@ -2336,7 +2353,9 @@ function aboveBoardInputs(s,d){
   return {rows,covered:t.covered,why:t.why,overseen:overseenSectors(s),inDonors:new Set(tradesInDonors(rows,donors).map(x=>x.trade)).size,known:{nearVotes:false,donors:true}};
 }
 function aboveBoardBreakdown(x){
-  return stTable(['Part','Score (0–100)','Takes off'],x.parts.map(p=>[`${esc(p.label)}${p.note?`<div class="small muted">${esc(p.note)}</div>`:''}`,p.index==null?'<span class="muted">waiting</span>':ix1(p.index),p.points==null?'—':`<b class="st-neg">${spct1(p.points)}</b>`]).concat(x.pct==null?[]:[['<b>Plays by the Rules score</b>','',`<b>${pct1(x.pct)}</b>`]]),'st-ab');
+  const M=PART_MEANING.aboveboard;
+  return partRows(x.parts.map(p=>({label:p.label,tip:M[p.key],value:p.points==null?'waiting':ptsText(p.points),cls:p.points==null?'muted':p.points<0?'neg':'',
+    body:`<p>${p.index==null?'Not worked out yet.':`Scores <b>${ix1(p.index)}</b> of 100 (higher is worse)${p.key==='legal'?', taken off in full':''}.`}</p>${p.note?`<p class="small muted">${esc(p.note)}</p>`:''}`})));
 }
 function aboveBoardCalc(x){
   return `${stF('Plays by the Rules = 100% − (0.35 × Outside Income & Conflicts + 0.20 × Gifts & Travel + 0.25 × Trade Conflicts + 0.20 × Stock Disclosure Dodger) − Legal Trouble')}
@@ -2411,11 +2430,15 @@ function lobbiedHTML(s,lob){
 }
 function panePeopleFirst(s,pane){
   const x=sixOf(s).peoplefirst,v=x.v,c=x.cci;
-  const row=p=>[`${esc(p.label)}<div class="small muted">${esc(p.note||'')}</div>`,(p.key==='cci'?ix1:pct1)(p.value),p.weight?`× ${p.weight}`:'—'];
   const old=personPvp(s);
+  const PM=PART_MEANING.peoplefirst,[pa,pc2]=x.parts;
+  const pfGrid=partRows([
+    {label:pa.label,tip:PM.action,value:pa.value==null?'waiting':`${pct1(pa.value)}${pa.weight&&pa.weight<1?` <small>× ${pa.weight}</small>`:''}`,cls:gradeCls(pa.value),body:`<p>${esc(pa.note||'')}.</p>`},
+    {label:pc2.label,tip:PM.cci,value:pc2.value==null?'waiting':`${ix1(pc2.value)} <small>of 100${pc2.weight?` · × ${pc2.weight}`:''}</small>`,cls:pc2.value==null?'muted':gradeCls(100-pc2.value),
+      body:`<p>${esc(pc2.note||'')}.</p><p class="small muted">Higher is worse, so 100 minus it counts.</p>`}]);
   pane.innerHTML=stFrame(s,'peoplefirst',{
     res:x,formula:'0.75 × Legislative Action + 0.25 × (100 − Corporation Compromised)',breakdownNote:'Each part scores 0 to 100, then counts by its weight.',
-    breakdown:stTable(['Part','Score','Weight'],[row(x.parts[0]),row(x.parts[1])])+((x.pct??x.provisional?.pct)!=null?`<p class="small">${x.blended?`0.75 × ${pct1(x.bills)} + 0.25 × (100 − ${ix1(c.index)}) = ${pct1(x.pct??x.provisional.pct)}`:`Legislative Action alone: ${pct1(x.bills)}`}.${x.provisional?` <b>Provisional:</b> ${x.provisional.n} scored action${x.provisional.n===1?'':'s'} on ${x.provisional.bills} bill${x.provisional.bills===1?'':'s'}, under the ${PEOPLE_FIRST.firm.actions} actions on ${PEOPLE_FIRST.firm.bills} bills a grade needs, so it has no letter and isn't ranked.`:''}</p>`:''),
+    breakdown:pfGrid+((x.pct??x.provisional?.pct)!=null?`<p class="small">${x.blended?`0.75 × ${pct1(x.bills)} + 0.25 × (100 − ${ix1(c.index)}) = ${pct1(x.pct??x.provisional.pct)}`:`Legislative Action alone: ${pct1(x.bills)}`}.${x.provisional?` <b>Provisional:</b> ${x.provisional.n} scored action${x.provisional.n===1?'':'s'} on ${x.provisional.bills} bill${x.provisional.bills===1?'':'s'}, under the ${PEOPLE_FIRST.firm.actions} actions on ${PEOPLE_FIRST.firm.bills} bills a grade needs, so it has no letter and isn't ranked.`:''}</p>`:''),
     sources:['<b>Votes and bills,</b> each scored by who gains and which worker and business groups took sides.','<b>Business funders\' positions</b> and the bills they lobbied on (LDA.gov lobbying reports, and the members coalitions list on their registrations).','<b>Party comparison:</b> how they voted against their own party on the votes where business funders took a side.'],
     needs:x.needs,
     notes:[['A disputed bill','is shown but left unscored.'],['Corporation Compromised','is how far they side with their business funders, as a number from 0 to 100. It keeps only how they act, since Big Money Independence counts where the money comes from.']],

@@ -161,6 +161,29 @@ export const UNBOUGHT_MEANING={
   pledges:['One extra point for each of four reforms they back by signing a pledge or (co)sponsoring a bill: no corporate PAC money, a ban on former members lobbying, a ban on stock trading in Congress, and overturning Citizens United. Broken pledges don\'t count.',
     'It shows they\'re willing to limit money\'s influence on everyone, themselves included.'],
 };
+// The other graded scores' parts in plain words, and why each is good or bad (Nov. 29, 2026; shown when a part's name is
+// hovered), by score and part key. Big Money Independence's are UNBOUGHT_MEANING; Ideology, a position, has none yet.
+export const PART_MEANING={
+  word:{
+    kept:['Promises they followed through on with their votes or bills.','Doing what you told voters is the whole point of a promise.'],
+    partly:['Promises they acted on only in part; each counts half.','Getting part of the way still means something, but less than keeping it.'],
+    broken:['Promises their own votes went against.','Voters were told one thing and got the opposite.'],
+    alleged:['Promises to act where they did nothing for a long time while others acted; counted the same as broken.','Doing nothing on a promise can break it as surely as voting against it.'],
+    waiting:['Promises a reviewer still has to decide, ones with no action or test yet, and vague ones.','A promise only counts once the record settles it.']},
+  showsup:{
+    attendance:['How many of their roll-call votes they actually cast.','You can\'t represent anyone on a vote you skip.'],
+    lawmaking:['How far the bills they sponsor get, compared with others in their party.','Writing a bill is easy; getting it through committee and passed is the job.'],
+    across:['How often their bills win cosponsors from the other party, and how often they back the other party\'s bills.','Most laws need votes from both parties to pass.']},
+  aboveboard:{
+    outside:['Points off for outside pay, board seats or job deals from groups with business before their committees.','Money from those groups can pull their votes away from the public.'],
+    gifts:['Points off for gifts and paid trips from groups with business before them.','Gifts buy goodwill, which is why the rules limit them.'],
+    tradeConflicts:['Points off for stock trades in industries their committees oversee, near related votes, or in donors\' companies.','Those are the trades where inside knowledge could pay off.'],
+    dodger:['Points off for filing their stock trade and annual reports late or not at all.','Late reports keep trades hidden until it\'s too late to ask about them.'],
+    legal:['Points off for cases against them: findings, open investigations and allegations, with old closed cases counting less.','Lawmakers should follow the laws they write.']},
+  peoplefirst:{
+    action:['How often their votes and bills favor working people over the wealthy and corporations.','It shows whose side they take when the two want different things.'],
+    cci:['How closely their votes follow their business funders\' positions and the bills those funders lobbied on.','Siding with your funders over your voters is the warning sign this looks for.']},
+};
 // The FEC's PAC types (public/pac-types.js) in their formula's groups.
 export const UNBOUGHT_PAC_GROUP={corporate:'corporate',lobbyist:'lobbyist',trade:'trade',membership:'trade',cooperative:'trade',
   leadership:'political',party:'political',candidate:'political',unconnected:'ideological',labor:'union',joint:'other',other:'other'};

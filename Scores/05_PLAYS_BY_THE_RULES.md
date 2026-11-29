@@ -11,6 +11,14 @@
 
 **What the tab shows:** the four parts, every legal case ranked most serious first, and the trade checks.
 
+**Each part in plain words** (the breakdown's rows: shown when a part's name is hovered, or on a phone at the top of its row once it's opened; `PART_MEANING` in `public/six-scores.js`):
+
+- **Outside Income & Conflicts:** Points off for outside pay, board seats or job deals from groups with business before their committees. *Why: Money from those groups can pull their votes away from the public.*
+- **Gifts & Travel:** Points off for gifts and paid trips from groups with business before them. *Why: Gifts buy goodwill, which is why the rules limit them.*
+- **Trade Conflicts:** Points off for stock trades in industries their committees oversee, near related votes, or in donors' companies. *Why: Those are the trades where inside knowledge could pay off.*
+- **Stock Disclosure Dodger:** Points off for filing their stock trade and annual reports late or not at all. *Why: Late reports keep trades hidden until it's too late to ask about them.*
+- **Legal Trouble:** Points off for cases against them: findings, open investigations and allegations, with old closed cases counting less. *Why: Lawmakers should follow the laws they write.*
+
 **How it's calculated** (the grade is a percentage to one decimal; each part is a number from 0 to 100 with one decimal and no % sign, and higher is worse):
 
 ```text
