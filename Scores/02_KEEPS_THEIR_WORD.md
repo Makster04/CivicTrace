@@ -9,6 +9,14 @@
 
 **What the tab shows:** each promise with its verdict, the actions behind it, and the reason.
 
+**Each part in plain words** (the breakdown's rows: shown when a part's name is hovered, or on a phone at the top of its row once it's opened; `PART_MEANING` in `public/six-scores.js`):
+
+- **Kept:** Promises they followed through on with their votes or bills. *Why: Doing what you told voters is the whole point of a promise.*
+- **Partially kept:** Promises they acted on only in part; each counts half. *Why: Getting part of the way still means something, but less than keeping it.*
+- **Broken:** Promises their own votes went against. *Why: Voters were told one thing and got the opposite.*
+- **Allegedly broken:** Promises to act where they did nothing for a long time while others acted; counted the same as broken. *Why: Doing nothing on a promise can break it as surely as voting against it.*
+- **Not counted yet:** Promises a reviewer still has to decide, ones with no action or test yet, and vague ones. *Why: A promise only counts once the record settles it.*
+
 **How it's calculated:**
 
 ```text

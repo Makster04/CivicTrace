@@ -8,6 +8,12 @@
 
 **What the tab shows:** the breakdown, a **Lawmaking** card (the Center's score, waiting for its permission, and Get It Done as a bar against their party's typical rate), a **Working Across the Aisle** card (two bars against the typical member of their chamber), missed votes by year with any excused absences, and their sponsored and cosponsored bills.
 
+**Each part in plain words** (the breakdown's rows: shown when a part's name is hovered, or on a phone at the top of its row once it's opened; `PART_MEANING` in `public/six-scores.js`):
+
+- **Attendance:** How many of their roll-call votes they actually cast. *Why: You can't represent anyone on a vote you skip.*
+- **Lawmaking:** How far the bills they sponsor get, compared with others in their party. *Why: Writing a bill is easy; getting it through committee and passed is the job.*
+- **Working Across the Aisle:** How often their bills win cosponsors from the other party, and how often they back the other party's bills. *Why: Most laws need votes from both parties to pass.*
+
 **How it's calculated:**
 
 ```text
