@@ -1252,6 +1252,83 @@ const stF=t=>`<div class="st-formula">${t}</div>`;
 // The money map's Map / Table switch (.mm2-card), one listener for every page.
 document.addEventListener('click',e=>{const b=e.target.closest('[data-mm2]');if(!b)return;const card=b.closest('.mm2-card');if(!card)return;
   card.querySelectorAll('[data-mm2]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));card.querySelectorAll('.mm2-view').forEach(v=>{v.hidden=v.dataset.view!==b.dataset.mm2;});});
+// Jump to (Nov. 29, 2026): a row of buttons for the tab's sections, built from its headings as they appear
+// (some load after the page) and kept up to date; buttons scroll there, so the page's address (its route) stays put.
+// The bar stays on screen for the whole tab, just under the top menu while that's showing; the section you're in is
+// lit. A tab with more than 8 sections shows the main ones and puts the rest under More.
+const JUMP_SHORT=[[/^Evidence:.*/,'Evidence'],[/^Big Money Independence over time$/,'Over time'],[/^What we need .*/,'What we need'],[/^Trackers · shown, not counted$/,'Trackers'],
+  [/^Net Worth & Stocks History Over Time$/i,'Net worth & stocks'],[/^Lean on each category.*/,'Category leans'],[/^Every promise, and what .*/,'Every promise'],[/^Every entry, most serious first$/,'Legal record'],
+  [/^Outside income, gifts and travel$/,'Outside income & gifts'],[/^Interest-group ratings$/,'Group ratings'],[/^STOCK Act, FEC enforcement.*/,'Ethics findings']];
+const JUMP_MAIN=new Set(['Score breakdown','Over time','Tracking Lobby Money','What we need','Evidence','Money map','Corporate PAC donors','Net worth & stocks']),JUMP_MAX=8;
+const jumpLabel=t=>{let x=String(t||'').replace(/\s+/g,' ').trim().replace(/\s*\(.*\)\s*$/,'');for(const [re,l] of JUMP_SHORT)if(re.test(x))return l;return x.length>30?x.slice(0,28)+'…':x;};
+function jumpTargets(st){
+  const out=[],seen=new Set(),boxes=new Set();
+  for(const h of st.querySelectorAll('h2,h3,h4.st-sub,details.st-shown > summary')){
+    if(h.closest('.st2-hero,.st2-formula,.st2-jump,.tr-panel,[role=tabpanel],.kw-p'))continue;
+    const closed=h.closest('details:not([open])');if(closed&&!(h.tagName==='SUMMARY'&&h.parentElement===closed))continue;
+    if(!h.offsetParent)continue;
+    const label=h.tagName==='SUMMARY'?'Shown, not counted':jumpLabel(h.textContent);if(!label||seen.has(label))continue;seen.add(label);
+    // The box the heading opens, or the heading itself when an earlier heading already opens that box.
+    const box=h.tagName==='SUMMARY'?h.parentElement:(h.closest('.st2-card,.mm-panel,.cmp-card,.st-sec,.recsec,.legislation-panel')||h);
+    out.push({el:boxes.has(box)?h:box,label});boxes.add(box);
+  }
+  return out;
+}
+// The main ones: those named in JUMP_MAIN, then the first others, up to 8, kept in the page's order.
+function jumpSplit(list){
+  if(list.length<=JUMP_MAX)return {main:list.map((x,i)=>i),more:[]};
+  const pick=new Set(list.map((x,i)=>JUMP_MAIN.has(x.label)?i:-1).filter(i=>i>=0).slice(0,JUMP_MAX));
+  for(let i=0;i<list.length&&pick.size<JUMP_MAX;i++)pick.add(i);
+  return {main:list.map((x,i)=>i).filter(i=>pick.has(i)),more:list.map((x,i)=>i).filter(i=>!pick.has(i))};
+}
+function fillJump(st){
+  const nav=st.querySelector('.st2-jump');if(!nav)return;
+  const list=jumpTargets(st),sig=list.map(x=>x.label).join('|');if(nav.dataset.sig===sig)return;
+  nav.dataset.sig=sig;nav._targets=list.map(x=>x.el);
+  const {main,more}=jumpSplit(list),btn=i=>`<button type="button" data-jump="${i}">${esc(list[i].label)}</button>`;
+  nav.innerHTML=list.length?`<span class="st2-jump-l">Jump to</span><div class="st2-jump-row">${main.map(btn).join('')}</div>${more.length?`<details class="st2-jump-more"><summary>More <b>${more.length}</b></summary><div class="st2-jump-menu">${more.map(btn).join('')}</div></details>`:''}`:'';
+  nav._lit=null;jumpPaint();
+}
+// How far down the top menu reaches at a scroll position: it's pinned only for about the first screen.
+function topbarBottom(at=scrollY){const t=document.querySelector('.topbar');if(!t)return 0;
+  const bodyEnd=document.body.getBoundingClientRect().bottom+scrollY-at;return Math.max(0,Math.min(t.offsetHeight,bodyEnd));}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.st2-jump [data-jump]');
+  document.querySelectorAll('.st2-jump-more[open]').forEach(d=>{if(!d.contains(e.target)||b)d.open=false;});
+  if(!b)return;const nav=b.closest('.st2-jump'),el=nav._targets?.[Number(b.dataset.jump)];if(!el?.isConnected)return;nav._pick=Number(b.dataset.jump);
+  if(el.tagName==='DETAILS')el.open=true;
+  const top=el.getBoundingClientRect().top+scrollY,gap=nav.offsetHeight+14;let y=top-gap-topbarBottom(top-gap);y=top-gap-topbarBottom(y);
+  y=Math.round(Math.min(Math.max(0,y),document.documentElement.scrollHeight-innerHeight));nav._pickY=y;
+  scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.st2-jump-more[open]').forEach(d=>{d.open=false;d.querySelector('summary')?.focus();});});
+// On scroll: keep the bar under the top menu, shade it once it's pinned, light the section on screen.
+function jumpPaint(){
+  const tb=topbarBottom();
+  for(const nav of document.querySelectorAll('.st2-jump')){
+    if(!nav.offsetParent)continue;
+    nav.style.top=`${tb}px`;
+    const r=nav.getBoundingClientRect(),stuck=r.top<=tb+1&&nav.previousElementSibling?.getBoundingClientRect().bottom<tb;nav.classList.toggle('is-stuck',stuck);
+    const row=nav.querySelector('.st2-jump-row');if(row){row.classList.toggle('fade-l',row.scrollLeft>2);row.classList.toggle('fade-r',row.scrollLeft+row.clientWidth<row.scrollWidth-2);}
+    // The section whose top is nearest above the bar's bottom edge (side-column cards start level with the main ones).
+    // Two side by side: the one last clicked.
+    let lit=-1,best=-Infinity;if(stuck)(nav._targets||[]).forEach((el,i)=>{const y=el.isConnected?el.getBoundingClientRect().top:Infinity;if(y>r.bottom+40)return;if(y>best+2||(Math.abs(y-best)<=2&&i===nav._pick)){best=y;lit=i;}});
+    // Just jumped (and not scrolled since): the one picked, even when the page ends before it reaches the bar.
+    if(stuck&&nav._pick!=null&&Math.abs(scrollY-nav._pickY)<=3)lit=nav._pick;
+    if(nav._lit===lit)continue;nav._lit=lit;
+    nav.querySelectorAll('[data-jump]').forEach(x=>x.toggleAttribute('aria-current',false));
+    const on=lit>=0&&nav.querySelector(`[data-jump="${lit}"]`);if(on)on.setAttribute('aria-current','true');
+    nav.querySelector('.st2-jump-more')?.classList.toggle('has-current',!!on&&!!on.closest('.st2-jump-menu'));
+    if(on&&row&&row.contains(on))row.scrollTo({left:Math.max(0,on.offsetLeft-row.offsetLeft-40),behavior:'smooth'});
+  }
+}
+let jumpFrame=0;const jumpSoon=()=>{if(!jumpFrame)jumpFrame=requestAnimationFrame(()=>{jumpFrame=0;jumpPaint();});};
+document.addEventListener('scroll',jumpSoon,{passive:true,capture:true});addEventListener('resize',jumpSoon);
+let jumpTimer=0;
+new MutationObserver(()=>{
+  // A tab drawn again (a period picked, the refresh's records) gets its bar back at once, so nothing jumps.
+  document.querySelectorAll('.st2-jump:not([data-sig])').forEach(n=>fillJump(n.closest('.st2')));
+  clearTimeout(jumpTimer);jumpTimer=setTimeout(()=>document.querySelectorAll('.st2').forEach(fillJump),250);
+}).observe(document.documentElement,{childList:true,subtree:true});
 const ptsText=v=>v==null?'waiting':`${v>0?'+':v<0?'−':''}${Math.abs(v).toFixed(1)} pts`;
 function stGrade(key,res){
   if(res?.position!=null){const v=res.lean,pos=v==null?null:leanPos(v);
@@ -1273,6 +1350,7 @@ function stFrame(s,key,{res,breakdown='',rows=false,formula='',breakdownTitle='S
       <div class="st2-who" data-party="${esc(s.party)}"><span class="st2-photo">${portrait(s)}</span><span><b>${esc(s.name)}</b><small>${officeLabel(s)} · ${esc(partyName(s.party))} · ${esc(placeLabel(s))}</small></span></div></div>
       <div class="st2-gc">${stGrade(key,res)}</div></section>
     <details class="st2-formula"><summary><span class="st2-fx" aria-hidden="true">⇅</span><b>Formula</b><code>${esc(formula)}</code><span class="st2-see">See calculation</span></summary><div class="st2-formula-b">${calc}</div></details>
+    <nav class="st2-jump" aria-label="Jump to a section"></nav>
     <div class="st2-grid"><div class="st2-main">
       ${stCardBox(key==='ideology'?'↔':'▥',esc(breakdownTitle),esc(breakdownNote),body,chip?`<span class="st2-chip">${esc(chip)}</span>`:'','st2-break')}
       ${lead}${under}</div>
