@@ -2599,6 +2599,457 @@
     "agencies": {}
    },
    "checked": "2026-11-29"
+  },
+  "Turtle Lake Holding Company, LLC Minneapolis, MN": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Wapiti Holdings, LLC Bozeman, MT": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "WAPITI HOLDINGS LLC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Linney Holdings, LLC Bozeman, MT": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Yorktown Holdings, LLC Bozeman, MT": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "YORKTOWN HOLDINGS LLC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Lexington Holdings, LLC Bozeman, MT": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "LEXINGTON HOLDINGS LLC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "North Summit, LLC Bozeman, MT": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "NORTH SUMMIT HOLDINGS LLC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Element Aviation Services, LLC Belgrade, MT": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "ELEMENT AVIATION, LLC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Half Hitch Big Sky, LLC Bozeman, MT": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Ansett Aerospace Holdings, LLC Belgrade, MT": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Wapiti Way, LLC Bozeman, MT": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Carmen's Farms, LLC Bozeman, MT": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Bird Point, LLC Bozeman, MT": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Little Belt Feeders, LLC Belgrade, MT": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Element Aviation Services II, LLC Belgrade, MT": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "T Paul Properties LLC Advance, NC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Allent Tate Realtors Davidson, NC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "IBM Armonk, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "HarperCollins Publishers LLC New York, New York": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "University of Mary Bismarck, ND": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "UNIVERSITY OF MARY",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Sunny Slope Ranch, Inc Valentine, NE": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "SUNNY SLOPE RANCH INC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "School Year Abroad, Inc. North Andover, MA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "SCHOOL YEAR ABROAD INC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Onadune, LLC Boston, MA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Partners Healthcare Boston, MA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Emerald Group LLC Madbury, NH": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "EMERALD GROUP HOLDINGS LLC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Vanguard Malvern, PA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Meow Wolf, Inc. Santa Fe, NM": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "MEOW WOLF INC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "New Mexico Manufacturing Extension Partnership (New Mexico MEP) Albuquerque, NM": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "US/Spain Council Washington, DC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Random House Inc. - Ballantine Bantam Dell New York City, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Penguin Random House Children's Books New York City, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "The New York Public Library New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "NEH 3 LLC Brooklyn, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Rodale, Inc. Emmaus, PA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "RODALE, INC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Grand Central Publishing, a division of Hachette Book Group, Inc. New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Butterfly Properties NYC, LLC Westlake, Ohio": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "BUTTERFLY PROPERTIES LLC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Hyperbole Investments II, LLC Westlake, Ohio": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Hyperbole Investments, LLC Westlake, Ohio": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Live More, LLC Westlake, Ohio": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "LIVE MORE LLC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "M Realty Group, LLC Westlake, Ohio": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "M6 Realty, LLC Westlake, Ohio": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "M7 Realty, LLC Westlake, Ohio": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Pangolin Properties, LLC Columbus, Ohio": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Aguila Calva Properties, LLC Westlake, Ohio": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Young Presidents Organization Cleveland, Ohio": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Kylo Properties Avon, Ohio": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Kylo Properties Columbus, LLC Westerville, Ohio": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "M20 Realty LLC Sunbury, Ohio": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "M20 Motors LLC Sunbury, Ohio": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Aguila Calva Properties Ohio LLC Westlake, Ohio": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Champ Titles Inc. Cleveland, OH": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "BOK Financial Tulsa, OK": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "BOK FINANCIAL CORPORATION",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Constellation Energy Baltimore, MD": {
+   "lobbying": {
+    "match": [
+     "CONSTELLATION ENERGY GROUP, INC",
+     "CONSTELLATION ENERGY"
+    ],
+    "as": "Constellation Energy",
+    "description": "Energy Company",
+    "issues": [
+     "BUD",
+     "DEF",
+     "ENG",
+     "SCI",
+     "TAX",
+     "TRD"
+    ],
+    "filings": 10,
+    "spent": 380000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "THE HARPLE GROUP, LLC",
+      "url": "https://lda.gov/filings/public/filing/0c8803a9-be19-4d6f-b726-63d3578a8766/print/"
+     },
+     {
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "THE HARPLE GROUP, LLC",
+      "url": "https://lda.gov/filings/public/filing/b4f93509-04e2-4846-8f99-dacb49739afb/print/"
+     },
+     {
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "BALLARD PARTNERS",
+      "url": "https://lda.gov/filings/public/filing/52aa13ec-206a-4a3b-addc-cd45c425b6c7/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "CONSTELLATION ENERGY GROUP, INC.",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Williams WPC-I, LLC (Williams Companies) Tulsa, OK": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
   }
  }
 }

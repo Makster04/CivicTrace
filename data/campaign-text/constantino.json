@@ -1,0 +1,46 @@
+{
+ "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
+ "person": "constantino",
+ "name": "Anthony Constantino",
+ "built": "2026-11-29",
+ "sites": [
+  "https://vote4anthony.com/"
+ ],
+ "years": [
+  2025,
+  2026
+ ],
+ "campaigns": [
+  {
+   "year": 2025,
+   "electionDay": "2025-11-04",
+   "site": "https://vote4anthony.com/",
+   "saved": true,
+   "capture": {
+    "date": "2025-10-02",
+    "url": "https://web.archive.org/web/20251002081650/https://www.vote4anthony.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20251002081650/https://www.vote4anthony.com/",
+     "original": "https://www.vote4anthony.com/",
+     "date": "2025-10-02",
+     "title": "Vote for Anthony Constantino",
+     "text": "## Make New York Great Again!\nBring excitement and people back to New York. Vote for Anthony.\nGet free stickers\nor, apply for funding.\n## Anthony Fought For President Trump\nAnthony Constantino built a 1200+ person company called Sticker Mule. He\nlikes to solve big problems and worked to stop Anti-Trump hate ever since\na bullet hit President Trump. He built the country's largest \"Vote for\nTrump\" sign and defeated a Democrat restraining order to light it up. Now\nthat Anti-Trump hate seems silly, Anthony is eager to solve New York’s\n## In the news\nJune 19, 2025\nThe Recorder | Investigation into allegations Constantino staffer's brake line was cut at standstill\nJune 19, 2025\nWatertown Daily Times | Constantino claims state Conservative Party chair tried to kill his press aide\nJune 19, 2025\nTimes Union | Sticker Mule CEO alleges death threat from party leader\nApril 14, 2025\nMEAWW | Donald Trump receives a seven-foot bronze statue of himself from MAGA businessman Anthony Constantino\nApril 14, 2025\nTimes Union | Anthony Constantino talks plans for Cage Wars MMA promotion\nApril 13, 2025\nWBIX | Upstate NY Businessman, Former Candidate Gifts POTUS Statue\nApril 13, 2025\nThe Daily Beast | MAGA Businessman Gifts Trump a Seven Foot Statue of Himself"
+    }
+   ],
+   "unread": [
+    "the list of vote4anthony.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2026,
+   "electionDay": "2026-11-03",
+   "site": "https://vote4anthony.com/",
+   "saved": false,
+   "pages": [],
+   "posts": []
+  }
+ ]
+}
