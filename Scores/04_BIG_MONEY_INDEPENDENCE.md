@@ -12,14 +12,14 @@
 
 **Each part in plain words** (shown on the tab when the part's name is hovered, or on a phone at the top of its row once it's opened; `UNBOUGHT_MEANING` in `public/six-scores.js`):
 
-- **Donor:** Points for money from regular people giving small amounts. *Why: It means they answer to lots of everyday voters, not a few big donors.*
-- **PAC Penalty:** Points off for money from political groups (PACs). Corporate PACs cost the most. *Why: These groups give to get something back, like a vote or a favor.*
-- **PAC Reliance:** Points off for leaning heavily on PAC money overall. *Why: The more they depend on PACs, the harder it is to say no to them.*
-- **Bundled Gifts Penalty:** Points off for donations a group collected from its members and passed along all together. *Why: One group delivering a big pile of money gets noticed and can expect a say.*
-- **Stock Penalty:** Points off for owning stock in individual companies. *Why: They may be tempted to vote in ways that help companies they own.*
-- **Trade Penalty:** Points off for buying and selling stocks while in office. *Why: They hear inside information before the public does and could trade on it.*
-- **Bonuses:** Extra points for taking no corporate or lobby money, and for owning no individual stocks. *Why: With no money ties to those interests, there's less pulling on their votes.*
-- **Pledges and bills:** Extra points for publicly backing anti-big-money reforms, like banning stock trading in Congress. *Why: It shows they want to limit money's influence, not just their own.*
+- **Donor:** Points for how much of their money comes from regular people giving small amounts, like $200 or less. Checks of $2,000 or more count for little. *Why: When most of the money comes from lots of everyday voters, those voters are who they answer to, not a few wealthy donors.*
+- **PAC Penalty:** Points off for money from PACs (political action committees), groups that pool money to back candidates. Corporate and lobbyist PACs cost the most, union and issue PACs the least. *Why: PACs give to win access and influence, so their money can pull a politician toward what those groups want.*
+- **PAC Reliance:** Points off for how much of their money comes from PACs of any kind. The bigger the share, the more off. *Why: A politician whose campaign depends on PAC money has a harder time voting against those PACs.*
+- **Bundled Gifts Penalty:** Points off for donations a group collected from its members and handed over together, like checks gathered by AIPAC or Club for Growth. Donation sites like ActBlue and WinRed don't count. *Why: Each gift may be small, but the group gets credit for the whole pile, and it can expect a say in return.*
+- **Stock Penalty:** Points off for owning stock in individual companies, based on what it's worth. Mutual funds and blind trusts don't count. *Why: When they own part of a company, their votes on laws that affect it can help their own wallet, which may not be what's best for the public.*
+- **Trade Penalty:** Points off for how many times they bought or sold stocks while in office, from their required trade reports. *Why: Members of Congress often hear about coming laws and contracts before the public does. Trading while in office gives them the chance to use that, even when no one has shown they did.*
+- **Bonuses:** Extra points for three things: no corporate PAC money (+5); no money from tracked lobbies like Big Pharma or Big Oil (+5); owning no individual stocks (+1). *Why: With no money ties to those interests, there's less pulling on their votes.*
+- **Pledges and bills:** One extra point for each of four reforms they back by signing a pledge or (co)sponsoring a bill: no corporate PAC money, a ban on former members lobbying, a ban on stock trading in Congress, and overturning Citizens United. Broken pledges don't count. *Why: It shows they're willing to limit money's influence on everyone, themselves included.*
 
 **On the home page's cards:** the same grade as the profile's Overview, worked out from the same records the refresh has read (the FEC's gift sizes, the stocks on their annual report and this cycle's trades). It says what it's waiting for when a record isn't read yet.
 

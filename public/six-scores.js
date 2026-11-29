@@ -120,14 +120,22 @@ export const UNBOUGHT={
 };
 // Each part in plain words, and why it's good or bad (Nov. 29, 2026; shown when the part's name is hovered), by part key.
 export const UNBOUGHT_MEANING={
-  donor:['Points for money from regular people giving small amounts.','It means they answer to lots of everyday voters, not a few big donors.'],
-  pac:['Points off for money from political groups (PACs). Corporate PACs cost the most.','These groups give to get something back, like a vote or a favor.'],
-  reliance:['Points off for leaning heavily on PAC money overall.','The more they depend on PACs, the harder it is to say no to them.'],
-  earmarks:['Points off for donations a group collected from its members and passed along all together.','One group delivering a big pile of money gets noticed and can expect a say.'],
-  stocks:['Points off for owning stock in individual companies.','They may be tempted to vote in ways that help companies they own.'],
-  trades:['Points off for buying and selling stocks while in office.','They hear inside information before the public does and could trade on it.'],
-  bonuses:['Extra points for taking no corporate or lobby money, and for owning no individual stocks.','With no money ties to those interests, there\'s less pulling on their votes.'],
-  pledges:['Extra points for publicly backing anti-big-money reforms, like banning stock trading in Congress.','It shows they want to limit money\'s influence, not just their own.'],
+  donor:['Points for how much of their money comes from regular people giving small amounts, like $200 or less. Checks of $2,000 or more count for little.',
+    'When most of the money comes from lots of everyday voters, those voters are who they answer to, not a few wealthy donors.'],
+  pac:['Points off for money from PACs (political action committees), groups that pool money to back candidates. Corporate and lobbyist PACs cost the most, union and issue PACs the least.',
+    'PACs give to win access and influence, so their money can pull a politician toward what those groups want.'],
+  reliance:['Points off for how much of their money comes from PACs of any kind. The bigger the share, the more off.',
+    'A politician whose campaign depends on PAC money has a harder time voting against those PACs.'],
+  earmarks:['Points off for donations a group collected from its members and handed over together, like checks gathered by AIPAC or Club for Growth. Donation sites like ActBlue and WinRed don\'t count.',
+    'Each gift may be small, but the group gets credit for the whole pile, and it can expect a say in return.'],
+  stocks:['Points off for owning stock in individual companies, based on what it\'s worth. Mutual funds and blind trusts don\'t count.',
+    'When they own part of a company, their votes on laws that affect it can help their own wallet, which may not be what\'s best for the public.'],
+  trades:['Points off for how many times they bought or sold stocks while in office, from their required trade reports.',
+    'Members of Congress often hear about coming laws and contracts before the public does. Trading while in office gives them the chance to use that, even when no one has shown they did.'],
+  bonuses:['Extra points for three things: no corporate PAC money (+5); no money from tracked lobbies like Big Pharma or Big Oil (+5); owning no individual stocks (+1).',
+    'With no money ties to those interests, there\'s less pulling on their votes.'],
+  pledges:['One extra point for each of four reforms they back by signing a pledge or (co)sponsoring a bill: no corporate PAC money, a ban on former members lobbying, a ban on stock trading in Congress, and overturning Citizens United. Broken pledges don\'t count.',
+    'It shows they\'re willing to limit money\'s influence on everyone, themselves included.'],
 };
 // The FEC's PAC types (public/pac-types.js) in their formula's groups.
 export const UNBOUGHT_PAC_GROUP={corporate:'corporate',lobbyist:'lobbyist',trade:'trade',membership:'trade',cooperative:'trade',

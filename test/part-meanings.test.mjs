@@ -1,4 +1,4 @@
-// What each Big Money Independence part means, and why it's good or bad (Nov. 29, 2026): in plain words, shown only
+// What each Big Money Independence part means, and why it's good or bad (Nov. 29, 2026; longer the same day): in plain words, shown only
 // when the part's name is hovered (or its row is focused from the keyboard); on a phone, once its row is tapped open.
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -13,12 +13,12 @@ test('every part of the score has a meaning and a why, each one short sentence o
   assert.deepEqual(keys,['donor','pac','reliance','earmarks','stocks','trades','bonuses','pledges']);
   assert.deepEqual(Object.keys(UNBOUGHT_MEANING),keys,'none missing, none extra');
   for(const [k,[what,why]] of Object.entries(UNBOUGHT_MEANING)){
-    assert.match(what,/^(Points for|Points off for|Extra points for) .+\.$/,k);
+    assert.match(what,/^(Points for|Points off for|Extra points for|One extra point for) .+\.$/,k);
     assert.match(why,/^[A-Z].+\.$/,k);
-    assert.ok(what.length<=110&&why.length<=90,`${k} stays short`);
+    assert.ok(what.length<=260&&why.length<=200,`${k} stays short enough for the box`);
   }
-  assert.equal(UNBOUGHT_MEANING.donor[0],'Points for money from regular people giving small amounts.');
-  assert.equal(UNBOUGHT_MEANING.trades[1],'They hear inside information before the public does and could trade on it.');
+  assert.equal(UNBOUGHT_MEANING.donor[0],'Points for how much of their money comes from regular people giving small amounts, like $200 or less. Checks of $2,000 or more count for little.');
+  assert.ok(UNBOUGHT_MEANING.trades[1].endsWith('even when no one has shown they did.'),'a chance to use inside information, not a charge of insider trading');
 });
 
 test('in a box inside the part\'s name, hidden until it\'s hovered; read out to screen readers either way',()=>{
