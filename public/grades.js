@@ -20,6 +20,10 @@ export const WEIGHT={action:1,statement:0.5};
 export const ACTION_TYPES=new Set(['senate_vote','house_vote','vote','state_vote','sponsored','cosponsored','official_act']);
 
 export function letter(pct){return pct>=90?'A':pct>=80?'B':pct>=70?'C':pct>=60?'D':'F';}
+// The grade as shown, with a plus or minus (since Nov. 29, 2026): A+ 97% and up, A 93, A− 90, B+ 87, B 83, B− 80, C+ 77,
+// C 73, C− 70, D+ 67, D 63, D− 60, F below 60. The colors (and everything else) still go by letter() alone.
+export const GRADE_SCALE=[[97,'A+'],[93,'A'],[90,'A−'],[87,'B+'],[83,'B'],[80,'B−'],[77,'C+'],[73,'C'],[70,'C−'],[67,'D+'],[63,'D'],[60,'D−'],[0,'F']];
+export function gradeMark(pct){const v=Math.min(100,Number(pct));for(const [min,m] of GRADE_SCALE)if(v>=min)return m;return 'F';}
 // Every score and every part of one is a percentage to one decimal (84.3%): round1 keeps the value, pct1 shows it.
 export const round1=v=>Math.round(v*10)/10;
 export const num1=v=>round1(v).toFixed(1);

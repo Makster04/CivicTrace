@@ -293,7 +293,7 @@ export function pieSVG(slices,{size=200,label='Pie chart',tip=s=>`${s.label}: ${
 // wear the grade's color (the letter is in each tip and the table view); the line joins cycles in a row that have a
 // score. A cycle without one is an empty ring on the baseline. The cycles in the period picked above sit on a lighter
 // band, and each cycle's column is a button that picks it. pts: [{cycle, pct, grade, provisional, why}], oldest first.
-export const gradeFill=g=>({A:'var(--good)',B:'var(--grade-b)',C:'var(--warn)',D:'var(--warn)',F:'var(--crit)'}[g]||'var(--muted)');
+export const gradeFill=g=>({A:'var(--good)',B:'var(--grade-b)',C:'var(--warn)',D:'var(--grade-d)',F:'var(--crit)'}[g]||'var(--muted)');
 export function drawScoreCycles(el,pts,{selected=[],name='Score'}={}){
   if(!el||!pts?.length)return;
   const W=Math.max(260,el.clientWidth),H=W<380?180:200,mL=40,mR=12,top=16,bot=H-26;

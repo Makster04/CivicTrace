@@ -25,7 +25,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {letter} from '../public/grades.js';
+import {letter,gradeMark} from '../public/grades.js';
 import {buildEntry,sixFiles,formulaOf} from './scores-monthly.mjs';
 import {committeeKind,committeeCheck,trackersOf,membersByCandidate,lines} from './build-corporate-pacs.mjs';
 import {readIeRecords,latestVersions,isoDate,seatOf,partyOf,trackerOfSpender} from './build-super-pac-races.mjs';
@@ -72,10 +72,10 @@ export function gradeNews(before,now,date,{wholeNumbers=false}={}){
     const from=a?a.pct??null:null,to=b.pct??null;
     if(from===to)continue;
     // Scores are worked out to one decimal (since Nov. 14, 2026): a move under one point that keeps the letter isn't news.
-    if(from!=null&&to!=null&&letter(Math.min(100,from))===letter(Math.min(100,to))&&Math.abs(to-from)<1)continue;
+    if(from!=null&&to!=null&&gradeMark(from)===gradeMark(to)&&Math.abs(to-from)<1)continue;
     if(wholeNumbers&&from!=null&&to!=null&&Math.round(to)===from)continue;
     out.push({key:`grade:${id}:${g}:${from??'n'}>${to??'n'}`,kind:'grade',id,grade:g,from,to,
-      fromLetter:from==null?null:letter(Math.min(100,from)),toLetter:to==null?null:letter(Math.min(100,to)),why:gradeWhy(g,a,b),date});
+      fromLetter:from==null?null:gradeMark(from),toLetter:to==null?null:gradeMark(to),why:gradeWhy(g,a,b),date});
   }
   return out;
 }

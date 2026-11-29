@@ -39,7 +39,7 @@ test('routed gifts from a partial search are a floor: "at least", and "so far" o
 
 test('People First on the page: a provisional number with no letter, on the score card and the tiles',()=>{
   assert.ok(app.includes('if(pv)return `${head}<div class="st2-gc-pct st2-prov"><b>${num1(pv.pct)}</b><span>%</span></div><div class="st2-gc-label">Provisional, no grade yet</div>'),'the grade card: the number, no letter');
-  assert.ok(app.includes("${g?`<b class=\"st2-letter gr-${g}\">${g}</b>`:'<b class=\"st2-letter none\">—</b>'}"));
+  assert.ok(app.includes("${g?`<b class=\"st2-letter gr-${g}\">${gradeMark(res.pct)}</b>`:'<b class=\"st2-letter none\">—</b>'}"));
   assert.match(app,/pv\?`<b class="hc-prov">Provisional<\/b><span>\$\{pct1\(pv\.pct\)\}<\/span>`/);
   // The rankings and the Scores lists read pct, which a provisional result doesn't have.
   assert.match(app,/peoplefirst:x\.peoplefirst\.pct\}/);
