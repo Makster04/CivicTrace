@@ -1,0 +1,96 @@
+// The upkeep on autopilot (Nov. 29, 2026): each job runs when it's due, in order, a failed one waits a day and becomes a
+// reminder after two, an FEC job is followed by the wait the FEC's hourly allowance needs, and the first start runs
+// nothing (everything counts as just done).
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {JOBS,periodStart,isDue,seed,dueJobs,runDue,remind,STATE,REMINDERS} from '../scripts/autopilot.mjs';
+
+const d=s=>new Date(s+'T12:00:00');
+const job=key=>JOBS.find(j=>j.key===key);
+const tmp=()=>fs.mkdtempSync(path.join(os.tmpdir(),'autopilot-'));
+
+test('when each kind of job is due',()=>{
+  assert.ok(isDue(job('attendance'),{at:d('2026-11-03').toISOString()},d('2026-12-01')),'a new month');
+  assert.ok(!isDue(job('attendance'),{at:d('2026-12-01').toISOString()},d('2026-12-20')),'once a month');
+  assert.deepEqual(periodStart('quarter',d('2027-01-20')).toDateString(),new Date(2026,9,21).toDateString(),'before Jan. 21 the October window still holds');
+  assert.ok(isDue(job('lobbying'),{at:d('2026-11-29').toISOString()},d('2027-01-21')),'after the January lobbying deadline');
+  assert.ok(!isDue(job('lobbying'),{at:d('2026-11-29').toISOString()},d('2027-01-20')));
+  assert.ok(isDue(job('new-congress'),{at:d('2026-11-29').toISOString()},d('2027-01-03')),'Jan. 3 of an odd year');
+  assert.ok(!isDue(job('new-congress'),{at:d('2027-01-03').toISOString()},d('2028-06-01')),'not again until 2029');
+  assert.ok(isDue(job('pac-lines'),{at:d('2026-11-29').toISOString()},d('2026-12-15')),'mid-December of an election year');
+  assert.ok(!isDue(job('pac-lines'),{at:d('2026-12-15').toISOString()},d('2027-12-20')),'not in an odd year');
+  assert.ok(isDue(job('ratings'),{at:d('2026-11-29').toISOString()},d('2027-01-02')),'each January');
+  assert.ok(isDue(job('senate-reports'),{at:d('2026-11-26').toISOString()},d('2026-11-29')),'every 3 days');
+  assert.ok(!isDue(job('attendance'),{at:d('2026-11-01').toISOString(),failedAt:new Date(d('2026-12-01')-3600e3).toISOString()},d('2026-12-01')),'a failed job waits a day');
+});
+
+test('the first start runs nothing: everything counts as just done until its next date',()=>{
+  const now=d('2026-11-29'),st=seed(now);
+  assert.deepEqual(dueJobs(st,now),[]);
+  assert.deepEqual(dueJobs(st,d('2026-12-01')).map(j=>j.key).slice(0,3),['attendance','get-it-done','corporate-pacs'],'in the README\'s order');
+  assert.ok(dueJobs(st,d('2026-12-15')).some(j=>j.key==='pac-lines'));
+  assert.ok(dueJobs(st,d('2027-01-03')).some(j=>j.key==='new-congress'));
+});
+
+test('a run: due jobs in order, the FEC wait, a failure waits a day and reminds after the second',async()=>{
+  const root=tmp(),ran=[],slept=[];let clock=d('2026-11-29');const logs=[];
+  const opts={now:()=>clock,sleep:async ms=>{slept.push(ms);},log:m=>logs.push(m),notify:false,
+    run:async step=>{ran.push(step[0]);return step[0].includes('build-group-lean')?{error:new Error('x'),out:'',err:'boom'}:{out:'ok'};}};
+  assert.deepEqual(await runDue(root,opts),[],'the first start only turns it on');
+  clock=d('2026-12-01');
+  const did=await runDue(root,opts);
+  assert.ok(did.includes('corporate-pacs')&&did.includes('money')&&!did.includes('lobbying'));
+  assert.ok(ran.indexOf('scripts/build-attendance.mjs')<ran.indexOf('scripts/build-corporate-pacs.mjs'));
+  const st=JSON.parse(fs.readFileSync(path.join(root,STATE),'utf8'));
+  assert.equal(st['groups-lean'].failures,1);assert.ok(st['corporate-pacs'].at.startsWith('2026-12-01'));
+  assert.deepEqual(await runDue(root,opts),[],'nothing again the same day');
+  clock=d('2026-12-02');await runDue(root,opts);
+  const rem=JSON.parse(fs.readFileSync(path.join(root,REMINDERS),'utf8'));
+  assert.match(rem['job:groups-lean'].text,/failed 2 times in a row: boom/);
+  assert.ok(logs.some(l=>/Autopilot: corporate-pacs done in/.test(l)));
+});
+
+test('the FEC wait comes only right after an FEC job',async()=>{
+  const root=tmp(),slept=[];let clock=d('2026-11-29');
+  const opts={now:()=>clock,sleep:async ms=>{slept.push(ms);},log:()=>{},notify:false,run:async()=>({out:'ok'})};
+  await runDue(root,opts);
+  const st=JSON.parse(fs.readFileSync(path.join(root,STATE),'utf8'));
+  for(const k of Object.keys(st))if(!['state-export','money'].includes(k))st[k].at=d('2026-12-01').toISOString();
+  fs.writeFileSync(path.join(root,STATE),JSON.stringify(st));
+  clock=d('2026-12-02');await runDue(root,opts);
+  assert.deepEqual(slept,[],'state-export isn\'t an FEC job, so money doesn\'t wait');
+});
+
+test('a reminder is shown at most once a day unless it changes',()=>{
+  const root=tmp();
+  assert.equal(remind(root,'k','one',{notify:false,now:d('2026-11-29')}),true);
+  assert.equal(remind(root,'k','one',{notify:false,now:d('2026-11-29')}),false);
+  assert.equal(remind(root,'k','two',{notify:false,now:d('2026-11-29')}),true);
+  assert.equal(remind(root,'k','two',{notify:false,now:d('2026-11-30')}),true);
+});
+
+test('npm start runs it every hour, and prints what\'s waiting when it starts',()=>{
+  const local=fs.readFileSync(new URL('../scripts/local.mjs',import.meta.url),'utf8');
+  assert.ok(local.includes("import {runDue,liveSite,REMINDERS} from './autopilot.mjs';"));
+  assert.ok(local.includes('updateConflicts();updatePromises();autopilot();},60*60_000);')&&local.includes('setTimeout(autopilot,30*60_000);'));
+  assert.ok(local.includes('console.log(`Waiting on you: ${r.text}`)'));
+});
+
+test('the live site: a reminder of what\'s waiting, or with AUTO_PUSH=true a commit, pull and push of data and public',async()=>{
+  const {liveSite}=await import('../scripts/autopilot.mjs');
+  const {execFileSync}=await import('node:child_process');
+  const g=(cwd,...a)=>execFileSync('git',a,{cwd,stdio:'pipe'}).toString().trim();
+  const remote=tmp();g(remote,'init','-q','--bare','-b','main');
+  const root=tmp();g(root,'init','-q','-b','main');g(root,'config','user.email','t@example.com');g(root,'config','user.name','T');
+  fs.mkdirSync(path.join(root,'data'));fs.writeFileSync(path.join(root,'data','a.json'),'{}');g(root,'add','.');g(root,'commit','-q','-m','start');
+  g(root,'remote','add','origin',remote);g(root,'push','-q','-u','origin','main');
+  fs.writeFileSync(path.join(root,'data','a.json'),'{"x":1}');fs.mkdirSync(path.join(root,'public'));fs.writeFileSync(path.join(root,'public','b.json'),'{}');
+  assert.equal(await liveSite(root,{auto:false,notify:false}),2);
+  assert.match(JSON.parse(fs.readFileSync(path.join(root,REMINDERS),'utf8'))['live-site'].text,/^2 data files changed here aren't on the live site yet/);
+  assert.equal(await liveSite(root,{auto:true,notify:false,today:'2026-12-01'}),0,'pushed');
+  assert.equal(g(remote,'log','-1','--format=%s','main'),'Automatic data update 2026-12-01');
+  assert.ok(!JSON.parse(fs.readFileSync(path.join(root,REMINDERS),'utf8'))['live-site'],'and the reminder is cleared');
+});
