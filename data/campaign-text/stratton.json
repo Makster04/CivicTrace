@@ -2,9 +2,10 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "stratton",
  "name": "Juliana Stratton",
- "built": "2026-11-07",
+ "built": "2026-11-29",
  "sites": [
-  "https://www.julianastratton.com/"
+  "https://web.archive.org/",
+  "https://julianastratton.com/"
  ],
  "years": [
   2026
@@ -13,17 +14,40 @@
   {
    "year": 2026,
    "electionDay": "2026-11-03",
-   "site": "https://www.julianastratton.com/",
+   "site": "https://web.archive.org/",
    "saved": true,
    "capture": {
-    "date": "2026-10-29",
-    "url": "https://web.archive.org/web/20261029071616/https://www.julianastratton.com/"
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103192858/http://web.archive.org/"
    },
    "pages": [
     {
-     "url": "https://web.archive.org/web/20261029071616/https://www.julianastratton.com/",
+     "url": "https://web.archive.org/web/20261103192858/http://web.archive.org/",
+     "original": "http://web.archive.org/",
+     "date": "2026-11-03",
+     "title": "Wayback Machine",
+     "text": "Keep the news in the Wayback Machine. Sign Fight for the Future's letter.\n\"Donate to the archive\"\n## Featured\nand Cylinder Recordings\n## Top\nTechnology and Science\n## Images\nMuseum of Art\n## Top\nArchive and Support File\n## Top\n& Academic Films\n## Save Page Now\nCapture a web page as it appears now for use as a trusted\ncitation in the future.\nPlease enter a valid web address"
+    }
+   ],
+   "unread": [
+    "the list of web.archive.org's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2026,
+   "electionDay": "2026-11-03",
+   "site": "https://julianastratton.com/",
+   "saved": true,
+   "capture": {
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103023602/https://www.julianastratton.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20261103023602/https://www.julianastratton.com/",
      "original": "https://www.julianastratton.com/",
-     "date": "2026-10-29",
+     "date": "2026-11-03",
      "title": "Fighting for Illinois | Juliana Stratton for U.S. Senate",
      "text": "## I'm Juliana Stratton.\nI am running for United States Senate.\nFor too long, the middle class has been centered on the campaign trail but sidelined when it comes to real governance.\nI’ve spent the last seven years serving as Lieutenant Governor of the great state of Illinois, and I’ve seen firsthand the progress that’s possible when we treat the needs of middle-class families as a focal point , not just a talking point.\nAs Donald Trump and Republicans continue their relentless attack on Americans – driving up prices with his trade war, sending masked agents to snatch our neighbors off the streets, and stripping us of healthcare and food assistance – we need new voices in Washington who will stand firm and fight fiercely.\nI am that leader, and I promise to fight every day for the people of Illinois.\n## Fighting for Illinois.\nBy submitting this form and providing your cell phone number you consent to receive recurring updates and fundraising texts a maximum of 15 times a month from Juliana for Illinois, including by automated text messages. Messages may include donation asks. Text HELP for help, STOP to end. Msg & Data rates may apply. Terms for Service and Privacy Policy apply."
     },

@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "mendoza",
  "name": "JoAnna Mendoza",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://www.joannamendoza.com/"
  ],
@@ -85,18 +85,6 @@
     }
    ],
    "posts": [
-    {
-     "date": "2026-10-08",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/joannamendoza.com/post/3mxfbab7b2l2m",
-     "text": "Upholding the Constitution and securing the border are not competing values."
-    },
-    {
-     "date": "2026-10-08",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/joannamendoza.com/post/3mxfew7hd5h22",
-     "text": "Southern Arizona is done with politicians who put their party before their district. It's time to fire Juan Ciscomani."
-    },
     {
      "date": "2026-10-09",
      "source": "bluesky",

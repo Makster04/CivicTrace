@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "bennet",
  "name": "Michael F. Bennet",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://michaelbennet.com/"
  ],
@@ -162,18 +162,6 @@
     }
    ],
    "posts": [
-    {
-     "date": "2026-08-08",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/bennet.senate.gov/post/3msl6wqdbfs27",
-     "text": "While this spending bill temporarily prevents the Trump Administration from freezing or canceling scientific research funding at the President's political whim, temporary protections are not enough.\n\nthehill.com/homenews/sen..."
-    },
-    {
-     "date": "2026-08-08",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/bennet.senate.gov/post/3mslj3rqkac2n",
-     "text": "Today, the Senate passed our resolution to honor the five wildfire responders who lost their lives during this devastating fire season. These brave Americans made the ultimate sacrifice to protect our communities and keep Coloradans safe.\n\nwww.bennet.senate.gov/2026/08/08/c..."
-    },
     {
      "date": "2026-08-08",
      "source": "bluesky",

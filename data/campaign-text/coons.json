@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "coons",
  "name": "Christopher A. Coons",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://www.chriscoons.com/"
  ],
@@ -78,12 +78,6 @@
     }
    ],
    "posts": [
-    {
-     "date": "2026-10-08",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/coons.senate.gov/post/3mxevmmm5x22i",
-     "text": "Trump used YOUR tax dollars to promote himself.\n\nThat’s right. You paid for Trump’s political advertising.\n\nNow he’s reversing course – not because he cares it's illegal, but only because he got caught."
-    },
     {
      "date": "2026-10-08",
      "source": "bluesky",

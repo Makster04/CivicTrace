@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "warnock",
  "name": "Raphael G. Warnock",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://warnockforgeorgia.com/"
  ],
@@ -162,24 +162,6 @@
     }
    ],
    "posts": [
-    {
-     "date": "2026-08-29",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/warnock.senate.gov/post/3muabw37fcz2t",
-     "text": "Raw, unabashed, unembarrassed corruption coming straight from the White House. \n \nIt's unlike anything we’ve ever seen from an American president."
-    },
-    {
-     "date": "2026-08-30",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/warnock.senate.gov/post/3mucp3i23f72e",
-     "text": "Millions of families are going hungry because Trump decided another tax cut for his billionaire buddies was more important. \n \nIt is a moral catastrophe."
-    },
-    {
-     "date": "2026-08-31",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/warnock.senate.gov/post/3mufifsxwm62n",
-     "text": "I’m calling for a moratorium on data center construction. \n\nThere needs to be guarantees around utility bills, pollution, and transparency before these facilities can be built. \n\nGiant corporations are running roughshod over everyday Georgians and it has to stop."
-    },
     {
      "date": "2026-09-01",
      "source": "bluesky",
