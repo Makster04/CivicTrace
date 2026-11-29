@@ -16,13 +16,17 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {execFile} from 'node:child_process';
+import {congressOn} from './build-across.mjs';
 
 export const STATE='.local/autopilot.json',REMINDERS='.local/reminders.json';
 const FEC=new Set(['corporate-pacs','superpac-races','outside','money','campaign-sites']);
 export const JOBS=[
   // Monthly, in this order.
-  {key:'attendance',when:'month',what:'Shows Up: missed votes',steps:[['scripts/build-attendance.mjs']]},
-  {key:'get-it-done',when:'month',what:'Shows Up: bills advanced',steps:[['scripts/build-get-it-done.mjs']]},
+  {key:'attendance',when:'month',what:'Effectiveness: missed votes',steps:[['scripts/build-attendance.mjs']]},
+  {key:'get-it-done',when:'month',what:'Effectiveness: bills advanced',steps:[['scripts/build-get-it-done.mjs']]},
+  // This Congress's bills read again, then who worked across the aisle on them.
+  {key:'across',when:'month',what:'Effectiveness: working across the aisle',hours:2,
+    steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/build-across.mjs','--congress',c]];}},
   {key:'corporate-pacs',when:'month',what:'PAC checks, trackers and seating charts (FEC bulk files)',hours:10,steps:[['scripts/build-corporate-pacs.mjs']]},
   {key:'groups-lean',when:'month',what:'which way each group leans',steps:[['scripts/build-group-lean.mjs']]},
   {key:'superpac-races',when:'month',what:'super PAC spending for and against each candidate',hours:4,steps:[['scripts/build-super-pac-races.mjs']]},

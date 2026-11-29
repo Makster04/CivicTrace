@@ -19,7 +19,9 @@ test('every reviewed check\'s topic gets a category, the way the questions file 
   for(const s of [...r.members,...(r.cands||[]),...(r.featured||[])])for(const x of s.statements||[])assert.ok(topicCategory(x.topic),`${s.id}: "${x.topic}" has no category`);
   for(const [topic,cat] of [['Medical debt relief','healthcare'],['Gun policy','guns'],['Congressional stock trading ban','governance'],['Social Security cuts','economic'],['Flag burning','social'],['Marijuana legalization','criminal'],['Right to repair','technology'],['Property taxes','housing'],
     ['Abortion rights after Dobbs','social'],['Voter ID and the SAVE Act','electoral'],['Laken Riley Act','immigration'],['Iran war','foreign'],['NSA surveillance and privacy','national-security'],
-    ['Rail safety after East Palestine','transportation'],['Tariffs on Canada','economic'],['2025 government shutdown and ACA tax credits','healthcare'],['Government shutdowns','governance']])assert.equal(topicCategory(topic),cat,topic);
+    ['Rail safety after East Palestine','transportation'],['Tariffs on Canada','economic'],['2025 government shutdown and ACA tax credits','healthcare'],['Government shutdowns','governance'],['Inflation Reduction Act of 2022 (H.R. 5376)','economic'],['Ratepayer Protection Act (H.R. 9340)','environmental'],['Veterans Benefits Improvement Act (H.R. 1530)','national-security'],
+    ['Hazard Eligibility and Local Projects Act (H.R. 1917)','infrastructure'],['The American Legion 100th Anniversary Commemorative Coin Act (S. 1182)','national-security'],['POWER 2.0 Act (S. 3115)','criminal'],
+    ['Veterans\' health care privatization','healthcare']])assert.equal(topicCategory(topic),cat,topic);
   assert.equal(topicCategory('Something else entirely'),null,'no match: no emoji');
 });
 

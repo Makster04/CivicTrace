@@ -92,7 +92,7 @@ export function makeScorer(data,committees={committees:{},people:{}},sectors={},
       return {
         ideology:ideology(s,data.issues,{ratings:ctx.ratings?.[s.id]||null,questions:ctx.questions||null}),
         word:keepsTheirWord(s,{promises:ctx.promises?.[s.id]||null,today:ctx.today||null}),
-        showsup:showsUp(s,{attendance:ctx.attendance,getItDone:ctx.getItDone,asOfYear}),
+        showsup:showsUp(s,{attendance:ctx.attendance,getItDone:ctx.getItDone,across:ctx.across,asOfYear}),
         aboveboard:aboveBoard(s,{trades:ctx.trades||reviewedTrades(s),conflicts:ctx.conflicts,asOfYear}),
         peoplefirst:peopleFirst(v,behaviorCci({businessVotes:votes,lobbied})),
       };
@@ -118,7 +118,7 @@ export function gradedPeople(data,{senate=[],house=[]}={}){
 // questions: {list, categories} from public/questions.json, for the Ideology lean (each person's stances are person.qst).
 // promises: public/promises.json (each profile's promises and verdicts); today: the day its "no action yet" deadlines are
 // checked against (default: today). lobbying: public/lobbied-bills.json, who lobbied each scored bill (Lobbied Bills).
-export const sixContext=({attendance=null,getItDone=null,conflicts=null,ratings=null,questions=null,promises=null,lobbying=null,today=null}={})=>({attendance:attendance||null,getItDone:getItDone||null,conflicts:conflicts||null,ratings:ratings?.people||null,questions:questions||null,promises:promises?.people||null,lobbying:lobbying||null,today:today||new Date().toISOString().slice(0,10)});
+export const sixContext=({attendance=null,getItDone=null,across=null,conflicts=null,ratings=null,questions=null,promises=null,lobbying=null,today=null}={})=>({attendance:attendance||null,getItDone:getItDone||null,across:across||null,conflicts:conflicts||null,ratings:ratings?.people||null,questions:questions||null,promises:promises?.people||null,lobbying:lobbying||null,today:today||new Date().toISOString().slice(0,10)});
 // The grades the monthly change log records: those that come from the site's own files alone, so they're the same on
 // every page that shows them. Big Money Independence, and Plays by the Rules once a profile has read the refresh's trade records, also use
 // the refresh's saved records, so the log leaves them out for now.

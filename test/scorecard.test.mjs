@@ -26,8 +26,8 @@ test('download embeds raster portraits only and escapes model text',()=>{
 
 test('the five grades, each once in order, with a bar as long as the score and the grade\'s color',()=>{
   const svg=renderScorecardSvg({...model,grades:[{value:95},{value:85},{value:75},{value:65},{value:16}]});
-  const labels=[...svg.matchAll(/><tspan[^>]*>(KEEPS THEIR WORD|SHOWS UP|BIG MONEY INDEPENDENCE|PLAYS BY THE RULES|PEOPLE FIRST)<\/tspan>/g)].map(m=>m[1]);
-  assert.deepEqual(labels,['KEEPS THEIR WORD','SHOWS UP','BIG MONEY INDEPENDENCE','PLAYS BY THE RULES','PEOPLE FIRST']);
+  const labels=[...svg.matchAll(/><tspan[^>]*>(KEEPS THEIR WORD|EFFECTIVENESS|BIG MONEY INDEPENDENCE|PLAYS BY THE RULES|PEOPLE FIRST)<\/tspan>/g)].map(m=>m[1]);
+  assert.deepEqual(labels,['KEEPS THEIR WORD','EFFECTIVENESS','BIG MONEY INDEPENDENCE','PLAYS BY THE RULES','PEOPLE FIRST']);
   assert.match(svg,tag('FIVE GRADES'));assert.doesNotMatch(svg,/FOUR MEASURES|Promises delivered|Ethics/);
   for(const [grade,color,score] of [['A','#138a50',95],['B','#5f8f1e',85],['C','#a87708',75],['D','#bd6416',65],['F','#cc3d4a',16]]){
     assert.match(svg,new RegExp(`fill="${color}"[^>]*font-size="30"[^>]*><tspan[^>]*>${grade}</tspan>`));
