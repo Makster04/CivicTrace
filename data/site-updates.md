@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## November 2026
 
+- **Nov. 29: The upkeep runs itself.** The monthly, quarterly and yearly updates behind the grades (missed votes, bills advanced, PAC checks, lobbying, group scorecards, the Senate's reports and more) now run on their own when they're due, with a reminder when something needs a person. <!-- not news -->
 - **Nov. 28: Tracking Lobby Money as one table.** On each profile's Big Money Independence tab, the lobbies now run across the top, with what each gave the campaign, what its super PACs spent and the person's career rank underneath, so you can compare every lobby at a glance. It moved into the wide column under the score over time; on phones it stays a list.
 - **Nov. 28: "Earmark Penalty" is now the "Bundled Gifts Penalty."** On Big Money Independence, the part that counts gifts a group collected and passed on to a campaign has a clearer name, the same word as the "Bundled through groups" box beside it, so it isn't mistaken for Congress's spending earmarks. Scores are unchanged.
 - **Nov. 28: A softer background.** The site's near-black background is now a cool graphite blue-gray, so cards and sections stand apart more clearly and the pages are easier on the eyes. <!-- not news -->
