@@ -12,7 +12,7 @@ test('grade changes: only a grade that moved, newly graded or no longer graded, 
   const now={a:{word:{pct:85,kept:15,half:0,broken:4,counted:19},showsup:{pct:91,votes:410,missed:21}},b:{word:{pct:74,counted:23}},c:{peoplefirst:{pct:null,actions:2}},d:{word:{pct:null,counted:1}}};
   const g=gradeNews(before,now,'2026-11-14');
   assert.deepEqual(g.map(x=>[x.id,x.grade,x.from,x.to,x.fromLetter,x.toLetter,x.why]),[
-    ['a','word',67,85,'D','B','10 more promises checked, 1 broken'],['b','word',null,74,null,'C','23 promises decided'],['c','peoplefirst',70,null,'C',null,'8 fewer scored actions']],
+    ['a','word',67,85,'D+','B','10 more promises checked, 1 broken'],['b','word',null,74,null,'C','23 promises decided'],['c','peoplefirst',70,null,'C−',null,'8 fewer scored actions']],
     'Shows Up stayed at 91 and d is still not graded: left out');
   assert.equal(g[0].key,'grade:a:word:67>85');assert.equal(g[0].date,'2026-11-14');
   assert.equal(gradeWhy('showsup',{pct:90,votes:100,missed:5},{pct:85,votes:120,missed:9}),'20 more roll calls, 4 missed');

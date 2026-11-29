@@ -7,7 +7,7 @@ import {openScorecard,fundingParts} from './scorecard.js';
 import {seatChart,corporateStatus,tookShare,TERRITORIES,SEAT_COLORS} from './seats.js';
 import {compassOf,compassSvg,compassWord,signedLean} from './compass.js';
 import {KV_MIN,leanOfVote,whyNotMarked,sideTaken,keyVoteRows,keyVoteScore,positionByCategory,poolIdeo} from './lean.js';
-import {MIN_CHECKS,MIN_PVP_ACTIONS,ETHICS_COST,CASE_KIND,CASE_AGE,INDEX_COST,LATE_DAYS,WEIGHT,ACTION_TYPES,letter,pct1,ix1,num1,billKey,matchScore,promiseScore,promiseStatus,PROMISE_WEIGHT,moneyRatio,GAINS_STEPS,ACCESS_STEPS,BILL_GROUPS,BILL_STATUS,HOLDINGS,CORP_COMPROMISED,INSIDER,DODGER} from './grades.js';
+import {MIN_CHECKS,MIN_PVP_ACTIONS,ETHICS_COST,CASE_KIND,CASE_AGE,INDEX_COST,LATE_DAYS,WEIGHT,ACTION_TYPES,letter,gradeMark,GRADE_SCALE,pct1,ix1,num1,billKey,matchScore,promiseScore,promiseStatus,PROMISE_WEIGHT,moneyRatio,GAINS_STEPS,ACCESS_STEPS,BILL_GROUPS,BILL_STATUS,HOLDINGS,CORP_COMPROMISED,INSIDER,DODGER} from './grades.js';
 import {makeScorer,voteBill,markBasic,sixContext} from './scoring.js';
 import {money,hoverTips,tableView,legend,rankBars,stackRows,divergingRows,leanRows,categoryBars,drawScatter,drawDelay,drawTradeTimeline,drawCaseTimeline,drawTreemap,sectorSpendBars,drawNetWorthYears,drawStocksTrades,drawTradeStrip,drawScoreCycles,pieSVG,squarify} from './charts.js';
 import {makeOrgs,SMALL_DOLLAR_ABOUT,EMPLOYER_ABOUT} from './orgs.js';
@@ -649,9 +649,14 @@ document.addEventListener('error',e=>{
   const pv=e.target.tagName==='IMG'&&e.target.parentNode.classList.contains('hc-pv')?e.target.parentNode:null;if(!pv)return;
   const span=document.createElement('span');span.textContent=pv.dataset.ini;pv.replaceChildren(span);pv.classList.add('ini');pv.setAttribute('aria-hidden','true');
 },true);
+// The grade scale as a chart on the methodology page (Nov. 29, 2026): each letter's three steps in a row, in the letter's color.
+function gradeScaleHTML(){
+  const rows=GRADE_SCALE.map(([min,m],i)=>{const top=i?GRADE_SCALE[i-1][0]-0.1:100;return {m,range:min?`${min.toFixed(1)}–${top.toFixed(1)}%`:`below 60.0%`};});
+  return `<div class="gs-scale" role="table" aria-label="Grade scale">${rows.map(r=>`<div class="gs-cell gs-${r.m[0]}" role="row"><b class="gr-${r.m[0]}" role="cell">${r.m}</b><span role="cell">${r.range}</span></div>`).join('')}</div>`;
+}
 function gradeTile(label,pct,detail,tip,extra='',href='',emptyLabel='Not graded'){
   const g=pct==null?null:letter(pct), t=href?'a':'div';
-  return `<${t} class="hc-gt"${label==='Integrity'?' data-integrity-tile':''}${href?` href="${href}"`:''} title="${esc(tip)}"><div class="hc-gl">${label}</div><div class="hc-gv">${g?`<b class="gr-${g}">${g}</b><span>${pct1(pct)}</span>`:`<span class="hc-ng">${esc(emptyLabel)}</span>`}</div>${extra}<div class="hc-gd">${detail}</div></${t}>`;
+  return `<${t} class="hc-gt"${label==='Integrity'?' data-integrity-tile':''}${href?` href="${href}"`:''} title="${esc(tip)}"><div class="hc-gl">${label}</div><div class="hc-gv">${g?`<b class="gr-${g}">${gradeMark(pct)}</b><span>${pct1(pct)}</span>`:`<span class="hc-ng">${esc(emptyLabel)}</span>`}</div>${extra}<div class="hc-gd">${detail}</div></${t}>`;
 }
 function integritySnapshot(s){const entry=window.INTEGRITYLOG?.at(-1),record=entry?.scores?.[s.id]?.integrity;return {pct:Number.isFinite(record?.pct)?record.pct:null,entry,record};}
 // With links, each tile opens that grade's tab on the profile (not on the home cards, which are links themselves).
@@ -666,7 +671,7 @@ function monthlyNote(s,key,pct){
 // The top of each grade tab: the letter and percentage, what it is based on, and the rule.
 function gradeHead(title,pct,detail,rule,extra=''){
   const g=pct==null?null:letter(pct);
-  return `<div class="gh"><div class="gh-g">${g?`<b class="gr-${g}">${g}</b><span${toneAttrs(pct,'good')}>${pct1(pct)}</span>`:'<span class="gh-ng">Not graded</span>'}</div>
+  return `<div class="gh"><div class="gh-g">${g?`<b class="gr-${g}">${gradeMark(pct)}</b><span${toneAttrs(pct,'good')}>${pct1(pct)}</span>`:'<span class="gh-ng">Not graded</span>'}</div>
     <div class="gh-t"><h2>${title}</h2><div class="gh-d">${detail}</div>${extra}<details class="gh-r"><summary>How this grade is calculated</summary>${rule}<p class="small"><a href="#method">Full methodology ↗</a></p></details></div></div>`;
 }
 function homeMonths(asof=DATA.ie_asof){const end=asof.slice(0,7), out=[];let y=+end.slice(0,4), k=+end.slice(5,7);for(let i=0;i<7;i++){out.unshift(`${y}-${String(k).padStart(2,'0')}`);if(--k<1){k=12;y--;}}return out;}
@@ -1335,7 +1340,7 @@ function stGrade(key,res){
     return `<div class="st2-gc-h"><span>Political position</span></div>${v==null?`<div class="st2-gc-ng"><b>Not placed yet</b><span>${esc(res.why||'')}</span></div>`
       :`<div class="st2-gc-pct"${leanStyle(v)}><b>${signed(v)}</b></div><div class="st2-gc-label">${esc(res.label||'')}</div><div class="st2-lean" role="img" aria-label="${esc(`${signed(v)} on a scale from −100 (liberal) to +100 (conservative)`)}"><i style="left:${pos}%"></i></div><div class="st2-lean-k"><span>−100 liberal</span><span>+100 conservative</span></div>`}`;}
   const g=res?.pct==null?null:letter(Math.min(100,res.pct)),pv=!g&&res?.provisional;
-  const head=`<div class="st2-gc-h"><span>Grade</span>${g?`<b class="st2-letter gr-${g}">${g}</b>`:'<b class="st2-letter none">—</b>'}</div>`;
+  const head=`<div class="st2-gc-h"><span>Grade</span>${g?`<b class="st2-letter gr-${g}">${gradeMark(res.pct)}</b>`:'<b class="st2-letter none">—</b>'}</div>`;
   if(res?.loading)return `${head}<div class="st2-gc-ng"><b>Reading the records…</b><span>${esc(res.loading)}</span></div><div class="st2-meter"><i style="width:0"></i></div>`;
   if(g)return `${head}<div class="st2-gc-pct"><b>${num1(res.pct)}</b><span>%</span></div><div class="st2-meter" role="img" aria-label="${pct1(res.pct)} of 100%"><i class="gr-bg-${g}" style="width:${Math.min(100,res.pct)}%"></i></div>`;
   if(pv)return `${head}<div class="st2-gc-pct st2-prov"><b>${num1(pv.pct)}</b><span>%</span></div><div class="st2-gc-label">Provisional, no grade yet</div><div class="st2-meter"><i class="prov" style="width:${Math.min(100,pv.pct)}%"></i></div>`;
@@ -2003,7 +2008,7 @@ function unboughtCycles(s,inputs,d){
   const current=curCycle(s),past=Object.keys(unboughtPast(s,d).camp).map(Number).filter(c=>c<current);
   return [...new Set(past)].sort((a,b)=>a-b).concat(current).map(cy=>{
     const x=unboughtFor(s,inputs,d,cy===current?'this':`cycle:${cy}`),pv=x.pct==null&&x.provisional?.pct!=null?x.provisional.pct:null,pct=x.pct??pv;
-    return {cycle:cy,pct,grade:pct==null?null:letter(Math.min(100,pct)),provisional:pv!=null,why:x.why||null};});
+    return {cycle:cy,pct,grade:pct==null?null:letter(Math.min(100,pct)),mark:pct==null?null:gradeMark(pct),provisional:pv!=null,why:x.why||null};});
 }
 // The panel under the score card: the chart, the cycles in the period picked on a lighter band, and a table view.
 function unboughtTrendHTML(s,d,pts,period){
@@ -2016,7 +2021,7 @@ function unboughtTrendHTML(s,d,pts,period){
   return `${head}<p class="small muted">Stocks held are from the latest annual report in every cycle.${change}</p>
     <div class="cx-plot" id="u-trend-plot"></div>
     <p class="small muted sc-key"><span class="sc-ki"><span class="sc-k sc-sel-k"></span>In the period picked above</span><span class="sc-ki"><span class="sc-k sc-none-k"></span>Not graded yet</span><span class="sc-ki">Tap a cycle to show it</span></p>
-    ${tableView(['Cycle','Score','Grade'],[...pts].reverse().map(p=>[`${p.cycle-1}–${p.cycle}`,p.pct==null?'—':pct1(p.pct),p.pct==null?esc(p.why?`Not graded yet: ${p.why}`:'Not graded yet'):p.provisional?'Provisional':`<b class="gr-${p.grade}">${p.grade}</b>`]))}</section>`;
+    ${tableView(['Cycle','Score','Grade'],[...pts].reverse().map(p=>[`${p.cycle-1}–${p.cycle}`,p.pct==null?'—':pct1(p.pct),p.pct==null?esc(p.why?`Not graded yet: ${p.why}`:'Not graded yet'):p.provisional?'Provisional':`<b class="gr-${p.grade}">${p.mark}</b>`]))}</section>`;
 }
 function unboughtPeriodBar(s,d){
   const current=curCycle(s),past=Object.keys(unboughtPast(s,d).camp).map(Number);
@@ -2465,7 +2470,7 @@ function fillProfileTiles(s){
 // The score tiles on the Overview and on the cards: Ideology's lean, then the five grades.
 function fillSixTile(tile,x){
   const g=x?.pct==null?null:letter(Math.min(100,x.pct));
-  tile.querySelector('.hc-gv').innerHTML=g?`<b class="gr-${g}">${g}</b><span>${pct1(x.pct)}</span>`:'<span class="hc-ng">Not graded yet</span>';
+  tile.querySelector('.hc-gv').innerHTML=g?`<b class="gr-${g}">${gradeMark(x.pct)}</b><span>${pct1(x.pct)}</span>`:'<span class="hc-ng">Not graded yet</span>';
   tile.querySelector('.hc-gd').textContent=g?'':(x?.why||'');
 }
 // only: which tiles, in order (the home cards split them into the money scores and the others); all six when not given.
@@ -2475,7 +2480,7 @@ function sixTiles(s,links,only){
   const tip=k=>SIX_BY[k].q;
   const ideo=`<${links?'a':'div'} class="hc-gt hc-ideo-t"${links?` href="${h('ideology')}"`:''} title="${esc(tip('ideology'))}"><div class="hc-gl">Ideology</div><div class="hc-gv">${i.lean==null?'<span class="hc-ng">Not placed yet</span>':`<b class="lean"${leanStyle(i.lean)}>${signed(i.lean)}</b><span>${esc(i.label)}</span>`}</div><div class="hc-gd">${i.lean==null?esc(i.why):`${i.scored} issues${i.dw!=null?` · DW-NOMINATE ${signed(i.dw)}`:''}`}</div></${links?'a':'div'}>`;
   const tile=(k,res,detail,empty='Not graded yet')=>{const t=links?'a':'div',g=res?.pct==null?null:letter(Math.min(100,res.pct)),pv=!g&&res?.provisional;
-    return `<${t} class="hc-gt" data-six-tile="${k}"${links?` href="${h(k)}"`:''} title="${esc(tip(k))}"><div class="hc-gl">${esc(SIX_BY[k].name)}</div><div class="hc-gv">${g?`<b class="gr-${g}">${g}</b><span>${pct1(res.pct)}</span>`:pv?`<b class="hc-prov">Provisional</b><span>${pct1(pv.pct)}</span>`:`<span class="hc-ng">${esc(empty)}</span>`}</div><div class="hc-gd">${g?esc(detail||''):pv?esc(`Only ${pv.n} scored action${pv.n===1?'':'s'} on ${pv.bills} bill${pv.bills===1?'':'s'}; a grade needs ${PEOPLE_FIRST.firm.actions} on ${PEOPLE_FIRST.firm.bills} bills`):esc(res?.why||detail||'')}</div></${t}>`;};
+    return `<${t} class="hc-gt" data-six-tile="${k}"${links?` href="${h(k)}"`:''} title="${esc(tip(k))}"><div class="hc-gl">${esc(SIX_BY[k].name)}</div><div class="hc-gv">${g?`<b class="gr-${g}">${gradeMark(res.pct)}</b><span>${pct1(res.pct)}</span>`:pv?`<b class="hc-prov">Provisional</b><span>${pct1(pv.pct)}</span>`:`<span class="hc-ng">${esc(empty)}</span>`}</div><div class="hc-gd">${g?esc(detail||''):pv?esc(`Only ${pv.n} scored action${pv.n===1?'':'s'} on ${pv.bills} bill${pv.bills===1?'':'s'}; a grade needs ${PEOPLE_FIRST.firm.actions} on ${PEOPLE_FIRST.firm.bills} bills`):esc(res?.why||detail||'')}</div></${t}>`;};
   const w=x.word.score,u=x.showsup,pf=x.peoplefirst;
   const T={ideology:()=>ideo,word:()=>tile('word',x.word,`${w.clear} promise${w.clear===1?'':'s'} decided`),showsup:()=>tile('showsup',u,`${u.parts[0].note||''}${u.basis==='attendance'?' · attendance only':''}`),
     unbought:()=>s.office?tile('unbought',unbought(s),''):tile('unbought',{pct:null,why:'Reading their disclosure…'},'','Loading'),
@@ -4526,7 +4531,7 @@ function outsideSectorBlock(s){
 
 // ---------- score pages: each grade ranks everyone; people who are "Not graded" stay as grey rows ----------
 const SCORE_PAGES=[['ideology','Ideology'],['word','Keeps Their Word'],['showsup','Effectiveness'],['unbought','Big Money Independence'],['aboveboard','Plays by the Rules'],['peoplefirst','People First'],['match','Your Match']];
-const GRADE_FILL={A:'var(--good)',B:'var(--grade-b)',C:'var(--warn)',D:'var(--serious)',F:'var(--crit)'};
+const GRADE_FILL={A:'var(--good)',B:'var(--grade-b)',C:'var(--warn)',D:'var(--grade-d)',F:'var(--crit)'};
 const gradeFill=p=>GRADE_FILL[letter(p)];
 const whoSub=s=>`${partyName(s.party)} · ${chipCh(s)} · ${seatLabel(s)}`;
 // Points lost on the Ethics grade, by kind, in the palette's fixed order.
@@ -4543,7 +4548,7 @@ function scoresGrade(host,key,note){
   const graded=rows.filter(r=>r.x.pct!=null).length;
   host.innerHTML=`<div class="chart"><h3>${esc(SIX_BY[key].name)}</h3><div class="sub">${graded} of ${ALL.length} have enough evidence for a grade. <a href="#method-${key}">How it's calculated</a></div>
     ${rankBars(rows.map(({s,x})=>({label:s.name,sub:whoSub(s),href:`#${s.id}-${key}`,value:x.pct,color:x.pct==null?null:gradeFill(Math.min(100,x.pct)),cls:x.pct==null?'':'gr-'+letter(Math.min(100,x.pct)),display:x.pct==null?'':`${letter(Math.min(100,x.pct))} ${pct1(x.pct)}`,note:x.pct==null?x.why:note(x),tip:x.pct==null?x.why:`${s.name}: ${pct1(x.pct)}`})))}
-    ${tableView(['Name','Score','Based on'],rows.map(({s,x})=>[`<a href="#${s.id}-${key}">${esc(s.name)}</a>`,x.pct==null?'Not graded yet':`${letter(Math.min(100,x.pct))} ${pct1(x.pct)}`,esc(x.pct==null?x.why:note(x))]))}</div>`;
+    ${tableView(['Name','Score','Based on'],rows.map(({s,x})=>[`<a href="#${s.id}-${key}">${esc(s.name)}</a>`,x.pct==null?'Not graded yet':`${gradeMark(x.pct)} ${pct1(x.pct)}`,esc(x.pct==null?x.why:note(x))]))}</div>`;
 }
 // Ideology: everyone from most liberal to most conservative, and Voteview's chamber chart.
 function scoresLean(host){
@@ -4596,7 +4601,7 @@ function scoresPromises(host){
   const graded=rows.filter(x=>x.p.pct!=null).length;
   host.innerHTML=`<div class="chart"><h3>Promises checked against what they did afterward</h3><div class="sub">${points([['Raw counts','A grade built on 3 promises looks different from one built on 20.'],['Graded',`${graded} of ${ALL.length} have the ${MIN_CHECKS} decided promises a grade needs.`],['Not counted','Unclear promises waiting on a reviewer, no action yet, not tested yet (not in Congress), vague goals, and statements made in debate.']],'small')}</div>
     ${legend(PROM_SEGS.map(x=>[x.color,x.label,x.cls]))}
-    ${stackRows(rows.map(({s,p,c})=>({label:s.name,sub:whoSub(s),href:`#${s.id}-word`,parts:c,grey:p.pct==null,value:p.pct==null?'Not graded':`${letter(p.pct)} ${pct1(p.pct)}`,cls:p.pct==null?'':'gr-'+letter(p.pct),note:`${p.clear} decided`,empty:'No decided promises'})),PROM_SEGS,{unit:''})}
+    ${stackRows(rows.map(({s,p,c})=>({label:s.name,sub:whoSub(s),href:`#${s.id}-word`,parts:c,grey:p.pct==null,value:p.pct==null?'Not graded':`${gradeMark(p.pct)} ${pct1(p.pct)}`,cls:p.pct==null?'':'gr-'+letter(p.pct),note:`${p.clear} decided`,empty:'No decided promises'})),PROM_SEGS,{unit:''})}
     ${tableView(['Name','Score','Kept','Partially kept','Allegedly broken','Broken','Not counted'],rows.map(({s,p,c})=>[`<a href="#${s.id}-word">${esc(s.name)}</a>`,p.pct==null?'Not graded':`${letter(p.pct)} ${pct1(p.pct)}`,c.kept,c.partly,c.alleged,c.broken,p.notCounted+p.vague+(p.debate||0)]))}</div>`;
 }
 function scoresEthics(host){
@@ -4671,7 +4676,7 @@ function renderMethod(sub){
   <section class="hero" style="padding-bottom:10px"><div class="asof">How this works</div><h1 style="margin-top:8px">Methodology</h1><p class="lede">What is covered, where every number comes from, how figures are calculated, and what is missing.</p></section>
   <section class="section prose" id="method-six">
     <h2>The six scores (November 7, 2026)</h2>
-    <p>Each profile has an Overview and one tab per score. Ideology is a position from liberal to conservative, not a grade; the other five are letter grades (A ≥ 90, B ≥ 80, C ≥ 70, D ≥ 60, F below 60). Without its evidence a score says "Not graded yet" and why — never a zero. Integrity is retired: its parts are now separate grades. Its past values, and the older Ethics and Promises Delivered grades, stay in the score log.</p>
+    <p>Each profile has an Overview and one tab per score. Ideology is a position from liberal to conservative, not a grade; the other five are letter grades with a plus or minus (A+ ≥ 97, A ≥ 93, A− ≥ 90, B+ ≥ 87 and so on down to D− ≥ 60, F below 60). Without its evidence a score says "Not graded yet" and why — never a zero. Integrity is retired: its parts are now separate grades. Its past values, and the older Ethics and Promises Delivered grades, stay in the score log.</p>
     ${methodSix()}
   </section>
   <section class="section prose">
@@ -4758,7 +4763,7 @@ function renderMethod(sub){
     </ul>
     <h2 id="m-grades">Grades on the home page</h2>
     <ul class="list">
-      <li><b>Scale:</b> A is 90.0% and up, B 80.0–89.9%, C 70.0–79.9%, D 60.0–69.9% and F below 60.0%. Every grade and every part of one is a percentage worked out to one decimal, and the letter comes from that one-decimal percentage.</li>
+      <li><b>Scale:</b> A+ is 97.0% and up, A 93.0–96.9%, A− 90.0–92.9%, and so on down to D− 60.0–62.9%; F is below 60.0% (the chart below). The color goes by the letter alone.${gradeScaleHTML()} Every grade and every part of one is a percentage worked out to one decimal, and the letter comes from that one-decimal percentage.</li>
       <li><b>Not graded:</b> shown when there isn't enough evidence. It is never a zero.</li>
       <li><b>Where the rules live:</b> one file, <span class="mono">public/grades.js</span>. The inputs are the same records shown on each profile.</li>
       <li><b>How each score works:</b> one file a score in the <span class="mono">Scores</span> folder (<span class="mono">Scores/README.md</span> lists them).</li>
