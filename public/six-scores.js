@@ -1,5 +1,5 @@
 // The six scores on each profile (Scores/, one file a score): Ideology (a position from liberal to conservative,
-// not a grade) and five letter grades, Keeps Their Word, Shows Up, Big Money Independence, Plays by the Rules and People First. Each returns
+// not a grade) and five letter grades, Keeps Their Word, Effectiveness, Big Money Independence, Plays by the Rules and People First. Each returns
 // {pct or lean, parts, why, needs}: `parts` is the breakdown shown on the score card (one row per part, with its points or
 // value and how it was figured), `why` says why a score isn't graded yet, and `needs` lists what grading requires and
 // whether each is in hand. Missing data stays unknown: a score without its evidence is "Not graded", never a zero.
@@ -84,17 +84,41 @@ export function keepsTheirWord(person,{promises=null,today=null}={}){
     needs:[[`At least ${MIN_CHECKS} promises the record can decide`,p.clear>=MIN_CHECKS]]};
 }
 
-// ---------- 3. Shows Up ----------
-//   0.75 × Attendance + 0.25 × Get It Done; Attendance alone without Get It Done. basis says which: 'both', or
-//   'attendance' (Get It Done not available: under 10 sponsored bills, or not read), so the two are never ranked together.
-export function showsUp(person,{attendance=null,getItDone=null,asOfYear=null}={}){
-  const x=showingUpPart(showingUpComponent(person,attendance,{asOfYear}),getItDoneComponent(person,getItDone));
-  const g=x.complete?graded(x.value):null,a=x.attendance||{},d=x.getItDone||{};
-  return {...g,pct:g?.pct??null,detail:x,basis:g?(d.complete?'both':'attendance'):null,
-    parts:[{key:'attendance',label:'Attendance',value:a.complete?round1(a.value):null,weight:d.complete?0.75:1,note:a.complete?`${a.missed.toLocaleString('en-US')} of ${a.votes.toLocaleString('en-US')} votes missed (${a.rate.toFixed(1)}%)`:a.why},
-      {key:'getItDone',label:'Get It Done',value:d.complete?round1(d.value):null,weight:d.complete?0.25:0,note:d.complete?`${(d.rate*100).toFixed(1)}% of their bills advanced; their party's typical rate ${(d.typical*100).toFixed(1)}%`:d.why}],
+// ---------- 3. Effectiveness (since Nov. 29, 2026; called Shows Up before, 0.75 × Attendance + 0.25 × Get It Done) ----------
+//   0.30 × Attendance + 0.45 × Lawmaking + 0.25 × Working Across the Aisle. Attendance is required; a part with no
+//   record yet drops out and the others count for more. Lawmaking is Get It Done until the Center for Effective
+//   Lawmaking allows its scores (then half its score ÷ benchmark for their last finished Congress, half Get It Done).
+//   basis: 'attendance' when Attendance is the only part (ranked apart, as before), else 'both'.
+export const EFFECTIVENESS={attendance:.30,lawmaking:.45,across:.25},ACROSS_MIN={bills:5,cosponsored:10};
+// Working Across the Aisle (public/across.json, scripts/build-across.mjs): their bills with a cosponsor from the other
+// party, and their cosponsorships on the other party's bills, each 100 × min(1, theirs ÷ the typical member of their
+// chamber), averaged; either one alone when the other has too few. Party leaders (marked leader in the file) are left
+// out: by custom they rarely sponsor or cosponsor bills, so the part drops out for them rather than counting as 0.
+export function acrossComponent(person,across){
+  const r=across?.people?.[person?.id],none=why=>({complete:false,value:null,why,bills:null,cross:null});
+  if(!r)return none(`No bills sponsored or cosponsored in the ${across?.congress||119}th Congress on record`);
+  if(r.leader)return {...none(`Left out: as ${r.leader}, they rarely sponsor or cosponsor bills, by custom`),leader:r.leader};
+  const m=across.medians?.[r.chamber]||{};
+  const one=(k,n,t,min)=>n>=min&&t?{k,n,rate:k/n,typical:t,value:100*Math.min(1,k/n/t)}:null;
+  const bills=one(r.bipartisan,r.sponsored,m.bills,ACROSS_MIN.bills),cross=one(r.crossing,r.cosponsored,m.crossing,ACROSS_MIN.cosponsored);
+  const have=[bills,cross].filter(Boolean);
+  if(!have.length)return {...none(`Fewer than ${ACROSS_MIN.bills} sponsored bills and ${ACROSS_MIN.cosponsored} cosponsorships this Congress`),bills,cross};
+  return {complete:true,value:have.reduce((t,x)=>t+x.value,0)/have.length,bills,cross,congress:across.congress,chamber:r.chamber,why:null};
+}
+export function showsUp(person,{attendance=null,getItDone=null,across=null,asOfYear=null}={}){
+  const a=showingUpComponent(person,attendance,{asOfYear}),d=getItDoneComponent(person,getItDone),x=acrossComponent(person,across);
+  const law={complete:!!d.complete,value:d.complete?d.value:null,getItDone:d,cel:null,why:d.why};
+  const list=[['attendance','Attendance',a],['lawmaking','Lawmaking',law],['across','Working Across the Aisle',x]];
+  const on=list.filter(([,,c])=>c.complete),W=on.reduce((t,[k])=>t+EFFECTIVENESS[k],0);
+  const value=a.complete?on.reduce((t,[k,,c])=>t+EFFECTIVENESS[k]/W*c.value,0):null,g=a.complete?graded(value):null;
+  const pc=v=>`${(v*100).toFixed(1)}%`;
+  const notes={attendance:a.complete?`${a.missed.toLocaleString('en-US')} of ${a.votes.toLocaleString('en-US')} votes missed (${a.rate.toFixed(1)}%)`:a.why,
+    lawmaking:d.complete?`Get It Done: ${pc(d.rate)} of their bills advanced; their party's typical rate ${pc(d.typical)}. The Center for Effective Lawmaking's score: waiting for permission`:d.why,
+    across:x.complete?[x.bills&&`${x.bills.k} of ${x.bills.n} of their bills drew a cosponsor from the other party (typical ${pc(x.bills.typical)})`,x.cross&&`${x.cross.k} of ${x.cross.n} of their cosponsorships were on the other party's bills (typical ${pc(x.cross.typical)})`].filter(Boolean).join('; '):x.why};
+  return {...g,pct:g?.pct??null,detail:showingUpPart(a,d),law,across:x,basis:g?(on.length>1?'both':'attendance'):null,
+    parts:list.map(([key,label,c])=>({key,label,value:c.complete?round1(c.value):null,weight:c.complete&&W?Math.round(EFFECTIVENESS[key]/W*100)/100:0,base:EFFECTIVENESS[key],note:notes[key]})),
     why:g?null:a.why||'No roll-call record',
-    needs:[['Roll-call record from 2018 on (Voteview)',!!a.complete],['Sponsored bills and how far they got (Congress.gov)',!!d.complete]]};
+    needs:[['Roll-call record from 2018 on (Voteview)',!!a.complete],['Sponsored bills and how far they got (Congress.gov)',!!d.complete],['This Congress\'s bills and cosponsors (GovInfo)',!!(x.complete||x.leader)],['The Center for Effective Lawmaking\'s scores (waiting for its permission)',false]]};
 }
 
 // ---------- 4. Big Money Independence (IntegrityIndex.us's published formula) ----------
@@ -400,7 +424,7 @@ export function peopleFirst(v,cci){
 export const SIX=[
   {key:'ideology',name:'Ideology',tag:'POLITICAL POSITION',q:'Where they stand from liberal to conservative, overall and category by category.',grade:false},
   {key:'word',name:'Keeps Their Word',tag:'PROMISES',q:'The share of their promises they kept, judged by what they did afterward.',grade:true},
-  {key:'showsup',name:'Shows Up',tag:'JOB PERFORMANCE',q:'Whether they cast their votes and move the bills they sponsor.',grade:true},
+  {key:'showsup',name:'Effectiveness',tag:'JOB PERFORMANCE',q:'Whether they show up to vote, move their bills forward and work with the other party.',grade:true},
   {key:'unbought',name:'Big Money Independence',tag:'MONEY & INDEPENDENCE',q:'How independent their money is from special interests. It doesn\'t measure how they vote.',grade:true},
   {key:'aboveboard',name:'Plays by the Rules',tag:'CONFLICTS & DISCLOSURE',q:'Whether their own money is tied to the power of their office, whether they follow the disclosure rules, and whether they\'re in legal trouble.',grade:true},
   {key:'peoplefirst',name:'People First',tag:'VOTES & WORKERS',q:'Whether their votes and bills favor working people or business interests.',grade:true},

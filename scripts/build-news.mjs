@@ -1,7 +1,7 @@
 // The site's news, for the ticker under the top bar and the Latest updates page (public/ticker.js), written to
 // public/news.json (approved 2026-11-14):
 //   grade     a grade that moved since the last six-score log (scripts/scores-monthly.mjs, the page's own scoring), or
-//             someone newly graded or no longer graded: Keeps Their Word, Shows Up and People First, for everyone graded
+//             someone newly graded or no longer graded: Keeps Their Word, Effectiveness and People First, for everyone graded
 //   promise   a reviewed promise verdict (data/promise-reviews.json: kept, partially kept, broken, allegedly broken),
 //             dated by the review
 //   lobby     a tracker's PAC checks to sitting members, from this cycle's FEC bulk files (pas2 and cm in .local/fec-bulk/):

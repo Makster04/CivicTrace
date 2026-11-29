@@ -30,7 +30,7 @@ test('when each kind of job is due',()=>{
 test('the first start runs nothing: everything counts as just done until its next date',()=>{
   const now=d('2026-11-29'),st=seed(now);
   assert.deepEqual(dueJobs(st,now),[]);
-  assert.deepEqual(dueJobs(st,d('2026-12-01')).map(j=>j.key).slice(0,3),['attendance','get-it-done','corporate-pacs'],'in the README\'s order');
+  assert.deepEqual(dueJobs(st,d('2026-12-01')).map(j=>j.key).slice(0,4),['attendance','get-it-done','across','corporate-pacs'],'in the README\'s order');
   assert.ok(dueJobs(st,d('2026-12-15')).some(j=>j.key==='pac-lines'));
   assert.ok(dueJobs(st,d('2027-01-03')).some(j=>j.key==='new-congress'));
 });
