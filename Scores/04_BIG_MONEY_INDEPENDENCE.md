@@ -10,6 +10,17 @@
 
 **What the tab shows:** each part's points, a money map, and a timeline of net worth, stocks and trades.
 
+**Each part in plain words** (shown on the tab when the part's name is hovered, or on a phone at the top of its row once it's opened; `UNBOUGHT_MEANING` in `public/six-scores.js`):
+
+- **Donor:** Points for money from regular people giving small amounts. *Why: It means they answer to lots of everyday voters, not a few big donors.*
+- **PAC Penalty:** Points off for money from political groups (PACs). Corporate PACs cost the most. *Why: These groups give to get something back, like a vote or a favor.*
+- **PAC Reliance:** Points off for leaning heavily on PAC money overall. *Why: The more they depend on PACs, the harder it is to say no to them.*
+- **Bundled Gifts Penalty:** Points off for donations a group collected from its members and passed along all together. *Why: One group delivering a big pile of money gets noticed and can expect a say.*
+- **Stock Penalty:** Points off for owning stock in individual companies. *Why: They may be tempted to vote in ways that help companies they own.*
+- **Trade Penalty:** Points off for buying and selling stocks while in office. *Why: They hear inside information before the public does and could trade on it.*
+- **Bonuses:** Extra points for taking no corporate or lobby money, and for owning no individual stocks. *Why: With no money ties to those interests, there's less pulling on their votes.*
+- **Pledges and bills:** Extra points for publicly backing anti-big-money reforms, like banning stock trading in Congress. *Why: It shows they want to limit money's influence, not just their own.*
+
 **On the home page's cards:** the same grade as the profile's Overview, worked out from the same records the refresh has read (the FEC's gift sizes, the stocks on their annual report and this cycle's trades). It says what it's waiting for when a record isn't read yet.
 
 **Shown, not counted:** outside groups' spending, which a candidate can't control, and lobbyists' gifts, whose campaign gifts the FEC numbers above already include:

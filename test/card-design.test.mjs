@@ -39,7 +39,7 @@ test('"What we need" is a checklist card: On file or Not read yet, then the sour
 
 test('Big Money Independence: parts that open, in points, and redrawn as a whole',()=>{
   assert.ok(app.includes("const ptsText=v=>v==null?'waiting':`${v>0?'+':v<0?'−':''}${Math.abs(v).toFixed(1)} pts`;"));
-  assert.ok(app.includes('<details class="st2-part"><summary><span class="st2-part-n">${esc(p.label)}</span>'));
+  assert.ok(app.includes('<details class="st2-part"><summary><span class="st2-part-n">${esc(p.label)}'));
   assert.ok(app.includes("rows:true,chip:'75 pt baseline'"));
   assert.ok(app.includes("const card=pane.querySelector('.st2-top');")&&app.includes("const top=pane.querySelector('.st2-top');"),'both redraws replace the whole top');
   assert.ok(app.includes('<section class="st2-card sc-trend" id="u-trend">'),'the score over time as a card');
