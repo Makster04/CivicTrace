@@ -1,0 +1,91 @@
+{
+ "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
+ "person": "jayapal",
+ "name": "Pramila Jayapal",
+ "built": "2026-11-29",
+ "sites": [
+  "https://www.pramilaforcongress.com/"
+ ],
+ "years": [
+  2022,
+  2024,
+  2026
+ ],
+ "campaigns": [
+  {
+   "year": 2022,
+   "electionDay": "2022-11-08",
+   "site": "https://www.pramilaforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2022-11-08",
+    "url": "https://web.archive.org/web/20221108211521/https://www.pramilaforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20221108211521/https://www.pramilaforcongress.com/",
+     "original": "https://www.pramilaforcongress.com/",
+     "date": "2022-11-08",
+     "title": "Pramila for Congress",
+     "text": "Medicare for All\nEnergy and the Environment\nTrade and Global Affairs\nFind a ballot drop box\n## Keep Pramila Jayapal’s progressive voice in Congress\nOur people-first campaign is counting on grassroots supporters like you to keep Pramila in Congress, where she’ll continue boldly fighting to pass Medicare for All, achieve humane immigration reform, protect workers’ rights, end Big Money's influence in our government, and secure racial, economic, social, and environmental justice.\nJoin our progressive movement today!\nENTER SITE →\nthis is a test"
+    }
+   ],
+   "notSaved": [
+    "https://www.pramilaforcongress.com/issues"
+   ],
+   "unread": [
+    "the list of pramilaforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://www.pramilaforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2024-11-04",
+    "url": "https://web.archive.org/web/20241104235038/https://www.pramilaforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20241104235038/https://www.pramilaforcongress.com/",
+     "original": "https://www.pramilaforcongress.com/",
+     "date": "2024-11-04",
+     "title": "Pramila for Congress",
+     "text": "Medicare for All\nEnergy and the Environment\nTrade and Global Affairs\n## Keep Pramila Jayapal’s progressive voice in Congress\nOur people-first campaign is counting on grassroots supporters like you to keep Pramila in Congress, where she’ll continue boldly fighting to pass Medicare for All, achieve humane immigration reform, protect workers’ rights, end Big Money's influence in our government, and secure racial, economic, social, and environmental justice.\nJoin our progressive movement today!\nENTER SITE →\nthis is a test"
+    }
+   ],
+   "notSaved": [
+    "https://www.pramilaforcongress.com/issues"
+   ],
+   "unread": [
+    "the list of pramilaforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2026,
+   "electionDay": "2026-11-03",
+   "site": "https://www.pramilaforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103120012/https://www.pramilaforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20261103120012/https://www.pramilaforcongress.com/",
+     "original": "https://www.pramilaforcongress.com/",
+     "date": "2026-11-03",
+     "title": "Pramila for Congress",
+     "text": "The Resistance Lab\n## Join Pramila Jayapal in fighting back\nStanding up to Donald Trump, Elon Musk, and the entire extreme MAGA agenda takes ALL of us working together.\nJoin our movement today and learn how you can make a difference!\nJOIN THE RESISTANCE LAB\nENTER SITE →\nthis is a test"
+    }
+   ],
+   "unread": [
+    "the list of pramilaforcongress.com's saved pages"
+   ],
+   "posts": []
+  }
+ ]
+}

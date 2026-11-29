@@ -1,0 +1,244 @@
+{
+ "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
+ "person": "owens",
+ "name": "Burgess Owens",
+ "built": "2026-11-29",
+ "sites": [
+  "https://burgess4utah.com/"
+ ],
+ "years": [
+  2022,
+  2024,
+  2026
+ ],
+ "campaigns": [
+  {
+   "year": 2022,
+   "electionDay": "2022-11-08",
+   "site": "https://burgess4utah.com/",
+   "saved": true,
+   "capture": {
+    "date": "2022-11-08",
+    "url": "https://web.archive.org/web/20221108211452/https://burgess4utah.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20221108211452/https://burgess4utah.com/",
+     "original": "https://burgess4utah.com/",
+     "date": "2022-11-08",
+     "title": "Burgess Owens for Congress",
+     "text": "Thank you for visiting my campaign website. If your intention was to visit my official House of Representatives website, please click here.\n## Strong Principles.\nAmerica First Leader.\n## America First Tenets\nBurgess is a principled conservative who fights for the 4 key tenets that makes America exceptional: Faith, Family, Free Market, and Education.\n## ON THE"
+    },
+    {
+     "url": "https://web.archive.org/web/20221104215020/https://burgess4utah.com/issues/",
+     "original": "https://burgess4utah.com/issues/",
+     "date": "2022-11-04",
+     "title": "Issues Archive - Burgess Owens",
+     "text": "## 2nd Amendment\nbusiness, finance, investment, saving and corruption concept - close up of dollar cash money and piggy bank on table"
+    },
+    {
+     "url": "https://web.archive.org/web/20221105083628/https://burgess4utah.com/issues/balance-budget/",
+     "original": "https://burgess4utah.com/issues/balance-budget/",
+     "date": "2022-11-05",
+     "title": "Balance Budget - Burgess Owens",
+     "text": "## Balance Budget\nEvery person deserves the opportunity to pursue the American dream. The Biden administration’s policies are making that dream nearly impossible for the average American to achieve. Skyrocketing inflation, reckless government spending, and over-burdensome regulations are stifling innovation and preventing entrepreneurs from achieving success. I will continue to support legislation that empowers business owners, grows the economy, and allows hard-working Americans to keep more of the money they earn. I am proud to support legislation that addresses our current economic challenges, including:\n- Co-sponsored R 8655, the Responsible Education Assistance through Loan (REAL) Reforms Act\n- Co-sponsored H.R 7151, the Ensuring Sound Guidance (ESG) Act\n- Introduced the EXPORT Act of 2022 , legislation to level the playing field for small businesses, entrepreneurs, and innovators to compete internationally.\n- Co-sponsored H.R 6913, the Stop the Nosy Obsession with Online Payments Act of 2022 (SNOOP) Act\n- Co-sponsored H.R. 7628, the IMPROVE the SBA Act\n- Co-sponsored H.R. 2974, the Military Spouse Hiring Act\n- Co-sponsored H.R. 6629, the Informed Lawmaking to Combat Inflation Act\n- Co-sponsored H.R. 4568, the Entrepreneurs Need Timely Replenishment for Eating Establishments (ENTRÉE) Act\n- Co-sponsored H.R. 1284, the Fair and Open Competition Act\n- Co-sponsored H.R. 1980, the Working Families Flexibility Act\n- Co-sponsored H.R. 1745, the Developing Responsible Individuals for a Vibrant Economy Act\n- Supported H.Res. 1015, a resolution stating Congressional support for the step-up in tax basis and recognizing the contributions of family-owned farms and businesses.\n- Co-sponsored H.R. 5814, the Prohibiting Unrealized Capital Gains Taxation Act\n- Co-sponsored H.R. 1346, the Hospitality and Commerce Job Recovery Act\n- Co-sponsored H.R. 4608, the Growth and Opportunities Act of 2021\n- Co-sponsored H.R. 5178, the Truth in Employment Act\n- Co-sponsored H.R. 6016, the Fairness for Federal Contractors Act\n- Co-sponsored H.R. 6280, legislation to amend the Fair Labor Standards Act of 1938 to exempt certain employees engaged in outdoor recreational outfitting or guiding services from maximum hours requirements.\n## 2nd Amendment"
+    },
+    {
+     "url": "https://web.archive.org/web/20221105083628/https://burgess4utah.com/issues/trafficking/",
+     "original": "https://burgess4utah.com/issues/trafficking/",
+     "date": "2022-11-05",
+     "title": "Trafficking - Burgess Owens",
+     "text": "## Trafficking\nSince the day I made the decision to run for office, it has been my goal to combat the terrible crime of human trafficking. Over 25 million people are victims of human trafficking worldwide, and the forced labor industry makes roughly $150 billion annually.\nCongress plays an important role in rooting out those criminals responsible for human trafficking and putting them behind bars, while also helping reintegrate survivors back into society with compassion and empathy.\nI am passionate about the multiple pieces of legislation I have supported to fight human trafficking, which include:\n- H.R. 8672, the Trafficking Survivors Relief Act\n- H.R. 6911, the No Travel For Traffickers Act\n- Co-sponsored H.R. 6544, the EARN IT Act\n- Co-sponsored H.R. 8061, the Eliminating Limits to Justice for Child Sex Abuse Victims Act\n- Co-sponsored H.R. 7181, the Human Trafficking Prevention Act\n- Co-sponsored H.R. 5884, the Child Rescue Act\n- Co-sponsored H.R. 6480, the Human Trafficking Awareness Training Act\n- Co-sponsored H.R. 1198, the End Child Exploitation Act\n- Co-sponsored H.R. 3996, the Empowering Law Enforcement to Fight Sex Trafficking Demand Act\n- Co-sponsored H.R. 1527, the Homeland Security Investigations Victims Assistance Act\n- Co-sponsored H.R. 5150, Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2021\n- Co-signed a letter to the Department of Health and Human Services regarding harms that may befall migrant children, including human trafficking, and demanded to know what the Department of Homeland Security is doing to protect them.\nIf you see signs of human trafficking, call the human trafficking hotline at 1-888-373- 7888 or visit humantraffickinghotline.org.\n## 2nd Amendment"
+    },
+    {
+     "url": "https://web.archive.org/web/20221108221228/https://burgess4utah.com/issues/healthcare/",
+     "original": "https://burgess4utah.com/issues/healthcare/",
+     "date": "2022-11-08",
+     "title": "Healthcare - Burgess Owens",
+     "text": "## Healthcare\nI believe Utahns deserve health care that is affordable and accessible. I am proud to have co-sponsored and supported many pieces of legislation that reduce government red tape that adds extra layers of complexity and increases the cost of care. It is my goal to improve health care outcomes for all Utahns, and I will continue to support legislation that furthers that goal, including:\n- Co-sponsored H.R. 19, the Lower Costs, More Cures Act of 2021\n- Co-sponsored H.Res 1330, Sickle Cell Disease Awareness Resolution\n- Co-sponsored H.Res 404, the National DIPG Awareness Resolution\n- Co-sponsored H.R.7791, the Access to Baby Formula Act\n- Co-sponsored H.R. 2050, the Huntington’s Disease Disability Insurance Access Act\n- Co-sponsored H.R. 7346, the John W. Walsh Alpha-1 Home Infusion Act\n- Co-sponsored H.R. 2883, the Stop Stalling Access to Affordable Medication Act\n- Co-sponsored H.R. 341, the Telehealth Expansion Act\n- Co-sponsored H.R. 1332, the Telehealth Modernization Act\n- Co-sponsored H.R. 1474, the Alzheimer’s Caregiver Support Act\n- Co-sponsored H.R. 3738, the Medical Nutrition Equity Act\n- Co-sponsored H.R. 3733, the Essential Caregivers Act\n- Co-sponsored H.R. 6184, the Halt Fentanyl Act\n- Co-sponsored H.R. 3630, the Lymphedema Treatment Act of 2021\n- Co-sponsored a House Resolution under the Congressional Review Act (CRA) to halt President Biden’s harmful mandate for virtually all healthcare employees.\n## 2nd Amendment"
+    },
+    {
+     "url": "https://web.archive.org/web/20221105083629/https://burgess4utah.com/issues/water/",
+     "original": "https://burgess4utah.com/issues/water/",
+     "date": "2022-11-05",
+     "title": "Water - Burgess Owens",
+     "text": "## Water\nUtah continues to face historic drought conditions that impact communities all across the state and threaten continued growth. We must work together at the Federal, State, and Local levels to take Utah’s water challenges head on through conservation efforts and innovation. I’m committed to finding new and innovative solutions to provide Utahns with more water security.\n- I co-led H.R 8839, the Great Salt Lake Recovery Act , legislation to study historic drought conditions and protect the long-term health of the Great Salt Lake in Utah.\n- I co-sponsored H.R. 4832, the Open Access Evapotranspiration Data Act , legislation to track water consumption, evaporation, and transpiration, ultimately improving water resources for Utahns.\n- I also co-sponsored H.R. 5435, the Saline Lake Ecosystems in the Great Basin States Program Act of 2021 , legislation to establish a Saline Lake Ecosystems in the Great Basin States Assessment and Monitoring Program.\n- I secured $23 million for the Central Utah Water Project, a major source of drinking water in the state and along the Wasatch Front.\n## 2nd Amendment"
+    },
+    {
+     "url": "https://web.archive.org/web/20221105083629/https://burgess4utah.com/issues/immigration/",
+     "original": "https://burgess4utah.com/issues/immigration/",
+     "date": "2022-11-05",
+     "title": "Immigration - Burgess Owens",
+     "text": "## Immigration\nPresident Biden’s policies have created a national security and humanitarian crisis at our southern border. Democrat politicians have turned a blind eye as the crisis impacts communities all across the country. America’s national security should not be used as a political pawn to further an out-of-touch agenda. With record amounts of fentanyl pouring into our country at rates never seen before, we need to secure the border.\nI am proud to have cosponsored H.R. 6184, the Halt Fentanyl Act , legislation that would change the scheduling of fentanyl, allowing researchers to study the dangerous public health crisis caused by this deadly drug in our communities.\nI have also cosponsored H.R. 5854, the Illegal Immigrant Payoff Prohibition Act , legislation that prohibits payments of compromise settlements arising out of certain violations of the immigration laws.\nI cosponsored H.R. 1496, Sarah’s Law , a bill that would require an illegal alien present in the US charged with a crime resulting in the death or serious injury of another person to be immediately detained.\nI also co-authored a letter to Department of Homeland Security (DHS) Secretary Alejandro Mayorkas requesting information on how DHS plans to secure the border in light of lifting Title 42 expulsion authority.\nI am also proud to have co-sponsored H.R. 6122, the Protect American Taxpayer Dollars from Illegal Immigration Act , which would prevent the federal government from paying settlements to migrant families detained at the border.\n## 2nd Amendment"
+    },
+    {
+     "url": "https://web.archive.org/web/20221108215656/https://burgess4utah.com/issues/taxes/",
+     "original": "https://burgess4utah.com/issues/taxes/",
+     "date": "2022-11-08",
+     "title": "Taxes - Burgess Owens",
+     "text": "## Taxes\nWe cannot tax and spend our way to prosperity. I am fiscally conservative and have proudly signed the Taxpayer Protection Pledge .\nI am proud to have co-sponsored the TCJA Permanency Act, legislation that makes permanent tax cuts for individuals and small businesses.\nWashington continually overspends, and thanks to Biden’s economic policies, families and small businesses are struggling with inflation and the highest living costs in 40 years. I will continue to support policies that allow Americans to keep more of their hard-earned money, while holding the Biden administration accountable for their wasteful spending of taxpayer funds.\n## 2nd Amendment"
+    },
+    {
+     "url": "https://web.archive.org/web/20221108231538/https://burgess4utah.com/issues/educational-freedom/",
+     "original": "https://burgess4utah.com/issues/educational-freedom/",
+     "date": "2022-11-08",
+     "title": "Educational Freedom - Burgess Owens",
+     "text": "## Educational Freedom\nProper education is the key to the middle class and a prosperous future. Every student, no matter their zip code, race, or income level, deserves proper education. I am proud to be a member of the Education and Labor Committee and Ranking Member of the Early Childhood, Elementary, and Secondary Education Subcommittee. I am dedicated to improving our educational system for students’ future and the future for all.\nAs your Congressman, I have introduced and cosponsored multiple pieces of legislation relating to education, including:\n- Co-sponsored R. 6056, the Parents Bill of Rights Act\n- Co-sponsored H.R. 8137, the Educational Choice for Children Act\n- Introduced R. 8671, the RECOVER Act\n- Introduced R. 7942, the Securing Our Students Act\n- Introduced R. 4698, the Say No to Indoctrination Act\n- Introduced R. 3943, the Modernizing Financing of Early Care and Education in America Act\n- Introduced R. 889, the Education Freedom Scholarships and Opportunity Act\n- Co-sponsored R. 8655, the Responsible Education Assistance Through Loan Reforms Act\n- Co-sponsored R. 8150, the Keep Kids Fed Act\n- Co-sponsored H.R. 7525, the Protecting Charter Schools From Federal Overreach Act\n- Co-sponsored H.R. 7461, the CBE Act of 2022\n- Co-sponsored H.R. 7031, the Change of Ownership and Conversion Improvement Act\n- Co-sponsored H.R. 6565, the Kids in Classes Act\n- Co-sponsored H.R. 6123, the Crucial Communism Teaching Act\n- Co-sponsored H.R. 5162, the CRT Transparency Act\n- Co-sponsored H.R. 682, the Reopen Schools Act\n- Co-sponsored H.R. 605, the Student Empowerment Act\n- Co-sponsored H.R. 1097, the CHOICE Act\n- Co-sponsored H.R. 3704, the Children Have Opportunities in Classrooms Everywhere Act\n- Co-sponsored H.R. 4967, the POST Act\n- Co-sponsored H.R. 4764, the No CRT for our Military Kids Act\n- Co-sponsored H.R. 3422, the Competency-Based Education Act\n- Co-sponsored H.R. 426, the Protection of Women and Girls in Sports Act of 2021\n## 2nd Amendment"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://burgess4utah.com/",
+   "saved": true,
+   "capture": {
+    "date": "2024-11-05",
+    "url": "https://web.archive.org/web/20241105185652/https://burgess4utah.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20241105185652/https://burgess4utah.com/",
+     "original": "https://burgess4utah.com/",
+     "date": "2024-11-05",
+     "title": "Burgess Owens for Congress",
+     "text": "Thank you for visiting my campaign website. If your intention was to visit my official House of Representatives website, please click here.\n## Strong Principles.\nAmerica First Leader.\n## America First Tenets\nBurgess is a principled conservative who fights for the 4 key tenets that makes America exceptional: Faith, Family, Free Markets, and Education.\n## ON THE"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105185701/https://burgess4utah.com/issues/",
+     "original": "https://burgess4utah.com/issues/",
+     "date": "2024-11-05",
+     "title": "Issues Archive - Burgess Owens",
+     "text": "## 2nd Amendment\nbusiness, finance, investment, saving and corruption concept - close up of dollar cash money and piggy bank on table"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105190137/https://burgess4utah.com/issues/balance-budget/",
+     "original": "https://burgess4utah.com/issues/balance-budget/",
+     "date": "2024-11-05",
+     "title": "Balance Budget - Burgess Owens",
+     "text": "## Balance Budget\nEvery person deserves the opportunity to pursue the American dream. The Biden administration’s policies are making that dream nearly impossible for the average American to achieve. Skyrocketing inflation, reckless government spending, and over-burdensome regulations are stifling innovation and preventing entrepreneurs from achieving success. I will continue to support legislation that empowers business owners, grows the economy, and allows hard-working Americans to keep more of the money they earn. I am proud to support legislation that addresses our current economic challenges, including:\n- Co-sponsored R 8655, the Responsible Education Assistance through Loan (REAL) Reforms Act\n- Co-sponsored H.R 7151, the Ensuring Sound Guidance (ESG) Act\n- Introduced the EXPORT Act of 2022 , legislation to level the playing field for small businesses, entrepreneurs, and innovators to compete internationally.\n- Co-sponsored H.R 6913, the Stop the Nosy Obsession with Online Payments Act of 2022 (SNOOP) Act\n- Co-sponsored H.R. 7628, the IMPROVE the SBA Act\n- Co-sponsored H.R. 2974, the Military Spouse Hiring Act\n- Co-sponsored H.R. 6629, the Informed Lawmaking to Combat Inflation Act\n- Co-sponsored H.R. 4568, the Entrepreneurs Need Timely Replenishment for Eating Establishments (ENTRÉE) Act\n- Co-sponsored H.R. 1284, the Fair and Open Competition Act\n- Co-sponsored H.R. 1980, the Working Families Flexibility Act\n- Co-sponsored H.R. 1745, the Developing Responsible Individuals for a Vibrant Economy Act\n- Supported H.Res. 1015, a resolution stating Congressional support for the step-up in tax basis and recognizing the contributions of family-owned farms and businesses.\n- Co-sponsored H.R. 5814, the Prohibiting Unrealized Capital Gains Taxation Act\n- Co-sponsored H.R. 1346, the Hospitality and Commerce Job Recovery Act\n- Co-sponsored H.R. 4608, the Growth and Opportunities Act of 2021\n- Co-sponsored H.R. 5178, the Truth in Employment Act\n- Co-sponsored H.R. 6016, the Fairness for Federal Contractors Act\n- Co-sponsored H.R. 6280, legislation to amend the Fair Labor Standards Act of 1938 to exempt certain employees engaged in outdoor recreational outfitting or guiding services from maximum hours requirements.\n## 2nd Amendment"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105190133/https://burgess4utah.com/issues/trafficking/",
+     "original": "https://burgess4utah.com/issues/trafficking/",
+     "date": "2024-11-05",
+     "title": "Trafficking - Burgess Owens",
+     "text": "## Trafficking\nSince the day I made the decision to run for office, it has been my goal to combat the terrible crime of human trafficking. Over 25 million people are victims of human trafficking worldwide, and the forced labor industry makes roughly $150 billion annually.\nCongress plays an important role in rooting out those criminals responsible for human trafficking and putting them behind bars, while also helping reintegrate survivors back into society with compassion and empathy.\nI am passionate about the multiple pieces of legislation I have supported to fight human trafficking, which include:\n- H.R. 8672, the Trafficking Survivors Relief Act\n- H.R. 6911, the No Travel For Traffickers Act\n- Co-sponsored H.R. 6544, the EARN IT Act\n- Co-sponsored H.R. 8061, the Eliminating Limits to Justice for Child Sex Abuse Victims Act\n- Co-sponsored H.R. 7181, the Human Trafficking Prevention Act\n- Co-sponsored H.R. 5884, the Child Rescue Act\n- Co-sponsored H.R. 6480, the Human Trafficking Awareness Training Act\n- Co-sponsored H.R. 1198, the End Child Exploitation Act\n- Co-sponsored H.R. 3996, the Empowering Law Enforcement to Fight Sex Trafficking Demand Act\n- Co-sponsored H.R. 1527, the Homeland Security Investigations Victims Assistance Act\n- Co-sponsored H.R. 5150, Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2021\n- Co-signed a letter to the Department of Health and Human Services regarding harms that may befall migrant children, including human trafficking, and demanded to know what the Department of Homeland Security is doing to protect them.\nIf you see signs of human trafficking, call the human trafficking hotline at 1-888-373- 7888 or visit humantraffickinghotline.org.\n## 2nd Amendment"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105190113/https://burgess4utah.com/issues/healthcare/",
+     "original": "https://burgess4utah.com/issues/healthcare/",
+     "date": "2024-11-05",
+     "title": "Healthcare - Burgess Owens",
+     "text": "## Healthcare\nI believe Utahns deserve health care that is affordable and accessible. I am proud to have co-sponsored and supported many pieces of legislation that reduce government red tape that adds extra layers of complexity and increases the cost of care. It is my goal to improve health care outcomes for all Utahns, and I will continue to support legislation that furthers that goal, including:\n- Co-sponsored H.R. 19, the Lower Costs, More Cures Act of 2021\n- Co-sponsored H.Res 1330, Sickle Cell Disease Awareness Resolution\n- Co-sponsored H.Res 404, the National DIPG Awareness Resolution\n- Co-sponsored H.R.7791, the Access to Baby Formula Act\n- Co-sponsored H.R. 2050, the Huntington’s Disease Disability Insurance Access Act\n- Co-sponsored H.R. 7346, the John W. Walsh Alpha-1 Home Infusion Act\n- Co-sponsored H.R. 2883, the Stop Stalling Access to Affordable Medication Act\n- Co-sponsored H.R. 341, the Telehealth Expansion Act\n- Co-sponsored H.R. 1332, the Telehealth Modernization Act\n- Co-sponsored H.R. 1474, the Alzheimer’s Caregiver Support Act\n- Co-sponsored H.R. 3738, the Medical Nutrition Equity Act\n- Co-sponsored H.R. 3733, the Essential Caregivers Act\n- Co-sponsored H.R. 6184, the Halt Fentanyl Act\n- Co-sponsored H.R. 3630, the Lymphedema Treatment Act of 2021\n- Co-sponsored a House Resolution under the Congressional Review Act (CRA) to halt President Biden’s harmful mandate for virtually all healthcare employees.\n## 2nd Amendment"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105190106/https://burgess4utah.com/issues/water/",
+     "original": "https://burgess4utah.com/issues/water/",
+     "date": "2024-11-05",
+     "title": "Water - Burgess Owens",
+     "text": "## Water\nUtah continues to face historic drought conditions that impact communities all across the state and threaten continued growth. We must work together at the Federal, State, and Local levels to take Utah’s water challenges head on through conservation efforts and innovation. I’m committed to finding new and innovative solutions to provide Utahns with more water security.\n- I co-led H.R 8839, the Great Salt Lake Recovery Act , legislation to study historic drought conditions and protect the long-term health of the Great Salt Lake in Utah.\n- I co-sponsored H.R. 4832, the Open Access Evapotranspiration Data Act , legislation to track water consumption, evaporation, and transpiration, ultimately improving water resources for Utahns.\n- I also co-sponsored H.R. 5435, the Saline Lake Ecosystems in the Great Basin States Program Act of 2021 , legislation to establish a Saline Lake Ecosystems in the Great Basin States Assessment and Monitoring Program.\n- I secured $23 million for the Central Utah Water Project, a major source of drinking water in the state and along the Wasatch Front.\n## 2nd Amendment"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105190101/https://burgess4utah.com/issues/immigration/",
+     "original": "https://burgess4utah.com/issues/immigration/",
+     "date": "2024-11-05",
+     "title": "Immigration - Burgess Owens",
+     "text": "## Immigration\nPresident Biden’s policies have created a national security and humanitarian crisis at our southern border. Democrat politicians have turned a blind eye as the crisis impacts communities all across the country. America’s national security should not be used as a political pawn to further an out-of-touch agenda. With record amounts of fentanyl pouring into our country at rates never seen before, we need to secure the border.\nI am proud to have cosponsored H.R. 6184, the Halt Fentanyl Act , legislation that would change the scheduling of fentanyl, allowing researchers to study the dangerous public health crisis caused by this deadly drug in our communities.\nI have also cosponsored H.R. 5854, the Illegal Immigrant Payoff Prohibition Act , legislation that prohibits payments of compromise settlements arising out of certain violations of the immigration laws.\nI cosponsored H.R. 1496, Sarah’s Law , a bill that would require an illegal alien present in the US charged with a crime resulting in the death or serious injury of another person to be immediately detained.\nI also co-authored a letter to Department of Homeland Security (DHS) Secretary Alejandro Mayorkas requesting information on how DHS plans to secure the border in light of lifting Title 42 expulsion authority.\nI am also proud to have co-sponsored H.R. 6122, the Protect American Taxpayer Dollars from Illegal Immigration Act , which would prevent the federal government from paying settlements to migrant families detained at the border.\n## 2nd Amendment"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105190131/https://burgess4utah.com/issues/taxes/",
+     "original": "https://burgess4utah.com/issues/taxes/",
+     "date": "2024-11-05",
+     "title": "Taxes - Burgess Owens",
+     "text": "## Taxes\nWe cannot tax and spend our way to prosperity. I am fiscally conservative and have proudly signed the Taxpayer Protection Pledge .\nI am proud to have co-sponsored the TCJA Permanency Act, legislation that makes permanent tax cuts for individuals and small businesses.\nWashington continually overspends, and thanks to Biden’s economic policies, families and small businesses are struggling with inflation and the highest living costs in 40 years. I will continue to support policies that allow Americans to keep more of their hard-earned money, while holding the Biden administration accountable for their wasteful spending of taxpayer funds.\n## 2nd Amendment"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105190127/https://burgess4utah.com/issues/educational-freedom/",
+     "original": "https://burgess4utah.com/issues/educational-freedom/",
+     "date": "2024-11-05",
+     "title": "Educational Freedom - Burgess Owens",
+     "text": "## Educational Freedom\nProper education is the key to the middle class and a prosperous future. Every student, no matter their zip code, race, or income level, deserves proper education. I am proud to be a member of the Education and Labor Committee and Ranking Member of the Early Childhood, Elementary, and Secondary Education Subcommittee. I am dedicated to improving our educational system for students’ future and the future for all.\nAs your Congressman, I have introduced and cosponsored multiple pieces of legislation relating to education, including:\n- Co-sponsored R. 6056, the Parents Bill of Rights Act\n- Co-sponsored H.R. 8137, the Educational Choice for Children Act\n- Introduced R. 8671, the RECOVER Act\n- Introduced R. 7942, the Securing Our Students Act\n- Introduced R. 4698, the Say No to Indoctrination Act\n- Introduced R. 3943, the Modernizing Financing of Early Care and Education in America Act\n- Introduced R. 889, the Education Freedom Scholarships and Opportunity Act\n- Co-sponsored R. 8655, the Responsible Education Assistance Through Loan Reforms Act\n- Co-sponsored R. 8150, the Keep Kids Fed Act\n- Co-sponsored H.R. 7525, the Protecting Charter Schools From Federal Overreach Act\n- Co-sponsored H.R. 7461, the CBE Act of 2022\n- Co-sponsored H.R. 7031, the Change of Ownership and Conversion Improvement Act\n- Co-sponsored H.R. 6565, the Kids in Classes Act\n- Co-sponsored H.R. 6123, the Crucial Communism Teaching Act\n- Co-sponsored H.R. 5162, the CRT Transparency Act\n- Co-sponsored H.R. 682, the Reopen Schools Act\n- Co-sponsored H.R. 605, the Student Empowerment Act\n- Co-sponsored H.R. 1097, the CHOICE Act\n- Co-sponsored H.R. 3704, the Children Have Opportunities in Classrooms Everywhere Act\n- Co-sponsored H.R. 4967, the POST Act\n- Co-sponsored H.R. 4764, the No CRT for our Military Kids Act\n- Co-sponsored H.R. 3422, the Competency-Based Education Act\n- Co-sponsored H.R. 426, the Protection of Women and Girls in Sports Act of 2021\n## 2nd Amendment"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2026,
+   "electionDay": "2026-11-03",
+   "site": "https://burgess4utah.com/",
+   "saved": true,
+   "capture": {
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103204120/https://burgess4utah.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20261103204120/https://burgess4utah.com/",
+     "original": "https://burgess4utah.com/",
+     "date": "2026-11-03",
+     "title": "Burgess Owens for Congress",
+     "text": "Thank you for visiting my campaign website. If your intention was to visit my official House of Representatives website, please click here.\n## Strong Principles.\nAmerica First Leader.\n## America First Tenets\nBurgess is a principled conservative who fights for the 4 key tenets that make America exceptional: Faith, Family, Free Markets, and Education.\n## ON THE"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103204141/https://burgess4utah.com/issues/",
+     "original": "https://burgess4utah.com/issues/",
+     "date": "2026-11-03",
+     "title": "Issues Archive - Burgess Owens",
+     "text": "## 2nd Amendment\nbusiness, finance, investment, saving and corruption concept - close up of dollar cash money and piggy bank on table"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103205531/https://burgess4utah.com/issues/balance-budget/",
+     "original": "https://burgess4utah.com/issues/balance-budget/",
+     "date": "2026-11-03",
+     "title": "Balance Budget - Burgess Owens",
+     "text": "## Balance Budget\nEvery person deserves the opportunity to pursue the American dream. The Biden administration’s policies are making that dream nearly impossible for the average American to achieve. Skyrocketing inflation, reckless government spending, and over-burdensome regulations are stifling innovation and preventing entrepreneurs from achieving success. I will continue to support legislation that empowers business owners, grows the economy, and allows hard-working Americans to keep more of the money they earn. I am proud to support legislation that addresses our current economic challenges, including:\n- Co-sponsored R 8655, the Responsible Education Assistance through Loan (REAL) Reforms Act\n- Co-sponsored H.R 7151, the Ensuring Sound Guidance (ESG) Act\n- Introduced the EXPORT Act of 2022 , legislation to level the playing field for small businesses, entrepreneurs, and innovators to compete internationally.\n- Co-sponsored H.R 6913, the Stop the Nosy Obsession with Online Payments Act of 2022 (SNOOP) Act\n- Co-sponsored H.R. 7628, the IMPROVE the SBA Act\n- Co-sponsored H.R. 2974, the Military Spouse Hiring Act\n- Co-sponsored H.R. 6629, the Informed Lawmaking to Combat Inflation Act\n- Co-sponsored H.R. 4568, the Entrepreneurs Need Timely Replenishment for Eating Establishments (ENTRÉE) Act\n- Co-sponsored H.R. 1284, the Fair and Open Competition Act\n- Co-sponsored H.R. 1980, the Working Families Flexibility Act\n- Co-sponsored H.R. 1745, the Developing Responsible Individuals for a Vibrant Economy Act\n- Supported H.Res. 1015, a resolution stating Congressional support for the step-up in tax basis and recognizing the contributions of family-owned farms and businesses.\n- Co-sponsored H.R. 5814, the Prohibiting Unrealized Capital Gains Taxation Act\n- Co-sponsored H.R. 1346, the Hospitality and Commerce Job Recovery Act\n- Co-sponsored H.R. 4608, the Growth and Opportunities Act of 2021\n- Co-sponsored H.R. 5178, the Truth in Employment Act\n- Co-sponsored H.R. 6016, the Fairness for Federal Contractors Act\n- Co-sponsored H.R. 6280, legislation to amend the Fair Labor Standards Act of 1938 to exempt certain employees engaged in outdoor recreational outfitting or guiding services from maximum hours requirements.\n## 2nd Amendment"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103205521/https://burgess4utah.com/issues/trafficking/",
+     "original": "https://burgess4utah.com/issues/trafficking/",
+     "date": "2026-11-03",
+     "title": "Trafficking - Burgess Owens",
+     "text": "## Trafficking\nSince the day I made the decision to run for office, it has been my goal to combat the terrible crime of human trafficking. Over 25 million people are victims of human trafficking worldwide, and the forced labor industry makes roughly $150 billion annually.\nCongress plays an important role in rooting out those criminals responsible for human trafficking and putting them behind bars, while also helping reintegrate survivors back into society with compassion and empathy.\nI am passionate about the multiple pieces of legislation I have supported to fight human trafficking, which include:\n- H.R. 8672, the Trafficking Survivors Relief Act\n- H.R. 6911, the No Travel For Traffickers Act\n- Co-sponsored H.R. 6544, the EARN IT Act\n- Co-sponsored H.R. 8061, the Eliminating Limits to Justice for Child Sex Abuse Victims Act\n- Co-sponsored H.R. 7181, the Human Trafficking Prevention Act\n- Co-sponsored H.R. 5884, the Child Rescue Act\n- Co-sponsored H.R. 6480, the Human Trafficking Awareness Training Act\n- Co-sponsored H.R. 1198, the End Child Exploitation Act\n- Co-sponsored H.R. 3996, the Empowering Law Enforcement to Fight Sex Trafficking Demand Act\n- Co-sponsored H.R. 1527, the Homeland Security Investigations Victims Assistance Act\n- Co-sponsored H.R. 5150, Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2021\n- Co-signed a letter to the Department of Health and Human Services regarding harms that may befall migrant children, including human trafficking, and demanded to know what the Department of Homeland Security is doing to protect them.\nIf you see signs of human trafficking, call the human trafficking hotline at 1-888-373- 7888 or visit humantraffickinghotline.org.\n## 2nd Amendment"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103205543/https://burgess4utah.com/issues/healthcare/",
+     "original": "https://burgess4utah.com/issues/healthcare/",
+     "date": "2026-11-03",
+     "title": "Healthcare - Burgess Owens",
+     "text": "## Healthcare\nI believe Utahns deserve health care that is affordable and accessible. I am proud to have co-sponsored and supported many pieces of legislation that reduce government red tape that adds extra layers of complexity and increases the cost of care. It is my goal to improve health care outcomes for all Utahns, and I will continue to support legislation that furthers that goal, including:\n- Co-sponsored H.R. 19, the Lower Costs, More Cures Act of 2021\n- Co-sponsored H.Res 1330, Sickle Cell Disease Awareness Resolution\n- Co-sponsored H.Res 404, the National DIPG Awareness Resolution\n- Co-sponsored H.R.7791, the Access to Baby Formula Act\n- Co-sponsored H.R. 2050, the Huntington’s Disease Disability Insurance Access Act\n- Co-sponsored H.R. 7346, the John W. Walsh Alpha-1 Home Infusion Act\n- Co-sponsored H.R. 2883, the Stop Stalling Access to Affordable Medication Act\n- Co-sponsored H.R. 341, the Telehealth Expansion Act\n- Co-sponsored H.R. 1332, the Telehealth Modernization Act\n- Co-sponsored H.R. 1474, the Alzheimer’s Caregiver Support Act\n- Co-sponsored H.R. 3738, the Medical Nutrition Equity Act\n- Co-sponsored H.R. 3733, the Essential Caregivers Act\n- Co-sponsored H.R. 6184, the Halt Fentanyl Act\n- Co-sponsored H.R. 3630, the Lymphedema Treatment Act of 2021\n- Co-sponsored a House Resolution under the Congressional Review Act (CRA) to halt President Biden’s harmful mandate for virtually all healthcare employees.\n## 2nd Amendment"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103205514/https://burgess4utah.com/issues/water/",
+     "original": "https://burgess4utah.com/issues/water/",
+     "date": "2026-11-03",
+     "title": "Water - Burgess Owens",
+     "text": "## Water\nUtah continues to face historic drought conditions that impact communities all across the state and threaten continued growth. We must work together at the Federal, State, and Local levels to take Utah’s water challenges head on through conservation efforts and innovation. I’m committed to finding new and innovative solutions to provide Utahns with more water security.\n- I co-led H.R 8839, the Great Salt Lake Recovery Act , legislation to study historic drought conditions and protect the long-term health of the Great Salt Lake in Utah.\n- I co-sponsored H.R. 4832, the Open Access Evapotranspiration Data Act , legislation to track water consumption, evaporation, and transpiration, ultimately improving water resources for Utahns.\n- I also co-sponsored H.R. 5435, the Saline Lake Ecosystems in the Great Basin States Program Act of 2021 , legislation to establish a Saline Lake Ecosystems in the Great Basin States Assessment and Monitoring Program.\n- I secured $23 million for the Central Utah Water Project, a major source of drinking water in the state and along the Wasatch Front.\n## 2nd Amendment"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103205526/https://burgess4utah.com/issues/immigration/",
+     "original": "https://burgess4utah.com/issues/immigration/",
+     "date": "2026-11-03",
+     "title": "Immigration - Burgess Owens",
+     "text": "## Immigration\nPresident Biden’s policies have created a national security and humanitarian crisis at our southern border. Democrat politicians have turned a blind eye as the crisis impacts communities all across the country. America’s national security should not be used as a political pawn to further an out-of-touch agenda. With record amounts of fentanyl pouring into our country at rates never seen before, we need to secure the border.\nI am proud to have cosponsored H.R. 6184, the Halt Fentanyl Act , legislation that would change the scheduling of fentanyl, allowing researchers to study the dangerous public health crisis caused by this deadly drug in our communities.\nI have also cosponsored H.R. 5854, the Illegal Immigrant Payoff Prohibition Act , legislation that prohibits payments of compromise settlements arising out of certain violations of the immigration laws.\nI cosponsored H.R. 1496, Sarah’s Law , a bill that would require an illegal alien present in the US charged with a crime resulting in the death or serious injury of another person to be immediately detained.\nI also co-authored a letter to Department of Homeland Security (DHS) Secretary Alejandro Mayorkas requesting information on how DHS plans to secure the border in light of lifting Title 42 expulsion authority.\nI am also proud to have co-sponsored H.R. 6122, the Protect American Taxpayer Dollars from Illegal Immigration Act , which would prevent the federal government from paying settlements to migrant families detained at the border.\n## 2nd Amendment"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103205542/https://burgess4utah.com/issues/taxes/",
+     "original": "https://burgess4utah.com/issues/taxes/",
+     "date": "2026-11-03",
+     "title": "Taxes - Burgess Owens",
+     "text": "## Taxes\nWe cannot tax and spend our way to prosperity. I am fiscally conservative and have proudly signed the Taxpayer Protection Pledge .\nI am proud to have co-sponsored the TCJA Permanency Act, legislation that makes permanent tax cuts for individuals and small businesses.\nWashington continually overspends, and thanks to Biden’s economic policies, families and small businesses are struggling with inflation and the highest living costs in 40 years. I will continue to support policies that allow Americans to keep more of their hard-earned money, while holding the Biden administration accountable for their wasteful spending of taxpayer funds.\n## 2nd Amendment"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103205516/https://burgess4utah.com/issues/educational-freedom/",
+     "original": "https://burgess4utah.com/issues/educational-freedom/",
+     "date": "2026-11-03",
+     "title": "Educational Freedom - Burgess Owens",
+     "text": "## Educational Freedom\nProper education is the key to the middle class and a prosperous future. Every student, no matter their zip code, race, or income level, deserves proper education. I am proud to be a member of the Education and Labor Committee and Ranking Member of the Early Childhood, Elementary, and Secondary Education Subcommittee. I am dedicated to improving our educational system for students’ future and the future for all.\nAs your Congressman, I have introduced and cosponsored multiple pieces of legislation relating to education, including:\n- Co-sponsored R. 6056, the Parents Bill of Rights Act\n- Co-sponsored H.R. 8137, the Educational Choice for Children Act\n- Introduced R. 8671, the RECOVER Act\n- Introduced R. 7942, the Securing Our Students Act\n- Introduced R. 4698, the Say No to Indoctrination Act\n- Introduced R. 3943, the Modernizing Financing of Early Care and Education in America Act\n- Introduced R. 889, the Education Freedom Scholarships and Opportunity Act\n- Co-sponsored R. 8655, the Responsible Education Assistance Through Loan Reforms Act\n- Co-sponsored R. 8150, the Keep Kids Fed Act\n- Co-sponsored H.R. 7525, the Protecting Charter Schools From Federal Overreach Act\n- Co-sponsored H.R. 7461, the CBE Act of 2022\n- Co-sponsored H.R. 7031, the Change of Ownership and Conversion Improvement Act\n- Co-sponsored H.R. 6565, the Kids in Classes Act\n- Co-sponsored H.R. 6123, the Crucial Communism Teaching Act\n- Co-sponsored H.R. 5162, the CRT Transparency Act\n- Co-sponsored H.R. 682, the Reopen Schools Act\n- Co-sponsored H.R. 605, the Student Empowerment Act\n- Co-sponsored H.R. 1097, the CHOICE Act\n- Co-sponsored H.R. 3704, the Children Have Opportunities in Classrooms Everywhere Act\n- Co-sponsored H.R. 4967, the POST Act\n- Co-sponsored H.R. 4764, the No CRT for our Military Kids Act\n- Co-sponsored H.R. 3422, the Competency-Based Education Act\n- Co-sponsored H.R. 426, the Protection of Women and Girls in Sports Act of 2021\n## 2nd Amendment"
+    }
+   ],
+   "posts": []
+  }
+ ]
+}

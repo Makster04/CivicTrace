@@ -5,7 +5,7 @@
  "built": "2026-11-26",
  "counts": {
   "bills": 392,
-  "votes": 101
+  "votes": 200
  },
  "bills": [
   {
@@ -1427,12 +1427,19 @@
    "session": "2025-2026 Regular Session",
    "year": "2025",
    "identifier": "SB149",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Tuition Equalization Grants at Private Colleges and Universities; definition of approved school; revise",
+   "role": "sponsor",
+   "date": "2025-04-30",
    "url": "https://legiscan.com/GA/bill/SB149/2025",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-03-25",
+     "motion": "Passage: House Vote #304",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-SB149-2025"
   },
   {
@@ -1440,12 +1447,19 @@
    "session": "2025-2026 Regular Session",
    "year": "2025",
    "identifier": "SB193",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "State Board of the Technical College System of Georgia; establish the adult workforce high school diploma program; authorize",
+   "role": "sponsor",
+   "date": "2025-04-28",
    "url": "https://legiscan.com/GA/bill/SB193/2025",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-03-25",
+     "motion": "Passage: House Vote #303",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-SB193-2025"
   },
   {
@@ -2991,12 +3005,19 @@
    "session": "2023 Special Session",
    "year": "2023",
    "identifier": "HB2",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Barrow County; Board of Education; filling vacancies; revise a provision",
+   "role": "sponsor",
+   "date": "2023-12-18",
    "url": "https://legiscan.com/GA/bill/HB2/2023",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-12-04",
+     "motion": "Local Calendar : House Vote #9",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB2-2023"
   },
   {
@@ -3004,12 +3025,25 @@
    "session": "2023-2024 Regular Session",
    "year": "2023",
    "identifier": "HB451",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Public officers and employees; supplemental, illness-specific insurance for certain first responders with occupational post-traumatic stress disorder; require provision",
+   "role": "sponsor",
+   "date": "2024-05-01",
    "url": "https://legiscan.com/GA/bill/HB451/2023",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2024-02-27",
+     "motion": "Passage: House Vote #562",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2024-03-28",
+     "motion": "Agree To Senate Substitute: House Vote #836",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB451-2023"
   },
   {
@@ -3017,9 +3051,9 @@
    "session": "2023 Special Session",
    "year": "2023",
    "identifier": "HR17",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Blechinger, Linda; outstanding public service; commend",
+   "role": "sponsor",
+   "date": "2023-12-01",
    "url": "https://legiscan.com/GA/bill/HR17/2023",
    "source": "LegiScan",
    "votes": [],
@@ -3030,9 +3064,9 @@
    "session": "2023 Special Session",
    "year": "2023",
    "identifier": "HR18",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Evans, Power; commend",
+   "role": "sponsor",
+   "date": "2023-12-01",
    "url": "https://legiscan.com/GA/bill/HR18/2023",
    "source": "LegiScan",
    "votes": [],
@@ -3043,12 +3077,19 @@
    "session": "2023-2024 Regular Session",
    "year": "2023",
    "identifier": "SB215",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Public Records; personal information of public employees; protect from public disclosure",
+   "role": "sponsor",
+   "date": "2023-04-26",
    "url": "https://legiscan.com/GA/bill/SB215/2023",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-03-23",
+     "motion": "Passage: House Vote #291",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-SB215-2023"
   },
   {
@@ -3056,12 +3097,31 @@
    "session": "2023-2024 Regular Session",
    "year": "2023",
    "identifier": "SB222",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Primaries and Elections; all costs and expenses relating to election administration are paid for with lawfully appropriate public funds; provide",
+   "role": "sponsor",
+   "date": "2023-05-03",
    "url": "https://legiscan.com/GA/bill/SB222/2023",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-03-27",
+     "motion": "Table: House Vote #332",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2023-03-27",
+     "motion": "Agree To Committee Report: House Vote #333",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-03-27",
+     "motion": "Passage: House Vote #334",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-SB222-2023"
   },
   {
@@ -3069,12 +3129,19 @@
    "session": "2023-2024 Regular Session",
    "year": "2023",
    "identifier": "SB324",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "State Printing and Documents; a victim centered address confidentiality program; provide",
+   "role": "sponsor",
+   "date": "2024-05-06",
    "url": "https://legiscan.com/GA/bill/SB324/2023",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2024-03-21",
+     "motion": "Passage: House Vote #758",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-SB324-2023"
   },
   {
@@ -3082,12 +3149,19 @@
    "session": "2023-2024 Regular Session",
    "year": "2023",
    "identifier": "SB454",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Alimony and Child Support; guidelines for child support award calculations; provide",
+   "role": "sponsor",
+   "date": "2024-05-06",
    "url": "https://legiscan.com/GA/bill/SB454/2023",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2024-03-18",
+     "motion": "Passage: House Vote #711",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-SB454-2023"
   },
   {
@@ -3095,12 +3169,19 @@
    "session": "2023-2024 Regular Session",
    "year": "2023",
    "identifier": "SB472",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "\"Combating Organized Retail Crime Act\"; enact",
+   "role": "sponsor",
+   "date": "2024-05-06",
    "url": "https://legiscan.com/GA/bill/SB472/2023",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2024-03-21",
+     "motion": "Passage: House Vote #732",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-SB472-2023"
   },
   {
@@ -3108,12 +3189,31 @@
    "session": "2023-2024 Regular Session",
    "year": "2023",
    "identifier": "SB63",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Bonds and Recognizances; setting of bonds and schedules of bails; provide",
+   "role": "sponsor",
+   "date": "2024-05-01",
    "url": "https://legiscan.com/GA/bill/SB63/2023",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-03-29",
+     "motion": "Passage: House Vote #339",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-03-29",
+     "motion": "Reconsider: House Vote #340",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2024-02-06",
+     "motion": "Adopt Ccr: House Vote #429",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-SB63-2023"
   },
   {
@@ -3121,12 +3221,19 @@
    "session": "2023-2024 Regular Session",
    "year": "2023",
    "identifier": "SB91",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Workers' Compensation; the time period for the dissolution of the Subsequent Injury Trust Fund; extend",
+   "role": "sponsor",
+   "date": "2023-05-01",
    "url": "https://legiscan.com/GA/bill/SB91/2023",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-03-23",
+     "motion": "Passage: House Vote #275",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-SB91-2023"
   },
   {
@@ -3474,9 +3581,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB1010",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Georgia Classic Center Authority Act; enact",
+   "role": "sponsor",
+   "date": "2022-01-25",
    "url": "https://legiscan.com/GA/bill/HB1010/2021",
    "source": "LegiScan",
    "votes": [],
@@ -3487,9 +3594,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB1133",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Public Service Commission; authority and jurisdiction; provisions",
+   "role": "sponsor",
+   "date": "2022-02-01",
    "url": "https://legiscan.com/GA/bill/HB1133/2021",
    "source": "LegiScan",
    "votes": [],
@@ -3500,12 +3607,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB1184",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Education; college entrance exam to public school students in grade 11; require administration",
+   "role": "sponsor",
+   "date": "2022-03-15",
    "url": "https://legiscan.com/GA/bill/HB1184/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2022-03-15",
+     "motion": "Passage: House Vote #731",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB1184-2021"
   },
   {
@@ -3513,12 +3627,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB1192",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Social services; treatment services under Medicaid to persons with HIV; provisions",
+   "role": "sponsor",
+   "date": "2022-02-22",
    "url": "https://legiscan.com/GA/bill/HB1192/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2022-02-22",
+     "motion": "Passage: House Vote #547",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB1192-2021"
   },
   {
@@ -3526,12 +3647,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB129",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Sheriffs; compensation; modify certain provisions",
+   "role": "sponsor",
+   "date": "2021-04-01",
    "url": "https://legiscan.com/GA/bill/HB129/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-02-11",
+     "motion": "Passage: House Vote #39",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB129-2021"
   },
   {
@@ -3539,12 +3667,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB1319",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Georgia Student Finance Authority; provide for Georgia LEO Scholarship grant",
+   "role": "sponsor",
+   "date": "2022-03-08",
    "url": "https://legiscan.com/GA/bill/HB1319/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2022-03-08",
+     "motion": "Passage: House Vote #630",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB1319-2021"
   },
   {
@@ -3552,12 +3687,25 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB141",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Criminal procedure; awards made from Georgia Crime Victims Emergency Fund to medical service providers; provide requirements",
+   "role": "sponsor",
+   "date": "2021-05-06",
    "url": "https://legiscan.com/GA/bill/HB141/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-02-25",
+     "motion": "Passage: House Vote #101",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-31",
+     "motion": "Agree Sen Sub: House Vote #368",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB141-2021"
   },
   {
@@ -3565,9 +3713,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB1434",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Excise tax; rooms, lodgings, and accommodations; provide exemption from county and municipal excise taxes for charges paid by hotel/motel vouchers",
+   "role": "sponsor",
+   "date": "2022-02-24",
    "url": "https://legiscan.com/GA/bill/HB1434/2021",
    "source": "LegiScan",
    "votes": [],
@@ -3578,12 +3726,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB1443",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Mobile food service establishments; operate in county of origin or other counties without an additional permit; provide",
+   "role": "sponsor",
+   "date": "2022-05-05",
    "url": "https://legiscan.com/GA/bill/HB1443/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2022-03-15",
+     "motion": "Passage: House Vote #689",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB1443-2021"
   },
   {
@@ -3591,12 +3746,25 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB146",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Public officers and employees; paid parental leave for eligible state employees and eligible local board of education employees; provide",
+   "role": "sponsor",
+   "date": "2021-05-05",
    "url": "https://legiscan.com/GA/bill/HB146/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-02-16",
+     "motion": "Passage: House Vote #43",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-29",
+     "motion": "Agree Sen Sub: House Vote #326",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB146-2021"
   },
   {
@@ -3604,12 +3772,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB1496",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Animals; sheriff impounding livestock running at large to donate livestock to an animal rescue organization or private individual; authorize",
+   "role": "sponsor",
+   "date": "2022-03-15",
    "url": "https://legiscan.com/GA/bill/HB1496/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2022-03-15",
+     "motion": "Passage: House Vote #698",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB1496-2021"
   },
   {
@@ -3617,9 +3792,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB1502",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Motor vehicles and traffic; persons convicted of driving under the influence reimburse jurisdiction that incurred costs of testing; require",
+   "role": "sponsor",
+   "date": "2022-03-03",
    "url": "https://legiscan.com/GA/bill/HB1502/2021",
    "source": "LegiScan",
    "votes": [],
@@ -3630,9 +3805,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB1508",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Juvenile Code; termination of parental rights involving parental incapacity and child maltreatment; expedite and prioritize processes",
+   "role": "sponsor",
+   "date": "2022-03-03",
    "url": "https://legiscan.com/GA/bill/HB1508/2021",
    "source": "LegiScan",
    "votes": [],
@@ -3643,12 +3818,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB152",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Postsecondary education; exemption applicable to certain institutions operating on military installations or bases; revise provisions",
+   "role": "sponsor",
+   "date": "2021-05-06",
    "url": "https://legiscan.com/GA/bill/HB152/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-02-26",
+     "motion": "Passage: House Vote #110",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB152-2021"
   },
   {
@@ -3656,12 +3838,25 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB153",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Fair Business Practices Act of 1975; solicitations of services for corporate filings required by the Secretary of State; provide for requirements",
+   "role": "sponsor",
+   "date": "2021-05-06",
    "url": "https://legiscan.com/GA/bill/HB153/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-02-10",
+     "motion": "Passage: House Vote #30",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-31",
+     "motion": "Agree Sen Sub: House Vote #369",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB153-2021"
   },
   {
@@ -3669,12 +3864,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB163",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Community Health, Department of; submit state plan amendment to implement express lane enrollment in Medicaid; direct",
+   "role": "sponsor",
+   "date": "2021-05-04",
    "url": "https://legiscan.com/GA/bill/HB163/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-02-16",
+     "motion": "Passage: House Vote #48",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB163-2021"
   },
   {
@@ -3682,12 +3884,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB174",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Motor vehicles; federal regulations regarding safe operation of motor carriers and commercial motor vehicles; update reference date",
+   "role": "sponsor",
+   "date": "2021-05-06",
    "url": "https://legiscan.com/GA/bill/HB174/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-02-09",
+     "motion": "Passage: House Vote #26",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB174-2021"
   },
   {
@@ -3695,9 +3904,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB178",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Domestic relations; victims of human trafficking may petition for name change under seal; provide",
+   "role": "sponsor",
+   "date": "2021-01-28",
    "url": "https://legiscan.com/GA/bill/HB178/2021",
    "source": "LegiScan",
    "votes": [],
@@ -3708,12 +3917,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB223",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Jackson County; board of elections and registration; provide authority to act in certain situations",
+   "role": "sponsor",
+   "date": "2021-05-03",
    "url": "https://legiscan.com/GA/bill/HB223/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-02-23",
+     "motion": "Local Calendar: House Vote #73",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB223-2021"
   },
   {
@@ -3721,9 +3937,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB229",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Fair Business Practices Act of 1975; certain actions by digital application distribution platforms with regard to application store processing services; prohibit",
+   "role": "sponsor",
+   "date": "2021-02-01",
    "url": "https://legiscan.com/GA/bill/HB229/2021",
    "source": "LegiScan",
    "votes": [],
@@ -3734,12 +3950,25 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB231",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Crimes and offenses; victims of stalking; expand applicability of protective orders",
+   "role": "sponsor",
+   "date": "2021-05-10",
    "url": "https://legiscan.com/GA/bill/HB231/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-03-08",
+     "motion": "Passage: House Vote #211",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-31",
+     "motion": "Agree Sen Sub: House Vote #381",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB231-2021"
   },
   {
@@ -3747,12 +3976,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB241",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; revise meaning of property insurance; change parameters under which certain contracts or agreements may be canceled",
+   "role": "sponsor",
+   "date": "2021-05-03",
    "url": "https://legiscan.com/GA/bill/HB241/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-02-23",
+     "motion": "Passage: House Vote #84",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB241-2021"
   },
   {
@@ -3760,12 +3996,25 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB245",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Professions and businesses; podiatry; amend a provision relating to fingerprint and criminal background checks",
+   "role": "sponsor",
+   "date": "2021-05-04",
    "url": "https://legiscan.com/GA/bill/HB245/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-02-23",
+     "motion": "Passage: House Vote #74",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-31",
+     "motion": "Agree Sen Sub: House Vote #380",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB245-2021"
   },
   {
@@ -3773,12 +4022,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB272",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Juvenile Code; juvenile court to include children who are under 18 years of age; change jurisdiction",
+   "role": "sponsor",
+   "date": "2021-03-08",
    "url": "https://legiscan.com/GA/bill/HB272/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-03-08",
+     "motion": "Passage: House Vote #218",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB272-2021"
   },
   {
@@ -3786,12 +4042,25 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB286",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Local government; restrict ability of county governing authorities to reduce funding for county police departments",
+   "role": "sponsor",
+   "date": "2021-05-07",
    "url": "https://legiscan.com/GA/bill/HB286/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-02-24",
+     "motion": "Passage: House Vote #93",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-31",
+     "motion": "Agree Sen Sub: House Vote #372",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB286-2021"
   },
   {
@@ -3799,12 +4068,25 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB307",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Georgia Telehealth Act; revise",
+   "role": "sponsor",
+   "date": "2021-05-04",
    "url": "https://legiscan.com/GA/bill/HB307/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-02-22",
+     "motion": "Passage: House Vote #64",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-31",
+     "motion": "Agree Sen Sub: House Vote #385",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB307-2021"
   },
   {
@@ -3812,12 +4094,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB316",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Pharmacies; increase pharmacist to pharmacy technician ratio for providing direct supervision at any time",
+   "role": "sponsor",
+   "date": "2021-04-21",
    "url": "https://legiscan.com/GA/bill/HB316/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-03-05",
+     "motion": "Passage: House Vote #178",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB316-2021"
   },
   {
@@ -3825,9 +4114,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB323",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Juvenile Code; termination of parental rights in certain cases; expedite and prioritize processes",
+   "role": "sponsor",
+   "date": "2021-02-04",
    "url": "https://legiscan.com/GA/bill/HB323/2021",
    "source": "LegiScan",
    "votes": [],
@@ -3838,9 +4127,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB324",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Courts; interested parties may intervene and participate in dependency proceedings under certain circumstances; provide",
+   "role": "sponsor",
+   "date": "2021-02-04",
    "url": "https://legiscan.com/GA/bill/HB324/2021",
    "source": "LegiScan",
    "votes": [],
@@ -3851,9 +4140,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB330",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Motor vehicles; drivers' licenses; provide waiver of reinstatement and restoration fees for certain persons",
+   "role": "sponsor",
+   "date": "2021-02-08",
    "url": "https://legiscan.com/GA/bill/HB330/2021",
    "source": "LegiScan",
    "votes": [],
@@ -3864,12 +4153,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB355",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Georgia Carbon Sequestration Registry; inclusion of building products in construction; provisions",
+   "role": "sponsor",
+   "date": "2021-05-07",
    "url": "https://legiscan.com/GA/bill/HB355/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-03-03",
+     "motion": "Passage: House Vote #143",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB355-2021"
   },
   {
@@ -3877,12 +4173,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB374",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Sales and use tax; local authorities providing public water or sewer service; exempt",
+   "role": "sponsor",
+   "date": "2021-05-06",
    "url": "https://legiscan.com/GA/bill/HB374/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-02-23",
+     "motion": "Passage: House Vote #80",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB374-2021"
   },
   {
@@ -3890,9 +4193,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB403",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Georgia Child Advocate for the Protection of Children Act; revise duties",
+   "role": "sponsor",
+   "date": "2021-02-10",
    "url": "https://legiscan.com/GA/bill/HB403/2021",
    "source": "LegiScan",
    "votes": [],
@@ -3903,12 +4206,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB450",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Low THC Oil Patient Registry; authorize Department of Public Health to release deidentified data to government entities for research",
+   "role": "sponsor",
+   "date": "2021-03-05",
    "url": "https://legiscan.com/GA/bill/HB450/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-03-05",
+     "motion": "Passage: House Vote #176",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB450-2021"
   },
   {
@@ -3916,12 +4226,25 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB454",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; certain coverage requirements concerning providers that become out-of-network during a plan year; provide",
+   "role": "sponsor",
+   "date": "2021-05-04",
    "url": "https://legiscan.com/GA/bill/HB454/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-03-08",
+     "motion": "Passage: House Vote #224",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-31",
+     "motion": "Agree Sen Sub: House Vote #436",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB454-2021"
   },
   {
@@ -3929,12 +4252,25 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB458",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Georgia Composite Medical Board; require certain training relating to sexual misconduct for members",
+   "role": "sponsor",
+   "date": "2021-05-10",
    "url": "https://legiscan.com/GA/bill/HB458/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-02-26",
+     "motion": "Passage: House Vote #106",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-31",
+     "motion": "Agree Sen Sub: House Vote #391",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB458-2021"
   },
   {
@@ -3942,12 +4278,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB509",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; require certain insurers to make at least one reasonably priced comprehensive major medical health insurance policy available",
+   "role": "sponsor",
+   "date": "2021-05-06",
    "url": "https://legiscan.com/GA/bill/HB509/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-02-26",
+     "motion": "Passage: House Vote #117",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB509-2021"
   },
   {
@@ -3955,9 +4298,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB510",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Income tax; provide for a nonrefundable earned income tax credit",
+   "role": "sponsor",
+   "date": "2021-02-17",
    "url": "https://legiscan.com/GA/bill/HB510/2021",
    "source": "LegiScan",
    "votes": [],
@@ -3968,9 +4311,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB561",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Condominiums; bulk owners; termination agreements; provisions",
+   "role": "sponsor",
+   "date": "2021-02-18",
    "url": "https://legiscan.com/GA/bill/HB561/2021",
    "source": "LegiScan",
    "votes": [],
@@ -3981,9 +4324,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB64",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Elections; manner of handling the death of a candidate prior to a nonpartisan election; provide",
+   "role": "sponsor",
+   "date": "2021-01-12",
    "url": "https://legiscan.com/GA/bill/HB64/2021",
    "source": "LegiScan",
    "votes": [],
@@ -3994,9 +4337,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB65",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Elections; date of nonpartisan general elections for certain offices; change",
+   "role": "sponsor",
+   "date": "2021-01-12",
    "url": "https://legiscan.com/GA/bill/HB65/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4007,12 +4350,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB689",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Georgia Crime Information Center; persons who are victims of an offense of trafficking may petition the clerk of court to have sealed certain criminal history record information; provide",
+   "role": "sponsor",
+   "date": "2022-03-11",
    "url": "https://legiscan.com/GA/bill/HB689/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2022-03-11",
+     "motion": "Passage: House Vote #664",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB689-2021"
   },
   {
@@ -4020,9 +4370,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB821",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Income tax; Georgia taxpayers to make certain voluntary contributions to Georgia Council for the Arts; authorize",
+   "role": "sponsor",
+   "date": "2021-03-23",
    "url": "https://legiscan.com/GA/bill/HB821/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4033,12 +4383,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB876",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Barrow County; Board of Education; change composition of districts",
+   "role": "sponsor",
+   "date": "2022-01-31",
    "url": "https://legiscan.com/GA/bill/HB876/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2022-01-24",
+     "motion": "Local Calendar Without Hb881 & Hb890: House Vote #451",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB876-2021"
   },
   {
@@ -4046,12 +4403,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HB877",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Barrow County; Board of Commissioners; change composition of districts",
+   "role": "sponsor",
+   "date": "2022-01-31",
    "url": "https://legiscan.com/GA/bill/HB877/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2022-01-24",
+     "motion": "Local Calendar Without Hb881 & Hb890: House Vote #451",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB877-2021"
   },
   {
@@ -4059,9 +4423,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR1042",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "House Study Committee on Unsheltered Homelessness; create",
+   "role": "sponsor",
+   "date": "2022-03-18",
    "url": "https://legiscan.com/GA/bill/HR1042/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4072,9 +4436,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR1059",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Young Men's Christian Association of Athens, Georgia; 165 years of service; commend",
+   "role": "sponsor",
+   "date": "2022-03-22",
    "url": "https://legiscan.com/GA/bill/HR1059/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4085,9 +4449,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR113",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Family and Consumer Sciences; commend",
+   "role": "sponsor",
+   "date": "2021-02-08",
    "url": "https://legiscan.com/GA/bill/HR113/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4098,9 +4462,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR114",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Ga. Recyclers Association, the Ga. Recycling Coalition, & the Institute of Scrap Recycling Industries & their employees; essential part of the supply chain process needed for manufacturing; economic contributions to Georgia; commend",
+   "role": "sponsor",
+   "date": "2021-02-08",
    "url": "https://legiscan.com/GA/bill/HR114/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4111,9 +4475,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR1210",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Shepherd, Dr. J. Marshall; 2022 SEC Professor of the Year; commend",
+   "role": "sponsor",
+   "date": "2022-04-01",
    "url": "https://legiscan.com/GA/bill/HR1210/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4124,9 +4488,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR134",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "McGarity, Greg; decade of outstanding leadership as the J. Reid Parker director of athletics at the University of Georgia; commend",
+   "role": "sponsor",
+   "date": "2021-02-10",
    "url": "https://legiscan.com/GA/bill/HR134/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4137,9 +4501,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR155",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "State Restaurant Day at the state capitol; February 17, 2021; recognize",
+   "role": "sponsor",
+   "date": "2021-02-11",
    "url": "https://legiscan.com/GA/bill/HR155/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4150,9 +4514,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR175",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Berry, Scott; outstanding career of public service and leadership as Oconee County sheriff for over 27 years; commend",
+   "role": "sponsor",
+   "date": "2021-02-17",
    "url": "https://legiscan.com/GA/bill/HR175/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4163,9 +4527,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR177",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Edwards, Ira; serving the Athens community for two decades as sheriff of Athens-Clarke County; commend",
+   "role": "sponsor",
+   "date": "2021-02-17",
    "url": "https://legiscan.com/GA/bill/HR177/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4176,9 +4540,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR178",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Oconee State Bank; 60 years of operation and serving the Oconee County community; commend",
+   "role": "sponsor",
+   "date": "2021-02-17",
    "url": "https://legiscan.com/GA/bill/HR178/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4189,9 +4553,9 @@
    "session": "2021 Special Session",
    "year": "2021",
    "identifier": "HR18",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Hoard, Kathy; grand occasion of her 70th birthday; commend",
+   "role": "sponsor",
+   "date": "2021-11-10",
    "url": "https://legiscan.com/GA/bill/HR18/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4202,9 +4566,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR22",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Judy Hill Loftin; LPC Memorial Interchange; Barrow County; dedicate",
+   "role": "sponsor",
+   "date": "2021-01-14",
    "url": "https://legiscan.com/GA/bill/HR22/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4215,9 +4579,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR347",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "National Groundwater Awareness Week in Georgia; March 7-13, 2021; recognize",
+   "role": "sponsor",
+   "date": "2021-03-08",
    "url": "https://legiscan.com/GA/bill/HR347/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4228,9 +4592,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR428",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "House Study Committee on Mental Health and Substance Use Disorder; create",
+   "role": "sponsor",
+   "date": "2021-03-22",
    "url": "https://legiscan.com/GA/bill/HR428/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4241,9 +4605,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR466",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Fleming, Hailey Alford, Sr.; condolences",
+   "role": "sponsor",
+   "date": "2021-03-23",
    "url": "https://legiscan.com/GA/bill/HR466/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4254,9 +4618,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR497",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Prince Avenue Christian football team; winning the GHSA Single A Private Varsity Football State Championship; commend",
+   "role": "sponsor",
+   "date": "2021-03-25",
    "url": "https://legiscan.com/GA/bill/HR497/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4267,9 +4631,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR498",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "McBee, Mary Louise; years of leadership as a University of Georgia administrator and state legislator; condolences",
+   "role": "sponsor",
+   "date": "2021-03-25",
    "url": "https://legiscan.com/GA/bill/HR498/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4280,9 +4644,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR534",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "University Cancer and Blood Center Athens-Clarke County Medical Oncology Clinic; outstanding public service and volunteerism in administering the COVID-19 vaccine; commend",
+   "role": "sponsor",
+   "date": "2021-03-31",
    "url": "https://legiscan.com/GA/bill/HR534/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4293,9 +4657,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR535",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "King, Horace; trailblazing Georgia Bulldogs football career and for being an outstanding Athenian; commend",
+   "role": "sponsor",
+   "date": "2021-03-31",
    "url": "https://legiscan.com/GA/bill/HR535/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4306,9 +4670,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR553",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Bell, Pat and Jackson County 4-H Club; occasion of the 48th anniversary of their involvement in the restoration of historic Hurricane Shoals; recognize",
+   "role": "sponsor",
+   "date": "2021-03-31",
    "url": "https://legiscan.com/GA/bill/HR553/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4319,9 +4683,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR707",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "House Study Committee on Homicide Cold Case Resources; create",
+   "role": "sponsor",
+   "date": "2022-02-03",
    "url": "https://legiscan.com/GA/bill/HR707/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4332,9 +4696,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR716",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Georgia Court Appointed Special Advocates (Georgia CASA); CASA Day at the state capitol; February 10, 2022; recognize",
+   "role": "sponsor",
+   "date": "2022-02-03",
    "url": "https://legiscan.com/GA/bill/HR716/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4345,9 +4709,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR717",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "National Cancer Prevention Month; February; honoring the partnerships between Georgia agencies and organizations to collectively fight cancer; recognize",
+   "role": "sponsor",
+   "date": "2022-02-03",
    "url": "https://legiscan.com/GA/bill/HR717/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4358,9 +4722,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR718",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Cofers Home and Garden; commend",
+   "role": "sponsor",
+   "date": "2022-02-03",
    "url": "https://legiscan.com/GA/bill/HR718/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4371,9 +4735,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR726",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Hemophilia of Georgia; commend",
+   "role": "sponsor",
+   "date": "2022-02-03",
    "url": "https://legiscan.com/GA/bill/HR726/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4384,9 +4748,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR754",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Spruill, Athens-Clarke County Police Chief Cleveland; commend",
+   "role": "sponsor",
+   "date": "2022-02-08",
    "url": "https://legiscan.com/GA/bill/HR754/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4397,9 +4761,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR809",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Carlyle, Riley Kaye; Appalachee High School's 2022 STAR Student; commend",
+   "role": "sponsor",
+   "date": "2022-02-17",
    "url": "https://legiscan.com/GA/bill/HR809/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4410,9 +4774,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR811",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Carroll, Ansley; Bethlehem Christian Academy's 2022 STAR Student; commend",
+   "role": "sponsor",
+   "date": "2022-02-17",
    "url": "https://legiscan.com/GA/bill/HR811/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4423,9 +4787,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR812",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Ramsell, Ella; Winder Barrow High School's 2022 STAR Student; commend",
+   "role": "sponsor",
+   "date": "2022-02-17",
    "url": "https://legiscan.com/GA/bill/HR812/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4436,9 +4800,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR813",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Harris, Michelle; Winder Barrow High School's 2022 STAR Teacher; commend",
+   "role": "sponsor",
+   "date": "2022-02-17",
    "url": "https://legiscan.com/GA/bill/HR813/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4449,9 +4813,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR814",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Guck, Emily; Bethlehem Christian Academy's 2022 STAR Teacher; commend",
+   "role": "sponsor",
+   "date": "2022-02-17",
    "url": "https://legiscan.com/GA/bill/HR814/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4462,9 +4826,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR825",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Lamb, Coach Ray; commend",
+   "role": "sponsor",
+   "date": "2022-02-22",
    "url": "https://legiscan.com/GA/bill/HR825/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4475,9 +4839,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR852",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Stamper, Parks; commend",
+   "role": "sponsor",
+   "date": "2022-02-24",
    "url": "https://legiscan.com/GA/bill/HR852/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4488,9 +4852,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR869",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Georgia Bulldogs and Head Coach Kirby Smart; congratulate and invite for recognition",
+   "role": "sponsor",
+   "date": "2022-02-28",
    "url": "https://legiscan.com/GA/bill/HR869/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4501,9 +4865,9 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "HR977",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Dekle, Mike; condolences",
+   "role": "sponsor",
+   "date": "2022-03-11",
    "url": "https://legiscan.com/GA/bill/HR977/2021",
    "source": "LegiScan",
    "votes": [],
@@ -4514,12 +4878,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "SB117",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Department of Human Services; offenses of improper sexual contact by employee or agent in the first and second degrees; revise",
+   "role": "sponsor",
+   "date": "2021-05-06",
    "url": "https://legiscan.com/GA/bill/SB117/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-03-29",
+     "motion": "Passage: House Vote #315",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-SB117-2021"
   },
   {
@@ -4527,12 +4898,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "SB332",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "\"Inform Consumers Act\" enact",
+   "role": "sponsor",
+   "date": "2022-05-04",
    "url": "https://legiscan.com/GA/bill/SB332/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2022-03-28",
+     "motion": "Passage: House Vote #791",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-SB332-2021"
   },
   {
@@ -4540,12 +4918,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "SB361",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "\"Law Enforcement Strategic Support Act\" or \"LESS Crime Act\"; enact",
+   "role": "sponsor",
+   "date": "2022-05-09",
    "url": "https://legiscan.com/GA/bill/SB361/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2022-03-30",
+     "motion": "Passage: House Vote #819",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-SB361-2021"
   },
   {
@@ -4553,12 +4938,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "SB505",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Communications Officers; 9-1-1 communications officers receive training in the delivery of high-quality telephone cardiopulmonary resuscitation; require",
+   "role": "sponsor",
+   "date": "2022-05-02",
    "url": "https://legiscan.com/GA/bill/SB505/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2022-04-04",
+     "motion": "Passage: House Vote #860",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-SB505-2021"
   },
   {
@@ -4566,12 +4958,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "SB534",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "State Government; certain procedural requirements and considerations for the adoption of rules by state agencies that are applicable to charitable organizations; provide",
+   "role": "sponsor",
+   "date": "2022-05-02",
    "url": "https://legiscan.com/GA/bill/SB534/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2022-03-29",
+     "motion": "Passage: House Vote #796",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-SB534-2021"
   },
   {
@@ -4579,12 +4978,19 @@
    "session": "2021-2022 Regular Session",
    "year": "2021",
    "identifier": "SB75",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Termination of Residential Lease; victims of stalking; provide",
+   "role": "sponsor",
+   "date": "2021-05-06",
    "url": "https://legiscan.com/GA/bill/SB75/2021",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-03-25",
+     "motion": "Passage: House Vote #301",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-SB75-2021"
   },
   {
@@ -4592,12 +4998,19 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB1015",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Georgia Carbon Sequestration Registry; inclusion of building products in construction on the registry; provide",
+   "role": "sponsor",
+   "date": "2020-03-12",
    "url": "https://legiscan.com/GA/bill/HB1015/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2020-03-12",
+     "motion": "House Vote #587",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB1015-2019"
   },
   {
@@ -4605,12 +5018,25 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB1070",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Condominiums; new insurance policy disclosure requirements for condominium associations and unit owners in the event of potential or actual claims filed against such policies; provide",
+   "role": "sponsor",
+   "date": "2020-07-29",
    "url": "https://legiscan.com/GA/bill/HB1070/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2020-03-12",
+     "motion": "House Vote #580",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-26",
+     "motion": "House Vote #782",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB1070-2019"
   },
   {
@@ -4618,12 +5044,19 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB1094",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Public officers and employees; paid parental leave for state employees; provide",
+   "role": "sponsor",
+   "date": "2020-03-10",
    "url": "https://legiscan.com/GA/bill/HB1094/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2020-03-10",
+     "motion": "House Vote #557",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB1094-2019"
   },
   {
@@ -4631,12 +5064,19 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB1157",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Barrow County; State Court; create",
+   "role": "sponsor",
+   "date": "2020-06-29",
    "url": "https://legiscan.com/GA/bill/HB1157/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2020-06-16",
+     "motion": "House Vote #649",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB1157-2019"
   },
   {
@@ -4644,12 +5084,19 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB1179",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Jackson County; school district ad valorem tax; require yearly income statements to tax commissioner to continue to receive exemption",
+   "role": "sponsor",
+   "date": "2020-07-29",
    "url": "https://legiscan.com/GA/bill/HB1179/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2020-06-19",
+     "motion": "House Vote #666",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB1179-2019"
   },
   {
@@ -4657,12 +5104,19 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB161",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Jackson County; board of elections and registration; provide composition",
+   "role": "sponsor",
+   "date": "2019-04-30",
    "url": "https://legiscan.com/GA/bill/HB161/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-02-25",
+     "motion": "House Vote #64",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB161-2019"
   },
   {
@@ -4670,12 +5124,19 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB164",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Jackson County; school district ad valorem tax; change net income limitation",
+   "role": "sponsor",
+   "date": "2019-04-30",
    "url": "https://legiscan.com/GA/bill/HB164/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-02-13",
+     "motion": "House Vote #29",
+     "option": "nv",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB164-2019"
   },
   {
@@ -4683,9 +5144,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB209",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Special license plates; Georgia Alliance of Boys & Girls Clubs, Inc.; establish",
+   "role": "sponsor",
+   "date": "2019-02-08",
    "url": "https://legiscan.com/GA/bill/HB209/2019",
    "source": "LegiScan",
    "votes": [],
@@ -4696,12 +5157,19 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB217",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Crimes and offenses; employees and agents of syringe services programs are not subject to certain offenses relating to hypodermic syringes and needles; provide",
+   "role": "sponsor",
+   "date": "2019-04-02",
    "url": "https://legiscan.com/GA/bill/HB217/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-02-25",
+     "motion": "House Vote #69",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB217-2019"
   },
   {
@@ -4709,12 +5177,19 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB225",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Motor vehicles; reference date to federal regulations regarding the safe operation of commercial motor vehicles and carriers; update",
+   "role": "sponsor",
+   "date": "2019-05-07",
    "url": "https://legiscan.com/GA/bill/HB225/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-02-22",
+     "motion": "House Vote #60",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB225-2019"
   },
   {
@@ -4722,9 +5197,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB260",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Crimes and offenses; home invasion in the first degree to incorporate family violence battery; revise offense",
+   "role": "sponsor",
+   "date": "2019-02-12",
    "url": "https://legiscan.com/GA/bill/HB260/2019",
    "source": "LegiScan",
    "votes": [],
@@ -4735,12 +5210,19 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB266",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revenue and taxation; income for contributions to savings trust accounts; revise deduction",
+   "role": "sponsor",
+   "date": "2019-05-02",
    "url": "https://legiscan.com/GA/bill/HB266/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-03-04",
+     "motion": "House Vote #125",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB266-2019"
   },
   {
@@ -4748,12 +5230,19 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB290",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Health; pilot program to provide preexposure assistance to persons at risk of HIV infection; establish",
+   "role": "sponsor",
+   "date": "2019-04-25",
    "url": "https://legiscan.com/GA/bill/HB290/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-03-01",
+     "motion": "House Vote #101",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB290-2019"
   },
   {
@@ -4761,9 +5250,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB331",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Domestic relations; family violence to include certain acts between persons through whom a past or present pregnancy has developed or persons in a past or present dating relationship for the granting of protective orders & other relief; revise definitions",
+   "role": "sponsor",
+   "date": "2019-02-15",
    "url": "https://legiscan.com/GA/bill/HB331/2019",
    "source": "LegiScan",
    "votes": [],
@@ -4774,9 +5263,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB340",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Criminal procedure; revise provisions regarding when and under what circumstances persons accused of crimes may be released on their own recognizance",
+   "role": "sponsor",
+   "date": "2019-02-15",
    "url": "https://legiscan.com/GA/bill/HB340/2019",
    "source": "LegiScan",
    "votes": [],
@@ -4787,12 +5276,25 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB346",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Property; prohibit retaliation by a landlord against a tenant for taking certain actions",
+   "role": "sponsor",
+   "date": "2019-05-08",
    "url": "https://legiscan.com/GA/bill/HB346/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-03-05",
+     "motion": "House Vote #139",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-03-29",
+     "motion": "House Vote #348",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB346-2019"
   },
   {
@@ -4800,9 +5302,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB376",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "State holidays; September 1 of each year as Childhood Cancer Awareness Day in Ga.; provide",
+   "role": "sponsor",
+   "date": "2019-02-19",
    "url": "https://legiscan.com/GA/bill/HB376/2019",
    "source": "LegiScan",
    "votes": [],
@@ -4813,12 +5315,25 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB382",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Outdoor stewardship; eligible applicants for and recipients of grants; redefine",
+   "role": "sponsor",
+   "date": "2019-05-06",
    "url": "https://legiscan.com/GA/bill/HB382/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-03-07",
+     "motion": "House Vote #187",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-02",
+     "motion": "House Vote #381",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB382-2019"
   },
   {
@@ -4826,12 +5341,25 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB392",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Board of Public Safety; expense allowance and travel cost reimbursement for members in like fashion as other state boards and commissions; provide",
+   "role": "sponsor",
+   "date": "2019-04-29",
    "url": "https://legiscan.com/GA/bill/HB392/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-03-07",
+     "motion": "House Vote #188",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-02",
+     "motion": "House Vote #382",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB392-2019"
   },
   {
@@ -4839,9 +5367,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB401",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Special license plates; United States Army Airborne School; establish",
+   "role": "sponsor",
+   "date": "2019-02-20",
    "url": "https://legiscan.com/GA/bill/HB401/2019",
    "source": "LegiScan",
    "votes": [],
@@ -4852,9 +5380,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB402",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Handicapped persons; items reported by a financial institution; include abuse and neglect",
+   "role": "sponsor",
+   "date": "2019-02-20",
    "url": "https://legiscan.com/GA/bill/HB402/2019",
    "source": "LegiScan",
    "votes": [],
@@ -4865,9 +5393,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB440",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Juvenile Code; juvenile court to include children who are under the age of 18 years; change jurisdiction",
+   "role": "sponsor",
+   "date": "2019-02-22",
    "url": "https://legiscan.com/GA/bill/HB440/2019",
    "source": "LegiScan",
    "votes": [],
@@ -4878,9 +5406,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB451",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Income tax credit; rehabilitation of historic structures; revise procedures, conditions, and limitations",
+   "role": "sponsor",
+   "date": "2019-02-22",
    "url": "https://legiscan.com/GA/bill/HB451/2019",
    "source": "LegiScan",
    "votes": [],
@@ -4891,12 +5419,25 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB454",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Motor vehicles; operation of motorized mobility devices; provide",
+   "role": "sponsor",
+   "date": "2019-04-26",
    "url": "https://legiscan.com/GA/bill/HB454/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-03-07",
+     "motion": "House Vote #219",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-02",
+     "motion": "House Vote #413",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB454-2019"
   },
   {
@@ -4904,12 +5445,25 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB459",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Education; driver's license verification system for school bus drivers; provide",
+   "role": "sponsor",
+   "date": "2019-04-28",
    "url": "https://legiscan.com/GA/bill/HB459/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-03-07",
+     "motion": "House Vote #201",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-02",
+     "motion": "House Vote #385",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB459-2019"
   },
   {
@@ -4917,9 +5471,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB497",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Trusts; qualified self-settled spendthrift trusts; establish",
+   "role": "sponsor",
+   "date": "2019-02-26",
    "url": "https://legiscan.com/GA/bill/HB497/2019",
    "source": "LegiScan",
    "votes": [],
@@ -4930,9 +5484,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB520",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Elections; change date of nonpartisan general elections",
+   "role": "sponsor",
+   "date": "2019-02-27",
    "url": "https://legiscan.com/GA/bill/HB520/2019",
    "source": "LegiScan",
    "votes": [],
@@ -4943,12 +5497,25 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB521",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Professions and businesses; temporary licenses for dentists licensed in other states to provide dental care to indigent populations in this state; authorize",
+   "role": "sponsor",
+   "date": "2020-07-16",
    "url": "https://legiscan.com/GA/bill/HB521/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2020-02-26",
+     "motion": "House Vote #485",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-26",
+     "motion": "House Vote #783",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB521-2019"
   },
   {
@@ -4956,9 +5523,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB528",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Georgia Crime Information Center; record restriction for individuals convicted of certain felonies and misdemeanors under certain circumstances; provide",
+   "role": "sponsor",
+   "date": "2019-02-27",
    "url": "https://legiscan.com/GA/bill/HB528/2019",
    "source": "LegiScan",
    "votes": [],
@@ -4969,9 +5536,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB537",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "By America for America Act; enact",
+   "role": "sponsor",
+   "date": "2019-02-28",
    "url": "https://legiscan.com/GA/bill/HB537/2019",
    "source": "LegiScan",
    "votes": [],
@@ -4982,9 +5549,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB588",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Income tax; nonrefundable earned income tax credit; provide",
+   "role": "sponsor",
+   "date": "2019-03-07",
    "url": "https://legiscan.com/GA/bill/HB588/2019",
    "source": "LegiScan",
    "votes": [],
@@ -4995,9 +5562,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB589",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Sheriffs' Retirement Fund of Georgia; benefit payable upon the death of certain members; increase",
+   "role": "sponsor",
+   "date": "2019-03-07",
    "url": "https://legiscan.com/GA/bill/HB589/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5008,12 +5575,19 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB601",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Statham, City of; governing organization; revise provisions",
+   "role": "sponsor",
+   "date": "2019-04-02",
    "url": "https://legiscan.com/GA/bill/HB601/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-03-18",
+     "motion": "House Vote #241",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB601-2019"
   },
   {
@@ -5021,12 +5595,19 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB62",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Margie's Law; enact",
+   "role": "sponsor",
+   "date": "2019-05-02",
    "url": "https://legiscan.com/GA/bill/HB62/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-02-11",
+     "motion": "House Vote #25",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB62-2019"
   },
   {
@@ -5034,12 +5615,19 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB706",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Oconee County; levy an excise tax",
+   "role": "sponsor",
+   "date": "2020-06-29",
    "url": "https://legiscan.com/GA/bill/HB706/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2020-01-30",
+     "motion": "House Vote #444",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB706-2019"
   },
   {
@@ -5047,9 +5635,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB725",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Social services; two or more dental service organization administrators for dental services for Medicaid recipients and PeachCare for Kids participants; provide",
+   "role": "sponsor",
+   "date": "2019-04-02",
    "url": "https://legiscan.com/GA/bill/HB725/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5060,12 +5648,25 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB789",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; creation of a surprise bill rating system based upon the number of certain physician specialty groups contracted with a hospital within a health insurer's network; provide",
+   "role": "sponsor",
+   "date": "2020-07-16",
    "url": "https://legiscan.com/GA/bill/HB789/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2020-03-03",
+     "motion": "House Vote #514",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-24",
+     "motion": "House Vote #728",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB789-2019"
   },
   {
@@ -5073,12 +5674,19 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB815",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Sales and use tax; local authorities providing public water or sewer service; exempt",
+   "role": "sponsor",
+   "date": "2020-03-05",
    "url": "https://legiscan.com/GA/bill/HB815/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2020-03-05",
+     "motion": "House Vote #533",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB815-2019"
   },
   {
@@ -5086,12 +5694,25 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB823",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Crimes and offenses; lifetime disqualification from operating a commercial motor vehicle by persons convicted of trafficking other persons for labor or sexual servitude; provide",
+   "role": "sponsor",
+   "date": "2020-07-21",
    "url": "https://legiscan.com/GA/bill/HB823/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2020-03-02",
+     "motion": "House Vote #501",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-25",
+     "motion": "House Vote #741",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB823-2019"
   },
   {
@@ -5099,12 +5720,19 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB825",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Barrow County; Board of Education; modify compensation of members",
+   "role": "sponsor",
+   "date": "2020-05-06",
    "url": "https://legiscan.com/GA/bill/HB825/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2020-02-03",
+     "motion": "House Vote #447",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB825-2019"
   },
   {
@@ -5112,9 +5740,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB840",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Nonpublic postsecondary educational institutions; biennial review of institutions rather than programs; provide",
+   "role": "sponsor",
+   "date": "2020-01-29",
    "url": "https://legiscan.com/GA/bill/HB840/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5125,12 +5753,25 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB855",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "State Board of Education; determine eligibility criteria for foster care students to receive special education and related services; provisions",
+   "role": "sponsor",
+   "date": "2020-07-29",
    "url": "https://legiscan.com/GA/bill/HB855/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2020-03-05",
+     "motion": "House Vote #538",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-26",
+     "motion": "House Vote #781",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB855-2019"
   },
   {
@@ -5138,12 +5779,19 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB861",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Motor vehicles; commercial carriers; amend certain definitions",
+   "role": "sponsor",
+   "date": "2020-06-29",
    "url": "https://legiscan.com/GA/bill/HB861/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2020-03-02",
+     "motion": "House Vote #507",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB861-2019"
   },
   {
@@ -5151,9 +5799,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB928",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Fair Business Practices Act of 1975; requirements for solicitations of services for filings required by the Secretary of State; provide",
+   "role": "sponsor",
+   "date": "2020-02-18",
    "url": "https://legiscan.com/GA/bill/HB928/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5164,12 +5812,19 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB932",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Georgia Podiatry Practice Act; podiatric medicine and surgery; change certain provisions",
+   "role": "sponsor",
+   "date": "2020-07-16",
    "url": "https://legiscan.com/GA/bill/HB932/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2020-03-03",
+     "motion": "House Vote #518",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB932-2019"
   },
   {
@@ -5177,9 +5832,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB939",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Income tax; qualified education tax credit; revise the aggregate tax limit cap allowed each year",
+   "role": "sponsor",
+   "date": "2020-02-18",
    "url": "https://legiscan.com/GA/bill/HB939/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5190,12 +5845,19 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB958",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "The Maternity Supportive Housing Act; enact",
+   "role": "sponsor",
+   "date": "2020-03-12",
    "url": "https://legiscan.com/GA/bill/HB958/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2020-03-12",
+     "motion": "House Vote #605",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-HB958-2019"
   },
   {
@@ -5203,9 +5865,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HB996",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Georgia Cosmetic Laser Services Act; revise a definition",
+   "role": "sponsor",
+   "date": "2020-02-21",
    "url": "https://legiscan.com/GA/bill/HB996/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5216,9 +5878,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1007",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Lunar New Year Celebration; recognize",
+   "role": "sponsor",
+   "date": "2020-01-29",
    "url": "https://legiscan.com/GA/bill/HR1007/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5229,9 +5891,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1011",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "University of Georgia Chapter of Blue Key National Honor Society; commend",
+   "role": "sponsor",
+   "date": "2020-01-30",
    "url": "https://legiscan.com/GA/bill/HR1011/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5242,9 +5904,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1013",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "\"Community Health Centers Day\"; February 4, 2020; Georgia Primary Care Association; recognize",
+   "role": "sponsor",
+   "date": "2020-01-30",
    "url": "https://legiscan.com/GA/bill/HR1013/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5255,9 +5917,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1045",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "University of Georgia, Augusta University, Georgia Institute of Technology, and Georgia State University; commend",
+   "role": "sponsor",
+   "date": "2020-02-03",
    "url": "https://legiscan.com/GA/bill/HR1045/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5268,9 +5930,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1125",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Scouts BSA Day at the state capitol; March 17, 2020; recognize",
+   "role": "sponsor",
+   "date": "2020-02-18",
    "url": "https://legiscan.com/GA/bill/HR1125/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5281,9 +5943,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1142",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Williams, Vivian \"Vinnie\" Marie; condolences",
+   "role": "sponsor",
+   "date": "2020-02-18",
    "url": "https://legiscan.com/GA/bill/HR1142/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5294,9 +5956,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1143",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Shepherd, Anne; Lifetime Achievement Award from Athens Downtown Development Authority; commend",
+   "role": "sponsor",
+   "date": "2020-02-18",
    "url": "https://legiscan.com/GA/bill/HR1143/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5307,9 +5969,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1161",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "T/5 James Oscar Hardigree, Jr., U.S. Army WWII Memorial Highway; Oconee County; dedicate",
+   "role": "sponsor",
+   "date": "2020-02-18",
    "url": "https://legiscan.com/GA/bill/HR1161/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5320,9 +5982,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1171",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "World Hearing Day at the state capitol; March 3, 2020; recognize",
+   "role": "sponsor",
+   "date": "2020-02-19",
    "url": "https://legiscan.com/GA/bill/HR1171/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5333,9 +5995,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1186",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "State Restaurant Day at the state capitol; February 19, 2020; recognize",
+   "role": "sponsor",
+   "date": "2020-02-19",
    "url": "https://legiscan.com/GA/bill/HR1186/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5346,9 +6008,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1219",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Hanna, Dr. Wayne; Dr. Brian Schwartz; University of Georgia; commend",
+   "role": "sponsor",
+   "date": "2020-02-20",
    "url": "https://legiscan.com/GA/bill/HR1219/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5359,9 +6021,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR122",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "University of Georgia chapter of Blue Key National Honor Society; Georgia Blue Key Day 2019 at the state capitol; commend",
+   "role": "sponsor",
+   "date": "2019-02-05",
    "url": "https://legiscan.com/GA/bill/HR122/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5372,9 +6034,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1239",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Dan Magill Memorial Intersection; Clarke County; dedicate",
+   "role": "sponsor",
+   "date": "2020-02-21",
    "url": "https://legiscan.com/GA/bill/HR1239/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5385,9 +6047,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1256",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Oconee County's Teachers of the Year; commend",
+   "role": "sponsor",
+   "date": "2020-02-24",
    "url": "https://legiscan.com/GA/bill/HR1256/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5398,9 +6060,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1343",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Finch, Reverend Robert D.; installation as pastor at Billups Grove Baptist Church; years of public service and ministry in Georgia; commend",
+   "role": "sponsor",
+   "date": "2020-02-28",
    "url": "https://legiscan.com/GA/bill/HR1343/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5411,9 +6073,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1372",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Kiwanis Club of Athens; commend",
+   "role": "sponsor",
+   "date": "2020-03-03",
    "url": "https://legiscan.com/GA/bill/HR1372/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5424,9 +6086,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1373",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Maternal Mental Health Day at the state capitol; May 1, 2020; recognize",
+   "role": "sponsor",
+   "date": "2020-03-03",
    "url": "https://legiscan.com/GA/bill/HR1373/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5437,9 +6099,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1401",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Carter, Mr. Keith; named Principal of the Year by the Georgia Association of Secondary School Principals; recognizing his many years of service to the Oconee County education system; commend",
+   "role": "sponsor",
+   "date": "2020-03-04",
    "url": "https://legiscan.com/GA/bill/HR1401/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5450,9 +6112,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1404",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Patient-Centered Physicians Coalition of Georgia Day at the state capitol; March 5, 2020; recognize",
+   "role": "sponsor",
+   "date": "2020-03-04",
    "url": "https://legiscan.com/GA/bill/HR1404/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5463,9 +6125,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1411",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Rankin, Jeannette Pickering; recognizing the lasting contributions that she made in empowering women to seek opportunities in the classroom and in public office; Jeannette Rankin Day in Georgia; June 11, 2020; recognize",
+   "role": "sponsor",
+   "date": "2020-03-05",
    "url": "https://legiscan.com/GA/bill/HR1411/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5476,9 +6138,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1458",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Sex Trafficking Awareness Day at the state capitol; March 12, 2020; recognize",
+   "role": "sponsor",
+   "date": "2020-03-10",
    "url": "https://legiscan.com/GA/bill/HR1458/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5489,9 +6151,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR153",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Denson, Honorable Nancy Beach; commend",
+   "role": "sponsor",
+   "date": "2019-02-07",
    "url": "https://legiscan.com/GA/bill/HR153/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5502,9 +6164,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1538",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Freeman, Lauren; Winder-Barrow High School's 2020 STAR Student; commend",
+   "role": "sponsor",
+   "date": "2020-06-16",
    "url": "https://legiscan.com/GA/bill/HR1538/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5515,9 +6177,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1539",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Doolittle, Rebekah; Bethlehem Christian Academy's 2020 STAR Student; commend",
+   "role": "sponsor",
+   "date": "2020-06-16",
    "url": "https://legiscan.com/GA/bill/HR1539/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5528,9 +6190,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1540",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Eick, Kelly; Apalachee High School's 2020 STAR Student; commend",
+   "role": "sponsor",
+   "date": "2020-06-16",
    "url": "https://legiscan.com/GA/bill/HR1540/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5541,9 +6203,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR1606",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Moore, Cyndee Perdue; leadership and committed service to the University of North Georgia, the larger surrounding communities, and the entire State of Georgia; commend",
+   "role": "sponsor",
+   "date": "2020-06-19",
    "url": "https://legiscan.com/GA/bill/HR1606/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5554,9 +6216,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR218",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Oglethorpe County Forestry Unit; named the Georgia Forestry Commission 2018 North Georgia Unit of the Year; commend",
+   "role": "sponsor",
+   "date": "2019-02-13",
    "url": "https://legiscan.com/GA/bill/HR218/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5567,9 +6229,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR222",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Family and Consumer Sciences; recognize",
+   "role": "sponsor",
+   "date": "2019-02-13",
    "url": "https://legiscan.com/GA/bill/HR222/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5580,9 +6242,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR254",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "State Restaurant Day at the state capitol; February 20, 2019; commending the restaurant industry of Georgia; recognize",
+   "role": "sponsor",
+   "date": "2019-02-15",
    "url": "https://legiscan.com/GA/bill/HR254/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5593,9 +6255,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR409",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Smokey Bear; 75th birthday; recognize",
+   "role": "sponsor",
+   "date": "2019-03-01",
    "url": "https://legiscan.com/GA/bill/HR409/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5606,9 +6268,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR492",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Cunningham, Joe; commend",
+   "role": "sponsor",
+   "date": "2019-03-11",
    "url": "https://legiscan.com/GA/bill/HR492/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5619,9 +6281,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR536",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "College of Environment and Design at the University of Georgia; 50th anniversary; recognize",
+   "role": "sponsor",
+   "date": "2019-03-14",
    "url": "https://legiscan.com/GA/bill/HR536/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5632,9 +6294,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR600",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Cystic Fibrosis Education and Awareness Day at the state capitol; May 1, 2019; recognize",
+   "role": "sponsor",
+   "date": "2019-03-21",
    "url": "https://legiscan.com/GA/bill/HR600/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5645,9 +6307,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR655",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Doyle, J. Griffin; grand occasion of his retirement; commend",
+   "role": "sponsor",
+   "date": "2019-03-22",
    "url": "https://legiscan.com/GA/bill/HR655/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5658,9 +6320,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR751",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Rotary Club of Jefferson; 80th anniversary; continued service in the community, the State of Georgia, and around the world; commend",
+   "role": "sponsor",
+   "date": "2019-03-28",
    "url": "https://legiscan.com/GA/bill/HR751/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5671,9 +6333,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR77",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Edward Monroe Evans Highway; Jackson County; dedicate",
+   "role": "sponsor",
+   "date": "2019-01-29",
    "url": "https://legiscan.com/GA/bill/HR77/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5684,9 +6346,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR784",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Beck, Mott; grand occasion of her retirement; commend",
+   "role": "sponsor",
+   "date": "2019-03-28",
    "url": "https://legiscan.com/GA/bill/HR784/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5697,9 +6359,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR785",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Dove, Jim; grand occasion of his retirement; commend",
+   "role": "sponsor",
+   "date": "2019-03-28",
    "url": "https://legiscan.com/GA/bill/HR785/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5710,9 +6372,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR831",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Georgia's school bus drivers; commend",
+   "role": "sponsor",
+   "date": "2019-04-02",
    "url": "https://legiscan.com/GA/bill/HR831/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5723,9 +6385,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR884",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Boone, Richard; grand occasion of his 80th birthday; commend",
+   "role": "sponsor",
+   "date": "2020-01-14",
    "url": "https://legiscan.com/GA/bill/HR884/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5736,9 +6398,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR967",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Early, Mary Frances; commend",
+   "role": "sponsor",
+   "date": "2020-01-28",
    "url": "https://legiscan.com/GA/bill/HR967/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5749,9 +6411,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR972",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "X and Y Chromosome Variations Awareness Day at the state capitol; February 4, 2020; recognize",
+   "role": "sponsor",
+   "date": "2020-01-28",
    "url": "https://legiscan.com/GA/bill/HR972/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5762,9 +6424,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "HR988",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Spirit of Sharing Inc.; contributions to Barrow County; commend",
+   "role": "sponsor",
+   "date": "2020-01-28",
    "url": "https://legiscan.com/GA/bill/HR988/2019",
    "source": "LegiScan",
    "votes": [],
@@ -5775,12 +6437,19 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "SB288",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Criminal History Record Information; automatic restriction; final disposition other than a conviction; provide",
+   "role": "sponsor",
+   "date": "2020-08-05",
    "url": "https://legiscan.com/GA/bill/SB288/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2020-06-24",
+     "motion": "House Vote #707",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "GA-SB288-2019"
   },
   {
@@ -5788,9 +6457,9 @@
    "session": "2019-2020 Regular Session",
    "year": "2019",
    "identifier": "SB322",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Development Impact Fees; exemption of development projects from funding such projects' proportionate share of system improvement; authorize",
+   "role": "sponsor",
+   "date": "2020-02-21",
    "url": "https://legiscan.com/GA/bill/SB322/2019",
    "source": "LegiScan",
    "votes": [],

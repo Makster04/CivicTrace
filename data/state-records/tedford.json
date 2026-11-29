@@ -5,7 +5,7 @@
  "built": "2026-11-26",
  "counts": {
   "bills": 229,
-  "votes": 55
+  "votes": 180
  },
  "bills": [
   {
@@ -732,9 +732,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1083",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Landlord and tenant; preemption, retaliation; remedy; effective date.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/HB1083/2026",
    "source": "LegiScan",
    "votes": [],
@@ -745,12 +745,37 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1084",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; assignment of benefits; prohibited activity; effective date.",
+   "role": "sponsor",
+   "date": "2025-05-29",
    "url": "https://legiscan.com/OK/bill/HB1084/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-02-11",
+     "motion": "House: Insurance Committee: DO PASS AS AMENDED BY CS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-02-27",
+     "motion": "House: Commerce and Economic Development Oversight Committee: DO PASS AS AMENDED BY CS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-03-10",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-21",
+     "motion": "House: FOURTH READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1084-2026"
   },
   {
@@ -758,12 +783,37 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1085",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Contracts; Service Warranty Act; administrative fees; modifying fee amount; effective date.",
+   "role": "cosponsor",
+   "date": "2026-02-25",
    "url": "https://legiscan.com/OK/bill/HB1085/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-02-11",
+     "motion": "House: Insurance Committee: DO PASS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-03-04",
+     "motion": "House: Commerce and Economic Development Oversight Committee: DO PASS AS AMENDED BY CS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-03-10",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-02-23",
+     "motion": "House: FOURTH READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1085-2026"
   },
   {
@@ -771,12 +821,19 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1159",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Schools; student transfers; intra-district transfers; options; effective date; emergency.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/HB1159/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-02-05",
+     "motion": "House: Common Education Committee: DO PASS AS AMENDED BY CS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1159-2026"
   },
   {
@@ -784,12 +841,37 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1160",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; Oklahoma Property and Casualty Insurance Guaranty Association; powers and duties; joining organizations; records; effective date.",
+   "role": "sponsor",
+   "date": "2025-05-28",
    "url": "https://legiscan.com/OK/bill/HB1160/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-02-11",
+     "motion": "House: Insurance Committee: DO PASS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-02-25",
+     "motion": "House: Commerce and Economic Development Oversight Committee: DO PASS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-03-03",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-21",
+     "motion": "House: FOURTH READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1160-2026"
   },
   {
@@ -797,12 +879,19 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1496",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Cities and towns; board of adjustment; decisions of the board; final subject to judicial review; appeal to the council; effective date.",
+   "role": "cosponsor",
+   "date": "2025-03-13",
    "url": "https://legiscan.com/OK/bill/HB1496/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-03-12",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1496-2026"
   },
   {
@@ -810,12 +899,31 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1497",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; registration of insurers; report; Liquidity Stress Test; confidential documents; information; trade secrets; effective date.",
+   "role": "sponsor",
+   "date": "2025-05-19",
    "url": "https://legiscan.com/OK/bill/HB1497/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-02-24",
+     "motion": "House: Insurance Committee: DO PASS AS AMENDED BY CS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-02-27",
+     "motion": "House: Commerce and Economic Development Oversight Committee: DO PASS AS AMENDED BY CS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-03-24",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1497-2026"
   },
   {
@@ -823,12 +931,31 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1498",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; prepaid funeral services; permit; application; Insurance Commissioner; violations; penalties; examination; repealer; effective date.",
+   "role": "cosponsor",
+   "date": "2025-05-06",
    "url": "https://legiscan.com/OK/bill/HB1498/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-02-24",
+     "motion": "House: Insurance Committee: DO PASS AS AMENDED BY CS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-02-27",
+     "motion": "House: Commerce and Economic Development Oversight Committee: DO PASS AS AMENDED BY CS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-03-24",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1498-2026"
   },
   {
@@ -836,9 +963,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1499",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Motorcycle safety; creating the Motorcycle Safety Reform Act of 2025; effective date.",
+   "role": "cosponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/HB1499/2026",
    "source": "LegiScan",
    "votes": [],
@@ -849,9 +976,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1500",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Railroads; defining terms; providing for type of identification required to be shown following a railroad accident or incident; emergency.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/HB1500/2026",
    "source": "LegiScan",
    "votes": [],
@@ -862,12 +989,31 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1501",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; limiting certain compensation; prohibiting public adjusters from certain awards; effective date.",
+   "role": "cosponsor",
+   "date": "2025-05-06",
    "url": "https://legiscan.com/OK/bill/HB1501/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-02-24",
+     "motion": "House: Insurance Committee: DO PASS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-03-06",
+     "motion": "House: Commerce and Economic Development Oversight Committee: DO PASS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-03-24",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1501-2026"
   },
   {
@@ -875,9 +1021,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1502",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Appropriations; Oklahoma Department of Commerce; HAZMAT facilities; construction; operation; effective date; emergency.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/HB1502/2026",
    "source": "LegiScan",
    "votes": [],
@@ -888,9 +1034,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1503",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; Insurance Act of 2025; effective date.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/HB1503/2026",
    "source": "LegiScan",
    "votes": [],
@@ -901,9 +1047,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1504",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; Insurance Act of 2025; effective date.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/HB1504/2026",
    "source": "LegiScan",
    "votes": [],
@@ -914,9 +1060,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1505",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; Insurance Act of 2025; effective date.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/HB1505/2026",
    "source": "LegiScan",
    "votes": [],
@@ -927,9 +1073,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1506",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; Insurance Act of 2025; effective date.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/HB1506/2026",
    "source": "LegiScan",
    "votes": [],
@@ -940,9 +1086,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1507",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; Insurance Act of 2025; effective date.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/HB1507/2026",
    "source": "LegiScan",
    "votes": [],
@@ -953,9 +1099,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1508",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; Insurance Act of 2025; effective date.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/HB1508/2026",
    "source": "LegiScan",
    "votes": [],
@@ -966,9 +1112,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1509",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revenue and taxation; Oklahoma Revenue and Taxation Policy Act of 2025; effective date.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/HB1509/2026",
    "source": "LegiScan",
    "votes": [],
@@ -979,9 +1125,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1510",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revenue and taxation; Oklahoma Revenue and Taxation Policy Act of 2025; effective date.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/HB1510/2026",
    "source": "LegiScan",
    "votes": [],
@@ -992,9 +1138,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1511",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; Insurance Act of 2025; effective date.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/HB1511/2026",
    "source": "LegiScan",
    "votes": [],
@@ -1005,12 +1151,19 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1512",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; Insurance Commissioner authority related to the Patient Protection and Affordable Care Act; creating the State-based Exchange Revolving Fund; purpose; effective date; emergency.",
+   "role": "sponsor",
+   "date": "2025-05-15",
    "url": "https://legiscan.com/OK/bill/HB1512/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-03-10",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1512-2026"
   },
   {
@@ -1018,9 +1171,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1513",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; Insurance Act of 2025; effective date.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/HB1513/2026",
    "source": "LegiScan",
    "votes": [],
@@ -1031,9 +1184,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1514",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; Insurance Act of 2025; effective date.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/HB1514/2026",
    "source": "LegiScan",
    "votes": [],
@@ -1044,9 +1197,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1621",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Public finance; enacting the State Department of Education Spending Transparency Act; portal; required content; annual agreements; reporting; website; effective date.",
+   "role": "cosponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/HB1621/2026",
    "source": "LegiScan",
    "votes": [],
@@ -1057,12 +1210,19 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1847",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Building codes; Department of Human Services; State Fire Marshal; guidelines; child care homes; license; codification; effective date.",
+   "role": "cosponsor",
+   "date": "2025-05-13",
    "url": "https://legiscan.com/OK/bill/HB1847/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-03-26",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1847-2026"
   },
   {
@@ -1070,12 +1230,19 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1848",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revenue and taxation; income tax credit; childcare expenses; childcare services; definitions; effective date.",
+   "role": "cosponsor",
+   "date": "2025-03-13",
    "url": "https://legiscan.com/OK/bill/HB1848/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-03-12",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1848-2026"
   },
   {
@@ -1083,12 +1250,19 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB1849",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Children; sunset; Teacher Recruitment and Retention Program; Partnership for School Readiness; childcare facilities employee; income exemption; notice to the Department of Human Services; conditions; codification; effective date.",
+   "role": "cosponsor",
+   "date": "2025-03-26",
    "url": "https://legiscan.com/OK/bill/HB1849/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-03-26",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1849-2026"
   },
   {
@@ -1096,12 +1270,25 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB2110",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revenue and taxation; Bringing Sitcoms Home from Hollywood Pilot Program Act; short title; definitions; incentives; procedures; revolving fund; effective date.",
+   "role": "cosponsor",
+   "date": "2025-05-27",
    "url": "https://legiscan.com/OK/bill/HB2110/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-03-25",
+     "motion": "House: THIRD READING",
+     "option": "absent",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-15",
+     "motion": "House: FOURTH READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB2110-2026"
   },
   {
@@ -1109,12 +1296,19 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB2140",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revenue and taxation; Ad Valorem Tax Code; definitions; classifications of property; valuation procedures; effective date.",
+   "role": "cosponsor",
+   "date": "2025-03-27",
    "url": "https://legiscan.com/OK/bill/HB2140/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-03-26",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB2140-2026"
   },
   {
@@ -1122,9 +1316,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB2255",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Economic development; HAZMAT Services Readiness Act of 2025; effective date.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/HB2255/2026",
    "source": "LegiScan",
    "votes": [],
@@ -1135,9 +1329,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB2366",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revenue and taxation; income tax credit; biomanufacturing; effective date.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/HB2366/2026",
    "source": "LegiScan",
    "votes": [],
@@ -1148,12 +1342,19 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB2673",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "State government; Oklahoma Museum of Popular Culture Supplemental Revolving Fund; modifying determined funds provided for expenditures; effective date.",
+   "role": "cosponsor",
+   "date": "2025-05-19",
    "url": "https://legiscan.com/OK/bill/HB2673/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-03-27",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB2673-2026"
   },
   {
@@ -1161,12 +1362,31 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB2929",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; homeowner's policy; terminations; premium; renewal; underwriting; at-fault motor vehicle claims; effective date.",
+   "role": "cosponsor",
+   "date": "2026-03-12",
    "url": "https://legiscan.com/OK/bill/HB2929/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2026-02-17",
+     "motion": "House: Insurance Committee: DO PASS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-03-03",
+     "motion": "House: Commerce and Economic Development Oversight Committee: DO PASS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-03-11",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB2929-2026"
   },
   {
@@ -1174,12 +1394,31 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB2955",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; Oklahoma Captive Insurance Company Act; protected cell; conversion; sponsored captive insurance company; legal action; effective date.",
+   "role": "cosponsor",
+   "date": "2026-03-25",
    "url": "https://legiscan.com/OK/bill/HB2955/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2026-02-10",
+     "motion": "House: Insurance Committee: DO PASS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-03-05",
+     "motion": "House: Commerce and Economic Development Oversight Committee: DO PASS AS AMENDED BY CS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-03-24",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB2955-2026"
   },
   {
@@ -1187,12 +1426,25 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB2956",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Professions and occupations; Oklahoma Appraisal Management Company Regulation Act; ownership; report; effective date.",
+   "role": "cosponsor",
+   "date": "2026-03-12",
    "url": "https://legiscan.com/OK/bill/HB2956/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2026-03-03",
+     "motion": "House: Commerce and Economic Development Oversight Committee: DO PASS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-03-11",
+     "motion": "House: THIRD READING",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB2956-2026"
   },
   {
@@ -1200,12 +1452,25 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB2992",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Corporation Commission; creating the Data Center Customer Ratepayer Protection Act of 2026; effective date; emergency.",
+   "role": "cosponsor",
+   "date": "2026-05-11",
    "url": "https://legiscan.com/OK/bill/HB2992/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2026-03-23",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-05-05",
+     "motion": "House: FOURTH READING",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB2992-2026"
   },
   {
@@ -1213,12 +1478,37 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB3781",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; rate may not be excessive, inadequate or unfairly discriminatory; expiration; effective date.",
+   "role": "cosponsor",
+   "date": "2026-05-12",
    "url": "https://legiscan.com/OK/bill/HB3781/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2026-02-17",
+     "motion": "House: Insurance Committee: DO PASS",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2026-03-05",
+     "motion": "House: Commerce and Economic Development Oversight Committee: DO PASS AS AMENDED BY CS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-03-26",
+     "motion": "House: THIRD READING",
+     "option": "absent",
+     "result": "pass"
+    },
+    {
+     "date": "2026-05-06",
+     "motion": "House: FOURTH READING",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB3781-2026"
   },
   {
@@ -1226,12 +1516,19 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB3790",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Contracts; home repairs; homeowner protection; contract rescission; effective date.",
+   "role": "cosponsor",
+   "date": "2026-03-04",
    "url": "https://legiscan.com/OK/bill/HB3790/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2026-03-03",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB3790-2026"
   },
   {
@@ -1239,12 +1536,31 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB3802",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; motor vehicle liability; premiums; deceased spouse; material change; renewal; effective date.",
+   "role": "cosponsor",
+   "date": "2026-03-25",
    "url": "https://legiscan.com/OK/bill/HB3802/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2026-02-17",
+     "motion": "House: Insurance Committee: DO PASS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-03-05",
+     "motion": "House: Commerce and Economic Development Oversight Committee: DO PASS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-03-24",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB3802-2026"
   },
   {
@@ -1252,12 +1568,19 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HB4215",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revenue and taxation; Filmed in Oklahoma Act of 2021; expenditure requirements for incentive eligibility; effective date.",
+   "role": "cosponsor",
+   "date": "2026-03-25",
    "url": "https://legiscan.com/OK/bill/HB4215/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2026-03-24",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB4215-2026"
   },
   {
@@ -1265,9 +1588,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HCR1008",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Concurrent Resolution; findings; severe weather high winds; wildfires; firefighting personnel; recognition; distribution.",
+   "role": "cosponsor",
+   "date": "2025-03-18",
    "url": "https://legiscan.com/OK/bill/HCR1008/2026",
    "source": "LegiScan",
    "votes": [],
@@ -1278,9 +1601,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HCR1010",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Concurrent resolution; Murrah Building bombing; distribution.",
+   "role": "cosponsor",
+   "date": "2025-04-21",
    "url": "https://legiscan.com/OK/bill/HCR1010/2026",
    "source": "LegiScan",
    "votes": [],
@@ -1291,9 +1614,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HCR1016",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "50th Anniversary of the Fall of Saigon; resolution; recognizing contributions of Vietnamese Americans.",
+   "role": "cosponsor",
+   "date": "2025-04-29",
    "url": "https://legiscan.com/OK/bill/HCR1016/2026",
    "source": "LegiScan",
    "votes": [],
@@ -1304,9 +1627,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HJR1040",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Oklahoma Constitution; courts; application of law; Sharia law; ballot title; filing.",
+   "role": "cosponsor",
+   "date": "2026-02-02",
    "url": "https://legiscan.com/OK/bill/HJR1040/2026",
    "source": "LegiScan",
    "votes": [],
@@ -1317,12 +1640,19 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HJR1084",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Oklahoma Constitution; prohibiting courts and the state or political subdivisions from recognizing and enforcing certain codes or laws; ballot title; filing.",
+   "role": "cosponsor",
+   "date": "2026-03-25",
    "url": "https://legiscan.com/OK/bill/HJR1084/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2026-03-24",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HJR1084-2026"
   },
   {
@@ -1330,12 +1660,19 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HR1004",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Resolution; Rose Day 2025.",
+   "role": "cosponsor",
+   "date": "2025-02-06",
    "url": "https://legiscan.com/OK/bill/HR1004/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-02-05",
+     "motion": "House: ADOPT RESOLUTION",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HR1004-2026"
   },
   {
@@ -1343,12 +1680,19 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HR1031",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Resolution; Rose Day 2026.",
+   "role": "cosponsor",
+   "date": "2026-02-05",
    "url": "https://legiscan.com/OK/bill/HR1031/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2026-02-04",
+     "motion": "House: ADOPT RESOLUTION",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HR1031-2026"
   },
   {
@@ -1356,9 +1700,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "HR1033",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Resolution; Scout Day at the Oklahoma Capitol; February 18, 2026; Scouting America.",
+   "role": "cosponsor",
+   "date": "2026-02-19",
    "url": "https://legiscan.com/OK/bill/HR1033/2026",
    "source": "LegiScan",
    "votes": [],
@@ -1369,12 +1713,19 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "SB1101",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Dental insurance; mandating reports by carrier; requiring certain data to be included in initial report. Effective date.",
+   "role": "cosponsor",
+   "date": "2025-03-31",
    "url": "https://legiscan.com/OK/bill/SB1101/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-04-08",
+     "motion": "House: Insurance Committee: DO PASS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-SB1101-2026"
   },
   {
@@ -1382,12 +1733,19 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "SB434",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "County employees' retirement systems; increasing maximum amount of total employer and employee contributions. Effective date. Emergency.",
+   "role": "sponsor",
+   "date": "2025-05-21",
    "url": "https://legiscan.com/OK/bill/SB434/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-SB434-2026"
   },
   {
@@ -1395,12 +1753,19 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "SB480",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Utilities; modifying certain exception to definition; allowing certain entities to receive electricity. Effective date. Emergency.",
+   "role": "cosponsor",
+   "date": "2025-05-14",
    "url": "https://legiscan.com/OK/bill/SB480/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-05-08",
+     "motion": "House: THIRD READING",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
    "key": "OK-SB480-2026"
   },
   {
@@ -1408,9 +1773,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "SB555",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Schools; creating the Education Regulatory Sandbox Program; providing purpose; providing for application process. Effective date. Emergency.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/SB555/2026",
    "source": "LegiScan",
    "votes": [],
@@ -1421,12 +1786,25 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "SB641",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Motor vehicle repair; creating the Oklahoma Motor Vehicle Consumer Protection Act; establishing certain hourly market rate for labor. Effective date.",
+   "role": "sponsor",
+   "date": "2025-05-27",
    "url": "https://legiscan.com/OK/bill/SB641/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-04-15",
+     "motion": "House: Commerce and Economic Development Oversight Committee: DO PASS AS AMENDED BY CS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-08",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-SB641-2026"
   },
   {
@@ -1434,12 +1812,31 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "SB726",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; providing certain exception. Effective date.",
+   "role": "sponsor",
+   "date": "2025-03-25",
    "url": "https://legiscan.com/OK/bill/SB726/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-04-08",
+     "motion": "House: Insurance Committee: DO PASS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-04-15",
+     "motion": "House: Commerce and Economic Development Oversight Committee: DO PASS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-08",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
    "key": "OK-SB726-2026"
   },
   {
@@ -1447,9 +1844,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "SB733",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Criminal procedure; establishing time limitation for the filing of an indictment or information; allowing for extensions; authorizing certain release. Effective date.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/SB733/2026",
    "source": "LegiScan",
    "votes": [],
@@ -1460,9 +1857,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "SB749",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Higher education; creating the Oklahoma Higher Education Freedom of Expression and Transparency Act. Effective date. Emergency.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/SB749/2026",
    "source": "LegiScan",
    "votes": [],
@@ -1473,9 +1870,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "SB778",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Workforce training; requiring the Oklahoma Workforce Commission to develop workforce training for educators. Effective date. Emergency.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/SB778/2026",
    "source": "LegiScan",
    "votes": [],
@@ -1486,9 +1883,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "SB81",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Oklahoma State Bureau of Investigation; modifying provisions related to certain payment process. Effective date.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/SB81/2026",
    "source": "LegiScan",
    "votes": [],
@@ -1499,12 +1896,19 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "SB833",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Crimes and punishments; taking of crude oil or gasoline; making certain acts unlawful; effective date.",
+   "role": "cosponsor",
+   "date": "2025-03-27",
    "url": "https://legiscan.com/OK/bill/SB833/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2026-05-07",
+     "motion": "House: THIRD READING",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
    "key": "OK-SB833-2026"
   },
   {
@@ -1512,9 +1916,9 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "SB836",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Transportation; creating certain time limit for certain liability. Effective date. Emergency.",
+   "role": "sponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/SB836/2026",
    "source": "LegiScan",
    "votes": [],
@@ -1525,12 +1929,19 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "SB901",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Office of Management and Enterprise Services; prohibiting Office from promoting or marketing certain insurance products. Effective date.",
+   "role": "sponsor",
+   "date": "2025-05-14",
    "url": "https://legiscan.com/OK/bill/SB901/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-SB901-2026"
   },
   {
@@ -1538,12 +1949,19 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "SB911",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Employment Security Act of 1980; modifying conditional factors. Effective date.",
+   "role": "sponsor",
+   "date": "2025-05-13",
    "url": "https://legiscan.com/OK/bill/SB911/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-SB911-2026"
   },
   {
@@ -1551,12 +1969,25 @@
    "session": "2026 Regular Session",
    "year": "2026",
    "identifier": "SB924",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Employment Security Act of 1980; modifying procedures for claims. Effective date.",
+   "role": "sponsor",
+   "date": "2025-05-12",
    "url": "https://legiscan.com/OK/bill/SB924/2026",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-04-17",
+     "motion": "House: Commerce and Economic Development Oversight Committee: DO PASS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-05",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-SB924-2026"
   },
   {
@@ -2149,12 +2580,31 @@
    "session": "2025 Regular Session",
    "year": "2025",
    "identifier": "HB1085",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Contracts; Service Warranty Act; administrative fees; modifying fee amount; effective date.",
+   "role": "cosponsor",
+   "date": "2025-03-11",
    "url": "https://legiscan.com/OK/bill/HB1085/2025",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-02-11",
+     "motion": "House: Insurance Committee: DO PASS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-03-04",
+     "motion": "House: Commerce and Economic Development Oversight Committee: DO PASS AS AMENDED BY CS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-03-10",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1085-2025"
   },
   {
@@ -2162,12 +2612,19 @@
    "session": "2025 Regular Session",
    "year": "2025",
    "identifier": "HB1496",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Cities and towns; board of adjustment; decisions of the board; final subject to judicial review; appeal to the council; effective date.",
+   "role": "cosponsor",
+   "date": "2025-03-13",
    "url": "https://legiscan.com/OK/bill/HB1496/2025",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-03-12",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1496-2025"
   },
   {
@@ -2175,12 +2632,31 @@
    "session": "2025 Regular Session",
    "year": "2025",
    "identifier": "HB1498",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; prepaid funeral services; permit; application; Insurance Commissioner; violations; penalties; examination; repealer; effective date.",
+   "role": "cosponsor",
+   "date": "2025-05-06",
    "url": "https://legiscan.com/OK/bill/HB1498/2025",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-02-24",
+     "motion": "House: Insurance Committee: DO PASS AS AMENDED BY CS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-02-27",
+     "motion": "House: Commerce and Economic Development Oversight Committee: DO PASS AS AMENDED BY CS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-03-24",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1498-2025"
   },
   {
@@ -2188,9 +2664,9 @@
    "session": "2025 Regular Session",
    "year": "2025",
    "identifier": "HB1499",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Motorcycle safety; creating the Motorcycle Safety Reform Act of 2025; effective date.",
+   "role": "cosponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/HB1499/2025",
    "source": "LegiScan",
    "votes": [],
@@ -2201,12 +2677,31 @@
    "session": "2025 Regular Session",
    "year": "2025",
    "identifier": "HB1501",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; limiting certain compensation; prohibiting public adjusters from certain awards; effective date.",
+   "role": "cosponsor",
+   "date": "2025-05-06",
    "url": "https://legiscan.com/OK/bill/HB1501/2025",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-02-24",
+     "motion": "House: Insurance Committee: DO PASS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-03-06",
+     "motion": "House: Commerce and Economic Development Oversight Committee: DO PASS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-03-24",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1501-2025"
   },
   {
@@ -2214,9 +2709,9 @@
    "session": "2025 Regular Session",
    "year": "2025",
    "identifier": "HB1621",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Public finance; enacting the State Department of Education Spending Transparency Act; portal; required content; annual agreements; reporting; website; effective date.",
+   "role": "cosponsor",
+   "date": "2025-02-03",
    "url": "https://legiscan.com/OK/bill/HB1621/2025",
    "source": "LegiScan",
    "votes": [],
@@ -2227,12 +2722,19 @@
    "session": "2025 Regular Session",
    "year": "2025",
    "identifier": "HB1847",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Building codes; Department of Human Services; State Fire Marshal; guidelines; child care homes; license; codification; effective date.",
+   "role": "cosponsor",
+   "date": "2025-05-13",
    "url": "https://legiscan.com/OK/bill/HB1847/2025",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-03-26",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1847-2025"
   },
   {
@@ -2240,12 +2742,19 @@
    "session": "2025 Regular Session",
    "year": "2025",
    "identifier": "HB1848",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revenue and taxation; income tax credit; childcare expenses; childcare services; definitions; effective date.",
+   "role": "cosponsor",
+   "date": "2025-03-13",
    "url": "https://legiscan.com/OK/bill/HB1848/2025",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-03-12",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1848-2025"
   },
   {
@@ -2253,12 +2762,19 @@
    "session": "2025 Regular Session",
    "year": "2025",
    "identifier": "HB1849",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Children; sunset; Teacher Recruitment and Retention Program; Partnership for School Readiness; childcare facilities employee; income exemption; notice to the Department of Human Services; conditions; codification; effective date.",
+   "role": "cosponsor",
+   "date": "2025-03-26",
    "url": "https://legiscan.com/OK/bill/HB1849/2025",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-03-26",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1849-2025"
   },
   {
@@ -2266,12 +2782,25 @@
    "session": "2025 Regular Session",
    "year": "2025",
    "identifier": "HB2110",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revenue and taxation; Bringing Sitcoms Home from Hollywood Pilot Program Act; short title; definitions; incentives; procedures; revolving fund; effective date.",
+   "role": "cosponsor",
+   "date": "2025-05-27",
    "url": "https://legiscan.com/OK/bill/HB2110/2025",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-03-25",
+     "motion": "House: THIRD READING",
+     "option": "absent",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-15",
+     "motion": "House: FOURTH READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB2110-2025"
   },
   {
@@ -2279,12 +2808,19 @@
    "session": "2025 Regular Session",
    "year": "2025",
    "identifier": "HB2140",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revenue and taxation; Ad Valorem Tax Code; definitions; classifications of property; valuation procedures; effective date.",
+   "role": "cosponsor",
+   "date": "2025-03-27",
    "url": "https://legiscan.com/OK/bill/HB2140/2025",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-03-26",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB2140-2025"
   },
   {
@@ -2292,12 +2828,19 @@
    "session": "2025 Regular Session",
    "year": "2025",
    "identifier": "HB2673",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "State government; Oklahoma Museum of Popular Culture Supplemental Revolving Fund; modifying determined funds provided for expenditures; effective date.",
+   "role": "cosponsor",
+   "date": "2025-05-19",
    "url": "https://legiscan.com/OK/bill/HB2673/2025",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-03-27",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB2673-2025"
   },
   {
@@ -2305,9 +2848,9 @@
    "session": "2025 Regular Session",
    "year": "2025",
    "identifier": "HCR1008",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Concurrent Resolution; findings; severe weather high winds; wildfires; firefighting personnel; recognition; distribution.",
+   "role": "cosponsor",
+   "date": "2025-03-18",
    "url": "https://legiscan.com/OK/bill/HCR1008/2025",
    "source": "LegiScan",
    "votes": [],
@@ -2318,9 +2861,9 @@
    "session": "2025 Regular Session",
    "year": "2025",
    "identifier": "HCR1010",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Concurrent resolution; Murrah Building bombing; distribution.",
+   "role": "cosponsor",
+   "date": "2025-04-21",
    "url": "https://legiscan.com/OK/bill/HCR1010/2025",
    "source": "LegiScan",
    "votes": [],
@@ -2331,9 +2874,9 @@
    "session": "2025 Regular Session",
    "year": "2025",
    "identifier": "HCR1016",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "50th Anniversary of the Fall of Saigon; resolution; recognizing contributions of Vietnamese Americans.",
+   "role": "cosponsor",
+   "date": "2025-04-29",
    "url": "https://legiscan.com/OK/bill/HCR1016/2025",
    "source": "LegiScan",
    "votes": [],
@@ -2344,12 +2887,19 @@
    "session": "2025 Regular Session",
    "year": "2025",
    "identifier": "HR1004",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Resolution; Rose Day 2025.",
+   "role": "cosponsor",
+   "date": "2025-02-06",
    "url": "https://legiscan.com/OK/bill/HR1004/2025",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-02-05",
+     "motion": "House: ADOPT RESOLUTION",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HR1004-2025"
   },
   {
@@ -2357,12 +2907,19 @@
    "session": "2025 Regular Session",
    "year": "2025",
    "identifier": "SB480",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Utilities; modifying certain exception to definition; allowing certain entities to receive electricity. Effective date. Emergency.",
+   "role": "cosponsor",
+   "date": "2025-05-14",
    "url": "https://legiscan.com/OK/bill/SB480/2025",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-05-08",
+     "motion": "House: THIRD READING",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
    "key": "OK-SB480-2025"
   },
   {
@@ -2690,12 +3247,19 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "HB1362",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revenue and taxation; incentive payments; production expenditure amounts; effective date; emergency.",
+   "role": "cosponsor",
+   "date": "2023-03-13",
    "url": "https://legiscan.com/OK/bill/HB1362/2024",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-03-09",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1362-2024"
   },
   {
@@ -2703,12 +3267,19 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "HB1391",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Public retirement systems; Oklahoma Pension Legislation Actuarial Analysis Act; definition; post-retirement employment; effective dates; emergency.",
+   "role": "cosponsor",
+   "date": "2024-03-11",
    "url": "https://legiscan.com/OK/bill/HB1391/2024",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2024-03-07",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1391-2024"
   },
   {
@@ -2716,12 +3287,19 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "HB1568",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revenue and taxation; sales tax; exemption; nonprofit entities; revenues; effective date; emergency.",
+   "role": "cosponsor",
+   "date": "2023-03-14",
    "url": "https://legiscan.com/OK/bill/HB1568/2024",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-03-13",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1568-2024"
   },
   {
@@ -2729,12 +3307,19 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "HB1772",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Public health and safety; food establishment license; exempting farmers market vendors; effective date.",
+   "role": "cosponsor",
+   "date": "2023-04-24",
    "url": "https://legiscan.com/OK/bill/HB1772/2024",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-03-07",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1772-2024"
   },
   {
@@ -2742,12 +3327,25 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "HB2153",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Uniform Controlled Dangerous Substance Act; prohibited acts and penalties; authorizing certain drug testing requirement; authorizing court to impose certain punishment; effective date.",
+   "role": "cosponsor",
+   "date": "2023-05-22",
    "url": "https://legiscan.com/OK/bill/HB2153/2024",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-03-21",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-05-16",
+     "motion": "House: FOURTH READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB2153-2024"
   },
   {
@@ -2755,9 +3353,9 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "HB2326",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Public finance; permitting certain officers to call witnesses; officer powers; requiring certain law enforcement agencies to supply certain documents; effective date.",
+   "role": "sponsor",
+   "date": "2023-02-06",
    "url": "https://legiscan.com/OK/bill/HB2326/2024",
    "source": "LegiScan",
    "votes": [],
@@ -2768,12 +3366,19 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "HB2327",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Insurance; application for driver licenses; required information for drivers under 18 years of age; requiring liability coverage; effective date.",
+   "role": "sponsor",
+   "date": "2023-02-06",
    "url": "https://legiscan.com/OK/bill/HB2327/2024",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-02-21",
+     "motion": "House: Insurance Committee: DO PASS AS AMENDED BY CS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB2327-2024"
   },
   {
@@ -2781,9 +3386,9 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "HB2328",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Alcoholic beverages; Oklahoma Alcohol Act of 2023; effective date.",
+   "role": "sponsor",
+   "date": "2023-02-06",
    "url": "https://legiscan.com/OK/bill/HB2328/2024",
    "source": "LegiScan",
    "votes": [],
@@ -2794,12 +3399,19 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "HB2697",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revenue and taxation; income tax; rates; brackets; effective date.",
+   "role": "cosponsor",
+   "date": "2023-03-20",
    "url": "https://legiscan.com/OK/bill/HB2697/2024",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-03-13",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB2697-2024"
   },
   {
@@ -2807,12 +3419,19 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "HB2890",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Department of Environmental Quality; making an appropriation; source; amount; effective date; emergency.",
+   "role": "cosponsor",
+   "date": "2024-05-30",
    "url": "https://legiscan.com/OK/bill/HB2890/2024",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2024-05-28",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB2890-2024"
   },
   {
@@ -2820,12 +3439,19 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "HB3288",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Oklahoma Water Resources Board; creating the Arkansas River Levee Improvement Revolving Fund; stating fund purpose; making an appropriation; effective date; emergency.",
+   "role": "cosponsor",
+   "date": "2024-03-05",
    "url": "https://legiscan.com/OK/bill/HB3288/2024",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2024-03-04",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB3288-2024"
   },
   {
@@ -2833,12 +3459,19 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "HB3964",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Television episodic film production incentives; revolving fund; fund use; fund issuance; emergency.",
+   "role": "cosponsor",
+   "date": "2024-03-05",
    "url": "https://legiscan.com/OK/bill/HB3964/2024",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2024-03-04",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB3964-2024"
   },
   {
@@ -2846,12 +3479,31 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "HB4012",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Oklahoma Capitol Improvement Authority; State Capitol Arch; Oklahoma National Guard; Legacy Capital Financing Fund; contract; design; effective date; emergency.",
+   "role": "cosponsor",
+   "date": "2024-05-15",
    "url": "https://legiscan.com/OK/bill/HB4012/2024",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2024-03-06",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2024-05-08",
+     "motion": "House: FOURTH READING",
+     "option": "absent",
+     "result": "pass"
+    },
+    {
+     "date": "2024-05-08",
+     "motion": "House: EMERGENCY",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB4012-2024"
   },
   {
@@ -2859,9 +3511,9 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "HCR1005",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Recognizing April 3, 2023, as National Rifle Association of America and Oklahoma Rifle Association Day; distribution.",
+   "role": "cosponsor",
+   "date": "2023-04-04",
    "url": "https://legiscan.com/OK/bill/HCR1005/2024",
    "source": "LegiScan",
    "votes": [],
@@ -2872,9 +3524,9 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "HR1003",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Resolution; Oklahoma Youth Expo.",
+   "role": "cosponsor",
+   "date": "2023-03-20",
    "url": "https://legiscan.com/OK/bill/HR1003/2024",
    "source": "LegiScan",
    "votes": [],
@@ -2885,9 +3537,9 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "HR1011",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Resolution; Alfred P. Murrah Federal Building; commemoration; distribution.",
+   "role": "cosponsor",
+   "date": "2023-04-20",
    "url": "https://legiscan.com/OK/bill/HR1011/2024",
    "source": "LegiScan",
    "votes": [],
@@ -2898,9 +3550,9 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "HR1027",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Resolution to raise awareness for breast cancer; March 5, 2024, as Susan G. Komen Advocacy Day.",
+   "role": "cosponsor",
+   "date": "2024-03-06",
    "url": "https://legiscan.com/OK/bill/HR1027/2024",
    "source": "LegiScan",
    "votes": [],
@@ -2911,9 +3563,9 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "HR1049",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "A Resolution recognizing May 6 through May 12 as Teacher Appreciation Week; celebrating the work of teachers in Oklahoma.",
+   "role": "cosponsor",
+   "date": "2024-05-13",
    "url": "https://legiscan.com/OK/bill/HR1049/2024",
    "source": "LegiScan",
    "votes": [],
@@ -2924,9 +3576,9 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "SB343",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Schools; requiring certain letter for employment of a full-time teacher to include certain attestation. Effective date. Emergency.",
+   "role": "sponsor",
+   "date": "2023-02-06",
    "url": "https://legiscan.com/OK/bill/SB343/2024",
    "source": "LegiScan",
    "votes": [],
@@ -2937,12 +3589,19 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "SB462",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Municipal courts; requiring municipal judges to complete certain certification program by specified date; establishing maximum allowable fine to be imposed by certain municipal courts. Effective date.",
+   "role": "cosponsor",
+   "date": "2023-05-22",
    "url": "https://legiscan.com/OK/bill/SB462/2024",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-04-25",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-SB462-2024"
   },
   {
@@ -2950,12 +3609,19 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "SB513",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Biomarker testing; requiring health insurance coverage of biomarker testing under certain conditions. Effective date.",
+   "role": "cosponsor",
+   "date": "2023-06-06",
    "url": "https://legiscan.com/OK/bill/SB513/2024",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-04-20",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-SB513-2024"
   },
   {
@@ -2963,12 +3629,19 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "SB544",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Perpetual Care Fund Act; modifying application requirements for permits. Effective date.",
+   "role": "sponsor",
+   "date": "2023-05-05",
    "url": "https://legiscan.com/OK/bill/SB544/2024",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-04-26",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-SB544-2024"
   },
   {
@@ -2976,12 +3649,25 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "SB553",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Third-party Administrator Act; modifying application and fee requirements for licensees. Effective date.",
+   "role": "sponsor",
+   "date": "2023-05-01",
    "url": "https://legiscan.com/OK/bill/SB553/2024",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-04-04",
+     "motion": "House: Insurance Committee: DO PASS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-04-24",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-SB553-2024"
   },
   {
@@ -2989,12 +3675,25 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "SB638",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Oklahoma Professional Employer Organization Recognition and Registration Act; modifying registration requirements. Effective date.",
+   "role": "sponsor",
+   "date": "2023-05-05",
    "url": "https://legiscan.com/OK/bill/SB638/2024",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-04-04",
+     "motion": "House: Insurance Committee: DO PASS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-04-26",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-SB638-2024"
   },
   {
@@ -3002,12 +3701,19 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "SB684",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "County officers; allowing county assessors to use certain technology to inspect and assess real property. Emergency.",
+   "role": "cosponsor",
+   "date": "2023-03-23",
    "url": "https://legiscan.com/OK/bill/SB684/2024",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-04-24",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-SB684-2024"
   },
   {
@@ -3015,12 +3721,37 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "SB706",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Oklahoma Children's Code; modifying requirements for certain hearing; repealing right to jury trial in certain proceedings. Effective date. Emergency.",
+   "role": "cosponsor",
+   "date": "2023-06-07",
    "url": "https://legiscan.com/OK/bill/SB706/2024",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-04-26",
+     "motion": "House: SUSPEND HOUSE RULES",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-04-26",
+     "motion": "House: TABLE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-04-27",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-05-25",
+     "motion": "House: FOURTH READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-SB706-2024"
   },
   {
@@ -3028,12 +3759,19 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "SB737",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Filmed in Oklahoma Act of 2021; modifying certain rate of reimbursement; modifying requirements for promotional materials. Emergency.",
+   "role": "cosponsor",
+   "date": "2023-05-22",
    "url": "https://legiscan.com/OK/bill/SB737/2024",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-04-18",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-SB737-2024"
   },
   {
@@ -3041,9 +3779,9 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "SCR15",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Concurrent resolution; recognizing the history and tourism behind the Golden Driller; recognizing contributions of Oklahoma's oil and gas industry; recognizing role of John Franklin Stephens Jr.",
+   "role": "cosponsor",
+   "date": "2023-05-23",
    "url": "https://legiscan.com/OK/bill/SCR15/2024",
    "source": "LegiScan",
    "votes": [],
@@ -3054,9 +3792,9 @@
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "SCR4",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Concurrent resolution; supporting the conservation of fish and wildlife resources; and encouraging Oklahomans to teach hunting and angling to youth.",
+   "role": "cosponsor",
+   "date": "2023-04-06",
    "url": "https://legiscan.com/OK/bill/SCR4/2024",
    "source": "LegiScan",
    "votes": [],
@@ -3171,12 +3909,19 @@
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "HB1362",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revenue and taxation; incentive payments; production expenditure amounts; effective date; emergency.",
+   "role": "cosponsor",
+   "date": "2023-03-13",
    "url": "https://legiscan.com/OK/bill/HB1362/2023",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-03-09",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1362-2023"
   },
   {
@@ -3184,12 +3929,19 @@
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "HB1568",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revenue and taxation; sales tax; exemption; nonprofit entities; revenues; effective date; emergency.",
+   "role": "cosponsor",
+   "date": "2023-03-14",
    "url": "https://legiscan.com/OK/bill/HB1568/2023",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-03-13",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1568-2023"
   },
   {
@@ -3197,12 +3949,19 @@
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "HB1772",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Public health and safety; food establishment license; exempting farmers market vendors; effective date.",
+   "role": "cosponsor",
+   "date": "2023-04-24",
    "url": "https://legiscan.com/OK/bill/HB1772/2023",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-03-07",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB1772-2023"
   },
   {
@@ -3210,12 +3969,25 @@
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "HB2153",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Uniform Controlled Dangerous Substance Act; prohibited acts and penalties; authorizing certain drug testing requirement; authorizing court to impose certain punishment; effective date.",
+   "role": "cosponsor",
+   "date": "2023-05-22",
    "url": "https://legiscan.com/OK/bill/HB2153/2023",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-03-21",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-05-16",
+     "motion": "House: FOURTH READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB2153-2023"
   },
   {
@@ -3223,12 +3995,19 @@
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "HB2697",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revenue and taxation; income tax; rates; brackets; effective date.",
+   "role": "cosponsor",
+   "date": "2023-03-20",
    "url": "https://legiscan.com/OK/bill/HB2697/2023",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-03-13",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-HB2697-2023"
   },
   {
@@ -3236,9 +4015,9 @@
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "HCR1005",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Recognizing April 3, 2023, as National Rifle Association of America and Oklahoma Rifle Association Day; distribution.",
+   "role": "cosponsor",
+   "date": "2023-04-04",
    "url": "https://legiscan.com/OK/bill/HCR1005/2023",
    "source": "LegiScan",
    "votes": [],
@@ -3249,9 +4028,9 @@
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "HR1003",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Resolution; Oklahoma Youth Expo.",
+   "role": "cosponsor",
+   "date": "2023-03-20",
    "url": "https://legiscan.com/OK/bill/HR1003/2023",
    "source": "LegiScan",
    "votes": [],
@@ -3262,9 +4041,9 @@
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "HR1011",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Resolution; Alfred P. Murrah Federal Building; commemoration; distribution.",
+   "role": "cosponsor",
+   "date": "2023-04-20",
    "url": "https://legiscan.com/OK/bill/HR1011/2023",
    "source": "LegiScan",
    "votes": [],
@@ -3275,12 +4054,19 @@
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "SB462",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Municipal courts; requiring municipal judges to complete certain certification program by specified date; establishing maximum allowable fine to be imposed by certain municipal courts. Effective date.",
+   "role": "cosponsor",
+   "date": "2023-05-22",
    "url": "https://legiscan.com/OK/bill/SB462/2023",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-04-25",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-SB462-2023"
   },
   {
@@ -3288,12 +4074,19 @@
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "SB513",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Biomarker testing; requiring health insurance coverage of biomarker testing under certain conditions. Effective date.",
+   "role": "cosponsor",
+   "date": "2023-06-06",
    "url": "https://legiscan.com/OK/bill/SB513/2023",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-04-20",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-SB513-2023"
   },
   {
@@ -3301,12 +4094,37 @@
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "SB706",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Oklahoma Children's Code; modifying requirements for certain hearing; repealing right to jury trial in certain proceedings. Effective date. Emergency.",
+   "role": "cosponsor",
+   "date": "2023-06-07",
    "url": "https://legiscan.com/OK/bill/SB706/2023",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-04-26",
+     "motion": "House: SUSPEND HOUSE RULES",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-04-26",
+     "motion": "House: TABLE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-04-27",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-05-25",
+     "motion": "House: FOURTH READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-SB706-2023"
   },
   {
@@ -3314,12 +4132,19 @@
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "SB737",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Filmed in Oklahoma Act of 2021; modifying certain rate of reimbursement; modifying requirements for promotional materials. Emergency.",
+   "role": "cosponsor",
+   "date": "2023-05-22",
    "url": "https://legiscan.com/OK/bill/SB737/2023",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2023-04-18",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "OK-SB737-2023"
   },
   {
@@ -3327,9 +4152,9 @@
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "SCR15",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Concurrent resolution; recognizing the history and tourism behind the Golden Driller; recognizing contributions of Oklahoma's oil and gas industry; recognizing role of John Franklin Stephens Jr.; and directing distribution.",
+   "role": "cosponsor",
+   "date": "2023-05-23",
    "url": "https://legiscan.com/OK/bill/SCR15/2023",
    "source": "LegiScan",
    "votes": [],
@@ -3340,9 +4165,9 @@
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "SCR4",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Concurrent resolution; supporting the conservation of fish and wildlife resources; and encouraging Oklahomans to teach hunting and angling to youth.",
+   "role": "cosponsor",
+   "date": "2023-04-06",
    "url": "https://legiscan.com/OK/bill/SCR4/2023",
    "source": "LegiScan",
    "votes": [],

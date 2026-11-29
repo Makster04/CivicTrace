@@ -1,0 +1,93 @@
+{
+ "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
+ "person": "menefee",
+ "name": "Christian D. Menefee",
+ "built": "2026-11-28",
+ "sites": [
+  "https://www.christianmenefee.com/"
+ ],
+ "years": [
+  2026
+ ],
+ "campaigns": [
+  {
+   "year": 2026,
+   "electionDay": "2026-11-03",
+   "site": "https://www.christianmenefee.com/",
+   "saved": true,
+   "capture": {
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103055808/https://christianmenefee.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20261103055808/https://christianmenefee.com/",
+     "original": "https://christianmenefee.com/",
+     "date": "2026-11-03",
+     "title": "Christian Menefee for Congress",
+     "text": "## Meet Christian\nChristian Menefee was raised in Texas’s 18th Congressional District by two military parents who taught him the values of service, hard work, and standing up for what’s right. Now, he’s running for Congress because working people deserve a government that has their back.\n## Reinvesting in Our Neighborhoods\nView All Issues\n## Houston Chronicle Endorsement: Vote Christian Menefee for Houston’s 18th Congressional District\nNov 15, 2025\nThis election is bigger than any one person. Now is the time to stand together to stop Trump's corrupt enabler...\n1 day ago\nTeam Menefee Today!\n## Stand with Christian Menefee"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103035356/https://christianmenefee.com/issues/",
+     "original": "https://christianmenefee.com/issues/",
+     "date": "2026-11-03",
+     "title": "Issues | Christian Menefee for Congress",
+     "text": "## Stand with Christian Menefee\nChristian Menefee is a fighter for working families—a first-generation college graduate, a son of military parents, and a lifelong advocate for justice."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103035930/https://christianmenefee.com/issue/criminal-justice-reform/",
+     "original": "https://christianmenefee.com/issue/criminal-justice-reform/",
+     "date": "2026-11-03",
+     "title": "Criminal Justice Reform | Christian Menefee for Congress",
+     "text": "## Criminal Justice Reform\nThe criminal justice system is failing too many families—over-incarcerating communities of color while doing little to make people safer. Too many are locked up for nonviolent offenses, which costs taxpayers billions every year. These people struggle to rebuild their lives and are denied opportunities by a broken system. Real public safety means investing in mental health care, substance abuse treatment, and protections for survivors of domestic violence—not just tougher sentences.\nIn Congress, Christian will fight to end for-profit prisons and expand job training and reentry programs. The system should be about justice, not punishment—and Christian will fight to make it fair for everyone.\n## Stand with Christian Menefee"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103035344/https://christianmenefee.com/issue/protecting-our-veterans/",
+     "original": "https://christianmenefee.com/issue/protecting-our-veterans/",
+     "date": "2026-11-03",
+     "title": "Protecting Our Veterans | Christian Menefee for Congress",
+     "text": "## Protecting Our Veterans\nAs the son of two veterans, Christian Menefee has seen firsthand the sacrifice it takes to serve our country—and he believes we must honor that sacrifice when veterans return home.\nIn Congress, he’ll fight for reliable healthcare funding, increased mental health services, job training, housing support, and real accountability at the VA. He’ll support legislation to protect veterans from fraud, ease student loan debt for caregivers, and ensure veterans can access care whether at VA centers or private facilities. Serving our veterans is more than a promise—it’s a responsibility.\n## Stand with Christian Menefee"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103034950/https://christianmenefee.com/issue/fixing-our-broken-immigration-system/",
+     "original": "https://christianmenefee.com/issue/fixing-our-broken-immigration-system/",
+     "date": "2026-11-03",
+     "title": "Fixing Our Broken Immigration System | Christian Menefee for Congress",
+     "text": "## Fixing Our Broken Immigration System\nAmerica is a nation of immigrants—but our immigration system is broken. Christian believes we must fix it with compassion and common sense. That means protecting families, ending cruel policies like family separation, and creating a path to citizenship.\nIn Congress, he’ll support protections for Dreamers through DACA, keep families together through fair visa and refugee policies, and ensure those fleeing violence and disasters are treated with dignity. He’ll also fight to increase funding for processing asylum applications so the system works faster and more fairly. Our immigration system should reflect our values—safe, humane, and rooted in respect for every person.\n## Stand with Christian Menefee"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103035622/https://christianmenefee.com/issue/ending-gun-violence-and-saving-lives/",
+     "original": "https://christianmenefee.com/issue/ending-gun-violence-and-saving-lives/",
+     "date": "2026-11-03",
+     "title": "Ending Gun Violence and Saving Lives | Christian Menefee for Congress",
+     "text": "## Ending Gun Violence and Saving Lives\nGun violence is a national emergency—tearing apart families and communities across Houston. Christian knows the pain personally and believes every person deserves to feel safe at school, church, or home. As Harris County Attorney, he stood with survivors, joined legal fights, and called out Republican leaders who blocked basic reforms.\nIn Congress, Christian will fight to ban assault weapons, close background check loopholes, and limit high-capacity magazines. He also supports restarting the federal Office of Gun Violence Prevention and banning bump stocks.\n## Stand with Christian Menefee"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103035713/https://christianmenefee.com/issue/expanding-pathways-to-good-jobs/",
+     "original": "https://christianmenefee.com/issue/expanding-pathways-to-good-jobs/",
+     "date": "2026-11-03",
+     "title": "Expanding Pathways to Good Jobs | Christian Menefee for Congress",
+     "text": "## Expanding Pathways to Good Jobs\nEvery young person deserves a real shot at a good-paying career—whether or not they go to college. In Houston, we have the jobs and we have the talent, but too many students are missing out on opportunities to become electricians, pipefitters, and other skilled trades. We’re nearing a dangerous shortage of workers in these fields, and it’s holding families and our economy back.\nChristian believes Congress needs to invest in career and technical education, apprenticeships, and industry certifications—so students can build strong futures doing work that matters. He’ll fight to connect more young people to training programs, expand dual-credit and certification access, and make sure no one is forced into debt just to make a decent living.\n## Stand with Christian Menefee"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103035007/https://christianmenefee.com/issue/standing-up-for-workers/",
+     "original": "https://christianmenefee.com/issue/standing-up-for-workers/",
+     "date": "2026-11-03",
+     "title": "Standing Up for Workers | Christian Menefee for Congress",
+     "text": "## Standing Up for Workers\nChristian believes that every worker deserves fair pay, a safe workplace, and the freedom to organize. As Harris County Attorney, he championed policies to protect workers—requiring OSHA safety training for county contractors, supporting apprenticeship programs, and pushing for a livable wage.\nIn Congress, he’ll fight to expand paid family leave, raise the minimum wage, and ensure workers have access to training programs that open doors to better opportunities. Christian knows that strong unions build strong communities, and he’ll always stand up for the people who power our economy.\n## Stand with Christian Menefee"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103035936/https://christianmenefee.com/issue/innovation-and-emerging-technology/",
+     "original": "https://christianmenefee.com/issue/innovation-and-emerging-technology/",
+     "date": "2026-11-03",
+     "title": "Innovation and Emerging Technology | Christian Menefee for Congress",
+     "text": "## Innovation and Emerging Technology\nAmerica has always led the world in innovation. Technologies like blockchain offer the potential to increase trust, transparency, and efficiency—from finance to supply chains. Artificial intelligence is transforming how we work, learn, and access services. But with that promise comes responsibility.\nWe need clear rules of the road that protect consumers, support innovation, and ensure these tools are used ethically—to strengthen our economy, not exploit it, and to protect workers, not replace them.\nAs Harris County Attorney, Christian went after scammers who targeted underserved communities and led efforts to modernize government services with online payments and easier access to public records. In Congress, he’ll bring that same approach—championing innovation that uplifts working families, improves everyday life, and builds a more equitable future.\n## Stand with Christian Menefee"
+    }
+   ],
+   "unread": [
+    "the list of christianmenefee.com's saved pages"
+   ],
+   "posts": []
+  }
+ ]
+}

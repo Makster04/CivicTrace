@@ -1,0 +1,253 @@
+{
+ "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
+ "person": "cline",
+ "name": "Ben Cline",
+ "built": "2026-11-29",
+ "sites": [
+  "https://www.bencline.com/"
+ ],
+ "years": [
+  2022,
+  2024,
+  2026
+ ],
+ "campaigns": [
+  {
+   "year": 2022,
+   "electionDay": "2022-11-08",
+   "site": "https://www.bencline.com/",
+   "saved": true,
+   "capture": {
+    "date": "2022-11-08",
+    "url": "https://web.archive.org/web/20221108210044/https://bencline.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20221108210044/https://bencline.com/",
+     "original": "https://bencline.com/",
+     "date": "2022-11-08",
+     "title": "Homepage - Ben Cline for Congress",
+     "text": "## Principled.\nA Problem Solving Virginian.\n## A Problem solving virginian\nBen Cline’s values were shaped growing up in the Shenandoah Valley. He graduated from Lexington High School in 1990, received his B.A. degree from Bates College, and earned his law degree from the University of Richmond. Introduced by mutual friends while Ben was in law school, Ben and his wife Elizabeth married in 2007 and are raising their daughters in Botetourt County. Prior to his election to Congress, Ben worked as an attorney, first serving as an Assistant Commonwealth’s Attorney in Harrisonburg City and Rockingham County, and then opening a private practice with offices in Lexington, Amherst, and Harrisonburg.\n## Support Ben\nBen Cline is ready to continue serving the 6th District and to bring our values to Washington, but he can’t do it without your help.\n## Latest Updates\nCline tours Frederick County businesses ahead of Election Day\nRep. Ben Cline (R-Va.) toured a series of Frederick County businesses on Thursday including Carmeuse Lime and Stone in Clear Brook. … “Great efficiencies, great\nNovember 4, 2022\nVA 6th District Candidate Profile-Ben Cline\nCongressman Ben Cline talks with WDBJ about his re-election campaign\nOctober 27, 2022\nGovernor Glenn Youngkin joined congressmen Ben Cline and Morgan Griffith for early voting rally\nROANOKE, Va. (WFXR) — Wednesday morning, Governor Glenn Youngkin joined Congressmen Ben Cline and Morgan Griffith at the Brambleton Center to encourage voters across Virginia\nOctober 20, 2022\nCongressman Ben Cline Announces Debate And Forum Schedule\nFOR IMMEDIATE RELEASE Cline Announces Debate and Forum Schedule (Fincastle, VA) – Congressman Ben Cline, Republican nominee for re-election to the 6th Congressional District, released the\nAugust 31, 2022\nCongressman Ben Cline on Inflation Reduction Act, Mar-A-Lago\nAfter months of negotiations, a 755-page version of the Inflation Reduction Act passed the Senate with the House expected to possibly pass it today. GOP Congressman Ben Cline, who represents Roanoke, said live on WFIR this morning that he won’t vote for it. Hear the complete conversation from this morning – including Cline’s take on the Mar-A-Lago raid – on the link below:\nAugust 12, 2022\nRep. Cline visits Blue Ridge Pregnancy Center after June vandalism, pushes for action to protect such facilities\nLYNCHBURG, Va. (WFXR) — U.S. Rep. Ben Cline (R-Va.) made a trip to Lynchburg on Wednesday to visit the Blue Ridge Pregnancy Center, which was vandalized following the Supreme Court’s decision to overturn Roe v. Wade.\nAugust 11, 2022"
+    },
+    {
+     "url": "https://web.archive.org/web/20221013101514/https://bencline.com/issues/",
+     "original": "https://bencline.com/issues/",
+     "date": "2022-10-13",
+     "title": "Issues Archive - Ben Cline for Congress",
+     "text": "## Issues"
+    },
+    {
+     "url": "https://web.archive.org/web/20221012170124/https://bencline.com/issues/bolster-rural-america/",
+     "original": "https://bencline.com/issues/bolster-rural-america/",
+     "date": "2022-10-12",
+     "title": "Bolster Rural America - Ben Cline for Congress",
+     "text": "## Bolster Rural America\nAgriculture is the most important industry in the Sixth District, and it is critical that federal legislation supports our farmers. I will work diligently to ensure that the 2023 Farm Bill will secure the competitiveness of American agriculture, provide financial certainty to farmers and our agriculture community, strengthen research in the ag sector, and expand rural broadband. I am proud that the work I have done on behalf of farmers has earned me the “Friend of Farm Bureau” award from American Farm Bureau Federation."
+    },
+    {
+     "url": "https://web.archive.org/web/20221012170148/https://bencline.com/issues/stop-the-waste/",
+     "original": "https://bencline.com/issues/stop-the-waste/",
+     "date": "2022-10-12",
+     "title": "Stop The Waste - Ben Cline for Congress",
+     "text": "## Stop The Waste\nEvery day, American’s make tough decisions to balance their budgets and so should Congress. I will hold Washington accountable by putting an end to wasteful spending and returning as many tax dollars as possible back to the citizens – after all, it’s your money, not the government’s money!"
+    },
+    {
+     "url": "https://web.archive.org/web/20221012170235/https://bencline.com/issues/support-the-2nd-amendment/",
+     "original": "https://bencline.com/issues/support-the-2nd-amendment/",
+     "date": "2022-10-12",
+     "title": "Support The 2nd Amendment - Ben Cline for Congress",
+     "text": "## Support The 2nd Amendment\nThe Second Amendment guarantees our intrinsic right to self-defense. I will never allow the Left to undermine this right and to attempt to disarm American citizens. I promise to fight every day to defend the Second Amendment so that we can protect ourselves and our families."
+    },
+    {
+     "url": "https://web.archive.org/web/20221012170254/https://bencline.com/issues/keep-america-safe/",
+     "original": "https://bencline.com/issues/keep-america-safe/",
+     "date": "2022-10-12",
+     "title": "Keep America Safe - Ben Cline for Congress",
+     "text": "## Keep America Safe\nWe must defend the freedoms that make America the shining city on a hill. Peace through strength deters future threats from ever challenging our safety. I support measures to modernize our military in order to prepare for the battlefields of the future and prevent America from fighting forever wars. I have also worked to honor the men and women who have served our nation by passing legislation to make their transition back into civilian life easier. I will always stand by the heroes who have worn our Nation’s uniform."
+    },
+    {
+     "url": "https://web.archive.org/web/20221012170413/https://bencline.com/issues/upholding-election-integrity/",
+     "original": "https://bencline.com/issues/upholding-election-integrity/",
+     "date": "2022-10-12",
+     "title": "Upholding Election Integrity - Ben Cline for Congress",
+     "text": "## Upholding Election Integrity\nAmerican democracy is the benchmark for the rest of the world. To ensure we continue to have free and fair elections, Americans deserve to know our electoral process is secure and transparent from start to finish. I support voter ID requirements which will ensure only legal votes are cast, as well as safeguards to ensure your ballot is protected throughout the counting process. In our elections, it should be easy to vote, but impossible to cheat."
+    },
+    {
+     "url": "https://web.archive.org/web/20221012170429/https://bencline.com/issues/protecting-the-unborn/",
+     "original": "https://bencline.com/issues/protecting-the-unborn/",
+     "date": "2022-10-12",
+     "title": "Protecting the Unborn - Ben Cline for Congress",
+     "text": "## Protecting the Unborn\nFrom the moment of conception, all life has great value. We have a duty to protect the weakest among us – the unborn. Over the past 50 years, more than 60 million lives have been lost to abortion. I have always been a champion of pro-life legislation that protects our God-given right to life, and I’ll never stop fighting for the unborn."
+    },
+    {
+     "url": "https://web.archive.org/web/20221012170449/https://bencline.com/issues/educating-our-children/",
+     "original": "https://bencline.com/issues/educating-our-children/",
+     "date": "2022-10-12",
+     "title": "Educating our Children - Ben Cline for Congress",
+     "text": "## Educating our Children\nNothing could be more important for the future of our nation than providing a world class education for every child. I will work to ensure we put children first, not bureaucrats and teachers’ unions. I also believe it is essential that we empower parents to have a leading role in directing their children’s education."
+    }
+   ],
+   "unread": [
+    "the list of bencline.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://www.bencline.com/",
+   "saved": true,
+   "capture": {
+    "date": "2024-11-05",
+    "url": "https://web.archive.org/web/20241105092749/https://bencline.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20241105092749/https://bencline.com/",
+     "original": "https://bencline.com/",
+     "date": "2024-11-05",
+     "title": "Homepage - Ben Cline for Congress",
+     "text": "## Principled.\nA Problem Solving Virginian.\n## A Problem solving virginian\nBen Cline’s values were shaped growing up in the Shenandoah Valley. He graduated from Lexington High School in 1990, received his B.A. degree from Bates College, and earned his law degree from the University of Richmond. Introduced by mutual friends while Ben was in law school, Ben and his wife Elizabeth married in 2007 and are raising their daughters in Botetourt County. Prior to his election to Congress, Ben worked as an attorney, first serving as an Assistant Commonwealth’s Attorney in Harrisonburg City and Rockingham County, and then opening a private practice with offices in Lexington, Amherst, and Harrisonburg.\n## Support Ben\nBen Cline is ready to continue serving the 6th District and to bring our values to Washington, but he can’t do it without your help.\n## Latest Updates\nCongressman Ben Cline Walks Southeast Neighborhood\nAs part of his campaigning for reelection in November 5th, Congressman Ben Cline (VA, 6th Dist), conducted a door knocking in the South East’s Roanoke\nOctober 29, 2024\nCline chats with downtown Front Royal merchants\nU.S. Rep. Ben Cline, R-6th, talked with local merchants on a campaign stop Wednesday during which he visited new and long-running businesses. Cline, who is\nOctober 10, 2024\nRep. Cline to Newsmax: Israel Has Right to Defend Itself\nIsrael has the right to defend itself from Iran and its proxies, Rep. Ben Cline, R-Va., told Newsmax Wednesday. In an appearance on the “Chris Salcedo Show,”\nOctober 2, 2024\nVirginia Small Business Community Endorses Rep. Ben Cline for Re-Election to Congress\nThe National Federation of Independent Business (NFIB), the nation’s leading small business advocacy organization, endorsed Representative Ben Cline for re-election to the U.S. House of Representatives to represent Virginia’s 6th Congressional District.\nSeptember 10, 2024\nRegion’s political candidates mix and mingle at Hob Nob\nA veritable who’s who of Northern Shenandoah Valley elected officials and candidates were on hand Thursday night for Hob Nob in the Valley, a nonpartisan event where area residents can meet candidates and decision-makers in a relaxed setting prior to the Nov. 5 general election.\nAugust 26, 2024\nCline announces debate, forum schedule\nRep. Ben Cline (R), who is running for reelection in Virginia’s 6th Congressional District, announced on Friday that he has accepted the following invitations to appear with his opponent, Ken Mitchell\nAugust 26, 2024"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105103923/https://bencline.com/issues/",
+     "original": "https://bencline.com/issues/",
+     "date": "2024-11-05",
+     "title": "Issues Archive - Ben Cline for Congress",
+     "text": "## Issues"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105093127/https://bencline.com/issues/stop-the-waste/",
+     "original": "https://bencline.com/issues/stop-the-waste/",
+     "date": "2024-11-05",
+     "title": "Stop The Waste - Ben Cline for Congress",
+     "text": "## Stop The Waste\nEvery day, American’s make tough decisions to balance their budgets and so should Congress. I will hold Washington accountable by putting an end to wasteful spending and returning as many tax dollars as possible back to the citizens – after all, it’s your money, not the government’s money!"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105093123/https://bencline.com/issues/bolster-rural-america/",
+     "original": "https://bencline.com/issues/bolster-rural-america/",
+     "date": "2024-11-05",
+     "title": "Bolster Rural America - Ben Cline for Congress",
+     "text": "## Bolster Rural America\nAgriculture is the most important industry in the Sixth District, and it is critical that federal legislation supports our farmers. I will work diligently to ensure that the Farm Bill will secure the competitiveness of American agriculture, provide financial certainty to farmers and our agriculture community, strengthen research in the ag sector, and expand rural broadband. I am proud that the work I have done on behalf of farmers has earned me the “Friend of Farm Bureau” award from American Farm Bureau Federation."
+    },
+    {
+     "url": "https://web.archive.org/web/20241105093119/https://bencline.com/issues/support-the-2nd-amendment/",
+     "original": "https://bencline.com/issues/support-the-2nd-amendment/",
+     "date": "2024-11-05",
+     "title": "Support The 2nd Amendment - Ben Cline for Congress",
+     "text": "## Support The 2nd Amendment\nThe Second Amendment guarantees our intrinsic right to self-defense. I will never allow the Left to undermine this right and to attempt to disarm American citizens. I promise to fight every day to defend the Second Amendment so that we can protect ourselves and our families."
+    },
+    {
+     "url": "https://web.archive.org/web/20241105093128/https://bencline.com/issues/keep-america-safe/",
+     "original": "https://bencline.com/issues/keep-america-safe/",
+     "date": "2024-11-05",
+     "title": "Keep America Safe - Ben Cline for Congress",
+     "text": "## Keep America Safe\nWe must defend the freedoms that make America the shining city on a hill. Peace through strength deters future threats from ever challenging our safety. I support measures to modernize our military in order to prepare for the battlefields of the future and prevent America from fighting forever wars. I have also worked to honor the men and women who have served our nation by passing legislation to make their transition back into civilian life easier. I will always stand by the heroes who have worn our Nation’s uniform."
+    },
+    {
+     "url": "https://web.archive.org/web/20241105093126/https://bencline.com/issues/upholding-election-integrity/",
+     "original": "https://bencline.com/issues/upholding-election-integrity/",
+     "date": "2024-11-05",
+     "title": "Upholding Election Integrity - Ben Cline for Congress",
+     "text": "## Upholding Election Integrity\nAmerican democracy is the benchmark for the rest of the world. To ensure we continue to have free and fair elections, Americans deserve to know our electoral process is secure and transparent from start to finish. I support voter ID requirements which will ensure only legal votes are cast, as well as safeguards to ensure your ballot is protected throughout the counting process. In our elections, it should be easy to vote, but impossible to cheat."
+    },
+    {
+     "url": "https://web.archive.org/web/20241105093130/https://bencline.com/issues/protecting-the-unborn/",
+     "original": "https://bencline.com/issues/protecting-the-unborn/",
+     "date": "2024-11-05",
+     "title": "Protecting the Unborn - Ben Cline for Congress",
+     "text": "## Protecting the Unborn\nFrom the moment of conception, all life has great value. We have a duty to protect the weakest among us – the unborn. Over the past 50 years, more than 60 million lives have been lost to abortion. I have always been a champion of pro-life legislation that protects our God-given right to life, and I’ll never stop fighting for the unborn."
+    },
+    {
+     "url": "https://web.archive.org/web/20241105093121/https://bencline.com/issues/educating-our-children/",
+     "original": "https://bencline.com/issues/educating-our-children/",
+     "date": "2024-11-05",
+     "title": "Educating our Children - Ben Cline for Congress",
+     "text": "## Educating our Children\nNothing could be more important for the future of our nation than providing a world class education for every child. I will work to ensure we put children first, not bureaucrats and teachers’ unions. I also believe it is essential that we empower parents to have a leading role in directing their children’s education."
+    }
+   ],
+   "unread": [
+    "the list of bencline.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2026,
+   "electionDay": "2026-11-03",
+   "site": "https://www.bencline.com/",
+   "saved": true,
+   "capture": {
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103050305/https://bencline.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20261103050305/https://bencline.com/",
+     "original": "https://bencline.com/",
+     "date": "2026-11-03",
+     "title": "Homepage - Ben Cline for Congress",
+     "text": "## Principled.\nA Problem Solving Virginian.\nBy entering your phone number and selecting to opt in, you consent to join a recurring SMS/MMS text messaging program that will provide alerts, donation requests, updates, and other important information. Message frequency varies. By participating, you agree to the terms & privacy policy for auto dialed messages from Ben Cline for Congress to the phone number you provide. No consent is required to buy. Msg & data rates may apply. Reply HELP for help or STOP to opt out at any time. We will not sell or share your mobile information other than required by law.\n## A Problem solving virginian\nBen Cline’s values were shaped growing up in the Shenandoah Valley. He graduated from Lexington High School in 1990, received his B.A. degree from Bates College, and earned his law degree from the University of Richmond. Introduced by mutual friends while Ben was in law school, Ben and his wife Elizabeth married in 2007 and are raising their daughters in Botetourt County. Prior to his election to Congress, Ben worked as an attorney, first serving as an Assistant Commonwealth’s Attorney in Harrisonburg City and Rockingham County, and then opening a private practice with offices in Lexington, Amherst, and Harrisonburg.\n## Support Ben\nBen Cline is ready to continue serving the 6th District and to bring our values to Washington, but he can’t do it without your help."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103050551/https://bencline.com/issues/",
+     "original": "https://bencline.com/issues/",
+     "date": "2026-11-03",
+     "title": "Issues Archive - Ben Cline for Congress",
+     "text": "Congressman Ben Cline represents the 6th District of Virginia."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103051448/https://bencline.com/issues/stop-the-waste/",
+     "original": "https://bencline.com/issues/stop-the-waste/",
+     "date": "2026-11-03",
+     "title": "Stop The Waste - Ben Cline for Congress",
+     "text": "## Stop The Waste\nEvery day, American’s make tough decisions to balance their budgets and so should Congress. I will hold Washington accountable by putting an end to wasteful spending and returning as many tax dollars as possible back to the citizens – after all, it’s your money, not the government’s money!"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103051441/https://bencline.com/issues/support-the-2nd-amendment/",
+     "original": "https://bencline.com/issues/support-the-2nd-amendment/",
+     "date": "2026-11-03",
+     "title": "Support The 2nd Amendment - Ben Cline for Congress",
+     "text": "## Support The 2nd Amendment\nThe Second Amendment guarantees our intrinsic right to self-defense. I will never allow the Left to undermine this right and to attempt to disarm American citizens. I promise to fight every day to defend the Second Amendment so that we can protect ourselves and our families."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103051445/https://bencline.com/issues/defend-the-rule-of-law/",
+     "original": "https://bencline.com/issues/defend-the-rule-of-law/",
+     "date": "2026-11-03",
+     "title": "Defend the Rule of Law - Ben Cline for Congress",
+     "text": "## Defend the Rule of Law\nI firmly support law enforcement officers who put their lives on the line to keep us safe. As a former prosecutor, I’ve seen firsthand the immense good these men and women provide for our families and communities. By opposing the foolish and reckless proposals to defund the police, we can ensure there will always be law enforcement who are ready and willing to run towards the sounds of danger."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103051443/https://bencline.com/issues/upholding-election-integrity/",
+     "original": "https://bencline.com/issues/upholding-election-integrity/",
+     "date": "2026-11-03",
+     "title": "Upholding Election Integrity - Ben Cline for Congress",
+     "text": "## Upholding Election Integrity\nAmerican democracy is the benchmark for the rest of the world. To ensure we continue to have free and fair elections, Americans deserve to know our electoral process is secure and transparent from start to finish. I support voter ID requirements which will ensure only legal votes are cast, as well as safeguards to ensure your ballot is protected throughout the counting process. In our elections, it should be easy to vote, but impossible to cheat."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103051442/https://bencline.com/issues/protecting-the-unborn/",
+     "original": "https://bencline.com/issues/protecting-the-unborn/",
+     "date": "2026-11-03",
+     "title": "Protecting the Unborn - Ben Cline for Congress",
+     "text": "## Protecting the Unborn\nFrom the moment of conception, all life has great value. We have a duty to protect the weakest among us – the unborn. Over the past 50 years, more than 60 million lives have been lost to abortion. I have always been a champion of pro-life legislation that protects our God-given right to life, and I’ll never stop fighting for the unborn."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103051446/https://bencline.com/issues/educating-our-children/",
+     "original": "https://bencline.com/issues/educating-our-children/",
+     "date": "2026-11-03",
+     "title": "Educating our Children - Ben Cline for Congress",
+     "text": "## Educating our Children\nNothing could be more important for the future of our nation than providing a world class education for every child. I will work to ensure we put children first, not bureaucrats and teachers’ unions. I also believe it is essential that we empower parents to have a leading role in directing their children’s education."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103051447/https://bencline.com/issues/keep-america-safe/",
+     "original": "https://bencline.com/issues/keep-america-safe/",
+     "date": "2026-11-03",
+     "title": "Keep America Safe - Ben Cline for Congress",
+     "text": "## Keep America Safe\nWe must defend the freedoms that make America the shining city on a hill. Peace through strength deters future threats from ever challenging our safety. I support measures to modernize our military in order to prepare for the battlefields of the future and prevent America from fighting forever wars. I have also worked to honor the men and women who have served our nation by passing legislation to make their transition back into civilian life easier. I will always stand by the heroes who have worn our Nation’s uniform."
+    }
+   ],
+   "unread": [
+    "the list of bencline.com's saved pages"
+   ],
+   "posts": []
+  }
+ ]
+}

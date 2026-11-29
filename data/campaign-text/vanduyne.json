@@ -1,0 +1,167 @@
+{
+ "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
+ "person": "vanduyne",
+ "name": "Beth Van Duyne",
+ "built": "2026-11-28",
+ "sites": [
+  "https://www.bethfortexas.com/"
+ ],
+ "years": [
+  2022,
+  2024,
+  2026
+ ],
+ "campaigns": [
+  {
+   "year": 2022,
+   "electionDay": "2022-11-08",
+   "site": "https://www.bethfortexas.com/",
+   "saved": true,
+   "capture": {
+    "date": "2022-11-08",
+    "url": "https://web.archive.org/web/20221108215936/https://bethfortexas.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20221108215936/https://bethfortexas.com/",
+     "original": "https://bethfortexas.com/",
+     "date": "2022-11-08",
+     "title": "Home - Beth For Texas",
+     "text": "## Make a donation to Beth Van Duyne\nWe live in a very fragile time for our nation, our families, and the future of the American Dream.\nBeth Van Duyne\n## About Beth\nBeth will stand up for Freedom, Opportunity, and a Stronger, More Empowered American Future.\nWe live in a very fragile time for our nation, our families, and the future of the American Dream.\nBeth Van Duyne\nI would like to volunteer!\nFind Beth on your favorite social media channels. Facebook. Instagram. Twitter\n## Endorsements\nBeth has received major endorsements and support from the nations top Political leaders.\n## Questionnaire\nBeth Van Duyne 2020 – DMN Primary Questionnaire – 1-10-20.\n## Telegram Questionnaire\nBeth Van Duyne 2020 - FWST Candidate Guide – Issue Questions 1-21-20\nWe need your support\nThank you for your support. More than ever we need your help to spread Beth’s message across the district. Sign up today to volunteer with Beth’s campaign.\n## Beth In The Media\nJune 30, 2020\n‘Conservative Squad’ to take on AOC, progressives in D.C.\nJune 2, 2020\nA record number of women are running for Congress in 2020, surpassing the number set in the historic 2018 midterm wave.\nJune 2, 2020\nRepublicans need to ramp up their financial support of the record number of GOP women seeking House seats, often against better-funded Democrats\nJune 2, 2020\nTexas 24th Congressional District: Beth Van Duyne wins GOP primary.\nJune 2, 2020\nBeth Van Duyne secured the Republican nomination\nNovember 15, 2019\nFormer Irving mayor Beth Van Duyne faces four other competitors"
+    },
+    {
+     "url": "https://web.archive.org/web/20221104215146/https://bethfortexas.com/fwst-candidate-guide-issue-questions-1-21-20/",
+     "original": "https://bethfortexas.com/fwst-candidate-guide-issue-questions-1-21-20/",
+     "date": "2022-11-04",
+     "title": "FWST Candidate Guide – Issue Questions 1-21-20 - Beth For Texas",
+     "text": "## FWST Candidate Guide – Issue Questions 1-21-20\nName: Beth Van Duyne\nHave you ever been arrested, charged with a crime or otherwise been part of a criminal proceeding? If yes, please explain:\nHave you been involved in a civil lawsuit or bankruptcy proceeding? If yes,\nDivorce. Contract Dispute – settled out of court. Have twice been sued in my\ncapacity as Mayor (one of which was by Herb Gears) – both were dismissed.\nDuring other lawsuits against the city, I have been named along with the rest of\nthe city council.\nWhy are you seeking this office?\nThe people of the 24th District deserve to have a representative who is committed to being a strong voice and fierce advocate for them. While Congress has been focused on attacking the President, critical issues for the American people are being ignored: lowering the cost of healthcare, stopping the drug cartels and human traffickers from exploiting loopholes on our southern border, passing a much needed infrastructure bill, and empowering more growth for our hard- working families. We need a U.S. Representative who is focused on delivering solutions and putting progress for the American people ahead of political theater and nonsense.\nWhat would your top 3 policy priorities be?\nMy priorities will be the priorities that people in the 24th District have been telling me about: 1) focus the federal government on stopping the drug cartels and human traffickers, securing the border with walls where the Border Patrol is\nasking for them, and getting cartels designated as foreign terrorist operations so we can bring new tools to bear on these murderous organizations; 2) lowering the cost of health care by expanding options and putting people back in charge of their relationships with doctors; and 3) passing an infrastructure bill so we can help rebuild roads, bridges, and flood control.\nWhy should voters choose you over your opponent(s)?\nI’m honored to have earned the early support of thousands of grassroots voters,\nnumerous elected officials, and job creators throughout the District. They know\nmy record as a tireless public servant who always focused on empowering\ngrowth, opportunity, and people over government. When was the Mayor of\nIrving, we were one of the fastest growing cities for job creation and one of the\nsafest for our families and businesses. I promise to be a voice in Congress that is always focused on getting things done to help us grow and create more\nopportunities for our families’ future generations.\nThe federal government is accumulating record debt, with massive deficits even in a strong economy. What specific steps would you endorse to reduce the deficit?\nAs Mayor of Irving, we passed a balanced budget every year and maintained a\nAAA bond rating, while maintaining city services and paying our public safety\nofficials. We had to prioritize projects and control debt we took on to make sure\nwe had the funds necessary to service the debt. This is the mindset and\nexperience I would take to Congress. Congress must show broad restraint on\nfederal spending in order to bring down the federal deficit and eventually reduce debt. Additionally, we need to reduce federal regulations which only increase the size of government and costs to our businesses.\nWhat changes should be made in U.S. trade policy?\nUnited States trade policy should always be focused on gaining fair access to\nother markets for our products, services, and with the American worker always in mind. When we have trade policies that put our nation at a disadvantage and\nharm our ability to fairly compete, especially with state sponsored or subsidized\nbusinesses, we should either re-negotiate or exit those trade policies altogether.\nPresident Trump has done excellent work re-negotiating trade and ensuring\ngrowth for our nation and opportunities for our workers are kept at the forefront.\nWhat changes to immigration law do you support? Would you vote to build any additional border wall or fence? Do you support a path to citizenship for those currently here illegally?\nIt is critical for Congress to take border control seriously and deal with the\ndamage drug cartels are causing. In addition to closing asylum loopholes, we need to build walls where the border patrol needs them and hire more border agents to deal with surges of illegal immigrants and interdict drug trafficking.\nWe need relationships with ICE and local law enforcement so criminal illegals are being apprehended, and deported. For those in our country who are not committing crimes or have been in the US since they were children, we should create a pathway to legal status (not citizenship).\nWhat steps should the federal government take to combat climate change, if any?\nGiven the remarkable transformation in technology, especially here in Texas, that has allowed our country to become nearly energy independent and driven the development of more clean power plants, we are enjoying a period where\nemissions are reducing. Certainly, we can do more by supporting the further\ndevelopment of more sources of low or no emission baseload power. I am\nparticularly interested in next generation nuclear reactors that are smaller, safer,\ncan be sited virtually anywhere and create much less waste. They are emission\nfree and provide the kind of reliable baseload power that wind and solar simply"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://www.bethfortexas.com/",
+   "saved": true,
+   "capture": {
+    "date": "2024-11-05",
+    "url": "https://web.archive.org/web/20241105114113/https://bethfortexas.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20241105114113/https://bethfortexas.com/",
+     "original": "https://bethfortexas.com/",
+     "date": "2024-11-05",
+     "title": "Home - Beth For Texas",
+     "text": "## Make a donation to Beth Van Duyne\nWe live in a very fragile time for our nation, our families, and the future of the American Dream.\nBeth Van Duyne\n## About Beth\nBeth will stand up for Freedom, Opportunity, and a Stronger, More Empowered American Future.\nWe live in a very fragile time for our nation, our families, and the future of the American Dream.\nBeth Van Duyne\nI would like to volunteer!\nFind Beth on your favorite social media channels. Facebook. Instagram. Twitter\n## Endorsements\nBeth has received major endorsements and support from the nations top Political leaders.\n## Questionnaire\nBeth Van Duyne 2020 – DMN Primary Questionnaire – 1-10-20.\n## Telegram Questionnaire\nBeth Van Duyne 2020 - FWST Candidate Guide – Issue Questions 1-21-20\nWe need your support\nThank you for your support. More than ever we need your help to spread Beth’s message across the district. Sign up today to volunteer with Beth’s campaign.\n## Beth In The Media\nJune 30, 2020\n‘Conservative Squad’ to take on AOC, progressives in D.C.\nJune 2, 2020\nA record number of women are running for Congress in 2020, surpassing the number set in the historic 2018 midterm wave.\nJune 2, 2020\nRepublicans need to ramp up their financial support of the record number of GOP women seeking House seats, often against better-funded Democrats\nJune 2, 2020\nTexas 24th Congressional District: Beth Van Duyne wins GOP primary.\nJune 2, 2020\nBeth Van Duyne secured the Republican nomination\nNovember 15, 2019\nFormer Irving mayor Beth Van Duyne faces four other competitors"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105114616/https://bethfortexas.com/fwst-candidate-guide-issue-questions-1-21-20/",
+     "original": "https://bethfortexas.com/fwst-candidate-guide-issue-questions-1-21-20/",
+     "date": "2024-11-05",
+     "title": "FWST Candidate Guide – Issue Questions 1-21-20 - Beth For Texas",
+     "text": "## FWST Candidate Guide – Issue Questions 1-21-20\nName: Beth Van Duyne\nHave you ever been arrested, charged with a crime or otherwise been part of a criminal proceeding? If yes, please explain:\nHave you been involved in a civil lawsuit or bankruptcy proceeding? If yes,\nDivorce. Contract Dispute – settled out of court. Have twice been sued in my\ncapacity as Mayor (one of which was by Herb Gears) – both were dismissed.\nDuring other lawsuits against the city, I have been named along with the rest of\nthe city council.\nWhy are you seeking this office?\nThe people of the 24th District deserve to have a representative who is committed to being a strong voice and fierce advocate for them. While Congress has been focused on attacking the President, critical issues for the American people are being ignored: lowering the cost of healthcare, stopping the drug cartels and human traffickers from exploiting loopholes on our southern border, passing a much needed infrastructure bill, and empowering more growth for our hard- working families. We need a U.S. Representative who is focused on delivering solutions and putting progress for the American people ahead of political theater and nonsense.\nWhat would your top 3 policy priorities be?\nMy priorities will be the priorities that people in the 24th District have been telling me about: 1) focus the federal government on stopping the drug cartels and human traffickers, securing the border with walls where the Border Patrol is\nasking for them, and getting cartels designated as foreign terrorist operations so we can bring new tools to bear on these murderous organizations; 2) lowering the cost of health care by expanding options and putting people back in charge of their relationships with doctors; and 3) passing an infrastructure bill so we can help rebuild roads, bridges, and flood control.\nWhy should voters choose you over your opponent(s)?\nI’m honored to have earned the early support of thousands of grassroots voters,\nnumerous elected officials, and job creators throughout the District. They know\nmy record as a tireless public servant who always focused on empowering\ngrowth, opportunity, and people over government. When was the Mayor of\nIrving, we were one of the fastest growing cities for job creation and one of the\nsafest for our families and businesses. I promise to be a voice in Congress that is always focused on getting things done to help us grow and create more\nopportunities for our families’ future generations.\nThe federal government is accumulating record debt, with massive deficits even in a strong economy. What specific steps would you endorse to reduce the deficit?\nAs Mayor of Irving, we passed a balanced budget every year and maintained a\nAAA bond rating, while maintaining city services and paying our public safety\nofficials. We had to prioritize projects and control debt we took on to make sure\nwe had the funds necessary to service the debt. This is the mindset and\nexperience I would take to Congress. Congress must show broad restraint on\nfederal spending in order to bring down the federal deficit and eventually reduce debt. Additionally, we need to reduce federal regulations which only increase the size of government and costs to our businesses.\nWhat changes should be made in U.S. trade policy?\nUnited States trade policy should always be focused on gaining fair access to\nother markets for our products, services, and with the American worker always in mind. When we have trade policies that put our nation at a disadvantage and\nharm our ability to fairly compete, especially with state sponsored or subsidized\nbusinesses, we should either re-negotiate or exit those trade policies altogether.\nPresident Trump has done excellent work re-negotiating trade and ensuring\ngrowth for our nation and opportunities for our workers are kept at the forefront.\nWhat changes to immigration law do you support? Would you vote to build any additional border wall or fence? Do you support a path to citizenship for those currently here illegally?\nIt is critical for Congress to take border control seriously and deal with the\ndamage drug cartels are causing. In addition to closing asylum loopholes, we need to build walls where the border patrol needs them and hire more border agents to deal with surges of illegal immigrants and interdict drug trafficking.\nWe need relationships with ICE and local law enforcement so criminal illegals are being apprehended, and deported. For those in our country who are not committing crimes or have been in the US since they were children, we should create a pathway to legal status (not citizenship).\nWhat steps should the federal government take to combat climate change, if any?\nGiven the remarkable transformation in technology, especially here in Texas, that has allowed our country to become nearly energy independent and driven the development of more clean power plants, we are enjoying a period where\nemissions are reducing. Certainly, we can do more by supporting the further\ndevelopment of more sources of low or no emission baseload power. I am\nparticularly interested in next generation nuclear reactors that are smaller, safer,\ncan be sited virtually anywhere and create much less waste. They are emission\nfree and provide the kind of reliable baseload power that wind and solar simply"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105114627/https://bethfortexas.com/issue/",
+     "original": "https://bethfortexas.com/issue/",
+     "date": "2024-11-05",
+     "title": "Issues Archive - Beth For Texas",
+     "text": "## Do You Know Your Government?\nJune 2, 2020\nSocialism is on the rise, our border crisis has never been worse, and we face constant threats from hostile nations willing to use cyber-attacks, nuclear weapons, and terrorist jihad. When I think about my two children, I want them to have the same opportunities in life that I did; I want them to be able to grow up safe and proud of our country."
+    },
+    {
+     "url": "https://web.archive.org/web/20241105115836/https://bethfortexas.com/issue/do-you-know-your-government/",
+     "original": "https://bethfortexas.com/issue/do-you-know-your-government/",
+     "date": "2024-11-05",
+     "title": "Do You Know Your Government? - Beth For Texas",
+     "text": "Category One, Category Two\nSpeech from June 2, 2020\n## Do You Know Your Government?\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    {
+     "url": "https://web.archive.org/web/20241105115648/https://bethfortexas.com/issues/",
+     "original": "https://bethfortexas.com/issues/",
+     "date": "2024-11-05",
+     "title": "Issues - Beth For Texas",
+     "text": "## Do You Know Your Government?\nJune 2, 2020\nSocialism is on the rise, our border crisis has never been worse, and we face constant threats from hostile nations willing to use cyber-attacks, nuclear weapons, and terrorist jihad. When I think about my two children, I want them to have the same opportunities in life that I did; I want them to be able to grow up safe and proud of our country."
+    },
+    {
+     "url": "https://web.archive.org/web/20241101071937/https://bethfortexas.com/fwst-candidate-guide-issue-questions-1-21-20/embed/",
+     "original": "https://bethfortexas.com/fwst-candidate-guide-issue-questions-1-21-20/embed/",
+     "date": "2024-11-01",
+     "title": "FWST Candidate Guide – Issue Questions 1-21-20 | Page Array | Beth For Texas",
+     "text": "FWST Candidate Guide – Issue Questions 1-21-20\nName: Beth Van Duyne Occupation: Consultant Age: 48 Website: www.bethfortexas.com Have you ever been arrested, charged with a crime or … Continue reading FWST Candidate Guide – Issue Questions 1-21-20\n## HTML Embed\nCopy and paste this URL into your WordPress site to embed\nCopy and paste this code into your site to embed"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105114625/https://bethfortexas.com/issue-cat/category-one/",
+     "original": "https://bethfortexas.com/issue-cat/category-one/",
+     "date": "2024-11-05",
+     "title": "Category One Archives - Beth For Texas",
+     "text": "## Do You Know Your Government?\nJune 2, 2020\nSocialism is on the rise, our border crisis has never been worse, and we face constant threats from hostile nations willing to use cyber-attacks, nuclear weapons, and terrorist jihad. When I think about my two children, I want them to have the same opportunities in life that I did; I want them to be able to grow up safe and proud of our country."
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2026,
+   "electionDay": "2026-11-03",
+   "site": "https://www.bethfortexas.com/",
+   "saved": true,
+   "capture": {
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103111743/https://bethfortexas.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20261103111743/https://bethfortexas.com/",
+     "original": "https://bethfortexas.com/",
+     "date": "2026-11-03",
+     "title": "Home - Beth For Texas",
+     "text": "## Make a donation to Beth Van Duyne\nWe live in a very fragile time for our nation, our families, and the future of the American Dream.\nBeth Van Duyne\n## About Beth\nBeth will stand up for Freedom, Opportunity, and a Stronger, More Empowered American Future.\nWe live in a very fragile time for our nation, our families, and the future of the American Dream.\nBeth Van Duyne\nI would like to volunteer!\nFind Beth on your favorite social media channels. Facebook. Instagram. Twitter\n## Endorsements\nBeth has received major endorsements and support from the nations top Political leaders.\n## Questionnaire\nBeth Van Duyne 2020 – DMN Primary Questionnaire – 1-10-20.\n## Telegram Questionnaire\nBeth Van Duyne 2020 - FWST Candidate Guide – Issue Questions 1-21-20\nWe need your support\nThank you for your support. More than ever we need your help to spread Beth’s message across the district. Sign up today to volunteer with Beth’s campaign.\n## Beth In The Media\nJune 30, 2020\n‘Conservative Squad’ to take on AOC, progressives in D.C.\nJune 2, 2020\nA record number of women are running for Congress in 2020, surpassing the number set in the historic 2018 midterm wave.\nJune 2, 2020\nRepublicans need to ramp up their financial support of the record number of GOP women seeking House seats, often against better-funded Democrats\nJune 2, 2020\nTexas 24th Congressional District: Beth Van Duyne wins GOP primary.\nJune 2, 2020\nBeth Van Duyne secured the Republican nomination\nNovember 15, 2019\nFormer Irving mayor Beth Van Duyne faces four other competitors"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103111829/https://bethfortexas.com/fwst-candidate-guide-issue-questions-1-21-20/",
+     "original": "https://bethfortexas.com/fwst-candidate-guide-issue-questions-1-21-20/",
+     "date": "2026-11-03",
+     "title": "FWST Candidate Guide – Issue Questions 1-21-20 - Beth For Texas",
+     "text": "## FWST Candidate Guide – Issue Questions 1-21-20\nName: Beth Van Duyne\nHave you ever been arrested, charged with a crime or otherwise been part of a criminal proceeding? If yes, please explain:\nHave you been involved in a civil lawsuit or bankruptcy proceeding? If yes,\nDivorce. Contract Dispute – settled out of court. Have twice been sued in my\ncapacity as Mayor (one of which was by Herb Gears) – both were dismissed.\nDuring other lawsuits against the city, I have been named along with the rest of\nthe city council.\nWhy are you seeking this office?\nThe people of the 24th District deserve to have a representative who is committed to being a strong voice and fierce advocate for them. While Congress has been focused on attacking the President, critical issues for the American people are being ignored: lowering the cost of healthcare, stopping the drug cartels and human traffickers from exploiting loopholes on our southern border, passing a much needed infrastructure bill, and empowering more growth for our hard- working families. We need a U.S. Representative who is focused on delivering solutions and putting progress for the American people ahead of political theater and nonsense.\nWhat would your top 3 policy priorities be?\nMy priorities will be the priorities that people in the 24th District have been telling me about: 1) focus the federal government on stopping the drug cartels and human traffickers, securing the border with walls where the Border Patrol is\nasking for them, and getting cartels designated as foreign terrorist operations so we can bring new tools to bear on these murderous organizations; 2) lowering the cost of health care by expanding options and putting people back in charge of their relationships with doctors; and 3) passing an infrastructure bill so we can help rebuild roads, bridges, and flood control.\nWhy should voters choose you over your opponent(s)?\nI’m honored to have earned the early support of thousands of grassroots voters,\nnumerous elected officials, and job creators throughout the District. They know\nmy record as a tireless public servant who always focused on empowering\ngrowth, opportunity, and people over government. When was the Mayor of\nIrving, we were one of the fastest growing cities for job creation and one of the\nsafest for our families and businesses. I promise to be a voice in Congress that is always focused on getting things done to help us grow and create more\nopportunities for our families’ future generations.\nThe federal government is accumulating record debt, with massive deficits even in a strong economy. What specific steps would you endorse to reduce the deficit?\nAs Mayor of Irving, we passed a balanced budget every year and maintained a\nAAA bond rating, while maintaining city services and paying our public safety\nofficials. We had to prioritize projects and control debt we took on to make sure\nwe had the funds necessary to service the debt. This is the mindset and\nexperience I would take to Congress. Congress must show broad restraint on\nfederal spending in order to bring down the federal deficit and eventually reduce debt. Additionally, we need to reduce federal regulations which only increase the size of government and costs to our businesses.\nWhat changes should be made in U.S. trade policy?\nUnited States trade policy should always be focused on gaining fair access to\nother markets for our products, services, and with the American worker always in mind. When we have trade policies that put our nation at a disadvantage and\nharm our ability to fairly compete, especially with state sponsored or subsidized\nbusinesses, we should either re-negotiate or exit those trade policies altogether.\nPresident Trump has done excellent work re-negotiating trade and ensuring\ngrowth for our nation and opportunities for our workers are kept at the forefront.\nWhat changes to immigration law do you support? Would you vote to build any additional border wall or fence? Do you support a path to citizenship for those currently here illegally?\nIt is critical for Congress to take border control seriously and deal with the\ndamage drug cartels are causing. In addition to closing asylum loopholes, we need to build walls where the border patrol needs them and hire more border agents to deal with surges of illegal immigrants and interdict drug trafficking.\nWe need relationships with ICE and local law enforcement so criminal illegals are being apprehended, and deported. For those in our country who are not committing crimes or have been in the US since they were children, we should create a pathway to legal status (not citizenship).\nWhat steps should the federal government take to combat climate change, if any?\nGiven the remarkable transformation in technology, especially here in Texas, that has allowed our country to become nearly energy independent and driven the development of more clean power plants, we are enjoying a period where\nemissions are reducing. Certainly, we can do more by supporting the further\ndevelopment of more sources of low or no emission baseload power. I am\nparticularly interested in next generation nuclear reactors that are smaller, safer,\ncan be sited virtually anywhere and create much less waste. They are emission\nfree and provide the kind of reliable baseload power that wind and solar simply"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103112154/https://bethfortexas.com/issue/",
+     "original": "https://bethfortexas.com/issue/",
+     "date": "2026-11-03",
+     "title": "Issues Archive - Beth For Texas",
+     "text": "## Do You Know Your Government?\nJune 2, 2020\nSocialism is on the rise, our border crisis has never been worse, and we face constant threats from hostile nations willing to use cyber-attacks, nuclear weapons, and terrorist jihad. When I think about my two children, I want them to have the same opportunities in life that I did; I want them to be able to grow up safe and proud of our country."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103113305/https://bethfortexas.com/issue/do-you-know-your-government/",
+     "original": "https://bethfortexas.com/issue/do-you-know-your-government/",
+     "date": "2026-11-03",
+     "title": "Do You Know Your Government? - Beth For Texas",
+     "text": "Category One, Category Two\nSpeech from June 2, 2020\n## Do You Know Your Government?\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103112931/https://bethfortexas.com/issues/",
+     "original": "https://bethfortexas.com/issues/",
+     "date": "2026-11-03",
+     "title": "Issues - Beth For Texas",
+     "text": "## Do You Know Your Government?\nJune 2, 2020\nSocialism is on the rise, our border crisis has never been worse, and we face constant threats from hostile nations willing to use cyber-attacks, nuclear weapons, and terrorist jihad. When I think about my two children, I want them to have the same opportunities in life that I did; I want them to be able to grow up safe and proud of our country."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103112210/https://bethfortexas.com/issue-cat/category-one/",
+     "original": "https://bethfortexas.com/issue-cat/category-one/",
+     "date": "2026-11-03",
+     "title": "Category One Archives - Beth For Texas",
+     "text": "## Do You Know Your Government?\nJune 2, 2020\nSocialism is on the rise, our border crisis has never been worse, and we face constant threats from hostile nations willing to use cyber-attacks, nuclear weapons, and terrorist jihad. When I think about my two children, I want them to have the same opportunities in life that I did; I want them to be able to grow up safe and proud of our country."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103112211/https://bethfortexas.com/issue-cat/category-two/",
+     "original": "https://bethfortexas.com/issue-cat/category-two/",
+     "date": "2026-11-03",
+     "title": "Category Two Archives - Beth For Texas",
+     "text": "## Do You Know Your Government?\nJune 2, 2020\nSocialism is on the rise, our border crisis has never been worse, and we face constant threats from hostile nations willing to use cyber-attacks, nuclear weapons, and terrorist jihad. When I think about my two children, I want them to have the same opportunities in life that I did; I want them to be able to grow up safe and proud of our country."
+    }
+   ],
+   "posts": []
+  }
+ ]
+}

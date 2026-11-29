@@ -1,0 +1,96 @@
+{
+ "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
+ "person": "houlahan",
+ "name": "Chrissy Houlahan",
+ "built": "2026-11-28",
+ "sites": [
+  "https://www.chrissyhoulahanforcongress.com/"
+ ],
+ "years": [
+  2022,
+  2024,
+  2026
+ ],
+ "campaigns": [
+  {
+   "year": 2022,
+   "electionDay": "2022-11-08",
+   "site": "https://www.chrissyhoulahanforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2022-11-08",
+    "url": "https://web.archive.org/web/20221108122159/https://www.chrissyhoulahanforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20221108122159/https://www.chrissyhoulahanforcongress.com/",
+     "original": "https://www.chrissyhoulahanforcongress.com/",
+     "date": "2022-11-08",
+     "title": "Chrissy Houlahan For U.S. Congress",
+     "text": "Jobs & The Economy\nHealth Care & Prescription Drugs\nKids & Education\nWomen & Girls\nGun Violence Prevention\nFix our Democracy\nDelivering for our Community\nRequest a Yard Sign\nThere is work to be done!\nChrissy Houlahan offers the Pennsylvania's 6th Congressional District a fresh opportunity to elect a political outsider – one with deep experience regionally, nationally and globally on issues ranging from defense, to education, to sustainable business, to manufacturing.\nThank you for visiting my campaign website. If your intention was to visit my official House of Representatives website, please click here ."
+    },
+    {
+     "url": "https://web.archive.org/web/20210504120154/https://www.chrissyhoulahanforcongress.com/priorities-2/",
+     "original": "https://www.chrissyhoulahanforcongress.com/priorities-2/",
+     "date": "2021-05-04",
+     "title": "Chrissy Houlahan For U.S. Congress",
+     "text": "Gun Violence Prevention\nGreat Schools for Every Child\nWomen & Girls\nThe HoulaFam Shop\nThere is work to be done!\n## Ensuring Quality, Affordable Healthcare for all Pennsylvanians\nAccess to healthcare is a fundamental human right, not something reserved for the wealthy or for those who don’t need it. Such access can only come from an insurance system in which we all participate, sharing coverage, risks, and costs.\nAs COO of And1 Basketball, I ensured our employees had great healthcare benefits. We paid more than 80% of all healthcare costs for all our staff.\nRather than responsibly repairing the Affordable Care Act’s deficiencies, too many Republicans in Congress have assaulted the Act itself, throwing an estimated 24 million people off their insurance, making deep cuts to Medicaid, and allowing states to encourage insurers to deny people with pre-existing conditions. Their callous maneuver guarantees a catastrophe in care, threatening Pennsylvanians’ health, and pushing them away from family physicians and back on emergency room lines.\nInstead of rationing healthcare to only the rich, Congress should be working to expand access to it, and to control costs through legislation that insists on the incorporation of sound competitive practices into the businesses of drug development and distribution, and hospital management.\n## Great Schools for Every Child\nLike healthcare and public safety, education is a human right. Local, state and national government needs to support affordable, high quality education that prepares everyone, child and adult alike, for the world and economy of tomorrow. Progress toward this goal can only be achieved through a fully funded, revitalized public school system in which teachers are respected and students are valued, and by providing access to higher education for all who seek it.\nAs a navy brat, I attended public schools on both coasts. As an adult, I worked as a chemistry teacher in North Philadelphia. I learned first-hand about the pressures on teachers and students in that environment. Subsequently, I led a non-profit focused on early childhood literacy. I am a product of strong public schools, I have studied in them, worked with and in them, and will fight for them in Congress.\n## Growing Our Economy\nJobs come from a healthy, modern economy, not from one built behind barriers to growth, or upon special provisions installed for the private benefit of the few.\nIn Congress, my first priority will be to construct and advance programs that improve economic security for Pennsylvania families. We need to build a 21st century economy, one where people can work hard and share in prosperity, not envy it. Having been the chief operating officer of two Southeastern Pennsylvania businesses, I helped bring hundreds of jobs to our region. I know that a good relationship between government and business can spur and support job creation and job security.\nWe need leaders in Congress with real world experience, representatives who will work to create a prosperous future in which we all can share, while providing up to date training and support for Pennsylvanians whose jobs are gone or going.\nFurthermore, we must also ensure that businesses pay a living wage, that equal work gets equal pay, and that the workplace respects the dignity of its employees.\n## Money in Politics\nI’m deeply concerned by the increasing influence of secret money in our elections. It’s wrong that billionaires and special interests can spend unlimited amounts of money to take down anyone who opposes their agenda. It is also wrong that every day citizens are not able to run. We need to reform the way campaigns are funded to increase transparency and regain the public’s trust in our elected officials. In Congress, I have supported meaningful campaign finance reform that does this, including limiting the influence of special interests, full disclosure of who donates so voters know who is paying, and keeping foreigners and foreign governments from secretly spending to influence our elections. I would also like to see reform that allows people from more diverse backgrounds to be able to run for office. Candidates should come from all walks of life, not just the 1%.\n## Protecting Our Environment and Combating Climate Change\nInformed scientists agree: climate change is real. So also is its threat to our home on this planet if we don’t manage to arrest and eventually reverse the processes that are heating our world, changing its weather, raising sea levels, accelerating desertification, and threatening traditional agriculture.\nTragically, the Trump Administration has repeatedly called climate change a “hoax.” It has also appointed deniers and skeptics to key oversight positions, moved to slash research budgets and reduce program funding, and otherwise attacked key domestic environmental programs. Trump has pulled out of the Paris Agreement, not only giving up our leadership of this vital global effort, but also denying it the benefit of American science and expertise. All this in the service of special interests.\nAs one of the original team at that created B Corporations (Benefit Corporations), I know the importance of building businesses, a supportive government and a larger economy that honors our environment and that encourages sustainable practices. In Congress, I will continue to be a champion for our environment and will work to combat the threat of climate change and the assault on truth and data.\n## Support of Veterans and Their Families\nThe militarization of American foreign policy and Congress’ shameful abdication of its war-making powers have, in the age of the professional all-volunteer force, put an even greater burden on our men and women in uniform.\nThese patriots deserve more than gestures and lip service; they merit the best possible training and equipment, commitment to deployment and combat as the last not the first resort, superb and honorable leadership in the field, and high quality services and medical care for themselves, and their families at home. These services must necessarily include retraining into civilian employment for those hanging up their uniforms, and counseling for those coping with the special stresses of combat.\n## Women's Health\nThe Trump Administration and Republicans in Congress want to turn back the clock on women's health and eliminate vital funding for Planned Parenthood, denying thousands of women access to lifesaving cancer screening and affordable health care. We can't let this this happen. I believe women's health care decisions should be made between a woman, her doctor, and her faith -- not DC politicians. As a mom, wife, businesswoman, and veteran, I know we must do more to help women and families succeed. In Congress, I will continue to fight to pass paid family leave, pass the Violence Against Women Reauthorization Act (VAWA) to make Pennsylvania safer, protect Planned Parenthood clinics, and fight back against efforts to undermine Roe v Wade."
+    }
+   ],
+   "notSaved": [
+    "https://www.chrissyhoulahanforcongress.com/Issues"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://www.chrissyhoulahanforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2024-11-05",
+    "url": "https://web.archive.org/web/20241105141436/https://www.chrissyhoulahanforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20241105141436/https://www.chrissyhoulahanforcongress.com/",
+     "original": "https://www.chrissyhoulahanforcongress.com/",
+     "date": "2024-11-05",
+     "title": "Chrissy Houlahan For U.S. Congress",
+     "text": "Jobs & The Economy\nWomen & Girls\nProtecting Our Elections\nHealth Care & Prescription Drugs\nKids & Education\nGun Violence Prevention\nDelivering for our Community\nRequest a Yard Sign\nThere is work to be done!"
+    }
+   ],
+   "notSaved": [
+    "https://www.chrissyhoulahanforcongress.com/Issues"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2026,
+   "electionDay": "2026-11-03",
+   "site": "https://www.chrissyhoulahanforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103125734/https://chrissyhoulahanforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20261103125734/https://chrissyhoulahanforcongress.com/",
+     "original": "https://chrissyhoulahanforcongress.com/",
+     "date": "2026-11-03",
+     "title": "Chrissy Houlahan for Congress",
+     "text": "Can you make a donation today to help us build a winning campaign in this critical battleground district?\nIf you’ve saved your payment information with ActBlue Express, your donation will go through immediately.\nContinue to site\nStay in touch with my campaign\nChrissy Houlahan: Experienced Leader. Authentic Representative.\nAs a third-generation veteran, service is the foundation of who I am. I earned my engineering degree from Stanford via an ROTC scholarship and later completed my M.S. in Technology and Policy at MIT.\nAs a Captain in the USAFR, I served three years on active duty and thirteen in the Inactive Reserve. I was the COO of AND1 Basketball, co-founded B-Lab to promote B Corporations, and taught chemistry in North Philadelphia through Teach for America.\nFor thirty years, my family and I have happily called Chester County our home. I am honored to be the first woman elected to Pennsylvania’s 6th Congressional District and the first Democrat since the Civil War, serving on the Armed Services Committee and the Select Committee on Intelligence.\nMy experiences as a veteran, an educator, an entrepreneur, and an engineer give me a unique background to continue to meet the moment in our country’s history and prepare for a better tomorrow.\n- I believe in the inherent value of all people and that each of us has something to contribute.\n- I believe in the Department of Defense and that diplomacy and our allies are integral to our national security.\n- I believe that healthcare is a right, a living wage is necessary, climate change is urgent, and quality education enables people to live better lives.\nFighting For You\nServing as your representative in Washington, D.C. since 2019 has been a tremendous honor. I remain focused on transparency and accountability, and my voting record is publicly available. I’m proud that I have won numerous awards, including the Democracy Award in three separate categories. However, as much as we have moved ahead and confronted many challenges, there’s work to be done.\nThat’s why I co-founded the BIOTech Caucus to bring more good paying jobs and scientific innovation to our community and country. Also, I know many people are rightly concerned about the cost of everything. I am too, which is why I lead the New Dem Economic Growth and Cost of Living Working Group and recently published a to-do list to get our household budgets back on track.\nThank you for visiting my campaign website; if your intention was to visit my official House of Representatives site, please click here.\nCan you make a donation today to help us build a winning campaign in this critical battleground district?\nMail us at\n114 Lexington Drive, Silver Spring, MD 20901\nChristina Jampoler Houlahan was commissioned through the USAF ROTC program and served as an officer.\nUse of her military rank, job titles, and photographs in uniform does not imply endorsement by the\nU.S. Air Force or the Department of Defense."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103125738/https://chrissyhoulahanforcongress.com/issues/",
+     "original": "https://chrissyhoulahanforcongress.com/issues/",
+     "date": "2026-11-03",
+     "title": "Issues | Chrissy Houlahan for Congress",
+     "text": "## Issues\nWhat I believe and why it matters\nIt’s the honor of my lifetime to serve as your representative in Washington, D.C. Since 2019, I have prioritized the transparency of my actions, and accountability to my community, Commonwealth, and country. My voting record is publicly available, and I’m very proud to be a three-time Democracy Award winner from the Congressional Management Foundation.\nProgress has been made but there is still work to be done. Too many of us struggle to pay for basic needs, too many of us worry about public health and safety, and too many of us wonder if our next generation will be able to fulfill their own version of the American Dream. Please know that I hear you, I see you, and I won’t stop working for you.\nFrom issues of affordability to issues of national security and foreign policy, I’m proud of my record and my service to our country. Thank you for visiting my campaign website. If your intention was to visit my official House of Representatives website, please click here.\n## Veterans\nMail us at\n114 Lexington Drive, Silver Spring, MD 20901\nChristina Jampoler Houlahan was commissioned through the USAF ROTC program and served as an officer.\nUse of her military rank, job titles, and photographs in uniform does not imply endorsement by the\nU.S. Air Force or the Department of Defense."
+    }
+   ],
+   "posts": []
+  }
+ ]
+}

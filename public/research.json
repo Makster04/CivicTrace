@@ -10923,6 +10923,119 @@
           },
           "assessment": "consistent",
           "note": "As an Appropriations ranking member she sponsored a bill asserting congressional spending authority and voted for full-year FY2026 appropriations, though she opposed the earlier stopgap measure."
+        },
+        {
+          "topic": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of the Army, Corps of Engineers, Department of Defense and the Environmental Protection Agency relating to \"Revised Definition of 'Waters of the United States'\". (H.J.Res. 27)",
+          "said": {
+            "text": "\"Today, I will vote no on H.J. Res. 27 because protecting our Great Lakes is a priority, and I strongly encourage my colleagues on both sides of the aisle to do the same, so that our waterways can be protected for future generations to come.\"",
+            "date": "2023-03-09",
+            "src": {
+              "t": "Congressional Record, March 9, 2023: Providing for Congressional Disapproval of the Rule Submitted by the Department of the Army, Corps o",
+              "u": "https://www.govinfo.gov/app/details/CREC-2023-03-09/CREC-2023-03-09-pt1-PgH1221"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage, objections of the president to the contrary notwithstanding of H.J.Res. 27, Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of the Army, Corps of Engineers, Department of Defense and the Environmental Protection Agency relating to \"Revised Definition of 'Waters of the United States'\". (Apr 18, 2023). Also voted Nay on passage (Mar 9, 2023).",
+            "date": "2023-04-18",
+            "src": {
+              "t": "House roll call 187, 2023",
+              "u": "https://clerk.house.gov/Votes/2023187"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, objections of the president to the contrary notwithstanding, Apr 18, 2023), as the statement said they would.",
+          "promise": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-11-28",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Protecting Our Gold Star Families Education Act (S. 3373)",
+          "said": {
+            "text": "\"Madam Speaker, I rise in strong support of the PACT Act that Chairman Takano and the Committee on Veterans' Affairs brought before us today.\"",
+            "date": "2022-03-02",
+            "src": {
+              "t": "Congressional Record, March 2, 2022: Supporting the Pact Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-03-02/CREC-2022-03-02-pt1-PgH1258-3"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of S. 3373, Protecting Our Gold Star Families Education Act (Jul 13, 2022). Also voted Nay on motion to commit (Jul 13, 2022).",
+            "date": "2022-07-13",
+            "src": {
+              "t": "House roll call 309, 2022",
+              "u": "https://clerk.house.gov/Votes/2022309"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jul 13, 2022), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-11-28",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Inflation Reduction Act of 2022 (H.R. 5376)",
+          "said": {
+            "text": "\"Madam Speaker, I rise in support of this historic legislation and the related Rule to propel American progress.\"",
+            "date": "2021-11-05",
+            "src": {
+              "t": "Congressional Record, November 5, 2021: Providing for Consideration of H.R. 5376, Build Back Better Act; and for Other Purposes",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-11-05/CREC-2021-11-05-pt1-PgH6213"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to concur in the senate amendment of H.R. 5376, Inflation Reduction Act of 2022 (Aug 12, 2022). Also voted Nay on motion to recommit (Nov 19, 2021); voted Yea on passage (Nov 19, 2021); voted Yea on table motion to reconsider (Nov 19, 2021).",
+            "date": "2022-08-12",
+            "src": {
+              "t": "House roll call 420, 2022",
+              "u": "https://clerk.house.gov/Votes/2022420"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to concur in the senate amendment, Aug 12, 2022), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-11-28",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Ukraine Cybersecurity Cooperation Act of 2017 (H.R. 1997)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in support of the bipartisan Ukraine Cybersecurity Cooperation Act of 2017.\"",
+            "date": "2018-02-05",
+            "src": {
+              "t": "Congressional Record, February 5, 2018: Ukraine Cybersecurity Cooperation Act of 2017",
+              "u": "https://www.govinfo.gov/app/details/CREC-2018-02-05/CREC-2018-02-05-pt1-PgH757"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 1997, Ukraine Cybersecurity Cooperation Act of 2017 (Feb 7, 2018).",
+            "date": "2018-02-07",
+            "src": {
+              "t": "House roll call 62, 2018",
+              "u": "https://clerk.house.gov/Votes/201862"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Feb 7, 2018), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-11-28",
+            "auto": true
+          }
         }
       ],
       "ethics": [
@@ -30172,6 +30285,62 @@
           },
           "assessment": "consistent",
           "note": "Her statement on data-center energy costs matches the bill she co-led, which later passed the House."
+        },
+        {
+          "topic": "Ratepayer Protection Act (H.R. 9340)",
+          "said": {
+            "text": "\"Rep. Castor Introduces the Ratepayer Protection Act\"",
+            "date": "2026-07-02",
+            "src": {
+              "t": "YouTube video: Rep. Castor Introduces the Ratepayer Protection Act",
+              "u": "https://www.youtube.com/watch?v=cbZafWpnNPE"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 9340, Ratepayer Protection Act (Sep 16, 2026).",
+            "date": "2026-09-16",
+            "src": {
+              "t": "House roll call 312, 2026",
+              "u": "https://clerk.house.gov/Votes/2026312"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Sep 16, 2026), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "youtube",
+            "link": "named",
+            "reviewed": "2026-11-28",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Bipartisan Safer Communities Act (S. 2938)",
+          "said": {
+            "text": "\"Madam Speaker, I rise in strong support of S. 2938 to name the Federal courthouse in Tallahassee, Florida, for Judge Joseph Woodrow Hatchett.\"",
+            "date": "2022-05-17",
+            "src": {
+              "t": "Congressional Record, May 17, 2022: Joseph Woodrow Hatchett United States Courthouse and Federal Building",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-05-17/CREC-2022-05-17-pt1-PgH5089"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on concurring in the senate amendments to the house amendment of S. 2938, Bipartisan Safer Communities Act (Jun 24, 2022). Also voted Yea on passage (May 18, 2022).",
+            "date": "2022-06-24",
+            "src": {
+              "t": "House roll call 299, 2022",
+              "u": "https://clerk.house.gov/Votes/2022299"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (concurring in the senate amendments to the house amendment, Jun 24, 2022), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-11-28",
+            "auto": true
+          }
         }
       ],
       "ethics": [
@@ -70632,6 +70801,62 @@
           "recordSrc": null,
           "assessment": "consistent",
           "note": "He filed legislation matching the stated goal; the sources reviewed show no committee action on it."
+        },
+        {
+          "topic": "Veterans Benefits Improvement Act (H.R. 1530)",
+          "said": {
+            "text": "\"I rise today in support of this bipartisan legislation, the Veterans Benefits Improvement Act.\"",
+            "date": "2023-09-18",
+            "src": {
+              "t": "Congressional Record, September 18, 2023: Veterans Benefits Improvement Act of 2023",
+              "u": "https://www.govinfo.gov/app/details/CREC-2023-09-18/CREC-2023-09-18-pt1-PgH4358"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 1530, Veterans Benefits Improvement Act (Sep 20, 2023).",
+            "date": "2023-09-20",
+            "src": {
+              "t": "House roll call 401, 2023",
+              "u": "https://clerk.house.gov/Votes/2023401"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Sep 20, 2023), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-11-28",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Hazard Eligibility and Local Projects Act (H.R. 1917)",
+          "said": {
+            "text": "\"Madam Speaker, I rise in support of H.R. 1917, introduced and championed by Representative Fletcher.\"",
+            "date": "2021-11-03",
+            "src": {
+              "t": "Congressional Record, November 3, 2021: Hazard Eligibility and Local Projects Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-11-03/CREC-2021-11-03-pt1-PgH6136"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and concur in the senate amendment of H.R. 1917, Hazard Eligibility and Local Projects Act (Dec 21, 2022). Also voted Yea on motion to suspend the rules and pass (Nov 4, 2021).",
+            "date": "2022-12-21",
+            "src": {
+              "t": "House roll call 536, 2022",
+              "u": "https://clerk.house.gov/Votes/2022536"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and concur in the senate amendment, Dec 21, 2022), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-11-28",
+            "auto": true
+          }
         }
       ],
       "ethicsSearched": "Searched for House Ethics Committee and Office of Congressional Ethics matters, STOCK Act or financial-disclosure issues, FEC or campaign-finance complaints, and criminal or civil cases involving Chris Pappas, and checked his Wikipedia profile. No documented ethics findings, complaints or cases turned up. A separate search for bar discipline or Executive Council-era matters was not run. Rechecked Nov. 14, 2026 against the House Ethics Committee's press releases and the Office of Congressional Conduct's investigations.",
@@ -79264,6 +79489,62 @@
           "recordSrc": null,
           "assessment": "consistent",
           "note": "The statement and the sponsored bill match; the bill has not advanced past committee referral."
+        },
+        {
+          "topic": "Housing for the 21st Century Act (H.R. 6644)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in strong support of the Housing for the 21st Century Act, a bill that advances exactly what Americans voted for: fewer bureaucrats, more builders, lower costs, and real results.\"",
+            "date": "2026-02-09",
+            "src": {
+              "t": "Congressional Record, February 9, 2026: Lowering Housing Costs and Advancing Main Street Community Banks",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-02-09/CREC-2026-02-09-pt1-PgH2090"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and concur in senate adt to house adt to senate adt of H.R. 6644, Housing for the 21st Century Act (Jun 23, 2026). Also voted Yea on motion to suspend the rules and pass, as amended (Feb 9, 2026).",
+            "date": "2026-06-23",
+            "src": {
+              "t": "House roll call 224, 2026",
+              "u": "https://clerk.house.gov/Votes/2026224"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and concur in senate adt to house adt to senate adt, Jun 23, 2026), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-11-28",
+            "auto": true
+          }
+        },
+        {
+          "topic": "The American Legion 100th Anniversary Commemorative Coin Act (S. 1182)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in support of H.R. 2519, The American Legion 100th Anniversary Commemorative Coin Act, which would require the Department of the Treasury to mint and issue commemorative coins in recognition and celebration of the 100th anniversary of The American Legion.\"",
+            "date": "2017-09-25",
+            "src": {
+              "t": "Congressional Record, September 25, 2017: The American Legion 100th Anniversary Commemorative Coin Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-09-25/CREC-2017-09-25-pt1-PgH7452"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of S. 1182, The American Legion 100th Anniversary Commemorative Coin Act (Jul 25, 2018).",
+            "date": "2018-07-25",
+            "src": {
+              "t": "House roll call 373, 2018",
+              "u": "https://clerk.house.gov/Votes/2018373"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Jul 25, 2018), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-11-28",
+            "auto": true
+          }
         }
       ],
       "ethicsSearched": "Searched for House Ethics Committee and Office of Congressional Ethics matters, STOCK Act late-disclosure reports and complaints, criminal and civil cases, and campaign-finance complaints involving Andy Barr. No congressional ethics findings or STOCK Act violations turned up in the sources reviewed; FEC enforcement records list one matter, MUR 8060 (a 2022 disclaimer complaint dismissed in 2024), shown above. Rechecked Nov. 14, 2026 against the House Ethics Committee's press releases and the Office of Congressional Conduct's investigations.",
@@ -90678,6 +90959,34 @@
           "recordSrc": null,
           "assessment": "consistent",
           "note": "The bill she introduced matches her stated view on state control of transportation funds."
+        },
+        {
+          "topic": "Lower Energy Costs Act (H.R. 1)",
+          "said": {
+            "text": "\"Mr. Chair, I rise today in support of H.R. 1.\"",
+            "date": "2023-03-28",
+            "src": {
+              "t": "Congressional Record, March 28, 2023: Lower Energy Costs Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2023-03-28/CREC-2023-03-28-pt1-PgH1497-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 1, Lower Energy Costs Act (Mar 30, 2023). Also voted Yea on agreeing to the amendment (Mar 30, 2023); voted Yea on agreeing to the amendment (Mar 30, 2023); voted Nay on motion to recommit (Mar 30, 2023).",
+            "date": "2023-03-30",
+            "src": {
+              "t": "House roll call 182, 2023",
+              "u": "https://clerk.house.gov/Votes/2023182"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Mar 30, 2023), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-11-28",
+            "auto": true
+          }
         }
       ],
       "ethicsSearched": "Searched for House Ethics Committee/Office of Congressional Conduct matters, STOCK Act or financial-disclosure issues, FEC enforcement or complaints, criminal or civil cases and bar discipline; found only the 2022 Wyoming State Bar complaint above (dismissed without investigation) and no other documented matters. Rechecked Nov. 14, 2026 against the House Ethics Committee's press releases and the Office of Congressional Conduct's investigations.",
@@ -93203,6 +93512,34 @@
           "recordSrc": null,
           "assessment": "consistent",
           "note": "Hern reintroduced the bill he had promoted and moved it through the House; Senate action was not checked."
+        },
+        {
+          "topic": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Labor Relations Board relating to \"Standard for Determining Joint Employer Status\". (H.J.Res. 98)",
+          "said": {
+            "text": "\"Madam Speaker, I urge my friends on both sides of the aisle to support H.J. Res. 98.\"",
+            "date": "2024-01-12",
+            "src": {
+              "t": "Congressional Record, January 12, 2024: Providing for Congressional Disapproval Under the Rule Submitted by the National Labor Relations Boa",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-01-12/CREC-2024-01-12-pt1-PgH112-7"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage, objections of the president to the contrary notwithstanding of H.J.Res. 98, Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Labor Relations Board relating to \"Standard for Determining Joint Employer Status\". (May 7, 2024). Also voted Yea on passage (Jan 12, 2024).",
+            "date": "2024-05-07",
+            "src": {
+              "t": "House roll call 185, 2024",
+              "u": "https://clerk.house.gov/Votes/2024185"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, objections of the president to the contrary notwithstanding, May 7, 2024), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-11-28",
+            "auto": true
+          }
         }
       ],
       "ethicsSearched": "Searched the web for House Ethics Committee and Office of Congressional Ethics/Conduct matters, STOCK Act late-disclosure reports (Insider, NOTUS/Washington Sun, Oklahoma Watch), FEC complaints or enforcement, and controversies listed on Wikipedia. No House Ethics or OCE investigation or FEC enforcement action involving Hern was found. The FEC enforcement (MUR) database and the House Ethics Committee site were not searched directly. Rechecked Nov. 14, 2026 against the House Ethics Committee's press releases and the Office of Congressional Conduct's investigations.",
@@ -100284,6 +100621,63 @@
           },
           "assessment": "consistent",
           "note": "He voted to advance the border package he later described as a strong step toward securing the border."
+        },
+        {
+          "topic": "Economic Growth, Regulatory Relief, and Consumer Protection Act (S. 2155)",
+          "said": {
+            "text": "\"I urge my colleagues to reject the substitute and the underlying bill.\"",
+            "date": "2018-03-08",
+            "src": {
+              "t": "Congressional Record, March 8, 2018: Economic Growth, Regulatory Relief, and Consumer Protection Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2018-03-08/CREC-2018-03-08-pt1-PgS1529-7"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of the bill of S. 2155, Economic Growth, Regulatory Relief, and Consumer Protection Act (Mar 14, 2018). Also voted Nay on amendment (Mar 14, 2018); voted Nay on cloture motion (Mar 14, 2018); voted Nay on motion (Mar 14, 2018).",
+            "date": "2018-03-14",
+            "src": {
+              "t": "Senate roll call 115-2-54",
+              "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00054.htm"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage of the bill, Mar 14, 2018), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-11-28",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Economic Growth, Regulatory Relief, and Consumer Protection Act (S. 2155)",
+          "said": {
+            "text": "\"My colleagues, when we vote today and tomorrow and Thursday on whether we are going to pass this giveaway bill to Wall Street, just think about that.\"",
+            "date": "2018-03-06",
+            "src": {
+              "t": "Congressional Record, March 6, 2018: Economic Growth, Regulatory Relief, and Consumer Protection Act--Motion to Proceed--Continued",
+              "u": "https://www.govinfo.gov/app/details/CREC-2018-03-06/CREC-2018-03-06-pt1-PgS1350-2"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of the bill of S. 2155, Economic Growth, Regulatory Relief, and Consumer Protection Act (Mar 14, 2018). Also voted Nay on amendment (Mar 14, 2018); voted Nay on cloture motion (Mar 14, 2018); voted Nay on motion (Mar 14, 2018).",
+            "date": "2018-03-14",
+            "src": {
+              "t": "Senate roll call 115-2-54",
+              "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00054.htm"
+            }
+          },
+          "assessment": "contradiction",
+          "note": "Voted Nay (passage of the bill, Mar 14, 2018), the opposite of the statement.",
+          "promise": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-11-28",
+            "auto": true
+          }
         }
       ],
       "ethicsSearched": "Searched Senate and House Ethics Committee matters, STOCK Act and financial-disclosure issues, FEC enforcement, and civil or criminal cases. Reports that he omitted his wife's pension from past Senate disclosures (corrected in 2023) and that his Dignity of Work PAC paid a $50,000 tax bill late in 2025 were found only in partisan or partisan-leaning outlets (Washington Free Beacon, Fox News), with no ethics-body finding, so they are not listed. The numeric DW-NOMINATE score was not available from the Voteview page, and no campaign website URL appeared in search results. Rechecked Nov. 14, 2026 against the House Ethics Committee's press releases, the Office of Congressional Conduct's investigations and the Senate Ethics Committee's letters and press releases.",
@@ -112586,6 +112980,34 @@
           "recordSrc": null,
           "assessment": "consistent",
           "note": "Her vote against the bill matches her stated objection to a one-size-fits-all federal rule."
+        },
+        {
+          "topic": "POWER 2.0 Act (S. 3115)",
+          "said": {
+            "text": "\"As one of my first legislative actions in Congress, I am proud to introduce the POWER 2.0 Act.\"",
+            "date": "2022-11-29",
+            "src": {
+              "t": "Congressional Record, November 29, 2022: Pro Bono Work to Empower and Represent Act of 2021",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-11-29/CREC-2022-11-29-pt1-PgH8622"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of S. 3115, POWER 2.0 Act (Dec 1, 2022).",
+            "date": "2022-12-01",
+            "src": {
+              "t": "House roll call 499, 2022",
+              "u": "https://clerk.house.gov/Votes/2022499"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Dec 1, 2022), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-11-28",
+            "auto": true
+          }
         }
       ],
       "ethicsSearched": "Searched for House Ethics/Office of Congressional Ethics matters, STOCK Act or financial-disclosure issues, FEC complaints and criminal or civil cases; found only the March 2026 NRSC complaint to the FEC (pending). Certified primary results were not located (status uses unofficial election-night returns), and Voteview showed no numeric DW-NOMINATE score in fetched content. The October 2026 House Oversight and Alaska Department of Public Safety investigations of her campaign are listed. Rechecked Nov. 14, 2026 against the House Ethics Committee's press releases and the Office of Congressional Conduct's investigations.",

@@ -1,6 +1,6 @@
 {
- "about": "Each sitting member's outside income, board seats, agreements, gifts and paid travel from their latest annual reports, with the reviewed matches of the organizations on them: an organization is interested when it lobbies on an issue one of their committees handles, works in an industry their committees oversee, or holds contracts from an agency their committees oversee. Written by npm run conflicts:build from data/conflict-reviews.json.",
- "built": "2026-11-25",
+ "about": "Each sitting member's outside income, board seats, agreements, gifts and paid travel from their latest annual reports, with the matches of the organizations on them: an organization is interested when it lobbies on an issue one of their committees handles or holds contracts from an agency their committees oversee, decided automatically from lda.gov and USAspending.gov (auto: true), or as reviewed by hand in data/conflict-reviews.json, which also weighed whether it works in an industry their committees oversee. Written by npm run conflicts:build, which npm start runs once a day.",
+ "built": "2026-11-28",
  "people": {
   "ossoff": {
    "report": {
@@ -960,6 +960,2233 @@
      }
     }
    ],
+   "gifts": [],
+   "travel": []
+  },
+  "murkowski": {
+   "report": {
+    "year": 2025,
+    "url": "https://efdsearch.senate.gov/search/view/annual/282dcb63-e978-48e9-b94c-7233a99b40d3/"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matched automatically against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "State of Alaska PERS Pension Income Juneau, Alaska",
+     "type": "Pension",
+     "amount": 3278,
+     "paidTo": "Self",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/282dcb63-e978-48e9-b94c-7233a99b40d3/"
+     }
+    },
+    {
+     "source": "Alaska Permanent Fund Juneau, AK",
+     "type": "Other (Alaska Permanent Fund Dividend)",
+     "amount": 975,
+     "paidTo": "Self",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/282dcb63-e978-48e9-b94c-7233a99b40d3/"
+     },
+     "auto": true
+    },
+    {
+     "source": "Random House New York, NY",
+     "type": "Royalties",
+     "amount": 14750,
+     "paidTo": "Self",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/282dcb63-e978-48e9-b94c-7233a99b40d3/"
+     },
+     "auto": true
+    }
+   ],
+   "positions": [
+    {
+     "position": "Other (Member)",
+     "org": "U.S. - Japan Friendship Commission Washington, DC",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/282dcb63-e978-48e9-b94c-7233a99b40d3/"
+     },
+     "auto": true
+    }
+   ],
+   "agreements": [
+    {
+     "kind": "Royalty Agreement",
+     "org": "Random House New York, NY",
+     "date": "Jul 2023",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/282dcb63-e978-48e9-b94c-7233a99b40d3/"
+     },
+     "auto": true
+    },
+    {
+     "kind": "Continuing participation in an employee benefit plan",
+     "org": "State of Alaska Public Employee Retirement System Juneau, AK",
+     "date": "Jan 1998",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/282dcb63-e978-48e9-b94c-7233a99b40d3/"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "britt": {
+   "report": {
+    "year": 2025,
+    "url": "https://efdsearch.senate.gov/search/view/annual/e94da42f-0f1b-416b-9af2-48034c5651b1/"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matched automatically against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "Jimmy Rane Foundation Abbeville, AL",
+     "type": null,
+     "amount": 1750,
+     "paidTo": null,
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/e94da42f-0f1b-416b-9af2-48034c5651b1/"
+     },
+     "auto": true
+    },
+    {
+     "source": "Fine Geddie and Associates, LLC Montgomery, AL",
+     "type": "Salary",
+     "amount": null,
+     "paidTo": "Spouse",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/e94da42f-0f1b-416b-9af2-48034c5651b1/"
+     },
+     "auto": true
+    }
+   ],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "Other (Continuing participation in an employee benefit plan)",
+     "org": "Butler Snow LLP Montgomery, AL",
+     "date": "Oct 2022",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/e94da42f-0f1b-416b-9af2-48034c5651b1/"
+     },
+     "auto": true
+    },
+    {
+     "kind": "Royalty Agreement",
+     "org": "Grand Central Publishing, Hachette Book Group, Inc. New York, NY",
+     "date": "Jan 2023",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/e94da42f-0f1b-416b-9af2-48034c5651b1/"
+     },
+     "auto": true
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "tuberville": {
+   "report": {
+    "year": 2025,
+    "url": "https://efdsearch.senate.gov/search/view/annual/d4f1a4cf-d450-4f9f-bfaf-c98e41066c2b/"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matched automatically against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "Retirement Systems of Alabama Montgomery, AL",
+     "type": "Pension",
+     "amount": 47071.32,
+     "paidTo": "Self",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/d4f1a4cf-d450-4f9f-bfaf-c98e41066c2b/"
+     }
+    },
+    {
+     "source": "WB Studio Enterprises Inc. Burbank, CA",
+     "type": "Royalties",
+     "amount": 853.42,
+     "paidTo": "Self",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/d4f1a4cf-d450-4f9f-bfaf-c98e41066c2b/"
+     },
+     "auto": true
+    }
+   ],
+   "positions": [
+    {
+     "position": "Other (Founding Member)",
+     "org": "Tommy Tuberville Foundation Auburn, AL",
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/d4f1a4cf-d450-4f9f-bfaf-c98e41066c2b/"
+     }
+    }
+   ],
+   "agreements": [
+    {
+     "kind": "Continuing participation in an employee benefit plan",
+     "org": "Retirement Systems of Alabama Birmingham, AL",
+     "date": "Dec 1998",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/d4f1a4cf-d450-4f9f-bfaf-c98e41066c2b/"
+     }
+    },
+    {
+     "kind": "Continuing participation in an employee benefit plan",
+     "org": "University of Miami Miami, FL",
+     "date": "Jan 1986",
+     "year": 2025,
+     "interested": true,
+     "why": "Lobbied in 2024–2025 (27 filings) on defense, which Armed Services handles; and education, health and medical research, which Health, Education, Labor, and Pensions handles; federal contracts from Department of Health and Human Services, Department of Veterans Affairs and Department of Defense, which their committees oversee",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/d4f1a4cf-d450-4f9f-bfaf-c98e41066c2b/"
+     },
+     "auto": true,
+     "name": "University of Miami"
+    },
+    {
+     "kind": "Continuing participation in an employee benefit plan",
+     "org": "Walt Disney Company Burbank, CA",
+     "date": "Jul 2017",
+     "year": 2025,
+     "interested": true,
+     "why": "Lobbied in 2024–2025 (34 filings) on labor, which Health, Education, Labor, and Pensions handles",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/d4f1a4cf-d450-4f9f-bfaf-c98e41066c2b/"
+     },
+     "auto": true,
+     "name": "Walt Disney Company"
+    },
+    {
+     "kind": "Royalty Agreement",
+     "org": "WB Studio Enterprises Inc. Burbank, CA",
+     "date": "Nov 2009",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/d4f1a4cf-d450-4f9f-bfaf-c98e41066c2b/"
+     },
+     "auto": true
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "boozman": {
+   "report": {
+    "year": 2025,
+    "url": "https://efdsearch.senate.gov/search/view/annual/22c6e087-e8f7-4ee8-8b2d-446e42743a71/"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matched automatically against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "John Boozman IRA Rogers, Arkansas",
+     "type": "Retirement",
+     "amount": 70153,
+     "paidTo": "Self",
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/22c6e087-e8f7-4ee8-8b2d-446e42743a71/"
+     }
+    }
+   ],
+   "positions": [
+    {
+     "position": "Partner",
+     "org": "Cotswalls Partners Rogers, AR",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/22c6e087-e8f7-4ee8-8b2d-446e42743a71/"
+     },
+     "auto": true
+    },
+    {
+     "position": "Partner",
+     "org": "Rocky Branch Resort Rogers, AR",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/22c6e087-e8f7-4ee8-8b2d-446e42743a71/"
+     },
+     "auto": true
+    }
+   ],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "gallego": {
+   "report": {
+    "year": 2025,
+    "url": "https://efdsearch.senate.gov/search/view/annual/05bf2b1a-732f-4cc7-87a3-1ecae9c1034b/"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matched automatically against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "Adelanto Health Care Ventures (AHCV) Austin, TX",
+     "type": "Salary",
+     "amount": null,
+     "paidTo": "Spouse",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/05bf2b1a-732f-4cc7-87a3-1ecae9c1034b/"
+     },
+     "auto": true
+    },
+    {
+     "source": "Simon & Schuster LLC New York, NY",
+     "type": "Other (Advance)",
+     "amount": 100000,
+     "paidTo": "Self",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/05bf2b1a-732f-4cc7-87a3-1ecae9c1034b/"
+     },
+     "auto": true
+    }
+   ],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "Royalty Agreement",
+     "org": "Simon & Schuster New York, NY",
+     "date": "Jun 2025",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/05bf2b1a-732f-4cc7-87a3-1ecae9c1034b/"
+     },
+     "auto": true
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "padilla": {
+   "report": {
+    "year": 2025,
+    "url": "https://efdsearch.senate.gov/search/view/annual/806e424b-fa67-4612-8452-5a0e571a0e95/"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matched automatically against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "In-Home Supportive Services Los Angeles, CA",
+     "type": "Salary",
+     "amount": null,
+     "paidTo": "Spouse",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/806e424b-fa67-4612-8452-5a0e571a0e95/"
+     },
+     "auto": true
+    }
+   ],
+   "positions": [
+    {
+     "position": "Other (Boardmember)",
+     "org": "Congressional Hispanic Caucus Institute Washington, DC",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/806e424b-fa67-4612-8452-5a0e571a0e95/"
+     },
+     "auto": true
+    }
+   ],
+   "agreements": [
+    {
+     "kind": "Continuing participation in an employee benefit plan",
+     "org": "State of California Sacramento, CA",
+     "date": "Jan 2021",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/806e424b-fa67-4612-8452-5a0e571a0e95/"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "rscott": {
+   "report": {
+    "year": 2019,
+    "url": "https://efdsearch.senate.gov/search/view/annual/8fcc6957-9253-468d-aeef-470ae619622b/"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [
+    {
+     "position": "Other (Governor)",
+     "org": "State of Florida Tallahassee, FL",
+     "year": 2019,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2019 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/8fcc6957-9253-468d-aeef-470ae619622b/"
+     }
+    }
+   ],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "ernst": {
+   "report": {
+    "year": 2025,
+    "url": "https://efdsearch.senate.gov/search/view/annual/4498b05c-5009-4f94-9c9d-021f32390dbd/"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matched automatically against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "Continuing participation in an employee benefit plan",
+     "org": "Iowa Public Employees' Retirement System Des Moines, IA",
+     "date": "Jan 2002",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/4498b05c-5009-4f94-9c9d-021f32390dbd/"
+     }
+    },
+    {
+     "kind": "Royalty Agreement",
+     "org": "Simon & Schuster, Inc. New York, NY",
+     "date": "Nov 2019",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/4498b05c-5009-4f94-9c9d-021f32390dbd/"
+     },
+     "auto": true
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "grassley": {
+   "report": {
+    "year": 2025,
+    "url": "https://efdsearch.senate.gov/search/view/annual/c7bb278f-2755-4b94-8d01-1fe5b5c6849f/"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "Raymond James Trust Co NH Custodian IRA St Petersburg, FL",
+     "type": "Retirement",
+     "amount": null,
+     "paidTo": "Spouse",
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/c7bb278f-2755-4b94-8d01-1fe5b5c6849f/"
+     }
+    },
+    {
+     "source": "Raymond James Trust Co NH Custodian SEP IRA St Petersburg, FL",
+     "type": "Retirement",
+     "amount": 52026.59,
+     "paidTo": "Self",
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/c7bb278f-2755-4b94-8d01-1fe5b5c6849f/"
+     }
+    }
+   ],
+   "positions": [
+    {
+     "position": "Officer",
+     "org": "Grassley Family Farms, L.L.C. Cedar Falls, IA",
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/c7bb278f-2755-4b94-8d01-1fe5b5c6849f/"
+     }
+    }
+   ],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "hoeven": {
+   "report": {
+    "year": 2025,
+    "url": "https://efdsearch.senate.gov/search/view/annual/5017f261-566c-4890-bd83-90ad12d39faf/"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [
+    {
+     "position": "Partner",
+     "org": "Tompson-Hoeven Partnership Bismarck, North Dakota",
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/5017f261-566c-4890-bd83-90ad12d39faf/"
+     }
+    },
+    {
+     "position": "Other (member of board of directors)",
+     "org": "First Western Bank & Trust Minot, North Dakota",
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/5017f261-566c-4890-bd83-90ad12d39faf/"
+     }
+    },
+    {
+     "position": "Partner",
+     "org": "Hoeven Family, LLLP Bismarck, ND",
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/5017f261-566c-4890-bd83-90ad12d39faf/"
+     }
+    }
+   ],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "rosen": {
+   "report": {
+    "year": 2025,
+    "url": "https://efdsearch.senate.gov/search/view/annual/ec5ae954-7967-45bf-8778-e7aa49a05c93/"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [
+    {
+     "position": "Other (General Partner)",
+     "org": "Rosen Family Limited Partnership Henderson, NV",
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/ec5ae954-7967-45bf-8778-e7aa49a05c93/"
+     }
+    },
+    {
+     "position": "Trustee",
+     "org": "Larry and Jacklyn Rosen Family Trust Henderson, NV",
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/ec5ae954-7967-45bf-8778-e7aa49a05c93/"
+     }
+    }
+   ],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "baldwin": {
+   "report": {
+    "year": 2025,
+    "url": "https://efdsearch.senate.gov/search/view/annual/26e96ef6-eee0-41ec-a500-9dcd734e92c1/"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "Wisconsin Retirement System Madison, Wisconsin",
+     "type": "Retirement",
+     "amount": 5947.16,
+     "paidTo": "Self",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/26e96ef6-eee0-41ec-a500-9dcd734e92c1/"
+     }
+    }
+   ],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "Continuing participation in an employee benefit plan",
+     "org": "Wisconsin Retirement System, Department of Employee Trust Funds Madison, WI",
+     "date": "Jan 1993",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/26e96ef6-eee0-41ec-a500-9dcd734e92c1/"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "womack": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076686.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "Arkansas Public Employees' Retirement System (APERS)",
+     "type": "Retirement",
+     "amount": 44436,
+     "paidTo": null,
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076686.pdf"
+     }
+    },
+    {
+     "source": "Arkansas Public Employees' Retirement System (APERS) Spouse",
+     "type": "Retirement",
+     "amount": 41420.52,
+     "paidTo": null,
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076686.pdf"
+     }
+    }
+   ],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "agreement",
+     "org": "Arkansas Public Employees Retirement System Pension Annuity- Mayor of Rogers, AR",
+     "date": "January 1999",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076686.pdf"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "radewagen": {
+   "report": {
+    "year": 2023,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/10059318.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "huffman": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078256.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "State of CA IHSS caregiving Spouse caregiving services to disabled son",
+     "type": null,
+     "amount": null,
+     "paidTo": null,
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078256.pdf"
+     }
+    }
+   ],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "agreement",
+     "org": "W.W. Norton & Co. Inc. and Jared Huffman Book publishing agreement for a manuscript to be published in August of 2026.",
+     "date": "June 2025",
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078256.pdf"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "desaulnier": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078110.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "Contra Costa Employee Retirement Association",
+     "type": "Pension",
+     "amount": 28347.48,
+     "paidTo": null,
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078110.pdf"
+     }
+    }
+   ],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "agreement",
+     "org": "Contra Costa County Health Plan and myself Retirement health plan",
+     "date": "January 2000",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078110.pdf"
+     }
+    },
+    {
+     "kind": "agreement",
+     "org": "Contra Costa County Employee Retirement Assoc. and myself Pension plan participant",
+     "date": "January 2000",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078110.pdf"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "mullin": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077398.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "County of San Mateo",
+     "type": "Spouse Salary",
+     "amount": null,
+     "paidTo": null,
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077398.pdf"
+     }
+    }
+   ],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "agreement",
+     "org": "2012 Myself & State of California (CalPERS) Continued participation in legislative pension plan 2012 Myself and State of California Continued participation in state savings plus plan",
+     "date": null,
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077398.pdf"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "brownley": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075256.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matched automatically against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [],
+   "gifts": [],
+   "travel": [
+    {
+     "sponsor": "Aspen Institute",
+     "dates": "08/10/2025 – 08/18/2025",
+     "value": null,
+     "year": 2025,
+     "interested": true,
+     "why": "federal contracts from Department of Transportation, which their committees oversee",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075256.pdf"
+     },
+     "auto": true,
+     "name": "Aspen Institute"
+    },
+    {
+     "sponsor": "Aspen Institute",
+     "dates": "05/25/2024 – 06/01/2024",
+     "value": null,
+     "year": 2024,
+     "interested": true,
+     "why": "federal contracts from Department of Transportation, which their committees oversee",
+     "src": {
+      "t": "2024 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075256.pdf"
+     },
+     "auto": true,
+     "name": "Aspen Institute"
+    },
+    {
+     "sponsor": "Aspen Institute",
+     "dates": "02/17/2024 – 02/24/2024",
+     "value": null,
+     "year": 2024,
+     "interested": true,
+     "why": "federal contracts from Department of Transportation, which their committees oversee",
+     "src": {
+      "t": "2024 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075256.pdf"
+     },
+     "auto": true,
+     "name": "Aspen Institute"
+    }
+   ]
+  },
+  "calvert": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075757.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "crow": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075265.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "mcbride": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077854.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [],
+   "gifts": [],
+   "travel": [
+    {
+     "sponsor": "Taiwan Ministry of Foreign Affairs",
+     "dates": "06/13/2025 – 06/18/2025",
+     "value": null,
+     "year": 2025,
+     "interested": false,
+     "why": "a house of worship or religious ministry",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077854.pdf"
+     }
+    }
+   ]
+  },
+  "rutherford": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076796.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [
+    {
+     "position": "Managing Member",
+     "org": "John and Pat Rutherford Properties, LLC",
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076796.pdf"
+     }
+    }
+   ],
+   "agreements": [
+    {
+     "kind": "agreement",
+     "org": "John Rutherford and the State of Florida Continued Participation in the Florida Retirement System",
+     "date": "July 2015",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076796.pdf"
+     }
+    },
+    {
+     "kind": "agreement",
+     "org": "John Rutherford and the Police & Fire Pension Board Continued Participation in Police & Fire Pension Fund",
+     "date": "July 2015",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076796.pdf"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "webster": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076872.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "Webster Air Conditioning and Heating Advisory",
+     "type": "Fees",
+     "amount": 13000,
+     "paidTo": null,
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076872.pdf"
+     }
+    },
+    {
+     "source": "Florida Retirement System Defined Benefit Plan",
+     "type": "Retirement",
+     "amount": 30443.52,
+     "paidTo": null,
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076872.pdf"
+     }
+    }
+   ],
+   "positions": [
+    {
+     "position": "President",
+     "org": "(uncompensated) Webster Air Conditioning and Heating, Inc.",
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076872.pdf"
+     }
+    }
+   ],
+   "agreements": [
+    {
+     "kind": "agreement",
+     "org": "2011 Myself and the Florida Retirement System I am a participant in the Florida Retirement System defined benefit retirement plan (based on 28 years in FL legislature).",
+     "date": null,
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076872.pdf"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "fwilson": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077391.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "agreement",
+     "org": "State of Florida Retirement System Defined benefit pension plan.",
+     "date": "November 2008",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077391.pdf"
+     }
+    },
+    {
+     "kind": "agreement",
+     "org": "State of Florida Retirement System Defined benefit pension plan.",
+     "date": "November 2008",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077391.pdf"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "gimenez": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078065.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "Florida Retirement System Spouse",
+     "type": "Pension",
+     "amount": 81927,
+     "paidTo": null,
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078065.pdf"
+     }
+    },
+    {
+     "source": "Miami Fire and Police Retirement",
+     "type": "Pension",
+     "amount": 145902,
+     "paidTo": null,
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078065.pdf"
+     }
+    },
+    {
+     "source": "Florida Retirement System",
+     "type": "Pension",
+     "amount": 79751,
+     "paidTo": null,
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078065.pdf"
+     }
+    }
+   ],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "agreement",
+     "org": "City of Miami Pension",
+     "date": "January 1975",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078065.pdf"
+     }
+    },
+    {
+     "kind": "agreement",
+     "org": "City of Miami Health Benefits",
+     "date": "January 1975",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078065.pdf"
+     }
+    },
+    {
+     "kind": "agreement",
+     "org": "State of Florida Pension",
+     "date": "November 2004",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078065.pdf"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "loudermilk": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077817.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "agreement",
+     "org": "2026 Myself and the State of Georgia Georgia Health Benefit Program",
+     "date": null,
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077817.pdf"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "allen": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074380.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "IRA DISTRIBUTION DISTRIBUTION",
+     "type": null,
+     "amount": 34239,
+     "paidTo": null,
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074380.pdf"
+     }
+    },
+    {
+     "source": "IRA DISTRIBUTION SPOUSE DISTRIBUTION",
+     "type": null,
+     "amount": null,
+     "paidTo": null,
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074380.pdf"
+     }
+    },
+    {
+     "source": "RW ALLEN CONSTRUCTION SERVICES LLC",
+     "type": "SPOUSE SALARY",
+     "amount": null,
+     "paidTo": null,
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074380.pdf"
+     }
+    }
+   ],
+   "positions": [],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "simpson": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075431.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "jgarcia": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074910.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "davids": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077176.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "massie": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077444.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "higgins": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076811.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "mcdonaldrivet": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074835.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "State of Michigan",
+     "type": "Spouse Salary",
+     "amount": null,
+     "paidTo": null,
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074835.pdf"
+     }
+    },
+    {
+     "source": "State of Michigan Spouse",
+     "type": "Pension",
+     "amount": null,
+     "paidTo": null,
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074835.pdf"
+     }
+    }
+   ],
+   "positions": [
+    {
+     "position": "Board of Directors",
+     "org": "Rivet Community Fund",
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074835.pdf"
+     }
+    }
+   ],
+   "agreements": [
+    {
+     "kind": "agreement",
+     "org": "2025 State of Michigan (Office of Retirement Services) State of Michigan 401(k) & 457 Plans (recordkeeper: Voya)",
+     "date": null,
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074835.pdf"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "james": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076053.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "James Group, Inc.",
+     "type": "Spouse Salary",
+     "amount": null,
+     "paidTo": null,
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076053.pdf"
+     }
+    }
+   ],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "agreement",
+     "org": "James Group, Inc. I will continue to participate in this 401(k) Plan. The plan sponsor will not make future contributions in the event of separation.",
+     "date": "November 2019",
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076053.pdf"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "kinghinds": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077466.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [
+    {
+     "position": "President",
+     "org": "Friends of San Jose Church Tinian",
+     "year": 2025,
+     "interested": false,
+     "why": "a house of worship or religious ministry",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077466.pdf"
+     }
+    }
+   ],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "foxx": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076776.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "csmith": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077869.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "watsoncoleman": {
+   "report": {
+    "year": 2021,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2021/10047502.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "Police Pension/Disability Fund",
+     "type": "Spouse salary",
+     "amount": null,
+     "paidTo": null,
+     "year": 2021,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2021 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2021/10047502.pdf"
+     }
+    },
+    {
+     "source": "NJ State Pension",
+     "type": "Pension",
+     "amount": 44724,
+     "paidTo": null,
+     "year": 2021,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2021 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2021/10047502.pdf"
+     }
+    }
+   ],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "agreement",
+     "org": "Self & State of NJ Pension & Benefits NJ State Pension at age 50",
+     "date": "October 2007",
+     "year": 2021,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2021 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2021/10047502.pdf"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "stansbury": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077139.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "amodei": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075736.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "balderson": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075720.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "brecheen": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077410.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "agreement",
+     "org": "State Senator Josh Brecheen and the State of Oklahoma Pension from 2 terms as State Senator",
+     "date": "November 2018",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077410.pdf"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "devans": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077377.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "agreement",
+     "org": "Commonwealth of PA and Dwight Evans Participation in an employee health care benefit from the Commonwealth of Pennsylvanis",
+     "date": "January 2019",
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077377.pdf"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "mace": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081687.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "US House of Representatives",
+     "type": "Salary",
+     "amount": 174000,
+     "paidTo": null,
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081687.pdf"
+     }
+    }
+   ],
+   "positions": [],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "burchett": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075225.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "agreement",
+     "org": "Timothy Burchett & State of Tennessee Continued participation in pension plan.",
+     "date": "November 1994",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075225.pdf"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "luttrell": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081366.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "rjackson": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075233.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "agreement",
+     "org": "Ronny L. Jackson (Author) and Post Hill Press, LLC (Publisher) Book contract to write new book: advance in the amount of $50,000 paid December 2020 and standard royalty payments to be made on actual sales",
+     "date": "December 2020",
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075233.pdf"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "jcarter": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077379.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "agreement",
+     "org": "2001 Myself and the State of Texas Pension Agreement for Service in Texas Judiciary 2001 Myself and the State of Texas Texas County and District Retirement System",
+     "date": null,
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077379.pdf"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "babin": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076043.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "maloy": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081600.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "scottva": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077012.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "Virginia Retirement System",
+     "type": "Pension",
+     "amount": 7136,
+     "paidTo": null,
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077012.pdf"
+     }
+    }
+   ],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "agreement",
+     "org": "Virginia Retirement System and Self Defined benefit pension that is paid upon meeting eligibility of retirement.",
+     "date": "January 1978",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077012.pdf"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "fitzgerald": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081309.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "agreement",
+     "org": "State of Wisconsin and self Participation in the State of Wisconsin Deferred Compensation Program and Pension Plan",
+     "date": "January 1995",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081309.pdf"
+     }
+    },
+    {
+     "kind": "agreement",
+     "org": "US Army and Self Pension Plan",
+     "date": "November 2024",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081309.pdf"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "grothman": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077401.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "agreement",
+     "org": "ME AND STATE OF WISCONSIN PARTICIPANT IN WISCONSIN DEFERRED COMPENSATION PROGRAM WITH RETIEMENT TO BE PAID UPON ELIGIBILITY",
+     "date": "December 1993",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077401.pdf"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
+  "wied": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076758.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "U.S. House of Representatives Employment",
+     "type": null,
+     "amount": 174000,
+     "paidTo": null,
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076758.pdf"
+     }
+    }
+   ],
+   "positions": [],
+   "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "rmoore": {
+   "report": {
+    "year": 2025,
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074829.pdf"
+   },
+   "reviewed": {
+    "at": "2026-11-28",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [],
+   "agreements": [],
    "gifts": [],
    "travel": []
   }

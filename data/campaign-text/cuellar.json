@@ -1,0 +1,77 @@
+{
+ "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
+ "person": "cuellar",
+ "name": "Henry Cuellar",
+ "built": "2026-11-28",
+ "sites": [
+  "https://www.henrycuellar.com/"
+ ],
+ "years": [
+  2022,
+  2024,
+  2026
+ ],
+ "campaigns": [
+  {
+   "year": 2022,
+   "electionDay": "2022-11-08",
+   "site": "https://www.henrycuellar.com/",
+   "saved": true,
+   "capture": {
+    "date": "2022-11-08",
+    "url": "https://web.archive.org/web/20221108214816/https://www.henrycuellar.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20221108214816/https://www.henrycuellar.com/",
+     "original": "https://www.henrycuellar.com/",
+     "date": "2022-11-08",
+     "title": "Henry Cuellar – Henry Cuellar for TX-28",
+     "text": "## Hard Work.\n“I promised to go to Washington to fight for working families. As your Congressman, I work hard to produce real results.”\n## Hard Work.\n“I promised to go to Washington to fight for working families. As your Congressman, I work hard to produce real results.”\n## Join Our Campaign\nFor info and updates\n## Why I'm Running\nAs one of eight children born to migrant farm workers in Laredo, I know first hand the importance of having a chance at the American Dream.\nBut I believe a chance isn’t enough.\nWe must have good schools, affordable healthcare, a strong economy, and offer a hand up so everyone can succeed. I’m running so I can continue fighting to keep the American Dream alive for every family in South Texas.\n## WHY I'M RUNNING\nAs one of eight children born to migrant farm workers in Laredo, I know first hand the importance of having a chance at the American Dream.\nBut I believe a chance isn’t enough.\nWe must have good schools, affordable healthcare, a strong economy, and offer a hand up so everyone can succeed. I’m running so I can continue fighting to keep the American Dream alive for every family in South Texas.\nFOR CONGRESS TX\n## Meet Henry\nAs one of eight children born to migrant farm workers in Laredo, Texas, Congressman Cuellar was raised with a passion for education and an unwavering work ethic, as he sought to attain his educational goals. As the most degreed member of Congress, he credits his education with informing his public service to Texas.\n## Meet Henry\nAs one of eight children born to migrant farm workers in Laredo, Texas, Congressman Cuellar was raised with a passion for education and an unwavering work ethic, as he sought to attain his educational goals. As the most degreed member of Congress, he credits his education with informing his public service to Texas.\nBe one of our donors!\nPO Box 6147 Laredo, TX\nPowered By LOREM IPSUM"
+    }
+   ],
+   "unread": [
+    "the list of henrycuellar.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://www.henrycuellar.com/",
+   "saved": true,
+   "capture": {
+    "date": "2024-11-05",
+    "url": "https://web.archive.org/web/20241105130121/https://www.henrycuellar.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20241105130121/https://www.henrycuellar.com/",
+     "original": "https://www.henrycuellar.com/",
+     "date": "2024-11-05",
+     "title": "Henry Cuellar – Henry Cuellar for TX-28",
+     "text": "## Hard Work.\n“I promised to go to Washington to fight for working families. As your Congressman, I work hard to produce real results.”\n## Hard Work.\n“I promised to go to Washington to fight for working families. As your Congressman, I work hard to produce real results.”\n## Join Our Campaign\nFor info and updates\n## Why I'm Running\nAs one of eight children born to migrant farm workers in Laredo, I know first hand the importance of having a chance at the American Dream.\nBut I believe a chance isn’t enough.\nWe must have good schools, affordable healthcare, a strong economy, and offer a hand up so everyone can succeed. I’m running so I can continue fighting to keep the American Dream alive for every family in South Texas.\n## WHY I'M RUNNING\nAs one of eight children born to migrant farm workers in Laredo, I know first hand the importance of having a chance at the American Dream.\nBut I believe a chance isn’t enough.\nWe must have good schools, affordable healthcare, a strong economy, and offer a hand up so everyone can succeed. I’m running so I can continue fighting to keep the American Dream alive for every family in South Texas.\nFOR CONGRESS TX\n## Meet Henry\nAs one of eight children born to migrant farm workers in Laredo, Texas, Congressman Cuellar was raised with a passion for education and an unwavering work ethic, as he sought to attain his educational goals. As the most degreed member of Congress, he credits his education with informing his public service to Texas.\n## Meet Henry\nAs one of eight children born to migrant farm workers in Laredo, Texas, Congressman Cuellar was raised with a passion for education and an unwavering work ethic, as he sought to attain his educational goals. As the most degreed member of Congress, he credits his education with informing his public service to Texas."
+    }
+   ],
+   "unread": [
+    "the list of henrycuellar.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2026,
+   "electionDay": "2026-11-03",
+   "site": "https://www.henrycuellar.com/",
+   "saved": true,
+   "capture": {
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103205017/https://www.henrycuellar.com/"
+   },
+   "pages": [],
+   "unread": [
+    "the list of henrycuellar.com's saved pages"
+   ],
+   "posts": []
+  }
+ ]
+}

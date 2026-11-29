@@ -454,6 +454,1008 @@
    },
    "contracts": null,
    "checked": "2026-11-25"
+  },
+  "Alaska Permanent Fund Juneau, AK": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-28"
+  },
+  "Random House New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-28"
+  },
+  "U.S. - Japan Friendship Commission Washington, DC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-28"
+  },
+  "Jimmy Rane Foundation Abbeville, AL": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-28"
+  },
+  "Fine Geddie and Associates, LLC Montgomery, AL": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-28"
+  },
+  "Butler Snow LLP Montgomery, AL": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "BUTLER SNOW, LLP",
+    "agencies": {}
+   },
+   "checked": "2026-11-28"
+  },
+  "Grand Central Publishing, Hachette Book Group, Inc. New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-28"
+  },
+  "WB Studio Enterprises Inc. Burbank, CA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "WB STUDIO",
+    "agencies": {}
+   },
+   "checked": "2026-11-28"
+  },
+  "University of Miami Miami, FL": {
+   "lobbying": {
+    "match": [
+     "UNIVERSITY OF MIAMI"
+    ],
+    "as": "University of Miami",
+    "description": "Institution of Higher Education",
+    "issues": [
+     "BUD",
+     "DEF",
+     "EDU",
+     "HCR",
+     "MAR",
+     "MED",
+     "SPO",
+     "TRA"
+    ],
+    "filings": 27,
+    "spent": 1479500,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "DENTONS US LLP",
+      "url": "https://lda.gov/filings/public/filing/be88eda2-9460-4b1d-8059-32f28dddd329/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "UNIVERSITY OF MIAMI",
+      "url": "https://lda.gov/filings/public/filing/ed2a8820-5562-44ac-93dd-f64f69ccce0c/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "BALLARD PARTNERS",
+      "url": "https://lda.gov/filings/public/filing/711992d4-df89-4d55-bcf4-773e82ee0759/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "UNIVERSITY OF MIAMI",
+    "agencies": {
+     "Department of Health and Human Services": 37546362,
+     "Department of Veterans Affairs": 12414696,
+     "Department of Defense": 12586296,
+     "National Aeronautics and Space Administration": 4816507,
+     "Department of the Interior": 436405,
+     "Department of Justice": 156529,
+     "Department of Commerce": 34629,
+     "Department of Homeland Security": 8011
+    }
+   },
+   "checked": "2026-11-28"
+  },
+  "Walt Disney Company Burbank, CA": {
+   "lobbying": {
+    "match": [
+     "THE WALT DISNEY COMPANY"
+    ],
+    "as": "Walt Disney Company",
+    "description": "Media Corporation",
+    "issues": [
+     "ART",
+     "COM",
+     "CPT",
+     "LBR",
+     "TAX",
+     "TOU",
+     "TRD"
+    ],
+    "filings": 34,
+    "spent": 1690000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "FGS GLOBAL (US) LLC (FKA FGH HOLDINGS LLC)",
+      "url": "https://lda.gov/filings/public/filing/4d40809e-0ce4-4eaf-93f4-d58141ad6327/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "GOODLATTE GROUP, LLC F.K.A. ROBERT GOODLATTE",
+      "url": "https://lda.gov/filings/public/filing/c1b6d07b-42b8-487d-95ac-38318c65b3ea/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "CGCN GROUP, LLC",
+      "url": "https://lda.gov/filings/public/filing/4edd8eb4-99b7-48f9-963d-f4079fc87830/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "THE WALT DISNEY COMPANY",
+    "agencies": {}
+   },
+   "checked": "2026-11-28"
+  },
+  "Cotswalls Partners Rogers, AR": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-28"
+  },
+  "Rocky Branch Resort Rogers, AR": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "ROCKY BRANCH LLC",
+    "agencies": {}
+   },
+   "checked": "2026-11-28"
+  },
+  "SLG Solutions McLean, Virginia": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-28"
+  },
+  "TBC Books LLC Little Rock, Arkansas": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-28"
+  },
+  "Harper Collins Publishing New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "HARPER COLLINS, LLC",
+    "agencies": {}
+   },
+   "checked": "2026-11-28"
+  },
+  "Tokuma Shoten Publishing Tokyo, Japan": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-28"
+  },
+  "Wydawnictwo Esprit Publishing Krakow, Poland": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-28"
+  },
+  "Ou Hea Lugu Publishing Tallinn, Estonia": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-28"
+  },
+  "Pakyoungsa Publishing Seoul, South Korea": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-28"
+  },
+  "International Repubican Institute Washington, DC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-28"
+  },
+  "Harper Collins New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "HARPER COLLINS, LLC",
+    "agencies": {}
+   },
+   "checked": "2026-11-28"
+  },
+  "Adelanto Health Care Ventures (AHCV) Austin, TX": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-28"
+  },
+  "Simon & Schuster LLC New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "SIMON & SCHUSTER, INC.",
+    "agencies": {}
+   },
+   "checked": "2026-11-28"
+  },
+  "Simon & Schuster New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "SIMON & SCHUSTER, INC.",
+    "agencies": {}
+   },
+   "checked": "2026-11-28"
+  },
+  "California State University, Northridge Los Angeles, CA": {
+   "lobbying": {
+    "match": [
+     "CALIFORNIA STATE UNIVERSITY"
+    ],
+    "as": "California State University,",
+    "description": null,
+    "issues": [
+     "AGR",
+     "BUD",
+     "EDU",
+     "IMM"
+    ],
+    "filings": 14,
+    "spent": 4170000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "CALIFORNIA STATE UNIVERSITY",
+      "url": "https://lda.gov/filings/public/filing/13c19c72-56da-438f-9a94-6700680f4ffd/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "CALIFORNIA STATE UNIVERSITY",
+      "url": "https://lda.gov/filings/public/filing/0e2abfde-a95a-46ff-9644-e82d24803dc3/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "CALIFORNIA STATE UNIVERSITY",
+      "url": "https://lda.gov/filings/public/filing/9f821b69-d974-4a72-8395-d51cdee1c9e2/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "CALIFORNIA STATE UNIVERSITY NORTHRIDGE",
+    "agencies": {}
+   },
+   "checked": "2026-11-28"
+  },
+  "New York Times New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "THE NEW YORK TIMES COMPANY",
+    "agencies": {
+     "Department of Defense": 332998,
+     "Executive Office of the President": 193071,
+     "Department of the Treasury": 191385,
+     "Commodity Futures Trading Commission": 41106,
+     "Department of State": 72172,
+     "Smithsonian Institution": 26894,
+     "Securities and Exchange Commission": 21420,
+     "Consumer Financial Protection Bureau": 17209,
+     "Department of Justice": 37928
+    }
+   },
+   "checked": "2026-11-28"
+  },
+  "Simon and Schuster New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-28"
+  },
+  "Giffords Washington, DC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-28"
+  },
+  "AudioEye, Inc. Tucson, AZ": {
+   "lobbying": {
+    "match": [
+     "AUDIOEYE"
+    ],
+    "as": "AudioEye, Inc.",
+    "description": "Software company",
+    "issues": [
+     "CIV"
+    ],
+    "filings": 5,
+    "spent": 320000,
+    "sample": [
+     {
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "BALLARD PARTNERS",
+      "url": "https://lda.gov/filings/public/filing/90be9334-54a4-4e34-8eb6-f4948952eb43/print/"
+     },
+     {
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "BALLARD PARTNERS",
+      "url": "https://lda.gov/filings/public/filing/c80fe9d8-add4-4a1f-9f6a-d272259d64f6/print/"
+     },
+     {
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "BALLARD PARTNERS",
+      "url": "https://lda.gov/filings/public/filing/da934c30-9d95-4738-939f-2a13b80e5b59/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "AUDIOEYE, INC.",
+    "agencies": {}
+   },
+   "checked": "2026-11-28"
+  },
+  "El Campo Center LLC Tucson, AZ": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-28"
+  },
+  "Lightspeed Partners LLC Tucson, AZ": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-28"
+  },
+  "Simon & Schuster, Inc. New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "SIMON & SCHUSTER, INC.",
+    "agencies": {}
+   },
+   "checked": "2026-11-28"
+  },
+  "In-Home Supportive Services Los Angeles, CA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "IN-HOME SUPPORTIVE SERVICES",
+    "agencies": {}
+   },
+   "checked": "2026-11-28"
+  },
+  "Congressional Hispanic Caucus Institute Washington, DC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "CONGRESSIONAL HISPANIC CAUCUS INSTITUTE, INC.",
+    "agencies": {}
+   },
+   "checked": "2026-11-28"
+  },
+  "Bill Maher Productions, Inc.; Los Angeles, CA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-28"
+  },
+  "Grand Central Publishing New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Simon and Schuster, Inc. New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "UBS Financial Services Inc. Weehawken, NJ": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "UBS FINANCIAL SERVICES INC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Naborforce Richmond, VA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Penguin Random House New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "PENGUIN RANDOM HOUSE LLC",
+    "agencies": {
+     "Department of the Interior": 65000
+    }
+   },
+   "checked": "2026-11-29"
+  },
+  "Allianz Life Insurance Company of North America Minneapolis, MN": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "University of Denver Law School Denver, CO": {
+   "lobbying": {
+    "match": [
+     "UNIVERSITY OF DENVER"
+    ],
+    "as": "University of Denver",
+    "description": "Research University - Higher Education",
+    "issues": [
+     "BUD",
+     "DEF",
+     "EDU",
+     "GOV",
+     "HCR",
+     "IMM",
+     "SCI",
+     "SPO",
+     "TAX"
+    ],
+    "filings": 9,
+    "spent": 450000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "LEWIS-BURKE ASSOCIATES, LLC",
+      "url": "https://lda.gov/filings/public/filing/4322aa2f-39ec-4e23-86b5-8482000d41af/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "LEWIS-BURKE ASSOCIATES, LLC",
+      "url": "https://lda.gov/filings/public/filing/687af1e9-3020-4e4c-a0a7-069d5e48766d/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "LEWIS-BURKE ASSOCIATES, LLC",
+      "url": "https://lda.gov/filings/public/filing/f90a3710-7008-4cc6-9b67-7af0453cde44/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "UNIVERSITY OF DENVER",
+    "agencies": {
+     "Department of Defense": 224229,
+     "Department of Veterans Affairs": 30699,
+     "Department of the Interior": 18000,
+     "Department of Justice": 0
+    }
+   },
+   "checked": "2026-11-29"
+  },
+  "Wilmer Cutler Pickering Hale and Dorr LLP Denver, CO": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "WILMER CUTLER PICKERING HALE AND DORR LLP",
+    "agencies": {
+     "Department of Homeland Security": 1393000,
+     "Department of Justice": 1342646
+    }
+   },
+   "checked": "2026-11-29"
+  },
+  "Grove/Atlantic, Inc. New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "GROVE ATLANTIC, INC.",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "The Anschutz Corporation Denver, CO": {
+   "lobbying": {
+    "match": [
+     "THE ANSCHUTZ CORPORATION"
+    ],
+    "as": "The Anschutz Corporation",
+    "description": "Real estate, entertainment, energy, and related issues.",
+    "issues": [
+     "TAX"
+    ],
+    "filings": 16,
+    "spent": 720000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "WILLIAMS AND JENSEN, PLLC",
+      "url": "https://lda.gov/filings/public/filing/ee7ef77a-386a-4008-9205-5e1d3de7b9d0/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "CAPITOL TAX PARTNERS, LLP",
+      "url": "https://lda.gov/filings/public/filing/2be88b1b-fbb6-41b6-b7a2-d331936b8d22/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "CAPITOL TAX PARTNERS, LLP",
+      "url": "https://lda.gov/filings/public/filing/56e37890-f1e6-40b5-8a72-f50dc0c3fda0/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "ANSCHUTZ CORPORATION, THE",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Susan B Anthony Project Torrington, CT": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "SUSAN B. ANTHONY PROJECT, INC.",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Random House, Inc. New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Farrar Straus Giroux New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Middle Run Charitable Foundation Wilmington, DE": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Attorney General of Florida and associated positions on FL Cabinet Tallahassee, FL": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Special Olympics Florida Clermont, FL": {
+   "lobbying": {
+    "match": [
+     "SPECIAL OLYMPICS, INC.",
+     "SPECIAL OLYMPICS, INC"
+    ],
+    "as": "Special Olympics",
+    "description": "Worldwide expansion of healthy athletes",
+    "issues": [
+     "BAN",
+     "BUD",
+     "CIV",
+     "ECN",
+     "EDU",
+     "FIN",
+     "FOR",
+     "HCR",
+     "LAW",
+     "LBR",
+     "SPO",
+     "TAX",
+     "UNM"
+    ],
+    "filings": 17,
+    "spent": 2020000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "SPECIAL OLYMPICS, INC.",
+      "url": "https://lda.gov/filings/public/filing/be78bd85-e648-45b1-a532-c8f8c4bb9179/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "POTOMAC STRATEGIC DEVELOPMENT COMPANY, LLC",
+      "url": "https://lda.gov/filings/public/filing/b61326fe-dd7d-4db5-9c0c-58c2ae766d12/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "SPECIAL OLYMPICS, INC.",
+      "url": "https://lda.gov/filings/public/filing/dfc280a7-7abe-4c5d-a9fa-851e719ba363/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "SPECIAL OLYMPICS FLORIDA INC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Florida Statewide Council on Opioid Abatement Tallahassee, FL": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "FL Statewide Council on Human Trafficking Tallahassee, FL": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Washington National Cathedral Washington, DC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "WASHINGTON NATIONAL",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "NAACP of Buffalo Buffalo, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Tabernacle, Martha's Vineyard Oak Bluffs, Massachusetts": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Howard University Washington, DC": {
+   "lobbying": {
+    "match": [
+     "HOWARD UNIVERSITY"
+    ],
+    "as": "Howard University",
+    "description": "Higher Education",
+    "issues": [
+     "EDU"
+    ],
+    "filings": 5,
+    "spent": 110000,
+    "sample": [
+     {
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "CGCN GROUP, LLC",
+      "url": "https://lda.gov/filings/public/filing/d6b5de7e-68f1-4f98-b2db-7c6c6cbf7efd/print/"
+     },
+     {
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "CGCN GROUP, LLC",
+      "url": "https://lda.gov/filings/public/filing/db6f018f-d702-4127-9b12-121ece70c853/print/"
+     },
+     {
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "CGCN GROUP, LLC",
+      "url": "https://lda.gov/filings/public/filing/044aa07d-0bad-4334-ada2-2edba6d60224/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "HOWARD UNIVERSITY",
+    "agencies": {
+     "Department of Defense": 17253712,
+     "Department of Health and Human Services": 524290,
+     "Department of the Interior": 80000,
+     "Department of Energy": 7260,
+     "Department of State": 0
+    }
+   },
+   "checked": "2026-11-29"
+  },
+  "New York University New York, NY": {
+   "lobbying": {
+    "match": [
+     "NEW YORK UNIVERSITY"
+    ],
+    "as": "New York University",
+    "description": "Higher education",
+    "issues": [
+     "BUD",
+     "CPI",
+     "EDU",
+     "HCR",
+     "IMM",
+     "MMM",
+     "SCI",
+     "TAX"
+    ],
+    "filings": 8,
+    "spent": 1010000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "NEW YORK UNIVERSITY",
+      "url": "https://lda.gov/filings/public/filing/6165e0b2-62c8-4533-a373-6c94956d3ba8/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "NEW YORK UNIVERSITY",
+      "url": "https://lda.gov/filings/public/filing/dd18a046-901f-4f02-9d73-4b0f89fb1b89/print/"
+     },
+     {
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "CORNERSTONE GOVERNMENT AFFAIRS, INC.",
+      "url": "https://lda.gov/filings/public/filing/9773b40c-1b67-4ced-afa3-9d2e182d25fc/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "NEW YORK UNIVERSITY",
+    "agencies": {
+     "Department of Health and Human Services": 31373419,
+     "Department of Veterans Affairs": 49415365,
+     "Department of Defense": 10342083,
+     "Department of the Interior": 75102,
+     "Department of Transportation": 74839
+    }
+   },
+   "checked": "2026-11-29"
+  },
+  "The Imani School Houston, TX": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "THE IMANI SCHOOL",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Marsh Chapel at Boston University Boston, MA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Penguin Random House LLC New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "PENGUIN RANDOM HOUSE LLC",
+    "agencies": {
+     "Department of the Interior": 65000
+    }
+   },
+   "checked": "2026-11-29"
+  },
+  "Pershing LLC Honolulu, HI": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Wells Fargo Clearing Services Honolulu, HI": {
+   "lobbying": {
+    "match": [
+     "WELLS FARGO"
+    ],
+    "as": "Wells Fargo",
+    "description": "Banking",
+    "issues": [
+     "BAN",
+     "HOU",
+     "SMB"
+    ],
+    "filings": 6,
+    "spent": 182000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "CGCN GROUP, LLC",
+      "url": "https://lda.gov/filings/public/filing/84867faa-136c-4e3e-8350-9fc471137cf5/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "CGCN GROUP, LLC",
+      "url": "https://lda.gov/filings/public/filing/c0c43473-a282-4bad-9293-9f4917214b7f/print/"
+     },
+     {
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "CGCN GROUP, LLC",
+      "url": "https://lda.gov/filings/public/filing/bfd50977-010e-4af0-bb8d-8359f8801400/print/"
+     }
+    ]
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Former Members of Congress Washington, District of Columbia": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Move Sales, Inc. (Realtor.com) Westlake Village, CA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Helping Hands Hawaii Honolulu, HI": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "HELPING HANDS HAWAII",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Pharma Partners, LLC Englewood, Colorado": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "PERSI Choice 401K aka Empower Denver, Colorado": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "JR & JR Properties LLC Boise , ID": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "RFAM Limited Partnership Boise, ID": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "The Estate of Helen E. Choborda Boise, ID": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Black Angus Farms LLC Boise, ID": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "BLACK ANGUS FARMS",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Cartesian Inc Overland Park, KS": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "THE CARTESIAN COMPANY INC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "WideOpenWest Illinois LLC Englewood, Co": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "TAD PGS, Inc Burlington, MA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "TAD PGS, INC.",
+    "agencies": {
+     "Department of Defense": 105580
+    }
+   },
+   "checked": "2026-11-29"
   }
  }
 }

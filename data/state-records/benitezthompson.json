@@ -5,7 +5,7 @@
  "built": "2026-11-26",
  "counts": {
   "bills": 317,
-  "votes": 42
+  "votes": 174
  },
  "bills": [
   {
@@ -13,9 +13,9 @@
    "session": "82nd Legislature (2023)",
    "year": "2023",
    "identifier": "AB368A",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to improvement districts. (BDR 22-17)",
+   "role": "sponsor",
+   "date": "2023-02-06",
    "url": "https://legiscan.com/NV/bill/AB368A/2023",
    "source": "LegiScan",
    "votes": [],
@@ -26,9 +26,9 @@
    "session": "82nd Legislature (2023)",
    "year": "2023",
    "identifier": "AJR1A",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Proposes to amend the Nevada Constitution to add and revise terms relating to persons with certain conditions for whose benefit certain public entities are supported by the State. (BDR C-477)",
+   "role": "sponsor",
+   "date": "2023-06-05",
    "url": "https://legiscan.com/NV/bill/AJR1A/2023",
    "source": "LegiScan",
    "votes": [],
@@ -650,12 +650,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB129",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Requires certain first responders to receive certain training concerning persons with developmental disabilities. (BDR 40-157)",
+   "role": "cosponsor",
+   "date": "2019-06-05",
    "url": "https://legiscan.com/NV/bill/AB129/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB129-2019"
   },
   {
@@ -663,12 +670,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB133",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Sets forth legislative findings and declarations concerning homeless youth. (BDR S-399)",
+   "role": "sponsor",
+   "date": "2019-05-15",
    "url": "https://legiscan.com/NV/bill/AB133/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB133-2019"
   },
   {
@@ -676,12 +690,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB136",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes various changes relating to public construction. (BDR 28-145)",
+   "role": "sponsor",
+   "date": "2019-05-28",
    "url": "https://legiscan.com/NV/bill/AB136/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-04-29",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB136-2019"
   },
   {
@@ -689,9 +710,9 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB138",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing workers' compensation. (BDR 53-708)",
+   "role": "cosponsor",
+   "date": "2019-02-14",
    "url": "https://legiscan.com/NV/bill/AB138/2019",
    "source": "LegiScan",
    "votes": [],
@@ -702,12 +723,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB147",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Authorizes a physician assistant or advanced practice registered nurse to perform certain services. (BDR 40-85)",
+   "role": "cosponsor",
+   "date": "2019-05-14",
    "url": "https://legiscan.com/NV/bill/AB147/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-03-14",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB147-2019"
   },
   {
@@ -715,12 +743,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB155",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing the eligibility requirements for grants awarded under the Silver State Opportunity Grant Program. (BDR 34-674)",
+   "role": "cosponsor",
+   "date": "2019-06-13",
    "url": "https://legiscan.com/NV/bill/AB155/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-05-30",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB155-2019"
   },
   {
@@ -728,9 +763,9 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB162",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises various provisions relating to governmental administration. (BDR 18-777)",
+   "role": "sponsor",
+   "date": "2019-02-15",
    "url": "https://legiscan.com/NV/bill/AB162/2019",
    "source": "LegiScan",
    "votes": [],
@@ -741,12 +776,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB169",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Establishes the Maternal Mortality Review Committee. (BDR 40-712)",
+   "role": "sponsor",
+   "date": "2019-05-07",
    "url": "https://legiscan.com/NV/bill/AB169/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-04-16",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB169-2019"
   },
   {
@@ -754,12 +796,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB174",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Establishes the Nevada Interagency Advisory Council on Homelessness to Housing. (BDR 18-94)",
+   "role": "cosponsor",
+   "date": "2019-06-05",
    "url": "https://legiscan.com/NV/bill/AB174/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-04-17",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB174-2019"
   },
   {
@@ -767,12 +816,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB176",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Enacts the Sexual Assault Survivors' Bill of Rights. (BDR 14-87)",
+   "role": "cosponsor",
+   "date": "2019-06-10",
    "url": "https://legiscan.com/NV/bill/AB176/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-05-28",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB176-2019"
   },
   {
@@ -780,9 +836,9 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB184",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to security guards. (BDR 54-929)",
+   "role": "sponsor",
+   "date": "2019-02-18",
    "url": "https://legiscan.com/NV/bill/AB184/2019",
    "source": "LegiScan",
    "votes": [],
@@ -793,9 +849,9 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB185",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Providing for a study concerning certain health benefits. (BDR S-277)",
+   "role": "cosponsor",
+   "date": "2019-02-18",
    "url": "https://legiscan.com/NV/bill/AB185/2019",
    "source": "LegiScan",
    "votes": [],
@@ -806,12 +862,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB190",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to certain construction. (BDR 28-637)",
+   "role": "cosponsor",
+   "date": "2019-05-25",
    "url": "https://legiscan.com/NV/bill/AB190/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB190-2019"
   },
   {
@@ -819,9 +882,9 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB191",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes an appropriation to the Division of Public and Behavioral Health of the Department of Health and Human Services to award grants to provide Mobile Outreach Safety Team services in certain counties. (BDR S-667)",
+   "role": "cosponsor",
+   "date": "2019-02-18",
    "url": "https://legiscan.com/NV/bill/AB191/2019",
    "source": "LegiScan",
    "votes": [],
@@ -832,9 +895,9 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB193",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing driver authorization cards. (BDR 43-896)",
+   "role": "cosponsor",
+   "date": "2019-02-18",
    "url": "https://legiscan.com/NV/bill/AB193/2019",
    "source": "LegiScan",
    "votes": [],
@@ -845,12 +908,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB196",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes an appropriation for incentives for teachers who currently teach at Title I schools and underperforming schools. (BDR S-144)",
+   "role": "cosponsor",
+   "date": "2019-06-10",
    "url": "https://legiscan.com/NV/bill/AB196/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-06-01",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB196-2019"
   },
   {
@@ -858,9 +928,9 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB197",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to consumer practices. (BDR 52-899)",
+   "role": "cosponsor",
+   "date": "2019-02-18",
    "url": "https://legiscan.com/NV/bill/AB197/2019",
    "source": "LegiScan",
    "votes": [],
@@ -871,9 +941,9 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB203",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to bail in certain criminal cases. (BDR 14-127)",
+   "role": "cosponsor",
+   "date": "2019-02-18",
    "url": "https://legiscan.com/NV/bill/AB203/2019",
    "source": "LegiScan",
    "votes": [],
@@ -884,12 +954,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB207",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises various provisions relating to business entities. (BDR 7-146)",
+   "role": "sponsor",
+   "date": "2019-05-09",
    "url": "https://legiscan.com/NV/bill/AB207/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-04-16",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB207-2019"
   },
   {
@@ -897,12 +974,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB232",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes various changes to provisions governing hospitals. (BDR 40-158)",
+   "role": "sponsor",
+   "date": "2019-06-05",
    "url": "https://legiscan.com/NV/bill/AB232/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-04-16",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB232-2019"
   },
   {
@@ -910,12 +994,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB234",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes various changes relating to the Program for Child Care and Development. (BDR 38-305)",
+   "role": "sponsor",
+   "date": "2019-06-05",
    "url": "https://legiscan.com/NV/bill/AB234/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-05-24",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB234-2019"
   },
   {
@@ -923,12 +1014,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB240",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Requires representatives from certain counties and cities to meet jointly and prepare reports addressing the orderly management of growth in their region. (BDR S-1043)",
+   "role": "sponsor",
+   "date": "2019-05-25",
    "url": "https://legiscan.com/NV/bill/AB240/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB240-2019"
   },
   {
@@ -936,12 +1034,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB247",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes various changes relating to the care of children. (BDR 38-289)",
+   "role": "sponsor",
+   "date": "2019-04-24",
    "url": "https://legiscan.com/NV/bill/AB247/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB247-2019"
   },
   {
@@ -949,12 +1054,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB252",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to providers of community-based living arrangement services. (BDR 39-656)",
+   "role": "sponsor",
+   "date": "2019-06-05",
    "url": "https://legiscan.com/NV/bill/AB252/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-04-19",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB252-2019"
   },
   {
@@ -962,9 +1074,9 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB263",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing private activity bonds. (BDR 30-91)",
+   "role": "sponsor",
+   "date": "2019-03-14",
    "url": "https://legiscan.com/NV/bill/AB263/2019",
    "source": "LegiScan",
    "votes": [],
@@ -975,9 +1087,9 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB269",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing elections. (BDR 24-834)",
+   "role": "cosponsor",
+   "date": "2019-03-15",
    "url": "https://legiscan.com/NV/bill/AB269/2019",
    "source": "LegiScan",
    "votes": [],
@@ -988,9 +1100,9 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB294",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes various changes concerning graduation requirements for certain pupils who experience instability concerning residence. (BDR 34-1022)",
+   "role": "sponsor",
+   "date": "2019-03-18",
    "url": "https://legiscan.com/NV/bill/AB294/2019",
    "source": "LegiScan",
    "votes": [],
@@ -1001,12 +1113,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB301",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to jails. (BDR 16-769)",
+   "role": "sponsor",
+   "date": "2019-06-05",
    "url": "https://legiscan.com/NV/bill/AB301/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB301-2019"
   },
   {
@@ -1014,12 +1133,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB304",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises requirements relating to class sizes in public schools. (BDR 34-930)",
+   "role": "cosponsor",
+   "date": "2019-05-30",
    "url": "https://legiscan.com/NV/bill/AB304/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB304-2019"
   },
   {
@@ -1027,9 +1153,9 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB305",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to certain financial transactions. (BDR 56-1060)",
+   "role": "cosponsor",
+   "date": "2019-03-18",
    "url": "https://legiscan.com/NV/bill/AB305/2019",
    "source": "LegiScan",
    "votes": [],
@@ -1040,12 +1166,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB307",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Establishes provisions governing the use of a gang database by a local law enforcement agency. (BDR 14-897)",
+   "role": "cosponsor",
+   "date": "2019-06-05",
    "url": "https://legiscan.com/NV/bill/AB307/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB307-2019"
   },
   {
@@ -1053,9 +1186,9 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB308",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to the modified business tax. (BDR 32-867)",
+   "role": "cosponsor",
+   "date": "2019-03-18",
    "url": "https://legiscan.com/NV/bill/AB308/2019",
    "source": "LegiScan",
    "votes": [],
@@ -1066,12 +1199,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB345",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes various changes relating to elections. (BDR 24-873)",
+   "role": "sponsor",
+   "date": "2019-06-17",
    "url": "https://legiscan.com/NV/bill/AB345/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-05-28",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB345-2019"
   },
   {
@@ -1079,12 +1219,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB363",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises certain provisions relating to homeless youth. (BDR 43-1033)",
+   "role": "sponsor",
+   "date": "2019-06-17",
    "url": "https://legiscan.com/NV/bill/AB363/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB363-2019"
   },
   {
@@ -1092,8 +1239,8 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB374A",
-   "title": null,
-   "role": null,
+   "title": "Requires the Department of Health and Human Services, if authorized by federal law, to establish a health care plan within Medicaid for purchase by persons who are not otherwise eligible for Medicaid. (BDR 38-881)",
+   "role": "cosponsor",
    "date": null,
    "url": "https://legiscan.com/NV/bill/AB374A/2019",
    "source": "LegiScan",
@@ -1105,12 +1252,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB381",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Designates April 16 as Healthcare Decisions Day in Nevada. (BDR 19-660)",
+   "role": "sponsor",
+   "date": "2019-04-25",
    "url": "https://legiscan.com/NV/bill/AB381/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-04-02",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB381-2019"
   },
   {
@@ -1118,8 +1272,8 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB382A",
-   "title": null,
-   "role": null,
+   "title": "Establishes provisions governing payment for the provision of emergency services and care to patients. (BDR 40-570)",
+   "role": "cosponsor",
    "date": null,
    "url": "https://legiscan.com/NV/bill/AB382A/2019",
    "source": "LegiScan",
@@ -1131,12 +1285,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB397",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing misconduct by certain public officers. (BDR 18-1038)",
+   "role": "sponsor",
+   "date": "2019-06-05",
    "url": "https://legiscan.com/NV/bill/AB397/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB397-2019"
   },
   {
@@ -1144,12 +1305,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB400",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing economic development. (BDR 22-803)",
+   "role": "sponsor",
+   "date": "2019-06-05",
    "url": "https://legiscan.com/NV/bill/AB400/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB400-2019"
   },
   {
@@ -1157,8 +1325,8 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB403A",
-   "title": null,
-   "role": null,
+   "title": "Revises various provisions relating to governmental administration. (BDR 18-573)",
+   "role": "sponsor",
    "date": null,
    "url": "https://legiscan.com/NV/bill/AB403A/2019",
    "source": "LegiScan",
@@ -1170,8 +1338,8 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB408A",
-   "title": null,
-   "role": null,
+   "title": "Revises provisions relating to Medicaid and health insurance. (BDR 38-957)",
+   "role": "cosponsor",
    "date": null,
    "url": "https://legiscan.com/NV/bill/AB408A/2019",
    "source": "LegiScan",
@@ -1183,12 +1351,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB476",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions concerning affordable housing. (BDR 25-1119)",
+   "role": "sponsor",
+   "date": "2019-06-05",
    "url": "https://legiscan.com/NV/bill/AB476/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-05-28",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB476-2019"
   },
   {
@@ -1196,12 +1371,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB492",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing industrial insurance benefits. (BDR 53-709)",
+   "role": "sponsor",
+   "date": "2019-06-05",
    "url": "https://legiscan.com/NV/bill/AB492/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB492-2019"
   },
   {
@@ -1209,12 +1391,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AB499",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Provides for a special license plate of limited duration commemorating the 100th anniversary of women's suffrage. (BDR 43-1265)",
+   "role": "sponsor",
+   "date": "2019-05-28",
    "url": "https://legiscan.com/NV/bill/AB499/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-05-07",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB499-2019"
   },
   {
@@ -1222,9 +1411,9 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "ACR3",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Memorializes former Assemblyman Bob Price. (BDR R-971)",
+   "role": "cosponsor",
+   "date": "2019-02-19",
    "url": "https://legiscan.com/NV/bill/ACR3/2019",
    "source": "LegiScan",
    "votes": [],
@@ -1235,9 +1424,9 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "ACR8",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Directs the Legislative Commission to appoint a committee to conduct an interim study concerning compensation of on-call employees in the State of Nevada. (BDR R-1120)",
+   "role": "sponsor",
+   "date": "2019-03-25",
    "url": "https://legiscan.com/NV/bill/ACR8/2019",
    "source": "LegiScan",
    "votes": [],
@@ -1248,9 +1437,9 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "ACR9",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Celebrates the Life of Assemblyman Odis Tyrone Thompson. (BDR R-1291)",
+   "role": "cosponsor",
+   "date": "2019-06-03",
    "url": "https://legiscan.com/NV/bill/ACR9/2019",
    "source": "LegiScan",
    "votes": [],
@@ -1261,12 +1450,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AJR1",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Expresses objection to the transfer of radioactive plutonium to this State. (BDR R-977)",
+   "role": "sponsor",
+   "date": "2019-06-01",
    "url": "https://legiscan.com/NV/bill/AJR1/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-02-18",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AJR1-2019"
   },
   {
@@ -1274,9 +1470,9 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "AR6",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Adds former Assemblywoman Genie Ohrenschall Daykin to the Assembly Wall of Distinction. (BDR R-1252)",
+   "role": "sponsor",
+   "date": "2019-04-08",
    "url": "https://legiscan.com/NV/bill/AR6/2019",
    "source": "LegiScan",
    "votes": [],
@@ -1287,12 +1483,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "SB173",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to criminal convictions of victims of sex trafficking and involuntary servitude. (BDR 14-595)",
+   "role": "cosponsor",
+   "date": "2019-05-16",
    "url": "https://legiscan.com/NV/bill/SB173/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-05-10",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-SB173-2019"
   },
   {
@@ -1300,12 +1503,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "SB350",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to Nevada Promise Scholarships. (BDR 34-308)",
+   "role": "cosponsor",
+   "date": "2019-05-30",
    "url": "https://legiscan.com/NV/bill/SB350/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-05-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-SB350-2019"
   },
   {
@@ -1313,12 +1523,19 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "SB410",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to incentives for economic development. (BDR 32-881)",
+   "role": "sponsor",
+   "date": "2019-06-05",
    "url": "https://legiscan.com/NV/bill/SB410/2019",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2019-05-24",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-SB410-2019"
   },
   {
@@ -1326,9 +1543,9 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "SCR11",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Directs the Legislative Commission to appoint a committee to conduct an interim study of issues relating to pretrial release of defendants in criminal cases. (BDR R-1295)",
+   "role": "cosponsor",
+   "date": "2019-06-07",
    "url": "https://legiscan.com/NV/bill/SCR11/2019",
    "source": "LegiScan",
    "votes": [],
@@ -1339,9 +1556,9 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "SCR7",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Celebrates the sister state relationship between the State of Nevada and Taiwan. (BDR R-1266)",
+   "role": "cosponsor",
+   "date": "2019-04-25",
    "url": "https://legiscan.com/NV/bill/SCR7/2019",
    "source": "LegiScan",
    "votes": [],
@@ -1352,9 +1569,9 @@
    "session": "80th Legislature (2019)",
    "year": "2019",
    "identifier": "SCR8",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Memorializes former Nevada Attorney General and Nevada Supreme Court Chief Justice Charles Springer. (BDR R-1259)",
+   "role": "cosponsor",
+   "date": "2019-05-25",
    "url": "https://legiscan.com/NV/bill/SCR8/2019",
    "source": "LegiScan",
    "votes": [],
@@ -2374,12 +2591,19 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB115",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing audiologists, speech-language pathologists and hearing aid specialists. (BDR 54-165)",
+   "role": "sponsor",
+   "date": "2015-06-08",
    "url": "https://legiscan.com/NV/bill/AB115/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB115-2015"
   },
   {
@@ -2387,8 +2611,8 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB150A",
-   "title": null,
-   "role": null,
+   "title": "Creates the Legislative Committee on Governmental Oversight and Accountability. (BDR 17-739)",
+   "role": "cosponsor",
    "date": null,
    "url": "https://legiscan.com/NV/bill/AB150A/2015",
    "source": "LegiScan",
@@ -2400,12 +2624,19 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB151",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to the adoption of children. (BDR 11-757)",
+   "role": "sponsor",
+   "date": "2015-05-20",
    "url": "https://legiscan.com/NV/bill/AB151/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB151-2015"
   },
   {
@@ -2413,12 +2644,25 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB152",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Enacts certain requirements governing child care facilities. (BDR 38-623)",
+   "role": "cosponsor",
+   "date": "2015-06-01",
    "url": "https://legiscan.com/NV/bill/AB152/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB152-2015"
   },
   {
@@ -2426,12 +2670,25 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB153",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises various provisions related to sexually exploited children. (BDR 5-622)",
+   "role": "cosponsor",
+   "date": "2015-05-25",
    "url": "https://legiscan.com/NV/bill/AB153/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB153-2015"
   },
   {
@@ -2439,12 +2696,19 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB166",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Provides for the establishment of the State Seal of Biliteracy Program. (BDR 34-526)",
+   "role": "sponsor",
+   "date": "2015-05-30",
    "url": "https://legiscan.com/NV/bill/AB166/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB166-2015"
   },
   {
@@ -2452,12 +2716,19 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB179",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing personal information. (BDR 52-756)",
+   "role": "cosponsor",
+   "date": "2015-05-13",
    "url": "https://legiscan.com/NV/bill/AB179/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB179-2015"
   },
   {
@@ -2465,9 +2736,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB197",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Establishes certain requirements for the operation of seasonal or temporary recreation programs. (BDR 38-506)",
+   "role": "cosponsor",
+   "date": "2015-02-26",
    "url": "https://legiscan.com/NV/bill/AB197/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2478,12 +2749,19 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB201",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing eminent domain. (BDR 3-960)",
+   "role": "sponsor",
+   "date": "2015-05-25",
    "url": "https://legiscan.com/NV/bill/AB201/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB201-2015"
   },
   {
@@ -2491,12 +2769,19 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB218",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to emergencies in schools. (BDR 34-666)",
+   "role": "sponsor",
+   "date": "2015-06-01",
    "url": "https://legiscan.com/NV/bill/AB218/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB218-2015"
   },
   {
@@ -2504,12 +2789,19 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB226",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions for the payment of certain undergraduate fees and expenses of certain dependent children. (BDR 34-1010)",
+   "role": "cosponsor",
+   "date": "2015-04-23",
    "url": "https://legiscan.com/NV/bill/AB226/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB226-2015"
   },
   {
@@ -2517,12 +2809,19 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB234",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Enacts provisions related to multicultural education. (BDR 34-102)",
+   "role": "cosponsor",
+   "date": "2015-06-05",
    "url": "https://legiscan.com/NV/bill/AB234/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB234-2015"
   },
   {
@@ -2530,9 +2829,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB235",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Requires an employer to provide paid sick leave to each employee of the employer under certain circumstances. (BDR 53-1059)",
+   "role": "sponsor",
+   "date": "2015-03-06",
    "url": "https://legiscan.com/NV/bill/AB235/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2543,12 +2842,19 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB236",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Enacts provisions related to the promotion of public engagement by state agencies. (BDR 18-697)",
+   "role": "cosponsor",
+   "date": "2015-05-27",
    "url": "https://legiscan.com/NV/bill/AB236/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB236-2015"
   },
   {
@@ -2556,12 +2862,19 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB239",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Regulates operators of unmanned aerial vehicles in this State. (BDR 44-8)",
+   "role": "cosponsor",
+   "date": "2015-06-02",
    "url": "https://legiscan.com/NV/bill/AB239/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB239-2015"
   },
   {
@@ -2569,12 +2882,19 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB278",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing class-size reduction. (BDR 34-749)",
+   "role": "sponsor",
+   "date": "2015-06-09",
    "url": "https://legiscan.com/NV/bill/AB278/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB278-2015"
   },
   {
@@ -2582,9 +2902,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB279",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions concerning controlled substances. (BDR 40-775)",
+   "role": "cosponsor",
+   "date": "2015-03-13",
    "url": "https://legiscan.com/NV/bill/AB279/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2595,9 +2915,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB289",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Directs the Legislative Commission to appoint a committee to conduct an interim study concerning issues related to the provision of mental health services. (BDR S-693)",
+   "role": "sponsor",
+   "date": "2015-03-13",
    "url": "https://legiscan.com/NV/bill/AB289/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2608,9 +2928,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB291",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes an appropriation for school districts to provide early childhood education programs. (BDR S-273)",
+   "role": "cosponsor",
+   "date": "2015-03-13",
    "url": "https://legiscan.com/NV/bill/AB291/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2621,9 +2941,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB294",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Enacts provisions relating to suicide prevention for veterans. (BDR 37-692)",
+   "role": "sponsor",
+   "date": "2015-03-13",
    "url": "https://legiscan.com/NV/bill/AB294/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2634,9 +2954,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB304",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to employment. (BDR 18-1067)",
+   "role": "sponsor",
+   "date": "2015-03-13",
    "url": "https://legiscan.com/NV/bill/AB304/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2647,9 +2967,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB306",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Requires an employer to make certain accommodations for a nursing mother. (BDR 40-249)",
+   "role": "cosponsor",
+   "date": "2015-03-16",
    "url": "https://legiscan.com/NV/bill/AB306/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2660,12 +2980,19 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB307",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to services for children with intellectual disabilities and children with related conditions. (BDR S-803)",
+   "role": "cosponsor",
+   "date": "2015-06-01",
    "url": "https://legiscan.com/NV/bill/AB307/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB307-2015"
   },
   {
@@ -2673,9 +3000,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB309",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Provides for the confidentiality of certain communications between parties during a peer support counseling session. (BDR 23-277)",
+   "role": "cosponsor",
+   "date": "2015-03-16",
    "url": "https://legiscan.com/NV/bill/AB309/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2686,9 +3013,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB314",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing the boards of trustees of school districts. (BDR 34-103)",
+   "role": "cosponsor",
+   "date": "2015-03-16",
    "url": "https://legiscan.com/NV/bill/AB314/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2699,9 +3026,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB318",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing financial services. (BDR 52-245)",
+   "role": "cosponsor",
+   "date": "2015-03-16",
    "url": "https://legiscan.com/NV/bill/AB318/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2712,9 +3039,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB331",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing Medicaid reimbursements for ground emergency medical transportation services. (BDR 38-961)",
+   "role": "cosponsor",
+   "date": "2015-03-16",
    "url": "https://legiscan.com/NV/bill/AB331/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2725,12 +3052,19 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB332",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes various changes concerning government purchasing and bidding. (BDR 28-256)",
+   "role": "cosponsor",
+   "date": "2015-06-08",
    "url": "https://legiscan.com/NV/bill/AB332/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB332-2015"
   },
   {
@@ -2738,9 +3072,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB336",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing human trafficking. (BDR 52-166)",
+   "role": "sponsor",
+   "date": "2015-03-16",
    "url": "https://legiscan.com/NV/bill/AB336/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2751,9 +3085,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB350",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Provides for certain credits against the modified business tax for taxpayers who donate money to an early childhood education scholarship organization. (BDR 38-1057)",
+   "role": "cosponsor",
+   "date": "2015-03-17",
    "url": "https://legiscan.com/NV/bill/AB350/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2764,9 +3098,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB354",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to human trafficking. (BDR 15-73)",
+   "role": "cosponsor",
+   "date": "2015-03-17",
    "url": "https://legiscan.com/NV/bill/AB354/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2777,12 +3111,25 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB363",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Provides an additional benefit option for the surviving spouse or survivor beneficiary of certain deceased members of the Public Employees' Retirement System. (BDR 23-1056)",
+   "role": "cosponsor",
+   "date": "2015-04-21",
    "url": "https://legiscan.com/NV/bill/AB363/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB363-2015"
   },
   {
@@ -2790,12 +3137,19 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB364",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to the state business portal. (BDR 7-696)",
+   "role": "cosponsor",
+   "date": "2015-06-09",
    "url": "https://legiscan.com/NV/bill/AB364/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB364-2015"
   },
   {
@@ -2803,12 +3157,19 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB377",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Establishes provisions for the preservation, development and use of the Nevada State Prison as a historical, cultural, educational and scientific resource. (BDR 26-625)",
+   "role": "cosponsor",
+   "date": "2015-05-25",
    "url": "https://legiscan.com/NV/bill/AB377/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB377-2015"
   },
   {
@@ -2816,12 +3177,19 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB91",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing the admission of persons with certain mental conditions to and the release of such persons from certain facilities. (BDR 39-665)",
+   "role": "sponsor",
+   "date": "2015-04-23",
    "url": "https://legiscan.com/NV/bill/AB91/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB91-2015"
   },
   {
@@ -2829,12 +3197,19 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB92",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes various changes relating to parentage. (BDR 11-301)",
+   "role": "sponsor",
+   "date": "2015-05-25",
    "url": "https://legiscan.com/NV/bill/AB92/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB92-2015"
   },
   {
@@ -2842,12 +3217,25 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AB93",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to the continuing education required to renew certain licenses and certificates. (BDR 54-27)",
+   "role": "sponsor",
+   "date": "2015-06-08",
    "url": "https://legiscan.com/NV/bill/AB93/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB93-2015"
   },
   {
@@ -2855,9 +3243,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "ACR3",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Honors Nevadans who have lost their lives in the Global War on Terrorism. (BDR R-202)",
+   "role": "cosponsor",
+   "date": "2015-04-01",
    "url": "https://legiscan.com/NV/bill/ACR3/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2868,9 +3256,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "ACR4",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Memorializes former Assemblyman Joseph Joe Michael Hogan, Sr. (BDR R-1260)",
+   "role": "cosponsor",
+   "date": "2015-05-18",
    "url": "https://legiscan.com/NV/bill/ACR4/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2881,9 +3269,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "ACR5",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Memorializes former Assemblyman Peter L. Pete Livermore. (BDR R-1259)",
+   "role": "cosponsor",
+   "date": "2015-05-18",
    "url": "https://legiscan.com/NV/bill/ACR5/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2894,12 +3282,25 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "AJR1",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Recognizes the strategic partnership and bond of friendship with, and expresses the Nevada Legislature's support for, the State of Israel. (BDR R-525)",
+   "role": "cosponsor",
+   "date": "2015-05-19",
    "url": "https://legiscan.com/NV/bill/AJR1/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AJR1-2015"
   },
   {
@@ -2907,9 +3308,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "SB190",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to employment. (BDR 18-785)",
+   "role": "sponsor",
+   "date": "2015-02-24",
    "url": "https://legiscan.com/NV/bill/SB190/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2920,9 +3321,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "SB215",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes various changes relating to student loans. (BDR 18-933)",
+   "role": "sponsor",
+   "date": "2015-03-05",
    "url": "https://legiscan.com/NV/bill/SB215/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2933,9 +3334,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "SB259",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Requires an employer to provide paid sick leave to each employee of the employer under certain circumstances. (BDR 53-973)",
+   "role": "cosponsor",
+   "date": "2015-03-12",
    "url": "https://legiscan.com/NV/bill/SB259/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2946,9 +3347,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "SB284",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Requires the State Plan for Medicaid to provide for certain nonmedical transportation. (BDR 38-974)",
+   "role": "cosponsor",
+   "date": "2015-03-13",
    "url": "https://legiscan.com/NV/bill/SB284/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2959,9 +3360,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "SB316",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to voter registration. (BDR 24-652)",
+   "role": "cosponsor",
+   "date": "2015-03-16",
    "url": "https://legiscan.com/NV/bill/SB316/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2972,9 +3373,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "SB319",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing the restoration of certain civil rights for ex-felons. (BDR 14-968)",
+   "role": "cosponsor",
+   "date": "2015-03-16",
    "url": "https://legiscan.com/NV/bill/SB319/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2985,9 +3386,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "SB331",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to elections. (BDR 24-969)",
+   "role": "cosponsor",
+   "date": "2015-03-16",
    "url": "https://legiscan.com/NV/bill/SB331/2015",
    "source": "LegiScan",
    "votes": [],
@@ -2998,12 +3399,19 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "SB411",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Allows the imposition of certain taxes in a county to fund capital projects of the school district based on the recommendations of a Public Schools Overcrowding and Repair Needs Committee and voter approval. (BDR S-140)",
+   "role": "sponsor",
+   "date": "2015-06-08",
    "url": "https://legiscan.com/NV/bill/SB411/2015",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-SB411-2015"
   },
   {
@@ -3011,9 +3419,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "SCR8",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Commemorates the 30th anniversary of the sister-state relationship between the State of Nevada and Taiwan. (BDR R-1265)",
+   "role": "cosponsor",
+   "date": "2015-05-08",
    "url": "https://legiscan.com/NV/bill/SCR8/2015",
    "source": "LegiScan",
    "votes": [],
@@ -3024,9 +3432,9 @@
    "session": "78th Legislature (2015)",
    "year": "2015",
    "identifier": "SJR8A",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Proposes to amend the Nevada Constitution to revise provisions relating to the State Legislature. (BDR C-626)",
+   "role": "cosponsor",
+   "date": "2015-02-02",
    "url": "https://legiscan.com/NV/bill/SJR8A/2015",
    "source": "LegiScan",
    "votes": [],
@@ -3037,12 +3445,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB115",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing the information required to be provided to suspected victims of domestic violence by law enforcement. (BDR 14-628)",
+   "role": "sponsor",
+   "date": "2013-05-10",
    "url": "https://legiscan.com/NV/bill/AB115/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB115-2013"
   },
   {
@@ -3050,12 +3465,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB116",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises certain provisions concerning accessories to certain crimes. (BDR 15-135)",
+   "role": "sponsor",
+   "date": "2013-06-01",
    "url": "https://legiscan.com/NV/bill/AB116/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB116-2013"
   },
   {
@@ -3063,12 +3485,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB117",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing rules of the road. (BDR 43-566)",
+   "role": "cosponsor",
+   "date": "2013-05-24",
    "url": "https://legiscan.com/NV/bill/AB117/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB117-2013"
   },
   {
@@ -3076,9 +3505,9 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB133",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes various changes to criminal law. (BDR 14-423)",
+   "role": "cosponsor",
+   "date": "2013-02-18",
    "url": "https://legiscan.com/NV/bill/AB133/2013",
    "source": "LegiScan",
    "votes": [],
@@ -3089,12 +3518,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB139",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to the state business portal. (BDR 7-127)",
+   "role": "sponsor",
+   "date": "2013-05-21",
    "url": "https://legiscan.com/NV/bill/AB139/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB139-2013"
   },
   {
@@ -3102,12 +3538,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB147",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Requires the notification of patients regarding breast density. (BDR 40-172)",
+   "role": "cosponsor",
+   "date": "2013-06-03",
    "url": "https://legiscan.com/NV/bill/AB147/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB147-2013"
   },
   {
@@ -3115,12 +3558,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB150",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Creates the Legislative Committee on Governmental Oversight and Accountability. (BDR 17-739)",
+   "role": "cosponsor",
+   "date": "2013-06-13",
    "url": "https://legiscan.com/NV/bill/AB150/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB150-2013"
   },
   {
@@ -3128,8 +3578,8 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB152A",
-   "title": null,
-   "role": null,
+   "title": "Creates an advisory committee to develop recommendations for the funding of highways in this State. (BDR S-180)",
+   "role": "cosponsor",
    "date": null,
    "url": "https://legiscan.com/NV/bill/AB152A/2013",
    "source": "LegiScan",
@@ -3141,12 +3591,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB154",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions concerning child death review teams. (BDR 38-611)",
+   "role": "cosponsor",
+   "date": "2013-05-24",
    "url": "https://legiscan.com/NV/bill/AB154/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB154-2013"
   },
   {
@@ -3154,12 +3611,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB155",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing reports of the abuse or neglect of a child. (BDR 38-610)",
+   "role": "cosponsor",
+   "date": "2013-05-29",
    "url": "https://legiscan.com/NV/bill/AB155/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB155-2013"
   },
   {
@@ -3167,12 +3631,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB172",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing bidder preferences on certain public works. (BDR 28-110)",
+   "role": "sponsor",
+   "date": "2013-06-01",
    "url": "https://legiscan.com/NV/bill/AB172/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB172-2013"
   },
   {
@@ -3180,12 +3651,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB175",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to uniformed-service and overseas voters. (BDR 24-635)",
+   "role": "cosponsor",
+   "date": "2013-05-10",
    "url": "https://legiscan.com/NV/bill/AB175/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB175-2013"
   },
   {
@@ -3193,12 +3671,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB181",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes various changes to provisions governing employment practices. (BDR 53-48)",
+   "role": "cosponsor",
+   "date": "2013-06-13",
    "url": "https://legiscan.com/NV/bill/AB181/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB181-2013"
   },
   {
@@ -3206,9 +3691,9 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB222",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Requires certain school districts to adopt pilot programs for the establishment of reading skills development centers. (BDR S-482)",
+   "role": "cosponsor",
+   "date": "2013-03-08",
    "url": "https://legiscan.com/NV/bill/AB222/2013",
    "source": "LegiScan",
    "votes": [],
@@ -3219,12 +3704,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB230",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing courses of instruction in sex education. (BDR 34-1034)",
+   "role": "cosponsor",
+   "date": "2013-04-24",
    "url": "https://legiscan.com/NV/bill/AB230/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB230-2013"
   },
   {
@@ -3232,9 +3724,9 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB247",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Enacts the Nevada Buy American Act. (BDR 28-190)",
+   "role": "cosponsor",
+   "date": "2013-03-13",
    "url": "https://legiscan.com/NV/bill/AB247/2013",
    "source": "LegiScan",
    "votes": [],
@@ -3245,12 +3737,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB248",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Creates a statutory subcommittee of the Advisory Commission on the Administration of Justice (BDR 14-616)",
+   "role": "cosponsor",
+   "date": "2013-04-24",
    "url": "https://legiscan.com/NV/bill/AB248/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB248-2013"
   },
   {
@@ -3258,12 +3757,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB252",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes various changes to the Nevada Administrative Procedure Act. (BDR 18-539)",
+   "role": "cosponsor",
+   "date": "2013-05-21",
    "url": "https://legiscan.com/NV/bill/AB252/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB252-2013"
   },
   {
@@ -3271,12 +3777,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB256",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes various changes relating to motorcycles. (BDR 43-661)",
+   "role": "cosponsor",
+   "date": "2013-05-27",
    "url": "https://legiscan.com/NV/bill/AB256/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB256-2013"
   },
   {
@@ -3284,9 +3797,9 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB272",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing education. (BDR 34-791)",
+   "role": "cosponsor",
+   "date": "2013-03-15",
    "url": "https://legiscan.com/NV/bill/AB272/2013",
    "source": "LegiScan",
    "votes": [],
@@ -3297,12 +3810,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB277",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing dental hygienists. (BDR 54-788)",
+   "role": "sponsor",
+   "date": "2013-05-24",
    "url": "https://legiscan.com/NV/bill/AB277/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB277-2013"
   },
   {
@@ -3310,9 +3830,9 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB278",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Enacts provisions related to multicultural education. (BDR 34-512)",
+   "role": "cosponsor",
+   "date": "2013-03-15",
    "url": "https://legiscan.com/NV/bill/AB278/2013",
    "source": "LegiScan",
    "votes": [],
@@ -3323,12 +3843,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB283",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes various changes to provisions governing public works. (BDR 28-658)",
+   "role": "cosponsor",
+   "date": "2013-06-11",
    "url": "https://legiscan.com/NV/bill/AB283/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB283-2013"
   },
   {
@@ -3336,9 +3863,9 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB296",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing certain tax exemptions for veterans. (BDR 32-810)",
+   "role": "cosponsor",
+   "date": "2013-03-15",
    "url": "https://legiscan.com/NV/bill/AB296/2013",
    "source": "LegiScan",
    "votes": [],
@@ -3349,12 +3876,25 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB307",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing victims of crime. (BDR 16-743)",
+   "role": "cosponsor",
+   "date": "2013-05-24",
    "url": "https://legiscan.com/NV/bill/AB307/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "absent",
+     "result": "pass"
+    },
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB307-2013"
   },
   {
@@ -3362,12 +3902,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB344",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Provides for the use of Physician Orders for Life-Sustaining Treatment in this State. (BDR 40-682)",
+   "role": "cosponsor",
+   "date": "2013-06-06",
    "url": "https://legiscan.com/NV/bill/AB344/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB344-2013"
   },
   {
@@ -3375,12 +3922,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB350",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to the submission of reports to the Legislature. (BDR 17-794)",
+   "role": "sponsor",
+   "date": "2013-05-21",
    "url": "https://legiscan.com/NV/bill/AB350/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB350-2013"
   },
   {
@@ -3388,9 +3942,9 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB361",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Directs the Legislative Committee on Health Care to conduct an interim study to determine the benefits and feasibility of providing for the establishment of community paramedicine programs in this State. (BDR S-1040)",
+   "role": "cosponsor",
+   "date": "2013-03-18",
    "url": "https://legiscan.com/NV/bill/AB361/2013",
    "source": "LegiScan",
    "votes": [],
@@ -3401,12 +3955,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB366",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises certain provisions governing nonprofit cooperative corporations. (BDR 7-764)",
+   "role": "sponsor",
+   "date": "2013-05-28",
    "url": "https://legiscan.com/NV/bill/AB366/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB366-2013"
   },
   {
@@ -3414,12 +3975,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB367",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to constructional defects. (BDR 3-670)",
+   "role": "cosponsor",
+   "date": "2013-06-03",
    "url": "https://legiscan.com/NV/bill/AB367/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB367-2013"
   },
   {
@@ -3427,12 +3995,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB374",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to counties. (BDR 20-520)",
+   "role": "cosponsor",
+   "date": "2013-06-01",
    "url": "https://legiscan.com/NV/bill/AB374/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB374-2013"
   },
   {
@@ -3440,9 +4015,9 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB376",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Authorizes the reimbursement of teachers for certain out-of-pocket expenses. (BDR 34-774)",
+   "role": "cosponsor",
+   "date": "2013-03-18",
    "url": "https://legiscan.com/NV/bill/AB376/2013",
    "source": "LegiScan",
    "votes": [],
@@ -3453,9 +4028,9 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB396",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to the waters of this State. (BDR 26-763)",
+   "role": "cosponsor",
+   "date": "2013-03-18",
    "url": "https://legiscan.com/NV/bill/AB396/2013",
    "source": "LegiScan",
    "votes": [],
@@ -3466,12 +4041,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB412",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes various changes relating to the Legislature. (BDR 17-528)",
+   "role": "cosponsor",
+   "date": "2013-06-11",
    "url": "https://legiscan.com/NV/bill/AB412/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB412-2013"
   },
   {
@@ -3479,12 +4061,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB85",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing certain purchasing contracts and consolidation agreements. (BDR 27-277)",
+   "role": "cosponsor",
+   "date": "2013-05-21",
    "url": "https://legiscan.com/NV/bill/AB85/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB85-2013"
   },
   {
@@ -3492,12 +4081,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB86",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Requires the State Contractors' Board to suspend or revoke the license of a contractor for failure to satisfy certain judgments concerning unemployment compensation or to comply with certain provisions governing industrial insurance and insurance for occupational diseases. (BDR 54-276)",
+   "role": "cosponsor",
+   "date": "2013-06-03",
    "url": "https://legiscan.com/NV/bill/AB86/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB86-2013"
   },
   {
@@ -3505,12 +4101,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB87",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to consistency in zoning ordinances with respect to certain standards and specifications for the construction or alteration of public schools in certain counties. (BDR 22-274)",
+   "role": "cosponsor",
+   "date": "2013-06-01",
    "url": "https://legiscan.com/NV/bill/AB87/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB87-2013"
   },
   {
@@ -3518,12 +4121,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AB95",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing prescription labels. (BDR 54-648)",
+   "role": "cosponsor",
+   "date": "2013-06-11",
    "url": "https://legiscan.com/NV/bill/AB95/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB95-2013"
   },
   {
@@ -3531,9 +4141,9 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "ACR4",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Honors Nevadans who have lost their lives in the Global War on Terrorism. (BDR R-246)",
+   "role": "cosponsor",
+   "date": "2013-03-26",
    "url": "https://legiscan.com/NV/bill/ACR4/2013",
    "source": "LegiScan",
    "votes": [],
@@ -3544,9 +4154,9 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "ACR5",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Memorializes former Assemblyman John W. Marvel. (BDR R-1211)",
+   "role": "cosponsor",
+   "date": "2013-04-26",
    "url": "https://legiscan.com/NV/bill/ACR5/2013",
    "source": "LegiScan",
    "votes": [],
@@ -3557,9 +4167,9 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "ACR6",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Expresses appreciation to the staff of the Legislative Counsel Bureau. (BDR R-1219)",
+   "role": "cosponsor",
+   "date": "2013-05-02",
    "url": "https://legiscan.com/NV/bill/ACR6/2013",
    "source": "LegiScan",
    "votes": [],
@@ -3570,9 +4180,9 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "ACR8",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Memorializes John J. McDonald. (BDR R-1231)",
+   "role": "cosponsor",
+   "date": "2013-05-28",
    "url": "https://legiscan.com/NV/bill/ACR8/2013",
    "source": "LegiScan",
    "votes": [],
@@ -3583,12 +4193,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AJR6",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Recognizes Nevada's partnership and friendship with, and expresses support for, the State of Israel. (BDR R-458)",
+   "role": "cosponsor",
+   "date": "2013-04-05",
    "url": "https://legiscan.com/NV/bill/AJR6/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AJR6-2013"
   },
   {
@@ -3596,9 +4213,9 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "AR11",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Expresses appreciation to the Chief Clerk and staff of the Assembly. (BDR R-1217)",
+   "role": "cosponsor",
+   "date": "2013-05-02",
    "url": "https://legiscan.com/NV/bill/AR11/2013",
    "source": "LegiScan",
    "votes": [],
@@ -3609,12 +4226,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "SB169",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing criminal penalties. (BDR 15-495)",
+   "role": "cosponsor",
+   "date": "2013-05-28",
    "url": "https://legiscan.com/NV/bill/SB169/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-SB169-2013"
   },
   {
@@ -3622,9 +4246,9 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "SB182",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Expands full-day kindergarten in public schools. (BDR 34-138)",
+   "role": "cosponsor",
+   "date": "2013-02-21",
    "url": "https://legiscan.com/NV/bill/SB182/2013",
    "source": "LegiScan",
    "votes": [],
@@ -3635,12 +4259,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "SB187",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to the Nevada Youth Legislature. (BDR 34-516)",
+   "role": "cosponsor",
+   "date": "2013-03-29",
    "url": "https://legiscan.com/NV/bill/SB187/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-SB187-2013"
   },
   {
@@ -3648,9 +4279,9 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "SB201",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing the employment of retired public employees. (BDR 23-559)",
+   "role": "cosponsor",
+   "date": "2013-02-28",
    "url": "https://legiscan.com/NV/bill/SB201/2013",
    "source": "LegiScan",
    "votes": [],
@@ -3661,12 +4292,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "SB266",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing coverage for chemotherapy in a policy of health insurance or health care plan. (BDR 57-879)",
+   "role": "cosponsor",
+   "date": "2013-06-02",
    "url": "https://legiscan.com/NV/bill/SB266/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-SB266-2013"
   },
   {
@@ -3674,9 +4312,9 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "SB299",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing falconry. (BDR 45-589)",
+   "role": "cosponsor",
+   "date": "2013-03-18",
    "url": "https://legiscan.com/NV/bill/SB299/2013",
    "source": "LegiScan",
    "votes": [],
@@ -3687,12 +4325,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "SB303",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Provides for the issuance of driver authorization cards. (BDR 43-596)",
+   "role": "cosponsor",
+   "date": "2013-05-31",
    "url": "https://legiscan.com/NV/bill/SB303/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-SB303-2013"
   },
   {
@@ -3700,9 +4345,9 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "SCR10",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Memorializes former University Regent Dorothy Gallagher. (BDR R-1238)",
+   "role": "cosponsor",
+   "date": "2013-06-03",
    "url": "https://legiscan.com/NV/bill/SCR10/2013",
    "source": "LegiScan",
    "votes": [],
@@ -3713,9 +4358,9 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "SCR2",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Commemorates the 20th anniversary of the donation of precious art from the Republic of China (Taiwan) to the people of the State of Nevada, reaffirms the sister-state relationship between the State of Nevada and the Republic of China (Taiwan) and celebrates the donation of additional artwork to the Nevada Legislature under the Nevada Senate's SENarts initiative. (BDR R-695)",
+   "role": "cosponsor",
+   "date": "2013-02-13",
    "url": "https://legiscan.com/NV/bill/SCR2/2013",
    "source": "LegiScan",
    "votes": [],
@@ -3726,9 +4371,9 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "SCR5",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Commemorates the 150th anniversary of the State of Nevada. (BDR R-613)",
+   "role": "cosponsor",
+   "date": "2013-02-21",
    "url": "https://legiscan.com/NV/bill/SCR5/2013",
    "source": "LegiScan",
    "votes": [],
@@ -3739,9 +4384,9 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "SCR6",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Memorializes former State Senator William J. Raggio. (BDR R-622)",
+   "role": "cosponsor",
+   "date": "2013-04-02",
    "url": "https://legiscan.com/NV/bill/SCR6/2013",
    "source": "LegiScan",
    "votes": [],
@@ -3752,12 +4397,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "SJR15",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Urges Congress to enact comprehensive immigration reform. (BDR R-1208)",
+   "role": "cosponsor",
+   "date": "2013-05-08",
    "url": "https://legiscan.com/NV/bill/SJR15/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-SJR15-2013"
   },
   {
@@ -3765,12 +4417,19 @@
    "session": "77th Legislature (2013)",
    "year": "2013",
    "identifier": "SJR8",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Proposes to amend the Nevada Constitution to revise provisions relating to the State Legislature. (BDR C-626)",
+   "role": "cosponsor",
+   "date": "2013-06-06",
    "url": "https://legiscan.com/NV/bill/SJR8/2013",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-SJR8-2013"
   },
   {
@@ -3778,12 +4437,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB144",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes various changes relating to bidder preferences on state and local public works projects. (BDR 28-64)",
+   "role": "sponsor",
+   "date": "2011-04-27",
    "url": "https://legiscan.com/NV/bill/AB144/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-02-18",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB144-2011"
   },
   {
@@ -3791,12 +4457,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB147",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to the termination of parental rights. (BDR 11-116)",
+   "role": "sponsor",
+   "date": "2011-05-12",
    "url": "https://legiscan.com/NV/bill/AB147/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-11",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB147-2011"
   },
   {
@@ -3804,12 +4477,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB148",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing the voluntary relinquishment of an infant to a provider of emergency services. (BDR 38-589)",
+   "role": "sponsor",
+   "date": "2011-06-13",
    "url": "https://legiscan.com/NV/bill/AB148/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB148-2011"
   },
   {
@@ -3817,12 +4497,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB149",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes various changes concerning medical and dental malpractice claims. (BDR 3-762)",
+   "role": "sponsor",
+   "date": "2011-04-26",
    "url": "https://legiscan.com/NV/bill/AB149/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-25",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB149-2011"
   },
   {
@@ -3830,12 +4517,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB150",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing portfolio standards for providers of electric service. (BDR 58-848)",
+   "role": "sponsor",
+   "date": "2011-05-18",
    "url": "https://legiscan.com/NV/bill/AB150/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB150-2011"
   },
   {
@@ -3843,12 +4537,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB152",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Creates an advisory committee to develop recommendations for the funding of highways in this State. (BDR S-180)",
+   "role": "sponsor",
+   "date": "2011-06-13",
    "url": "https://legiscan.com/NV/bill/AB152/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-08",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB152-2011"
   },
   {
@@ -3856,12 +4557,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB154",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Enacts provisions which guarantee certain rights to children placed in foster homes in this State. (BDR 38-802)",
+   "role": "sponsor",
+   "date": "2011-05-29",
    "url": "https://legiscan.com/NV/bill/AB154/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-25",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB154-2011"
   },
   {
@@ -3869,12 +4577,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB160",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing the financial reports of certain medical facilities. (BDR 40-559)",
+   "role": "sponsor",
+   "date": "2011-06-02",
    "url": "https://legiscan.com/NV/bill/AB160/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB160-2011"
   },
   {
@@ -3882,9 +4597,9 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB169",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing the authority of charter schools to enter into certain contracts. (BDR 34-752)",
+   "role": "sponsor",
+   "date": "2011-02-16",
    "url": "https://legiscan.com/NV/bill/AB169/2011",
    "source": "LegiScan",
    "votes": [],
@@ -3895,12 +4610,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB170",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Establishes provisions relating to warnings about the health hazards of smoking during pregnancy. (BDR 40-884)",
+   "role": "sponsor",
+   "date": "2011-05-31",
    "url": "https://legiscan.com/NV/bill/AB170/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-18",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB170-2011"
   },
   {
@@ -3908,12 +4630,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB171",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing charter schools. (BDR 34-812)",
+   "role": "sponsor",
+   "date": "2011-06-17",
    "url": "https://legiscan.com/NV/bill/AB171/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB171-2011"
   },
   {
@@ -3921,9 +4650,9 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB172",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Requires the employment of certain persons in the Department of Health and Human Services and the Office of Energy. (BDR 18-706)",
+   "role": "sponsor",
+   "date": "2011-02-16",
    "url": "https://legiscan.com/NV/bill/AB172/2011",
    "source": "LegiScan",
    "votes": [],
@@ -3934,12 +4663,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB183",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions regarding the establishment and maintenance of a reserve account for payment of the outstanding bonds of a school district. (BDR 30-114)",
+   "role": "sponsor",
+   "date": "2011-04-04",
    "url": "https://legiscan.com/NV/bill/AB183/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-03-03",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB183-2011"
   },
   {
@@ -3947,12 +4683,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB220",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Encourages the Board of Regents of the University of Nevada to implement measures to ensure the educational needs of students and prospective students will be met. (BDR 34-725)",
+   "role": "sponsor",
+   "date": "2011-05-13",
    "url": "https://legiscan.com/NV/bill/AB220/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-04",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB220-2011"
   },
   {
@@ -3960,12 +4703,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB222",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Creates the Teachers and Leaders Council of Nevada. (BDR 34-873)",
+   "role": "sponsor",
+   "date": "2011-06-17",
    "url": "https://legiscan.com/NV/bill/AB222/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB222-2011"
   },
   {
@@ -3973,12 +4723,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB223",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes various changes concerning the execution on property of a judgment debtor or defendant. (BDR 2-989)",
+   "role": "sponsor",
+   "date": "2011-06-13",
    "url": "https://legiscan.com/NV/bill/AB223/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-26",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB223-2011"
   },
   {
@@ -3986,12 +4743,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB224",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing parental involvement in education. (BDR 34-859)",
+   "role": "sponsor",
+   "date": "2011-06-13",
    "url": "https://legiscan.com/NV/bill/AB224/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB224-2011"
   },
   {
@@ -3999,12 +4763,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB229",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing the accountability and performance of public schools and educational personnel. (BDR 34-515)",
+   "role": "sponsor",
+   "date": "2011-06-15",
    "url": "https://legiscan.com/NV/bill/AB229/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-11",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB229-2011"
   },
   {
@@ -4012,9 +4783,9 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB239",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Requires public bodies to post on their websites, if any, certain material and records related to meetings of the public body. (BDR 19-527)",
+   "role": "sponsor",
+   "date": "2011-03-07",
    "url": "https://legiscan.com/NV/bill/AB239/2011",
    "source": "LegiScan",
    "votes": [],
@@ -4025,9 +4796,9 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB251",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Provides penalties for certain actions by contractors against persons who are older or vulnerable. (BDR 54-670)",
+   "role": "sponsor",
+   "date": "2011-03-10",
    "url": "https://legiscan.com/NV/bill/AB251/2011",
    "source": "LegiScan",
    "votes": [],
@@ -4038,9 +4809,9 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB272",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes various changes relating to juvenile justice. (BDR 5-1032)",
+   "role": "sponsor",
+   "date": "2011-03-15",
    "url": "https://legiscan.com/NV/bill/AB272/2011",
    "source": "LegiScan",
    "votes": [],
@@ -4051,12 +4822,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB277",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Provides for special license plates honoring female veterans. (BDR 43-810)",
+   "role": "sponsor",
+   "date": "2011-06-13",
    "url": "https://legiscan.com/NV/bill/AB277/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-26",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB277-2011"
   },
   {
@@ -4064,12 +4842,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB280",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Requires the adoption of patient safety checklists and patient safety policies at certain medical facilities. (BDR 40-517)",
+   "role": "sponsor",
+   "date": "2011-05-29",
    "url": "https://legiscan.com/NV/bill/AB280/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-11",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB280-2011"
   },
   {
@@ -4077,9 +4862,9 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB281",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Requires the Commission on Professional Standards in Education to establish an expedited procedure for the licensure of certain teachers. (BDR 34-967)",
+   "role": "sponsor",
+   "date": "2011-03-15",
    "url": "https://legiscan.com/NV/bill/AB281/2011",
    "source": "LegiScan",
    "votes": [],
@@ -4090,12 +4875,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB282",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises various provisions concerning firearms. (BDR 15-962)",
+   "role": "sponsor",
+   "date": "2011-06-17",
    "url": "https://legiscan.com/NV/bill/AB282/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-26",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB282-2011"
   },
   {
@@ -4103,12 +4895,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB290",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing pupils enrolled in high school. (BDR 34-647)",
+   "role": "sponsor",
+   "date": "2011-05-31",
    "url": "https://legiscan.com/NV/bill/AB290/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-25",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB290-2011"
   },
   {
@@ -4116,9 +4915,9 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB297",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to airports in certain counties. (BDR 44-966)",
+   "role": "sponsor",
+   "date": "2011-03-17",
    "url": "https://legiscan.com/NV/bill/AB297/2011",
    "source": "LegiScan",
    "votes": [],
@@ -4129,12 +4928,25 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB299",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Creates the Low-Cost Automobile Insurance Pilot Program. (BDR 57-178)",
+   "role": "sponsor",
+   "date": "2011-04-27",
    "url": "https://legiscan.com/NV/bill/AB299/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-25",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2011-04-26",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB299-2011"
   },
   {
@@ -4142,12 +4954,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB304",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Makes various changes relating to fire performers and apprentice fire performers. (BDR 42-885)",
+   "role": "sponsor",
+   "date": "2011-06-03",
    "url": "https://legiscan.com/NV/bill/AB304/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-26",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB304-2011"
   },
   {
@@ -4155,9 +4974,9 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB305",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Increases the penalty for certain crimes committed against older or vulnerable persons. (BDR 15-1048)",
+   "role": "sponsor",
+   "date": "2011-03-17",
    "url": "https://legiscan.com/NV/bill/AB305/2011",
    "source": "LegiScan",
    "votes": [],
@@ -4168,12 +4987,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB306",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises the manner in which certain supervisors of a conservation district are appointed. (BDR 49-1037)",
+   "role": "sponsor",
+   "date": "2011-05-29",
    "url": "https://legiscan.com/NV/bill/AB306/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-08",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB306-2011"
   },
   {
@@ -4181,12 +5007,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB321",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to the use of force. (BDR 15-963)",
+   "role": "sponsor",
+   "date": "2011-05-19",
    "url": "https://legiscan.com/NV/bill/AB321/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-25",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB321-2011"
   },
   {
@@ -4194,12 +5027,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB328",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Enacts provisions relating to vulnerable highway users. (BDR 43-844)",
+   "role": "sponsor",
+   "date": "2011-06-10",
    "url": "https://legiscan.com/NV/bill/AB328/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-25",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB328-2011"
   },
   {
@@ -4207,12 +5047,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB345",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to services for persons with autism spectrum disorders. (BDR 38-26)",
+   "role": "sponsor",
+   "date": "2011-06-16",
    "url": "https://legiscan.com/NV/bill/AB345/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB345-2011"
   },
   {
@@ -4220,12 +5067,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB362",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing certain programs that supervise children. (BDR 38-782)",
+   "role": "sponsor",
+   "date": "2011-06-13",
    "url": "https://legiscan.com/NV/bill/AB362/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-25",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB362-2011"
   },
   {
@@ -4233,12 +5087,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB390",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to energy assistance. (BDR 58-801)",
+   "role": "sponsor",
+   "date": "2011-06-10",
    "url": "https://legiscan.com/NV/bill/AB390/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB390-2011"
   },
   {
@@ -4246,12 +5107,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB393",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Requires criminal background investigations of educational personnel upon renewal of a license. (BDR 34-8)",
+   "role": "sponsor",
+   "date": "2011-06-02",
    "url": "https://legiscan.com/NV/bill/AB393/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB393-2011"
   },
   {
@@ -4259,12 +5127,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB395",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Creates a separate category of licensure to teach special education. (BDR 34-808)",
+   "role": "sponsor",
+   "date": "2011-05-31",
    "url": "https://legiscan.com/NV/bill/AB395/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-18",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB395-2011"
   },
   {
@@ -4272,12 +5147,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB396",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to industrial insurance involving certain employees who are injured during certain cooperative governmental activities. (BDR 53-1002)",
+   "role": "sponsor",
+   "date": "2011-05-31",
    "url": "https://legiscan.com/NV/bill/AB396/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-25",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB396-2011"
   },
   {
@@ -4285,12 +5167,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB429",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing manufactured home parks. (BDR 10-565)",
+   "role": "sponsor",
+   "date": "2011-05-19",
    "url": "https://legiscan.com/NV/bill/AB429/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB429-2011"
   },
   {
@@ -4298,12 +5187,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB432",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Enacts provisions relating to energy auditors. (BDR 54-136)",
+   "role": "sponsor",
+   "date": "2011-06-13",
    "url": "https://legiscan.com/NV/bill/AB432/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB432-2011"
   },
   {
@@ -4311,9 +5207,9 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB442",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Establishes the Community Solar Garden Demonstration Program. (BDR 58-1082)",
+   "role": "sponsor",
+   "date": "2011-03-21",
    "url": "https://legiscan.com/NV/bill/AB442/2011",
    "source": "LegiScan",
    "votes": [],
@@ -4324,9 +5220,9 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB443",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Provides a deduction from the payroll tax for wages paid to newly hired full-time employees under certain circumstances. (BDR 32-711)",
+   "role": "sponsor",
+   "date": "2011-03-21",
    "url": "https://legiscan.com/NV/bill/AB443/2011",
    "source": "LegiScan",
    "votes": [],
@@ -4337,9 +5233,9 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB444",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Authorizes the Commission on Economic Development to approve partial abatements of taxes imposed on certain facilities that locate in this State. (BDR 32-722)",
+   "role": "sponsor",
+   "date": "2011-03-21",
    "url": "https://legiscan.com/NV/bill/AB444/2011",
    "source": "LegiScan",
    "votes": [],
@@ -4350,12 +5246,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "AB449",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to economic development. (BDR 18-726)",
+   "role": "sponsor",
+   "date": "2011-06-17",
    "url": "https://legiscan.com/NV/bill/AB449/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB449-2011"
   },
   {
@@ -4363,12 +5266,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "SB220",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Establishes the Kenny C. Guinn Memorial Millennium Scholarship. (BDR 34-594)",
+   "role": "sponsor",
+   "date": "2011-04-27",
    "url": "https://legiscan.com/NV/bill/SB220/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2011-04-18",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-SB220-2011"
   },
   {
@@ -4376,12 +5286,19 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "SB229",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions governing the policy adopted by the State Board of Education to encourage parental and family involvement in supporting the education of their children. (BDR 34-475)",
+   "role": "sponsor",
+   "date": "2011-05-24",
    "url": "https://legiscan.com/NV/bill/SB229/2011",
    "source": "LegiScan",
-   "votes": [],
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-SB229-2011"
   },
   {
@@ -4389,9 +5306,9 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "SB230",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Requires the boards of trustees of school districts and the governing bodies of charter schools to adopt a policy governing the use of foods and beverages containing trans fats at public schools within this State. (BDR 34-666)",
+   "role": "sponsor",
+   "date": "2011-04-25",
    "url": "https://legiscan.com/NV/bill/SB230/2011",
    "source": "LegiScan",
    "votes": [],
@@ -4402,9 +5319,9 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "SB352",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to employment. (BDR 53-389)",
+   "role": "sponsor",
+   "date": "2011-03-21",
    "url": "https://legiscan.com/NV/bill/SB352/2011",
    "source": "LegiScan",
    "votes": [],
@@ -4415,9 +5332,9 @@
    "session": "76th Legislature (2011)",
    "year": "2011",
    "identifier": "SB355",
-   "title": null,
-   "role": null,
-   "date": null,
+   "title": "Revises provisions relating to criminal procedure. (BDR 14-390)",
+   "role": "sponsor",
+   "date": "2011-03-21",
    "url": "https://legiscan.com/NV/bill/SB355/2011",
    "source": "LegiScan",
    "votes": [],

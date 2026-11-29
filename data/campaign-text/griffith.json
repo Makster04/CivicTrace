@@ -1,0 +1,106 @@
+{
+ "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
+ "person": "griffith",
+ "name": "H. Morgan Griffith",
+ "built": "2026-11-29",
+ "sites": [
+  "https://www.morgangriffithforcongress.com/"
+ ],
+ "years": [
+  2022,
+  2024,
+  2026
+ ],
+ "campaigns": [
+  {
+   "year": 2022,
+   "electionDay": "2022-11-08",
+   "site": "https://www.morgangriffithforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2022-11-08",
+    "url": "https://web.archive.org/web/20221108001251/https://www.morgangriffithforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20221108001251/https://www.morgangriffithforcongress.com/",
+     "original": "https://www.morgangriffithforcongress.com/",
+     "date": "2022-11-08",
+     "title": "Morgan Griffith for Congress | Working for VA Families",
+     "text": "## Meet Morgan\nGrowing up in Salem, Morgan Griffith was raised with traditional Southwest Virginia values–hard work, belief in God, and the importance of serving your neighbors. Morgan has dedicated his life to serving Southwest Virginia by protecting our Constitutional freedoms and fighting for our conservative family values.\n## Where Morgan Stands on the Issues\nAs our conservative voice in Congress, Morgan fought to protect our conservative values and makes no apology for defending the 2nd Amendment or the right to life. He has a proven record of fighting for our community, including standing up to the Environmental Protection Agency and job-killing regulations."
+    },
+    {
+     "url": "https://web.archive.org/web/20221108001252/https://www.morgangriffithforcongress.com/issues/",
+     "original": "https://www.morgangriffithforcongress.com/issues/",
+     "date": "2022-11-08",
+     "title": "Issues | Morgan Griffith for Congress",
+     "text": "## Getting Government Out of the Way of Job Creation\nMorgan knows that to create new jobs in Southwest Virginia, we have to get government out of the way. High taxes, unnecessary regulation, and an over-reliance on foreign industry have strangled private businesses in our communities and prevented job growth. In Congress, Morgan introduced the EPA Regulatory Relief Act to reduce burdensome regulations on hospitals, manufacturers, and other businesses in our area so they can grow and provide jobs.\n## Protecting Coal and American Energy Resources\nMorgan supports an “all of the above” energy approach and coal is a vital part of that plan. Morgan is working to provide funding to revitalize coal communities by reclaiming and restoring abandoned mine sites to create jobs and increase our coal production.\n## Securing Our Elections\nFree, fair, and secure elections are the foundation for our democracy. Morgan supports commonsense solutions to secure our elections, such as requiring voter ID, clearing the deceased from voter rolls, and requiring proof of citizenship to register to vote.\n## Reining in Wasteful Spending\nThe national debt caused by the wasteful and excessive spending of Congress must come to an end. This will take time, but Morgan is working on legislation that would force Congress to spend no more than it receives, require the President to submit a balanced budget, and require a supermajority vote to increase the national debt limit.\n## Cracking Down on Illegal Immigration\nThe crisis at the border went from a manageable problem to a huge humanitarian crisis under the Democrats and the Biden Administration. Unaccompanied children are likely falling into the hands of human traffickers, and cartels are more easily trafficking deadly drugs across the country and into Virginia. Morgan is working to secure our border and crack down on illegal immigration. Morgan welcomes immigrants who want to come here legally and share in the American dream.\n## Fighting for Our Farmers\nMorgan is fighting for our farmers in Washington. He is standing up to an overreaching Environmental Protection Agency and other federal agencies that make it harder for people to work their land and raise their livestock. Agriculture and timber are vital to Southwest Virginia’s economy, and Morgan supports these industries with his work in Congress and will continue to fight against the discredited Waters of the USA Program.\n## Combating the Opioid Crisis\nFrom treatment to prevention, Morgan is a leader in creating new policies to reduce opioid addiction. He is leading efforts to improve prescription drug monitoring programs to allow healthier care providers to prevent over-prescription of opioids."
+    }
+   ],
+   "unread": [
+    "the list of morgangriffithforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://www.morgangriffithforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2024-11-05",
+    "url": "https://web.archive.org/web/20241105100629/https://www.morgangriffithforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20241105100629/https://www.morgangriffithforcongress.com/",
+     "original": "https://www.morgangriffithforcongress.com/",
+     "date": "2024-11-05",
+     "title": "Morgan Griffith for Congress | Working for VA Families",
+     "text": "## Meet Morgan\nGrowing up in Salem, Morgan Griffith was raised with traditional Southwest Virginia values–hard work, belief in God, and the importance of serving your neighbors. Morgan has dedicated his life to serving Southwest Virginia by protecting our Constitutional freedoms and fighting for our conservative family values.\n## Where Morgan Stands on the Issues\nAs our conservative voice in Congress, Morgan fought to protect our conservative values and makes no apology for defending the 2nd Amendment or the right to life. He has a proven record of fighting for our community, including standing up to the Environmental Protection Agency and job-killing regulations."
+    },
+    {
+     "url": "https://web.archive.org/web/20241105041650/https://www.morgangriffithforcongress.com/issues/",
+     "original": "https://www.morgangriffithforcongress.com/issues/",
+     "date": "2024-11-05",
+     "title": "Issues | Morgan Griffith for Congress",
+     "text": "## Getting Government Out of the Way of Job Creation\nMorgan knows that to create new jobs in Southwest Virginia, we have to get government out of the way. High taxes, unnecessary regulation, and an over-reliance on foreign industry have strangled private businesses in our communities and prevented job growth. In Congress, Morgan introduced the EPA Regulatory Relief Act to reduce burdensome regulations on hospitals, manufacturers, and other businesses in our area so they can grow and provide jobs.\n## Protecting Coal and American Energy Resources\nMorgan supports an “all of the above” energy approach and coal is a vital part of that plan. Morgan is working to provide funding to revitalize coal communities by reclaiming and restoring abandoned mine sites to create jobs and increase our coal production.\n## Securing Our Elections\nFree, fair, and secure elections are the foundation for our democracy. Morgan supports commonsense solutions to secure our elections, such as requiring voter ID, clearing the deceased from voter rolls, and requiring proof of citizenship to register to vote.\n## Reining in Wasteful Spending\nThe national debt caused by the wasteful and excessive spending of Congress must come to an end. This will take time, but Morgan is working on legislation that would force Congress to spend no more than it receives, require the President to submit a balanced budget, and require a supermajority vote to increase the national debt limit.\n## Cracking Down on Illegal Immigration\nThe crisis at the border went from a manageable problem to a huge humanitarian crisis under the Democrats and the Biden Administration. Unaccompanied children are likely falling into the hands of human traffickers, and cartels are more easily trafficking deadly drugs across the country and into Virginia. Morgan is working to secure our border and crack down on illegal immigration. Morgan welcomes immigrants who want to come here legally and share in the American dream.\n## Fighting for Our Farmers\nMorgan is fighting for our farmers in Washington. He is standing up to an overreaching Environmental Protection Agency and other federal agencies that make it harder for people to work their land and raise their livestock. Agriculture and timber are vital to Southwest Virginia’s economy, and Morgan supports these industries with his work in Congress and will continue to fight against the discredited Waters of the USA Program.\n## Combating the Opioid Crisis\nFrom treatment to prevention, Morgan is a leader in creating new policies to reduce opioid addiction. He is leading efforts to improve prescription drug monitoring programs to allow healthier care providers to prevent over-prescription of opioids."
+    }
+   ],
+   "unread": [
+    "the list of morgangriffithforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2026,
+   "electionDay": "2026-11-03",
+   "site": "https://www.morgangriffithforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103033044/https://www.morgangriffithforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20261103033044/https://www.morgangriffithforcongress.com/",
+     "original": "https://www.morgangriffithforcongress.com/",
+     "date": "2026-11-03",
+     "title": "Morgan Griffith for Congress | Working for VA Families",
+     "text": "## Meet Morgan\nGrowing up in Salem, Morgan Griffith was raised with traditional Southwest Virginia values–hard work, belief in God, and the importance of serving your neighbors. Morgan has dedicated his life to serving Southwest Virginia by protecting our Constitutional freedoms and fighting for our conservative family values.\n## Where Morgan Stands on the Issues\nAs our conservative voice in Congress, Morgan fought to protect our conservative values and makes no apology for defending the 2nd Amendment or the right to life. He has a proven record of fighting for our community, including standing up to the Environmental Protection Agency and job-killing regulations."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103033044/http://www.morgangriffithforcongress.com/issues/",
+     "original": "http://www.morgangriffithforcongress.com/issues/",
+     "date": "2026-11-03",
+     "title": "Issues | Morgan Griffith for Congress",
+     "text": "## Getting Government Out of the Way of Job Creation\nMorgan knows that to create new jobs in Southwest Virginia, we have to get government out of the way. High taxes, unnecessary regulation, and an over-reliance on foreign industry have strangled private businesses in our communities and prevented job growth. In Congress, Morgan introduced the EPA Regulatory Relief Act to reduce burdensome regulations on hospitals, manufacturers, and other businesses in our area so they can grow and provide jobs.\n## Protecting Coal and American Energy Resources\nMorgan supports an “all of the above” energy approach and coal is a vital part of that plan. Morgan is working to provide funding to revitalize coal communities by reclaiming and restoring abandoned mine sites to create jobs and increase our coal production.\n## Securing Our Elections\nFree, fair, and secure elections are the foundation for our democracy. Morgan supports commonsense solutions to secure our elections, such as requiring voter ID, clearing the deceased from voter rolls, and requiring proof of citizenship to register to vote.\n## Reining in Wasteful Spending\nThe national debt caused by the wasteful and excessive spending of Congress must come to an end. This will take time, but Morgan is working on legislation that would force Congress to spend no more than it receives, require the President to submit a balanced budget, and require a supermajority vote to increase the national debt limit.\n## Cracking Down on Illegal Immigration\nThe crisis at the border went from a manageable problem to a huge humanitarian crisis under the Democrats and the Biden Administration. Unaccompanied children are likely falling into the hands of human traffickers, and cartels are more easily trafficking deadly drugs across the country and into Virginia. Morgan is working to secure our border and crack down on illegal immigration. Morgan welcomes immigrants who want to come here legally and share in the American dream.\n## Fighting for Our Farmers\nMorgan is fighting for our farmers in Washington. He is standing up to an overreaching Environmental Protection Agency and other federal agencies that make it harder for people to work their land and raise their livestock. Agriculture and timber are vital to Southwest Virginia’s economy, and Morgan supports these industries with his work in Congress and will continue to fight against the discredited Waters of the USA Program.\n## Combating the Opioid Crisis\nFrom treatment to prevention, Morgan is a leader in creating new policies to reduce opioid addiction. He is leading efforts to improve prescription drug monitoring programs to allow healthier care providers to prevent over-prescription of opioids."
+    }
+   ],
+   "unread": [
+    "the list of morgangriffithforcongress.com's saved pages"
+   ],
+   "posts": []
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
+ "person": "norman",
+ "name": "Ralph Norman",
+ "built": "2026-11-28",
+ "sites": [
+  "https://www.electralphnorman.com/",
+  "https://www.ralphnorman.com/"
+ ],
+ "years": [
+  2022,
+  2024,
+  2026
+ ],
+ "campaigns": [
+  {
+   "year": 2022,
+   "electionDay": "2022-11-08",
+   "site": "https://www.electralphnorman.com/",
+   "saved": true,
+   "capture": {
+    "date": "2022-11-08",
+    "url": "https://web.archive.org/web/20221108213147/https://www.electralphnorman.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20221108213147/https://www.electralphnorman.com/",
+     "original": "https://www.electralphnorman.com/",
+     "date": "2022-11-08",
+     "title": "Ralph Norman – A strong voice for South Carolina values",
+     "text": "## Comments\nRepublican for Congress\nA strong voice for South Carolina values\n## For the Voters\nSo much has gone wrong over the last two years with liberals in control of the House, Senate, and White House. Inflation is skyrocketing. Our southern border is out of out control. Violent crime is rising. Our free speech and religious liberties are constantly being challenged. And so much more.\nIt is time for conservatives to take back Congress!\nWe desperately need leaders who are guided by proven principles. As a business owner, job creator, and someone who has served in both Columbia and Washington, I’ve seen firsthand how conservative, pro-growth, pro-family policies help this country do amazing things. That’s exactly what we need to get our country moving forward again.\nIt is my privilege to fight the conservative fight – for South Carolina, our families, and our future. I’d be honored to have your support for re-election on Tuesday, November 8th!\nRepublican for U.S. Congress\nYour support is needed!\nOur values need a strong voice in Washington. Large or small, every contribution helps.\n## Useful links\nReceive email updates\nMake a contribution\nMeet Ralph in-person\nGet a yard sign\nOrder a bumper sticker"
+    },
+    {
+     "url": "https://web.archive.org/web/20221104215322/https://www.electralphnorman.com/issues/",
+     "original": "https://www.electralphnorman.com/issues/",
+     "date": "2022-11-04",
+     "title": "Ralph Norman's position on the issues facing our federal government",
+     "text": "## Our Nation’s Issues\nEvery American wants great things for this county. Where Republicans and Democrats disagree, however, is on the best ways to sustain what’s working well, while making progress on areas needing improvement.\nUnfortunately, conservative viewpoints are routinely met with attacks from many directions: liberal politicians, the entertainment industry, social media, left-wing activists, and even many news organizations. Those attacks are as relentless as they are misguided.\nBelow is a brief overview of Ralph’s position on various issues facing our federal government. As you read though these, remember how important it is to have leaders who are firmly rooted in proven principles. As a business owner, job creator, and someone who has served our community in both Columbia and Washington, Ralph has seen conservative principles benefit people from all walks of life.\nHaving that experience and wisdom in Washington is a great benefit for South Carolina and the 5th Congressional District.\nparaphrasing Thomas Jefferson\nIf we are to guard against ignorance\nand remain free, it is the responsibility\nof every American to be informed.\nIf we are to guard against ignorance and remain free, it is the\nresponsibility of every American to be informed.\n## Inflation\nIn large part, our skyrocketing inflation has been caused by the excessive government stimulus that Ralph has fought against. Compounding the problem is an inadequate response by the Federal Reserve.\n## Illegal Immigration\nWe are a nation of immigrants, and lawful immigration provides countless benefits to our country. However, an unsecured border is both reckless and dangerous.\n## Law Enforcement\nAs one of the biggest advocates for our law enforcement officers, Ralph understands there must be mutual appreciation & respect between them and those they serve.\n## Social Security\nWe have a responsibility to honor the promises made to our nation's seniors, while taking intelligent steps to protect the future of our younger generations.\n## Infrastructure\nWith some exceptions, Ralph believes much of our infrastructure spending is actually better managed by state and local governments.\n## Education\nMost everyone agrees that education is best handled on the local and state level. However, federal resources can certainly help parents and educators in this critical endeavor.\n## Military\nWhile we must be mindful of military spending, the protection of our nation will always be the federal government's most important responsibility.\n## Foreign Policy\nOur allies must never question the United States' resolve or ability to do what's right. Nor should our enemies.\n## Veterans\nTo our veterans: thank you. Our nation owes you a debt of gratitude that can never be repaid. You will always have a strong ally in Ralph Norman.\n## Second Amendment\nRalph understands the immense responsibility that comes with gun ownership. He also understands the reasons why our 2nd Amendment was ratified.\n## Healthcare\nThe fallout from Obamacare was both predictable and avoidable. Americans deserve common sense, competition-based, free-market solutions that will put quality healthcare within reach of us all.\n## Federal Spending\nFederal spending is dangerously high, as is our national debt. Extraordinarily difficult days lie ahead for the United States if we cannot get this under control.\nYour support is needed!\nOur values need a strong voice in Washington. Large or small, every contribution helps.\n## Useful links\nReceive email updates\nMake a contribution\nMeet Ralph in-person\nGet a yard sign\nOrder a bumper sticker"
+    }
+   ],
+   "unread": [
+    "the list of electralphnorman.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://www.electralphnorman.com/",
+   "saved": true,
+   "capture": {
+    "date": "2024-11-05",
+    "url": "https://web.archive.org/web/20241105093455/https://www.electralphnorman.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20241105093455/https://www.electralphnorman.com/",
+     "original": "https://www.electralphnorman.com/",
+     "date": "2024-11-05",
+     "title": "Ralph Norman – A strong voice for South Carolina values",
+     "text": "## Comments\nRepublican for Congress\nA strong voice for South Carolina values\n## For the Voters\nSo much has gone wrong lately with liberals in control of the Senate and White House. Inflation is skyrocketing. Our southern border is out of out control. Violent crime is rising. Our free speech and religious liberties are constantly being challenged. And so much more.\nIt is time for conservatives to take back Congress!\nWe desperately need leaders who are guided by proven principles. As a business owner, job creator, and someone who has served in both Columbia and Washington, I’ve seen firsthand how conservative, pro-growth, pro-family policies help this country do amazing things. That’s exactly what we need to get our country moving forward again.\nIt is my privilege to fight the conservative fight – for South Carolina, our families, and our future. I’d be honored to have your support for re-election on Tuesday, November 5, 2024!\nRepublican for U.S. Congress\nYour support is needed!\nOur values need a strong voice in Washington. Large or small, every contribution helps.\n## Useful links\nReceive email updates\nMake a contribution\nMeet Ralph in-person\nGet a yard sign\nOrder a bumper sticker\n#main-content .dfd-content-wrap {margin: 0px;} #main-content .dfd-content-wrap > article {padding: 0px;}@media only screen and (min-width: 1101px) {#layout.dfd-portfolio-loop > .row.full-width > .blog-section.no-sidebars,#layout.dfd-gallery-loop > .row.full-width > .blog-section.no-sidebars {padding: 0 0px;}#layout.dfd-portfolio-loop > .row.full-width > .blog-section.no-sidebars > #main-content > .dfd-content-wrap:first-child,#layout.dfd-gallery-loop > .row.full-width > .blog-section.no-sidebars > #main-content > .dfd-content-wrap:first-child {border-top: 0px solid transparent; border-bottom: 0px solid transparent;}#layout.dfd-portfolio-loop > .row.full-width #right-sidebar,#layout.dfd-gallery-loop > .row.full-width #right-sidebar {padding-top: 0px;padding-bottom: 0px;}#layout.dfd-portfolio-loop > .row.full-width > .blog-section.no-sidebars .sort-panel,#layout.dfd-gallery-loop > .row.full-width > .blog-section.no-sidebars .sort-panel {margin-left: -0px;margin-right: -0px;}}#layout .dfd-content-wrap.layout-side-image,#layout > .row.full-width .dfd-content-wrap.layout-side-image {margin-left: 0;margin-right: 0;}"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105093637/https://www.electralphnorman.com/issues/",
+     "original": "https://www.electralphnorman.com/issues/",
+     "date": "2024-11-05",
+     "title": "Ralph Norman's position on the issues facing our federal government",
+     "text": "## Our Nation’s Issues\nEvery American wants great things for this county. Where Republicans and Democrats disagree, however, is on the best ways to sustain what’s working well, while making progress on areas needing improvement.\nUnfortunately, conservative viewpoints are routinely met with attacks from many directions: liberal politicians, the entertainment industry, social media, left-wing activists, and even many news organizations. Those attacks are as relentless as they are misguided.\nBelow is a brief overview of Ralph’s position on various issues facing our federal government. As you read though these, remember how important it is to have leaders who are firmly rooted in proven principles. As a business owner, job creator, and someone who has served our community in both Columbia and Washington, Ralph has seen conservative principles benefit people from all walks of life.\nHaving that experience and wisdom in Washington is a great benefit for South Carolina and the 5th Congressional District.\nparaphrasing Thomas Jefferson\nIf we are to guard against ignorance\nand remain free, it is the responsibility\nof every American to be informed.\nIf we are to guard against ignorance and remain free, it is the\nresponsibility of every American to be informed.\n## Inflation\nIn large part, our skyrocketing inflation has been caused by the excessive government stimulus that Ralph has fought against. Compounding the problem is an inadequate response by the Federal Reserve.\n## Illegal Immigration\nWe are a nation of immigrants, and lawful immigration provides countless benefits to our country. However, an unsecured border is both reckless and dangerous.\n## Law Enforcement\nAs one of the biggest advocates for our law enforcement officers, Ralph understands there must be mutual appreciation & respect between them and those they serve.\n## Social Security\nWe have a responsibility to honor the promises made to our nation's seniors, while taking intelligent steps to protect the future of our younger generations.\n## Infrastructure\nWith some exceptions, Ralph believes much of our infrastructure spending is actually better managed by state and local governments.\n## Education\nMost everyone agrees that education is best handled on the local and state level. However, federal resources can certainly help parents and educators in this critical endeavor.\n## Military\nWhile we must be mindful of military spending, the protection of our nation will always be the federal government's most important responsibility.\n## Foreign Policy\nOur allies must never question the United States' resolve or ability to do what's right. Nor should our enemies.\n## Veterans\nTo our veterans: thank you. Our nation owes you a debt of gratitude that can never be repaid. You will always have a strong ally in Ralph Norman.\n## Second Amendment\nRalph understands the immense responsibility that comes with gun ownership. He also understands the reasons why our 2nd Amendment was ratified.\n## Healthcare\nThe fallout from Obamacare was both predictable and avoidable. Americans deserve common sense, competition-based, free-market solutions that will put quality healthcare within reach of us all.\n## Federal Spending\nFederal spending is dangerously high, as is our national debt. Extraordinarily difficult days lie ahead for the United States if we cannot get this under control.\nYour support is needed!\nOur values need a strong voice in Washington. Large or small, every contribution helps.\n## Useful links\nReceive email updates\nMake a contribution\nMeet Ralph in-person\nGet a yard sign\nOrder a bumper sticker\n#main-content .dfd-content-wrap {margin: 0px;} #main-content .dfd-content-wrap > article {padding: 0px;}@media only screen and (min-width: 1101px) {#layout.dfd-portfolio-loop > .row.full-width > .blog-section.no-sidebars,#layout.dfd-gallery-loop > .row.full-width > .blog-section.no-sidebars {padding: 0 0px;}#layout.dfd-portfolio-loop > .row.full-width > .blog-section.no-sidebars > #main-content > .dfd-content-wrap:first-child,#layout.dfd-gallery-loop > .row.full-width > .blog-section.no-sidebars > #main-content > .dfd-content-wrap:first-child {border-top: 0px solid transparent; border-bottom: 0px solid transparent;}#layout.dfd-portfolio-loop > .row.full-width #right-sidebar,#layout.dfd-gallery-loop > .row.full-width #right-sidebar {padding-top: 0px;padding-bottom: 0px;}#layout.dfd-portfolio-loop > .row.full-width > .blog-section.no-sidebars .sort-panel,#layout.dfd-gallery-loop > .row.full-width > .blog-section.no-sidebars .sort-panel {margin-left: -0px;margin-right: -0px;}}#layout .dfd-content-wrap.layout-side-image,#layout > .row.full-width .dfd-content-wrap.layout-side-image {margin-left: 0;margin-right: 0;}"
+    }
+   ],
+   "unread": [
+    "the list of electralphnorman.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://www.ralphnorman.com/",
+   "saved": true,
+   "capture": {
+    "date": "2024-04-19",
+    "url": "https://web.archive.org/web/20240419071317/https://www.ralphnorman.com/"
+   },
+   "pages": [],
+   "posts": []
+  }
+ ]
+}

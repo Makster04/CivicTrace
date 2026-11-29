@@ -1,0 +1,70 @@
+{
+ "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
+ "person": "jwilson",
+ "name": "Joe Wilson",
+ "built": "2026-11-28",
+ "sites": [
+  "https://joemeansjobs.com/"
+ ],
+ "years": [
+  2022,
+  2024,
+  2026
+ ],
+ "campaigns": [
+  {
+   "year": 2022,
+   "electionDay": "2022-11-08",
+   "site": "https://joemeansjobs.com/",
+   "saved": true,
+   "capture": {
+    "date": "2022-11-08",
+    "url": "https://web.archive.org/web/20221108225230/https://joemeansjobs.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20221108225230/https://joemeansjobs.com/",
+     "original": "https://joemeansjobs.com/",
+     "date": "2022-11-08",
+     "title": "Home - Joe Wilson",
+     "text": "## Get to Know Joe\nJoe is a veteran leader in Congress, advancing the fight for limited government and expanded freedom. He proudly serves on the House Armed Services Committee, where he is the Chairman of the Readiness Subcommittee. Joe is a senior member on the House Foreign Affairs Committee and the House Committee on Education and the Workforce, as well as the Republican Policy Committee. He also serves as the Assistant Majority Whip.\nJoe is committed to the fight for conservative values in Congress. He works closely with fellow members of Congress to enact the Trump agenda and promote a strong national defense promoting peace through strength, creating jobs, and limiting the size and scope of the federal government.\n## Facebook\nThis field is for validation purposes and should be left unchanged."
+    }
+   ],
+   "unread": [
+    "the list of joemeansjobs.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://joemeansjobs.com/",
+   "saved": true,
+   "capture": {
+    "date": "2024-10-14",
+    "url": "https://web.archive.org/web/20241014085457/https://www.joemeansjobs.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20241014085457/https://www.joemeansjobs.com/",
+     "original": "https://www.joemeansjobs.com/",
+     "date": "2024-10-14",
+     "title": "Home - Joe Wilson",
+     "text": "## Get to Know Joe\nJoe is a veteran leader in Congress, advancing the fight for limited government and expanded freedom. He proudly serves on the House Armed Services Committee, where he is the Chairman of the Readiness Subcommittee. Joe is a senior member on the House Foreign Affairs Committee and the House Committee on Education and the Workforce, as well as the Republican Policy Committee. He also serves as the Assistant Majority Whip.\nJoe is committed to the fight for conservative values in Congress. He works closely with fellow members of Congress to enact the Trump agenda and promote a strong national defense promoting peace through strength, creating jobs, and limiting the size and scope of the federal government.\n## Facebook\nThis field is for validation purposes and should be left unchanged."
+    }
+   ],
+   "unread": [
+    "the list of joemeansjobs.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2026,
+   "electionDay": "2026-11-03",
+   "site": "https://joemeansjobs.com/",
+   "saved": false,
+   "pages": [],
+   "posts": []
+  }
+ ]
+}

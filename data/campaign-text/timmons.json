@@ -1,0 +1,253 @@
+{
+ "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
+ "person": "timmons",
+ "name": "William R. Timmons IV",
+ "built": "2026-11-28",
+ "sites": [
+  "https://votetimmons.com/"
+ ],
+ "years": [
+  2022,
+  2024,
+  2026
+ ],
+ "campaigns": [
+  {
+   "year": 2022,
+   "electionDay": "2022-11-08",
+   "site": "https://votetimmons.com/",
+   "saved": true,
+   "capture": {
+    "date": "2022-11-08",
+    "url": "https://web.archive.org/web/20221108235525/https://votetimmons.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20221108235525/https://votetimmons.com/",
+     "original": "https://votetimmons.com/",
+     "date": "2022-11-08",
+     "title": "William Timmons for Congress",
+     "text": "## PROUDLY SERVING SOUTH CAROLINA’S UPSTATE\nWilliam Timmons is an Attorney, Small Business Owner, and U.S. Representative from Upstate South Carolina.\n## Other\nI ran for Congress with one goal in mind: to make government work better for the American people. In Washington, I am fighting to rein in out-of-control spending and make our conservative values a priority. I will work hard to get results for the Upstate.\nI ran for Congress because I wanted results for the Upstate, and I have spent the past two years working to make Washington more accountable, reduce waste, secure our border, and defend our constitutional rights. Now, I am fighting to keep the Democrats from pushing their destructive, socialist policies on the people of South Carolina’s Fourth Congressional District.\n## Help William Timmons Fight for Us in Washington\nPlease fill out the information form below to let us know how you are able to join the campaign! Thank you for all your support!"
+    },
+    {
+     "url": "https://web.archive.org/web/20221104220721/https://votetimmons.com/issues/",
+     "original": "https://votetimmons.com/issues/",
+     "date": "2022-11-04",
+     "title": "Issues Archive - William Timmons for Congress",
+     "text": "## Stay Up To Date!"
+    },
+    {
+     "url": "https://web.archive.org/web/20221104220723/https://votetimmons.com/issues/uphold-integrity-of-our-elections/",
+     "original": "https://votetimmons.com/issues/uphold-integrity-of-our-elections/",
+     "date": "2022-11-04",
+     "title": "Uphold Integrity of Our Elections - William Timmons for Congress",
+     "text": "## Uphold Integrity of Our Elections\nI believe the right to vote is fundamental to our republic. We also have a duty to restore confidence in our election system and the public’s trust that their vote is counted and their voice is heard. I support Voter ID laws and other safeguards that make it easier to vote and much harder to cheat. We must also ensure that every legal vote is counted and that results are made public in an accurate and timely manner. From registering to vote to casting your ballot to final tabulation, we must ensure the safety and security of our elections throughout every step of the process.\n## Stay Up To Date!"
+    },
+    {
+     "url": "https://web.archive.org/web/20221104220723/https://votetimmons.com/issues/keep-our-nation-safe/",
+     "original": "https://votetimmons.com/issues/keep-our-nation-safe/",
+     "date": "2022-11-04",
+     "title": "Keep Our Nation Safe - William Timmons for Congress",
+     "text": "## Keep Our Nation Safe\nThe United States Armed Forces are the best in the world, yet years of budget cuts hindered our national security. I was proud to support legislation to rebuild our military, increase our readiness capabilities, and provide our men and women in uniform with a well-deserved pay increase. I will always stand with the men and women who have honorably served our nation in the military, and I will fight to ensure every veteran gets the benefits and medical care they have earned.\n## Stay Up To Date!"
+    },
+    {
+     "url": "https://web.archive.org/web/20221104220723/https://votetimmons.com/issues/defend-the-rule-of-law/",
+     "original": "https://votetimmons.com/issues/defend-the-rule-of-law/",
+     "date": "2022-11-04",
+     "title": "Defend The Rule of Law - William Timmons for Congress",
+     "text": "## Defend The Rule of Law\nThe rule of law has been under attack. I support the brave men and women of law enforcement who put their lives on the line to keep us safe and will never defund the police. In America, we believe in the rule of law, and I will always defend it.\n## Stay Up To Date!"
+    },
+    {
+     "url": "https://web.archive.org/web/20221104220723/https://votetimmons.com/issues/protect-life/",
+     "original": "https://votetimmons.com/issues/protect-life/",
+     "date": "2022-11-04",
+     "title": "Protect Innocent Life - William Timmons for Congress",
+     "text": "## Protect Innocent Life\nEvery life is sacred. I am proudly pro-life and believe all life starts at conception. I actively support pro-life legislation and policies to protect the God-given right to life.\n## Stay Up To Date!"
+    },
+    {
+     "url": "https://web.archive.org/web/20221104220722/https://votetimmons.com/issues/stop-the-waste/",
+     "original": "https://votetimmons.com/issues/stop-the-waste/",
+     "date": "2022-11-04",
+     "title": "Stop The Waste - William Timmons for Congress",
+     "text": "## Stop The Waste\nGovernment spending is out of control, and our national debt is growing by the trillions. This is one of the greatest national security threats we currently face. I ran for Congress to restore fiscal sanity in Washington and rein in unnecessary spending. I have consistently voted against multi-trillion-dollar spending bills since coming to Congress. The federal government must live within its means. South Carolina families have to balance their budgets, and so should the government.\n## Stay Up To Date!"
+    },
+    {
+     "url": "https://web.archive.org/web/20221104220722/https://votetimmons.com/issues/support-the-2nd-amendment/",
+     "original": "https://votetimmons.com/issues/support-the-2nd-amendment/",
+     "date": "2022-11-04",
+     "title": "Support The 2nd Amendment - William Timmons for Congress",
+     "text": "## Support The 2 nd Amendment\nLike many South Carolinians, I am a proud gun owner. I will fight any and every attempt by Democrats to destroy our Second Amendment right to protect ourselves and disarm American citizens. I promise no one will fight harder to protect and preserve our 2nd Amendment rights and our right to defend ourselves and our families.\nnd Amendment\" data-a2a-url=\"https://votetimmons.com/issues/support-the-2nd-amendment/\">\n## Stay Up To Date!"
+    },
+    {
+     "url": "https://web.archive.org/web/20221104220722/https://votetimmons.com/issues/secure-our-border/",
+     "original": "https://votetimmons.com/issues/secure-our-border/",
+     "date": "2022-11-04",
+     "title": "Secure Our Border - William Timmons for Congress",
+     "text": "## Secure Our Border\nOur broken immigration system is in desperate need of reform, and we have an undeniable crisis at our southern border that is only getting worse. I have been to the border and seen firsthand the challenges our border patrol agents face. We need comprehensive immigration reform to solve the root causes of this crisis and common-sense border security measures. I supported President Trump in building the border wall and will fight to make sure it is finished.\n## Stay Up To Date!"
+    }
+   ],
+   "unread": [
+    "the list of votetimmons.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://votetimmons.com/",
+   "saved": true,
+   "capture": {
+    "date": "2024-11-05",
+    "url": "https://web.archive.org/web/20241105142318/https://votetimmons.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20241105142318/https://votetimmons.com/",
+     "original": "https://votetimmons.com/",
+     "date": "2024-11-05",
+     "title": "William Timmons for Congress",
+     "text": "## Other\nI ran for Congress with one goal in mind: to make government work better for the American people. In Washington, I am fighting to rein in out-of-control spending and make our conservative values a priority. I will work hard to get results for the Upstate.\nI ran for Congress because I wanted results for the Upstate, and I have spent the past five and a half years working to make Washington more accountable, reduce waste, secure our border, and defend our constitutional rights. Now, I am fighting to keep the Democrats from pushing their destructive, socialist policies on the people of South Carolina’s Fourth Congressional District.\n## Help William Timmons Fight for Us in Washington\nPlease fill out the information form below to let us know how you are able to join the campaign! Thank you for all your support!"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105092323/https://votetimmons.com/issues/",
+     "original": "https://votetimmons.com/issues/",
+     "date": "2024-11-05",
+     "title": "Issues Archive - William Timmons for Congress",
+     "text": "## Stay Up To Date!"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105142226/https://votetimmons.com/issues/uphold-integrity-of-our-elections/",
+     "original": "https://votetimmons.com/issues/uphold-integrity-of-our-elections/",
+     "date": "2024-11-05",
+     "title": "Uphold Integrity of Our Elections - William Timmons for Congress",
+     "text": "## Uphold Integrity of Our Elections\nI believe the right to vote is fundamental to our republic. We also have a duty to restore confidence in our election system and the public’s trust that their vote is counted and their voice is heard. I support Voter ID laws and other safeguards that make it easier to vote and much harder to cheat. We must also ensure that every legal vote is counted and that results are made public in an accurate and timely manner. From registering to vote to casting your ballot to final tabulation, we must ensure the safety and security of our elections throughout every step of the process.\n## Stay Up To Date!"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105092401/https://votetimmons.com/issues/keep-our-nation-safe/",
+     "original": "https://votetimmons.com/issues/keep-our-nation-safe/",
+     "date": "2024-11-05",
+     "title": "Keep Our Nation Safe - William Timmons for Congress",
+     "text": "## Keep Our Nation Safe\nThe United States Armed Forces are the best in the world, yet years of budget cuts hindered our national security. I was proud to support legislation to rebuild our military, increase our readiness capabilities, and provide our men and women in uniform with a well-deserved pay increase. I will always stand with the men and women who have honorably served our nation in the military, and I will fight to ensure every veteran gets the benefits and medical care they have earned.\n## Stay Up To Date!"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105092513/https://votetimmons.com/issues/defend-the-rule-of-law/",
+     "original": "https://votetimmons.com/issues/defend-the-rule-of-law/",
+     "date": "2024-11-05",
+     "title": "Defend The Rule of Law - William Timmons for Congress",
+     "text": "## Defend The Rule of Law\nThe rule of law has been under attack. I support the brave men and women of law enforcement who put their lives on the line to keep us safe and will never defund the police. In America, we believe in the rule of law, and I will always defend it.\n## Stay Up To Date!"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105092346/https://votetimmons.com/issues/protect-life/",
+     "original": "https://votetimmons.com/issues/protect-life/",
+     "date": "2024-11-05",
+     "title": "Protect Innocent Life - William Timmons for Congress",
+     "text": "## Protect Innocent Life\nEvery life is sacred. I am proudly pro-life and believe all life starts at conception. I actively support pro-life legislation and policies to protect the God-given right to life.\n## Stay Up To Date!"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105092539/https://votetimmons.com/issues/stop-the-waste/",
+     "original": "https://votetimmons.com/issues/stop-the-waste/",
+     "date": "2024-11-05",
+     "title": "Stop The Waste - William Timmons for Congress",
+     "text": "## Stop The Waste\nGovernment spending is out of control, and our national debt is growing by the trillions. This is one of the greatest national security threats we currently face. I ran for Congress to restore fiscal sanity in Washington and rein in unnecessary spending. I have consistently voted against multi-trillion-dollar spending bills since coming to Congress. The federal government must live within its means. South Carolina families have to balance their budgets, and so should the government.\n## Stay Up To Date!"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105092509/https://votetimmons.com/issues/support-the-2nd-amendment/",
+     "original": "https://votetimmons.com/issues/support-the-2nd-amendment/",
+     "date": "2024-11-05",
+     "title": "Support The 2nd Amendment - William Timmons for Congress",
+     "text": "## Support The 2 nd Amendment\nLike many South Carolinians, I am a proud gun owner. I will fight any and every attempt by Democrats to destroy our Second Amendment right to protect ourselves and disarm American citizens. I promise no one will fight harder to protect and preserve our 2nd Amendment rights and our right to defend ourselves and our families.\nnd Amendment\" data-a2a-url=\"https://votetimmons.com/issues/support-the-2nd-amendment/\">\n## Stay Up To Date!"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105092401/https://votetimmons.com/issues/secure-our-border/",
+     "original": "https://votetimmons.com/issues/secure-our-border/",
+     "date": "2024-11-05",
+     "title": "Secure Our Border - William Timmons for Congress",
+     "text": "## Secure Our Border\nOur broken immigration system is in desperate need of reform, and we have an undeniable crisis at our southern border that is only getting worse. I have been to the border and seen firsthand the challenges our border patrol agents face. We need comprehensive immigration reform to solve the root causes of this crisis and common-sense border security measures. I supported President Trump in building the border wall and will fight to make sure it is finished.\n## Stay Up To Date!"
+    }
+   ],
+   "unread": [
+    "the list of votetimmons.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2026,
+   "electionDay": "2026-11-03",
+   "site": "https://votetimmons.com/",
+   "saved": true,
+   "capture": {
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103140358/https://votetimmons.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20261103140358/https://votetimmons.com/",
+     "original": "https://votetimmons.com/",
+     "date": "2026-11-03",
+     "title": "William Timmons for Congress",
+     "text": "## Other\nI ran for Congress with one goal in mind: to make government work better for the American people. In Washington, I am fighting to rein in out-of-control spending and make our conservative values a priority. I will work hard to get results for the Upstate.\nI ran for Congress because I wanted results for the Upstate, and I have spent the past five and a half years working to make Washington more accountable, reduce waste, secure our border, and defend our constitutional rights. Now, I am fighting to keep the Democrats from pushing their destructive, socialist policies on the people of South Carolina’s Fourth Congressional District.\n## Help William Timmons Fight for Us in Washington\nPlease fill out the information form below to let us know how you are able to join the campaign! Thank you for all your support!"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103140431/https://votetimmons.com/issues/",
+     "original": "https://votetimmons.com/issues/",
+     "date": "2026-11-03",
+     "title": "Issues Archive - William Timmons for Congress",
+     "text": "## Stay Up To Date!"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103140535/https://votetimmons.com/issues/stand-with-trump/",
+     "original": "https://votetimmons.com/issues/stand-with-trump/",
+     "date": "2026-11-03",
+     "title": "Stand with President Trump - William Timmons for Congress",
+     "text": "## Stand with President Trump\nI’m proud to have the endorsement of Donald Trump because he knows I’ll continue fighting for the America First agenda in Congress. I’ve stood with President Trump to secure our border, strengthen our economy, defend conservative values, and take on the radical Left. South Carolina needs proven conservative fighters who will stand with President Trump and deliver results for our state and our country.\n## Stay Up To Date!"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103145843/https://votetimmons.com/issues/lower-costs-fight-inflation/",
+     "original": "https://votetimmons.com/issues/lower-costs-fight-inflation/",
+     "date": "2026-11-03",
+     "title": "Make America More Affordable - William Timmons for Congress",
+     "text": "## Make America More Affordable\nSouth Carolina families are paying more for groceries, gas, housing, and healthcare because of reckless Washington spending and failed Biden-era policies. I’m fighting to lower costs, cut wasteful spending, unleash American energy production, and stop the inflation crisis hurting working families. Washington doesn’t have a revenue problem — it has a spending problem. I’ll continue fighting to make life more affordable for families, workers, and small businesses across the Upstate.\n## Stay Up To Date!"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103145008/https://votetimmons.com/issues/secure-our-border/",
+     "original": "https://votetimmons.com/issues/secure-our-border/",
+     "date": "2026-11-03",
+     "title": "Secure Our Border - William Timmons for Congress",
+     "text": "## Secure Our Border\nOur southern border is a national security disaster. I’ve been to the border and seen firsthand the challenges facing our Border Patrol agents. I supported President Trump’s border wall and will continue fighting to finish it, end catch-and-release policies, stop the flow of fentanyl, and deport criminal illegal immigrants. A nation without borders is not a nation.\n## Stay Up To Date!"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103140453/https://votetimmons.com/issues/back-the-blue/",
+     "original": "https://votetimmons.com/issues/back-the-blue/",
+     "date": "2026-11-03",
+     "title": "Back the Blue - William Timmons for Congress",
+     "text": "## Back the Blue\nI will always support the brave men and women in law enforcement who risk their lives to keep our communities safe. I oppose efforts to defund the police and weaken public safety. Criminals should be prosecuted, violent offenders kept off our streets, and our law enforcement officers given the tools and respect they deserve. We must restore law and order and stand up for victims, not criminals.\n## Stay Up To Date!"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103144942/https://votetimmons.com/issues/protect-life/",
+     "original": "https://votetimmons.com/issues/protect-life/",
+     "date": "2026-11-03",
+     "title": "Protect Innocent Life - William Timmons for Congress",
+     "text": "## Protect Innocent Life\nI am proudly pro-life and believe every life is a gift from God worth protecting. I support commonsense pro-life policies that defend the unborn and support mothers and families. I will continue standing for the sanctity of life and opposing radical efforts to expand taxpayer-funded abortion.\n## Stay Up To Date!"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103145015/https://votetimmons.com/issues/stop-the-waste/",
+     "original": "https://votetimmons.com/issues/stop-the-waste/",
+     "date": "2026-11-03",
+     "title": "Stop Wasteful Spending - William Timmons for Congress",
+     "text": "## Stop Wasteful Spending\nWashington’s out-of-control spending is driving inflation and burying future generations in debt. I’ve consistently opposed reckless trillion-dollar spending bills and fought to rein in waste, fraud, and abuse. Families in South Carolina balance their budgets every month — Washington should too. Fiscal responsibility is essential to protecting our economy and national security.\n## Stay Up To Date!"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103140452/https://votetimmons.com/issues/support-the-2nd-amendment/",
+     "original": "https://votetimmons.com/issues/support-the-2nd-amendment/",
+     "date": "2026-11-03",
+     "title": "Support The 2nd Amendment - William Timmons for Congress",
+     "text": "## Support The 2 nd Amendment\nAs a proud gun owner, I will always defend our constitutional right to keep and bear arms. I’m proud to be endorsed by the National Rifle Association because they know I will never back down from protecting the Second Amendment. I oppose gun grabs, red flag abuses, and any attempt by Washington liberals to disarm law-abiding Americans.\nnd Amendment\" data-a2a-url=\"https://votetimmons.com/issues/support-the-2nd-amendment/\">\n## Stay Up To Date!"
+    }
+   ],
+   "unread": [
+    "the list of votetimmons.com's saved pages"
+   ],
+   "posts": []
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
+ "person": "cloud",
+ "name": "Michael Cloud",
+ "built": "2026-11-28",
+ "sites": [
+  "https://cloudforcongress.com/"
+ ],
+ "years": [
+  2022,
+  2024,
+  2026
+ ],
+ "campaigns": [
+  {
+   "year": 2022,
+   "electionDay": "2022-11-08",
+   "site": "https://cloudforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2022-11-08",
+    "url": "https://web.archive.org/web/20221108210725/https://www.cloudforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20221108210725/https://www.cloudforcongress.com/",
+     "original": "https://www.cloudforcongress.com/",
+     "date": "2022-11-08",
+     "title": "Home - Cloud for Congress | Michael Cloud",
+     "text": "## Vision for Service\nElected in 2018, Congressman Cloud promised to stand up for our shared Texas values and our nation’s founding principles, and he has followed through on that promise.\n## > Congressman Michael Cloud\nis a husband, a father, and a grateful citizen of the United States who has a passion for helping people and making a difference in the state of Texas and our nation.\nHe represents and serves the 27 th District of Texas, encompassing part of thirteen counties along the coastal bend of Texas going north to almost Austin and up the coast to almost Houston – a responsibility that he takes very seriously every day.\n## Congressman Michael Cloud\nis a husband, a father, and a grateful citizen of the United States who has a passion for helping people and making a difference in the state of Texas and our nation.\nHe represents and serves the 27 th District of Texas, encompassing part of thirteen counties along the coastal bend of Texas going north to almost Austin and up the coast to almost Houston – a responsibility that he takes very seriously every day."
+    },
+    {
+     "url": "https://web.archive.org/web/20221104215352/https://www.cloudforcongress.com/my-vision/",
+     "original": "https://www.cloudforcongress.com/my-vision/",
+     "date": "2022-11-04",
+     "title": "Vision - Cloud for Congress | Michael Cloud",
+     "text": "## Vision\nElected in 2018, Congressman Cloud promised to stand up for our shared Texas values and our nation’s founding principles, and he has followed through on that promise.\nHis Constitutional-conservative record standing up to a broken DC culture and promoting good governance speaks for itself. He serves as the only Texas Republican on the House Agricultural Committee and also serves on the House Oversight Committee."
+    },
+    {
+     "url": "https://web.archive.org/web/20221104215450/https://www.cloudforcongress.com/vision/family-values/",
+     "original": "https://www.cloudforcongress.com/vision/family-values/",
+     "date": "2022-11-04",
+     "title": "Family Values - Cloud for Congress | Michael Cloud",
+     "text": "## Family Values\nThe core building block of a healthy, productive society is the family. Yet political forces are at work to discriminate against and destroy this sacred institution.\nCongressman Cloud recognizes the essential role of the family — and works to enact policies that recognize parental rights, respect biblical marriage, conscience rights, and the importance of the family for our society.\nWith an “A” rating from NumbersUSA, Michael Cloud has led in Congress on highlighting the humanitarian and national security crisis on the border – connecting\nFederal Spending and Debt\nThe fiscal health of our nation is in complete jeopardy. Both parties have failed to produce a balanced budget within a broken system. Congressman Cloud is constantly thinking about our children and grandchildren and the America they will inherit.\nOur nation must keep its promise to the men and women who have served. We owe our veterans a tremendous debt and must ensure veterans have access to quality health care and education."
+    },
+    {
+     "url": "https://web.archive.org/web/20221104215421/https://www.cloudforcongress.com/vision/national-defense/",
+     "original": "https://www.cloudforcongress.com/vision/national-defense/",
+     "date": "2022-11-04",
+     "title": "National Defense - Cloud for Congress | Michael Cloud",
+     "text": "## National Defense\nProviding for the common defense is the first and most important legitimate Constitutional responsibility of our federal government. China now has the world’s largest navy. Iran is pursuing nuclear weapons. North Korea is not being kept in check. Now is the time to make the right investments in our military.\nMichael Cloud is committed to ensuring that the United States’ military has the resources necessary to secure our trade routes, combat threats, deter enemy nations, defend our allies, and protect the life and liberty we hold dear.\nThe core building block of a healthy, productive society is the family. Yet political forces are at work to discriminate against and destroy this sacred\nThe Constitution is clear that the free exercise of religion shall not be prohibited. Michael stands strong against government attempts to discriminate against people of\nA foundational moral principle in our nation is the understanding that every life has value. Michael believes life begins at conception and will continue to"
+    },
+    {
+     "url": "https://web.archive.org/web/20221104215424/https://www.cloudforcongress.com/vision/2ndamendment/",
+     "original": "https://www.cloudforcongress.com/vision/2ndamendment/",
+     "date": "2022-11-04",
+     "title": "The 2nd Amendment - Cloud for Congress | Michael Cloud",
+     "text": "## The 2nd Amendment\nOur Founding Fathers understood that the only defense against tyranny is an armed citizenry. Michael Cloud is constantly working to protect your right to keep and bear arms. The author of the “Protecting the Right to Keep and Bear Arms Act” – which boasts an endorsement from the NRA and Gun Owners of America – would keep an out-of-control federal government from coopting a national emergency to enact gun control.\nHe is also a co-sponsor of the “Hearing Protection Act”, “Concealed Carry Reciprocity Act”, and the “Recreational Lands Self-Defense Act”. He is working to protect your inalienable rights and is endorsed by the NRA and Gun Owners of America.\nOn April 8 th , in the White House Rose Garden, President Biden said “No amendment to the Constitution is absolute.”\nLet’s review. The Second Amendment to our Constitution says, “ A well-regulated Militia, being necessary to the security of a free State, the right of the people to keep and bear Arms shall not be infringed.”\nThe very words, “shall not be infringed” could not be clearer.\nKnowing this, I introduced legislation in Congress to push back on Biden’s executive attempts to use executive action to infringe on our important Second Amendment rights. To be clear, the Second Amendment is not about hunting – it is about protecting ourselves from a tyranny.\nI am thankful my legislation has the support of Gun Owners of America and the National Rifle Association .\n## Support the cause of liberty. Help us today!\nEconomy and Jobs\nSmall businesses around our communities are major job creators and the fuel of our Texas economy — we need to keep them alive and healthy.\nWith an “A” rating from NumbersUSA, Michael Cloud has led in Congress on highlighting the humanitarian and national security crisis on the border – connecting\nA foundational moral principle in our nation is the understanding that every life has value. Michael believes life begins at conception and will continue to"
+    },
+    {
+     "url": "https://web.archive.org/web/20221104215426/https://www.cloudforcongress.com/vision/border-security/",
+     "original": "https://www.cloudforcongress.com/vision/border-security/",
+     "date": "2022-11-04",
+     "title": "Border Security - Cloud for Congress | Michael Cloud",
+     "text": "## Border Security\nWith an “A” rating from NumbersUSA, Michael Cloud has led in Congress on highlighting the humanitarian and national security crisis on the border – connecting the dots between the cartels, human trafficking, and loopholes in our immigration system.\nCloud believes in a comprehensive approach to solving this crisis.He took a rare opportunity to testify in front of the House Oversight Committee on how Texas’ 27th Congressional District has been impacted by the criminal activity on the southern border. The Biden Administration has single handily halted construction on the border wall and through his open border policies, reversed the progress made by the Trump Administration.\nMichael Cloud has led other Members of Congress to the border and was invited by Republican Leader Kevin McCarthy to join him in El Paso.\nTo provide the good men and women of the Customs and Border Protection (CBP) with a force multiplier, the border wall, particularly in the Rio Grande Valley, should be completed. This enables CBP to direct their compassion and professionalism on hot spots where cartels focus on trafficking humans and drugs. Congress should cut cane along the Rio Grande to help CBP prevent cartels from hiding.\nCongress should also declare certain cartels as Foreign Terrorist Organizations and increase the number of CBP personnel on the border to ensure operational control of the border rests in our hands.\nFinally, Texas needs to stand up to the lack of the federal governments interest in controlling the border. As a sovereign state, Texas should increase the number of Department of Public Safety personnel on the border to do what the federal government refuses to do.\nEnergy and Trade\nOur region needs to continue to lead as a major exporter of American energy through our ports, pipelines, and infrastructure.\nA foundational moral principle in our nation is the understanding that every life has value. Michael believes life begins at conception and will continue to\nOur nation must keep its promise to the men and women who have served. We owe our veterans a tremendous debt and must ensure veterans have access to quality health care and education."
+    },
+    {
+     "url": "https://web.archive.org/web/20221104215421/https://www.cloudforcongress.com/vision/veterans/",
+     "original": "https://www.cloudforcongress.com/vision/veterans/",
+     "date": "2022-11-04",
+     "title": "Veterans - Cloud for Congress | Michael Cloud",
+     "text": "## Veterans\nOur nation must keep its promise to the men and women who have served. We owe our veterans a tremendous debt and must ensure veterans have access to quality health care and education.\nCongressman Cloud introduced the “Improving Confidence in Veterans Care Act”, which passed the House in the 116th Congress, has assisted Texas veterans all over our district to resolve VA claims, and sponsored a successful amendment to the “Veterans’ Access to Childcare ACT” to improve VA accountability.\nHe considers it a great honor to make sure our veterans are honored and well served by the nation that they have given up so much for.\nFederal Spending and Debt\nThe fiscal health of our nation is in complete jeopardy. Both parties have failed to produce a balanced budget within a broken system. Congressman Cloud is constantly thinking about our children and grandchildren and the America they will inherit.\nThe federal government, when putting the government between you and your doctor, made a wreck of our health insurance system. As a result, Texans are\nThe 2nd Amendment\nOur Founding Fathers understood that the only defense against tyranny is an armed citizenry. Michael Cloud is constantly working to protect your right to keep"
+    },
+    {
+     "url": "https://web.archive.org/web/20221104215429/https://www.cloudforcongress.com/vision/energy-and-trade/",
+     "original": "https://www.cloudforcongress.com/vision/energy-and-trade/",
+     "date": "2022-11-04",
+     "title": "Energy and Trade - Cloud for Congress | Michael Cloud",
+     "text": "## Energy and Trade\nWe are blessed as a nation to possess abundant resources. America is more secure when we are not dependent on oil from foreign countries. Our region needs to continue to lead as a major exporter of American energy through our ports, pipelines, and infrastructure.\nFeatured in Shale Magazine as someone in Congress working to get things done, Congressman Cloud has prioritized expanding our energy exports capability. He was appointed to the U.S.- Mexico Interparliamentary Group to defend Texas interests in trade, energy, and border negotiations. By and large, American producers lead the world in best practices and the world is made a better place when global markets choose and have access to U.S. exports.\nWith an “A” rating from NumbersUSA, Michael Cloud has led in Congress on highlighting the humanitarian and national security crisis on the border – connecting\nThe federal government, when putting the government between you and your doctor, made a wreck of our health insurance system. As a result, Texans are\nThe Constitution is clear that the free exercise of religion shall not be prohibited. Michael stands strong against government attempts to discriminate against people of"
+    },
+    {
+     "url": "https://web.archive.org/web/20221104215451/https://www.cloudforcongress.com/vision/economy-and-jobs/",
+     "original": "https://www.cloudforcongress.com/vision/economy-and-jobs/",
+     "date": "2022-11-04",
+     "title": "Economy and Jobs - Cloud for Congress | Michael Cloud",
+     "text": "## Economy and Jobs\nThe American dream is not dead. Freedom leads to prosperity. A low regulatory environment fosters an economy of innovation and growth that leads to opportunity and prosperity for American families.\nSmall businesses around our communities are major job creators and the fuel of our Texas economy. We need to keep them alive and healthy. By cutting back federal regulations and simplifying our convoluted tax code – we can keep our American economy the best in the world.\nThe core building block of a healthy, productive society is the family. Yet political forces are at work to discriminate against and destroy this sacred\nStanding with Israel\nIsrael and the United States share a friendship based not only on common strategic interests but also on a common commitment to freedom, human rights,\nThe 2nd Amendment\nOur Founding Fathers understood that the only defense against tyranny is an armed citizenry. Michael Cloud is constantly working to protect your right to keep"
+    }
+   ],
+   "unread": [
+    "the list of cloudforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://cloudforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2024-11-05",
+    "url": "https://web.archive.org/web/20241105044213/https://www.cloudforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20241105044213/https://www.cloudforcongress.com/",
+     "original": "https://www.cloudforcongress.com/",
+     "date": "2024-11-05",
+     "title": "Home - Cloud for Congress | Michael Cloud",
+     "text": "## Join the cause to protect your Liberties\nBy providing your telephone number and email, you consent to receive calls and text messages from Michael Cloud for Congress, including pre-recorded messages and via automated methods. Msg & data rates may apply. Msg frequency may vary. Reply “STOP” to opt-out & “HELP” for help. View Privacy Policy for more info.\n## Vision for Service\nElected in 2018, Congressman Cloud promised to stand up for our shared Texas values and our nation’s founding principles, and he has followed through on that promise.\n## > Congressman Michael Cloud\nis a husband, a father, and a grateful citizen of the United States who has a passion for helping people and making a difference in the state of Texas and our nation.\nHe represents and serves the twenty-seventh district of Texas, which includes fourteen counties along the coastal bend of Texas.\n## Congressman Michael Cloud\nis a husband, a father, and a grateful citizen of the United States who has a passion for helping people and making a difference in the state of Texas and our nation.\nHe represents and serves the twenty-seventh district of Texas, which includes fourteen counties along the coastal bend of Texas."
+    },
+    {
+     "url": "https://web.archive.org/web/20241105044321/https://www.cloudforcongress.com/my-vision/",
+     "original": "https://www.cloudforcongress.com/my-vision/",
+     "date": "2024-11-05",
+     "title": "Vision - Cloud for Congress | Michael Cloud",
+     "text": "## Vision\nElected in 2018, Congressman Cloud promised to stand up for our shared Texas values and our nation’s founding principles, and he has followed through on that promise.\nHis Constitutional-conservative record standing up to a broken DC culture and promoting good governance speaks for itself. He serves as a member of the House Appropriations Committee and also serves on the House Oversight Committee."
+    },
+    {
+     "url": "https://web.archive.org/web/20241105044111/https://www.cloudforcongress.com/vision/family-values/",
+     "original": "https://www.cloudforcongress.com/vision/family-values/",
+     "date": "2024-11-05",
+     "title": "Family Values - Cloud for Congress | Michael Cloud",
+     "text": "## Family Values\nThe core building block of a healthy, productive society is the family. Yet political forces are at work to discriminate against and destroy this sacred institution.\nCongressman Cloud recognizes the essential role of the family — and works to enact policies that recognize parental rights, respect biblical marriage, conscience rights, and the importance of the family for our society.\nThe 2nd Amendment\nOur Founding Fathers understood that the only defense against tyranny is an armed citizenry. Michael Cloud is constantly working to protect your right to keep\nWith an “A” rating from NumbersUSA, Michael Cloud has led in Congress on highlighting the humanitarian and national security crisis on the border – connecting\nFederal Spending and Debt\nThe fiscal health of our nation is in complete jeopardy. Both parties have failed to produce a balanced budget within a broken system. Congressman Cloud is constantly thinking about our children and grandchildren and the America they will inherit."
+    },
+    {
+     "url": "https://web.archive.org/web/20241105044050/https://www.cloudforcongress.com/vision/national-defense/",
+     "original": "https://www.cloudforcongress.com/vision/national-defense/",
+     "date": "2024-11-05",
+     "title": "National Defense - Cloud for Congress | Michael Cloud",
+     "text": "## National Defense\nProviding for the common defense is the first and most important legitimate Constitutional responsibility of our federal government. China now has the world’s largest navy. Iran is pursuing nuclear weapons. North Korea is not being kept in check. Now is the time to make the right investments in our military.\nMichael Cloud is committed to ensuring that the United States’ military has the resources necessary to secure our trade routes, combat threats, deter enemy nations, defend our allies, and protect the life and liberty we hold dear.\nThe 2nd Amendment\nOur Founding Fathers understood that the only defense against tyranny is an armed citizenry. Michael Cloud is constantly working to protect your right to keep\nThe Constitution is clear that the free exercise of religion shall not be prohibited. Michael stands strong against government attempts to discriminate against people of\nThe core building block of a healthy, productive society is the family. Yet political forces are at work to discriminate against and destroy this sacred"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105043848/https://www.cloudforcongress.com/vision/2ndamendment/",
+     "original": "https://www.cloudforcongress.com/vision/2ndamendment/",
+     "date": "2024-11-05",
+     "title": "The 2nd Amendment - Cloud for Congress | Michael Cloud",
+     "text": "## The 2nd Amendment\nOur Founding Fathers understood that the only defense against tyranny is an armed citizenry. Michael Cloud is constantly working to protect your right to keep and bear arms. The author of the “Protecting the Right to Keep and Bear Arms Act” – which boasts an endorsement from the NRA and Gun Owners of America – would keep an out-of-control federal government from coopting a national emergency to enact gun control.\nHe is also a co-sponsor of the “Hearing Protection Act”, “Concealed Carry Reciprocity Act”, and the “Recreational Lands Self-Defense Act”. He is working to protect your inalienable rights and is endorsed by the NRA and Gun Owners of America.\nOn April 8 th , 2021, in the White House Rose Garden, President Biden said “No amendment to the Constitution is absolute.”\nLet’s review. The Second Amendment to our Constitution says, “ A well-regulated Militia, being necessary to the security of a free State, the right of the people to keep and bear Arms shall not be infringed.”\nThe very words, “shall not be infringed” could not be clearer.\nKnowing this, I introduced legislation in Congress to push back on Biden’s executive attempts to use executive action to infringe on our important Second Amendment rights. To be clear, the Second Amendment is not about hunting – it is about protecting ourselves from a tyranny.\nI am thankful my legislation has the support of Gun Owners of America and the National Rifle Association .\n## Support the cause of liberty. Help us today!\nProviding for the common defense is the first and most important legitimate Constitutional responsibility of our federal government. China now has the world’s largest navy.\nThe federal government, when putting the government between you and your doctor, made a wreck of our health insurance system. As a result, Texans are\nStanding with Israel\nIsrael and the United States share a friendship based not only on common strategic interests but also on a common commitment to freedom, human rights,"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105043907/https://www.cloudforcongress.com/vision/border-security/",
+     "original": "https://www.cloudforcongress.com/vision/border-security/",
+     "date": "2024-11-05",
+     "title": "Border Security - Cloud for Congress | Michael Cloud",
+     "text": "## Border Security\nWith an “A” rating from NumbersUSA, Michael Cloud has led in Congress on highlighting the humanitarian and national security crisis on the border – connecting the dots between the cartels, human trafficking, and loopholes in our immigration system.\nCloud believes in a comprehensive approach to solving this crisis.He took a rare opportunity to testify in front of the House Oversight Committee on how Texas’ 27th Congressional District has been impacted by the criminal activity on the southern border. The Biden Administration has single handily halted construction on the border wall and through his open border policies, reversed the progress made by the Trump Administration.\nMichael Cloud has led other Members of Congress to the border and was invited by Republican Leader Kevin McCarthy to join him in El Paso.\nTo provide the good men and women of the Customs and Border Protection (CBP) with a force multiplier, the border wall, particularly in the Rio Grande Valley, should be completed. This enables CBP to direct their compassion and professionalism on hot spots where cartels focus on trafficking humans and drugs. Congress should cut cane along the Rio Grande to help CBP prevent cartels from hiding.\nCongress should also declare certain cartels as Foreign Terrorist Organizations and increase the number of CBP personnel on the border to ensure operational control of the border rests in our hands.\nFinally, Texas needs to stand up to the lack of the federal governments interest in controlling the border. As a sovereign state, Texas should increase the number of Department of Public Safety personnel on the border to do what the federal government refuses to do.\nThe federal government, when putting the government between you and your doctor, made a wreck of our health insurance system. As a result, Texans are\nThe core building block of a healthy, productive society is the family. Yet political forces are at work to discriminate against and destroy this sacred\nWith an “A” rating from NumbersUSA, Michael Cloud has led in Congress on highlighting the humanitarian and national security crisis on the border – connecting"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105044356/https://www.cloudforcongress.com/vision/veterans/",
+     "original": "https://www.cloudforcongress.com/vision/veterans/",
+     "date": "2024-11-05",
+     "title": "Veterans - Cloud for Congress | Michael Cloud",
+     "text": "## Veterans\nOur nation must keep its promise to the men and women who have served. We owe our veterans a tremendous debt and must ensure veterans have access to quality health care and education.\nCongressman Cloud introduced the “Improving Confidence in Veterans Care Act”, which passed the House in the 116th Congress, has assisted Texas veterans all over our district to resolve VA claims, and sponsored a successful amendment to the “Veterans’ Access to Childcare ACT” to improve VA accountability.\nHe considers it a great honor to make sure our veterans are honored and well served by the nation that they have given up so much for.\nFederal Spending and Debt\nThe fiscal health of our nation is in complete jeopardy. Both parties have failed to produce a balanced budget within a broken system. Congressman Cloud is constantly thinking about our children and grandchildren and the America they will inherit.\nEnergy and Trade\nOur region needs to continue to lead as a major exporter of American energy through our ports, pipelines, and infrastructure.\nStanding with Israel\nIsrael and the United States share a friendship based not only on common strategic interests but also on a common commitment to freedom, human rights,"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105044023/https://www.cloudforcongress.com/vision/energy-and-trade/",
+     "original": "https://www.cloudforcongress.com/vision/energy-and-trade/",
+     "date": "2024-11-05",
+     "title": "Energy and Trade - Cloud for Congress | Michael Cloud",
+     "text": "## Energy and Trade\nWe are blessed as a nation to possess abundant resources. America is more secure when we are not dependent on oil from foreign countries. Our region needs to continue to lead as a major exporter of American energy through our ports, pipelines, and infrastructure.\nFeatured in Shale Magazine as someone in Congress working to get things done, Congressman Cloud has prioritized expanding our energy exports capability. He was appointed to the U.S.- Mexico Interparliamentary Group to defend Texas interests in trade, energy, and border negotiations. By and large, American producers lead the world in best practices and the world is made a better place when global markets choose and have access to U.S. exports.\nThe 2nd Amendment\nOur Founding Fathers understood that the only defense against tyranny is an armed citizenry. Michael Cloud is constantly working to protect your right to keep\nStanding with Israel\nIsrael and the United States share a friendship based not only on common strategic interests but also on a common commitment to freedom, human rights,\nOur nation must keep its promise to the men and women who have served. We owe our veterans a tremendous debt and must ensure veterans have access to quality health care and education."
+    },
+    {
+     "url": "https://web.archive.org/web/20241105044159/https://www.cloudforcongress.com/vision/economy-and-jobs/",
+     "original": "https://www.cloudforcongress.com/vision/economy-and-jobs/",
+     "date": "2024-11-05",
+     "title": "Economy and Jobs - Cloud for Congress | Michael Cloud",
+     "text": "## Economy and Jobs\nThe American dream is not dead. Freedom leads to prosperity. A low regulatory environment fosters an economy of innovation and growth that leads to opportunity and prosperity for American families.\nSmall businesses around our communities are major job creators and the fuel of our Texas economy. We need to keep them alive and healthy. By cutting back federal regulations and simplifying our convoluted tax code – we can keep our American economy the best in the world.\nThe core building block of a healthy, productive society is the family. Yet political forces are at work to discriminate against and destroy this sacred\nProviding for the common defense is the first and most important legitimate Constitutional responsibility of our federal government. China now has the world’s largest navy.\nThe 2nd Amendment\nOur Founding Fathers understood that the only defense against tyranny is an armed citizenry. Michael Cloud is constantly working to protect your right to keep"
+    }
+   ],
+   "unread": [
+    "the list of cloudforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2026,
+   "electionDay": "2026-11-03",
+   "site": "https://cloudforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103073227/https://www.cloudforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20261103073227/https://www.cloudforcongress.com/",
+     "original": "https://www.cloudforcongress.com/",
+     "date": "2026-11-03",
+     "title": "Home - Cloud for Congress | Michael Cloud",
+     "text": "Faith. Family. Freedom.\n## Join the cause to protect your Liberties\n*By checking the box above, you are opting in to receive alerts, updates, and news messages from Michael Cloud. Donations may be solicited. Additional message and data rates may apply. Text STOP to opt-out. Text HELP for assistance. Message Frequency may vary/month. SMS opt-in data or phone numbers will not be sold, rented, or shared with third parties. See our Privacy Policy . See Terms of Use.\n## Vision for Service\nElected in 2018, Congressman Cloud promised to stand up for our shared Texas values and our nation’s founding principles, and he has followed through on that promise.\n## > Congressman Michael Cloud\nis a husband, a father, and a grateful citizen of the United States who has a passion for helping people and making a difference in the state of Texas and our nation.\nHe represents and serves the twenty-seventh district of Texas, which includes fourteen counties along the coastal bend of Texas.\n## Congressman Michael Cloud\nis a husband, a father, and a grateful citizen of the United States who has a passion for helping people and making a difference in the state of Texas and our nation.\nHe represents and serves the twenty-seventh district of Texas, which includes fourteen counties along the coastal bend of Texas."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103073844/https://www.cloudforcongress.com/my-vision/",
+     "original": "https://www.cloudforcongress.com/my-vision/",
+     "date": "2026-11-03",
+     "title": "Vision - Cloud for Congress | Michael Cloud",
+     "text": "## Vision\nElected in 2018, Congressman Cloud promised to stand up for our shared Texas values and our nation’s founding principles, and he has followed through on that promise.\nHis Constitutional-conservative record standing up to a broken DC culture and promoting good governance speaks for itself. He serves as a member of the House Appropriations Committee and also serves on the House Oversight Committee."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103073247/https://www.cloudforcongress.com/vision/family-values/",
+     "original": "https://www.cloudforcongress.com/vision/family-values/",
+     "date": "2026-11-03",
+     "title": "Family Values - Cloud for Congress | Michael Cloud",
+     "text": "## Family Values\nThe core building block of a healthy, productive society is the family. Yet political forces are at work to discriminate against and destroy this sacred institution.\nCongressman Cloud recognizes the essential role of the family — and works to enact policies that recognize parental rights, respect biblical marriage, conscience rights, and the importance of the family for our society.\nEnergy and Trade\nOur region needs to continue to lead as a major exporter of American energy through our ports, pipelines, and infrastructure.\nAgriculture and Property Rights\nTexans are leaders in agriculture and the best stewards of Texas land. As the only Republican Member of Congress on the Agriculture Committee from Texas, Michael considers it a great honor to make sure our food supply is protected, that trade policies are structured to export more American products, and that the industries that Americans depend on everyday flourish.\nAs the father of three children and the husband of a public-school teacher, Congressman Cloud understands our urgent need to provide a quality education for"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103073759/https://www.cloudforcongress.com/vision/national-defense/",
+     "original": "https://www.cloudforcongress.com/vision/national-defense/",
+     "date": "2026-11-03",
+     "title": "National Defense - Cloud for Congress | Michael Cloud",
+     "text": "## National Defense\nProviding for the common defense is the first and most important legitimate Constitutional responsibility of our federal government. China now has the world’s largest navy. Iran is pursuing nuclear weapons. North Korea is not being kept in check. Now is the time to make the right investments in our military.\nMichael Cloud is committed to ensuring that the United States’ military has the resources necessary to secure our trade routes, combat threats, deter enemy nations, defend our allies, and protect the life and liberty we hold dear.\nOur nation must keep its promise to the men and women who have served. We owe our veterans a tremendous debt and must ensure veterans have access to quality health care and education.\nThe Constitution is clear that the free exercise of religion shall not be prohibited. Michael stands strong against government attempts to discriminate against people of\nAs the father of three children and the husband of a public-school teacher, Congressman Cloud understands our urgent need to provide a quality education for"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103073918/https://www.cloudforcongress.com/vision/2ndamendment/",
+     "original": "https://www.cloudforcongress.com/vision/2ndamendment/",
+     "date": "2026-11-03",
+     "title": "The 2nd Amendment - Cloud for Congress | Michael Cloud",
+     "text": "## The 2nd Amendment\nOur Founding Fathers understood that the only defense against tyranny is an armed citizenry. Michael Cloud is constantly working to protect your right to keep and bear arms. The author of the “Protecting the Right to Keep and Bear Arms Act” – which boasts an endorsement from the NRA and Gun Owners of America – would keep an out-of-control federal government from coopting a national emergency to enact gun control.\nHe is also a co-sponsor of the “Hearing Protection Act”, “Concealed Carry Reciprocity Act”, and the “Recreational Lands Self-Defense Act”. He is working to protect your inalienable rights and is endorsed by the NRA and Gun Owners of America.\nOn April 8 th , 2021, in the White House Rose Garden, President Biden said “No amendment to the Constitution is absolute.”\nLet’s review. The Second Amendment to our Constitution says, “ A well-regulated Militia, being necessary to the security of a free State, the right of the people to keep and bear Arms shall not be infringed.”\nThe very words, “shall not be infringed” could not be clearer.\nKnowing this, I introduced legislation in Congress to push back on Biden’s executive attempts to use executive action to infringe on our important Second Amendment rights. To be clear, the Second Amendment is not about hunting – it is about protecting ourselves from a tyranny.\nI am thankful my legislation has the support of Gun Owners of America and the National Rifle Association .\n## Support the cause of liberty. Help us today!\nA foundational moral principle in our nation is the understanding that every life has value. Michael believes life begins at conception and will continue to\nThe 2nd Amendment\nOur Founding Fathers understood that the only defense against tyranny is an armed citizenry. Michael Cloud is constantly working to protect your right to keep\nEconomy and Jobs\nSmall businesses around our communities are major job creators and the fuel of our Texas economy — we need to keep them alive and healthy."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103073822/https://www.cloudforcongress.com/vision/border-security/",
+     "original": "https://www.cloudforcongress.com/vision/border-security/",
+     "date": "2026-11-03",
+     "title": "Border Security - Cloud for Congress | Michael Cloud",
+     "text": "## Border Security\nWith an “A” rating from NumbersUSA, Michael Cloud has led in Congress on highlighting the humanitarian and national security crisis on the border – connecting the dots between the cartels, human trafficking, and loopholes in our immigration system.\nCloud believes in a comprehensive approach to solving this crisis.He took a rare opportunity to testify in front of the House Oversight Committee on how Texas’ 27th Congressional District has been impacted by the criminal activity on the southern border. The Biden Administration has single handily halted construction on the border wall and through his open border policies, reversed the progress made by the Trump Administration.\nMichael Cloud has led other Members of Congress to the border and was invited by Republican Leader Kevin McCarthy to join him in El Paso.\nTo provide the good men and women of the Customs and Border Protection (CBP) with a force multiplier, the border wall, particularly in the Rio Grande Valley, should be completed. This enables CBP to direct their compassion and professionalism on hot spots where cartels focus on trafficking humans and drugs. Congress should cut cane along the Rio Grande to help CBP prevent cartels from hiding.\nCongress should also declare certain cartels as Foreign Terrorist Organizations and increase the number of CBP personnel on the border to ensure operational control of the border rests in our hands.\nFinally, Texas needs to stand up to the lack of the federal governments interest in controlling the border. As a sovereign state, Texas should increase the number of Department of Public Safety personnel on the border to do what the federal government refuses to do.\nWith an “A” rating from NumbersUSA, Michael Cloud has led in Congress on highlighting the humanitarian and national security crisis on the border – connecting\nOur nation must keep its promise to the men and women who have served. We owe our veterans a tremendous debt and must ensure veterans have access to quality health care and education.\nAgriculture and Property Rights\nTexans are leaders in agriculture and the best stewards of Texas land. As the only Republican Member of Congress on the Agriculture Committee from Texas, Michael considers it a great honor to make sure our food supply is protected, that trade policies are structured to export more American products, and that the industries that Americans depend on everyday flourish."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103075941/https://www.cloudforcongress.com/vision/veterans/",
+     "original": "https://www.cloudforcongress.com/vision/veterans/",
+     "date": "2026-11-03",
+     "title": "Veterans - Cloud for Congress | Michael Cloud",
+     "text": "## Veterans\nOur nation must keep its promise to the men and women who have served. We owe our veterans a tremendous debt and must ensure veterans have access to quality health care and education.\nCongressman Cloud introduced the “Improving Confidence in Veterans Care Act”, which passed the House in the 116th Congress, has assisted Texas veterans all over our district to resolve VA claims, and sponsored a successful amendment to the “Veterans’ Access to Childcare ACT” to improve VA accountability.\nHe considers it a great honor to make sure our veterans are honored and well served by the nation that they have given up so much for.\nThe core building block of a healthy, productive society is the family. Yet political forces are at work to discriminate against and destroy this sacred\nThe 2nd Amendment\nOur Founding Fathers understood that the only defense against tyranny is an armed citizenry. Michael Cloud is constantly working to protect your right to keep\nAgriculture and Property Rights\nTexans are leaders in agriculture and the best stewards of Texas land. As the only Republican Member of Congress on the Agriculture Committee from Texas, Michael considers it a great honor to make sure our food supply is protected, that trade policies are structured to export more American products, and that the industries that Americans depend on everyday flourish."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103073433/https://www.cloudforcongress.com/vision/energy-and-trade/",
+     "original": "https://www.cloudforcongress.com/vision/energy-and-trade/",
+     "date": "2026-11-03",
+     "title": "Energy and Trade - Cloud for Congress | Michael Cloud",
+     "text": "## Energy and Trade\nWe are blessed as a nation to possess abundant resources. America is more secure when we are not dependent on oil from foreign countries. Our region needs to continue to lead as a major exporter of American energy through our ports, pipelines, and infrastructure.\nFeatured in Shale Magazine as someone in Congress working to get things done, Congressman Cloud has prioritized expanding our energy exports capability. He was appointed to the U.S.- Mexico Interparliamentary Group to defend Texas interests in trade, energy, and border negotiations. By and large, American producers lead the world in best practices and the world is made a better place when global markets choose and have access to U.S. exports.\nStanding with Israel\nIsrael and the United States share a friendship based not only on common strategic interests but also on a common commitment to freedom, human rights,\nEnergy and Trade\nOur region needs to continue to lead as a major exporter of American energy through our ports, pipelines, and infrastructure.\nFederal Spending and Debt\nThe fiscal health of our nation is in complete jeopardy. Both parties have failed to produce a balanced budget within a broken system. Congressman Cloud is constantly thinking about our children and grandchildren and the America they will inherit."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103074003/https://www.cloudforcongress.com/vision/economy-and-jobs/",
+     "original": "https://www.cloudforcongress.com/vision/economy-and-jobs/",
+     "date": "2026-11-03",
+     "title": "Economy and Jobs - Cloud for Congress | Michael Cloud",
+     "text": "## Economy and Jobs\nThe American dream is not dead. Freedom leads to prosperity. A low regulatory environment fosters an economy of innovation and growth that leads to opportunity and prosperity for American families.\nSmall businesses around our communities are major job creators and the fuel of our Texas economy. We need to keep them alive and healthy. By cutting back federal regulations and simplifying our convoluted tax code – we can keep our American economy the best in the world.\nThe 2nd Amendment\nOur Founding Fathers understood that the only defense against tyranny is an armed citizenry. Michael Cloud is constantly working to protect your right to keep\nThe core building block of a healthy, productive society is the family. Yet political forces are at work to discriminate against and destroy this sacred\nOur nation must keep its promise to the men and women who have served. We owe our veterans a tremendous debt and must ensure veterans have access to quality health care and education."
+    }
+   ],
+   "unread": [
+    "the list of cloudforcongress.com's saved pages"
+   ],
+   "posts": []
+  }
+ ]
+}

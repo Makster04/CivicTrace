@@ -1,0 +1,82 @@
+{
+ "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
+ "person": "velazquez",
+ "name": "Nydia M. Velázquez",
+ "built": "2026-11-28",
+ "sites": [
+  "https://www.reelectnydiavelazquez.com/"
+ ],
+ "years": [
+  2022,
+  2024,
+  2026
+ ],
+ "campaigns": [
+  {
+   "year": 2022,
+   "electionDay": "2022-11-08",
+   "site": "https://www.reelectnydiavelazquez.com/",
+   "saved": true,
+   "capture": {
+    "date": "2022-11-08",
+    "url": "https://web.archive.org/web/20221108214847/https://www.reelectnydiavelazquez.com/"
+   },
+   "pages": [],
+   "posts": []
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://www.reelectnydiavelazquez.com/",
+   "saved": true,
+   "capture": {
+    "date": "2024-11-05",
+    "url": "https://web.archive.org/web/20241105190727/https://www.reelectnydiavelazquez.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20241105190727/https://www.reelectnydiavelazquez.com/",
+     "original": "https://www.reelectnydiavelazquez.com/",
+     "date": "2024-11-05",
+     "title": "Nydia Velázquez",
+     "text": "Currency value should be formatted like 1234 or 123.99.\nCountry code should have an optional plus and up to 4 digits.\nPlease fill out at least one form field.\nNumbers must contain only digits and no other characters.\nValid names contain only letters, numbers, spaces, ', or - characters.\nUnable to submit form. Please try again later.\nThis is a demo form and cannot be submitted."
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2026,
+   "electionDay": "2026-11-03",
+   "site": "https://www.reelectnydiavelazquez.com/",
+   "saved": true,
+   "capture": {
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103063258/http://www.reelectnydiavelazquez.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20261103063258/http://www.reelectnydiavelazquez.com/",
+     "original": "http://www.reelectnydiavelazquez.com/",
+     "date": "2026-11-03",
+     "title": "Committee to Re-Elect Nydia M. Velázquez to Congress",
+     "text": "It has been my honor to represent many wonderful neighborhoods in Brooklyn, Queens and Manhattan in Congress, and I am deeply grateful for the trust that voters have placed in me by re-electing me to this office throughout the years.\nTogether, we have stood strong as the city around us has changed, and we have worked hard to protect low income families, preserve affordable housing, make government more transparent and accountable, defend women’s rights and help our communities recover from the devastation of Hurricane Sandy.\nBut as Democrats, we need be stronger and more unified than ever. With the GOP descending further and further into an abyss of anger, bigotry and fact-denying ideology, we must stand tall and serve the people. We will have to be the voice of reason that addresses climate change; demands common sense immigration reform that respects immigrants and keeps families together; keeps guns out of the hands of criminals, terrorists and domestic abusers; and preserves a social safety net that protects all families in need.\nI am proud of the work we have done together and the progress we have made, even against difficult odds. I thank you again for your support, and I look forward to the next time we meet."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103063316/http://www.reelectnydiavelazquez.com/issues/",
+     "original": "http://www.reelectnydiavelazquez.com/issues/",
+     "date": "2026-11-03",
+     "title": "Issues - Committee to Re-Elect Nydia M. Velázquez to Congress",
+     "text": "## Issues"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103063345/http://www.reelectnydiavelazquez.com/issues/index.html",
+     "original": "http://www.reelectnydiavelazquez.com/issues/index.html",
+     "date": "2026-11-03",
+     "title": "Issues - Committee to Re-Elect Nydia M. Velázquez to Congress",
+     "text": "## Issues"
+    }
+   ],
+   "posts": []
+  }
+ ]
+}

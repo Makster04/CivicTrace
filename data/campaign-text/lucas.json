@@ -1,0 +1,244 @@
+{
+ "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
+ "person": "lucas",
+ "name": "Frank D. Lucas",
+ "built": "2026-11-28",
+ "sites": [
+  "https://www.frankdlucas.com/"
+ ],
+ "years": [
+  2022,
+  2024,
+  2026
+ ],
+ "campaigns": [
+  {
+   "year": 2022,
+   "electionDay": "2022-11-08",
+   "site": "https://www.frankdlucas.com/",
+   "saved": true,
+   "capture": {
+    "date": "2022-11-08",
+    "url": "https://web.archive.org/web/20221108205903/https://frankdlucas.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20221108205903/https://frankdlucas.com/",
+     "original": "https://frankdlucas.com/",
+     "date": "2022-11-08",
+     "title": "Frank Lucas",
+     "text": "## About Frank\nFrank Lucas Is A Product Of The Common-sense Values Of Oklahoma. Serving In His Twelfth Term, Frank Has Earned The Reputation As \"A Conservative Voice Of Reason\" In Washington.\n## Frank Lucas: ‘Deeply Honored to Earn Overwhelming Support of Oklahoma’s Third District’\nNovember 4, 2020\nI am deeply honored that my neighbors, my fellow Oklahomans, the voters of the Third District overwhelmingly voted for me to continue to be their voice in Washington, D.C. Whether […]\n## Frank Lucas: A Product of Oklahoma Values & Conservative Voice of Reason\nOctober 16, 2020\nGrowing up in Oklahoma, you learn pretty quickly how important your neighbors are. Whether they’re there to lend a helping hand when times are tough or there to celebrate your […]\n## President Trump Endorses Frank Lucas for Congress\nJune 26, 2020\nToday, President Donald Trump endorsed Congressman Frank Lucas’ reelection bid to Oklahoma’s Third Congressional District: Frank Lucas is a product of common-sense Oklahoma values and is a conservative voice of […]\n## Frank Lucas Welcomes President Trump to Oklahoma\nJune 18, 2020\n“From the Panhandle of Western Oklahoma to the woods of Northeast Oklahoma, Oklahoma is Trump Country. I’m excited President Trump and the Trump Campaign will be making a stop in […]\n## Stay In Touch With Frank\nPlease Take A Moment To Enter Your Contact Information So Frank Can Keep You Updated With The Impact He Is Making On Your Behalf:"
+    },
+    {
+     "url": "https://web.archive.org/web/20221108210456/https://frankdlucas.com/issues/",
+     "original": "https://frankdlucas.com/issues/",
+     "date": "2022-11-08",
+     "title": "Issues Archive - Frank Lucas",
+     "text": "## Protecting Our Conservative Values\nThe United States Constitution is the bedrock document that protects our freedoms and guarantees us our liberties. Frank has sworn an oath to uphold and defend the Constitution and that includes fighting for our shared conservative values. The Second Amendment reads, “the right of the people to keep and bear Arms, shall not be infringed”, which is why Frank believes protecting the ability of law-abiding citizens to bear arms is a fundamental right. Another document that guides our American values is the Declaration of Independence. It states that individuals are “endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty, and the pursuit of Happiness”. Frank believes every life is worth protecting- including the life of an unborn child. From supporting legislation protecting unborn children to safeguarding our Second Amendment rights, Frank will always stand up for our conservative values.\n## Standing Up For Rural America\nOur District’s rural communities are the backbone of Oklahoma’s economy. The more than 28,000 family farms that call the Third District home sold nearly $4.2 billion worth of products into the global marketplace. As a fifth-generation Oklahoman living on the family farm as a cattle rancher and wheat farmer, Frank knows just how important it is to support the communities that clothe and feed billions around the world. Often times Washington forgets about rural America. Frank stands up for rural Oklahoma- providing for Oklahoma’s farmers, pushing for an increase in rural broadband, fighting to save rural hospitals, and encourages more fair and free trade between our trading partners. Agriculture is a way of life in Western Oklahoma and Frank is a strong voice for all of the District’s rural communities.\n## Supporting Our Veterans\nOur veterans represent the very best of our great nation. While nothing can measure up to the sacrifices made by these brave men and women, America must keep its promise to support and provide for those who served. From health care to education, our veterans, and the families they call home, deserve easy access to the benefits they earned. Oklahoma is home to more than 303,000 veterans, and Frank will make sure Washington never leaves a soldier or veteran behind.\n## Securing America’s Border\nAmerica’s immigration system is broken. While our nation prides itself as being a nation of immigrants, we are also a nation of laws. Frank supports President Trump and believes we must do more to secure the Southern border and provide more resources to our law enforcement and border patrol officials to keep our communities safe. Immigration reform also means modernizing America’s outdated immigration policies- prioritizing high-skilled entrepreneurs and streamlining agricultural worker programs- helping create a legal workforce that will bolster the American economy\n## Growing Our Economy\nOklahoma’s economy is strongest when taxes are low, businesses are able to thrive, and government gets out of the way. From voting for historic tax reform to cutting unnecessary regulatory red tape, Frank supports lowering taxes, reducing burdensome regulations, and increasing free and fair trade- guaranteeing more Oklahomans take home more money at the end of a long-day’s work. He knows what small business owners and family farmers really want is for the government to get out of the way and let them grow their business. Allowing our small businesses and family farms thrive not only creates jobs but it promises a brighter future for all of Oklahoma’s families.\n## Strengthening Our National Security\nThere is no greater role the federal government has than that of providing for our national defense. After nearly a decade of cuts by the previous administration, Congress must restore the strength of America’s military and provide our troops the tools they need to successfully complete their mission. We live in an increasingly dangerous world where our nation faces enemies that threaten our safety and security; which is why Frank supports a strong and fully capable U.S. military. Oklahoma’s Third District plays a critical role supporting America’s military. From Altus Air Force Base to Vance Air Force Base, Frank will always fight to make sure our District leads the nation in supporting the global superiority of our Air Force.\n## Reforming A Broken Washington\nWashington has a spending problem. Our national debt is now more than $22 trillion and it’s growing each and every day. Families and small businesses across Oklahoma must live within their means, Frank believes Washington should do the same. Reducing the size of government in Washington and cutting wasteful governmental spending, we can lift the fear of leaving behind a crushing debt to our children and grandchildren."
+    },
+    {
+     "url": "https://web.archive.org/web/20221105122707/https://frankdlucas.com/issues/protect-our-conservative-values/",
+     "original": "https://frankdlucas.com/issues/protect-our-conservative-values/",
+     "date": "2022-11-05",
+     "title": "Protecting Our Conservative Values - Frank Lucas",
+     "text": "## Protecting Our Conservative Values\nThe United States Constitution is the bedrock document that protects our freedoms and guarantees us our liberties. Frank has sworn an oath to uphold and defend the Constitution and that includes fighting for our shared conservative values. The Second Amendment reads, “the right of the people to keep and bear Arms, shall not be infringed”, which is why Frank believes protecting the ability of law-abiding citizens to bear arms is a fundamental right. Another document that guides our American values is the Declaration of Independence. It states that individuals are “endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty, and the pursuit of Happiness”. Frank believes every life is worth protecting- including the life of an unborn child. From supporting legislation protecting unborn children to safeguarding our Second Amendment rights, Frank will always stand up for our conservative values."
+    },
+    {
+     "url": "https://web.archive.org/web/20221105122705/https://frankdlucas.com/issues/rural-america/",
+     "original": "https://frankdlucas.com/issues/rural-america/",
+     "date": "2022-11-05",
+     "title": "Standing Up For Rural America - Frank Lucas",
+     "text": "## Standing Up For Rural America\nOur District’s rural communities are the backbone of Oklahoma’s economy. The more than 28,000 family farms that call the Third District home sold nearly $4.2 billion worth of products into the global marketplace. As a fifth-generation Oklahoman living on the family farm as a cattle rancher and wheat farmer, Frank knows just how important it is to support the communities that clothe and feed billions around the world. Often times Washington forgets about rural America. Frank stands up for rural Oklahoma- providing for Oklahoma’s farmers, pushing for an increase in rural broadband, fighting to save rural hospitals, and encourages more fair and free trade between our trading partners. Agriculture is a way of life in Western Oklahoma and Frank is a strong voice for all of the District’s rural communities."
+    },
+    {
+     "url": "https://web.archive.org/web/20221105122707/https://frankdlucas.com/issues/veterans/",
+     "original": "https://frankdlucas.com/issues/veterans/",
+     "date": "2022-11-05",
+     "title": "Supporting Our Veterans - Frank Lucas",
+     "text": "## Supporting Our Veterans\nOur veterans represent the very best of our great nation. While nothing can measure up to the sacrifices made by these brave men and women, America must keep its promise to support and provide for those who served. From health care to education, our veterans, and the families they call home, deserve easy access to the benefits they earned. Oklahoma is home to more than 303,000 veterans, and Frank will make sure Washington never leaves a soldier or veteran behind."
+    },
+    {
+     "url": "https://web.archive.org/web/20221105122706/https://frankdlucas.com/issues/secure-the-border/",
+     "original": "https://frankdlucas.com/issues/secure-the-border/",
+     "date": "2022-11-05",
+     "title": "Securing America's Border - Frank Lucas",
+     "text": "## Securing America’s Border\nAmerica’s immigration system is broken. While our nation prides itself as being a nation of immigrants, we are also a nation of laws. Frank supports President Trump and believes we must do more to secure the Southern border and provide more resources to our law enforcement and border patrol officials to keep our communities safe. Immigration reform also means modernizing America’s outdated immigration policies- prioritizing high-skilled entrepreneurs and streamlining agricultural worker programs- helping create a legal workforce that will bolster the American economy"
+    },
+    {
+     "url": "https://web.archive.org/web/20221108210345/https://frankdlucas.com/issues/growing-our-economy/",
+     "original": "https://frankdlucas.com/issues/growing-our-economy/",
+     "date": "2022-11-08",
+     "title": "Growing Our Economy - Frank Lucas",
+     "text": "## Growing Our Economy\nOklahoma’s economy is strongest when taxes are low, businesses are able to thrive, and government gets out of the way. From voting for historic tax reform to cutting unnecessary regulatory red tape, Frank supports lowering taxes, reducing burdensome regulations, and increasing free and fair trade- guaranteeing more Oklahomans take home more money at the end of a long-day’s work. He knows what small business owners and family farmers really want is for the government to get out of the way and let them grow their business. Allowing our small businesses and family farms thrive not only creates jobs but it promises a brighter future for all of Oklahoma’s families."
+    },
+    {
+     "url": "https://web.archive.org/web/20221105122706/https://frankdlucas.com/issues/national-security/",
+     "original": "https://frankdlucas.com/issues/national-security/",
+     "date": "2022-11-05",
+     "title": "Strengthening Our National Security - Frank Lucas",
+     "text": "## Strengthening Our National Security\nThere is no greater role the federal government has than that of providing for our national defense. After nearly a decade of cuts by the previous administration, Congress must restore the strength of America’s military and provide our troops the tools they need to successfully complete their mission. We live in an increasingly dangerous world where our nation faces enemies that threaten our safety and security; which is why Frank supports a strong and fully capable U.S. military. Oklahoma’s Third District plays a critical role supporting America’s military. From Altus Air Force Base to Vance Air Force Base, Frank will always fight to make sure our District leads the nation in supporting the global superiority of our Air Force."
+    },
+    {
+     "url": "https://web.archive.org/web/20221105122706/https://frankdlucas.com/issues/reform-washington/",
+     "original": "https://frankdlucas.com/issues/reform-washington/",
+     "date": "2022-11-05",
+     "title": "Reforming A Broken Washington - Frank Lucas",
+     "text": "## Reforming A Broken Washington\nWashington has a spending problem. Our national debt is now more than $22 trillion and it’s growing each and every day. Families and small businesses across Oklahoma must live within their means, Frank believes Washington should do the same. Reducing the size of government in Washington and cutting wasteful governmental spending, we can lift the fear of leaving behind a crushing debt to our children and grandchildren."
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://www.frankdlucas.com/",
+   "saved": true,
+   "capture": {
+    "date": "2024-11-05",
+    "url": "https://web.archive.org/web/20241105125826/https://frankdlucas.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20241105125826/https://frankdlucas.com/",
+     "original": "https://frankdlucas.com/",
+     "date": "2024-11-05",
+     "title": "Frank Lucas",
+     "text": "## About Frank\nFrank Lucas Is A Product Of The Common-sense Values Of Oklahoma. Serving In His Twelfth Term, Frank Has Earned The Reputation As \"A Conservative Voice Of Reason\" In Washington.\n## Frank Lucas Endorses President Trump\nJanuary 11, 2024\nToday, Congressman Frank Lucas endorsed President Donald Trump’s campaign for U.S. President: “President Trump will stop illegal immigration, end runaway inflation and roll back Joe Biden’s disastrous, ideological assault on […]\n## Frank Lucas: ‘Deeply Honored to Earn Overwhelming Support of Oklahoma’s Third District’\nNovember 4, 2020\nI am deeply honored that my neighbors, my fellow Oklahomans, the voters of the Third District overwhelmingly voted for me to continue to be their voice in Washington, D.C. Whether […]\n## Frank Lucas: A Product of Oklahoma Values & Conservative Voice of Reason\nOctober 16, 2020\nGrowing up in Oklahoma, you learn pretty quickly how important your neighbors are. Whether they’re there to lend a helping hand when times are tough or there to celebrate your […]\n## President Trump Endorses Frank Lucas for Congress\nJune 26, 2020\nToday, President Donald Trump endorsed Congressman Frank Lucas’ reelection bid to Oklahoma’s Third Congressional District: Frank Lucas is a product of common-sense Oklahoma values and is a conservative voice of […]\n## Stay In Touch With Frank\nPlease Take A Moment To Enter Your Contact Information So Frank Can Keep You Updated With The Impact He Is Making On Your Behalf:"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105125844/https://frankdlucas.com/issues/",
+     "original": "https://frankdlucas.com/issues/",
+     "date": "2024-11-05",
+     "title": "Issues Archive - Frank Lucas",
+     "text": "## Protecting Our Conservative Values\nThe United States Constitution is the bedrock document that protects our freedoms and guarantees us our liberties. Frank has sworn an oath to uphold and defend the Constitution and that includes fighting for our shared conservative values. The Second Amendment reads, “the right of the people to keep and bear Arms, shall not be infringed”, which is why Frank believes protecting the ability of law-abiding citizens to bear arms is a fundamental right. Another document that guides our American values is the Declaration of Independence. It states that individuals are “endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty, and the pursuit of Happiness”. Frank believes every life is worth protecting- including the life of an unborn child. From supporting legislation protecting unborn children to safeguarding our Second Amendment rights, Frank will always stand up for our conservative values.\n## Standing Up For Rural America\nOur District’s rural communities are the backbone of Oklahoma’s economy. The more than 28,000 family farms that call the Third District home sold nearly $4.2 billion worth of products into the global marketplace. As a fifth-generation Oklahoman living on the family farm as a cattle rancher and wheat farmer, Frank knows just how important it is to support the communities that clothe and feed billions around the world. Often times Washington forgets about rural America. Frank stands up for rural Oklahoma- providing for Oklahoma’s farmers, pushing for an increase in rural broadband, fighting to save rural hospitals, and encourages more fair and free trade between our trading partners. Agriculture is a way of life in Western Oklahoma and Frank is a strong voice for all of the District’s rural communities.\n## Supporting Our Veterans\nOur veterans represent the very best of our great nation. While nothing can measure up to the sacrifices made by these brave men and women, America must keep its promise to support and provide for those who served. From health care to education, our veterans, and the families they call home, deserve easy access to the benefits they earned. Oklahoma is home to more than 303,000 veterans, and Frank will make sure Washington never leaves a soldier or veteran behind.\n## Securing America’s Border\nAmerica’s immigration system is broken. While our nation prides itself as being a nation of immigrants, we are also a nation of laws. Frank supports President Trump and believes we must do more to secure the Southern border and provide more resources to our law enforcement and border patrol officials to keep our communities safe. Immigration reform also means modernizing America’s outdated immigration policies- prioritizing high-skilled entrepreneurs and streamlining agricultural worker programs- helping create a legal workforce that will bolster the American economy\n## Growing Our Economy\nOklahoma’s economy is strongest when taxes are low, businesses are able to thrive, and government gets out of the way. From voting for historic tax reform to cutting unnecessary regulatory red tape, Frank supports lowering taxes, reducing burdensome regulations, and increasing free and fair trade- guaranteeing more Oklahomans take home more money at the end of a long-day’s work. He knows what small business owners and family farmers really want is for the government to get out of the way and let them grow their business. Allowing our small businesses and family farms thrive not only creates jobs but it promises a brighter future for all of Oklahoma’s families.\n## Strengthening Our National Security\nThere is no greater role the federal government has than that of providing for our national defense. After nearly a decade of cuts by the previous administration, Congress must restore the strength of America’s military and provide our troops the tools they need to successfully complete their mission. We live in an increasingly dangerous world where our nation faces enemies that threaten our safety and security; which is why Frank supports a strong and fully capable U.S. military. Oklahoma’s Third District plays a critical role supporting America’s military. From Altus Air Force Base to Vance Air Force Base, Frank will always fight to make sure our District leads the nation in supporting the global superiority of our Air Force.\n## Reforming A Broken Washington\nWashington has a spending problem. Our national debt is now more than $22 trillion and it’s growing each and every day. Families and small businesses across Oklahoma must live within their means, Frank believes Washington should do the same. Reducing the size of government in Washington and cutting wasteful governmental spending, we can lift the fear of leaving behind a crushing debt to our children and grandchildren."
+    },
+    {
+     "url": "https://web.archive.org/web/20241105130214/https://frankdlucas.com/issues/protect-our-conservative-values/",
+     "original": "https://frankdlucas.com/issues/protect-our-conservative-values/",
+     "date": "2024-11-05",
+     "title": "Protecting Our Conservative Values - Frank Lucas",
+     "text": "## Protecting Our Conservative Values\nThe United States Constitution is the bedrock document that protects our freedoms and guarantees us our liberties. Frank has sworn an oath to uphold and defend the Constitution and that includes fighting for our shared conservative values. The Second Amendment reads, “the right of the people to keep and bear Arms, shall not be infringed”, which is why Frank believes protecting the ability of law-abiding citizens to bear arms is a fundamental right. Another document that guides our American values is the Declaration of Independence. It states that individuals are “endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty, and the pursuit of Happiness”. Frank believes every life is worth protecting- including the life of an unborn child. From supporting legislation protecting unborn children to safeguarding our Second Amendment rights, Frank will always stand up for our conservative values."
+    },
+    {
+     "url": "https://web.archive.org/web/20241105130200/https://frankdlucas.com/issues/rural-america/",
+     "original": "https://frankdlucas.com/issues/rural-america/",
+     "date": "2024-11-05",
+     "title": "Standing Up For Rural America - Frank Lucas",
+     "text": "## Standing Up For Rural America\nOur District’s rural communities are the backbone of Oklahoma’s economy. The more than 28,000 family farms that call the Third District home sold nearly $4.2 billion worth of products into the global marketplace. As a fifth-generation Oklahoman living on the family farm as a cattle rancher and wheat farmer, Frank knows just how important it is to support the communities that clothe and feed billions around the world. Often times Washington forgets about rural America. Frank stands up for rural Oklahoma- providing for Oklahoma’s farmers, pushing for an increase in rural broadband, fighting to save rural hospitals, and encourages more fair and free trade between our trading partners. Agriculture is a way of life in Western Oklahoma and Frank is a strong voice for all of the District’s rural communities."
+    },
+    {
+     "url": "https://web.archive.org/web/20241105130209/https://frankdlucas.com/issues/veterans/",
+     "original": "https://frankdlucas.com/issues/veterans/",
+     "date": "2024-11-05",
+     "title": "Supporting Our Veterans - Frank Lucas",
+     "text": "## Supporting Our Veterans\nOur veterans represent the very best of our great nation. While nothing can measure up to the sacrifices made by these brave men and women, America must keep its promise to support and provide for those who served. From health care to education, our veterans, and the families they call home, deserve easy access to the benefits they earned. Oklahoma is home to more than 303,000 veterans, and Frank will make sure Washington never leaves a soldier or veteran behind."
+    },
+    {
+     "url": "https://web.archive.org/web/20241105130206/https://frankdlucas.com/issues/secure-the-border/",
+     "original": "https://frankdlucas.com/issues/secure-the-border/",
+     "date": "2024-11-05",
+     "title": "Securing America's Border - Frank Lucas",
+     "text": "## Securing America’s Border\nAmerica’s immigration system is broken. While our nation prides itself as being a nation of immigrants, we are also a nation of laws. Frank supports President Trump and believes we must do more to secure the Southern border and provide more resources to our law enforcement and border patrol officials to keep our communities safe. Immigration reform also means modernizing America’s outdated immigration policies- prioritizing high-skilled entrepreneurs and streamlining agricultural worker programs- helping create a legal workforce that will bolster the American economy"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105130212/https://frankdlucas.com/issues/growing-our-economy/",
+     "original": "https://frankdlucas.com/issues/growing-our-economy/",
+     "date": "2024-11-05",
+     "title": "Growing Our Economy - Frank Lucas",
+     "text": "## Growing Our Economy\nOklahoma’s economy is strongest when taxes are low, businesses are able to thrive, and government gets out of the way. From voting for historic tax reform to cutting unnecessary regulatory red tape, Frank supports lowering taxes, reducing burdensome regulations, and increasing free and fair trade- guaranteeing more Oklahomans take home more money at the end of a long-day’s work. He knows what small business owners and family farmers really want is for the government to get out of the way and let them grow their business. Allowing our small businesses and family farms thrive not only creates jobs but it promises a brighter future for all of Oklahoma’s families."
+    },
+    {
+     "url": "https://web.archive.org/web/20241105130205/https://frankdlucas.com/issues/national-security/",
+     "original": "https://frankdlucas.com/issues/national-security/",
+     "date": "2024-11-05",
+     "title": "Strengthening Our National Security - Frank Lucas",
+     "text": "## Strengthening Our National Security\nThere is no greater role the federal government has than that of providing for our national defense. After nearly a decade of cuts by the previous administration, Congress must restore the strength of America’s military and provide our troops the tools they need to successfully complete their mission. We live in an increasingly dangerous world where our nation faces enemies that threaten our safety and security; which is why Frank supports a strong and fully capable U.S. military. Oklahoma’s Third District plays a critical role supporting America’s military. From Altus Air Force Base to Vance Air Force Base, Frank will always fight to make sure our District leads the nation in supporting the global superiority of our Air Force."
+    },
+    {
+     "url": "https://web.archive.org/web/20241105130202/https://frankdlucas.com/issues/reform-washington/",
+     "original": "https://frankdlucas.com/issues/reform-washington/",
+     "date": "2024-11-05",
+     "title": "Reforming A Broken Washington - Frank Lucas",
+     "text": "## Reforming A Broken Washington\nWashington has a spending problem. Our national debt is now more than $22 trillion and it’s growing each and every day. Families and small businesses across Oklahoma must live within their means, Frank believes Washington should do the same. Reducing the size of government in Washington and cutting wasteful governmental spending, we can lift the fear of leaving behind a crushing debt to our children and grandchildren."
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2026,
+   "electionDay": "2026-11-03",
+   "site": "https://www.frankdlucas.com/",
+   "saved": true,
+   "capture": {
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103125930/https://frankdlucas.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20261103125930/https://frankdlucas.com/",
+     "original": "https://frankdlucas.com/",
+     "date": "2026-11-03",
+     "title": "Frank Lucas",
+     "text": "## About Frank\nFrank Lucas Is A Product Of The Common-sense Values Of Oklahoma. Serving In His Twelfth Term, Frank Has Earned The Reputation As \"A Conservative Voice Of Reason\" In Washington.\n## Frank Lucas Endorses President Trump\nJanuary 11, 2024\nToday, Congressman Frank Lucas endorsed President Donald Trump’s campaign for U.S. President: “President Trump will stop illegal immigration, end runaway inflation and roll back Joe Biden’s disastrous, ideological assault on […]\n## Frank Lucas: ‘Deeply Honored to Earn Overwhelming Support of Oklahoma’s Third District’\nNovember 4, 2020\nI am deeply honored that my neighbors, my fellow Oklahomans, the voters of the Third District overwhelmingly voted for me to continue to be their voice in Washington, D.C. Whether […]\n## Frank Lucas: A Product of Oklahoma Values & Conservative Voice of Reason\nOctober 16, 2020\nGrowing up in Oklahoma, you learn pretty quickly how important your neighbors are. Whether they’re there to lend a helping hand when times are tough or there to celebrate your […]\n## President Trump Endorses Frank Lucas for Congress\nJune 26, 2020\nToday, President Donald Trump endorsed Congressman Frank Lucas’ reelection bid to Oklahoma’s Third Congressional District: Frank Lucas is a product of common-sense Oklahoma values and is a conservative voice of […]\n## Stay In Touch With Frank\nPlease Take A Moment To Enter Your Contact Information So Frank Can Keep You Updated With The Impact He Is Making On Your Behalf:"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103125947/https://frankdlucas.com/issues/",
+     "original": "https://frankdlucas.com/issues/",
+     "date": "2026-11-03",
+     "title": "Issues Archive - Frank Lucas",
+     "text": "## Protecting Our Conservative Values\nThe United States Constitution is the bedrock document that protects our freedoms and guarantees us our liberties. Frank has sworn an oath to uphold and defend the Constitution and that includes fighting for our shared conservative values. The Second Amendment reads, “the right of the people to keep and bear Arms, shall not be infringed”, which is why Frank believes protecting the ability of law-abiding citizens to bear arms is a fundamental right. Another document that guides our American values is the Declaration of Independence. It states that individuals are “endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty, and the pursuit of Happiness”. Frank believes every life is worth protecting- including the life of an unborn child. From supporting legislation protecting unborn children to safeguarding our Second Amendment rights, Frank will always stand up for our conservative values.\n## Standing Up For Rural America\nOur District’s rural communities are the backbone of Oklahoma’s economy. The more than 28,000 family farms that call the Third District home sold nearly $4.2 billion worth of products into the global marketplace. As a fifth-generation Oklahoman living on the family farm as a cattle rancher and wheat farmer, Frank knows just how important it is to support the communities that clothe and feed billions around the world. Often times Washington forgets about rural America. Frank stands up for rural Oklahoma- providing for Oklahoma’s farmers, pushing for an increase in rural broadband, fighting to save rural hospitals, and encourages more fair and free trade between our trading partners. Agriculture is a way of life in Western Oklahoma and Frank is a strong voice for all of the District’s rural communities.\n## Supporting Our Veterans\nOur veterans represent the very best of our great nation. While nothing can measure up to the sacrifices made by these brave men and women, America must keep its promise to support and provide for those who served. From health care to education, our veterans, and the families they call home, deserve easy access to the benefits they earned. Oklahoma is home to more than 303,000 veterans, and Frank will make sure Washington never leaves a soldier or veteran behind.\n## Securing America’s Border\nAmerica’s immigration system is broken. While our nation prides itself as being a nation of immigrants, we are also a nation of laws. Frank supports President Trump and believes we must do more to secure the Southern border and provide more resources to our law enforcement and border patrol officials to keep our communities safe. Immigration reform also means modernizing America’s outdated immigration policies- prioritizing high-skilled entrepreneurs and streamlining agricultural worker programs- helping create a legal workforce that will bolster the American economy\n## Growing Our Economy\nOklahoma’s economy is strongest when taxes are low, businesses are able to thrive, and government gets out of the way. From voting for historic tax reform to cutting unnecessary regulatory red tape, Frank supports lowering taxes, reducing burdensome regulations, and increasing free and fair trade- guaranteeing more Oklahomans take home more money at the end of a long-day’s work. He knows what small business owners and family farmers really want is for the government to get out of the way and let them grow their business. Allowing our small businesses and family farms thrive not only creates jobs but it promises a brighter future for all of Oklahoma’s families.\n## Strengthening Our National Security\nThere is no greater role the federal government has than that of providing for our national defense. After nearly a decade of cuts by the previous administration, Congress must restore the strength of America’s military and provide our troops the tools they need to successfully complete their mission. We live in an increasingly dangerous world where our nation faces enemies that threaten our safety and security; which is why Frank supports a strong and fully capable U.S. military. Oklahoma’s Third District plays a critical role supporting America’s military. From Altus Air Force Base to Vance Air Force Base, Frank will always fight to make sure our District leads the nation in supporting the global superiority of our Air Force.\n## Reforming A Broken Washington\nWashington has a spending problem. Our national debt is now more than $22 trillion and it’s growing each and every day. Families and small businesses across Oklahoma must live within their means, Frank believes Washington should do the same. Reducing the size of government in Washington and cutting wasteful governmental spending, we can lift the fear of leaving behind a crushing debt to our children and grandchildren."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103130701/https://frankdlucas.com/issues/protect-our-conservative-values/",
+     "original": "https://frankdlucas.com/issues/protect-our-conservative-values/",
+     "date": "2026-11-03",
+     "title": "Protecting Our Conservative Values - Frank Lucas",
+     "text": "## Protecting Our Conservative Values\nThe United States Constitution is the bedrock document that protects our freedoms and guarantees us our liberties. Frank has sworn an oath to uphold and defend the Constitution and that includes fighting for our shared conservative values. The Second Amendment reads, “the right of the people to keep and bear Arms, shall not be infringed”, which is why Frank believes protecting the ability of law-abiding citizens to bear arms is a fundamental right. Another document that guides our American values is the Declaration of Independence. It states that individuals are “endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty, and the pursuit of Happiness”. Frank believes every life is worth protecting- including the life of an unborn child. From supporting legislation protecting unborn children to safeguarding our Second Amendment rights, Frank will always stand up for our conservative values."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103130707/https://frankdlucas.com/issues/rural-america/",
+     "original": "https://frankdlucas.com/issues/rural-america/",
+     "date": "2026-11-03",
+     "title": "Standing Up For Rural America - Frank Lucas",
+     "text": "## Standing Up For Rural America\nOur District’s rural communities are the backbone of Oklahoma’s economy. The more than 28,000 family farms that call the Third District home sold nearly $4.2 billion worth of products into the global marketplace. As a fifth-generation Oklahoman living on the family farm as a cattle rancher and wheat farmer, Frank knows just how important it is to support the communities that clothe and feed billions around the world. Often times Washington forgets about rural America. Frank stands up for rural Oklahoma- providing for Oklahoma’s farmers, pushing for an increase in rural broadband, fighting to save rural hospitals, and encourages more fair and free trade between our trading partners. Agriculture is a way of life in Western Oklahoma and Frank is a strong voice for all of the District’s rural communities."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103130702/https://frankdlucas.com/issues/veterans/",
+     "original": "https://frankdlucas.com/issues/veterans/",
+     "date": "2026-11-03",
+     "title": "Supporting Our Veterans - Frank Lucas",
+     "text": "## Supporting Our Veterans\nOur veterans represent the very best of our great nation. While nothing can measure up to the sacrifices made by these brave men and women, America must keep its promise to support and provide for those who served. From health care to education, our veterans, and the families they call home, deserve easy access to the benefits they earned. Oklahoma is home to more than 303,000 veterans, and Frank will make sure Washington never leaves a soldier or veteran behind."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103130705/https://frankdlucas.com/issues/secure-the-border/",
+     "original": "https://frankdlucas.com/issues/secure-the-border/",
+     "date": "2026-11-03",
+     "title": "Securing America's Border - Frank Lucas",
+     "text": "## Securing America’s Border\nAmerica’s immigration system is broken. While our nation prides itself as being a nation of immigrants, we are also a nation of laws. Frank supports President Trump and believes we must do more to secure the Southern border and provide more resources to our law enforcement and border patrol officials to keep our communities safe. Immigration reform also means modernizing America’s outdated immigration policies- prioritizing high-skilled entrepreneurs and streamlining agricultural worker programs- helping create a legal workforce that will bolster the American economy"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103130703/https://frankdlucas.com/issues/growing-our-economy/",
+     "original": "https://frankdlucas.com/issues/growing-our-economy/",
+     "date": "2026-11-03",
+     "title": "Growing Our Economy - Frank Lucas",
+     "text": "## Growing Our Economy\nOklahoma’s economy is strongest when taxes are low, businesses are able to thrive, and government gets out of the way. From voting for historic tax reform to cutting unnecessary regulatory red tape, Frank supports lowering taxes, reducing burdensome regulations, and increasing free and fair trade- guaranteeing more Oklahomans take home more money at the end of a long-day’s work. He knows what small business owners and family farmers really want is for the government to get out of the way and let them grow their business. Allowing our small businesses and family farms thrive not only creates jobs but it promises a brighter future for all of Oklahoma’s families."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103130656/https://frankdlucas.com/issues/national-security/",
+     "original": "https://frankdlucas.com/issues/national-security/",
+     "date": "2026-11-03",
+     "title": "Strengthening Our National Security - Frank Lucas",
+     "text": "## Strengthening Our National Security\nThere is no greater role the federal government has than that of providing for our national defense. After nearly a decade of cuts by the previous administration, Congress must restore the strength of America’s military and provide our troops the tools they need to successfully complete their mission. We live in an increasingly dangerous world where our nation faces enemies that threaten our safety and security; which is why Frank supports a strong and fully capable U.S. military. Oklahoma’s Third District plays a critical role supporting America’s military. From Altus Air Force Base to Vance Air Force Base, Frank will always fight to make sure our District leads the nation in supporting the global superiority of our Air Force."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103130659/https://frankdlucas.com/issues/reform-washington/",
+     "original": "https://frankdlucas.com/issues/reform-washington/",
+     "date": "2026-11-03",
+     "title": "Reforming A Broken Washington - Frank Lucas",
+     "text": "## Reforming A Broken Washington\nWashington has a spending problem. Our national debt is now more than $22 trillion and it’s growing each and every day. Families and small businesses across Oklahoma must live within their means, Frank believes Washington should do the same. Reducing the size of government in Washington and cutting wasteful governmental spending, we can lift the fear of leaving behind a crushing debt to our children and grandchildren."
+    }
+   ],
+   "posts": []
+  }
+ ]
+}

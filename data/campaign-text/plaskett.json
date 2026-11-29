@@ -1,0 +1,113 @@
+{
+ "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
+ "person": "plaskett",
+ "name": "Stacey E. Plaskett",
+ "built": "2026-11-29",
+ "sites": [
+  "https://www.plaskettforcongress.org/"
+ ],
+ "years": [
+  2022,
+  2024,
+  2026
+ ],
+ "campaigns": [
+  {
+   "year": 2022,
+   "electionDay": "2022-11-08",
+   "site": "https://www.plaskettforcongress.org/",
+   "saved": true,
+   "capture": {
+    "date": "2022-11-05",
+    "url": "https://web.archive.org/web/20221105104133/https://plaskettforcongress.org/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20221105104133/https://plaskettforcongress.org/",
+     "original": "https://plaskettforcongress.org/",
+     "date": "2022-11-05",
+     "title": "Virgin Islands Congresswoman - VI for Plaskett",
+     "text": "## Welcome to Virgin Islands for Plaskett\nMy campaign is about providing good service to the people of the Virgin Islands, this generation and the next.\nFor people and not for politics!"
+    },
+    {
+     "url": "https://web.archive.org/web/20221104215027/https://plaskettforcongress.org/platform",
+     "original": "https://plaskettforcongress.org/platform",
+     "date": "2022-11-04",
+     "title": "VI for Plaskett - Virgin Islands Congresswoman",
+     "text": "## Access to Affordable Healthcare\nWith more than 30 percent of Virgin Islanders without health insurance, Stacey remains committed to working with her colleagues in Congress on legislation that would provide easy and affordable coverage for working families in the Virgin Islands and across the country.\n## Access to Affordable Healthcare\nAgriculture is a key economic driver in rural communities like the U.S. Virgin Islands. As a member of the House Committee on Agriculture, Congresswoman Plaskett works to ensure the Virgin Islands and other rural communities receive adequate funding for necessary programs.\n## Economic Development and Infrastructure\nStacey is well versed in economic development and public-private partnerships for growing the economies of developing areas. In Congress, Stacey works to support legislation that promotes rural development and investments in infrastructure and innovation.\n## Economic Development and Infrastructure\nStacey is committed to ensuring all Virgin Island students are afforded a quality education and continues to support legislation to help close the achievement gap and improve educational outcomes for Virgin Islands students. Stacey introduced the United States Virgin Islands College Access Act of 2017, which will allow college students who are residents of the Virgin Islands to pay In-State Tuition rates at participating four-year institutions of higher education located in one of several States, the District of Columbia, Puerto Rico, and Guam.\n## Equality for All\nStacey is committed to ensuring Virgin Islanders, as well as all Americans, are afforded an equal opportunity to realize the American dream. In Congress, she is a fierce advocate for equal rights and criminal justice reform. Stacey conducts unwavering support for programs designed to lift working families out of poverty, as well as programs aimed at reducing recidivism.\n## Equality for All\nThere are few places in the United States with higher per capita rates of military service than the U.S. Virgin Islands. In Congress, Congresswoman Plaskett is committed to ensuring Virgin Islands veterans have full and equal access to the health, housing, education and employment benefits they have rightfully earned.\n## Self-Determination\nStacey believes it is appropriate for the Virgin Islands to move forward to a more mature relationship with the United States and I have expressed her support and desire to support our Legislature and Board of Election to begin our process. The people of the Virgin Islands have a right to determine their political future, whether they choose to maintain the current status or different political status of the territory."
+    },
+    {
+     "url": "https://web.archive.org/web/20221104215027/https://plaskettforcongress.org/accomplishments",
+     "original": "https://plaskettforcongress.org/accomplishments",
+     "date": "2022-11-04",
+     "title": "VI for Plaskett - Virgin Islands Congresswoman",
+     "text": "## Campaign Accomplishments\nPlaskett through her continuous campaign efforts has positioned herself on Committees in the US House of Representatives focused on advancing mechanism for economic development and American innovation\n- Member of the powerful Transportation and Infrastructure Committee where Plaskett is focused on ports, highways and aviation. She is a thought leader on an Infrastructure Bank, modernization of infrastructure and complete federal funding to eliminate the digital divide - recognizing broadband as a 21st century necessary transportation mechanism.\n- Member of the Agriculture Committee where she is keenly focused on the commodities subcommittee and crypto currency. Plaskett was the first black woman on the Blockchain Caucus – recognizing early the importance of the system for transparency, efficiencies in business and market entry for people of color.\n- Chairs the Subcommittee on Biotechnology, Horticulture and Research which has oversight and authority over the agritech sector, specialty crops, organics, food security and research.\n- Member of the Government Oversight Committee where her background as a former prosecutor has been used to ask probing pointed questions and hold Republican colleagues in check\n- Member of the New Democratic Coalition which supports pro-growth, innovation and fiscally responsible policies. She chairs the Coalition’s Task Force on Infrastructure\nPlaskett has gained leadership and recognition in Congress\n- Senior Whip of the Democratic Caucus\n- As a freshman named by her class to the Nancy Pelosi’s influential Steering and Policy Committee which determines members committee assignments and caucus policy\n- Co-Chair of the Caribbean Caucus and Rum Caucus and leads the Congressional Black Caucus House Floor time\n- Regularly called on national media to communicate Democratic policy and media as well as issues of the territories\nPlaskett is committed to supporting her constituents in the US Virgin Islands\n- After the 2017 hurricanes ravaged the Virgin Islands, Plaskett leaned in allowing her home to turn tragedy to opportunity. She successfully advocated and secured an increase of disaster relief from Presidents Trump’s initial $43Billion to a $86Billion package. It contained set asides to allow the Virgin Islands to rebuilt with resilience and alternative energy\n- Recognizing the disparity between the territories and the mainland, Plaskett fought and successfully brought equitable funding for Medicaid, Medicare Part D prescription, and SNAP to her people.\n- She not only secured exponential increase in funding for roads and infrastructure but fought for streamlining the federal regulatory process. She worked to create formula parity in the Virgin Islands\n- Committed to veterans she has fought for increased funding and services to veterans in the territory and sponsored the Hire-A-Hero Act giving small business that hire members of the Ready Reserve and National Guard tax credits."
+    }
+   ],
+   "unread": [
+    "the list of plaskettforcongress.org's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://www.plaskettforcongress.org/",
+   "saved": true,
+   "capture": {
+    "date": "2024-11-05",
+    "url": "https://web.archive.org/web/20241105203722/https://plaskettforcongress.org/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20241105203722/https://plaskettforcongress.org/",
+     "original": "https://plaskettforcongress.org/",
+     "date": "2024-11-05",
+     "title": "Home - VI for Plaskett | Meet Stacey",
+     "text": "## Meet Stacey\nCongresswoman Stacey E. Plaskett, a proud representative of the U.S. Virgin Islands’ At-Large Congressional District. Now serving her 5th term, Stacey leads as the Ranking Member on both the House Select Subcommittee on Weaponization of the Federal Government and the Subcommittee on National Intelligence Enterprise. A passionate advocate for transparency, justice, poverty reduction, and equal voting rights, she is committed to driving economic progress in the Caribbean and the U.S. As a mother of five and a trailblazing leader, Congresswoman Plaskett continues to champion the causes that matter most to her constituents and the nation.\nFor people and not for politics!\nJoin me in championing justice, transparency, and growth—your support fuels our fight for a stronger future!"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105203712/https://plaskettforcongress.org/issues/",
+     "original": "https://plaskettforcongress.org/issues/",
+     "date": "2024-11-05",
+     "title": "Issues - VI for Plaskett",
+     "text": "## Issues\nAccess to Affordable Healthcare\nWith more than 30 percent of Virgin Islanders without health insurance, Stacey remains committed to working with her colleagues in Congress on legislation that would provide easy and affordable coverage for working families in the Virgin Islands and across the country.\nAgriculture is a key economic driver in rural communities like the U.S. Virgin Islands. As a member of the House Committee on Agriculture, Congresswoman Plaskett works to ensure the Virgin Islands and other rural communities receive adequate funding for necessary programs.\nEconomic Development and Infrastructure\nStacey is well versed in economic development and public-private partnerships for growing the economies of developing areas. In Congress, Stacey works to support legislation that promotes rural development and investments in infrastructure and innovation.\nStacey is committed to ensuring all Virgin Island students are afforded a quality education and continues to support legislation to help close the achievement gap and improve educational outcomes for Virgin Islands students. Stacey introduced the United States Virgin Islands College Access Act of 2017, which will allow college students who are residents of the Virgin Islands to pay In-State Tuition rates at participating four-year institutions of higher education located in one of several States, the District of Columbia, Puerto Rico, and Guam.\nEquality for All\nStacey is committed to ensuring Virgin Islanders, as well as all Americans, are afforded an equal opportunity to realize the American dream. In Congress, she is a fierce advocate for equal rights and criminal justice reform. Stacey conducts unwavering support for programs designed to lift working families out of poverty, as well as programs aimed at reducing recidivism.\nThere are few places in the United States with higher per capita rates of military service than the U.S. Virgin Islands. In Congress, Congresswoman Plaskett is committed to ensuring Virgin Islands veterans have full and equal access to the health, housing, education and employment benefits they have rightfully earned.\nStacey believes it is appropriate for the Virgin Islands to move forward to a more mature relationship with the United States and I have expressed her support and desire to support our Legislature and Board of Election to begin our process. The people of the Virgin Islands have a right to determine their political future, whether they choose to maintain the current status or different political status of the territory."
+    }
+   ],
+   "unread": [
+    "the list of plaskettforcongress.org's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2026,
+   "electionDay": "2026-11-03",
+   "site": "https://www.plaskettforcongress.org/",
+   "saved": true,
+   "capture": {
+    "date": "2026-04-18",
+    "url": "https://web.archive.org/web/20260418161549/https://plaskettforcongress.org/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20260418161549/https://plaskettforcongress.org/",
+     "original": "https://plaskettforcongress.org/",
+     "date": "2026-04-18",
+     "title": "Home - VI for Plaskett | Meet Stacey",
+     "text": "## Meet Stacey\nCongresswoman Stacey E. Plaskett, a proud representative of the U.S. Virgin Islands’ At-Large Congressional District. Now serving her 5th term, Stacey leads as the Ranking Member on both the House Select Subcommittee on Weaponization of the Federal Government and the Subcommittee on National Intelligence Enterprise. A passionate advocate for transparency, justice, poverty reduction, and equal voting rights, she is committed to driving economic progress in the Caribbean and the U.S. As a mother of five and a trailblazing leader, Congresswoman Plaskett continues to champion the causes that matter most to her constituents and the nation.\nFor people and not for politics!\nJoin me in championing justice, transparency, and growth—your support fuels our fight for a stronger future!"
+    },
+    {
+     "url": "https://web.archive.org/web/20260418172922/https://plaskettforcongress.org/issues/",
+     "original": "https://plaskettforcongress.org/issues/",
+     "date": "2026-04-18",
+     "title": "Issues - VI for Plaskett",
+     "text": "## Issues\nAccess to Affordable Healthcare\nWith more than 30 percent of Virgin Islanders without health insurance, Stacey remains committed to working with her colleagues in Congress on legislation that would provide easy and affordable coverage for working families in the Virgin Islands and across the country.\nAgriculture is a key economic driver in rural communities like the U.S. Virgin Islands. As a member of the House Committee on Agriculture, Congresswoman Plaskett works to ensure the Virgin Islands and other rural communities receive adequate funding for necessary programs.\nEconomic Development and Infrastructure\nStacey is well versed in economic development and public-private partnerships for growing the economies of developing areas. In Congress, Stacey works to support legislation that promotes rural development and investments in infrastructure and innovation.\nStacey is committed to ensuring all Virgin Island students are afforded a quality education and continues to support legislation to help close the achievement gap and improve educational outcomes for Virgin Islands students. Stacey introduced the United States Virgin Islands College Access Act of 2017, which will allow college students who are residents of the Virgin Islands to pay In-State Tuition rates at participating four-year institutions of higher education located in one of several States, the District of Columbia, Puerto Rico, and Guam.\nEquality for All\nStacey is committed to ensuring Virgin Islanders, as well as all Americans, are afforded an equal opportunity to realize the American dream. In Congress, she is a fierce advocate for equal rights and criminal justice reform. Stacey conducts unwavering support for programs designed to lift working families out of poverty, as well as programs aimed at reducing recidivism.\nThere are few places in the United States with higher per capita rates of military service than the U.S. Virgin Islands. In Congress, Congresswoman Plaskett is committed to ensuring Virgin Islands veterans have full and equal access to the health, housing, education and employment benefits they have rightfully earned.\nStacey believes it is appropriate for the Virgin Islands to move forward to a more mature relationship with the United States and I have expressed her support and desire to support our Legislature and Board of Election to begin our process. The people of the Virgin Islands have a right to determine their political future, whether they choose to maintain the current status or different political status of the territory."
+    }
+   ],
+   "unread": [
+    "the list of plaskettforcongress.org's saved pages"
+   ],
+   "posts": []
+  }
+ ]
+}

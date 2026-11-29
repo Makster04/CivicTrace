@@ -1,0 +1,69 @@
+{
+ "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
+ "person": "green",
+ "name": "Al Green",
+ "built": "2026-11-28",
+ "sites": [
+  "https://algreen.org/"
+ ],
+ "years": [
+  2022,
+  2024,
+  2026
+ ],
+ "campaigns": [
+  {
+   "year": 2022,
+   "electionDay": "2022-11-08",
+   "site": "https://algreen.org/",
+   "saved": true,
+   "capture": {
+    "date": "2022-11-08",
+    "url": "https://web.archive.org/web/20221108115815/https://algreen.org/"
+   },
+   "pages": [],
+   "unread": [
+    "the list of algreen.org's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://algreen.org/",
+   "saved": false,
+   "pages": [],
+   "posts": []
+  },
+  {
+   "year": 2026,
+   "electionDay": "2026-11-03",
+   "site": "https://algreen.org/",
+   "saved": true,
+   "capture": {
+    "date": "2026-10-31",
+    "url": "https://web.archive.org/web/20261031041112/https://www.algreen.org/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20261031041112/https://www.algreen.org/",
+     "original": "https://www.algreen.org/",
+     "date": "2026-10-31",
+     "title": "Al Green For Congress | Support Al Green - Make an Impact Today",
+     "text": "Fighting for us in Congress!\n## PROVEN FIGHTER. REAL RESULTS\nCongressman Al Green has served the people of Texas’ 9th Congressional District for 20 years in the United States House of Representatives. He has fought for those in society whose voices, too often, are not heard. Congressman Green serves on the House Committees on Financial Services, including the Subcommittee on Financial Institutions, and he is the Ranking Member of the Subcommittee on Oversight and Investigations."
+    },
+    {
+     "url": "https://web.archive.org/web/20261030142748/https://www.algreen.org/issues",
+     "original": "https://www.algreen.org/issues",
+     "date": "2026-10-30",
+     "title": "Issues | Take Action for Change Today — Al Green For Congress",
+     "text": "## Issues\nWe are a nation founded by immigrants, built by immigrants, and enriched by the diversity they bring. Our current immigration system is plagued with years-long wait times and a backlog of individuals and families who are simply looking to create a better life for themselves and their loved ones. I will continue to fight to instill sensible immigration reform and to protect those who come to this great nation for a better life.\nThe decision to overturn Roe v. Wade had a profound impact on women and has allowed states across the country to roll back the rights of women to govern their own bodies. A woman must be able to make healthcare decisions for herself, and the government should not interfere in these very personal choices. I support a woman’s right to bodily autonomy and believe that the right to privacy is what all Americans are due.\nMedicaid stands as a vital lifeline for millions of Americans including children and people with disabilities, providing essential medical care and support to those facing economic challenges and health disparities. I firmly believe that we must do all that we can to protect this program. This is why I stood up to the President and told him that he does not have a mandate to cut Medicaid, and I would do it again. We must stand united in advocating for the preservation of Medicaid.\nI have been, and will continue to be, a steadfast supporter of Social Security throughout my tenure in Congress. Social Security is a pillar of our nation’s social safety net, ensuring that we do not abandon our citizens to poverty in their old age. I will oppose any efforts to cut benefits or reduce the scope of Social Security, as any cuts would represent a betrayal of the American people who have contributed to it over their lifetime.\nThe LGBTQ+ community has long been at the forefront of fighting to gain the rights and freedoms they have today, and I will not stand by to watch others attempt to strip them of these civil liberties due to their own discriminatory ideologies. LGBTQ+ people and their families exist within every aspect of our nation, and the protection of their rights and existence is of the utmost importance. I will continue to do everything I can to ensure that the LGBTQ+ community and their rights are protected.\nAs a nation, we owe a debt of gratitude to the brave men and women who have selflessly dedicated themselves to serving in our nation’s military. Despite their unwavering commitment and sacrifices, too many of our Veterans are struggling to access essential healthcare, secure housing, gainful employment, and the community support they rightfully deserve. The challenges they face, particularly in terms of mental health care, daily necessary assistance, and stable housing, are significant and cannot be overlooked. We must do everything we can to support our nation’s heroes as well as their families and never take their sacrifices for granted.\nAs someone deeply committed to advocating for the most vulnerable members of our community, I will always be engaged in the crucial fight to safeguard essential programs such as Medicare and other social safety nets from potential cuts and reductions. These programs serve as a lifeline for many individuals, particularly senior citizens who rely on Medicare for vital healthcare services, including prescription medications, doctor visits, and other medical necessities. We have a moral imperative as the richest nation in the world to ensure that all those who need healthcare have access to it.\nHousing is a fundamental human right that far too many people in this country are denied due to economic challenges and invidious discriminatory practices. I am committed to continue tackling the housing shortage head-on and I am dedicated to working towards solutions that will provide affordable and accessible housing options within communities. At a time when too many people are using streets and bridges as housing, we must understand that housing is a necessity, not a luxury."
+    }
+   ],
+   "unread": [
+    "the list of algreen.org's saved pages"
+   ],
+   "posts": []
+  }
+ ]
+}
