@@ -2,14 +2,42 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "reed",
  "name": "Jack Reed",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://jackreed.com/"
  ],
  "years": [
+  2020,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://jackreed.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-01",
+    "url": "https://web.archive.org/web/20201101041606/https://jackreed.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201101041606/https://jackreed.com/",
+     "original": "https://jackreed.com/",
+     "date": "2020-11-01",
+     "title": "Jack Reed for United States Senate",
+     "text": "## Join Our Campaign\nThank You for signing up for updates!\n## Tell Mitch McConnell: We need comprehensive COVID-19 relief NOW\nWe must get the virus under control while continuing to support Americans through this crisis. That means providing continued economic support, implementing increased testing and contact tracing measures, providing additional funds to our overwhelmed hospitals, and setting up the infrastructure early for the distribution of a possible vaccine."
+    },
+    {
+     "url": "https://web.archive.org/web/20191024044742/https://www.jackreed.com/act/stand-against-trumps-tax-plan",
+     "original": "https://www.jackreed.com/act/stand-against-trumps-tax-plan",
+     "date": "2019-10-24",
+     "title": "Take a stand against Trump's tax plan | Jack Reed for United States Senate",
+     "text": "## Take a stand against Trump's tax plan\nPresident Trump has dodged questions about his businesses and his taxes since the campaign, and now he has released an irresponsible and unrealistic tax plan that slashes taxes for wealthy people like him.\nThe American people deserve tax reform that benefits them, and not just President Trump and his wealthy friends. We need sensible reform to close the loopholes and restore a sense of fairness and strengthen our economy.\nTrump's tax plan simply won't work. Sign on to tell President Trump we need a tax plan that works for all Americans -- not just the wealthy."
+    }
+   ],
+   "posts": []
+  },
   {
    "year": 2026,
    "electionDay": "2026-11-03",
@@ -29,12 +57,6 @@
     }
    ],
    "posts": [
-    {
-     "date": "2026-09-21",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/reed.senate.gov/post/3mw25qhqd522q",
-     "text": "RI’s farmers are critical to our food system, but they’ve been hit by severe weather, tariffs, & surging diesel prices. \n\nTeamed up with RIDEM to welcome over $15 million in federal farm aid & ensure it reaches local farmers who need it."
-    },
     {
      "date": "2026-09-21",
      "source": "bluesky",

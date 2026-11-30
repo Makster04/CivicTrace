@@ -2,16 +2,38 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "kim",
  "name": "Andy Kim",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://www.andykim.com/"
  ],
  "years": [
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.andykim.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-01",
+    "url": "https://web.archive.org/web/20181101065048/http://andykim.com/"
+   },
+   "pages": [],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.andykim.com/",
+   "saved": false,
+   "pages": [],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",
@@ -77,10 +99,14 @@
      "date": "2022-11-04",
      "title": "My Promise to You | Andy Kim for Congress",
      "text": "## My Promise to You\n​​ D uring my first campaign, I made a promise to people in Burlington and Ocean Counties that I would be the most accessible, transparent, and accountable Member of Congress in the House of Representatives. And as I seek re-election now, I want to reiterate that promise.\nAs a Member of Congress:\n- I commit to holding at least one town hall every month . I have now held over 45 town halls with tens of thousands of participants.\n- I commit to not to accept a dime from corporate PACs because I believe in a government that focuses on people, not corporations. At a time when Members of Congress take millions from corporations, I have kept this promise to not accept corporate PAC money.\n- I commit to providing daily reports on what I am working on, who I am meeting with, and how I plan to vote. I have kept this promise to be the most transparent member of Congress.\n- I commit to always putting people before partisan politics . I will not stand for how toxic our politics have become. I have strived to serve in Congress with respect, integrity, and civility. We are all Americans, and I won’t let us get pulled down into the mud.\nWhether you voted for me or not, I work for you. And when I make a promise to you, I keep it, because trust is how we move forward together.\nAs your congressman, your voice is what matters to me the most. To make sure I hear you, I’ve committed to holding a town hall every month , and I’ve held more than that since I’ve been elected because hearing directly from you about your concerns allows me to better address them in Congress. We have been through so much together in the past few years – from natural disasters to political instability and acts of social injustice. That’s why it’s so important that we have space to connect, share our stories and our needs, and remember what brings us together as Americans.\nAnd, I do more than listen. I’m also committed to being transparent in my work because it’s important that you see that I am working for all of us . That’s why I publish my daily activities on my congressional website. It lets you see that I am keeping my promise to put your needs first, and it allows you to hold me accountable to issues that matter the most to you.\nMy campaign is powered by people, not corporations . I am one of only a few Members of Congress who don’t take corporate PAC money. Because I believe the only people who should influence my actions are the residents of New Jersey’s Third Congressional District.\nNow more than ever, we need leaders who are honest and hardworking, focused on helping our country rather than on political games. Treating each other with respect and compassion is not a partisan value; it’s an American value. To get America through our current crises, our leaders need to listen, keep their word, and deliver for their constituents . My promise to you is that I will continue to be that kind of representative, and I expect you to hold me to it.\n## Working for You\n## ⊗"
+    },
+    {
+     "url": "https://web.archive.org/web/20221104220807/https://thankyou.andykim.com/convert/stand-with-andy-kim",
+     "original": "https://thankyou.andykim.com/convert/stand-with-andy-kim",
+     "date": "2022-11-04",
+     "title": "Thanks",
+     "text": "Taking you to your receipt...\nThank you for your contribution!"
     }
-   ],
-   "unread": [
-    "the list of andykim.com's saved pages"
    ],
    "posts": []
   },
@@ -156,10 +182,28 @@
      "date": "2024-11-05",
      "title": "Ending Corruption in Government | Andy Kim for New Jersey - Restoring Integrity to the US Senate",
      "text": "## Ending Corruption in Government\nA mericans deserve to have complete faith in the people who choose to serve in our government and the people they elect.\nThat means we need to know that politicians aren't profiting off their positions or blindly pursuing power at the expense of the people they serve.\nFrom the moment I decided to run for office in 2018, I’ve prioritized making our government more transparent and holding public officials accountable.\nWhile in Congress, I have:\n- Fulfilled my promise to my constituents to be the most accessible and accountable member of Congress in New Jersey by holding at least one town hall per month since I was sworn in, and posting my daily activities on my website.\n- Crafted legislation to prevent high-ranking public servants in all three branches of government, as well as senior staffers, and their families from buying, selling, or owning individual stocks, serving on corporate boards, and lobbying once they leave office.\n- Helped introduce and vote on legislation to get rid of dark money in our politics and restore trust in our democracy .\n- Led the fight to oppose Congressional pay raises .\n- Introduced a set of bills aimed at energizing national service, fostering volunteerism, and encouraging more Americans to serve our country or their communities in their own ways.\n- Advanced efforts to expand voting rights and promote greater access to the ballot box.\nI know for some, New Jersey politics — and politics in general — has a reputation for corruption. Many people and politicians brush it off, saying that’s just Jersey.\nBut we can do better. I know New Jerseyans are fed up with corrupt politics and powerful political families calling the shots. That means they’re fed up with dishonesty, greed, and politicians only looking out for themselves and their families.\nNow more than ever, New Jersey needs hardworking, trustworthy leaders focused on the common good, bringing integrity into our politics, and bringing people together. Together, we can create an America where democracy, civility, trust, and respect flourish.\n## Join Team Andy"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105162422/https://www.andykim.com/issues/LGBTQ+/",
+     "original": "https://www.andykim.com/issues/LGBTQ+/",
+     "date": "2024-11-05",
+     "title": "LGBTQ+ | Andy Kim for New Jersey - Restoring Integrity to the US Senate",
+     "text": "## LGBTQ+\nA ll Americans, no matter race, faith, sexuality, gender, or political affiliation deserve equal rights and protections under the law. That’s why I have:\n- Cosponsored the Equality Act, to guarantee civil rights protections, amend existing civil rights law to explicitly include sexual orientation and gender identity as protected statuses, prohibit discrimination on the basis of sex in public spaces, services, and federally funded programs, and more.\n- Stood up for LGBTQ+ servicemembers and veterans by strongly opposing the transgender service member ban in the military and supporting the Women Veterans’ Healthcare Accountability Act to assess barriers to the medical treatment of veterans from the Veteran’s Administration.\n- Cosponsored the GLOBAL Act and the Global Respect Act which would make protecting LGBTQ+ rights a part of America’s diplomatic priorities and would prevent individuals who violate the rights of the LGBTQ+ community from entering the United States.\nToo many LGBTQ+ kids have to deal with harassment, discrimination, and torment. Over and over again our society fails to protect them and provide them the fundamental freedoms of life, liberty and the pursuit of happiness that we always pledge to fight for. It’s time we come together as a country and work to make sure our laws and protections work equally for everyone.\n## Join Team Andy"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105162422/https://www.andykim.com/issues/gunviolence/",
+     "original": "https://www.andykim.com/issues/gunviolence/",
+     "date": "2024-11-05",
+     "title": "Gun Violence | Andy Kim for New Jersey - Restoring Integrity to the US Senate",
+     "text": "## Gun Violence\nM aking progress on gun violence prevention isn’t inevitable, but inaction is unacceptable. We’ve seen too many sons and daughters, moms and dads, family members and friends taken by avoidable gun violence in this country. We need bold action to stop the scourge of senseless gun violence and protect our communities here in New Jersey. That’s why I’ve worked in Congress to:\n- Help pass the biggest common-sense gun safety reforms into law in more than a decade by voting for the bipartisan Safer Communities Act that will close loopholes, enact new gun violence prevention programs, and invest in school and community safety.\n- Treat gun violence as a national security threat by cosponsoring the Assault Weapons Ban, to get weapons of war off our streets and joining the Gun Violence Prevention Task Force to work on protecting our communities.\n- Be an original co-sponsor of the Bipartisan Background Checks Act, which would enact common-sense background check requirements, supported by 91% of Americans.\nSchools, places of worship, movies, the grocery store, offices, and any public space should be safe for every American. We can’t keep our communities safe from gun violence if we don’t step up, come together, and work with each other to make the reforms we want to see a reality.\nAndy has been named a Gun Sense Candidate by Moms Demand Action\n## Join Team Andy"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105162400/https://www.andykim.com/my-promise/",
+     "original": "https://www.andykim.com/my-promise/",
+     "date": "2024-11-05",
+     "title": "My Promise to You | Andy Kim for New Jersey - Restoring Integrity to the US Senate",
+     "text": "## My Promise to You\n​​ D uring my first campaign, I made a promise to people in my district that I would be the most accessible, transparent, and accountable Member of the House of Representatives. As U.S. Senator, I’ll stand by these same commitments for our state:\n- To hold at least one town hall every month . I have now held over 67 town halls with tens of thousands of participants.\n- To refuse all money from corporate PACs because I believe in a government that focuses on people, not corporations. At a time when Members of Congress take millions from corporations, I have kept this promise to not accept corporate PAC money.\n- To provide daily reports on what I am working on, who I am meeting with, and how I plan to vote. I have kept this promise to be the most transparent member of Congress.\n- To always put people before partisan politics . I will not stand for how toxic our politics have become. I have strived to serve in Congress with respect, integrity, and civility. We are all Americans, and I won’t let us get pulled down into the mud.\nWhether you voted for me or not, I work for you. And when I make a promise to you, I keep it, because trust is how we move forward together.\nNow more than ever, we need leaders who are honest and hardworking, focused on helping our country rather than on political games. Treating each other with respect and compassion is not a partisan value; it’s an American value. To get America through our current crises, our leaders need to listen, keep their word, and deliver for their constituents. My promise to you is that I will continue to be that kind of leader, and I expect you to hold me to it.\n## Join Team Andy"
     }
-   ],
-   "unread": [
-    "the list of andykim.com's saved pages"
    ],
    "posts": []
   },
@@ -235,36 +279,30 @@
      "date": "2026-07-19",
      "title": "Ending Corruption in Government | Andy Kim for New Jersey - Restoring Integrity to the US Senate",
      "text": "## Ending Corruption in Government\nA mericans deserve to have complete faith in the people who choose to serve in our government and the people they elect.\nThat means we need to know that politicians aren't profiting off their positions or blindly pursuing power at the expense of the people they serve.\nFrom the moment I decided to run for office in 2018, I’ve prioritized making our government more transparent and holding public officials accountable.\nWhile in Congress, I have:\n- Fulfilled my promise to my constituents to be the most accessible and accountable member of Congress in New Jersey by holding at least one town hall per month since I was sworn in, and posting my daily activities on my website.\n- Crafted legislation to prevent high-ranking public servants in all three branches of government, as well as senior staffers, and their families from buying, selling, or owning individual stocks, serving on corporate boards, and lobbying once they leave office.\n- Helped introduce and vote on legislation to get rid of dark money in our politics and restore trust in our democracy .\n- Led the fight to oppose Congressional pay raises .\n- Introduced a set of bills aimed at energizing national service, fostering volunteerism, and encouraging more Americans to serve our country or their communities in their own ways.\n- Advanced efforts to expand voting rights and promote greater access to the ballot box.\nI know for some, New Jersey politics — and politics in general — has a reputation for corruption. Many people and politicians brush it off, saying that’s just Jersey.\nBut we can do better. I know New Jerseyans are fed up with corrupt politics and powerful political families calling the shots. That means they’re fed up with dishonesty, greed, and politicians only looking out for themselves and their families.\nNow more than ever, New Jersey needs hardworking, trustworthy leaders focused on the common good, bringing integrity into our politics, and bringing people together. Together, we can create an America where democracy, civility, trust, and respect flourish.\n## Join Team Andy"
+    },
+    {
+     "url": "https://web.archive.org/web/20260515012914/https://www.andykim.com/issues/LGBTQ+/",
+     "original": "https://www.andykim.com/issues/LGBTQ+/",
+     "date": "2026-05-15",
+     "title": "LGBTQ+ | Andy Kim for New Jersey - Restoring Integrity to the US Senate",
+     "text": "## LGBTQ+\nA ll Americans, no matter race, faith, sexuality, gender, or political affiliation deserve equal rights and protections under the law. That’s why I have:\n- Cosponsored the Equality Act, to guarantee civil rights protections, amend existing civil rights law to explicitly include sexual orientation and gender identity as protected statuses, prohibit discrimination on the basis of sex in public spaces, services, and federally funded programs, and more.\n- Stood up for LGBTQ+ servicemembers and veterans by strongly opposing the transgender service member ban in the military and supporting the Women Veterans’ Healthcare Accountability Act to assess barriers to the medical treatment of veterans from the Veteran’s Administration.\n- Cosponsored the GLOBAL Act and the Global Respect Act which would make protecting LGBTQ+ rights a part of America’s diplomatic priorities and would prevent individuals who violate the rights of the LGBTQ+ community from entering the United States.\nToo many LGBTQ+ kids have to deal with harassment, discrimination, and torment. Over and over again our society fails to protect them and provide them the fundamental freedoms of life, liberty and the pursuit of happiness that we always pledge to fight for. It’s time we come together as a country and work to make sure our laws and protections work equally for everyone.\n## Join Team Andy"
+    },
+    {
+     "url": "https://web.archive.org/web/20260515014526/https://www.andykim.com/issues/gunviolence/",
+     "original": "https://www.andykim.com/issues/gunviolence/",
+     "date": "2026-05-15",
+     "title": "Gun Violence | Andy Kim for New Jersey - Restoring Integrity to the US Senate",
+     "text": "## Gun Violence\nM aking progress on gun violence prevention isn’t inevitable, but inaction is unacceptable. We’ve seen too many sons and daughters, moms and dads, family members and friends taken by avoidable gun violence in this country. We need bold action to stop the scourge of senseless gun violence and protect our communities here in New Jersey. That’s why I’ve worked in Congress to:\n- Help pass the biggest common-sense gun safety reforms into law in more than a decade by voting for the bipartisan Safer Communities Act that will close loopholes, enact new gun violence prevention programs, and invest in school and community safety.\n- Treat gun violence as a national security threat by cosponsoring the Assault Weapons Ban, to get weapons of war off our streets and joining the Gun Violence Prevention Task Force to work on protecting our communities.\n- Be an original co-sponsor of the Bipartisan Background Checks Act, which would enact common-sense background check requirements, supported by 91% of Americans.\nSchools, places of worship, movies, the grocery store, offices, and any public space should be safe for every American. We can’t keep our communities safe from gun violence if we don’t step up, come together, and work with each other to make the reforms we want to see a reality.\nAndy has been named a Gun Sense Candidate by Moms Demand Action\n## Join Team Andy"
+    },
+    {
+     "url": "https://web.archive.org/web/20260820192548/https://www.andykim.com/my-promise/",
+     "original": "https://www.andykim.com/my-promise/",
+     "date": "2026-08-20",
+     "title": "My Promise to You | Andy Kim for New Jersey - Restoring Integrity to the US Senate",
+     "text": "## My Promise to You\n​​ D uring my first campaign, I made a promise to people in my district that I would be the most accessible, transparent, and accountable Member of the House of Representatives. As U.S. Senator, I’ll stand by these same commitments for our state:\n- To hold town halls regularly. I have now held over 90 town halls with tens of thousands of participants.\n- To refuse all money from corporate PACs because I believe in a government that focuses on people, not corporations. At a time when Members of Congress take millions from corporations, I have kept this promise to not accept corporate PAC money.\n- To provide daily reports on what I am working on, who I am meeting with, and how I plan to vote. I have kept this promise to be the most transparent member of Congress.\n- To always put people before partisan politics . I will not stand for how toxic our politics have become. I have strived to serve in Congress with respect, integrity, and civility. We are all Americans, and I won’t let us get pulled down into the mud.\nWhether you voted for me or not, I work for you. And when I make a promise to you, I keep it, because trust is how we move forward together.\nNow more than ever, we need leaders who are honest and hardworking, focused on helping our country rather than on political games. Treating each other with respect and compassion is not a partisan value; it’s an American value. To get America through our current crises, our leaders need to listen, keep their word, and deliver for their constituents. My promise to you is that I will continue to be that kind of leader, and I expect you to hold me to it.\n## Join Team Andy"
     }
    ],
-   "unread": [
-    "the list of andykim.com's saved pages"
-   ],
    "posts": [
-    {
-     "date": "2026-10-24",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/kim.senate.gov/post/3mynpe75hzk2c",
-     "text": "Today is the first day of early voting in New Jersey. That’s why I’m taking action to ensure our elections remain free from federal interference.   In a democracy, voters choose their leaders, not the other way around."
-    },
-    {
-     "date": "2026-10-25",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/kim.senate.gov/post/3mypan3jzgk22",
-     "text": "Last week, I sat down with Ambassador Talal Al Rahbi, the Omani Ambassador to the U.S., to discuss the long, historic relationship between the U.S. and Oman and how we can deepen the ties between our two countries, including through cultural exchange and people-to-people engagement. 1/2"
-    },
-    {
-     "date": "2026-10-26",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/kim.senate.gov/post/3myqhuju3i224",
-     "text": "As parents, we have a responsibility to our children. We juggle a lot, but MediKids means you juggle less."
-    },
-    {
-     "date": "2026-10-26",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/kim.senate.gov/post/3myruaqe6a227",
-     "text": "Congratulations to President Lula on his victory. Last night, the people of Brazil voted to uphold their democracy, championing opportunity for their families and economic independence.\n\nI hope all respect this democratic outcome."
-    },
     {
      "date": "2026-10-26",
      "source": "bluesky",

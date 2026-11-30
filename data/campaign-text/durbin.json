@@ -7,9 +7,33 @@
   "https://www.dickdurbin.com/"
  ],
  "years": [
+  2020,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.dickdurbin.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-01",
+    "url": "https://web.archive.org/web/20201101062129/https://dickdurbin.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201101062129/https://dickdurbin.com/",
+     "original": "https://dickdurbin.com/",
+     "date": "2020-11-01",
+     "title": "Dick Durbin",
+     "text": "## Dick Durbin\nThis Domain is available for purchase, click here for more information."
+    }
+   ],
+   "unread": [
+    "the list of dickdurbin.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2026,
    "electionDay": "2026-11-03",

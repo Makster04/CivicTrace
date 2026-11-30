@@ -2,16 +2,88 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "mrogers",
  "name": "Mike Rogers",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://www.mikerogersforcongress.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.mikerogersforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-11-05",
+    "url": "https://web.archive.org/web/20161105061824/http://www.mikerogersforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161105061824/http://www.mikerogersforcongress.com/",
+     "original": "http://www.mikerogersforcongress.com/",
+     "date": "2016-11-05",
+     "title": "Mike Rogers for Congress | Third Congressional District of Alabama",
+     "text": "## JOIN the FIGHT!\nMy name is\nMy email address is\n## Meet MIKE ROGERS\nMike Rogers , a Conservative Republican , is a fifth generation East Alabamian and the son of a retired textile worker and fireman. He and his wife Beth have been married for over 30 years and have three children. They live in Calhoun County, Alabama, and attend Saks Baptist Church.\n## The LATEST\nOctober 26, 2016\nOctober 14, 2016\nSeptember 8, 2016"
+    }
+   ],
+   "unread": [
+    "the list of mikerogersforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.mikerogersforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-10-23",
+    "url": "https://web.archive.org/web/20181023200036/http://www.mikerogersforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181023200036/http://www.mikerogersforcongress.com/",
+     "original": "http://www.mikerogersforcongress.com/",
+     "date": "2018-10-23",
+     "title": "Mike Rogers for Congress | Third Congressional District of Alabama",
+     "text": "## JOIN the FIGHT!\nMy name is\nMy email address is\n## Meet MIKE ROGERS\nMike Rogers , a Conservative Republican , is a sixth generation East Alabamian and the son of a retired textile worker and fireman. He and his wife Beth have been married for over 30 years and have three children. They live in Calhoun County, Alabama, and attend Saks Baptist Church."
+    }
+   ],
+   "unread": [
+    "the list of mikerogersforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.mikerogersforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-01",
+    "url": "https://web.archive.org/web/20201101040936/http://www.mikerogersforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201101040936/http://www.mikerogersforcongress.com/",
+     "original": "http://www.mikerogersforcongress.com/",
+     "date": "2020-11-01",
+     "title": "Mike Rogers for Congress | Third Congressional District of Alabama",
+     "text": "## JOIN the FIGHT!\nMy name is\nMy email address is\n## Meet MIKE ROGERS\nMike Rogers , a Conservative Republican , is a sixth generation East Alabamian and the son of a retired textile worker and fireman. He and his wife Beth have been married for over 30 years and have three children. They live in Calhoun County, Alabama, and attend Saks Baptist Church."
+    }
+   ],
+   "unread": [
+    "the list of mikerogersforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

@@ -7,9 +7,40 @@
   "https://www.senatorrisch.com/"
  ],
  "years": [
+  2020,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.senatorrisch.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-03",
+    "url": "https://web.archive.org/web/20201103181847/https://senatorrisch.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201103181847/https://senatorrisch.com/",
+     "original": "https://senatorrisch.com/",
+     "date": "2020-11-03",
+     "title": "Senator Risch",
+     "text": "## Serving Idaho.\nThis field is for validation purposes and should be left unchanged.\n## Serving Idaho.\nThis field is for validation purposes and should be left unchanged.\n## Meet Jim Risch\nJim Risch is currently serving a second term in the U.S. Senate from Idaho. Known for “pragmatic decision-making,” his peers call him a “no-nonsense, get-the-job-done leader.” He has been recognized by the National Journal as the “Most Conservative” Senator in the United States Senate.\n## Meet Jim Risch\nJim Risch is currently serving a second term in the U.S. Senate from Idaho. Known for “pragmatic decision-making,” his peers call him a “no-nonsense, get-the-job-done leader.” He has been recognized by the National Journal as the “Most Conservative” Senator in the United States Senate."
+    },
+    {
+     "url": "https://web.archive.org/web/20200919192428/https://senatorrisch.com/issues/",
+     "original": "https://senatorrisch.com/issues/",
+     "date": "2020-09-19",
+     "title": "Issues – Senator Risch",
+     "text": "## Fighting for Idaho Farmers\nAs a family farmer and beef producer I know the issues that are critical to families that make a living from the land and the importance of protecting Idaho’s water. I’m proud to receive a 100% rating from the American Farm Bureau and to receive the Friend of Agriculture Award for years of dedicated support to Idaho farmers.\n## Developing a Better Heath Care System\nEvery American should have access to basic and affordable health care, including coverage for preexisting conditions. We should be able to choose own doctors and health care plans, and they should be provided by the private sector whenever possible. In a rural state like Idaho, telehealth is critical to getting quality care to our seniors and families. I strongly support the changes we have made to improve and expand these services, including waiving restrictions on the use of telehealth by Medicaid and Medicare.\n## Fiscal Responsibility\nAs governmental spending continues to surge, taxpayers need strong advocates in Congress more than ever. I have spent my career cutting taxes for Idaho families and businesses. As Idaho’s Governor I put an end to sky rocketing property tax bills that were forcing middle income families and the elderly from their homes, reducing property taxes by 20%. As Senator, I helped implement the tax cuts and economic policies that brought our economy to record growth and prosperity. My record has earned a 95% rating with the National Tax-Limitation Committee, a 92% from the Citizens against Government Waste and a B+ from the National Taxpayers Union.\n## Protecting Our Land the Idaho Way\nIdaho’s public lands are some of the most pristine and scenic in the United States. One of my greatest accomplishments as Governor was to protect our roadless land with a collaborative plan designed by Idahoans that protected the interests of recreationalists and preservationists. I am committed to keeping Idaho and America the great place it is for generations to come.\n## Supporting Law Enforcement\nI began my career as a prosecuting attorney in Idaho and saw first-hand the dedication of our law enforcement officers. These individuals put their personal safety on the line every day to protect our communities from harm. Their function in our society is irreplaceable. Demands to abolish or defund the police are an insult to the hundreds of thousands of officers doing the tough work necessary to protect the innocent from violence and mistreatment."
+    }
+   ],
+   "unread": [
+    "the list of senatorrisch.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2026,
    "electionDay": "2026-11-03",

@@ -2,15 +2,50 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "lankford",
  "name": "James Lankford",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://www.jameslankford.com/"
  ],
  "years": [
+  2016,
   2022,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.jameslankford.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-11-06",
+    "url": "https://web.archive.org/web/20161106012703/http://jameslankford.com:80/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161106012703/http://jameslankford.com:80/",
+     "original": "http://jameslankford.com:80/",
+     "date": "2016-11-06",
+     "title": "Home | James Lankford - Faithful Conservative Leader",
+     "text": "## Latest News\nMarch 1, 2016\n1. Out with the people: Go to an event Sign up for volunteer emails HERE to hear about opportunities to represent the campaign at events in your community. We would love to have you with us and showing your spirit for Team Lankford.\nFebruary 29, 2016"
+    },
+    {
+     "url": "https://web.archive.org/web/20161029012546/http://jameslankford.com/issues/",
+     "original": "http://jameslankford.com/issues/",
+     "date": "2016-10-29",
+     "title": "Where I Stand | James Lankford - Faithful Conservative Leader",
+     "text": "## 2nd Amendment\nOur right to keep and bear arms should be protected.\n## Budget\nOur debt problem can only be solved by reducing spending and balancing the budget.\n## Education\nFamilies, parents and local community leaders should set the high educational standards for our students, not the federal government.\n## Government Waste\nIn order to deal with our nation’s mounting debt, we must first eliminate all wasteful, duplicative and fraudulent spending.\n## Immigration\nOur first priority should be securing the borders, returning migrant children to their families and reforming failed immigration policies.\n## Military\nDefense should be the federal government’s number one priority.\n## Life and Marriage\nWe must stand up for those who cannot speak for themselves.\n## Taxes\nOur first step should be to simplify our nation’s overly complex tax code.\n## Agriculture\nWe must eliminate excessive and overly burdensome regulations on Oklahoma farmers.\n## Doing it Right\nSimply talking about our nation’s problems will not lead to solutions; we must do the work to create real reform.\n## Energy\nEnergy independence will grow our strength and economy and should be our nation’s goal.\n## Health Care\nThe federal government must return health care decisions to individuals and families.\n## Israel\nThe United States must stand with Israel.\n## Poverty Solutions\nConservative solutions work in every neighborhood in America.\n## State Rights & Regulations\nGovernment works best when it is small and accountable to the people."
+    }
+   ],
+   "notSaved": [
+    "http://jameslankford.com/issues/life-marriage",
+    "http://jameslankford.com/issues/government-waste"
+   ],
+   "unread": [
+    "the list of jameslankford.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

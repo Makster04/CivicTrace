@@ -7,9 +7,33 @@
   "https://teammitch.com/"
  ],
  "years": [
+  2020,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://teammitch.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-03",
+    "url": "https://web.archive.org/web/20201103002314/https://www.teammitch.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201103002314/https://www.teammitch.com/",
+     "original": "https://www.teammitch.com/",
+     "date": "2020-11-03",
+     "title": "Official Campaign Website - Mitch McConnell for U.S. Senate",
+     "text": "## Vote Mitch – Election Day is Nov. 3rd\nFind your poll and vote for Mitch McConnell.\n## Will You Join the Fight?\nMitch McConnell has led the fight for our conservative values in the Senate. Confirming three Supreme Court Justices, cutting government regulations, passing historic middle-class tax cuts, Mitch has delivered on President Trump’s promise to Make America Great Again.\nLeft-wing billionaires, progressive activists, and Hollywood liberals will fund our opponent. They will raise millions to flood the airwaves with attack ads and baseless smears.\nWe’re counting on you to fight back. Please click below and donate whatever you can right now.\nHow can you help? Click the boxes below to let us know.\n## Get Your Gear\nGet your official McConnell for Senate campaign gear in our exclusive online store.\n## Get Your Gear\nGet your official McConnell for Senate campaign gear in our exclusive online store."
+    }
+   ],
+   "unread": [
+    "the list of teammitch.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2026,
    "electionDay": "2026-11-03",

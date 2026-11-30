@@ -7,9 +7,33 @@
   "https://tommyforsenate.com/"
  ],
  "years": [
+  2020,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://tommyforsenate.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-02",
+    "url": "https://web.archive.org/web/20201102195804/https://tommyforsenate.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201102195804/https://tommyforsenate.com/",
+     "original": "https://tommyforsenate.com/",
+     "date": "2020-11-02",
+     "title": "Splash - Tommy Tuberville For U.S. Senate",
+     "text": "## Tommy Tuberville For U.S. Senate\nHelp Coach defeat liberal Doug Jones in November. Rush your contribution now to reclaim this Senate seat."
+    }
+   ],
+   "unread": [
+    "the list of tommyforsenate.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2026,
    "electionDay": "2026-11-03",

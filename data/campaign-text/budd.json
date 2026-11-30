@@ -2,15 +2,98 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "budd",
  "name": "Ted Budd",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://www.tedbudd.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.tedbudd.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-10-29",
+    "url": "https://web.archive.org/web/20161029021519/https://tedbudd.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161029021519/https://tedbudd.com/",
+     "original": "https://tedbudd.com/",
+     "date": "2016-10-29",
+     "title": "Ted Budd | Congress",
+     "text": "## ABOUT TED\nRaised on a cattle and commercial chicken farm in Davie County, Ted Budd is running for Congress, because he believes our country has reached the point where those who have a heart for service must step forward, instead of hoping that career politicians will change anything.\nAs a small business owner who has never run for political office, Ted was not looking for an excuse to run. He is used to getting things done every day, not playing political games and calling it success."
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.tedbudd.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-06",
+    "url": "https://web.archive.org/web/20181106160508/https://tedbudd.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181106160508/https://tedbudd.com/",
+     "original": "https://tedbudd.com/",
+     "date": "2018-11-06",
+     "title": "Ted Budd | Congress",
+     "text": "## ABOUT TED\nTed Budd is a conservative with the courage to stand strong for what’s right — no matter how powerful the opposition — but with a humble spirit that seeks to serve others.\nRaised in a family of small business owners, Ted Budd learned early (and often) that hard work, family, and faith are the foundation to success. Ted grew up on a cattle and commercial chicken farm in Davie County where he still lives today with his wife and three kids.\n## WHY TED IS RUNNING\nOctober 6, 2018\nFact-Check on New Manning Ad False Political Rhetoric Hides Track Record Defending Big Pharma For Immediate Release — September 21st, 2018 Contact: Elizabeth Oglesby, 661-342-8688, elizabeth@tedbudd.com ADVANCE, NC – In … Read More\nApril 6, 2018\nBudd Hires Elizabeth Oglesby as Campaign Manager Focus on Building Districtwide Grassroots Team to Withstand Pelosi’s Millions FOR IMMEDIATE RELEASE: April 6, 2018 CONTACT: Elizabeth Oglesby, elizabeth@tedbudd.com ADVANCE, NC … Read More\nFebruary 16, 2018\nFOR IMMEDIATE RELEASE: February 16, 2018 CONTACT: Jonathan Felts, 336.703.8023, jfelts@TheIndieGroupNC.com Conservative Small Businessman Ted Budd Files for Reelection Pledges to Build on Economic Growth Fueled by Tax Reform, Help … Read More"
+    }
+   ],
+   "unread": [
+    "the list of tedbudd.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.tedbudd.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-01",
+    "url": "https://web.archive.org/web/20201101011334/https://tedbudd.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201101011334/https://tedbudd.com/",
+     "original": "https://tedbudd.com/",
+     "date": "2020-11-01",
+     "title": "Ted Budd for Congress",
+     "text": "## ABOUT TED\nTed Budd is a conservative with the courage to stand strong for what’s right — no matter how powerful the opposition — but with a humble spirit that seeks to serve others.\nRaised in a family of small business owners, Ted Budd learned early (and often) that hard work, family, and faith are the foundation to success. Ted grew up on a cattle and commercial chicken farm in Davie County where he still lives today with his wife and three kids.\n## WHY TED IS RUNNING\nMaking PPE in North Carolina\nAmerica’s masks and PPE should be made in North Carolina, not Communist China. North Carolina has a proud textile heritage and is a world-leader in making textiles. North Carolina knows … Read More\nMy Record: Safely Reopening from COVID-19\nCOVID-19 hit North Carolina hard. Millions of North Carolinians lost their jobs, kids are forced to learn online, and sadly nearly 3,000 North Carolinians have lost their lives from the … Read More\nMy Record: Defending the Police\nOur police are under attack like never before from radical extremist groups and their Democrat allies. Police officers have been violently attacked – 2 sheriff’s deputies in Los Angeles were … Read More"
+    },
+    {
+     "url": "https://web.archive.org/web/20201031041834/https://tedbudd.com/2020/10/01/my-record-safely-reopening-from-covid-19/",
+     "original": "https://tedbudd.com/2020/10/01/my-record-safely-reopening-from-covid-19/",
+     "date": "2020-10-31",
+     "title": "My Record: Safely Reopening from COVID-19 - Ted Budd",
+     "text": "## My Record: Safely Reopening from COVID-19\nCOVID-19 hit North Carolina hard. Millions of North Carolinians lost their jobs, kids are forced to learn online, and sadly nearly 3,000 North Carolinians have lost their lives from the virus.\nI was the first Congressman to call for a travel ban to China in January, along with President Trump. While Nancy Pelosi made fun of that idea, President Trump took swift action to temporarily shut America’s borders and stop the spread of COVID-19.\nChina must be held accountable for their lies and inaction that cost thousands of American lives. Their Communist government covered up the virus for 3 weeks, costing America valuable time. China sent Americans defective PPE and used their influence to bully their allies into silence. China is not a friend to the United States.\nOur nation owes a huge debt to nurses, doctors, EMS, grocery store workers, delivery drivers — everyone who kept America open during the shutdown and who are still on the frontline.\nDelivering care packages in Randolph and Rowan County\nI voted for the CARES Act, a bill that saved millions of businesses, schools, and localities from COVID-19. Because of this money, nearly 130,000 North Carolina businesses kept their doors open, doctors and nurses got the resources they need, and families were able to survive unemployment.\nI have introduced and sponsored 25 bills to help North Carolina families and businesses safely reopen during the pandemic. I sponsored bills to help parents work from home, require airlines to screen passengers before getting on a flight, and help Americans get back to work. I also sponsored legislation to make personal protective equipment here in the US, so we will never rely on China and other foreign countries to manufacture needed safety equipment.\nAmerica can walk and chew gum at the same time. Businesses and schools have figured out to safely reopen. Every business needs the chance to succeed and every child deserves a quality education from a teacher in a safe school.\nDemocrats are playing politics with the virus for their own gain. Nancy Pelosi is holding up aid for schools, businesses, and families. Kamala Harris is openly casting doubt on a vaccine to stir fear. Democrats talk about following science, but their actions show they listen to the demands of radical leftists looking to use any means to attack President Trump.\nI will continue to fight for the protection North Carolinians need against COVID-19. We have figured out the precautions to carry on our normal lives with the virus until a safe vaccine is developed – wear masks, wait 6 feet apart, wash your hands. And we should never experience a complete shutdown like this again.\n## RECENT NEWS"
+    },
+    {
+     "url": "https://web.archive.org/web/20201031042634/https://tedbudd.com/2020/10/01/my-record-defending-the-police/",
+     "original": "https://tedbudd.com/2020/10/01/my-record-defending-the-police/",
+     "date": "2020-10-31",
+     "title": "My Record: Defending the Police - Ted Budd",
+     "text": "## My Record: Defending the Police\nOur police are under attack like never before from radical extremist groups and their Democrat allies. Police officers have been violently attacked – 2 sheriff’s deputies in Los Angeles were shot at point blank range. In Asheville, 13% of the police force has resigned because local leaders defunded them and refuse to stand up to the woke mob.\nI will always defend the police and never defund the police.\nMy record is clear — I will always stand with the police. They are the thin blue line standing between a safe, prosperous society and chaotic violence.\nAs politicians trip all over themselves to change their stances on police based on the most recent polling, I will never play political games with your family’s safety.\nHere is my record:\n- Introduced the CHOPping Cash for CHAZ Act that defunded any city which allowed a lawless “autonomous zone.” In Seattle, 16-year-old Horace Anderson was senselessly shot and murdered by a lawless mob, while Seattle’s mayor did nothing. I won’t let North Carolina taxpayers fund cities that allow violent mobs to run their cities.\n- Introduced a bill to double the federal penalty for rioting, looting, and destroying property. Peaceful protesting is fundamentally American, but the destruction of livelihoods by violent mobs is inexcusable.\nI will stand with and defend police, always. The left wants to defund police. They’ll use other words for it – reimagine, reinvest, reallocate – but it means the same thing, starving police of the resources they need to protect you and your family.\nDefund lawless cities. Defend the police.\nAs we saw in the death of George Floyd, some police are bad and need to be removed from protecting our streets. The vast majority of police are honest, decent men and women whose singular goal is protecting all communities. I won’t waver from defending these men and women as they defend us.\n## RECENT NEWS"
+    }
+   ],
+   "unread": [
+    "the list of tedbudd.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",
@@ -83,6 +166,20 @@
      "date": "2022-11-05",
      "title": "Safeguarding Elections | Ted Budd",
      "text": "## Safeguarding Elections\nTed believes it should be easy to vote, but hard to cheat. He raised his voice in opposition to unelected bureaucrats changing election procedures, which violated the Constitutional requirements for state legislatures to determine election law. He supports a voter ID requirement, which activist judges and liberal Democrats have opposed and delayed in North Carolina despite voters overwhelmingly approving an amendment to the state constitution that requires voter ID.\nTed will continue to fight for legislation that protects the sanctity of one person, one vote, such as:\n- Requiring verified reporting of certified numbers of mail-in ballots sent and received.\n- Prohibiting billionaires like Mark Zuckerberg and George Soros from privately funding local election offices.\n- Allowing state election officials to verify a voter’s citizenship.\n- Requiring states to purge deceased individuals from voter rolls.\nDefending the Second Amendment\nEmpowering Parents in Education"
+    },
+    {
+     "url": "https://web.archive.org/web/20221108211545/https://tedbudd.com/issues/stopping-socialist-policies/",
+     "original": "https://tedbudd.com/issues/stopping-socialist-policies/",
+     "date": "2022-11-08",
+     "title": "Empowering Parents in Education | Ted Budd",
+     "text": "## Empowering Parents in Education\nAs a homeschool dad, Ted believes every parent in our country should have as many educational options for their children as possible. Democrats want the government — not parents — in charge of every child’s education and no oversight of the taxpayer-funded curriculum. That’s led to children being taught radical, anti-American ideologies like Critical Race Theory and the 1619 Project.\nTo fight back against woke indoctrination, Ted wrote the Preserve American History Act, which would codify President Trump’s 1776 Commission to teach the greatness and exceptionalism of the United States in our schools. He is a chief sponsor of the CRT CHOICE Act, which gives parents the power to remove their child from school systems that teach anti-American curriculum.\nWhile Ted believes education decisions are best made at the local level, he supports school choice and opportunity scholarships to give all students a chance to match their skills and interests with an education that best prepares them for the job market — whether that’s college or not.\nEliminating Big Tech Corruption"
+    },
+    {
+     "url": "https://web.archive.org/web/20221105090314/https://tedbudd.com/issues/halting-big-tech-corruption/",
+     "original": "https://tedbudd.com/issues/halting-big-tech-corruption/",
+     "date": "2022-11-05",
+     "title": "Eliminating Big Tech Corruption | Ted Budd",
+     "text": "## Eliminating Big Tech Corruption\nPolitical censorship by Big Tech companies is out of control. Facebook, Twitter, and Google enjoy broad legal protections because they are considered platforms under Section 230 of the Communications Decency Act of 1996. That legal carveout presumed they would remain neutral and avoid censoring content, but they are no longer neutral.\nWhile pretending to be neutral, Silicon Valley liberals are using their corporate power to unfairly sway elections. That’s why Ted sponsored legislation to allow Americans to sue Big Tech companies who censor political speech. Those companies must be held accountable and should not receive special Section 230 protections if they silence conservative voices.\nEmpowering Parents in Education\nCreating Jobs and Stopping Socialism"
     }
    ],
    "unread": [
@@ -162,6 +259,20 @@
      "date": "2026-10-09",
      "title": "Safeguarding Elections - Ted Budd for Senate",
      "text": "## Safeguarding Elections\nTed believes it should be easy to vote, but hard to cheat. He raised his voice in opposition to unelected bureaucrats changing election procedures, which violated the Constitutional requirements for state legislatures to determine election law. He supports a voter ID requirement, which activist judges and liberal Democrats have opposed and delayed in North Carolina despite voters overwhelmingly approving an amendment to the state constitution that requires voter ID.\nTed will continue to fight for legislation that protects the sanctity of one person, one vote, such as:\n- Requiring verified reporting of certified numbers of mail-in ballots sent and received.\n- Prohibiting billionaires like Mark Zuckerberg and George Soros from privately funding local election offices.\n- Allowing state election officials to verify a voter’s citizenship.\n- Requiring states to purge deceased individuals from voter rolls."
+    },
+    {
+     "url": "https://web.archive.org/web/20260808224534/https://tedbudd.com/issue/stopping-socialist-policies/",
+     "original": "https://tedbudd.com/issue/stopping-socialist-policies/",
+     "date": "2026-08-08",
+     "title": "Empowering Parents in Education - Ted Budd for Senate",
+     "text": "## Empowering Parents in Education\nAs a homeschool dad, Ted believes every parent in our country should have as many educational options for their children as possible. Democrats want the government — not parents — in charge of every child’s education and no oversight of the taxpayer-funded curriculum. That’s led to children being taught radical, anti-American ideologies like Critical Race Theory and the 1619 Project.\nTo fight back against woke indoctrination, Ted wrote the Preserve American History Act, which would codify President Trump’s 1776 Commission to teach the greatness and exceptionalism of the United States in our schools. He is a chief sponsor of the CRT CHOICE Act, which gives parents the power to remove their child from school systems that teach anti-American curriculum.\nWhile Ted believes education decisions are best made at the local level, he supports school choice and opportunity scholarships to give all students a chance to match their skills and interests with an education that best prepares them for the job market — whether that’s college or not."
+    },
+    {
+     "url": "https://web.archive.org/web/20260808222604/https://tedbudd.com/issue/halting-big-tech-corruption/",
+     "original": "https://tedbudd.com/issue/halting-big-tech-corruption/",
+     "date": "2026-08-08",
+     "title": "Eliminating Big Tech Corruption - Ted Budd for Senate",
+     "text": "## Eliminating Big Tech Corruption\nPolitical censorship by Big Tech companies is out of control. Facebook, Twitter, and Google enjoy broad legal protections because they are considered platforms under Section 230 of the Communications Decency Act of 1996. That legal carveout presumed they would remain neutral and avoid censoring content, but they are no longer neutral.\nWhile pretending to be neutral, Silicon Valley liberals are using their corporate power to unfairly sway elections. That’s why Ted sponsored legislation to allow Americans to sue Big Tech companies who censor political speech. Those companies must be held accountable and should not receive special Section 230 protections if they silence conservative voices."
     }
    ],
    "unread": [

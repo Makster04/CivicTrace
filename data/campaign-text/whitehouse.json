@@ -2,15 +2,102 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "whitehouse",
  "name": "Sheldon Whitehouse",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://www.whitehouseforsenate.com/"
  ],
  "years": [
+  2018,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.whitehouseforsenate.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-06",
+    "url": "https://web.archive.org/web/20181106133554/https://whitehouseforsenate.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181106133554/https://whitehouseforsenate.com/",
+     "original": "https://whitehouseforsenate.com/",
+     "date": "2018-11-06",
+     "title": "Sheldon Whitehouse for Senate",
+     "text": "## Vote November 6th\nStay up to date with news and updates from the campaign.\nSorry, but we failed to add you to the list. Please try again or contact 1.888.780.6763\nThanks for signing up!\n## Find Your Polling Place\nDon't Forget to Vote, November 6th.\nPlease enter a numeric value."
+    },
+    {
+     "url": "https://web.archive.org/web/20181017152602/https://whitehouseforsenate.com/issues/protecting-social-security-medicare/",
+     "original": "https://whitehouseforsenate.com/issues/protecting-social-security-medicare/",
+     "date": "2018-10-17",
+     "title": "Protecting Social Security & Medicare - Whitehouse for Senate",
+     "text": "## Protecting Social Security & Medicare\nRepublicans have indicated that they’d like to pay off the growing deficit they created giving tax cuts to billionaires by cutting Social Security and Medicare. This issue is so important to me that I co-founded a caucus solely focused on banding together to defend Social Security. Let me be clear: I will fight with every available tool any attempt to roll back or slim down the Social Security and Medicare benefits that seniors have earned and paid for over a lifetime of hard work."
+    },
+    {
+     "url": "https://web.archive.org/web/20181017152802/https://whitehouseforsenate.com/issues/lowering-health-care-costs/",
+     "original": "https://whitehouseforsenate.com/issues/lowering-health-care-costs/",
+     "date": "2018-10-17",
+     "title": "Lowering Health Care Costs - Whitehouse for Senate",
+     "text": "## Lowering Health Care Costs\nIn the wealthiest country in the world, there is no reason why every single Rhode Islander shouldn’t be able to get high-quality health care at a price they can afford. I’m laser-focused on bringing down health care costs – especially the prices of prescription drugs – and improving the quality of care. I will continue to defend the Affordable Care Act from Republicans’ attempts to take us back to the days when people could be denied health insurance because of a pre-existing condition and insurers could limit the amount of care patients receive or charge women more for the same coverage. We need to defend women’s rights to make their own family planning decisions and build on the gains of the Affordable Care Act, whether through Medicare for All or the public health insurance option I originally sponsored almost a decade ago, to get every American the health care they need."
+    },
+    {
+     "url": "https://web.archive.org/web/20181017153347/https://whitehouseforsenate.com/issues/creating-good-jobs-rebuilding-infrastructure-supporting-small-businesses/",
+     "original": "https://whitehouseforsenate.com/issues/creating-good-jobs-rebuilding-infrastructure-supporting-small-businesses/",
+     "date": "2018-10-17",
+     "title": "Creating Good Jobs, Rebuilding Infrastructure, & Supporting Small Businesses - Whitehouse for Senate",
+     "text": "## Creating Good Jobs, Rebuilding Infrastructure, & Supporting Small Businesses\nBuilding an economy that works for the middle class and creating good, family-supporting jobs are among my top priorities. While corporations post record profits, too many Rhode Islanders are struggling to make ends meet and worry about whether their children will have the same opportunities they had. I’m fighting to restore fairness to the tax code, protect unions, and make sure women are paid fairly. I have advocated on behalf of the local manufacturing industry to ensure Rhode Island employers can continue to thrive and support good-paying jobs.\nI’ve helped bring millions of federal dollars back to Rhode Island to create construction jobs and invest our roads, bridges, and ports. I created a fund to help communities near the ocean meet the unique challenges facing coastal infrastructure. And I’m calling for bipartisan action on a $1 trillion investment in our national infrastructure to help American companies compete in the global economy."
+    },
+    {
+     "url": "https://web.archive.org/web/20181017153356/https://whitehouseforsenate.com/issues/preventing-treating-addiction/",
+     "original": "https://whitehouseforsenate.com/issues/preventing-treating-addiction/",
+     "date": "2018-10-17",
+     "title": "Preventing & Treating Addiction - Whitehouse for Senate",
+     "text": "## Preventing & Treating Addiction\nI’ve made it my mission in the Senate to help end the opioid addiction crisis that has afflicted far too many Rhode Island families from every walk of life. The bipartisan Comprehensive Addiction and Recovery Act I wrote with Senator Rob Portman (R-OH) is the most far-reaching and effective law ever passed to address addiction in America. We’re continuing the progress we’ve made with proposals to increase support for the babies born addicted to opioids, and to hold big pharmaceutical companies accountable for the harm they’ve caused."
+    },
+    {
+     "url": "https://web.archive.org/web/20181017153756/https://whitehouseforsenate.com/issues/standing-up-to-special-interests/",
+     "original": "https://whitehouseforsenate.com/issues/standing-up-to-special-interests/",
+     "date": "2018-10-17",
+     "title": "Standing Up to Special Interests - Whitehouse for Senate",
+     "text": "## Standing Up to Special Interests\nWe need to root out corporate special interest influence from our government and restore power to ordinary Americans. I’m leading the charge in the Senate for stronger campaign finance laws that would prevent the anonymous dark money spending enabled by the disastrous Citizens United decision from drowning out the voices of American voters."
+    },
+    {
+     "url": "https://web.archive.org/web/20181017153805/https://whitehouseforsenate.com/issues/protecting-the-environment/",
+     "original": "https://whitehouseforsenate.com/issues/protecting-the-environment/",
+     "date": "2018-10-17",
+     "title": "Protecting the Environment - Whitehouse for Senate",
+     "text": "## Protecting the Environment\nWe see firsthand the effects of increasingly extreme storms and rising sea levels on our coastal economy and way of life in the Ocean State. I’m working to hasten America’s transition to a clean energy economy so we can leave this planet a better, safer place for our children and grandchildren. I founded the bipartisan Senate Oceans Caucus to protect natural resources like Narragansett Bay.\nI’ve authored legislation that would put a price on carbon pollution, reducing the emissions that drive climate change and returning all the money collected back to the American people. Democrats and Republicans who are serious about tackling climate change agree that a system like the one I’ve proposed is our best bet for curbing carbon pollution."
+    },
+    {
+     "url": "https://web.archive.org/web/20181017153814/https://whitehouseforsenate.com/issues/fixing-our-immigration-system-ensuring-justice/",
+     "original": "https://whitehouseforsenate.com/issues/fixing-our-immigration-system-ensuring-justice/",
+     "date": "2018-10-17",
+     "title": "Fixing Our Immigration System & Ensuring Justice - Whitehouse for Senate",
+     "text": "## Fixing Our Immigration System & Ensuring Justice\nEach wave of hardworking immigrants who settled in Rhode Island since Roger Williams has made our communities stronger and more prosperous. We need comprehensive immigration reform that brings undocumented workers out of the shadows so they can become law-abiding, tax-paying residents; strengthens border security in a way that is reasonable and humane; and allows businesses to grow and create jobs. We need to give Dreamers, who entered this country as children the stability to continue to thrive here. I helped craft the bipartisan immigration reform that the Senate passed in 2013, which Republican leadership in the House refused to consider. Congress needs to get back to work finding a bipartisan path forward.\nIt is long past time for Congress to enact common sense gun safety measures like universal background checks and renewing a ban on military-style assault weapons. I’m going to keep fighting for those changes until we’ve eliminated the scourge of senseless gun violence in America. I’ve also been working with colleagues across the aisle to pass much-needed reforms to our criminal justice system."
+    },
+    {
+     "url": "https://web.archive.org/web/20181017153823/https://whitehouseforsenate.com/issues/creating-opportunity-through-education/",
+     "original": "https://whitehouseforsenate.com/issues/creating-opportunity-through-education/",
+     "date": "2018-10-17",
+     "title": "Creating Opportunity Through Education - Whitehouse for Senate",
+     "text": "## Creating Opportunity Through Education\nThe American Dream rests on the promise that every child, regardless of the zip code where they were born, can get a first-rate education and work hard in a career of their choosing. That’s why I’ve been focused on improving our public schools, making higher education more affordable, and reducing the student debt burden on graduates who have dedicated their careers to serving others. I helped rewrite the law governing K-12 education to increase support for middle school students, promote school innovation, and expand after-school programs."
+    },
+    {
+     "url": "https://web.archive.org/web/20181017154100/https://whitehouseforsenate.com/issues/supporting-veterans/",
+     "original": "https://whitehouseforsenate.com/issues/supporting-veterans/",
+     "date": "2018-10-17",
+     "title": "Supporting Veterans - Whitehouse for Senate",
+     "text": "## Supporting Veterans\nWe can never fully repay the debt of gratitude we owe to the servicemembers and military families who have sacrificed so much for our nation. I am working hard to ensure our troops have everything they need to come back safe, and that there’s a place to call home, a job, and excellent health care here for them when they return."
+    }
+   ],
+   "unread": [
+    "the list of whitehouseforsenate.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2024,
    "electionDay": "2024-11-05",
@@ -162,12 +249,6 @@
     }
    ],
    "posts": [
-    {
-     "date": "2026-10-16",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/whitehouse.senate.gov/post/3mxzhpynrcs2m",
-     "text": "More on the creepy billionaires desperately grabbing at power over our beloved country.\nwww.politico.com/news/2026/10..."
-    },
     {
      "date": "2026-10-17",
      "source": "bluesky",

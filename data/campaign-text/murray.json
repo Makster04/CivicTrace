@@ -2,15 +2,39 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "murray",
  "name": "Patty Murray",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://www.pattymurray.com/"
  ],
  "years": [
+  2016,
   2022,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.pattymurray.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-11-02",
+    "url": "https://web.archive.org/web/20161102062737/http://pattymurray.com:80/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161102062737/http://pattymurray.com:80/",
+     "original": "http://pattymurray.com:80/",
+     "date": "2016-11-02",
+     "title": "Patty Murray for Senate",
+     "text": "## If you've been putting off getting your ballot in, act now! We're one week away from Election Day.… https://t.co/VFDzFcdjVa\nNov 01, 2016 on Twitter\n## “In Patty Murray, WA has had an effective voice for its residents & bipartisan action in Congress.” https://t.co/1MdBL1ZJei\nNov 01, 2016 on Twitter\n## “In Senator Patty Murray, Washington state has had an effective voice for its residents and for bipartisan action in Congress. Murray deserves voters’ support.”\nNov 01, 2016 on Facebook\n## It's November, which means we're officially ONE WEEK away from the election. Make sure to get your ballot in… https://t.co/X679csAIMw\nNov 01, 2016 on Twitter\n## It's officially November, and the election is officially ONE WEEK away. If you haven't yet, make sure to turn in your ballot by November 8th. There is truly so much at stake in this election and no one can sit...\nNov 01, 2016 on Facebook\n## We're one week away from the election! Have you turned your ballot in? If not, make sure you do by Nov. 8th!… https://t.co/PZqW8ADhTq\nNov 01, 2016 on Twitter\n## First Trump, now a Senate candidate. Violent rhetoric like this should have no place in our political discourse. https://t.co/ZEUOd2qfd5\nNov 01, 2016 on Twitter\n## Happy Halloween! Before you go trick-or-treating, make sure you're registered to vote & if you aren't, do it today!… https://t.co/p2Hsk2wCzP\nOct 31, 2016 on Twitter\n## What's truly spooky is the prospect of a Donald Trump presidency. Make sure you're registered to vote here →… https://t.co/kSEsQf6geL\nOct 31, 2016 on Twitter\n## Happy Halloween! Before you head out to trick-or-treat, make sure you're registered to vote! Today is the last day is register to vote in person, and in this election -- it's so important that everyone makes their voice heard. The...\nOct 31, 2016 on Facebook"
+    }
+   ],
+   "unread": [
+    "the list of pattymurray.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",
@@ -57,42 +81,6 @@
     }
    ],
    "posts": [
-    {
-     "date": "2026-10-22",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/murray.senate.gov/post/3myhyfskgik2r",
-     "text": "Parents can’t go to work if they can’t find child care. Child care IS infrastructure.\n\nLet's PASS universal child care."
-    },
-    {
-     "date": "2026-10-22",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/murray.senate.gov/post/3myicx3ahf22r",
-     "text": "Trump is literally trying to use marriage and birth rates to decide how much federal funding YOUR community might get for transit projects.\n \nHe is weaponizing federal grants to wage his regressive culture war, and your commute is collateral damage."
-    },
-    {
-     "date": "2026-10-23",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/murray.senate.gov/post/3myki5qwltk2r",
-     "text": "Republicans think the only way to save Social Security is to cut benefits—they just talk in euphemisms.\n\nDemocrats have better solutions, like finally scrapping the cap and making billionaires pay their fair share."
-    },
-    {
-     "date": "2026-10-23",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/murray.senate.gov/post/3myksk2wxes2r",
-     "text": "Defunding medical research doesn’t make America healthy. It makes America sick."
-    },
-    {
-     "date": "2026-10-23",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/murray.senate.gov/post/3mykyh3ml4s2r",
-     "text": "Trump is weaponizing America's Department of Justice to argue that elections can only be certified if Republicans win.\n\nThis is historic corruption, but he doesn't get the final word. We do at the ballot box. VOTE!"
-    },
-    {
-     "date": "2026-10-24",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/murray.senate.gov/post/3myn3aeyya22j",
-     "text": "$4,700 more. That’s how much extra Trump’s tariffs and Trump’s war have cost the average American family.\n\nRepublicans promised lower prices on day ONE. It's been 600+ days."
-    },
     {
      "date": "2026-10-25",
      "source": "bluesky",

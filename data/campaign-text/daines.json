@@ -2,14 +2,38 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "daines",
  "name": "Steve Daines",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://www.stevedaines.com/"
  ],
  "years": [
+  2020,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.stevedaines.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-03",
+    "url": "https://web.archive.org/web/20201103195630/https://www.stevedaines.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201103195630/https://www.stevedaines.com/",
+     "original": "https://www.stevedaines.com/",
+     "date": "2020-11-03",
+     "title": "Steve Daines for U.S. Senate | SteveDaines.com",
+     "text": "## Meet Steve Daines\nSteve Daines is a fifth generation Montanan, a lifelong sportsman, a father of four, and Cindy's husband, serving the people of Montana in the U.S. Senate. Steve is committed to putting Montana first as he works to bring real change to Washington and fights for common sense solutions. Learn More.\nWashington is broken but together we can fix it. Help now:"
+    }
+   ],
+   "unread": [
+    "the list of stevedaines.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2026,
    "electionDay": "2026-11-03",

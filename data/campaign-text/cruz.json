@@ -2,15 +2,31 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "cruz",
  "name": "Ted Cruz",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://www.tedcruz.org/"
  ],
  "years": [
+  2018,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.tedcruz.org/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-04",
+    "url": "https://web.archive.org/web/20181104081541/https://www.tedcruz.org/"
+   },
+   "pages": [],
+   "unread": [
+    "the list of tedcruz.org's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2024,
    "electionDay": "2024-11-05",

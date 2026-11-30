@@ -2,14 +2,66 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "lummis",
  "name": "Cynthia M. Lummis",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://www.lummisforwyoming.com/"
  ],
  "years": [
+  2016,
+  2020,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.lummisforwyoming.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-10-27",
+    "url": "https://web.archive.org/web/20161027172736/http://www.lummisforwyoming.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161027172736/http://www.lummisforwyoming.com/",
+     "original": "http://www.lummisforwyoming.com/",
+     "date": "2016-10-27",
+     "title": "lummisforwyoming.com - Registered at Namecheap.com",
+     "text": "This domain is registered at Namecheap\nThis domain was recently registered at Namecheap. Please check back later!\nThis domain is registered at Namecheap\nThis domain was recently registered at Namecheap. Please check back later!\n2016 Copyright. All Rights Reserved.\nThe Sponsored Listings displayed above are served automatically by a third party. Neither Parkingcrew nor the domain owner maintain any relationship with the advertisers."
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.lummisforwyoming.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-01",
+    "url": "https://web.archive.org/web/20201101102014/https://www.lummisforwyoming.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201101102014/https://www.lummisforwyoming.com/",
+     "original": "https://www.lummisforwyoming.com/",
+     "date": "2020-11-01",
+     "title": "Cynthia Lummis – Conservative for U.S. Senate",
+     "text": "Conservative for U.S. Senate\n## CYNTHIA LUMMIS IS BACK. AT A TIME WHEN WYOMING NEEDS STRONG, NO-NONSENSE, CONSERVATIVE LEADERSHIP, CYNTHIA’S RUNNING TO SERVE AS AN UNWAVERING VOICE FOR WYOMING’S PEOPLE.\nCynthia served Wyoming as a principled and conservative Republican in the U.S. House of Representatives for eight years. She fought day in and day out to protect Wyoming’s interests – even when it meant bucking the moderate leadership of her own party. However, she doesn’t believe in staying in office too long and after successfully working to reduce wasteful government spending on the powerful House Appropriations Committee, stop the government’s infringement on our civil liberties, protect the rights of the unborn and stand up for our Second Amendment, Cynthia returned to Wyoming.\n## Cynthia Lummis’ Senate To-Do List.\nCynthia Lummis is running for the U.S. Senate to work alongside the President to get things done:\n- Build the wall on our southern border and defund sanctuary cities\n- Uphold the Constitution and defend the Second Amendment\n- Fight for religious freedom and the rights of the unborn\n- Confirm conservative judges and President Trump’s appointees\n- Stop the socialist agenda and the “Green New Deal”\n- Put America First while ensuring our national defense is the strongest in the world\n## The right voice at the right time.\nDuring her eight years in Congress, Cynthia Lummis proved herself to be a conservative champion:\n- Championed Wyoming’s mineral and energy resources & fought off attacks from the environmental left\n- A+ rating from the NRA\n- 100% voting record with Right to Life\n- Signed & delivered on the ‘No New Tax Pledge’\n- Founding member of the Freedom Caucus\n- Opposed President Obama’s radical agenda more often than any other member of Congress"
+    },
+    {
+     "url": "https://web.archive.org/web/20200927193630/https://www.lummisforwyoming.com/issues/",
+     "original": "https://www.lummisforwyoming.com/issues/",
+     "date": "2020-09-27",
+     "title": "Cynthia on the Issues",
+     "text": "Conservative for U.S. Senate\n## America First\nIn the wake of COVID-19, it is more important than ever that we enact President Trump’s ‘America First’ agenda. While our economy has been rattled by the pandemic, I believe the ‘Great American Comeback’ is just around the corner. To accomplish this, we must:\n- Responsibly re-open our economy;\n- Bring manufacturing and production of critical goods and services back to the United States from China, including critical medical supplies and rare earth minerals;\n- Reduce overly burdensome regulations on business;\n- And continue pro-growth tax policies that enable the private sector, and the jobs and revenues they provide, to thrive.\n## National Debt\nCutting government spending and reducing our national debt are among my top priorities in running for the U.S. Senate. Our staggering national debt has direct and severe consequences for our economy, household incomes and savings, policy decisions, national security and ultimately American exceptionalism. In reality, there is no political will to target specific programs for elimination. There are too many ‘sacred cows’ in every agency. As a result, shaving off a small portion from every agency and program is the only possible way to get people to coalesce and make meaningful gains in reducing spending and balancing the budget.\nAs a member of the House Appropriations Committee, I stood up to moderate leadership of my own party to push back against overspending. In the U.S. Senate, I will continue to be a fierce budget hawk and work tirelessly to cut spending and reduce the national debt.\n## Energy\nBe it coal, oil, natural gas, uranium or renewables, Wyoming has it all. We are the energy state and during my eight years serving in the U.S. House of Representatives, I was proud to be a dedicated champion of Wyoming’s mineral and energy resources. Should I be elected to the U.S. Senate, among my top priorities are:\n- Implementing recommendations of the President's Nuclear Fuel Working Group and Senator John Barrasso’s American Nuclear Infrastructure Act to revitalize domestic uranium mining;\n- Advancing the research and promotion of carbon capture technologies and coal-derived carbon products;\n- Enabling the export of Powder River Basin coal through western ports;\n- And ensuring fair, transparent and timely permitting processes within a regulatory framework that is responsive to industry.\n## Agriculture\nAs a lifelong rancher, I understand firsthand the impact volatility in our markets is having on Wyoming producers. COVID-19 has exposed the soft underbelly in our supply chain and we must take immediate steps to protect both producers and consumers. First, we have to make it so state-inspected plants can put meat in interstate commerce. Right now, meat must be processed at a USDA inspected plant in order to be able to sell across state lines. This is a ridiculous rule when state-inspected plants can do this safely and efficiently. Gigantic packers that have a concentration within the industry prevented us all from marketing our livestock when COVID-19 hit. As a result, we have a tremendous backlog of livestock on the hoof that we cannot get processed.\nAnother thing the COVID-19 pandemic highlighted is the importance of knowing where our food comes from. I’ve long supported Country of Origin Labeling (COOL) and believe it is appropriate for all food. To help Wyoming producers thrive, we must also address aging rural infrastructure, which includes the expansion of broadband, and expand export opportunities around the globe.\n## Healthcare\nThe high cost of health insurance continues to be a major concern of Wyoming citizens, and a significant challenge for small businesses. I support a number of measures that will help drive down costs while improving access to quality care and services. This includes:\n- Expanding opportunities for cross-state pooling for small businesses, associations and their employees, members and families;\n- Improving transparency in healthcare and prescription drug pricing;\n- Repealing and replacing Obamacare;\n- Fostering innovation and advancements in telehealth\n## Protecting Civil Liberties\nThe liberties guaranteed to each and every one of us in the United States Constitution must be protected. In the U.S. House of Representatives, I was a staunch defender of the Constitution and proud to be a founding member of the House Freedom Caucus. I garnered at A+ rating from the National Rifle Association and a 100% voting record with Right to Life.\nIn the race for U.S. Senate, I’m proud to be endorsed by many individuals and conservative organizations, including:\n- National Rifle Association (NRA)\n- Gun Owners of America\n- Susan B. Anthony List (a pro-life advocacy organization)\n- FreedomWorks for America\n- Club for Growth\n- Protect Freedom PAC"
+    }
+   ],
+   "unread": [
+    "the list of lummisforwyoming.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2026,
    "electionDay": "2026-11-03",

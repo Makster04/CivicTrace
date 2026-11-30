@@ -8,10 +8,34 @@
   "https://www.schatzforcongress.com/"
  ],
  "years": [
+  2016,
   2022,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.brianschatz.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-10-28",
+    "url": "https://web.archive.org/web/20161028234608/http://brianschatz.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161028234608/http://brianschatz.com/",
+     "original": "http://brianschatz.com/",
+     "date": "2016-10-28",
+     "title": "Brian Schatz for Senate",
+     "text": "Join Team Schatz Today!"
+    }
+   ],
+   "unread": [
+    "the list of brianschatz.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

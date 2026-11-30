@@ -2,15 +2,120 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "wyden",
  "name": "Ron Wyden",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://www.standtallforamerica.com/"
  ],
  "years": [
+  2016,
   2022,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.standtallforamerica.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-11-07",
+    "url": "https://web.archive.org/web/20161107131236/https://www.standtallforamerica.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161107131236/https://www.standtallforamerica.com/",
+     "original": "https://www.standtallforamerica.com/",
+     "date": "2016-11-07",
+     "title": "Wyden for Senate",
+     "text": "## COUNT ME IN!\ndiv\" data-cycle-pager=\"#custom-pager\" data-cycle-prev=\".cycle-prev\" data-cycle-next=\".cycle-next\" data-cycle-swipe=true data-cycle-swipe-fx=scrollHorz>\n## What's new\nOctober 29, 2016\n## Meet Ron Wyden\n## Connect with Ron"
+    },
+    {
+     "url": "https://web.archive.org/web/20161019171013/https://www.standtallforamerica.com/issues/",
+     "original": "https://www.standtallforamerica.com/issues/",
+     "date": "2016-10-19",
+     "title": "Issues | Wyden for Senate",
+     "text": "## Issues\nSee where Ron stands on these issues:\n## What's new\n## Meet Ron Wyden\n## Connect with Ron"
+    },
+    {
+     "url": "https://web.archive.org/web/20161019171020/https://www.standtallforamerica.com/issues/jobs-economy/",
+     "original": "https://www.standtallforamerica.com/issues/jobs-economy/",
+     "date": "2016-10-19",
+     "title": "Jobs & Economy | Wyden for Senate",
+     "text": "## Supporting Oregon Families\nToo many middle-class families in Oregon are hurting. In urban areas, the cost of living is skyrocketing, while rural areas struggle to create and retain jobs. Ron is focused squarely on promoting policies that create jobs, grow paychecks, and improve the economic security of Oregon families. That means overhauling the tax code to promote growth and investment, making trade more fair and opening markets for goods made in Oregon, investing in clean energy produced in Oregon, and promoting innovation in every sector from tech to agriculture.\nRon is fighting against special interest tax loopholes and for a tax system where big corporations have to play by the same rules as everyday Americans.\n## Education\nRon is working to bring down the cost of college, relieve the crushing load of student debt. As a first step he passed a permanent extension of the American Opportunity Tax Credit last December, offering families a helping hand with college costs. He believes in making sure every child has access to a quality K-12 education, and is working with Oregon leaders to attack Oregon’s low graduation rates. Ron worked hard to replace No Child Left Behind with a better approach that empowers teachers and parents, and supports schools.\n## Digital Economy & Internet Freedom\nFew members of Congress have been as involved in protecting the internet from over-regulation, over-taxation and monopolization as Ron Wyden.\nTwo decades ago, Ron authored a critical provision of the Communications Decency Act that has allowed websites that rely on user-generated content, like Facebook, Twitter, and YouTube to develop without fear of lawsuits. He wrote the Internet Tax Freedom Act that protects internet access and services from multiple, burdensome taxes at every level of government. Recently, Ron has been on the front lines of the fight to enshrine net neutrality and defend a free and open internet. He stands up to big cable companies to ensure that the internet remains affordable and accessible to everyone, both consumers and providers of new and innovative services.\nRon believes in an open internet that allows all Americans the freedom to speak, learn and innovate online.\n## Fighting Climate Change & Protecting Clean Air, Water, and Land\nClimate change poses a grave danger to all of us, whether we live in urban or rural places. Ron is known for forging consensus among Oregonians, including conservationists, farmers and ranchers, large and small business, and all those who enjoy our special places and the great outdoors. Together, we can combat climate change and protect Oregon’s unique, beautiful environmental treasures for generations to come.\n## What's new\n## Meet Ron Wyden\n## Connect with Ron"
+    },
+    {
+     "url": "https://web.archive.org/web/20161019171227/https://www.standtallforamerica.com/issues/health-care/",
+     "original": "https://www.standtallforamerica.com/issues/health-care/",
+     "date": "2016-10-19",
+     "title": "Health Care | Wyden for Senate",
+     "text": "## Not just for the healthy & the wealthy\nRon believes access to quality health care is a right for all Americans. Throughout his career in Congress, Ron has fought to expand health coverage to uninsured families, support reproductive health care, expand Medicare and Medicaid, and defend Medicare against relentless attacks and attempts to dismantle the program.\n## Women’s Reproductive Rights\nRon has always defended women’s health care and reproductive rights. He has fought back against the relentless attacks on Planned Parenthood. Politicians have no place between a woman and her doctor, and Ron will always stand up to the extremists trying to take away access to health care and reproductive services.\n## What's new\n## Meet Ron Wyden\n## Connect with Ron"
+    },
+    {
+     "url": "https://web.archive.org/web/20161019171411/https://www.standtallforamerica.com/issues/equality/",
+     "original": "https://www.standtallforamerica.com/issues/equality/",
+     "date": "2016-10-19",
+     "title": "Equality | Wyden for Senate",
+     "text": "## LGBT Equality\nRon is a lifelong ally of the LGBT community and has fought for years to expand protections against LGBT discrimination on the job, in public accommodations, and housing. In 1996, Ron was one of the first U.S. Senators to declare his support for marriage equality. He was one of just 14 senators to vote against The Defense of Marriage Act (DOMA). Now that the freedom to marry is protected nationwide, Ron used his position as Chairman of the Finance Committee to ensure that the tax code treated the community equally and Ron is fighting to pass the Equality Act, because every person deserves equal protection under the law, no matter who they love or how they identify.\nTo shed light on discrimination in higher education, Ron fought to make public the names of institutions that receive religious exemptions from Title IX that can be used to discriminate against women and transgender students and employees.\nRon fights for women and families' economic futures by supporting equal pay for equal work, access to affordable health care, and policies that help make strong families and support women in the workplace like paid sick and maternity leave.\n## Women’s Reproductive Rights\nRon has always defended women’s health care and reproductive rights. He has fought back against the relentless attacks on Planned Parenthood. Politicians have no place between a woman and her doctor, and Ron will always stand up to the extremists trying to take away access to health care and reproductive services.\n## What's new\n## Meet Ron Wyden\n## Connect with Ron"
+    },
+    {
+     "url": "https://web.archive.org/web/20161019171420/https://www.standtallforamerica.com/issues/national-security/",
+     "original": "https://www.standtallforamerica.com/issues/national-security/",
+     "date": "2016-10-19",
+     "title": "America’s Place in the World | Wyden for Senate",
+     "text": "## America’s Place in the World\nRon believes that America must lead the world by building consensus, promoting human rights, and tackling climate change.\nIn trade, America can create prosperity at home by leveling the playing field for American businesses and workers so that we can make things here and sell them around the world.\nRon was one of just 23 U.S. Senators to vote against the war in Iraq and has worked for years to resolve conflicts and bring peace to the Middle East.\n## What's new\n## Meet Ron Wyden\n## Connect with Ron"
+    },
+    {
+     "url": "https://web.archive.org/web/20161019185501/https://www.standtallforamerica.com/issues/seniors/",
+     "original": "https://www.standtallforamerica.com/issues/seniors/",
+     "date": "2016-10-19",
+     "title": "Seniors | Wyden for Senate",
+     "text": "## Seniors\nRon began his career as co-founder of Oregon’s Gray Panthers and organizing legal services for the elderly, and has never let up in the fight to protect seniors and promote policies that help seniors live fulfilling, healthy, independent lives.\n## Medicare\nFrom defending the Medicare guarantee to enacting the “Independence at Home” program to fighting for affordable prescription drugs, Ron is always on the front lines in the fight for our seniors. He is currently leading a bipartisan initiative in the Senate to update Medicare so that it can better address chronic conditions like diabetes and Alzheimer’s while providing better care and improving the security of the program.\n## Social Security\nSocial Security is the most successful government program in our country’s history and keeps millions of our most vulnerable members of society out of poverty every year. That’s why Ron has spent his career fighting efforts to privatize or dismantle Social Security and is committed to strengthening and protecting the program for future generations.\nBecause women earn only 78 cents for every dollar their male counterparts earn and they are more likely to be out of the workforce or to have breaks in employment, their savings often lag behind, making Social Security all the more critical. Ron is currently exploring proposals to close the gender gap in retirement income.\n## What's new\n## Meet Ron Wyden\n## Connect with Ron"
+    },
+    {
+     "url": "https://web.archive.org/web/20161019172002/https://www.standtallforamerica.com/issues/veterans/",
+     "original": "https://www.standtallforamerica.com/issues/veterans/",
+     "date": "2016-10-19",
+     "title": "Standing up for our veterans | Wyden for Senate",
+     "text": "## Standing up for our veterans\nThe American people have a covenant with our veterans – one that Ron believes we are duty-bound to keep.\nThroughout his career, Ron has worked to honor the sacrifices of our veterans by promoting veterans hiring, fixing the problems at the VA, giving veterans access to greater health care choices, and making sure that mental health and suicide prevention services are made readily available to those returning from combat.\nRon has particularly fought to ensure that members of the Guard and Reserve receive the same benefits as all other combat veterans.\n## What's new\n## Meet Ron Wyden\n## Connect with Ron"
+    },
+    {
+     "url": "https://web.archive.org/web/20161019172516/https://www.standtallforamerica.com/issues/beerciderwine/",
+     "original": "https://www.standtallforamerica.com/issues/beerciderwine/",
+     "date": "2016-10-19",
+     "title": "Standing up for Oregon's breweries, cideries, and wineries (and more than a few jobs) | Wyden for Senate",
+     "text": "## Standing up for Oregon's breweries, cideries, and wineries (and more than a few jobs)\nOregon is world-famous for the hundreds of small craft breweries, cideries, and wineries in our state. In addition to making great beer, cider, and wine, these industries support nearly 50,000 Oregon jobs.\nBut when the federal government has had one too many , Senator Wyden listens to Oregonians -- and takes action for Oregon. Again and again and again.\nCheck it out:\nWhen the federal government tried to make wine growlers illegal, Senator Wyden led the fight to make sure Oregon wineries were heard. Learn more.\nWhen the federal government tried to stop brewers from sending their spent grain to farmers for cattle feed, Senator Wyden pressed the FDA to back down. Learn more.\nWhen cideries noticed that certain hard ciders would get taxed much higher than other hard ciders, Senator Wyden authored the CIDER Act which became law to make cider taxes more predictable. Learn more.\nBy listening to and standing up for Oregon's breweries, cideries, and wineries, Senator Wyden is defending Oregon jobs, creating markets for Oregon farmers, and helping Oregonians enjoy the best of Oregon.\n## What's new\n## Meet Ron Wyden\n## Connect with Ron"
+    },
+    {
+     "url": "https://web.archive.org/web/20161019190041/https://www.standtallforamerica.com/issues/cideract/",
+     "original": "https://www.standtallforamerica.com/issues/cideract/",
+     "date": "2016-10-19",
+     "title": "Standing up for Oregon's cideries (and more than a few jobs) | Wyden for Senate",
+     "text": "## Standing up for Oregon's cideries (and more than a few jobs)\nOregon is world-famous for the hundreds of small craft breweries, cideries, and wineries in our state. In addition to making great beer, cider, and wine, these industries support nearly 50,000 Oregon jobs.\nBut when cideries told Senator Wyden that certain hard ciders would get taxed much higher than other hard ciders, he listened to local cideries and orchardists -- and stood up for Oregon's small businesses.\nHere's the deal: Yeast does the work of turning sugar into alcohol -- but the fermentation process is unpredictable.\nAnd, according to the Portland Business Journal, \"under the old rules, ciders that were too high in alcohol content or past a certain level of carbonation would be taxed at a rate as much as 15 times higher than normal.\"\nAnd when taxes spike like that, costs for cideries -- and prices for cider lovers -- are unpredictable.\nSenator Wyden took action, leading the way and passing the CIDER Act:\nCideries no longer have to risk being taxed at a higher rate when fermentation takes an unexpected turn.\n\"When I joined the NW Cider Association I was the 11th member. Now there are 72,” said Reverend Nat's owner Nat West. “This kind of legislation is obviously really important for me as a producer, but it’s even more important for consumers as it let’s them have the cider that they want to drink, not just the ciders that make the best tax sense.”\nOregon cideries can continue to experiment and make the best hard cider they can. Cider lovers can enjoy the fruits of their labor. And Oregon's fruit producers will continue to find strong markets for their fruit.\nAnd everyone wins.\n## What's new\n## Meet Ron Wyden\n## Connect with Ron"
+    },
+    {
+     "url": "https://web.archive.org/web/20161019190030/https://www.standtallforamerica.com/issues/growlers/",
+     "original": "https://www.standtallforamerica.com/issues/growlers/",
+     "date": "2016-10-19",
+     "title": "Standing up for Oregon's wineries (and more than a few jobs) | Wyden for Senate",
+     "text": "## Standing up for Oregon's wineries (and more than a few jobs)\nOregon is world-famous for the hundreds of small craft breweries, cideries, and wineries in our state. In addition to making great beer, cider, and wine, these industries support nearly 50,000 Oregon jobs.\nBut when the federal government tried to make wine growlers illegal, Senator Wyden listened to local wineries and wine shops -- and stood up for Oregon's small businesses.\nThat threw a wrench into what has become a quick trend -- expanding the beer growler fad into local pinots and rieslings. Suddenly, store and restaurant owners were faced with new fees and regulations they hadn’t counted on...\nU.S. Sen. Ron Wyden, D-Ore., spearheaded a united effort among the Oregon delegation.\nAnd it worked:\nWine growlers are back in business in Oregon.\nOn Friday, U.S. Sen. Ron Wyden, D-Ore., announced that the federal Alcohol and Tobacco Tax and Trade Bureau had backed off a previous ruling that selling wine in refillable containers was illegal unless a business had a bottling license.\n\"I saw this as an example where a federal agency simply has not kept up with the times and is out of touch,\" Wyden said at a news conference held in a Southeast Portland wine shop.\nOregon wine drinkers can continue to enjoy the convenience of wine growlers. Local wineries and grape farmers can expand their businesses.\nAnd everyone wins.\n## What's new\n## Meet Ron Wyden\n## Connect with Ron"
+    },
+    {
+     "url": "https://web.archive.org/web/20161019190037/https://www.standtallforamerica.com/issues/spentgrain/",
+     "original": "https://www.standtallforamerica.com/issues/spentgrain/",
+     "date": "2016-10-19",
+     "title": "Standing up for Oregon's breweries (and more than a few jobs) | Wyden for Senate",
+     "text": "## Standing up for Oregon's breweries (and more than a few jobs)\nOregon is world-famous for the hundreds of small craft breweries, cideries, and wineries in our state. In addition to making great beer, cider, and wine, these industries support nearly 50,000 Oregon jobs.\nBut when the federal government tried to stop brewers from sending their spent grain to farmers for cattle feed, Senator Wyden listened to local farmers and brewers -- and stood up for Oregon's small businesses.\nBreweries in Central Oregon produce millions of pounds of spent grain a year, most of which they sell to local ranchers as an inexpensive source of food for their cattle. In some cases, the ranchers sell their beef back to the pubs. ...\n“The alliance between one of Oregon’s oldest industries, agriculture, and one of the newest, craft beer, is at risk of being torn apart by federal regulators,” Wyden said.\nAnd it worked:\nThe FDA reversal was welcomed by breweries nationwide, including in Oregon.\nSen. Ron Wyden, D-Ore., who pressed the FDA to back down on the proposal in April, joined brewers on Friday in welcoming the reversal, saying \"Oregon brewers selling or even giving spent grains to Oregon farmers would no longer face the threat of a last call.\"\nOregon breweries can continue to ship their spent grain to cattle farmers (not landfills). Farmers have a reliable source of quality feed. Beer lovers everywhere can enjoy their beer knowing that farmers and brewers are working together to reduce waste and keep costs low.\nAnd everyone wins.\n## What's new\n## Meet Ron Wyden\n## Connect with Ron"
+    },
+    {
+     "url": "https://web.archive.org/web/20151013114207/http://www.standtallforamerica.com:80/petition/stand-up-for-net-neutrality/",
+     "original": "http://www.standtallforamerica.com:80/petition/stand-up-for-net-neutrality/",
+     "date": "2015-10-13",
+     "title": "Stand up for net neutrality! | Wyden for Senate",
+     "text": "Wyden for Senate - http://www.standtallforamerica.com\n## Stand up for net neutrality!\nThe FCC recently passed the strongest rules yet protecting net neutrality, but it didn’t take long for the other side to double down.\nLegislation is pending in Congress that would roll back the victories we’ve won and undo the net neutrality we enjoy today.\nWe’ve come too far to go back , and the future of innovation is on the line.\nSign our petition to Congress and let everyone know that net neutrality is here to stay.\n## To the U.S. Congress:\nWe fought hard for the net neutrality rules in place today, and we aren’t going back.\nPlease – reject the so-called “Internet Freedom Act” and all efforts to undo net neutrality. The future of innovation requires a free and open internet!\n* required fields\n## What's new\nSeptember 20, 2015\nSeptember 13, 2015\nSeptember 9, 2015\nSeptember 4, 2015\nAugust 16, 2015\nJuly 31, 2015\n## Meet Ron Wyden\n## Connect with Ron"
+    }
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",
@@ -159,10 +264,14 @@
      "date": "2026-07-14",
      "title": "America’s Place in the World | Wyden for Senate",
      "text": "## America’s Place in the World\nRon believes that America must lead the world by building consensus, promoting human rights, and tackling the climate crisis.\nIn trade, America can create prosperity at home by leveling the playing field for American businesses and workers so that we can make things here and sell them around the world.\nRon was one of just 23 U.S. Senators to vote against the war in Iraq and has worked for years to resolve conflicts and bring peace to the Middle East.\nRon believes America plays an important role and has a moral obligation to welcome those fleeing persecution from other countries and seeking refuge in the United States. Immigrants strengthen our nation and Ron supports policies that would end the atrocities of separating families and other inhumane actions taken by the White House.\n## What's new\nJune 20, 2026\nTrump’s anti-choice propaganda website\nJune 18, 2026\nTrump’s election interference\nJune 12, 2026\nTrump wants a special set of rules for himself and his family\nJune 9, 2026\nWe can’t give Trump this spying power\nMay 26, 2026\nTrump is waging a shadow war on reproductive rights\nMay 9, 2026\nScience and privacy over politics\n## Meet Ron Wyden\n## Connect with Ron"
+    },
+    {
+     "url": "https://web.archive.org/web/20261019214413/https://www.standtallforamerica.com/issues/voting-elections/",
+     "original": "https://www.standtallforamerica.com/issues/voting-elections/",
+     "date": "2026-10-19",
+     "title": "Voting and Elections | Wyden for Senate",
+     "text": "## Securing America's Elections\nRon has fought tirelessly to sound the alarm on the need to secure America’s elections from hacking and foreign interference. Since the 2016 election, Ron has pushed for the passage of his Protecting American Votes and Elections (PAVE) Act, which would mandate the use of hand-marked paper ballots, and risk-limiting audits for all federal elections. These are two significant steps that election security experts agree are vital for securing America’s elections.\n## Fighting Voter Suppression and Safeguarding the Right to Vote for All\nIn 2017, Ron introduced comprehensive legislation to expand Oregon-style Vote-by-Mail nationwide. Oregon is 1 of only 4 states in the U.S. using a Vote-by-Mail system, which has helped to increase voter participation rates and expanded access to voting for the disabled and seniors across the state.\nRon believes that the right -- and the duty -- to vote belongs to every American. He will continue fighting against all voter suppression efforts, and for the passage of legislation through Congress that will make it easier and more convenient for all Americans to cast their ballot.\n## What's new\nOctober 8, 2026\nAnother Trump SCOTUS seat?\nOctober 8, 2026\nData centers on public lands? Hell no\nOctober 2, 2026\nA year ago, Trump tried to invade my hometown. We beat him.\nSeptember 26, 2026\nKeeping the “Public” in Public Lands\nSeptember 17, 2026\nThe Constitution is not a ‘choose your own adventure’\nSeptember 7, 2026\nDid you know Oregon was the first state to recognize Labor Day?\n## Meet Ron Wyden\n## Connect with Ron"
     }
-   ],
-   "unread": [
-    "the list of standtallforamerica.com's saved pages"
    ],
    "posts": [
     {

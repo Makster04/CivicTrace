@@ -2,15 +2,141 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "rosen",
  "name": "Jacky Rosen",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://www.rosenfornevada.com/"
  ],
  "years": [
+  2016,
+  2018,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.rosenfornevada.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-11-07",
+    "url": "https://web.archive.org/web/20161107035108/http://www.rosenfornevada.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161107035108/http://www.rosenfornevada.com/",
+     "original": "http://www.rosenfornevada.com/",
+     "date": "2016-11-07",
+     "title": "Jacky Rosen for Congress | Nevada 3rd | Homepage",
+     "text": "## Join Jacky\nIf you've stored your info with ActBlue Express , we'll process your contribution instantly:\n## Jacky Rosen\nDemocrat for Congress\n“I have been proud to call Southern Nevada home for more than 35 years. Through that time, I built my career as a computer software developer, raised a family, cared for my aging parents and served our community through work I am extremely proud of. I love Southern Nevada and I want to see us grow and thrive, but there are serious challenges holding us back. Our economy is growing, but there are still too few good paying jobs and incomes are not keeping up with the cost of living. We are failing our children with low standards of education and unacceptable graduation rates. We are failing our seniors as the cost of living increases and they can not afford to retire. We are failing in so many ways to carefully plan to protect and provide for our future.\nI'm running for Congress because I feel that we can take these challenges and turn them into opportunities. Opportunities to invest in solar and renewable energy, protect our environment and reduce utility bills. Opportunities to improve our education, creating a prepared workforce to attract businesses and professionals to come and invest in our community. Opportunities to protect our seniors and their retirement. We need innovation and investment in our community to create a place for our families not to just survive, but to thrive.Congress has just not been listening to the voices of the real people here in Southern Nevada. I look forward to going out, meeting everyone and listening to what matters most to you and bringing your voices...your stories...your concerns to Washington. That's what our community deserves. That's what I plan to do. ”\n## Latest News from the Trail\nSuch an honor to help welcome @ GabbyGiffords to Nevada & remind volunteers that we need leaders to stand up against… twitter.com/i/web/status/7…\nHad a great time at AAPI Victory Fund's community action event last night at United Way. AAPI voters will help deci… twitter.com/i/web/status/7…\n.@ DannyTarkanian tried to alter a photo of my friend & supporter Sara Denton to attack me. Read her statement: rosenfornevada.com/news/entry/sta… # NV03\n# NV03 voters are facing a stark choice for Congress. We have just 2 days left of early vote — make your voice heard… twitter.com/i/web/status/7…\nI've been lucky to call NV home for nearly 40 years. I hope everyone across the district had an amazing # NevadaDay (and a happy Halloween!)\nCouldn't wait until Nov. 8! I voted early today with my husband Larry, daughter Miranda & hardworking campaign team… twitter.com/i/web/status/7…\n.@ Carpenters1977 have had my back from the beginning & I’m going to have their back in Washington. Great rally with… twitter.com/i/web/status/7…\nWhat an honor to welcome @ JoeBiden to # NV03 today — he's dedicated his life to protecting women, building alliances… twitter.com/i/web/status/7…\nICYMI: I sat down with @KNPR to talk about why I'm running for # NV03 & being on an all-female ticket. Listen here: knpr.org/knpr/2016-07/c…\nDoes Danny agree w/ @ WayneRoot that Trump didn't assault women b/c he's \"one of the handsomest billionaires\"? # NV03 rosenfornevada.com/news/entry/doe…"
+    },
+    {
+     "url": "https://web.archive.org/web/20161020132656/http://www.rosenfornevada.com:80/issues/entry/creating-good-paying-jobs",
+     "original": "http://www.rosenfornevada.com:80/issues/entry/creating-good-paying-jobs",
+     "date": "2016-10-20",
+     "title": "Jacky Rosen for Congress | Nevada 3rd | Issues | Creating Good-Paying Jobs",
+     "text": "## Creating Good-Paying Jobs\nIssues >> Creating Good-Paying Jobs\nIn Congress, Jacky Rosen will work hard to foster job creation and invest in things that create jobs - like our energy and transportation infrastructure, public and technical schools, and high-tech research. As a computer programmer, Jacky spent her career trying to help people work smarter, not harder, and getting rid of inefficiency. She’ll work to cut wasteful spending, get rid of outdated and burdensome regulations, and fight fraud.\nJacky will work to expand access to capital so our small businesses can grow and thrive. She will also fight to raise the minimum wage from a poverty wage to a livable wage, so that working families can make ends meet.\nJacky supports making higher education more affordable, whether that be advanced skills-training, apprenticeship programs, community college, or a college degree. She’ll work to lower interest rates on student debt, make tuition affordable for working families, and ensure that students have access to the education that will prepare them for the jobs of the future."
+    },
+    {
+     "url": "https://web.archive.org/web/20161108141352/http://www.rosenfornevada.com:80/issues/entry/immigration-reform",
+     "original": "http://www.rosenfornevada.com:80/issues/entry/immigration-reform",
+     "date": "2016-11-08",
+     "title": "Jacky Rosen for Congress | Nevada 3rd | Issues | Immigration Reform",
+     "text": "## Immigration Reform\nIssues >> Immigration Reform\nJacky Rosen supports comprehensive immigration reform with an earned pathway to citizenship. Only through comprehensive reform can we secure our borders, find and deport criminals, and bring millions of undocumented immigrants out of the shadows and into our economy. Passing immigration reform legislation would create thousands of jobs in Nevada, grow our local economy and improve the finances of programs like Social Security. Jacky will fight for immigration reform that stays true to our American values and maintains America’s position as a beacon of liberty, hope, and opportunity across the world."
+    },
+    {
+     "url": "https://web.archive.org/web/20161020133343/http://www.rosenfornevada.com:80/issues/entry/keeping-america-safe-secure",
+     "original": "http://www.rosenfornevada.com:80/issues/entry/keeping-america-safe-secure",
+     "date": "2016-10-20",
+     "title": "Jacky Rosen for Congress | Nevada 3rd | Issues | Keeping America Safe & Secure",
+     "text": "## Keeping America Safe & Secure\nIssues >> Keeping America Safe & Secure\nJacky Rosen knows that the first job of the United States government is to keep Americans safe from foreign and domestic threats. In Congress, she will fight to keep our military strong and invest in our capacity to fight terrorism at home and abroad. She will promote strong leadership by the United States in international affairs, standing strong with our allies, and taking the security threats from ISIS, Iran, and North Korea seriously.\nJacky will be a leader in Congress to strengthen our alliance with the state of Israel, our closest ally and a bastion of democracy in the Middle East. She’ll work to strengthen our NATO alliance, and demand that China stop manipulating its currency. She’ll work to make America economically secure, by opposing bad trade deals and insisting on a level playing field in international trade, where American companies and American workers can compete fairly and succeed."
+    },
+    {
+     "url": "https://web.archive.org/web/20161106155208/http://www.rosenfornevada.com:80/issues/entry/protecting-our-community",
+     "original": "http://www.rosenfornevada.com:80/issues/entry/protecting-our-community",
+     "date": "2016-11-06",
+     "title": "Jacky Rosen for Congress | Nevada 3rd | Issues | Protecting Our Community",
+     "text": "## Protecting Our Community\nIssues >> Protecting Our Community\nJacky Rosen supports commonsense gun safety legislation including universal background checks on gun sales, closing the terror loophole, and closing gaps that allow domestic abusers to purchase firearms. She’ll work to keep our community safe, combat human sex trafficking, and secure our infrastructure and airports from outside threats — including cyber-attacks.\nJacky opposes dangerous efforts to resurrect the proposal to turn Yucca Mountain into a nuclear waste dump. This will threaten our community and our tourism industry. Jacky will work across the aisle to make sure that this proposal remains dead."
+    },
+    {
+     "url": "https://web.archive.org/web/20161020140554/http://www.rosenfornevada.com:80/issues/entry/protecting-womens-rights-and-health-care",
+     "original": "http://www.rosenfornevada.com:80/issues/entry/protecting-womens-rights-and-health-care",
+     "date": "2016-10-20",
+     "title": "Jacky Rosen for Congress | Nevada 3rd | Issues | Protecting Women’s Rights and Health Care",
+     "text": "## Protecting Women’s Rights and Health Care\nIssues >> Protecting Women’s Rights and Health Care\nWhen Jacky started her career in technology, she had to work a second job as a member of the Culinary Workers Union to make ends meet. Early in her career, she experienced pay discrimination, when her superiors provided larger raises to male colleagues. In Congress, Jacky will be a champion for women, and she will fight to ensure they get equal pay for equal work. She supports making childcare more affordable and accessible for working families and promoting young girls’ interest in STEAM (Science, Technology, Engineering, Arts and Math) education.\nJacky believes that women’s health care decisions are personal, and that government has no place getting between a woman and her doctor. She’ll oppose any effort to defund Planned Parenthood, or restrict women’s ability to make their own health care and contraception decisions."
+    },
+    {
+     "url": "https://web.archive.org/web/20161020140655/http://www.rosenfornevada.com:80/issues/entry/standing-up-for-our-seniors",
+     "original": "http://www.rosenfornevada.com:80/issues/entry/standing-up-for-our-seniors",
+     "date": "2016-10-20",
+     "title": "Jacky Rosen for Congress | Nevada 3rd | Issues | Standing Up for Our Seniors",
+     "text": "## Standing Up for Our Seniors\nIssues >> Standing Up for Our Seniors\nJacky Rosen stepped away from her career to take care of her aging parents and in-laws, serving as a caretaker when they suffered through dementia and cancer. She’ll fight for every American to have a dignified retirement, and to protect Social Security and Medicare for those retiring today and generations to come. Jacky opposes extreme proposals like privatizing Social Security or turning Medicare into a voucher program. These programs are promises to our seniors, and she’ll work to find solutions that allow us to keep that promise without cutting benefits or raising the retirement age."
+    },
+    {
+     "url": "https://web.archive.org/web/20161020142037/http://www.rosenfornevada.com:80/issues/entry/supporting-our-veterans",
+     "original": "http://www.rosenfornevada.com:80/issues/entry/supporting-our-veterans",
+     "date": "2016-10-20",
+     "title": "Jacky Rosen for Congress | Nevada 3rd | Issues | Supporting Our Veterans",
+     "text": "## Supporting Our Veterans\nIssues >> Supporting Our Veterans\nWe have a duty to take care of our veterans after they’ve put their lives on the line to protect this nation. Jacky’s husband is a radiologist, and he left his private practice to serve our veterans at the local VA hospital. For the last ten years, he’s seen their struggles almost every day.\nToo many veterans in Nevada struggle with a bureaucratic system and wait too long for care and benefits they’ve earned. Jacky will work to get rid of red tape that creates problems, increase accountability and stand up against extreme efforts to privatize the VA system."
+    },
+    {
+     "url": "https://web.archive.org/web/20160709071042/http://action.rosenfornevada.com:80/page/s/stand-up-for-our-seniors?",
+     "original": "http://action.rosenfornevada.com:80/page/s/stand-up-for-our-seniors?",
+     "date": "2016-07-09",
+     "title": "Stand Up for our Seniors | action.rosenfornevada.com",
+     "text": "denounce the House GOP’s latest attack on our seniors\n* denotes required field\nLast week House Republicans endorsed a shameless ploy to allow Wall Street bankers to prey on seniors.\nSeniors here in Southern Nevada have worked hard their entire lives to save for retirement and deserve the best financial advice possible.\nJoin Jacky to stand up for our seniors. Sign on >>"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.rosenfornevada.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-06",
+    "url": "https://web.archive.org/web/20181106195117/https://rosenfornevada.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181106195117/https://rosenfornevada.com/",
+     "original": "https://rosenfornevada.com/",
+     "date": "2018-11-06",
+     "title": "Jacky Rosen for US Senate | Homepage",
+     "text": "## GO\nBy entering your mobile number, you agree to receive periodic text messages from Rosen for Nevada. Message and data rates may apply. Text STOP to quit or HELP for help. Privacy Policy\n## Join Jacky\nBy entering your mobile number, you agree to receive periodic text messages from Rosen for Nevada. Message and data rates may apply. Text STOP to quit or HELP for help. Privacy Policy\nIf you've stored your info with ActBlue Express , we'll process your contribution instantly:\n## Why I'm Running for Senate\nAs the first in my family to graduate from college, and a computer programmer in a male-dominated industry, I climbed a ladder forged by generations of Americans who worked hard to give me those opportunities. Now I believe it’s our responsibility to strengthen that ladder for our children.\nPresident Trump is trying to pull up the ladder behind him, leaving the middle class stranded while his super-wealthy buddies turn the federal government into a source of enrichment for themselves. Trump ridicules women, people of color, the LGBTQ community, immigrant families, and anyone who challenges him.\nWith a majority of just two in the Senate, President Trump couldn’t possibly succeed with his hateful far-right agenda without the support of Senator Dean Heller. But instead of standing up to Donald Trump and demanding bipartisan cooperation for the good of the country, Senator Heller voted for Trump's agenda 96 percent of the time in 2017.\n## Latest News from the Trail\nPresident Obama is #ReadyForRosen, and he wants you to make a plan to #RiseNVote for Jacky TODAY. Find a polling place at http://G087qFtqcd http://Fp3mfAykxA\nVote, vote, vote!\nYou won’t have to have any regrets after this is all over. Find a polling place and cast your ballot today &gt;&gt; http://G087qFtqcd http://3TQUvtVMy8\n#RiseNVote, Nevada! Polls are officially open and you can cast your ballot until 7pm. This election is going to come down to the wire – so find a polling place at http://G087qFtqcd, bring a friend, and make your voice heard! http://eGH3VG1c5q\nWe launched this campaign on July 6, 2017. We had a lot of work in front of us, but so many of you stepped up and helped us take on this challenge. Today, I couldn’t be prouder of the movement we’ve built. Let’s leave it all on the field.\nThank you to all these hardworking volunteers helping knock doors and get out the vote. A special shoutout to @Donna_West for hosting, and for your leadership. We couldn't do this without all of you! #RiseNVote http://luDz4NHnda\nSenate control hinges on Nevada, and our race is tied! Give now to flip Nevada and the Senate blue.\nIf you've saved payment information with ActBlue Express, your donation will go through immediately.\nElection Day is Today!"
+    },
+    {
+     "url": "https://web.archive.org/web/20181023204126/https://www.rosenfornevada.com/issues",
+     "original": "https://www.rosenfornevada.com/issues",
+     "date": "2018-10-23",
+     "title": "Jacky Rosen for US Senate | Issues",
+     "text": "## Education\n## Energy & the Environment\n## Government Reform\n## Health Care\n## Immigration\n## Jobs & the Economy\n## Safety & Security\n## Seniors\n## Veterans\n## Women’s Issues"
+    },
+    {
+     "url": "https://web.archive.org/web/20181023204126/https://www.rosenfornevada.com/issues",
+     "original": "https://www.rosenfornevada.com/issues",
+     "date": "2018-10-23",
+     "title": "Jacky Rosen for US Senate | Issues",
+     "text": "## Education\n## Energy & the Environment\n## Government Reform\n## Health Care\n## Immigration\n## Jobs & the Economy\n## Safety & Security\n## Seniors\n## Veterans\n## Women’s Issues"
+    },
+    {
+     "url": "https://web.archive.org/web/20181023204128/https://www.rosenfornevada.com/issues/css/ie-9.css",
+     "original": "https://www.rosenfornevada.com/issues/css/ie-9.css",
+     "date": "2018-10-23",
+     "title": "Jacky Rosen for US Senate | Issues",
+     "text": "## Education\n## Energy & the Environment\n## Government Reform\n## Health Care\n## Immigration\n## Jobs & the Economy\n## Safety & Security\n## Seniors\n## Veterans\n## Women’s Issues"
+    },
+    {
+     "url": "https://web.archive.org/web/20170127154758/http://www.rosenfornevada.com:80/issues/entry/standing-up-for-our-seniors",
+     "original": "http://www.rosenfornevada.com:80/issues/entry/standing-up-for-our-seniors",
+     "date": "2017-01-27",
+     "title": "Jacky Rosen for Congress | Nevada 3rd | Issues | Standing Up for Our Seniors",
+     "text": "## Standing Up for Our Seniors\nIssues >> Standing Up for Our Seniors\nJacky Rosen stepped away from her career to take care of her aging parents and in-laws, serving as a caretaker when they suffered through dementia and cancer. She’ll fight for every American to have a dignified retirement, and to protect Social Security and Medicare for those retiring today and generations to come. Jacky opposes extreme proposals like privatizing Social Security or turning Medicare into a voucher program. These programs are promises to our seniors, and she’ll work to find solutions that allow us to keep that promise without cutting benefits or raising the retirement age."
+    }
+   ],
+   "posts": []
+  },
   {
    "year": 2024,
    "electionDay": "2024-11-05",
@@ -98,37 +224,87 @@
      "original": "https://www.rosenfornevada.com/",
      "date": "2026-11-03",
      "title": "Jacky Rosen - A Fighter for Nevada Families",
-     "text": "(opens in new tab)\n## Getting Things Done for Nevada\nGetting Things Done\nBy providing your cell phone number, you consent to receive recurring updates from Rosen for Nevada, including by automated text message. Txt HELP for help, STOP to end. Msg & Data rates may apply. Privacy Policy & Terms and Conditions.\n## Meet Jacky\nU.S. Senator Jacky Rosen is a fighter for hardworking families, an independent voice standing up for Nevada, and a bipartisan problem solver who knows how to bring people together and work across party lines to get results.\nJacky is focused on getting things done and not playing the same old Washington games, which is why she’s ranked as one of the most bipartisan, independent, and effective Senators. In the Senate, she has never hesitated to take on powerful special interests to bring down costs for hardworking Nevada families. Jacky puts Nevada first and will work with anyone – Republican, Democrat, or Independent – to do what’s right for our state.\n## Support Jacky Rosen\nClick on an option to get started. If you've saved your payment information with ActBlue Express, your donation will go through immediately."
+     "text": "## Getting Things Done for Nevada\nGetting Things Done\nBy providing your cell phone number, you consent to receive recurring updates from Rosen for Nevada, including by automated text message. Txt HELP for help, STOP to end. Msg & Data rates may apply. Privacy Policy & Terms and Conditions.\n## Meet Jacky\nU.S. Senator Jacky Rosen is a fighter for hardworking families, an independent voice standing up for Nevada, and a bipartisan problem solver who knows how to bring people together and work across party lines to get results.\nJacky is focused on getting things done and not playing the same old Washington games, which is why she’s ranked as one of the most bipartisan, independent, and effective Senators. In the Senate, she has never hesitated to take on powerful special interests to bring down costs for hardworking Nevada families. Jacky puts Nevada first and will work with anyone – Republican, Democrat, or Independent – to do what’s right for our state.\n## Support Jacky Rosen"
+    },
+    {
+     "url": "https://web.archive.org/web/20251110073208/https://www.rosenfornevada.com/issues/",
+     "original": "https://www.rosenfornevada.com/issues/",
+     "date": "2025-11-10",
+     "title": "Issues Archive - Jacky Rosen",
+     "text": "## On the Issues\nLowering Costs and Growing Our Economy\nTaking Care of Our Veterans, Servicemembers, and their Families\nExpanding Access to Health Care\nMaking Housing More Affordable\nImproving Education and Training Opportunities\nFighting for Workers and Unions\nStanding up for Reproductive Freedom\nSupporting Law Enforcement and Public Safety\nReducing Gun Violence\nFixing Our Broken Immigration System and Securing the Border\nProtecting Our Environment and Combating Climate Change\nDelivering for Rural Nevada\nAdvocating for Tribal Communities\nProtecting Our Seniors\nFighting for Equality\nEnhancing Our National Security\nCombating Antisemitism and Standing with Israel\nTechnology, Cybersecurity, and Innovation\n## Support Jacky Rosen"
+    },
+    {
+     "url": "https://web.archive.org/web/20251110073210/https://www.rosenfornevada.com/issue/climate-change/",
+     "original": "https://www.rosenfornevada.com/issue/climate-change/",
+     "date": "2025-11-10",
+     "title": "Protecting Our Environment and Combating Climate Change - Jacky Rosen",
+     "text": "## Protecting Our Environment and Combating Climate Change\nJacky has been a leader in the fight to tackle the climate crisis, transition to a clean energy economy, and protect Nevada’s public lands and natural resources.\nJacky was a decisive vote to pass the largest investment in our nation’s history to address the climate crisis. That legislation is now delivering historic funding to Nevada to combat the worsening effects of climate change, jumpstart more affordable clean energy, and make it easier to buy zero-emissions cars that cut harmful pollution and reduce our dependence on foreign oil. With abundant solar, wind, geothermal, and critical mineral resources, Nevada has an opportunity to be the national leader for good-paying clean energy jobs of the future.\nNevada has more jobs per capita in the solar industry than any other state, and that’s why Jacky has led the years-long fight in Congress against harmful solar tariffs. She has taken on both parties to fight against retroactive tariffs that would kill American solar jobs, raise energy costs, and undermine our path to clean energy independence.\nMore than 80% of Nevada’s land is owned and managed by the federal government, and Jacky has led the charge to protect millions of acres across Nevada for environmental conservation across the state. She was a strong supporter of designating Avi Kwa Ame as a National Monument in Southern Nevada, and now she is working with Senator Catherine Cortez Masto and Tribal communities on a push to protect Bahsahwahbee as a National Monument in Eastern Nevada. She recently introduced a widely supported bill to protect nearly 1 million acres of public land in Washoe County, creating new national conservation and wilderness areas to permanently protect them from development. In the Senate, Jacky has also secured critical federal resources to keep Lake Tahoe blue and pristine, and help protect Nevada from the effects of drought and wildfires.\nSenator Rosen has a lifetime score of 97% from the League of Conservation Voters for her pro-environment voting record. She is also a proud member of the Bipartisan Climate Solutions Caucus.\n## Support Jacky Rosen"
+    },
+    {
+     "url": "https://web.archive.org/web/20251110073210/https://www.rosenfornevada.com/issue/democracy/",
+     "original": "https://www.rosenfornevada.com/issue/democracy/",
+     "date": "2025-11-10",
+     "title": "Defending Democracy - Jacky Rosen",
+     "text": "## Defending Democracy\nVoting rights are the bedrock of our democracy, and Jacky will always stand up against efforts to restrict the fundamental right of every eligible American to make their voice heard at the ballot box. She has been a vocal advocate for the bipartisan John Lewis Voting Rights Advancement Act, which would restore and strengthen the landmark Voting Rights Act to combat voter suppression. She also helped introduce the Freedom to Vote Act, comprehensive legislation to protect the right to vote by making it easier for eligible voters to cast a ballot, increasing election security, and strengthening campaign finance laws to boost transparency.\n## Support Jacky Rosen"
+    },
+    {
+     "url": "https://web.archive.org/web/20251110073213/https://www.rosenfornevada.com/issue/education/",
+     "original": "https://www.rosenfornevada.com/issue/education/",
+     "date": "2025-11-10",
+     "title": "Improving Education and Training Opportunities - Jacky Rosen",
+     "text": "## Improving Education and Training Opportunities\nAs the first in her family to graduate from college, Jacky knows how important it is that our students have the skills they need to succeed in a 21st century economy – whether they’re headed to college or right into the workforce.\nJacky supports making higher education more affordable, whether it’s through advanced skills-training, apprenticeship programs, community college, or a four-year college degree. In the Senate, she is working across the aisle to secure more investments in career and technical training programs and apprenticeships for young people to gain the skills they need to secure good-paying jobs.\nA former computer programmer and software developer, Jacky has made promoting science, technology, engineering and math (STEM) education a top priority. Her bipartisan bill to help encourage young girls to pursue computer science and prioritize the teaching of STEM subjects in early childhood was signed into law by President Trump. As part of the historic CHIPS and Science Law, Jacky also helped pass into law her bipartisan legislation to break down barriers in STEM for students in rural communities.\n## Support Jacky Rosen"
+    },
+    {
+     "url": "https://web.archive.org/web/20251110073210/https://www.rosenfornevada.com/issue/gun-violence/",
+     "original": "https://www.rosenfornevada.com/issue/gun-violence/",
+     "date": "2025-11-10",
+     "title": "Reducing Gun Violence - Jacky Rosen",
+     "text": "## Reducing Gun Violence\nJacky has been a leader in the fight against gun violence throughout her time in Congress. Following the 1 October shooting in Las Vegas, which is still the deadliest mass shooting in our nation’s history, Jacky has pushed for federal legislation banning the sale of bump stocks, high-capacity magazines, and deadly assault weapons to keep our families and communities safe. She helped pass the Bipartisan Safer Communities Act, the most significant gun safety law in 30 years. This critical legislation is helping to keep guns out of dangerous hands by enhancing background checks on firearm purchases for individuals under 21, helping implement red flag laws, and investing in school safety and mental health programs. Jacky has also helped introduce legislation to expand federal background checks and close loopholes in the law. She will always stand up to the gun lobby and do what’s right for Nevada families by pushing for commonsense gun safety measures.\n## Support Jacky Rosen"
+    },
+    {
+     "url": "https://web.archive.org/web/20251110073209/https://www.rosenfornevada.com/issue/healthcare/",
+     "original": "https://www.rosenfornevada.com/issue/healthcare/",
+     "date": "2025-11-10",
+     "title": "Expanding Access to Health Care - Jacky Rosen",
+     "text": "## Expanding Access to Health Care\nJacky will always put Nevada’s families ahead of the politicians and special interests in Washington who want to threaten access to quality, affordable health care. She is fighting every single day to lower the cost of health care and prescription drugs, address the physicians and nurses shortage affecting Nevada, and expand access to telemedicine and rural health care.\nIn the Senate, Jacky helped pass a new law to lower costs for Nevadans by capping the price of insulin at $35 for seniors and empowering Medicare to negotiate lower drug prices, and she passed her bipartisan legislation to expand mobile health clinics to increase access to health care for underserved areas in Nevada. Jacky is also pushing to ensure rural Nevadans have access to the reliable, affordable health care they deserve by introducing bipartisan legislation that would incentivize medical providers to work in Nevada’s underserved communities. She is working to lower costs for family caregivers and standing strong to protect Medicare benefits for our seniors.\n## Support Jacky Rosen"
+    },
+    {
+     "url": "https://web.archive.org/web/20251110073207/https://www.rosenfornevada.com/issue/housing/",
+     "original": "https://www.rosenfornevada.com/issue/housing/",
+     "date": "2025-11-10",
+     "title": "Making Housing More Affordable - Jacky Rosen",
+     "text": "## Making Housing More Affordable\nLet’s face it; the sky-rocketing costs of buying a house or affording rent have gotten out of control. These increasing prices are putting an untenable strain on hardworking Nevadans, and Jacky is taking action to solve the problem.\nJacky helped secure $500 million for the state of Nevada to create more housing options for hardworking families through the American Rescue Plan, including millions of dollars for rural areas.\nWith a surge in institutional investors buying up single-family homes, Jacky is working to prevent price gouging in the housing market and crack down on these corporate investors driving up housing costs across the state. She helped introduce a new plan to lower costs and cut taxes for first-time homebuyers who need down payment assistance. And as Nevada’s biggest cities continue to grow, Jacky is leading ongoing efforts to open up thousands of acres of federally owned land in Washoe County to build more housing that Nevadans can afford.\n## Support Jacky Rosen"
+    },
+    {
+     "url": "https://web.archive.org/web/20251110073213/https://www.rosenfornevada.com/issue/immigration/",
+     "original": "https://www.rosenfornevada.com/issue/immigration/",
+     "date": "2025-11-10",
+     "title": "Fixing Our Broken Immigration System and Securing the Border - Jacky Rosen",
+     "text": "## Fixing Our Broken Immigration System and Securing the Border\nJacky strongly believes in the need for comprehensive, bipartisan immigration reform that secures our borders, protects DACA and TPS recipients, provides pathways to citizenship, fixes our broken immigration system, and overhauls our backlogged asylum process.\nJacky has voted to deliver billions of dollars in resources to​ improve U.S.-Mexico border secur​i​ty and helped pass bipartisan laws to stop the flow of deadly fentanyl at our southern border. This year, she worked with both parties to support a bipartisan border security deal that would make historic investments to secure the border, including funding new security and screening technology, hiring more Border Patrol agents, and increasing resources for Customs and Border Protection officers. Despite the National Border Patrol Council and the acting chief of the U.S. Customs and Border Patrol endorsing the bipartisan plan, extreme Republicans in Congress blocked it because they would rather use this issue for political gain than take real action to address a growing crisis.\nPassing immigration reform will improve public safety, grow our workforce, and strengthen Nevada’s economy – which is why Jacky has continued to push her colleagues on both sides of the aisle to come to the negotiating table and find common ground. Nevada’s immigrant families are part of the fabric of our communities, and Jacky won’t stop fighting to find a solution that provides permanent relief for the thousands of Dreamers and TPS recipients who call Nevada home.\n## Support Jacky Rosen"
+    },
+    {
+     "url": "https://web.archive.org/web/20260118050829/https://www.rosenfornevada.com/issue/israel/",
+     "original": "https://www.rosenfornevada.com/issue/israel/",
+     "date": "2026-01-18",
+     "title": "Combating Antisemitism and Standing with Israel - Jacky Rosen",
+     "text": "## Combating Antisemitism and Standing with Israel\nAs a former synagogue president and the only Jewish woman in the Senate, Jacky is the leading voice in Congress on the urgent need to combat rising antisemitism. She co-founded and co-chairs the Senate Bipartisan Task Force for Combating Antisemitism and has written and passed bipartisan legislation to fund Holocaust education in our schools and increase security resources for synagogues and Jewish community centers. She also successfully pushed the White House to create the first-ever U.S. National Strategy to Counter Antisemitism.\nJacky firmly believes in the importance of a strong U.S.-Israel relationship and has consistently advocated for bipartisan support and sustained assistance for Israel to defend itself against threats. In the wake of Hamas’s deadly October 7 terrorist attack on Israel, Jacky has pushed her colleagues and the Administration to provide Israel the resources and support it needs to defend its people, free the hostages, and defeat Hamas. She believes the U.S. must support Israel as it works to defeat Hamas while also allowing for more humanitarian aid for civilians in Gaza and doing everything possible to prevent the loss of innocent lives.\nJacky believes in a two-state solution, with a secure, democratic, and Jewish State of Israel living side-by-side with a peaceful Palestinian state. She also understands that Hamas is an impediment to peace and poses a threat to both Israelis and Palestinians.\nJacky co-founded the bipartisan Senate Abraham Accords Caucus, and she led a historic, bipartisan delegation visit to the Middle East in January 2023 encouraging the expansion of positive cooperation between Israel and Arab nations.\n## Support Jacky Rosen"
+    },
+    {
+     "url": "https://web.archive.org/web/20251110073212/https://www.rosenfornevada.com/issue/law-enforcement/",
+     "original": "https://www.rosenfornevada.com/issue/law-enforcement/",
+     "date": "2025-11-10",
+     "title": "Supporting Law Enforcement and Public Safety - Jacky Rosen",
+     "text": "## Supporting Law Enforcement and Public Safety\nJacky is fighting every day to support Nevada’s law enforcement agencies and keep our communities safe from crime. She has helped secure millions of dollars for Nevada’s police departments to address staffing shortages, improve training practices, and provide critical equipment upgrades. These investments are helping build a new state-of-the-art training center for the Las Vegas Metropolitan Police Department, support mental health initiatives for Reno and Henderson police officers, and fund crucial technology for rural police departments. Jacky also broke with her party by voting for a resolution to block a D.C. law that would weaken the power of law enforcement officers to respond to crime, and now she’s working to pass a bipartisan plan to help police departments across Nevada hire and retain new officers at a time when law enforcement agencies are facing dire staffing shortages.\nOne of the toughest issues facing law enforcement right now is fentanyl. When it comes to border security, Jacky has voted to deliver billions of dollars in resources, including for new technology and more Border Patrol agents. Her bipartisan law to crack down on drug smuggling and help law enforcement stop fentanyl at the border was signed into law this year.\nJacky is also working to ensure Nevada firefighters have the resources they need and deserve. She helped pass the Fire Grants and Safety Act to ensure firefighters in Nevada and nationwide hire additional firefighters and purchase lifesaving equipment. She also secured a historic pay raise and benefits funding for federal wildland firefighters through the Bipartisan Infrastructure Law, and she helped introduce legislation to permanently raise the caps on overtime premium pay for federal wildland firefighters. She has secured millions of dollars for Nevada firefighters, including $3.75 million to rebuild Storey County fire station and $2 million to construct an emergency operations center and fire station for Carson City. Jacky is also the lead champion in the Senate for the Helping Emergency Responders Overcome (HERO) Act, which would help provide greater mental health resources and support for first responders.\n## Support Jacky Rosen"
+    },
+    {
+     "url": "https://web.archive.org/web/20251110073207/https://www.rosenfornevada.com/issue/lgbtq/",
+     "original": "https://www.rosenfornevada.com/issue/lgbtq/",
+     "date": "2025-11-10",
+     "title": "Fighting for Equality - Jacky Rosen",
+     "text": "## Fighting for Equality\nNevada is home to a vibrant LGBTQ+ community, and Jacky has always been a committed ally in the fight for equality. She helped pass historic, bipartisan legislation to protect marriage equality at the federal level. At a time when the LGBTQ+ community is under unprecedented attack, Jacky believes more needs to be done to protect Nevadans – regardless of who they are or who they love. That’s why she helped introduce the Equality Act to explicitly prohibit discrimination on the basis of sexual orientation and gender identity in core areas of everyday life – including education, employment, and housing. Every person deserves equal protection under the law.\n## Support Jacky Rosen"
     }
    ],
-   "unread": [
-    "the list of rosenfornevada.com's saved pages"
-   ],
    "posts": [
-    {
-     "date": "2026-09-30",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/rosen.senate.gov/post/3mwqs26qbhk2r",
-     "text": "The numbers don’t lie – Canadian tourism to LV is down because of Trump’s trade war and attacks on Canada. Fewer Canadians are visiting, bringing less money into our economy. (1/3)"
-    },
-    {
-     "date": "2026-09-30",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/rosen.senate.gov/post/3mwrci2ioek2b",
-     "text": "🚨I just gave my Republican colleagues a chance to demand an end to Trump's petty and childish fight with Canada. \n\nFrom his cost-raising tariffs to his threats to annex Canada as the \"51st state,\" he's hurting NV and our economy, and Republicans know it – but they shamefully blocked my resolution:"
-    },
-    {
-     "date": "2026-10-01",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/rosen.senate.gov/post/3mwt2yjantc2a",
-     "text": "It’s been nine years since LV experienced the deadliest mass shooting in U.S. history, inflicting unimaginable pain on our community. We will always remember the victims and stand with the survivors, family members, and first responders who continue to heal from the scars of that night. #VegasStrong"
-    },
-    {
-     "date": "2026-10-01",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/rosen.senate.gov/post/3mwti3c2hmc2r",
-     "text": "Today, my team attended Clark County’s 1 October Sunrise Remembrance Ceremony. 60 innocent lives were taken as a result of that night in 2017, and hundreds more were injured. (1/3)"
-    },
     {
      "date": "2026-10-02",
      "source": "bluesky",

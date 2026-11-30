@@ -3050,6 +3050,1055 @@
    },
    "contracts": null,
    "checked": "2026-11-29"
+  },
+  "BOK Financial Corporation Tulsa, OK": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "BOK FINANCIAL CORPORATION",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Williams Companies Tulsa, OK": {
+   "lobbying": {
+    "match": [
+     "THE WILLIAMS COMPANIES, INC.",
+     "WILLIAMS COMPANIES"
+    ],
+    "as": "Williams Companies",
+    "description": "Energy company, natural gas processing and transportation",
+    "issues": [
+     "CAW",
+     "ENG",
+     "ENV",
+     "FUE",
+     "TAX",
+     "TRA"
+    ],
+    "filings": 36,
+    "spent": 4315000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "FORBES-TATE",
+      "url": "https://lda.gov/filings/public/filing/f5133fba-82eb-40c2-917f-f5127bfe6b7a/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "THE WILLIAMS COMPANIES, INC.",
+      "url": "https://lda.gov/filings/public/filing/5cb1882f-be81-4205-8cbb-ad59252815a4/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "VNF SOLUTIONS, LLC",
+      "url": "https://lda.gov/filings/public/filing/d782df10-4e7c-4e81-aec0-f8ad90c63604/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "WILLIAMS COMPANIES INC.",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Speech Language Pathology Services Edmond, OK": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "TRS Austin, TX": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Humanix Publishing Boca Raton, FL": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Humanix Publisher Boca Raton, FL": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "The New Press, Inc. New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "THE NEW PRESS INC.",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Hachette Book Group, Inc. New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "HACHETTE BOOK GROUP, INC.",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Bass Book Trading, Inc New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Bass Real Estate LLC New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "BASS REAL ESTATE, LLC.",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Strand Book Store Inc New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "STRAND BOOK STORE, INC.",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "TIAA/CREF Washington, DC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Hachette Books New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "For Good PGH Braddock, PA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "CAA Los Angeles, CA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "BDT & MSD PARTNERS New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Exxon Mobil Corporation Houston, Texas": {
+   "lobbying": {
+    "match": [
+     "EXXON MOBIL CORPORATION",
+     "EXXON MOBIL CORP",
+     "EXXON MOBIL CORP."
+    ],
+    "as": "Exxon Mobil Corporation",
+    "description": "Oil and gas company.",
+    "issues": [
+     "AGR",
+     "AVI",
+     "BUD",
+     "CHM",
+     "ENG",
+     "ENV",
+     "FIN",
+     "FOR",
+     "FUE",
+     "NAT",
+     "SCI",
+     "TAX",
+     "TRA",
+     "TRD"
+    ],
+    "filings": 50,
+    "spent": 11530000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "PENN AVENUE PARTNERS",
+      "url": "https://lda.gov/filings/public/filing/e3f864b3-cd6e-4aba-996a-856cf09e65c7/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+      "url": "https://lda.gov/filings/public/filing/683e89fa-f7f2-4eff-9a47-72690d482c15/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+      "url": "https://lda.gov/filings/public/filing/6547489f-dbee-47bc-9c73-4bbe9a1fa4c0/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "EXXON MOBIL CORPORATION",
+    "agencies": {
+     "Department of Defense": 149154675
+    }
+   },
+   "checked": "2026-11-29"
+  },
+  "META Menlo Park, CA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Bridgewater Westport, CT": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "CAA, James Cunningham, and Center Street Los Angeles, CA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "CAA and HarperCollins Focus LLC New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Wells Fargo Clearing Services, LLC St. Louis, MO": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Ocean Conservancy Washington, DC": {
+   "lobbying": {
+    "match": [
+     "OCEAN CONSERVANCY, INC.",
+     "OCEAN CONSERVANCY",
+     "THE OCEAN CONSERVANCY"
+    ],
+    "as": "Ocean Conservancy",
+    "description": "Non-Profit Ocean Conservation Organization",
+    "issues": [
+     "ANI",
+     "BUD",
+     "ENG",
+     "GOV",
+     "MAR",
+     "NAT",
+     "SCI"
+    ],
+    "filings": 28,
+    "spent": 1997800,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "CASSIDY & ASSOCIATES, INC.",
+      "url": "https://lda.gov/filings/public/filing/9de9e8b6-f074-4578-8503-7f2468cc702d/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "OCEAN CONSERVANCY",
+      "url": "https://lda.gov/filings/public/filing/33be2d0f-901c-4ada-be2c-f730df02abe1/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "CAPITOL COUNSEL LLC",
+      "url": "https://lda.gov/filings/public/filing/aeaadf4b-2fe6-4f51-97c0-9b42190b4221/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "OCEAN CONSERVANCY INC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Adams Media Avon, MA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "ADAMS MEDIA GROUP LLC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "The New Press New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "THE NEW PRESS",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "HARPERCOLLINS PUBLISHING LLC NEW YORK, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "MEB LLC CHARLESTON, SC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "MEB GROUP, LLC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "RIVERTOWN INVESTMENTS, LLC CHARLESTON, SC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Tyndale House Publishers Carol Stream, IL": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Hachette Book Group New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "HACHETTE BOOK GROUP, INC.",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "HARPERCOLLINS PUBLISHERS LLC NEW YORK, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "FRA, LLC Pierre, SD": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "FRA LLC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Lake Sharpe Investments, LLC Pierre, SD": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Roundtable, LLC Fort Pierre/Lyman County, SD": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Bird Dog Hospitality Fund I Sioux Falls, SD": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Bird Dog Hospitality Fund II Sioux Falls, SD": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Sanford Sioux Falls, SD": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Strategic Sales Tactics Inc Brentwood, TN": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "STRATEGIC SALES TACTICS INC.",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Brave Books Conroe, TX": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Clements Center Statecraft Board Austin, Texas": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "University of Virginia Charlottesville, VA": {
+   "lobbying": {
+    "match": [
+     "UNIVERSITY OF VIRGINIA"
+    ],
+    "as": "University of Virginia",
+    "description": null,
+    "issues": [
+     "BUD",
+     "DEF",
+     "EDU",
+     "IMM",
+     "MED",
+     "SCI",
+     "SMB",
+     "SPO"
+    ],
+    "filings": 8,
+    "spent": 450000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "UNIVERSITY OF VIRGINIA",
+      "url": "https://lda.gov/filings/public/filing/5d00381c-a5cc-4f9a-a085-6ca2bbefdb7a/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "UNIVERSITY OF VIRGINIA",
+      "url": "https://lda.gov/filings/public/filing/369d89ed-8310-44f7-86de-957b3188275b/print/"
+     },
+     {
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "UNIVERSITY OF VIRGINIA",
+      "url": "https://lda.gov/filings/public/filing/c2b8818f-672b-4df2-88de-b54ecc788dc5/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "UNIVERSITY OF VIRGINIA",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Goldman Sachs and Co Jersey City, NJ": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Penguin Random House through Javelin Group, LLC. Alexandria, VA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Free Enterprise Institute Houston, Texas": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "FREE ENTERPRISE INSTITUTE",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "CEP Investments Holdings Limited Kingston, Jamaica": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "HarperCollins New York, New York": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Javelin Group LLC Alexandria, Virginia": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "JAVELIN GROUP, LLC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Texas ERS Austin, TX": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Morgan Lewis Houston, TX": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "MORGAN LEWIS",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Penguin Publishing Group New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Action Commercial Park LLC Provo, UT": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "ATI Founders, Inc. Provo, UT": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "America's Freedom Festival Provo, UT": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "AMERICA'S FREEDOM FESTIVAL, INC.",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Self Employed Provo, UT": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "SELF EMPLOYED",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Regnery Books / Eagle Publishing Washington, DC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Howrey LLP Salt Lake City, UT": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Sentinel Books / Penguin Group USA, LLC New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Hachette Book Group Franklin, TN": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "HACHETTE BOOK GROUP, INC.",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "George Mason University Fairfax, VA": {
+   "lobbying": {
+    "match": [
+     "GEORGE MASON UNIVERSITY"
+    ],
+    "as": "George Mason University",
+    "description": "Higher Education",
+    "issues": [
+     "BUD",
+     "MAN",
+     "SCI"
+    ],
+    "filings": 8,
+    "spent": 360000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "THORN RUN PARTNERS",
+      "url": "https://lda.gov/filings/public/filing/228a38f1-4947-451a-a2f8-956ced0f9020/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "THORN RUN PARTNERS",
+      "url": "https://lda.gov/filings/public/filing/d70a568d-d839-442a-9d79-aee160563f4b/print/"
+     },
+     {
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "THORN RUN PARTNERS",
+      "url": "https://lda.gov/filings/public/filing/5b47a4e4-321d-4119-8183-9949f798f866/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "GEORGE MASON UNIVERSITY",
+    "agencies": {
+     "Department of Defense": 142741035,
+     "Department of Transportation": 15065858,
+     "Department of Homeland Security": 6949999,
+     "Environmental Protection Agency": 249999,
+     "Department of State": 249750,
+     "National Aeronautics and Space Administration": 300000,
+     "Nuclear Regulatory Commission": 149978,
+     "Smithsonian Institution": 227917,
+     "Department of Veterans Affairs": 152565,
+     "General Services Administration": 30000,
+     "Department of the Interior": 15000,
+     "Department of Health and Human Services": 14471,
+     "Department of Justice": 8900
+    }
+   },
+   "checked": "2026-11-29"
+  },
+  "Gonzaga University Spokane, WA": {
+   "lobbying": {
+    "match": [
+     "GONZAGA UNIVERSITY"
+    ],
+    "as": "Gonzaga University",
+    "description": "Private University.",
+    "issues": [
+     "BUD",
+     "DEF",
+     "EDU",
+     "SCI"
+    ],
+    "filings": 8,
+    "spent": 240000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "ELEVATE GOVERNMENT AFFAIRS, LLC",
+      "url": "https://lda.gov/filings/public/filing/4aae4dd3-91d9-4e82-b80d-e3be23e324ce/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "ELEVATE GOVERNMENT AFFAIRS, LLC",
+      "url": "https://lda.gov/filings/public/filing/26963008-f8cc-4064-8fd6-e5d22623ab1d/print/"
+     },
+     {
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "ELEVATE GOVERNMENT AFFAIRS, LLC",
+      "url": "https://lda.gov/filings/public/filing/d5c83bee-77db-4036-86f4-19991d952941/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "THE CORPORATION OF GONZAGA UNIVERSITY",
+    "agencies": {
+     "Department of Justice": 351531
+    }
+   },
+   "checked": "2026-11-29"
+  },
+  "National Endowment for Democracy Washington, DC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "NATIONAL ENDOWMENT FOR DEMOCRACY",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Harper Horizon Nashville, TN": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "The Kennedy Center Washington, DC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "KENNEDY GROUP INC, THE",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Penguin Random House LLC Alexandria, VA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "PENGUIN RANDOM HOUSE LLC",
+    "agencies": {
+     "Department of the Interior": 65000
+    }
+   },
+   "checked": "2026-11-29"
+  },
+  "TIAA-CREF New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "VALIC Houston, TX": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Robert Tressell Organizing Committee Dublin, Ireland": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "University of Virginia Center for Politics Charlottesville, VA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Avalon Publishing Group Berkeley, CA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Verso Publications New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Macmillan - St. Martin's Press New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Macmillan - Henry Holt and Company, LLC New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Todd R. Lockwood S. Burlington, Vermont": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Macmillan - St. Martin's Press, LLC New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Penguin Publishing New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Charles Schwab & Co., Inc. Westlake, TX": {
+   "lobbying": {
+    "match": [
+     "CHARLES SCHWAB & CO INC",
+     "CHARLES SCHWAB & CO., INC."
+    ],
+    "as": "Charles Schwab & Co., Inc.",
+    "description": "Brokerage, banking, and financial advisory services",
+    "issues": [
+     "BAN",
+     "CSP",
+     "FIN",
+     "RET",
+     "TAX"
+    ],
+    "filings": 35,
+    "spent": 1060000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "MCKINNON GROUP. LLC, FORMERLY DOING BUSINESS AS RR&G, LLC",
+      "url": "https://lda.gov/filings/public/filing/88446bfc-7999-4bc5-a92e-c2ef7331a3ce/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "INVARIANT LLC",
+      "url": "https://lda.gov/filings/public/filing/38986d33-a8e2-40b6-9501-48833f91efbd/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "1607 STRATEGIES, LLC",
+      "url": "https://lda.gov/filings/public/filing/22596d54-7b73-45b2-9371-0027d3670588/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "CHARLES SCHWAB & CO., INC",
+    "agencies": {
+     "Department of the Treasury": 688979
+    }
+   },
+   "checked": "2026-11-29"
+  },
+  "TIAA Charlotte, NC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "John Hancock Life Insurance Co. Boston, MA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "JOHN HANCOCK LIFE INSURANCE CO.",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Fidelity Investements Albuquerque, NM": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "RealNetworks, Inc. Seattle, WA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "REALNETWORKS, INC.",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Fidelity Investments Boston, MA": {
+   "lobbying": {
+    "match": [
+     "FIDELITY INVESTMENTS"
+    ],
+    "as": "Fidelity Investments",
+    "description": "Financial Services",
+    "issues": [
+     "FIN"
+    ],
+    "filings": 17,
+    "spent": 295000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "MR. DOYCE BOESCH",
+      "url": "https://lda.gov/filings/public/filing/1cc44fbe-41c0-4ea0-a2b1-552815e28cd1/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "GEOFFREY P. GRAY",
+      "url": "https://lda.gov/filings/public/filing/fdaf38b0-6ca2-4acb-b5ae-509390e2dad6/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "GEOFFREY P. GRAY",
+      "url": "https://lda.gov/filings/public/filing/977f822f-70e2-490a-8e2c-76e5d8001e98/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "FIDELITY INVESTMENTS HOLDING GROUP",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "J P Morgan Chase New York City, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "J P MORGAN CHASE",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Grammie Jean Foundation, Inc. Oshkosh, WI": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Citigroup New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "United Bankshares, Inc. Charleston, WV": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "UNITED BANKSHARES, INC.",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Wells Fargo IRAs Denver, CO": {
+   "lobbying": {
+    "match": [
+     "WELLS FARGO"
+    ],
+    "as": "Wells Fargo",
+    "description": "Banking",
+    "issues": [
+     "BAN",
+     "HOU",
+     "SMB"
+    ],
+    "filings": 6,
+    "spent": 182000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "CGCN GROUP, LLC",
+      "url": "https://lda.gov/filings/public/filing/84867faa-136c-4e3e-8350-9fc471137cf5/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "CGCN GROUP, LLC",
+      "url": "https://lda.gov/filings/public/filing/c0c43473-a282-4bad-9293-9f4917214b7f/print/"
+     },
+     {
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "CGCN GROUP, LLC",
+      "url": "https://lda.gov/filings/public/filing/bfd50977-010e-4af0-bb8d-8359f8801400/print/"
+     }
+    ]
+   },
+   "contracts": null,
+   "checked": "2026-11-29"
+  },
+  "Belle Meade Associates New York, NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "BELLE MEADE, LLC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
+  },
+  "Wyoming Surgical Center, LLC Casper, WY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "WYOMING SURGICAL CENTER, LLC",
+    "agencies": {}
+   },
+   "checked": "2026-11-29"
   }
  }
 }

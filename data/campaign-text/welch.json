@@ -2,16 +2,253 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "welch",
  "name": "Peter Welch",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://welchforvermont.com/",
   "https://www.welchforcongress.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://welchforvermont.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-03-18",
+    "url": "https://web.archive.org/web/20160318135621/http://www.welchforvermont.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20160318135621/http://www.welchforvermont.com/",
+     "original": "http://www.welchforvermont.com/",
+     "date": "2016-03-18",
+     "title": "",
+     "text": "Mon Aug 11 17:41:28 EDT 2014"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.welchforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-01",
+    "url": "https://web.archive.org/web/20181101145130/https://www.welchforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181101145130/https://www.welchforcongress.com/",
+     "original": "https://www.welchforcongress.com/",
+     "date": "2018-11-01",
+     "title": "Peter Welch for Congress: Home",
+     "text": "As cynical and partisan as our current political climate is, I remain hopeful about our future and inspired by the example set every day by Vermonters. With your help, we will take back the House and Senate and stop Donald Trump's poisonous agenda in its tracks.\n## Meet Peter\nPeter Welch has represented Vermonters in Congress since 2007. In an era of partisanship and division, he is widely recognized as a skillful legislator who chooses governing over gridlock.\nHe was born in Springfield, Massachusetts and graduated from the College of the Holy Cross. As a member of the first class of Robert F. Kennedy Fellows, he fought housing discrimination in Chicago after college and went on to earn a law degree from the University of California, Berkeley. After law school, he settled in Vermont’s Upper Valley where he founded a small law practice.\nHonored to receive the endorsement of the @TimesArgus and @RutlandHerald #vtpoli\nRT @BernieSanders: It was great seeing so many people energized and ready to fight for progressive change yesterday in Williston, VT with @…\nFinishing off the day in Rutland!Thank you @BernieSanders for bringing us all together today, especially in light o… https://t.co/gpMF3JyAa8\n## Recent News\nVermont will soon be able to apply for up to $40 million in federal funding for projects to repair three aging flood control dams, after the Senate passed the America’s Water Infrastructure Act of 2018 overwhelmingly on Wednesday.\nRep. Peter Welch said he's optimistic that his bipartisan bill that expands the authority of state Medicaid Fraud Units will soon be passed by Congress — and Vermont officials say the bill will give them greater ability to investigate a wide range of fraud cases.\nRep. Peter Welch, D-Vt., talked about health care, minimum wage and the struggles of working people during a town hall meeting Monday at Rutland Regional Medical Center.\nMONTPELIER, Vt. (WCAX) Congressman Peter Welch joined Planned Parenthood officials and supporters Monday to defend federal funding…"
+    },
+    {
+     "url": "https://web.archive.org/web/20181024163157/https://www.welchforcongress.com/Issues",
+     "original": "https://www.welchforcongress.com/Issues",
+     "date": "2018-10-24",
+     "title": "Issues | Peter Welch for Congress",
+     "text": "## Issues\n\"Peter Welch has been a progressive leader in Congress fighting against the outrageously high cost of prescription drugs, standing up for Vermont farmers and understanding that health care is a right, not a privilege.\"\n–Senator Bernie Sanders"
+    },
+    {
+     "url": "https://web.archive.org/web/20181024164100/https://www.welchforcongress.com/Issues/good-jobs",
+     "original": "https://www.welchforcongress.com/Issues/good-jobs",
+     "date": "2018-10-24",
+     "title": "Creating Good Jobs and Rebuilding America’s Middle Class | Peter Welch for Congress",
+     "text": "## Creating Good Jobs and Rebuilding America’s Middle Class\nOne of Peter’s top priorities in Congress is rebuilding the American middle class and creating job opportunities for American workers.\n- Create good jobs by rebuilding America’s aging infrastructure including roads, bridges, water systems, and airports\n- Build out high speed internet service in rural areas to help entrepreneurs succeed\n- Raise the federal minimum wage to $15 per hour\n- Repeal policies that undermine the right of workers to collectively bargain\n- Expand federal job training programs\n- Enact paid parental leave and increase funding for child care\n- Make health care accessible and affordable by passing Medicare for All\n- Cut the price of prescription drugs and import safe drugs from Canada\n- Increase funding for affordable rental housing and home ownership\n- Invest in energy efficiency and renewable energy to create jobs, lower energy bills, and cut greenhouse gas emissions"
+    },
+    {
+     "url": "https://web.archive.org/web/20181024172006/https://www.welchforcongress.com/Issues/Veterans",
+     "original": "https://www.welchforcongress.com/Issues/Veterans",
+     "date": "2018-10-24",
+     "title": "Fighting for Veterans | Peter Welch for Congress",
+     "text": "## Fighting for Veterans\nPeter strongly believes the cost of any war must includes the cost of supporting and caring for our veterans and their families.\n- Boost funding for the Veterans Administration and its services\n- Expand the groundbreaking Vermont National Guard outreach program\n- Expand small business creation opportunities for veterans\n- Provide tax credits to businesses hiring veterans\n- Increase funding to end veteran homelessness\n- Ensure access to VA services for veterans exposed to burn pits"
+    },
+    {
+     "url": "https://web.archive.org/web/20181024172432/https://www.welchforcongress.com/Issues/Helping-Farmers-Thrive",
+     "original": "https://www.welchforcongress.com/Issues/Helping-Farmers-Thrive",
+     "date": "2018-10-24",
+     "title": "Fighting for Vermont’s Farmers | Peter Welch for Congress",
+     "text": "## Fighting for Vermont’s Farmers\nPeter is working hard to support Vermont’s farmers, especially struggling dairy farmers who are facing unprecedented economic challenges.\n- Enact milk supply management program\n- Strengthen the dairy insurance program\n- Require the FDA to enforce its definition of milk\n- End the corn ethanol mandate that raises the price of feed for farmers, damages small engines, and harms the environment\n- Stop the FDA from requiring “added sugar” labels on Vermont pure maple syrup\n- Support organic farmers by funding organic research and imposing oversight of imported organic products\n- Advance the local food movement and farm-to-plate initiatives"
+    },
+    {
+     "url": "https://web.archive.org/web/20181024170200/https://www.welchforcongress.com/Issues/Protecting-the-Planet",
+     "original": "https://www.welchforcongress.com/Issues/Protecting-the-Planet",
+     "date": "2018-10-24",
+     "title": "Protecting the Environment | Peter Welch for Congress",
+     "text": "## Protecting the Environment\nClimate change is an urgent threat to public health and the planet. Its effects are already being felt by Vermont’s farmers, sugarmakers, and ski areas. Peter is taking on climate change deniers in Congress and fighting for policies that transition America to a clean energy economy.\n- Enact a carbon tax or cap and trade system to cut greenhouse gas emissions\n- Establish an aggressive renewable energy and energy efficiency standard\n- Invest in energy efficiency and renewable energy to create jobs, lower energy bills, and cut greenhouse gas emissions\n- Overturn the destructive rollback of landmark environmental laws, regulations, and climate change initiatives"
+    },
+    {
+     "url": "https://web.archive.org/web/20181024170628/https://www.welchforcongress.com/Issues/Affordable-Education",
+     "original": "https://www.welchforcongress.com/Issues/Affordable-Education",
+     "date": "2018-10-24",
+     "title": "Making College Education Affordable | Peter Welch for Congress",
+     "text": "## Making College Education Affordable\nHigher education is the gateway to the American middle class. Peter is working to make a college degree affordable and reduce the crushing burden of student loan debt.\n- Waive tuition and fees for every community college student\n- Waive tuition for qualifying students at public colleges and universities\n- Boost student financial aid\n- Restructure student loan debt at substantially lower interest rates\n- Forgive student loans for graduates employed in public service jobs\n- Expand federal job training initiatives"
+    },
+    {
+     "url": "https://web.archive.org/web/20181024170632/https://www.welchforcongress.com/Issues/Cleaner-Energy-and-Lower-Bills",
+     "original": "https://www.welchforcongress.com/Issues/Cleaner-Energy-and-Lower-Bills",
+     "date": "2018-10-24",
+     "title": "Cleaner Energy and Lower Bills | Peter Welch for Congress",
+     "text": "## Cleaner Energy and Lower Bills\nPeter is the leading advocate in the House for investing in energy efficiency which will create jobs, cut energy bills, and reduce carbon emissions.\n- Dramatically increase federal investments in energy efficiency\n- Establish an aggressive renewable energy and energy efficiency standard\n- Eliminate taxpayer subsidies for oil, nuclear, and corn ethanol industries\n- Fully fund low-income heating assistance and weatherization programs\n- Save taxpayer dollars by making schools and public buildings energy efficient"
+    },
+    {
+     "url": "https://web.archive.org/web/20181024171102/https://www.welchforcongress.com/Issues/Affordable-Health-Care",
+     "original": "https://www.welchforcongress.com/Issues/Affordable-Health-Care",
+     "date": "2018-10-24",
+     "title": "Affordable Health Care for Every American | Peter Welch for Congress",
+     "text": "## Affordable Health Care for Every American\nPeter strongly believes that every American has a right to affordable health care. He is fighting to cut the skyrocketing cost of prescription drugs and advance cost-effective telemedicine technology.\n- Pass Medicare for All\n- Allow the importation of safe prescription drugs from Canada\n- Cut the cost of prescription drugs for seniors by using Medicare’s purchasing power to demand a better deal from drug companies\n- Remove barriers to the development of low cost generic drugs\n- Block any attempt to overturn Roe v. Wade and repeal the Hyde Amendment\n- Fully fund Planned Parenthood and Title X family planning services\n- Provide significant resources to communities on the front lines of opioid epidemic\n- Increase funding for NIH disease and drug research"
+    },
+    {
+     "url": "https://web.archive.org/web/20181024171534/https://www.welchforcongress.com/Issues/Working-Taxes",
+     "original": "https://www.welchforcongress.com/Issues/Working-Taxes",
+     "date": "2018-10-24",
+     "title": "Making the Tax Code Work for Working Americans | Peter Welch for Congress",
+     "text": "## Making the Tax Code Work for Working Americans\nPeter strongly supports reforming the tax code to make it work for hard working Americans rather than the top one percent of Americans.\n- Expand the Earned Income Tax Credit\n- Expand the Child Care Tax Credit\n- Impose a fee on Wall Street transactions to discourage casino-style speculative trading that led to the near collapse of our economy in 2008\n- Set aside revenue from Wall Street transaction fee for rebuilding roads and bridges, and building out high speed internet to rural areas\n- End corporate tax inversions\n- End outsourcing of American jobs\n- End tax deductions for corporate golden parachutes and executive compensation"
+    },
+    {
+     "url": "https://web.archive.org/web/20181024172900/https://www.welchforcongress.com/Issues/Clean-Elections",
+     "original": "https://www.welchforcongress.com/Issues/Clean-Elections",
+     "date": "2018-10-24",
+     "title": "Clean Elections | Peter Welch for Congress",
+     "text": "## Clean Elections\nCitizens United has opened a floodgate of corporate and unregulated dark money in federal elections. Peter is working to overturn the horrendous decision and enact public financing of political campaigns.\n- Overturn Citizens United\n- Get corporate and dark money out of elections by publicly financing federal elections\n- Require super PACS and other groups to disclose major donors\n- End the practice of gerrymandering congressional district boundaries\n- Expand online and same day voter registration"
+    },
+    {
+     "url": "https://web.archive.org/web/20181024172908/https://www.welchforcongress.com/Issues/American-Rights",
+     "original": "https://www.welchforcongress.com/Issues/American-Rights",
+     "date": "2018-10-24",
+     "title": "Protecting the Rights of All Americans | Peter Welch for Congress",
+     "text": "## Protecting the Rights of All Americans\nPeter is fighting to protect the individual and civil rights of every American from discrimination on the basis of gender, race, national origin, sexual orientation, or gender identity.\n- Call out and fiercely oppose the discriminatory and inflammatory policies and statements of President Trump\n- Ban any form of discrimination on the basis of gender, race, national origin, sexual orientation, or gender identity\n- Reform the criminal justice system to address sentencing disparities\n- Block any attempt to undermine the freedom to marry\n- Overturn court decisions and state policies that undermine the right to vote"
+    },
+    {
+     "url": "https://web.archive.org/web/20181024173436/https://www.welchforcongress.com/Issues/Gun-Safety-Reform",
+     "original": "https://www.welchforcongress.com/Issues/Gun-Safety-Reform",
+     "date": "2018-10-24",
+     "title": "Common Sense Gun Safety Reform | Peter Welch for Congress",
+     "text": "## Common Sense Gun Safety Reform\nPeter strongly believes that we can enact common sense gun safety reforms without undermining Second Amendment rights.\n- Universal background checks\n- Ban military-style assault weapons\n- Limit the size of ammunition clips\n- Ban bump stocks\n- Remove prohibition on gun violence research by the CDC\n- Increase funding to ensure school safety"
+    }
+   ],
+   "unread": [
+    "the list of welchforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.welchforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-03",
+    "url": "https://web.archive.org/web/20201103162346/https://www.welchforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201103162346/https://www.welchforcongress.com/",
+     "original": "https://www.welchforcongress.com/",
+     "date": "2020-11-03",
+     "title": "Peter Welch for Congress: Home",
+     "text": "As cynical and partisan as our current political climate is, I remain hopeful about our future and inspired by the example set every day by Vermonters. With your help, we will keep control of the House, take back the Senate, and make Donald Trump a one-term President.\n## Meet Peter\nPeter Welch has represented Vermonters in Congress since 2007. In an era of partisanship and division, he is widely recognized as a skillful legislator who chooses governing over gridlock.\nHe was born in Springfield, Massachusetts and graduated from the College of the Holy Cross. As a member of the first class of Robert F. Kennedy Fellows, he fought housing discrimination in Chicago after college and went on to earn a law degree from the University of California, Berkeley. After law school, he settled in Vermont’s Upper Valley where he founded a small law practice.\n🚨Big development for the #SaveOurStages Act, which Peter introduced to help local music venues survive this pandemi… https://t.co/CMpFBlmzWV\n10/21/2020 - 18:00\n“I don’t normally vote during a global pandemic. When I do, I prefer voting by mail. Vote early, my friend.”\n10/20/2020 - 10:20\nYes! With so much on the line, Peter’s proud of Vermonters for showing up at the ballot box.\nOur democracy is at… https://t.co/2MMXv7uASl\n10/19/2020 - 21:02\n## Recent News\nCongressman Peter Welch and local food groups and farmers are pushing for the USDA’s Food Box program to feed the hungry with food grown from the Green Mountains. \"There is nothing, nothing, nothing more critical than making sure kids are fed and Vermonters are fed. \" Welch said Tuesday.\nRep. Peter Welch and Sens. Bernie Sanders and Patrick Leahy have demanded that the Postmaster General Louis DeJoy install a new AFCS 200 cancellation machine at the Vermont facility immediately. The Vermont delegation sent a letter to DeJoy Tuesday condemning the way the Trump administration is playing politics with the electoral system during Covid and demanding a response by Oct. 16.\nRepresentative Peter Welch (D) applauded the inclusion of additional USCIS funding in the stopgap government funding bill (HR 8337) that passed the US House of Representatives on Tuesday night. The additional funds, long championed by Welch and Senators Patrick Leahy (D) and Bernie Sanders (I), will prevent the furloughs of agency staff in Vermont, and across the nation.\nRep. Welch joined other members of the House of Representatives on Saturday to pass emergency legislation to protect the U.S. Postal Service from changes which appear to be intended to interfere with absentee and mail-in voting, and have also interfered with timely deliver of mail and packages, including medications."
+    },
+    {
+     "url": "https://web.archive.org/web/20201013190102/https://www.welchforcongress.com/Issues",
+     "original": "https://www.welchforcongress.com/Issues",
+     "date": "2020-10-13",
+     "title": "Issues | Peter Welch for Congress",
+     "text": "## Issues\n\"Peter Welch has been a progressive leader in Congress fighting against the outrageously high cost of prescription drugs, standing up for Vermont farmers and understanding that health care is a right, not a privilege.\"\n–Senator Bernie Sanders"
+    },
+    {
+     "url": "https://web.archive.org/web/20200817075946/https://www.welchforcongress.com/Issues/good-jobs",
+     "original": "https://www.welchforcongress.com/Issues/good-jobs",
+     "date": "2020-08-17",
+     "title": "Creating Good Jobs and Rebuilding America’s Middle Class | Peter Welch for Congress",
+     "text": "## Creating Good Jobs and Rebuilding America’s Middle Class\nOne of Peter’s top priorities in Congress is rebuilding the American middle class and creating job opportunities for American workers.\n- Create good jobs by rebuilding America’s aging infrastructure including roads, bridges, water systems, and airports\n- Build out high speed internet service in rural areas to help entrepreneurs succeed\n- Raise the federal minimum wage to $15 per hour\n- Repeal policies that undermine the right of workers to collectively bargain\n- Expand federal job training programs\n- Enact paid parental leave and increase funding for child care\n- Make health care accessible and affordable by passing Medicare for All\n- Cut the price of prescription drugs and import safe drugs from Canada\n- Increase funding for affordable rental housing and home ownership\n- Invest in energy efficiency and renewable energy to create jobs, lower energy bills, and cut greenhouse gas emissions"
+    },
+    {
+     "url": "https://web.archive.org/web/20200817080023/https://www.welchforcongress.com/Issues/Helping-Farmers-Thrive",
+     "original": "https://www.welchforcongress.com/Issues/Helping-Farmers-Thrive",
+     "date": "2020-08-17",
+     "title": "Fighting for Vermont’s Farmers | Peter Welch for Congress",
+     "text": "## Fighting for Vermont’s Farmers\nPeter is working hard to support Vermont’s farmers, especially struggling dairy farmers who are facing unprecedented economic challenges.\n- Enact milk supply management program\n- Strengthen the dairy insurance program\n- Require the FDA to enforce its definition of milk\n- End the corn ethanol mandate that raises the price of feed for farmers, damages small engines, and harms the environment\n- Stop the FDA from requiring “added sugar” labels on Vermont pure maple syrup\n- Support organic farmers by funding organic research and imposing oversight of imported organic products\n- Advance the local food movement and farm-to-plate initiatives"
+    },
+    {
+     "url": "https://web.archive.org/web/20200817075953/https://www.welchforcongress.com/Issues/Veterans",
+     "original": "https://www.welchforcongress.com/Issues/Veterans",
+     "date": "2020-08-17",
+     "title": "Fighting for Veterans | Peter Welch for Congress",
+     "text": "## Fighting for Veterans\nPeter strongly believes the cost of any war must includes the cost of supporting and caring for our veterans and their families.\n- Boost funding for the Veterans Administration and its services\n- Expand the groundbreaking Vermont National Guard outreach program\n- Expand small business creation opportunities for veterans\n- Provide tax credits to businesses hiring veterans\n- Increase funding to end veteran homelessness\n- Ensure access to VA services for veterans exposed to burn pits"
+    },
+    {
+     "url": "https://web.archive.org/web/20201011173704/https://www.welchforcongress.com/Issues/Protecting-the-Planet",
+     "original": "https://www.welchforcongress.com/Issues/Protecting-the-Planet",
+     "date": "2020-10-11",
+     "title": "Protecting the Environment | Peter Welch for Congress",
+     "text": "## Protecting the Environment\nClimate change is an urgent threat to public health and the planet. Its effects are already being felt by Vermont’s farmers, sugarmakers, and ski areas. Peter is taking on climate change deniers in Congress and fighting for policies that transition America to a clean energy economy.\n- Enact a carbon tax or cap and trade system to cut greenhouse gas emissions\n- Establish an aggressive renewable energy and energy efficiency standard\n- Invest in energy efficiency and renewable energy to create jobs, lower energy bills, and cut greenhouse gas emissions\n- Overturn the destructive rollback of landmark environmental laws, regulations, and climate change initiatives"
+    },
+    {
+     "url": "https://web.archive.org/web/20201011060108/https://www.welchforcongress.com/Issues/Affordable-Health-Care",
+     "original": "https://www.welchforcongress.com/Issues/Affordable-Health-Care",
+     "date": "2020-10-11",
+     "title": "Affordable Health Care for Every American | Peter Welch for Congress",
+     "text": "## Affordable Health Care for Every American\nPeter strongly believes that every American has a right to affordable health care. He is fighting to cut the skyrocketing cost of prescription drugs and advance cost-effective telemedicine technology.\n- Pass Medicare for All\n- Allow the importation of safe prescription drugs from Canada\n- Cut the cost of prescription drugs for seniors by using Medicare’s purchasing power to demand a better deal from drug companies\n- Remove barriers to the development of low cost generic drugs\n- Block any attempt to overturn Roe v. Wade and repeal the Hyde Amendment\n- Fully fund Planned Parenthood and Title X family planning services\n- Provide significant resources to communities on the front lines of opioid epidemic\n- Increase funding for NIH disease and drug research"
+    },
+    {
+     "url": "https://web.archive.org/web/20200817075941/https://www.welchforcongress.com/Issues/Clean-Elections",
+     "original": "https://www.welchforcongress.com/Issues/Clean-Elections",
+     "date": "2020-08-17",
+     "title": "Clean Elections | Peter Welch for Congress",
+     "text": "## Clean Elections\nCitizens United has opened a floodgate of corporate and unregulated dark money in federal elections. Peter is working to overturn the horrendous decision and enact public financing of political campaigns.\n- Overturn Citizens United\n- Get corporate and dark money out of elections by publicly financing federal elections\n- Require super PACS and other groups to disclose major donors\n- End the practice of gerrymandering congressional district boundaries\n- Expand online and same day voter registration"
+    },
+    {
+     "url": "https://web.archive.org/web/20200817075943/https://www.welchforcongress.com/Issues/American-Rights",
+     "original": "https://www.welchforcongress.com/Issues/American-Rights",
+     "date": "2020-08-17",
+     "title": "Protecting the Rights of All Americans | Peter Welch for Congress",
+     "text": "## Protecting the Rights of All Americans\nPeter is fighting to protect the individual and civil rights of every American from discrimination on the basis of gender, race, national origin, sexual orientation, or gender identity.\n- Call out and fiercely oppose the discriminatory and inflammatory policies and statements of President Trump\n- Ban any form of discrimination on the basis of gender, race, national origin, sexual orientation, or gender identity\n- Reform the criminal justice system to address sentencing disparities\n- Block any attempt to undermine the freedom to marry\n- Overturn court decisions and state policies that undermine the right to vote"
+    },
+    {
+     "url": "https://web.archive.org/web/20200817075946/https://www.welchforcongress.com/Issues/Affordable-Education",
+     "original": "https://www.welchforcongress.com/Issues/Affordable-Education",
+     "date": "2020-08-17",
+     "title": "Making College Education Affordable | Peter Welch for Congress",
+     "text": "## Making College Education Affordable\nHigher education is the gateway to the American middle class. Peter is working to make a college degree affordable and reduce the crushing burden of student loan debt.\n- Waive tuition and fees for every community college student\n- Waive tuition for qualifying students at public colleges and universities\n- Boost student financial aid\n- Restructure student loan debt at substantially lower interest rates\n- Forgive student loans for graduates employed in public service jobs\n- Expand federal job training initiatives"
+    },
+    {
+     "url": "https://web.archive.org/web/20200817075953/https://www.welchforcongress.com/Issues/Cleaner-Energy-and-Lower-Bills",
+     "original": "https://www.welchforcongress.com/Issues/Cleaner-Energy-and-Lower-Bills",
+     "date": "2020-08-17",
+     "title": "Cleaner Energy and Lower Bills | Peter Welch for Congress",
+     "text": "## Cleaner Energy and Lower Bills\nPeter is the leading advocate in the House for investing in energy efficiency which will create jobs, cut energy bills, and reduce carbon emissions.\n- Dramatically increase federal investments in energy efficiency\n- Establish an aggressive renewable energy and energy efficiency standard\n- Eliminate taxpayer subsidies for oil, nuclear, and corn ethanol industries\n- Fully fund low-income heating assistance and weatherization programs\n- Save taxpayer dollars by making schools and public buildings energy efficient"
+    },
+    {
+     "url": "https://web.archive.org/web/20200817075945/https://www.welchforcongress.com/Issues/Working-Taxes",
+     "original": "https://www.welchforcongress.com/Issues/Working-Taxes",
+     "date": "2020-08-17",
+     "title": "Making the Tax Code Work for Working Americans | Peter Welch for Congress",
+     "text": "## Making the Tax Code Work for Working Americans\nPeter strongly supports reforming the tax code to make it work for hard working Americans rather than the top one percent of Americans.\n- Expand the Earned Income Tax Credit\n- Expand the Child Care Tax Credit\n- Impose a fee on Wall Street transactions to discourage casino-style speculative trading that led to the near collapse of our economy in 2008\n- Set aside revenue from Wall Street transaction fee for rebuilding roads and bridges, and building out high speed internet to rural areas\n- End corporate tax inversions\n- End outsourcing of American jobs\n- End tax deductions for corporate golden parachutes and executive compensation"
+    },
+    {
+     "url": "https://web.archive.org/web/20200817080034/https://www.welchforcongress.com/Issues/Gun-Safety-Reform",
+     "original": "https://www.welchforcongress.com/Issues/Gun-Safety-Reform",
+     "date": "2020-08-17",
+     "title": "Common Sense Gun Safety Reform | Peter Welch for Congress",
+     "text": "## Common Sense Gun Safety Reform\nPeter strongly believes that we can enact common sense gun safety reforms without undermining Second Amendment rights.\n- Universal background checks\n- Ban military-style assault weapons\n- Limit the size of ammunition clips\n- Ban bump stocks\n- Remove prohibition on gun violence research by the CDC\n- Increase funding to ensure school safety"
+    }
+   ],
+   "unread": [
+    "the list of welchforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",
@@ -110,12 +347,6 @@
     "the list of welchforvermont.com's saved pages"
    ],
    "posts": [
-    {
-     "date": "2026-07-23",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/welch.senate.gov/post/3mrd75xwhqv2r",
-     "text": "Secretary Hegseth testified that President Trump's war with Iran has already cost $37.5 billion.\n\nWe could've extended ACA health care discounts to more than 21 million people for an entire year for less money than we've spent in five months of war."
-    },
     {
      "date": "2026-07-23",
      "source": "bluesky",

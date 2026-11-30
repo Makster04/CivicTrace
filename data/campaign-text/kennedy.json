@@ -2,15 +2,46 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "kennedy",
  "name": "John Kennedy",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://johnkennedy.com/"
  ],
  "years": [
+  2016,
   2022,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://johnkennedy.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-10-28",
+    "url": "https://web.archive.org/web/20161028234641/http://www.johnkennedy.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161028234641/http://www.johnkennedy.com/",
+     "original": "http://www.johnkennedy.com/",
+     "date": "2016-10-28",
+     "title": "John Kennedy for U.S. Senate",
+     "text": "## Welcome.\nThank you visiting my official web site. Please browse my blog posts and sign up for e-mail updates regarding the state budget and other important issues.\nRecent Blog Entries\nOctober 27, 2016 - Baton Rouge, LA - The latest independent poll released today shows John Kennedy continuing to lead in the Louisiana U.S. Senate race. The poll shows Kennedy leading with 22% followed by Foster Campbell with 15%. This is the third independent poll in less than a week that shows John Kennedy with a commanding lead. The University of New Orleans’ Survey Research Center conducted the poll. You can read the full poll results here.\nOctober 26, 2016 - Baton Rouge, LA - The latest independent poll released today confirms that John Kennedy continues to lead in the crowded field in the U.S. Senate race. The poll shows Kennedy leading with 22% followed by Foster Campbell with 15.5%. Southern Media & Opinion Research, Inc. conducted the poll on behalf of private subscribers. Read More &raquo;\nLouisiana State Seal\nDepartment of Treasury Website\n## Kennedy on Flickr\nJohn Kennedy for Us, Inc.\nP.O. Box 80418\nBaton Rouge, LA 70898"
+    },
+    {
+     "url": "https://web.archive.org/web/20161025180646/http://www.johnkennedy.com:80/content.cfm?",
+     "original": "http://www.johnkennedy.com:80/content.cfm?",
+     "date": "2016-10-25",
+     "title": "Error Occurred While Processing Request",
+     "text": "The web site you are accessing has experienced an unexpected error.\nPlease contact the website administrator.\nThe following information is meant for the website developer for debugging purposes.\nError Occurred While Processing Request\nError Executing Database Query.\n[Macromedia][SQLServer JDBC Driver][SQLServer]Incorrect syntax near '='.\nThe error occurred in C:/inetpub/wwwroot/content_kennedy/content.cfm: line 17\n15 : SELECT *\n16 : FROM dbo.tbl_Content\n17 : WHERE ContentID = #getinfo.ParentID#\n18 : </CFQUERY>\nWHERE ContentID =\n- Check the ColdFusion documentation to verify that you are using the correct syntax.\n25-Oct-16 01:06 PM\njava.sql.SQLException: [Macromedia][SQLServer JDBC Driver][SQLServer]Incorrect syntax near '='.\nat macromedia.jdbc.sqlserverbase.ddcw.b(Unknown Source)\nat macromedia.jdbc.sqlserverbase.ddcw.a(Unknown Source)\nat macromedia.jdbc.sqlserverbase.ddcv.b(Unknown Source)\nat macromedia.jdbc.sqlserverbase.ddcv.a(Unknown Source)\nat macromedia.jdbc.sqlserver.tds.ddr.v(Unknown Source)\nat macromedia.jdbc.sqlserver.tds.ddr.a(Unknown Source)\nat macromedia.jdbc.sqlserver.dda3.m(Unknown Source)\nat macromedia.jdbc.sqlserverbase.dde7.e(Unknown Source)\nat macromedia.jdbc.sqlserverbase.dde7.a(Unknown Source)\nat macromedia.jdbc.sqlserverbase.dde7.v(Unknown Source)\nat macromedia.jdbc.sqlserverbase.dde7.r(Unknown Source)\nat macromedia.jdbc.sqlserverbase.dde7.execute(Unknown Source)"
+    }
+   ],
+   "unread": [
+    "the list of johnkennedy.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

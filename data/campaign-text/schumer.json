@@ -2,15 +2,39 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "schumer",
  "name": "Charles E. Schumer",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://www.chuckschumer.com/"
  ],
  "years": [
+  2016,
   2022,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.chuckschumer.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-11-07",
+    "url": "https://web.archive.org/web/20161107205502/http://www.chuckschumer.com:80/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161107205502/http://www.chuckschumer.com:80/",
+     "original": "http://www.chuckschumer.com:80/",
+     "date": "2016-11-07",
+     "title": "Chuck Schumer for Senate",
+     "text": "## Join Our Campaign\nThank you for joining the campaign\nOff the debate stage & ready to get back to work fighting for NY. Thanks again @CTLizB @errollouis & @UnionCollegeNY for hosting us tonight.\nOct 30 @ 09:22PM &middot\nGreat drive up to Schenectady today - thanks @UnionCollegeNY for hosting our #NYdebate tonight! https://t.co/CVxdVWRAR1\nOct 30 @ 07:45PM &middot\nLooking forward to sharing our successes from this term & my hopes for the next few yrs w/ all of NY tonight thanks to @ny1 & @TWC.\nOct 30 @ 07:39PM &middot\nAppalling that a major party presidential candidate would refuse to agree to accept the results of our democracy. Not the American way.\nOct 19 @ 10:53PM &middot\nA hat trick for my friend @HillaryClinton who has without a doubt now won all three presidential debates. #debates2016\nOct 19 @ 10:48PM &middot\nRT @HillaryClinton: This is horrific. We cannot allow this man to become president. https://t.co/RwhW7yeFI2\nOct 07 @ 07:14PM &middot\nRT @JoeBiden: One thing's clear: @TimKaine and Hillary have hardworking Americans' backs. The VP's office is in good hands. –Joe #VPDebate\nOct 04 @ 09:49PM &middot\nRT @HillaryClinton: RT to let @TimKaine know you've got his back tonight. #VPDebate https://t.co/XzjUE0cfnp\nOct 04 @ 09:49PM &middot\nRT @KatieMcGintyPA: LTE: Katie McGinty will move Pennsylvania forward, \"She knows and loves Pennsylvania. She is one of us.\" https://t.co/f…\nSep 30 @ 06:12PM &middot\nIn truth, none of us has time to waste. Let's follow Ruline's lead. https://t.co/Y2Ei2hS8aM\nSep 30 @ 06:12PM &middot\nMore & more Americans will live past 103 like Ruline. Make your vote one you can be proud of. https://t.co/tICyrH6WGO\nSep 30 @ 01:32PM &middot\nRT @GabbyGiffords: .@HillaryClinton showed tonight that she is the only candidate in this race who is prepared to be Commander-in-Chief. #d…\nSep 26 @ 11:09PM &middot\nRT @MarkWarnerVA: Tonight @HillaryClinton showed there is only one candidate with the judgment, temperament & experience to lead. #debateni…\nSep 26 @ 11:03PM &middot\nRT @HillaryClinton: RT this if you're proud to be standing with Hillary tonight. #debatenight https://t.co/91tBmKxVMs\nSep 26 @ 11:01PM &middot\nRT @SenGillibrand: .@HillaryClinton has the experience, temperament & the progressive values we need to lead us for the next 8 years! #HofD…\nSep 26 @ 11:00PM &middot\nHillary Clinton: Presidential. Donald Trump: not close to ready for prime time. #DebateNight\nSep 26 @ 10:59PM &middot\nRT @timkaine: Diplomacy, coalition-building, working with other nations: @HillaryClinton knows what makes successful foreign policy. #Debat…\nSep 26 @ 10:56PM &middot\n.@hillaryclinton stepping out on this stage shortly. Can't wait to see her win tonight's debate at @HofstraU!… https://t.co/daLEWFhpqB\nSep 26 @ 08:50PM &middot\nRT @HillaryClinton: Have student debt?\nPlanning for college?\nSee how much money Hillary's plan would save you:\nSep 21 @ 05:09PM &middot\nRT @voxdotcom: Hillary Clinton has a $10 billion plan to stop the heroin epidemic. Donald Trump has some slogans. https://t.co/tN8jGGWrvn\nSep 21 @ 04:48PM &middot\nWe're #strongertogether and we'll be even stronger with @hillaryclinton as our commander in chief. #DemsInPhilly https://t.co/1Suu1TxQuD\nJul 28 @ 11:27PM &middot\nThe incredible @ChelseaClinton takes the stage to introduce the woman we've all been waiting for... #ReadyforHillary\nJul 28 @ 10:03PM &middot\nLoved meeting one of the greats this week. @MCHammer & I agree, it's Hillary Time. #DemsInPhilly #ImWithHer #tbt https://t.co/Aub9qrlu04\nJul 28 @ 09:45PM &middot\nWondering who to vote for? Listen to @SenatorReid: Democrats stand in your corner, we've got your back in the fights that matter most.\nJul 27 @ 07:17PM &middot\n## SENATE REPUBLICANS: DO YOUR JOB!\nIt has been months since President Obama announced Judge Merrick Garland as his nominee for the next justice of the Supreme Court, and Senate Republicans still refuse to consider him.\nSign on today and tell Senate Republicans: Enough is enough, start doing your jobs!"
+    }
+   ],
+   "unread": [
+    "the list of chuckschumer.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",
@@ -95,12 +119,6 @@
     }
    ],
    "posts": [
-    {
-     "date": "2026-09-24",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/schumer.senate.gov/post/3mwbpeyjxyk2f",
-     "text": "If you’re a foreign authoritarian, Trump won’t just invite you to visit America, he’ll roll out the red carpet for you…"
-    },
     {
      "date": "2026-09-24",
      "source": "bluesky",

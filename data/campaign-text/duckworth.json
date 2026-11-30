@@ -8,10 +8,58 @@
   "https://www.duckworthforcongress.com/"
  ],
  "years": [
+  2016,
+  2018,
   2022,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.tammyduckworth.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-10-16",
+    "url": "https://web.archive.org/web/20161016051707/http://tammyduckworth.com:80/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161016051707/http://tammyduckworth.com:80/",
+     "original": "http://tammyduckworth.com:80/",
+     "date": "2016-10-16",
+     "title": "Tammy Duckworth for Senate Tammy Duckworth",
+     "text": "Sorry, but we failed to add you to the list. Please try again or contact 1.888.780.6763\nGet the latest news and updates\nThanks for signing up!\nThe Chicago Sun-Times and Chicago Tribune endorse Tammy Duckworth for Senate\nA special message to Illinois voters\nTammy's speech at the Democratic National Convention"
+    }
+   ],
+   "unread": [
+    "the list of tammyduckworth.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.tammyduckworth.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-10-17",
+    "url": "https://web.archive.org/web/20181017165218/https://www.tammyduckworth.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181017165218/https://www.tammyduckworth.com/",
+     "original": "https://www.tammyduckworth.com/",
+     "date": "2018-10-17",
+     "title": "Tammy Duckworth for Senate Tammy Duckworth",
+     "text": "Sorry, but we failed to add you to the list. Please try again or contact 1.888.780.6763\nGet the latest news and updates\nThanks for signing up!\nHelp Tammy protect the Affordable Care Act\nTake Action Now to Counteract Trump's Discriminatory Policy\nAre You Committed To Protecting Social Security?\nTell President Trump: Release Your Infrastructure Plan"
+    }
+   ],
+   "unread": [
+    "the list of tammyduckworth.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

@@ -2,16 +2,145 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "curtis",
  "name": "John R. Curtis",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://johncurtis.org/"
  ],
  "years": [
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://johncurtis.org/",
+   "saved": true,
+   "capture": {
+    "date": "2018-10-26",
+    "url": "https://web.archive.org/web/20181026174809/https://johncurtis.org/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181026174809/https://johncurtis.org/",
+     "original": "https://johncurtis.org/",
+     "date": "2018-10-26",
+     "title": "Curtis for Congress | Congressman for Utah's 3rd District",
+     "text": "I am committed to taking your voice to Washington and to do that, I need to hear from you. I am making myself available with a record-breaking number of town halls. If you can’t make it to a face-to-face event, please share your thoughts through a different channel.\n## Face-to-face\nMy town halls are a key ingredient in my pledge to take Utah values to Washington, DC. I have held over 50 town halls in the first five months as your Congressman and will continue to do so because your input matters.\n## On your device\nTelephone town halls and Facebook Live events are great ways for us to connect even when I’m representing you in DC. Join the conversation from anywhere.\nAnother way you can contact me is through email. Put your topic in the subject line. We will get back to you promptly.\n## Stay up-to-date on news from the campaign.\nWhen you subscribe, you will receive event announcements, news, and press releases. Your email is safe; it won't be shared or sold. Opt-out at any time.\n## Success!\nYes! Keep me updated\n## Take Utah Values to DC"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017151342/https://johncurtis.org/issues/",
+     "original": "https://johncurtis.org/issues/",
+     "date": "2018-10-17",
+     "title": "Issues | Curtis for Congress",
+     "text": "## Stay up-to-date on news from the campaign.\nWhen you subscribe, you will receive event announcements, news, and press releases. Your email is safe; it won't be shared or sold. Opt-out at any time.\n## Success!\nYes! Keep me updated\n## Take Utah Values to DC"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017151926/https://johncurtis.org/issues/2nd-amendment/",
+     "original": "https://johncurtis.org/issues/2nd-amendment/",
+     "date": "2018-10-17",
+     "title": "2nd Amendment | Curtis for Congress",
+     "text": "## The 2nd Amendment\nAs a former small businessman who has spent a significant part of my career building shooting ranges and working in the firearms industry, I am a strong supporter of the Second Amendment.\n## Where I Stand\nI have a great appreciation and passion for firearms—both for sport and for protection. Like so many in Utah, I strongly believe in and am working in Congress to protect law-abiding Americans’ Constitutional right to keep and bear arms. Like you, I am also deeply disturbed by the senseless gun-related violence that is becoming almost commonplace in our news cycles. I am working to form a coalition of firearms experts in Congress to identify solutions that will keep innocent Americans safe without oﬀending the Second Amendment.\n## My Work on the 2nd Amendment\nLink to bill: http://bit.ly/HR38ConcealedCarry\nLink to bill: http://bit.ly/HR6747Protect\n## Take Utah Values to DC"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017152201/https://johncurtis.org/issues/foreign-affairs/",
+     "original": "https://johncurtis.org/issues/foreign-affairs/",
+     "date": "2018-10-17",
+     "title": "Foreign Affairs | Curtis for Congress",
+     "text": "## Where I Stand\nIt doesn’t take much to see that we live in an increasingly dangerous world. Whether it is a constant threat of terrorism, emboldened enemies seeking nuclear weapons and the development of ballistic missile capabilities, or dictators using chemical weapons on their own innocent civilians, it is clear that U.S. leadership in the world is absolutely critical.\nMy international experience of living and doing business in the Middle East and Asia has been invaluable in my role on the House Foreign Aﬀairs Subcommittee on the Middle East and North Africa, as well as the Subcommittee on Europe and Eurasia. With those assignments, I am on the front lines of U.S. foreign policy in some of the most critical and troubled regions of the world.\nI am a strong supporter of our most important ally in the Middle East — Israel. Not only does Israel share the American values of freedom and Democracy, but Israel is our most important partner in preventing Iran from becoming a nuclear power and maintain some stability in the Middle East.\nI am working hard on the Foreign Aﬀairs Committee to ensure that countries like China respect American companies’ intellectual property and trade secrets. I am a strong proponent of free trade and also believe our trading partners must play by the same set of rules.\n## Statement on the North Korea summit\nKSL – http://bit.ly/2L38an5\n## Serving on the House Foreign Affairs Committee\nUtah Policy – http://bit.ly/2GYDD7u\n## Take Utah Values to DC"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017152335/https://johncurtis.org/issues/government-spending/",
+     "original": "https://johncurtis.org/issues/government-spending/",
+     "date": "2018-10-17",
+     "title": "Government Spending | Curtis for Congress",
+     "text": "## Government Spending\nFor years, the Republican party has criticized out-of-control government spending. Now that it’s our turn to lead, we must keep the promises we made to voters.\n## Where I Stand\nOur national debt now exceeds the incomprehensible sum of $20T. Out-of-control spending has become commonplace in Congress. Despite considerable pressure from my own party’s leadership and from other colleagues, I voted NO on a 2-year budget deal that would add $600 billion in new spending. I will not vote to raise the deficit without a plan to bring spending under control.\nI also voted NO on a $1.3T, 2200-page omnibus spending bill that Congress had only a few hours to review, laid out no plan to pay for an increase in federal spending and that risked undermining the tax reforms we just passed. My NO votes on unrealistic spending bills are consistent with my personal, professional, and public track record. When I was mayor in Provo, for example, we reduced the city budget by 8%, an uncomfortable but necessary step. It was also important to me that I speak directly with each employee impacted by these changes and not shy away from hard conversations.\nThat is something I have continued in Washington. Since being elected as your Congressman, I have not shied away from hard conversations with my colleagues, with leadership and especially with you, the voters. I will continue to advocate and vote for responsible, limited government – and that includes government spending.\n## Voted NO\nOn 2-year budget deal that added $300B in new spending each year and increased the deficit.\nCNN – http://bit.ly/2018BudgetDeal\n## Voted NO\nOn $1.3T omnibus spending bill\nThe New York Times: http://bit.ly/2018SpendingBill\n## Take Utah Values to DC"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017152350/https://johncurtis.org/issues/immigration/",
+     "original": "https://johncurtis.org/issues/immigration/",
+     "date": "2018-10-17",
+     "title": "Immigration | Curtis for Congress",
+     "text": "## Immigration\nI am committed to working with my colleagues to find common ground and meaningful fixes, including flexibility for each state to meet its unique needs.\n## Where I Stand\nThe responsibility to establish sound immigration policy sits squarely on the shoulders of Congress. For far too long, federal lawmakers have kicked the can down the road and have been unable to enact meaningful reforms. The result is a system that is clearly broken.\nAmerica truly is a nation of immigrants. From the founding of our nation, people have been drawn here, from all over the world by their hope to be part of the American dream and by the opportunity of a better life.\nAmerica is also a nation of laws. We expect immigrants to come here legally and to abide by the law while they are here. We also expect that when we stand up for the rule of law, our laws should make sense and be consistent with our values.\n## Take Utah Values to DC"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017152407/https://johncurtis.org/issues/lands/",
+     "original": "https://johncurtis.org/issues/lands/",
+     "date": "2018-10-17",
+     "title": "Lands | Curtis for Congress",
+     "text": "## Lands\nWe are tasked with protecting the land while also providing access for grazing, recreation, hunting, energy development, and other uses.\n## Where I Stand\nThose who live in rural Utah have a deep connection to the land. It is both their history and the future that they hope to leave to their children and grandchildren. Local leaders and their communities need to have the necessary tools to generate new economic opportunities.\nAs in every arena, those best suited to manage the land are the people closest to it. I am committed to ongoing dialogue and local input on these decisions, and in increasing the abilities of states to manage their own lands. I am confident that together, we can find answers that move past over-politicized and outdated land management systems and result in workable solutions that provide both access and protection to our beautiful lands.\n## Sponsored\nSalt Lake Tribune: http://bit.ly/HR5727\n## Sponsored\nLink to bill: http://bit.ly/HR4465\n## Take Utah Values to DC"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017152437/https://johncurtis.org/issues/net-neutrality/",
+     "original": "https://johncurtis.org/issues/net-neutrality/",
+     "date": "2018-10-17",
+     "title": "Net Neutrality | Curtis for Congress",
+     "text": "## Net Neutrality\nI strongly support a free and open Internet.\n## Where I Stand\nOur booming tech sector — one of the most vibrant startup cultures in the country — makes this one of the most important topics in the 3rd Congressional District. More Utahns have contacted my oﬃce to express concerns regarding net neutrality than any other single issue and I have received more email and phone calls about net neutrality than all other issues combined.\nI understand the importance of making equal access to information available to all and I realize how important it is to make sure our internet is free from blocking, throttling or paid prioritization.\nI strongly believe that it is well past time for Congress to pass legislation to ensure that the Internet remains open, free, and able to continue to innovate and thrive. For that reason, I am an original cosponsor of H.R. 4682, the Open Internet Preservation Act. The aim of this bill is to prohibit internet providers from making it diﬃcult — or even impossible — for users to access the lawful Internet content they want and need. This bill is an important starting point for a long-overdue conversation about today’s telecommunications.\n## Take Utah Values to DC"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017152714/https://johncurtis.org/issues/school-safety/",
+     "original": "https://johncurtis.org/issues/school-safety/",
+     "date": "2018-10-17",
+     "title": "School Safety | Curtis for Congress",
+     "text": "## School Safety\nAs a father and grandfather, I have been heartbroken by the recent gun violence in schools all across America. In school, our kids should be able to grow, learn and, above all, feel safe.\n## Where I Stand\nSchool safety is the topic that dominates my town halls. Voters are concerned and they want to know what I can do, as a Congressman, to help protect our children.\nIt is incumbent on all of us — and especially those of us who understand firearms best — to engage and oﬀer solutions that will do two things: 1) measurably improve the situation, and 2) uphold the 2nd Amendment. We cannot solve problems by immediately retreating to our partisan corners.\nWe also need to involve people who are closest to the problem. I recently gathered students, parents, school administrators, as well as law enforcement and community leaders, at a local elementary school for a School Safety Summit.\nUtah is a leader in doing many things right. I’m impressed with our Hope Squads and our Safe UT app. These two programs are saving lives. I was also impressed with the eﬀorts of local law enforcement and school districts. These good public servants have a long list of eﬀorts and programs put in place to make sure our kids our safe.\nI came away from the School Safety Summit with a strong belief that eﬀective solutions are possible and, in fact, are being implemented. As we constantly watch for opportunities to improve, we can learn from each other and together, we can keep our children safe without infringing on fundamental rights.\n## School Safety Summit\nDeseret News – http://bit.ly/schoolsafetysummit\n## H.R.4909: STOP School Violence Act of 2018\nLink to bill: http://bit.ly/CoSponsorHR4909\n## H.R. 6747 Protecting Our Communities and Rights Act of 2018\nLink to bill: http://bit.ly/HR6747Protect\n## Take Utah Values to DC"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017152819/https://johncurtis.org/issues/small-business/",
+     "original": "https://johncurtis.org/issues/small-business/",
+     "date": "2018-10-17",
+     "title": "Small Business | Curtis for Congress",
+     "text": "## Small Business\nWhen big business and big government collude to create policy to protect their own interests, small businesses struggle to survive.\n## Where I Stand\nIn Washington, I work every day to roll back the red tape and unnecessary regulation stifling the growth and innovation of Utah’s small businesses.\nMore than 90% of Utah’s companies are small business, and half of Utah’s workers are employed by small businesses. With small businesses creating roughly ⅔ of the new jobs in America, they are the true engine and backbone of our economy.\nAs a former small-business owner myself, I know first-hand how diﬃcult it can be for small businesses to operate and comply with the more than 70,000 pages of federal regulations. As a member of the House Small Business Committee, I’m a strong fighter for Utah’s small businesses.\n## My Work on Small Business\nLink to bill: http://bit.ly/SmallBizACEact\n## Take Utah Values to DC"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017152836/https://johncurtis.org/issues/taking-your-voice-to-washington/",
+     "original": "https://johncurtis.org/issues/taking-your-voice-to-washington/",
+     "date": "2018-10-17",
+     "title": "Taking Your Voice To DC | Curtis for Congress",
+     "text": "## Taking your voice to DC\nToo many voters feel voiceless and powerless in the face of a vast, bloated federal government.\n## Where I Stand\nVoters sometimes feel that their elected representatives do not listen to them. Your voice is powerful and reaches deep into the halls of Congress because I do listen and what you say matters to me.\nIn my first five months in Congress, I have held over 50 town halls, in every corner of the 3rd Congressional district. I have met and talked with you face to face. Your perspectives and feedback are invaluable. To represent you, I have to know you.\nI made a promise when I first ran for Congress that I would represent ALL residents of the district and especially those who feel like they have no voice. I am working to keep that promise. Since my election, for example, it has been my great honor to visit the Navajo Nation three times, to meet and talk with their leaders. They have told me that I am the first member of Congress to meet with the Navajo Nation in over 100 years.\nI know the best policy is made with the best information and the best information is gathered by talking to people with a diversity of opinion, experience, and insight. My town halls are a key ingredient in my pledge to take Utah values to Washington, DC and not the other way around. As I strive to build effective relationships in DC, in order to get things done for Utah, I pledge to remember every single day that my most important alliance is with you. When I come back to the district and look you in the eye, that’s the best form of accountability for the votes and decisions I make back in Congress. I won’t forget it.\n## Take Utah Values to DC"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017153149/https://johncurtis.org/issues/tax-reform/",
+     "original": "https://johncurtis.org/issues/tax-reform/",
+     "date": "2018-10-17",
+     "title": "Tax Reform | Curtis for Congress",
+     "text": "## Tax Reform\nI believe tax reform will ultimately play an important part in closing the federal deficit.\n## Where I Stand\nThree days after being sworn into Congress, we voted on and passed a sweeping tax reform bill. (And yes, I read all 400 pages.)\nWe can already see the effects of this legislation. Businesses are bringing jobs back to the United States. They are making investments in their employees in the form of bonuses and pay raises. Overall hiring is up and national unemployment is below 4% for the first time in decades. The economy is booming and markets are reaching historic highs. The lower tax rates are increasing economic activity, which will create higher tax revenue. The additional revenue can help us shrink the federal deficit.\n## Tax Cuts and Jobs Act\nSalt Lake Tribune: http://bit.ly/2kBexTL\n## Take Utah Values to DC"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017153205/https://johncurtis.org/issues/technology/",
+     "original": "https://johncurtis.org/issues/technology/",
+     "date": "2018-10-17",
+     "title": "Technology | Curtis for Congress",
+     "text": "## Technology\nUtah has a booming tech sector and is home to one of the most vibrant startup cultures in America.\n## Where I Stand\nOur rapidly emerging tech industry is providing the innovation and leadership our country needs to remain the world’s foremost technology economy in the 21st Century.\nUtah is a national and international tech leader. Building oﬀ the successful model I created as a mayor, I am taking every opportunity in DC to shine a spotlight on the incredible things that are happening right here in Utah’s tech sector.\nAs a member of the House Small Business Committee, I am a champion and advocate for the startup and technology communities. As a member of the House Natural Resources Committee, I am pushing legislation to close the urban-rural digital divide. As a member of the House Foreign Aﬀairs Committee, I am working to protect American businesses’ intellectual property, patents, and trade secrets from being stolen by our foreign competitors. I’m also working with the Foreign Affairs committee to fix our nation’s broken immigration and visa system, especially with respect to high-skilled immigration visas, which are critical to our technology sector.\nIt is inevitable that the federal government will become increasingly interested in regulating the technology industry. There is no greater threat to productivity, innovation, and a fair playing field than government overregulation. As a Congressman for Utah, I am committed to helping Utah’s tech sector maintain the freedom to continue to succeed and lead.\n## H.R.4824 – Rural Broadband Permitting Efficiency Act of 2018\nRead bill here: http://bit.ly/HR4824\n## Take Utah Values to DC"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://johncurtis.org/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-01",
+    "url": "https://web.archive.org/web/20201101022541/https://johncurtis.org/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201101022541/https://johncurtis.org/",
+     "original": "https://johncurtis.org/",
+     "date": "2020-11-01",
+     "title": "Share Your Voice - Curtis for Congress",
+     "text": "## In the News\nSeptember 25, 2020 Washington, DC — Representative John Curtis (R-UT), member of the House Natural Resources Committee, spoke on the House floor to advocate for “National Clean Energy Week.” National Clean Energy Week (NCEW) is an annual awareness campaign to...\nAugust 22, 2020 Washington, DC — Congressman John Curtis (R-UT) led a letter, endorsed by the entire Utah Delegation, to the U.S. Environmental Protection Agency Administrator Andrew Wheeler urging support for the Provo River Water Users Association’s application for...\nAugust 10, 2020 Washington, DC — Congressman John Curtis (R-UT) and Congressman John Joyce, M.D. (R-PA) introduced the Returning Inappropriate Cash Handouts (RICH) Act, which prohibits certain individuals from receiving temporary federal unemployment benefits...\n## Stay up-to-date on news from the campaign.\nWhen you subscribe, you will receive event announcements, news, and press releases. Your email is safe; it won't be shared or sold. Opt-out at any time.\n## Success!\nYes! Keep me updated\n## Take Utah Values to DC\nWith your help, we can take Utah values to Washington D.C. to GET THINGS DONE.\nThank you for visiting my campaign website. If your intention was to visit my official\nHouse of Representatives website, please click here .\nCURTIS FOR CONGRESS:\nMailing Address: P.O. Box 296 Provo, UT 84603-0296"
+    }
+   ],
+   "unread": [
+    "the list of johncurtis.org's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

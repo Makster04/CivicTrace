@@ -2,15 +2,74 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "kaine",
  "name": "Tim Kaine",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://timkaine.com/"
  ],
  "years": [
+  2018,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://timkaine.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-06",
+    "url": "https://web.archive.org/web/20181106135356/https://timkaine.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181106135356/https://timkaine.com/",
+     "original": "https://timkaine.com/",
+     "date": "2018-11-06",
+     "title": "Tim Kaine for Senate 2018",
+     "text": "## A Virginia that Works for All\nTim knows that to have a strong Virginia, we need access to good jobs for all, education for all, health care for all, and true equality for all. Together, we can make that happen. So let’s keep up the momentum, move Virginia forward, and re-elect Tim in November.\nGet updates from Tim\n## Meet Tim Kaine\nFrom his work as a civil rights lawyer in Richmond to his time as the Senator from Virginia, Tim has always been driven by his values.\n## Where Tim stands\nTim has spent his entire career fighting to improve the lives of everyday Virginians — and he’s not stopping any time soon. Learn more about how he’ll take on the issues that matter most to our Commonwealth.\n## Good Jobs and a Strong Economy\nTim knows that our economy is strong when workers and families have access to good paying jobs, higher wages, and the skills to succeed and get ahead.\n## Strengthening Public Schools and Education\nA good education is the foundation for a successful future, which is why Tim is a champion for our public schools.\n## Tackling Gun Violence\nToo many of our communities are plagued by gun violence. Tim believes weapons of war have no place on our streets or in our schools, and he proudly boasts an F-rating from the NRA.\n## Supporting Veterans and Our Military\nTim believes our country must fulfill its sacred promise to care for those who have served in uniform.\n## Get the latest from the campaign\nWhat an amazing, amazing night with @SpanbergerVA07 in Henrico - more than a thousand Virginians, together, fired up to make change in their community. And tomorrow that change begins.\nVirginia, go vote. America, go vote. This election is too important to sit out. https://t.co/DL1S2irMVD about 9 hours ago\nTeam Kaine organizers across the Commonwealth are moving into new field offices and knocking on doors in their neighborhoods. Want to get more involved in your community?\nWarning : getimagesize(https://scontent.xx.fbcdn.net/v/t1.0-9/p720x720/36552689_10155370377470653_468037777544445952_o.jpg?_nc_cat=0&oh=148e11d9a781678d613805ebc283920a&oe=5BDFB1D3): failed to open stream: HTTP request failed! HTTP/1.0 403 Forbidden\nin /srv/users/serverpilot/apps/kaine/public/wp-content/plugins/wideeyecreative/functions/features/facebook/index.php on line 27\nCapped off a busy couple of days in Hampton Roads with one of my favorite treats - some of VA’s best BBQ! The pitmasters at Pierce’s never disappoint. @ Pierce's Pitt Bar-B-Que"
+    },
+    {
+     "url": "https://web.archive.org/web/20181025215823/https://timkaine.com/issues/",
+     "original": "https://timkaine.com/issues/",
+     "date": "2018-10-25",
+     "title": "Where Tim Kaine stands on the issues Virginians care most about",
+     "text": "What the Commonwealth cares about\n## Where Tim stands\nTim has spent his entire career fighting to improve the lives of everyday Virginians — and he’s not stopping any time soon. Learn more about how he’ll take on the issues that matter most to our Commonwealth.\nGood Jobs and a Strong Economy\nTim knows that our economy is strong when workers and families have access to good paying jobs, higher wages, and the skills to succeed and get ahead.\nHealth Care for All\nTim is fighting to expand health care for all Virginians.\nCivil Rights and Equal Justice\nEquality is one of the foundational principles of America — that “all men are created equal” — and Tim has spent his life trying to even the playing field for all people.\nTackling Gun Violence\nToo many of our communities are plagued by gun violence. Tim believes weapons of war have no place on our streets or in our schools, and he proudly boasts an F-rating from the NRA.\nSupporting Veterans and Our Military\nTim believes our country must fulfill its sacred promise to care for those who have served in uniform.\nTim understands that women in America face a complex set of barriers to achieving true equality and has been a lifelong fighter for advancing women's equality.\nStrengthening Public Schools and Education\nA good education is the foundation for a successful future, which is why Tim is a champion for our public schools.\nHigher Education and Job Training\nTim is fighting to ease the crushing burden of student debt and make higher education and job training available to all Virginians.\nKeeping America Safe and Strengthening Diplomacy\nOur country is safer when we are strong on the world stage, which is why Tim has consistently spoken out against the Trump administration’s reckless foreign policy and the dangerous actions he’s taken to erode U.S. leadership around the world.\nFighting for Immigrant Communities\nTim believes that America is made stronger by its diversity, and that the promise of the American Dream is threatened by an anti-immigrant agenda led by the Trump administration.\nStanding With Our Seniors\nSeniors should not spend their later years worrying about their economic security or whether they will have access to good health care.\nProtecting Our Environment\nClimate change imperils our planet's future and threatens our economy. Tim believes that protecting our natural resources and environment are critical for our long-term health, safety and prosperity."
+    },
+    {
+     "url": "https://web.archive.org/web/20181017152201/https://timkaine.com/issue/good-jobs-strong-economy/",
+     "original": "https://timkaine.com/issue/good-jobs-strong-economy/",
+     "date": "2018-10-17",
+     "title": "Good Jobs and a Strong Economy - Tim Kaine for Senate 2018",
+     "text": "## Good Jobs and a Strong Economy\nTim grew up in a middle class family, working in his dad’s ironworking shop in Kansas City. He knows that our economy is strong when workers and families have access to good paying jobs, higher wages, and the skills to succeed and get ahead.\nWhen Tim was Governor, Virginia was ranked the best state for business — and it’s because we invest in our people, value our diversity, and grow the talented and educated workforce that makes our economy thrive. Tim understands that, to bring more jobs to Virginia, we must have a skilled workforce. He cosponsored the Apprenticeship and Jobs Training Act to give businesses incentives to hire individuals in apprenticeship programs in high-demand fields such as health care, technology or manufacturing. He also introduced the bipartisan JOBS Act to help expand employment in high-demand fields by allowing individuals to use Pell Grants for job training programs.\nTim also wants to raise the minimum wage to $15 an hour, and he sponsored the Raise the Wage Act to do just that. He will keep fighting to ensure that 41 million workers, including nearly 786,000 Virginians, can see higher pay by raising the minimum wage.\n## Health Care for All"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017152207/https://timkaine.com/issue/strengthening-public-schools-education/",
+     "original": "https://timkaine.com/issue/strengthening-public-schools-education/",
+     "date": "2018-10-17",
+     "title": "Strengthening Public Schools and Education - Tim Kaine for Senate 2018",
+     "text": "## Strengthening Public Schools and Education\nA good education is the foundation for a successful future, which is why Tim is a champion for our public schools. Tim and his wife Anne sent their three kids to Richmond public schools, so they know firsthand the concerns parents have about their children’s education and the power that good teachers have to change kids’ lives. Tim will fight efforts to divert public school funding to private schools, and he supports raising teacher pay and providing teachers with the tools and resources they need in the classroom.\nAs Mayor, Tim built four new schools in Richmond, the city’s first new schools in a generation, and increased education spending by 30 percent. As Governor, he worked with the legislature to expand the number of children enrolled in Pre-K by nearly 40 percent, a commitment to expanding and improving education that helped lead to Education Week naming Virginia the state where a child was most likely to have a successful life.\nIn the Senate, Tim is on the key committee dealing with education issues — the Health, Education, Labor and Pensions Committee — where he has worked to ensure that students have the skills to be successful after high school. Tim believes in the power of career and technical education (CTE) to strengthen links between the classroom and the workplace and to help students gain the skills that will lead to productive, successful lives after graduation, which is why he introduced legislation to help schools recruit and train high-quality CTE teachers. Tim also introduced the PRE-K Act to help more states expand early childhood education, and he supports legislation to help students earn college credits in high school in order to cut the cost of earning a college degree.\n## Higher Education and Job Training"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017152212/https://timkaine.com/issue/tackling-gun-violence/",
+     "original": "https://timkaine.com/issue/tackling-gun-violence/",
+     "date": "2018-10-17",
+     "title": "Tackling Gun Violence - Tim Kaine for Senate 2018",
+     "text": "## Tackling Gun Violence\nToo many of our communities are plagued by gun violence. Tim believes weapons of war have no place on our streets or in our schools, and he proudly boasts an F-rating from the NRA.\nTim is a gun owner and supports the Second Amendment, but he also believes we must take concrete steps to reduce gun violence. He supports universal background checks, banning assault weapons and high-capacity magazines, and improving our mental health system. This is personal for Tim, too. He was governor when the shooting at Virginia Tech took place — and after the shooting, Tim brought Democrats and Republicans together to strengthen the background check system and improve mental health.\nTim authored the Responsible Transfer of Firearms Act, which would hold people responsible for selling or transferring a firearm to someone who is barred by federal law from possessing firearms, and he co-sponsored legislation that would close a loophole which currently allows gun sales to proceed if a background check is not completed after 72 hours.\n## Supporting Veterans and Our Military"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017152221/https://timkaine.com/issue/supporting-veterans-military/",
+     "original": "https://timkaine.com/issue/supporting-veterans-military/",
+     "date": "2018-10-17",
+     "title": "Supporting Veterans and Our Military - Tim Kaine for Senate 2018",
+     "text": "## Supporting Veterans and Our Military\nVirginia is home to every branch of the military and the largest naval station in the world. As the father of a Marine, Tim understands that military families, veterans, and service members in Virginia and across the globe face unique challenges. As a member of the Senate Armed Services Committee, Tim will continue fighting to ensure that we are maintaining our promise to them, that our military has the support and investments it needs to meet its mission, and that we are doing all we can to help veterans transition into civilian life.\nThe first bill Tim introduced in the Senate was the Troop Talent Act, which eases the transition of service members into the civilian workforce by helping them use the skills they developed in the military to obtain a workforce credential in order get a good job. There are more than 100,000 active duty and reserve members of the military in Virginia, and as co-chair of the Senate Military Family Caucus, Tim has authored bipartisan legislation to tackle military spouse unemployment and access to affordable child care for military families.\nTim believes our country must fulfill its sacred promise to care for those who have served in uniform. That’s why he introduced legislation to improve veterans’ access to quality health care in a timely manner and opposes measures to privatize the VA.\n## Women's Equality"
+    }
+   ],
+   "unread": [
+    "the list of timkaine.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2024,
    "electionDay": "2024-11-05",
@@ -162,12 +221,6 @@
     }
    ],
    "posts": [
-    {
-     "date": "2026-08-14",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/kaine.senate.gov/post/3mt2de3hifk2b",
-     "text": "91 years ago, President FDR signed the Social Security Act, establishing safeguards for people with disabilities, retirees, and others. I'm committed to pushing for bipartisan solutions like the PROMISE Act to ensure Congress protects benefits for generations to come."
-    },
     {
      "date": "2026-08-17",
      "source": "bluesky",

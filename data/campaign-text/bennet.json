@@ -7,10 +7,19 @@
   "https://michaelbennet.com/"
  ],
  "years": [
+  2016,
   2022,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://michaelbennet.com/",
+   "saved": false,
+   "pages": [],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

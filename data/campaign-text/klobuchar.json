@@ -2,15 +2,39 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "klobuchar",
  "name": "Amy Klobuchar",
- "built": "2026-11-26",
+ "built": "2026-11-29",
  "sites": [
   "https://amyklobuchar.com/"
  ],
  "years": [
+  2018,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://amyklobuchar.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-06",
+    "url": "https://web.archive.org/web/20181106131523/https://www.amyklobuchar.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181106131523/https://www.amyklobuchar.com/",
+     "original": "https://www.amyklobuchar.com/",
+     "date": "2018-11-06",
+     "title": "Amy Klobuchar",
+     "text": "Join Amy’s Team\n## Thank You!\nThank you for signing up to get email updates from Amy. You should start receiving them soon. Thanks for being on the team!\nWatch Amy Debate the Issues\nA Minnesota Leader Who Makes a Difference\nAt a time when gridlock, grandstanding, and the big interests often carry the day in Washington, Amy has put partisanship aside, and worked hard to get results for Minnesotans.\nSupport Amy's Campaign\nAmy works every day for Minnesota in the United States Senate. And she needs your help to keep delivering results. Contribute today to help make sure she has the tools she needs moving forward.\nChoose an amount\nAmy Klobuchar is Working for Minnesota\n## Watch Amy Debate the Issues\nDemocratic U.S. Senator Amy Klobuchar is highlighting her work across the ais...\n&middot MPR News\n## Apprenticed to an idea; Senator Klobuchar tours Riverland, discusses apprenti...\nSen. Amy Klobuchar, D-Minnesota, toured the West Campus Building of Riverland...\n&middot Austin Daily Herald - Mike Stoll\n## Klobuchar introduces bill to help lower drug prices\nWASHINGTON—U.S. Sens. Amy Klobuchar, D-Minn., and Mike Lee, R-Utah, the...\n&middot Brainerd Dispatch\nJohn & I voted early today and then campaigned downtown and in the skyways, as is my tradition! Be sure to make your plan to vote - you can early vote today until 5:00... more\nThe people of Northern Minnesota have always been there for our country -- and as your U.S. Senator I’ve fought so that our country is there when Northern Minnesota needs i... more\nAttention voters in the mighty 8th: There’s an important choice in this election, and I urge you to vote for @jradinovich. He’s the partner I want in Congress, who will alw... view\nRT @colbertlateshow: “This isn’t a moment tomorrow to be a member of the audience, this is a moment of citizenship.”\n@amyklobuchar on get…\nGood to be on @colbertlateshow tonight making the closing argument on why everyone needs to vote tomorrow! https://t.co/jCi3BcNodo\nLots and lots of people here with us in St. Paul tonight for Midnight Madness! Neither rain nor sleet nor snow will stop democracy now. VOTE! https://t.co/PXln5xkdJb\nAttention voters in the mighty 8th: There’s an important choice in this election, and I urge you to vote for @JoeRadinovich. He’s the partner I want in Congress, who will always stand up for hard work, fai...\nMore News + Social Media\nFrom parades and phone calls to putting a lawn sign in your yard or a bumper sticker on your car, there are lots of ways you can help keep Senator Klobuchar working for Minnesota.\nGet Updates From Amy\n## Thank You!\nThank you for signing up to get email updates from Amy. You should start receiving them soon. Thanks for being on the team!"
+    }
+   ],
+   "unread": [
+    "the list of amyklobuchar.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2024,
    "electionDay": "2024-11-05",
