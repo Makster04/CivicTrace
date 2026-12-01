@@ -33,7 +33,7 @@ export const JOBS=[
   {key:'outside',when:'month',what:'outside spending on the profiles',hours:4,steps:[['scripts/build-outside-spending.mjs']]},
   {key:'statements-export',when:'month',what:'press releases and posts, for tagging',steps:[['scripts/export-statements.mjs']]},
   {key:'state-export',when:'month',what:'state legislature records, for tagging',steps:[['scripts/export-state-records.mjs','--legiscan']]},
-  {key:'money',when:'month',what:'campaign totals and money routed through groups (FEC)',wait:60,hours:4,steps:[['scripts/update-campaign-money.mjs'],['scripts/build-bundled.mjs']]},
+  {key:'money',when:'month',what:'campaign totals and money routed through groups (FEC)',wait:60,hours:12,steps:[['scripts/update-campaign-money.mjs'],['scripts/build-bundled.mjs']]},
   {key:'scores-monthly',when:'month',what:'the monthly grade log',steps:[['scripts/scores-monthly.mjs'],['scripts/integrity-preview-monthly.mjs']]},
   // Quarterly, after the lobbying deadlines.
   {key:'lobbying',when:'quarter',what:'People First: bills their donors lobbied on',hours:4,steps:[['scripts/build-lobbied-bills.mjs']]},
@@ -116,7 +116,10 @@ export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(
   const jobs=dueJobs(state,now()),ran=[];let fecJustRan=false;
   for(const job of jobs){
     const steps=typeof job.steps==='function'?job.steps(now()):job.steps,busy=[];for(const [script] of steps)if(await running(script))busy.push(path.basename(script));
-    if(busy.length){log(`Autopilot: ${job.key} waits: ${busy.join(', ')} is already running here (tried again tomorrow).`);continue;}
+    // Started by hand and still running: checked again each hour, so it starts within the hour after that run ends; said once a day.
+    if(busy.length){const day=now().toISOString().slice(0,10),st=state[job.key]||{};
+      if(st.waitNoted!==day){log(`Autopilot: ${job.key} waits: ${busy.join(', ')} is already running here; it starts within the hour after that run ends.`);state[job.key]={...st,waitNoted:day};writeJSON(file,state);}
+      continue;}
     if(job.wait&&fecJustRan){log(`Autopilot: waiting ${job.wait} minutes for the FEC's hourly allowance before ${job.key}…`);await sleep(job.wait*60_000);}
     log(`Autopilot: ${job.key} (${job.what})…`);const t0=now();let failed=null;
     for(const step of steps){const r=await run(step,job.hours||2);if(r.error){failed=errorLine(r.err)||lastLine(r.out)||String(r.error.message).split('\n')[0];break;}}

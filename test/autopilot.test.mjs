@@ -95,12 +95,14 @@ test('the live site: a reminder of what\'s waiting, or with AUTO_PUSH=true a com
   assert.ok(!JSON.parse(fs.readFileSync(path.join(root,REMINDERS),'utf8'))['live-site'],'and the reminder is cleared');
 });
 
-test('a job whose script is already running by hand waits for the next day',async()=>{
+test('a job whose script is already running by hand waits until that run ends, and says so once a day',async()=>{
   const root=tmp(),ran=[],logs=[];let clock=d('2026-11-29');
   const opts={now:()=>clock,sleep:async()=>{},log:m=>logs.push(m),notify:false,run:async s=>{ran.push(s[0]);return {out:'ok'};},running:async script=>script.includes('collect-campaign-text')};
   await runDue(root,opts);clock=d('2026-12-01');const did=await runDue(root,opts);
   assert.ok(!did.includes('campaign-sites')&&!ran.some(s=>s.includes('collect-campaign-text')),'not started twice');
-  assert.ok(logs.some(l=>/campaign-sites waits: collect-campaign-text\.mjs is already running here/.test(l)));
+  assert.ok(logs.some(l=>/campaign-sites waits: collect-campaign-text\.mjs is already running here; it starts within the hour after that run ends\./.test(l)));
+  const n=logs.filter(l=>/campaign-sites waits/.test(l)).length;clock=new Date(clock.getTime()+3600e3);await runDue(root,opts);
+  assert.equal(logs.filter(l=>/campaign-sites waits/.test(l)).length,n,'not said again the same day');
   const st=JSON.parse(fs.readFileSync(path.join(root,STATE),'utf8'));assert.ok(!st['campaign-sites'].failures,'not a failure');
   assert.ok(isDue(JOBS.find(j=>j.key==='campaign-sites'),st['campaign-sites'],d('2026-12-02')),'still due, tried again');
 });
@@ -111,4 +113,8 @@ test('a crash is reported by its error and its cause, not by the lines Node prin
   assert.equal(errorLine(crash),'TypeError: fetch failed (getaddrinfo ENOTFOUND www.fec.gov)');
   assert.equal(errorLine('Reading…\n  Congress.gov didn\'t answer; waiting, then trying again\n'),'Congress.gov didn\'t answer; waiting, then trying again','no crash: the last line');
   assert.equal(errorLine(''),'');
+});
+
+test('the FEC money job has time to wait out the key\'s hourly limit',()=>{
+  assert.equal(JOBS.find(j=>j.key==='money').hours,12);
 });
