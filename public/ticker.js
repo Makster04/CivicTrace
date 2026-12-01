@@ -14,8 +14,8 @@
 //               data/site-updates.md, the README's "What's new" until Nov. 26, through news.json) and the interest-group ratings read
 // The strip (approved Nov. 14, 2026, from the mockup) has two parts: TRADES, the newest stock trades (▲ bought, ▼ sold,
 // the company, who, the amount as reported, and how late it was filed), and PAC MONEY, the trackers' newest PAC checks.
-// The cards show the rest (and the PAC checks too): races still counting first, then each kind in turn, so one kind can't
-// fill the row. The page shows the last 45 days by day, with a filter for each kind. Each item is placed by when it
+// The cards show the rest (and the PAC checks too): races still counting first, then the rest in the page's order, newest
+// first (since Dec. 1, 2026; before, each kind took its turn). The page shows the last 45 days by day, with a filter for each kind. Each item is placed by when it
 // reached the site ("seen", else its own date). With nothing to show, the strip or the cards aren't shown. The strip
 // scrolls slowly, stops while hovered or focused, and stands still for visitors whose device asks for reduced motion.
 import {TRACKER,isTrackerPac} from './trackers.js';
@@ -232,15 +232,9 @@ export function allItems({research,log,ratings,live,news,people},{now=Date.now()
   const all=[...raceItems(research,{now,people,days}),...liveItems(live,{now,people,days}),...newsItems(news,{now,people,days}),
     ...fecItems(research,{now,people,days}),...legalItems(research,{now,people,days}),...ratingItems(ratings,{now,days}),...siteItems(log,{now,days})];
   const seen=new Set();
-  return all.filter(x=>!seen.has(x.key)&&seen.add(x.key)).sort((a,b)=>atOf(b)-atOf(a)||a.order-b.order);
+  return all.filter(x=>!seen.has(x.key)&&seen.add(x.key)).sort(newestFirst);
 }
-// Each kind in turn (the kind with the newest item first), so one kind can't fill the strip.
-export function mixKinds(items){
-  const by=new Map();for(const x of items){const g=groupOf(x);(by.get(g)||by.set(g,[]).get(g)).push(x);}
-  const queues=[...by.values()],out=[];
-  while(queues.some(q=>q.length))for(const q of queues)if(q.length)out.push(q.shift());
-  return out;
-}
+const newestFirst=(a,b)=>atOf(b)-atOf(a)||a.order-b.order;
 const part=p=>typeof p==='string'?esc(p):p.grade?`<b class="gr-${markKey(p.grade)}">${esc(p.grade)}</b>`
   :`<b class="tk-${p.party==='D'?'d':p.party==='R'?'r':'i'}">${esc(p.name)}${p.party?` (${esc(p.party)})`:''}</b>`;
 const tagHTML=x=>`<span class="tk-tag tk-${esc(x.kind)}"><span aria-hidden="true">${KIND[x.kind]?.[0]||''}</span>${esc(x.tag)}</span>`;
@@ -288,10 +282,11 @@ export function mountTicker(host,{research,log,ratings,people,news=null,fetchLiv
 
 // ---------- The Latest updates cards (home page) ----------
 const CARD_KINDS=new Set(['call','warn','grade','promise','legal','lobby','superpac','fec','filing','conflict','site']);
-// Races still counting first, then the newest of each kind in turn, so one kind can't fill the row; at most `limit`.
+// Races still counting first, then the rest newest first, in the same order as the Latest updates page (Dec. 1, 2026);
+// at most `limit`.
 export function cardItems(all,{limit=TICKER.cards}={}){
-  const list=all.filter(x=>CARD_KINDS.has(x.kind)),pinned=list.filter(x=>x.pinned);
-  return [...pinned,...mixKinds(list.filter(x=>!x.pinned))].slice(0,limit);
+  const list=all.filter(x=>CARD_KINDS.has(x.kind));
+  return [...list.filter(x=>x.pinned),...list.filter(x=>!x.pinned).sort(newestFirst)].slice(0,limit);
 }
 const CARD_NAME={call:'Race · called',warn:'Race · still counting',grade:'Grade',promise:'Promise checked',legal:'Legal',lobby:'PAC check',superpac:'Super PAC',fec:'FEC report',filing:'Net worth',conflict:'Conflicts of Interest',site:'Site update'};
 const chamberOf=p=>p?.office?'President':p?.chamber==='H'?'House':p?.chamber==='S'?'Senate':p?.class!=null?'Senate':p?.district!=null?'House':'';
@@ -359,7 +354,7 @@ export function latestHTML(items,{group='',now=Date.now()}={}){
 export function renderLatest(host,data,{now=Date.now(),fetchLive=fetchTicker}={}){
   if(!host)return;
   host.innerHTML=`<section class="section lu" id="latest"><div class="kicker">Explore</div><h1>Latest updates</h1>
-    <p class="lede">Everything new on the site in the last ${TICKER.pageDays} days, newest first, by when it reached the site. The strip under the top bar shows the newest stock trades and PAC checks, and the cards on the home page the newest of each other kind.</p>
+    <p class="lede">Everything new on the site in the last ${TICKER.pageDays} days, newest first, by when it reached the site. The strip under the top bar shows the newest stock trades and PAC checks, and the cards on the home page the newest of the rest, in this same order.</p>
     <div id="lu-body"></div>
     <p class="small muted lu-note">Stock trades and annual reports come from the refresh while it runs; grade changes, reviewed promises, the trackers' PAC checks and their super PACs' filings from the news build (npm run news:build, also run by npm run corporate:pacs and npm run promises:build); FEC reports from each profile's campaign money; legal cases from each profile's reviewed legal record. What the refresh has read: <a href="#updates">API updates</a> · <a href="#websites">Website updates</a>.</p></section>`;
   const body=host.querySelector('#lu-body');
