@@ -1,6 +1,6 @@
 {
  "about": "Tags for senators without a Keeps Their Word grade (the last 17 in state order, South Carolina to Wyoming), picked by hand the same way, from campaign websites and from floor speeches saved by the local refresh (data/collected-statements/), which the automatic check doesn't read: {person: {question: [[side, quote, date, link, where, confidence]]}}. Waiting for approval.",
- "status": "waiting for approval",
+ "status": "approved 2026-12-01: all 30 tags moved into data/question-statements.json",
  "people": {
   "rounds": {
    "affordable-care-act": [
