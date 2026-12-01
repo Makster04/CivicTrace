@@ -150,7 +150,10 @@ export function mergeNews(prev,fresh,{now=Date.now()}={}){
   const own=x=>Date.parse(`${String(x.date).slice(0,10)}T12:00:00Z`);
   // An item found for the first time is news from now, unless its own date is already past the 45 days (an old check
   // that was only outside the window before): that one is left out, not stamped.
-  for(const x of fresh){if(!old.has(x.key)&&!(now-own(x)<=NEWS_DAYS*DAY))continue;out.set(x.key,{...x,seen:old.has(x.key)?old.get(x.key).seen??null:first?null:stamp});}
+  // One found again keeps the date it was first found on (since Dec. 1, 2026: a grade change found again each day was
+  // dated that day, so it stayed at the top of Latest updates as if new).
+  for(const x of fresh){const was=old.get(x.key);if(!was&&!(now-own(x)<=NEWS_DAYS*DAY))continue;
+    out.set(x.key,was?{...x,date:was.date??x.date,seen:was.seen??null}:{...x,seen:first?null:stamp});}
   for(const [k,x] of old)if(!out.has(k))out.set(k,x);
   const at=x=>Date.parse(x.seen||`${String(x.date).slice(0,10)}T12:00:00Z`);
   return [...out.values()].filter(x=>Number.isFinite(at(x))&&now-at(x)<=NEWS_DAYS*DAY).sort((a,b)=>at(b)-at(a)||String(a.key).localeCompare(String(b.key)));
