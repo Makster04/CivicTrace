@@ -19,7 +19,7 @@
 // reached the site ("seen", else its own date). With nothing to show, the strip or the cards aren't shown. The strip
 // scrolls slowly, stops while hovered or focused, and stands still for visitors whose device asks for reduced motion.
 import {TRACKER,isTrackerPac} from './trackers.js';
-import {ETHICS_COST,CASE_KIND,pct1} from './grades.js';
+import {ETHICS_COST,CASE_KIND,pct1,markKey} from './grades.js';
 
 export const TICKER={trades:24,pac:12,cards:16,pageDays:45,countingDays:45,liveEvery:300000,lateDays:45};
 const DAY=864e5,HOUR=36e5;
@@ -241,7 +241,7 @@ export function mixKinds(items){
   while(queues.some(q=>q.length))for(const q of queues)if(q.length)out.push(q.shift());
   return out;
 }
-const part=p=>typeof p==='string'?esc(p):p.grade?`<b class="gr-${esc(p.grade)}">${esc(p.grade)}</b>`
+const part=p=>typeof p==='string'?esc(p):p.grade?`<b class="gr-${markKey(p.grade)}">${esc(p.grade)}</b>`
   :`<b class="tk-${p.party==='D'?'d':p.party==='R'?'r':'i'}">${esc(p.name)}${p.party?` (${esc(p.party)})`:''}</b>`;
 const tagHTML=x=>`<span class="tk-tag tk-${esc(x.kind)}"><span aria-hidden="true">${KIND[x.kind]?.[0]||''}</span>${esc(x.tag)}</span>`;
 // The refresh's newest records, shared by the strip, the cards and the page; each draws again when they arrive.
@@ -304,7 +304,7 @@ function personHTML(id,people,portraits){
 const VERDICT_CHIP={kept:['Kept','good'],partly:['Partly kept','warn'],broken:['Broken','crit'],alleged:['Allegedly broken','crit']};
 const CARD={
   race:x=>{const r=x.race;return `<div class="upd-t">${esc(r.label)}</div>${r.rows.length?r.rows.map(w=>`<div class="upd-rr"><span>${esc(w.name)} <span class="tk-${sideOf(w)}">${esc(w.party||'')}</span></span><b>${w.pct.toFixed(1)}%</b></div><div class="upd-bar upd-${sideOf(w)}" style="width:${Math.max(2,Math.min(100,w.pct))}%"></div>`).join(''):`<div>${x.parts.map(part).join('')}</div>`}<div class="upd-src">${esc(r.src)}</div>`;},
-  grade:(x,people,portraits)=>{const g=x.g;return `${personHTML(x.id,people,portraits)}<div>${esc(g.score)}</div><div class="upd-big">${g.to==null?'<span class="upd-lbl">No longer graded</span>':`${g.from!=null&&g.fromLetter?`<b class="gr-${esc(g.fromLetter)}">${esc(g.fromLetter)}</b> <span class="upd-arrow">→</span> `:'<span class="upd-lbl">Newly graded </span>'}<b class="gr-${esc(g.toLetter)}">${esc(g.toLetter)}</b> <small>${g.to}%</small>`}</div><div class="upd-src">${esc(g.why)}</div>`;},
+  grade:(x,people,portraits)=>{const g=x.g;return `${personHTML(x.id,people,portraits)}<div>${esc(g.score)}</div><div class="upd-big">${g.to==null?'<span class="upd-lbl">No longer graded</span>':`${g.from!=null&&g.fromLetter?`<b class="gr-${markKey(g.fromLetter)}">${esc(g.fromLetter)}</b> <span class="upd-arrow">→</span> `:'<span class="upd-lbl">Newly graded </span>'}<b class="gr-${markKey(g.toLetter)}">${esc(g.toLetter)}</b> <small>${g.to}%</small>`}</div><div class="upd-src">${esc(g.why)}</div>`;},
   promise:(x,people,portraits)=>{const [label,tone]=VERDICT_CHIP[x.p.verdict]||[x.p.verdict,'neutral'];return `${personHTML(x.id,people,portraits)}<div><span class="upd-chip upd-${tone}">${esc(label)}</span></div><div class="upd-clamp">${esc(x.p.what)}</div>`;},
   conflict:(x,people,portraits)=>{const c=x.c;return `${personHTML(x.id,people,portraits)}<div>Conflicts of Interest</div><div class="upd-big">${c.from==null?'<span class="upd-lbl">Newly scored </span>':`${c.from} <span class="upd-arrow">→</span> `}${c.to} <small>of 100</small></div><div class="upd-src upd-clamp">${esc(c.why)}</div>`;},
   site:x=>`<div class="upd-t">${esc(x.parts[0])}</div><div class="upd-src">Public Ledger</div>`,

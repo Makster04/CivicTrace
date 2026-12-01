@@ -26,6 +26,16 @@
   --good-soft: #153128;
   --grade-b: #b3dc89;
   --grade-d: #ff9501;   /* D grades (Nov. 29, 2026) */
+  /* The other grade steps' colors (Nov. 29, 2026); A, B, C and D are --good, --grade-b, --warn and --grade-d. */
+  --g-ap: #2fd3b4;      /* A+ */
+  --g-am: #7fdf97;      /* A− */
+  --g-bp: #9cdd8e;      /* B+ */
+  --g-bm: #cad677;      /* B− */
+  --g-cp: #e0cf69;      /* C+ */
+  --g-cm: #f7b749;      /* C− */
+  --g-dp: #fba72c;      /* D+ */
+  --g-dm: #ff7336;      /* D− */
+  --g-f: #f4545c;       /* F */
   --warn: #f3c663;
   --warn-soft: #362e1c;
   --serious: #f7a77d;
@@ -467,11 +477,20 @@ footer b { color: var(--ink-2); }
   .profile-hero, .card, .chart, .hc-gt { break-inside: avoid; box-shadow: none; }
 }
 /* Grade colors describe the result; party colors only identify the profile. */
+/* Each grade step its own color (Nov. 29, 2026), by key: + is p, − is m. */
+.gr-Ap { color: var(--g-ap); }
 .gr-A { color: var(--good); }
+.gr-Am { color: var(--g-am); }
+.gr-Bp { color: var(--g-bp); }
 .gr-B { color: var(--grade-b); }
+.gr-Bm { color: var(--g-bm); }
+.gr-Cp { color: var(--g-cp); }
 .gr-C { color: var(--warn); }
+.gr-Cm { color: var(--g-cm); }
+.gr-Dp { color: var(--g-dp); }
 .gr-D { color: var(--grade-d); }
-.gr-F { color: var(--crit); }
+.gr-Dm { color: var(--g-dm); }
+.gr-F { color: var(--g-f); }
 .score-tone { color: var(--neutral); }
 @supports (color: color-mix(in srgb, var(--crit), var(--good))) {
   .score-tone { color: color-mix(in srgb, var(--crit) calc(100% - var(--score-goodness)), var(--good) var(--score-goodness)); }
@@ -2004,8 +2023,19 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .st2-gc-ng span { display: block; color: var(--p-sub); font-size: .86rem; line-height: 1.45; margin-top: 6px; }
 .st2-meter { height: 6px; border-radius: 99px; background: rgba(255,255,255,.10); overflow: hidden; }
 .st2-meter i { display: block; height: 100%; border-radius: 99px; background: var(--s1); }
-.st2-meter i.gr-bg-A { background: var(--good); } .st2-meter i.gr-bg-B { background: var(--grade-b); }
-.st2-meter i.gr-bg-C { background: var(--warn); } .st2-meter i.gr-bg-D { background: var(--grade-d); } .st2-meter i.gr-bg-F { background: var(--crit); }
+.st2-meter i.gr-bg-Ap { background: var(--g-ap); }
+.st2-meter i.gr-bg-A { background: var(--good); }
+.st2-meter i.gr-bg-Am { background: var(--g-am); }
+.st2-meter i.gr-bg-Bp { background: var(--g-bp); }
+.st2-meter i.gr-bg-B { background: var(--grade-b); }
+.st2-meter i.gr-bg-Bm { background: var(--g-bm); }
+.st2-meter i.gr-bg-Cp { background: var(--g-cp); }
+.st2-meter i.gr-bg-C { background: var(--warn); }
+.st2-meter i.gr-bg-Cm { background: var(--g-cm); }
+.st2-meter i.gr-bg-Dp { background: var(--g-dp); }
+.st2-meter i.gr-bg-D { background: var(--grade-d); }
+.st2-meter i.gr-bg-Dm { background: var(--g-dm); }
+.st2-meter i.gr-bg-F { background: var(--g-f); }
 .st2-meter i.prov { background: var(--muted); }
 .st2-gc-pct.st2-prov b { color: var(--ink-2); }
 .st2-gc-label { color: var(--p-sub); font-size: .92rem; margin: -6px 0 12px; }

@@ -7,7 +7,7 @@ import {openScorecard,fundingParts} from './scorecard.js';
 import {seatChart,corporateStatus,tookShare,TERRITORIES,SEAT_COLORS} from './seats.js';
 import {compassOf,compassSvg,compassWord,signedLean} from './compass.js';
 import {KV_MIN,leanOfVote,whyNotMarked,sideTaken,keyVoteRows,keyVoteScore,positionByCategory,poolIdeo} from './lean.js';
-import {MIN_CHECKS,MIN_PVP_ACTIONS,ETHICS_COST,CASE_KIND,CASE_AGE,INDEX_COST,LATE_DAYS,WEIGHT,ACTION_TYPES,letter,gradeMark,GRADE_SCALE,pct1,ix1,num1,billKey,matchScore,promiseScore,promiseStatus,PROMISE_WEIGHT,moneyRatio,GAINS_STEPS,ACCESS_STEPS,BILL_GROUPS,BILL_STATUS,HOLDINGS,CORP_COMPROMISED,INSIDER,DODGER} from './grades.js';
+import {MIN_CHECKS,MIN_PVP_ACTIONS,ETHICS_COST,CASE_KIND,CASE_AGE,INDEX_COST,LATE_DAYS,WEIGHT,ACTION_TYPES,letter,gradeMark,gradeKey,markKey,GRADE_COLOR,GRADE_SCALE,pct1,ix1,num1,billKey,matchScore,promiseScore,promiseStatus,PROMISE_WEIGHT,moneyRatio,GAINS_STEPS,ACCESS_STEPS,BILL_GROUPS,BILL_STATUS,HOLDINGS,CORP_COMPROMISED,INSIDER,DODGER} from './grades.js';
 import {makeScorer,voteBill,markBasic,sixContext} from './scoring.js';
 import {money,hoverTips,tableView,legend,rankBars,stackRows,divergingRows,leanRows,categoryBars,drawScatter,drawDelay,drawTradeTimeline,drawCaseTimeline,drawTreemap,sectorSpendBars,drawNetWorthYears,drawStocksTrades,drawTradeStrip,drawScoreCycles,pieSVG,squarify} from './charts.js';
 import {makeOrgs,SMALL_DOLLAR_ABOUT,EMPLOYER_ABOUT} from './orgs.js';
@@ -652,10 +652,10 @@ document.addEventListener('error',e=>{
 // The grade scale as a chart on the methodology page (Nov. 29, 2026): each letter's three steps in a row, in the letter's color.
 function gradeScaleHTML(){
   const rows=GRADE_SCALE.map(([min,m],i)=>{const top=i?GRADE_SCALE[i-1][0]-0.1:100;return {m,range:min?`${min.toFixed(1)}–${top.toFixed(1)}%`:`below 60.0%`};});
-  return `<div class="gs-scale" role="table" aria-label="Grade scale">${rows.map(r=>`<div class="gs-cell gs-${r.m[0]}" role="row"><b class="gr-${r.m[0]}" role="cell">${r.m}</b><span role="cell">${r.range}</span></div>`).join('')}</div>`;
+  return `<div class="gs-scale" role="table" aria-label="Grade scale">${rows.map(r=>`<div class="gs-cell gs-${r.m[0]}" role="row"><b class="gr-${markKey(r.m)}" role="cell">${r.m}</b><span role="cell">${r.range}</span></div>`).join('')}</div>`;
 }
 function gradeTile(label,pct,detail,tip,extra='',href='',emptyLabel='Not graded'){
-  const g=pct==null?null:letter(pct), t=href?'a':'div';
+  const g=pct==null?null:gradeKey(pct), t=href?'a':'div';
   return `<${t} class="hc-gt"${label==='Integrity'?' data-integrity-tile':''}${href?` href="${href}"`:''} title="${esc(tip)}"><div class="hc-gl">${label}</div><div class="hc-gv">${g?`<b class="gr-${g}">${gradeMark(pct)}</b><span>${pct1(pct)}</span>`:`<span class="hc-ng">${esc(emptyLabel)}</span>`}</div>${extra}<div class="hc-gd">${detail}</div></${t}>`;
 }
 function integritySnapshot(s){const entry=window.INTEGRITYLOG?.at(-1),record=entry?.scores?.[s.id]?.integrity;return {pct:Number.isFinite(record?.pct)?record.pct:null,entry,record};}
@@ -670,7 +670,7 @@ function monthlyNote(s,key,pct){
 }
 // The top of each grade tab: the letter and percentage, what it is based on, and the rule.
 function gradeHead(title,pct,detail,rule,extra=''){
-  const g=pct==null?null:letter(pct);
+  const g=pct==null?null:gradeKey(pct);
   return `<div class="gh"><div class="gh-g">${g?`<b class="gr-${g}">${gradeMark(pct)}</b><span${toneAttrs(pct,'good')}>${pct1(pct)}</span>`:'<span class="gh-ng">Not graded</span>'}</div>
     <div class="gh-t"><h2>${title}</h2><div class="gh-d">${detail}</div>${extra}<details class="gh-r"><summary>How this grade is calculated</summary>${rule}<p class="small"><a href="#method">Full methodology ↗</a></p></details></div></div>`;
 }
@@ -1339,7 +1339,7 @@ function stGrade(key,res){
   if(res?.position!=null){const v=res.lean,pos=v==null?null:leanPos(v);
     return `<div class="st2-gc-h"><span>Political position</span></div>${v==null?`<div class="st2-gc-ng"><b>Not placed yet</b><span>${esc(res.why||'')}</span></div>`
       :`<div class="st2-gc-pct"${leanStyle(v)}><b>${signed(v)}</b></div><div class="st2-gc-label">${esc(res.label||'')}</div><div class="st2-lean" role="img" aria-label="${esc(`${signed(v)} on a scale from −100 (liberal) to +100 (conservative)`)}"><i style="left:${pos}%"></i></div><div class="st2-lean-k"><span>−100 liberal</span><span>+100 conservative</span></div>`}`;}
-  const g=res?.pct==null?null:letter(Math.min(100,res.pct)),pv=!g&&res?.provisional;
+  const g=res?.pct==null?null:gradeKey(res.pct),pv=!g&&res?.provisional;
   const head=`<div class="st2-gc-h"><span>Grade</span>${g?`<b class="st2-letter gr-${g}">${gradeMark(res.pct)}</b>`:'<b class="st2-letter none">—</b>'}</div>`;
   if(res?.loading)return `${head}<div class="st2-gc-ng"><b>Reading the records…</b><span>${esc(res.loading)}</span></div><div class="st2-meter"><i style="width:0"></i></div>`;
   if(g)return `${head}<div class="st2-gc-pct"><b>${num1(res.pct)}</b><span>%</span></div><div class="st2-meter" role="img" aria-label="${pct1(res.pct)} of 100%"><i class="gr-bg-${g}" style="width:${Math.min(100,res.pct)}%"></i></div>`;
@@ -1786,7 +1786,7 @@ const inCongressNow=s=>!s.office&&!s.elect&&!!s.bioguide&&(SITTING.S.has(s.biogu
 // name, its value, and what's behind it; hovering the name shows what it is and why it matters (PART_MEANING in
 // public/six-scores.js), and on a phone that shows at the top of the row once it's opened.
 const tipOf=d=>d?`<span>${esc(d[0])}</span> <span class="st2-def-why"><b>Why:</b> ${esc(d[1])}</span>`:'';
-const gradeCls=v=>v==null?'muted':`gr-${letter(v)}`;
+const gradeCls=v=>v==null?'muted':`gr-${gradeKey(v)}`;
 // rows: [{label, tip: [what, why], value (HTML), cls, style, body (HTML)}]
 function partRows(rows){
   return `<div class="st2-parts">${rows.map(r=>`<details class="st2-part"><summary><span class="st2-part-n">${esc(r.label)}${r.tip?`<span class="st2-tip" aria-hidden="true">${tipOf(r.tip)}</span>`:''}</span>${r.tip?`<span class="sr-only">: ${esc(r.tip.join(' '))}</span>`:''}<b class="st2-pts ${r.cls||''}"${r.style||''}>${r.value}</b><span class="st2-chev" aria-hidden="true"></span></summary><div class="st2-part-b">${r.tip?`<p class="st2-def-touch" aria-hidden="true">${tipOf(r.tip)}</p>`:''}${r.body||''}</div></details>`).join('')}</div>`;
@@ -2008,7 +2008,7 @@ function unboughtCycles(s,inputs,d){
   const current=curCycle(s),past=Object.keys(unboughtPast(s,d).camp).map(Number).filter(c=>c<current);
   return [...new Set(past)].sort((a,b)=>a-b).concat(current).map(cy=>{
     const x=unboughtFor(s,inputs,d,cy===current?'this':`cycle:${cy}`),pv=x.pct==null&&x.provisional?.pct!=null?x.provisional.pct:null,pct=x.pct??pv;
-    return {cycle:cy,pct,grade:pct==null?null:letter(Math.min(100,pct)),mark:pct==null?null:gradeMark(pct),provisional:pv!=null,why:x.why||null};});
+    return {cycle:cy,pct,grade:pct==null?null:gradeKey(pct),mark:pct==null?null:gradeMark(pct),provisional:pv!=null,why:x.why||null};});
 }
 // The panel under the score card: the chart, the cycles in the period picked on a lighter band, and a table view.
 function unboughtTrendHTML(s,d,pts,period){
@@ -2469,7 +2469,7 @@ function fillProfileTiles(s){
 }
 // The score tiles on the Overview and on the cards: Ideology's lean, then the five grades.
 function fillSixTile(tile,x){
-  const g=x?.pct==null?null:letter(Math.min(100,x.pct));
+  const g=x?.pct==null?null:gradeKey(x.pct);
   tile.querySelector('.hc-gv').innerHTML=g?`<b class="gr-${g}">${gradeMark(x.pct)}</b><span>${pct1(x.pct)}</span>`:'<span class="hc-ng">Not graded yet</span>';
   tile.querySelector('.hc-gd').textContent=g?'':(x?.why||'');
 }
@@ -2479,7 +2479,7 @@ function sixTiles(s,links,only){
   const x=sixOf(s),h=k=>links?`#${s.id}-${k}`:'',i=x.ideology;
   const tip=k=>SIX_BY[k].q;
   const ideo=`<${links?'a':'div'} class="hc-gt hc-ideo-t"${links?` href="${h('ideology')}"`:''} title="${esc(tip('ideology'))}"><div class="hc-gl">Ideology</div><div class="hc-gv">${i.lean==null?'<span class="hc-ng">Not placed yet</span>':`<b class="lean"${leanStyle(i.lean)}>${signed(i.lean)}</b><span>${esc(i.label)}</span>`}</div><div class="hc-gd">${i.lean==null?esc(i.why):`${i.scored} issues${i.dw!=null?` · DW-NOMINATE ${signed(i.dw)}`:''}`}</div></${links?'a':'div'}>`;
-  const tile=(k,res,detail,empty='Not graded yet')=>{const t=links?'a':'div',g=res?.pct==null?null:letter(Math.min(100,res.pct)),pv=!g&&res?.provisional;
+  const tile=(k,res,detail,empty='Not graded yet')=>{const t=links?'a':'div',g=res?.pct==null?null:gradeKey(res.pct),pv=!g&&res?.provisional;
     return `<${t} class="hc-gt" data-six-tile="${k}"${links?` href="${h(k)}"`:''} title="${esc(tip(k))}"><div class="hc-gl">${esc(SIX_BY[k].name)}</div><div class="hc-gv">${g?`<b class="gr-${g}">${gradeMark(res.pct)}</b><span>${pct1(res.pct)}</span>`:pv?`<b class="hc-prov">Provisional</b><span>${pct1(pv.pct)}</span>`:`<span class="hc-ng">${esc(empty)}</span>`}</div><div class="hc-gd">${g?esc(detail||''):pv?esc(`Only ${pv.n} scored action${pv.n===1?'':'s'} on ${pv.bills} bill${pv.bills===1?'':'s'}; a grade needs ${PEOPLE_FIRST.firm.actions} on ${PEOPLE_FIRST.firm.bills} bills`):esc(res?.why||detail||'')}</div></${t}>`;};
   const w=x.word.score,u=x.showsup,pf=x.peoplefirst;
   const T={ideology:()=>ideo,word:()=>tile('word',x.word,`${w.clear} promise${w.clear===1?'':'s'} decided`),showsup:()=>tile('showsup',u,`${u.parts[0].note||''}${u.basis==='attendance'?' · attendance only':''}`),
@@ -3296,7 +3296,7 @@ async function loadIntegrityPreview(s,pane,workers){
     <div class="integrity-components">${integrityComponentRow('Honesty',preview.honesty,formula)}${integrityComponentRow('Personal Finances',preview.personalFinances,finMath)}${integrityComponentRow('Fundraising',preview.fundraising,`${fundMath}${sizes?` · Gift buckets: ${esc(sizes.start||'')} – ${esc(sizes.end||'')}; receipts: ${campaign.receipts==null?'unavailable':fmtFull(campaign.receipts)}`:' · Same-period gift-size data unavailable'}`)}${integrityComponentRow('Showing Up',preview.showingUp,showingUpMath(preview.showingUp))}${integrityComponentRow('Conflicts of Interest',preview.conflicts,conflictsMath(preview.conflicts))}${integrityComponentRow('Legal Trouble',preview.legal,preview.legal.reviewed?`Legal Trouble index: ${preview.legal.value}; sourced review dated ${esc(preview.legal.reviewedAt)}.`:'A dated, sourced review is required; no legal input is assumed.')}</div>
     <details class="integrity-worker"><summary><b>People First comparison</b><span>${esc(workText)}</span></summary><p class="small">Preview CCI omits direct business-PAC share. Its available implemented parts are employee giving (10%), business-funder votes (35%) and lobbied bills (20%), renormalized over available evidence. Current People First remains unchanged. <a href="#${s.id}-pvp">Open its actions and supporting research →</a></p></details>`;
   if(host)host.innerHTML=summary;
-  const tile=app.querySelector(`[data-integrity-tile][href="#${s.id}-integrity"]`);if(tile){const pct=o.pct;tile.querySelector('.hc-gv').innerHTML=pct==null?'<span class="hc-ng">Not graded</span>':`<b class="gr-${letter(pct)}">${letter(pct)}</b><span>${pct1(pct)}</span>`;tile.querySelector('.hc-gd').textContent=o.why||`${o.used.length} complete components; Legal Trouble review sourced.`;}
+  const tile=app.querySelector(`[data-integrity-tile][href="#${s.id}-integrity"]`);if(tile){const pct=o.pct;tile.querySelector('.hc-gv').innerHTML=pct==null?'<span class="hc-ng">Not graded</span>':`<b class="gr-${gradeKey(pct)}">${gradeMark(pct)}</b><span>${pct1(pct)}</span>`;tile.querySelector('.hc-gd').textContent=o.why||`${o.used.length} complete components; Legal Trouble review sourced.`;}
   const fundraising=pane.querySelector('[data-integrity-fundraising-detail]');if(fundraising)fundraising.innerHTML=integrityFundraisingDetails({s,preview,sizes,typed,typedTotal,earmarkEvidence,pledge});
   const showing=pane.querySelector('[data-integrity-showing-up]');if(showing)showing.innerHTML=showingUpDetails(s,preview.showingUp);
   const conflicts=pane.querySelector('[data-integrity-conflicts]');if(conflicts)conflicts.innerHTML=conflictsDetails(s,preview.conflicts);
@@ -3658,7 +3658,7 @@ function alResults(){
   const ch=chosenIssues();
   if(!ch.length)return '<div class="note">Answer at least one question to see how every candidate compares, race by race.</div>';
   return `<p class="small muted" style="margin:0 0 6px">Results for ${ch.length} question${ch.length===1?'':'s'}. Open a candidate for the question-by-question breakdown and every piece of evidence.</p>`+DATA.races.map(r=>{const C=r.keys.map(k=>byId[k]).filter(Boolean);return `<article class="race"><div class="rh"><h3>${esc(r.label)}</h3><span class="small muted">${r.open?'Open seat':DATA.election?'Incumbent ran':'Incumbent running'}</span></div>
-    <div class="tablewrap"><table><thead><tr><th>Candidate</th><th>Compared with your choices</th><th>Evidence used</th></tr></thead><tbody>${C.map(s=>{const sc=scoreFor(s);return `<tr><td><a href="#${s.id}-match"><b>${esc(s.name)}</b></a> <span class="chip ${s.party}">${s.party}</span> ${decidedChip(outcomeOf(r,s.id))}</td><td>${sc.score==null?scoreBadge(sc):`<span class="alscore"><b class="gr-${letter(sc.score)}">${letter(sc.score)}</b> <b>${sc.score}%</b> match</span>`}<div class="small muted">${sc.nCov} of ${sc.nChosen} of your issues have evidence</div></td><td class="small">${esc(evidenceOf(s).label)}<div class="muted">${esc(evidenceMix(s))}</div></td></tr>`}).join('')}</tbody></table></div>
+    <div class="tablewrap"><table><thead><tr><th>Candidate</th><th>Compared with your choices</th><th>Evidence used</th></tr></thead><tbody>${C.map(s=>{const sc=scoreFor(s);return `<tr><td><a href="#${s.id}-match"><b>${esc(s.name)}</b></a> <span class="chip ${s.party}">${s.party}</span> ${decidedChip(outcomeOf(r,s.id))}</td><td>${sc.score==null?scoreBadge(sc):`<span class="alscore"><b class="gr-${gradeKey(sc.score)}">${letter(sc.score)}</b> <b>${sc.score}%</b> match</span>`}<div class="small muted">${sc.nCov} of ${sc.nChosen} of your issues have evidence</div></td><td class="small">${esc(evidenceOf(s).label)}<div class="muted">${esc(evidenceMix(s))}</div></td></tr>`}).join('')}</tbody></table></div>
     ${evidenceNote(C)?`<p class="small" style="margin:6px 0 0;color:var(--ink-2)"><b>Comparing records:</b> ${evidenceNote(C)}</p>`:''}</article>`}).join('');
 }
 function renderAlign(){
@@ -4161,7 +4161,7 @@ function panePvp(s,pane){
   const table=pvpTable(s,v);
   pane.innerHTML=`${gradeHead('People First',v.pct,detail,gradeRule('pvp'),math+monthlyNote(s,'pvp',v.pct))}
   <div class="chart"><h3>Who the record delivered more for</h3><div class="sub"><b>Right of 50%:</b> leans toward working people. <b>Left:</b> leans toward the wealthy and corporations. <a href="#scores-pvp">Everyone on one chart</a></div>
-    ${divergingRows([{label:s.name,sub:`${v.people} points for working people · ${v.profit} for the wealthy and corporations`,value:v.pct,cls:v.pct==null?'':'gr-'+letter(v.pct),note:v.pct==null?`${v.n} of ${MIN_PVP_ACTIONS} scored actions`:`${v.n} scored actions`}])}</div>
+    ${divergingRows([{label:s.name,sub:`${v.people} points for working people · ${v.profit} for the wealthy and corporations`,value:v.pct,cls:v.pct==null?'':'gr-'+gradeKey(v.pct),note:v.pct==null?`${v.n} of ${MIN_PVP_ACTIONS} scored actions`:`${v.n} scored actions`}])}</div>
   ${cciBlock(s,v)}
   <h3 style="margin:18px 0 8px">${s.office?'Scored bills signed or vetoed, and executive orders':'Scored votes and sponsorships'}</h3>${table}
   <p class="note"><a href="#${s.id}-connections">Explore funders, donor alignment and money/vote histories →</a></p>`;
@@ -4531,8 +4531,7 @@ function outsideSectorBlock(s){
 
 // ---------- score pages: each grade ranks everyone; people who are "Not graded" stay as grey rows ----------
 const SCORE_PAGES=[['ideology','Ideology'],['word','Keeps Their Word'],['showsup','Effectiveness'],['unbought','Big Money Independence'],['aboveboard','Plays by the Rules'],['peoplefirst','People First'],['match','Your Match']];
-const GRADE_FILL={A:'var(--good)',B:'var(--grade-b)',C:'var(--warn)',D:'var(--grade-d)',F:'var(--crit)'};
-const gradeFill=p=>GRADE_FILL[letter(p)];
+const gradeFill=p=>GRADE_COLOR[gradeKey(p)];
 const whoSub=s=>`${partyName(s.party)} · ${chipCh(s)} · ${seatLabel(s)}`;
 // Points lost on the Ethics grade, by kind, in the palette's fixed order.
 const ETH_SEGS=[{key:'finding',label:'Legal Trouble: confirmed findings',color:'var(--s1)'},{key:'open',label:'Legal Trouble: open investigations',color:'var(--s2)'},{key:'allegation',label:'Legal Trouble: unresolved allegations',color:'var(--cx-other)'},{key:'closed',label:'Legal Trouble: closed without a finding',color:'var(--s3)'},{key:'insider',label:'Insider Trading (a tenth)',color:'var(--s4)'},{key:'dodger',label:'Stock Disclosure Dodger (a tenth)',color:'var(--s5)'}];
@@ -4547,7 +4546,7 @@ function scoresGrade(host,key,note){
   const rows=ALL.map(s=>({s,x:sixOf(s)[key]})).sort((a,b)=>(b.x.pct??-1)-(a.x.pct??-1)||a.s.name.localeCompare(b.s.name));
   const graded=rows.filter(r=>r.x.pct!=null).length;
   host.innerHTML=`<div class="chart"><h3>${esc(SIX_BY[key].name)}</h3><div class="sub">${graded} of ${ALL.length} have enough evidence for a grade. <a href="#method-${key}">How it's calculated</a></div>
-    ${rankBars(rows.map(({s,x})=>({label:s.name,sub:whoSub(s),href:`#${s.id}-${key}`,value:x.pct,color:x.pct==null?null:gradeFill(Math.min(100,x.pct)),cls:x.pct==null?'':'gr-'+letter(Math.min(100,x.pct)),display:x.pct==null?'':`${letter(Math.min(100,x.pct))} ${pct1(x.pct)}`,note:x.pct==null?x.why:note(x),tip:x.pct==null?x.why:`${s.name}: ${pct1(x.pct)}`})))}
+    ${rankBars(rows.map(({s,x})=>({label:s.name,sub:whoSub(s),href:`#${s.id}-${key}`,value:x.pct,color:x.pct==null?null:gradeFill(Math.min(100,x.pct)),cls:x.pct==null?'':'gr-'+gradeKey(Math.min(100,x.pct)),display:x.pct==null?'':`${gradeMark(x.pct)} ${pct1(x.pct)}`,note:x.pct==null?x.why:note(x),tip:x.pct==null?x.why:`${s.name}: ${pct1(x.pct)}`})))}
     ${tableView(['Name','Score','Based on'],rows.map(({s,x})=>[`<a href="#${s.id}-${key}">${esc(s.name)}</a>`,x.pct==null?'Not graded yet':`${gradeMark(x.pct)} ${pct1(x.pct)}`,esc(x.pct==null?x.why:note(x))]))}</div>`;
 }
 // Ideology: everyone from most liberal to most conservative, and Voteview's chamber chart.
@@ -4576,7 +4575,7 @@ function renderScores(sub){
 function scoresMatch(host){
   const ch=chosenIssues();
   const rows=ALL.map(s=>({s,r:scoreFor(s)})).sort((a,b)=>(b.r.score??-1)-(a.r.score??-1)||b.r.nCov-a.r.nCov||a.s.name.localeCompare(b.s.name));
-  const bars=rankBars(rows.map(({s,r})=>({label:s.name,sub:whoSub(s),href:`#${s.id}-match`,value:r.score,color:r.score==null?null:gradeFill(r.score),cls:r.score==null?'':'gr-'+letter(r.score),display:r.score==null?'':`${letter(r.score)} ${r.score}%`,
+  const bars=rankBars(rows.map(({s,r})=>({label:s.name,sub:whoSub(s),href:`#${s.id}-match`,value:r.score,color:r.score==null?null:gradeFill(r.score),cls:r.score==null?'':'gr-'+gradeKey(r.score),display:r.score==null?'':`${letter(r.score)} ${r.score}%`,
     note:!ch.length?'answer questions':`${r.nCov} of ${r.nChosen} questions`,tip:r.score==null?'':`${s.name}: ${r.score}% match on ${r.nCov} of your ${r.nChosen} questions`})));
   const graded=rows.filter(x=>x.r.score!=null);
   host.innerHTML=`${ch.length?'':`<div class="note" style="margin-bottom:12px"><b>Choose your positions first.</b> This ranking compares each record with the positions you pick in <a href="#align">My alignment</a>, weighted by how important you say each question is. Your choices stay in this browser.</div>`}
@@ -4594,14 +4593,14 @@ function scoresMatch(host){
 function scoresIntegrity(host){
   const entry=(window.INTEGRITYLOG||[]).at(-1),rows=ALL.map(s=>({s,r:entry?.scores?.[s.id]?.integrity||null,c:entry?.scores?.[s.id]?.coverage||{}})).sort((a,b)=>(b.r?.pct??-1)-(a.r?.pct??-1)||a.s.name.localeCompare(b.s.name));
   const graded=rows.filter(x=>Number.isFinite(x.r?.pct)).length;
-  host.innerHTML=`<div class="note"><b>Provisional and uncalibrated.</b> Latest separate monthly comparison snapshot${entry?` · ${fmtDate(entry.date)}`:''}. The published Ethics and Promises Delivered history remains preserved. At least two complete components and a sourced Legal Trouble review are required.</div><div class="chart"><h3>Integrity and evidence coverage</h3><p class="sub">${graded} of ${rows.length} have an overall score. Available component results remain visible on each profile when the overall score is Not graded; missing evidence never means a clean result.</p>${rankBars(rows.map(({s,r,c})=>({label:s.name,sub:whoSub(s),href:`#${s.id}-integrity`,value:r?.pct??null,color:r?.pct==null?null:gradeFill(r.pct),cls:r?.pct==null?'':'gr-'+letter(r.pct),display:r?.pct==null?'':`${letter(r.pct)} ${pct1(r.pct)}`,note:r?.why||`${['honesty','personalFinances','fundraising'].filter(k=>c[k]).length} complete components`,empty:'Not graded',tip:r?.why||'Latest monthly comparison'})))}${tableView(['Name','Integrity','Components','Explanation'],rows.map(({s,r,c})=>[`<a href="#${s.id}-integrity">${esc(s.name)}</a>`,r?.pct==null?'Not graded':`${letter(r.pct)} ${pct1(r.pct)}`,['honesty','personalFinances','fundraising','legal'].filter(k=>c[k]).join(', ')||'None complete',esc(r?.why||'Sourced legal review and two components recorded')]))}</div><p class="small muted">Open a profile’s <a href="#${rows[0]?.s.id||''}-integrity">Integrity section</a> for formulas, sources, dates, missing-data reasons and historical published scores.</p>`;
+  host.innerHTML=`<div class="note"><b>Provisional and uncalibrated.</b> Latest separate monthly comparison snapshot${entry?` · ${fmtDate(entry.date)}`:''}. The published Ethics and Promises Delivered history remains preserved. At least two complete components and a sourced Legal Trouble review are required.</div><div class="chart"><h3>Integrity and evidence coverage</h3><p class="sub">${graded} of ${rows.length} have an overall score. Available component results remain visible on each profile when the overall score is Not graded; missing evidence never means a clean result.</p>${rankBars(rows.map(({s,r,c})=>({label:s.name,sub:whoSub(s),href:`#${s.id}-integrity`,value:r?.pct??null,color:r?.pct==null?null:gradeFill(r.pct),cls:r?.pct==null?'':'gr-'+gradeKey(r.pct),display:r?.pct==null?'':`${letter(r.pct)} ${pct1(r.pct)}`,note:r?.why||`${['honesty','personalFinances','fundraising'].filter(k=>c[k]).length} complete components`,empty:'Not graded',tip:r?.why||'Latest monthly comparison'})))}${tableView(['Name','Integrity','Components','Explanation'],rows.map(({s,r,c})=>[`<a href="#${s.id}-integrity">${esc(s.name)}</a>`,r?.pct==null?'Not graded':`${letter(r.pct)} ${pct1(r.pct)}`,['honesty','personalFinances','fundraising','legal'].filter(k=>c[k]).join(', ')||'None complete',esc(r?.why||'Sourced legal review and two components recorded')]))}</div><p class="small muted">Open a profile’s <a href="#${rows[0]?.s.id||''}-integrity">Integrity section</a> for formulas, sources, dates, missing-data reasons and historical published scores.</p>`;
 }
 function scoresPromises(host){
   const rows=ALL.map(s=>({s,p:SCORER.promises(s,SIX_CTX.today),c:promiseCounts(s)})).sort((a,b)=>(b.p.pct??-1)-(a.p.pct??-1)||b.p.clear-a.p.clear||a.s.name.localeCompare(b.s.name));
   const graded=rows.filter(x=>x.p.pct!=null).length;
   host.innerHTML=`<div class="chart"><h3>Promises checked against what they did afterward</h3><div class="sub">${points([['Raw counts','A grade built on 3 promises looks different from one built on 20.'],['Graded',`${graded} of ${ALL.length} have the ${MIN_CHECKS} decided promises a grade needs.`],['Not counted','Unclear promises waiting on a reviewer, no action yet, not tested yet (not in Congress), vague goals, and statements made in debate.']],'small')}</div>
     ${legend(PROM_SEGS.map(x=>[x.color,x.label,x.cls]))}
-    ${stackRows(rows.map(({s,p,c})=>({label:s.name,sub:whoSub(s),href:`#${s.id}-word`,parts:c,grey:p.pct==null,value:p.pct==null?'Not graded':`${gradeMark(p.pct)} ${pct1(p.pct)}`,cls:p.pct==null?'':'gr-'+letter(p.pct),note:`${p.clear} decided`,empty:'No decided promises'})),PROM_SEGS,{unit:''})}
+    ${stackRows(rows.map(({s,p,c})=>({label:s.name,sub:whoSub(s),href:`#${s.id}-word`,parts:c,grey:p.pct==null,value:p.pct==null?'Not graded':`${gradeMark(p.pct)} ${pct1(p.pct)}`,cls:p.pct==null?'':'gr-'+gradeKey(p.pct),note:`${p.clear} decided`,empty:'No decided promises'})),PROM_SEGS,{unit:''})}
     ${tableView(['Name','Score','Kept','Partially kept','Allegedly broken','Broken','Not counted'],rows.map(({s,p,c})=>[`<a href="#${s.id}-word">${esc(s.name)}</a>`,p.pct==null?'Not graded':`${letter(p.pct)} ${pct1(p.pct)}`,c.kept,c.partly,c.alleged,c.broken,p.notCounted+p.vague+(p.debate||0)]))}</div>`;
 }
 function scoresEthics(host){
@@ -4611,7 +4610,7 @@ function scoresEthics(host){
   host.innerHTML=`<div class="cx-stats"><div class="cx-stat"><span>No recorded cases</span><b>${noCases} of ${ALL.length}</b><small>No finding, investigation or allegation in the sources checked</small></div><div class="cx-stat"><span>Lost points</span><b>${ded.length} of ${ALL.length}</b><small>Have at least one deduction</small></div></div>
     <div class="chart"><h3>Points lost, by kind</h3><div class="sub">${points([['Shown','Only people with deductions. Everyone else scores 100%.'],['Legal Trouble Index 🚨',`Costs all of its value, split here by each case's status. A case: ${ETHICS_COST.finding} for a confirmed finding, ${ETHICS_COST.open} open or an unresolved allegation, ${ETHICS_COST.closed} closed without a finding; criminal × ${CASE_KIND.criminal}, technical × ${CASE_KIND.technical}; × ${CASE_AGE.factor} after ${CASE_AGE.years} years.`],['Trading indexes','The Insider Trading 📈 and Stock Disclosure Dodger 🙈 indexes cost a tenth of their value each.']],'small')}</div>
     ${legend(ETH_SEGS.map(x=>[x.color,x.label]))}
-    ${ded.length?stackRows(ded.map(({s,e,parts})=>({label:s.name,sub:whoSub(s),href:`#${s.id}-ethics`,parts,value:`${letter(e.pct)} ${pct1(e.pct)}`,cls:'gr-'+letter(e.pct),note:`−${100-e.pct} points`})),ETH_SEGS,{unit:' points'}):'<p class="small muted">No one has a deduction.</p>'}
+    ${ded.length?stackRows(ded.map(({s,e,parts})=>({label:s.name,sub:whoSub(s),href:`#${s.id}-ethics`,parts,value:`${letter(e.pct)} ${pct1(e.pct)}`,cls:'gr-'+gradeKey(e.pct),note:`−${100-e.pct} points`})),ETH_SEGS,{unit:' points'}):'<p class="small muted">No one has a deduction.</p>'}
     ${tableView(['Name','Score','Points lost','Legal Trouble','Insider Trading','Stock Disclosure Dodger','Findings','Open','Closed','Allegations'],rows.sort((a,b)=>a.e.pct-b.e.pct||a.s.name.localeCompare(b.s.name)).map(({s,e})=>[`<a href="#${s.id}-ethics">${esc(s.name)}</a>`,`${letter(e.pct)} ${pct1(e.pct)}`,100-e.pct,e.legal.index,e.insider.index??'—',e.dodger.index??'—',e.finding,e.open,e.closed,e.allegation]))}</div>`;
 }
 function scoresPvp(host){
@@ -4620,7 +4619,7 @@ function scoresPvp(host){
   const pts=graded.filter(x=>x.s.ideo).map(({s,v})=>({x:s.ideo.dim1,y:v.pct,cls:s.party,tip:`${s.name}: ${pct1(v.pct)} for working people · DW-NOMINATE ${s.ideo.dim1>0?'+':''}${s.ideo.dim1.toFixed(2)}`}));
   host.innerHTML=`${PVP_MARKS.size?'':`<div class="note" style="margin-bottom:12px"><b>No bills are scored yet, so no one has this grade.</b> A bill counts once a nonpartisan study of who gains from it is cited, or worker and business groups took opposite sides on it. Until then everyone is listed as Not graded.</div>`}
     <div class="chart"><h3>Who their record delivered more for</h3><div class="sub"><b>Right of 50%:</b> their grade leans toward working people. <b>Left:</b> toward the wealthy and corporations. <b>The grade:</b> three quarters their scored actions, one quarter 100 minus Corporation Compromised 🏢. ${graded.length} of ${ALL.length} have the ${MIN_PVP_ACTIONS} scored actions a grade needs.</div>
-    ${divergingRows(rows.map(({s,v})=>({label:s.name,sub:whoSub(s),href:`#${s.id}-pvp`,value:v.pct,cls:v.pct==null?'':'gr-'+letter(v.pct),note:v.pct==null?`${v.n} of ${MIN_PVP_ACTIONS} actions`:`${v.nPeople} of ${v.n} actions`,tip:v.pct==null?'':`${s.name}: ${v.people} points for working people, ${v.profit} for the wealthy and corporations`})))}
+    ${divergingRows(rows.map(({s,v})=>({label:s.name,sub:whoSub(s),href:`#${s.id}-pvp`,value:v.pct,cls:v.pct==null?'':'gr-'+gradeKey(v.pct),note:v.pct==null?`${v.n} of ${MIN_PVP_ACTIONS} actions`:`${v.nPeople} of ${v.n} actions`,tip:v.pct==null?'':`${s.name}: ${v.people} points for working people, ${v.profit} for the wealthy and corporations`})))}
     ${tableView(['Name','Score','Bills','Corporation Compromised 🏢','Actions','People points','Profit points'],rows.map(({s,v})=>[`<a href="#${s.id}-pvp">${esc(s.name)}</a>`,v.pct==null?'Not graded':`${letter(v.pct)} ${pct1(v.pct)}`,v.billsPct==null?'—':`${v.billsPct}%`,v.cci?.index??'—',v.n,v.people,v.profit]))}</div>
     ${billsBlock(PVP_BILLS)}
     <div class="chart"><h3>People First against ideology</h3><div class="sub">Each graded person with a DW-NOMINATE score. <b>Look for outliers:</b> someone far from others with a similar ideology.</div>
@@ -4763,7 +4762,7 @@ function renderMethod(sub){
     </ul>
     <h2 id="m-grades">Grades on the home page</h2>
     <ul class="list">
-      <li><b>Scale:</b> A+ is 97.0% and up, A 93.0–96.9%, A− 90.0–92.9%, and so on down to D− 60.0–62.9%; F is below 60.0% (the chart below). The color goes by the letter alone.${gradeScaleHTML()} Every grade and every part of one is a percentage worked out to one decimal, and the letter comes from that one-decimal percentage.</li>
+      <li><b>Scale:</b> A+ is 97.0% and up, A 93.0–96.9%, A− 90.0–92.9%, and so on down to D− 60.0–62.9%; F is below 60.0% (the chart below). Each step has its own color, from teal-green for A+ to red for F.${gradeScaleHTML()} Every grade and every part of one is a percentage worked out to one decimal, and the letter comes from that one-decimal percentage.</li>
       <li><b>Not graded:</b> shown when there isn't enough evidence. It is never a zero.</li>
       <li><b>Where the rules live:</b> one file, <span class="mono">public/grades.js</span>. The inputs are the same records shown on each profile.</li>
       <li><b>How each score works:</b> one file a score in the <span class="mono">Scores</span> folder (<span class="mono">Scores/README.md</span> lists them).</li>
