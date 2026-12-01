@@ -1,6 +1,6 @@
 {
  "about": "Tags for senators without a Keeps Their Word grade (the next 20 in state order, North Carolina to Rhode Island), picked by hand the same way, from campaign websites and from floor speeches saved by the local refresh (data/collected-statements/), which the automatic check doesn't read: {person: {question: [[side, quote, date, link, where, confidence]]}}. Waiting for approval.",
- "status": "waiting for approval",
+ "status": "approved 2026-12-01: all 31 tags moved into data/question-statements.json",
  "people": {
   "cramer": {
    "abortion": [
