@@ -15,7 +15,7 @@ test('a dot a graded cycle in its grade\'s color, an empty ring for one not grad
   const el=plot();drawScoreCycles(el,PTS,{selected:[2026],name:'Big Money Independence'});const h=el.innerHTML;
   assert.equal(count(h,/class="sc-dot"/g),5);assert.equal(count(h,/class="sc-none"/g),1);
   assert.ok(h.includes(`fill:${gradeFill('B')}`)&&h.includes(`fill:${gradeFill('D')}`));
-  assert.deepEqual([gradeFill('A'),gradeFill('C'),gradeFill('D'),gradeFill('F'),gradeFill(null)],['var(--good)','var(--warn)','var(--grade-d)','var(--crit)','var(--muted)']);
+  assert.deepEqual([gradeFill('A'),gradeFill('C'),gradeFill('D'),gradeFill('F'),gradeFill(null)],['var(--good)','var(--warn)','var(--grade-d)','var(--g-f)','var(--muted)']);
   assert.equal(count(h,/class="cx-lab"[^>]*>[\d.]+%</g),1,'only the latest is labeled');assert.match(h,/>88\.1%</);
   assert.match(h,/data-tip="2015–2016: not graded yet \(not read\) · Show this cycle"/);
   assert.match(h,/aria-label="2023–2024: Big Money Independence 83\.6% · Grade B\. Show this cycle"/);

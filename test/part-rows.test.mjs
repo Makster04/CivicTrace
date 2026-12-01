@@ -26,7 +26,7 @@ test('one row builder: the name with its meaning on hover, the value, and the de
   assert.ok(app.includes('function partRows(rows){'));
   assert.ok(app.includes('<span class="st2-part-n">${esc(r.label)}${r.tip?`<span class="st2-tip" aria-hidden="true">${tipOf(r.tip)}</span>`:\'\'}</span>'));
   assert.ok(app.includes('${r.tip?`<p class="st2-def-touch" aria-hidden="true">${tipOf(r.tip)}</p>`:\'\'}${r.body||\'\'}'),'on a phone, at the top of the opened row');
-  assert.ok(app.includes("const gradeCls=v=>v==null?'muted':`gr-${letter(v)}`;"),'values in their grade\'s color');
+  assert.ok(app.includes("const gradeCls=v=>v==null?'muted':`gr-${gradeKey(v)}`;"),'values in their grade step\'s color');
 });
 
 test('Keeps Their Word, Effectiveness, Plays by the Rules and People First use the rows; Ideology keeps its table',()=>{
