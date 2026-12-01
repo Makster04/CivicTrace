@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {NEWS_DAYS,GRADES,gradeWhy,gradeNews,promiseNews,lobbyNews,superPacNews,mergeNews,SCORING_CHANGES,onCurrentScoring} from '../scripts/build-news.mjs';
+import {NEWS_DAYS,GRADES,gradeWhy,gradeNews,promiseNews,lobbyNews,superPacNews,mergeNews,SCORING_CHANGES,onCurrentScoring,newestPerGrade} from '../scripts/build-news.mjs';
 
 const NOV14=Date.parse('2026-11-14T15:00:00Z');
 
@@ -121,5 +121,14 @@ test('a change in how a grade is worked out isn\'t news: that grade\'s changes w
     'measured from the Dec. 1 log: news again, newly graded included');
   assert.ok(onCurrentScoring(g('a','showsup',91,78.4),[nov10],[]),'with no scoring change, every grade change stands');
   const src=fs.readFileSync(new URL('../scripts/build-news.mjs',import.meta.url),'utf8');
-  assert.ok(src.includes('const items=merged.filter(x=>onCurrentScoring(x,scoreLog?.entries))'),'the news file leaves them out, old ones too');
+  assert.ok(src.includes('const current=merged.filter(x=>onCurrentScoring(x,scoreLog?.entries)),items=newestPerGrade(current);'),'the news file leaves them out, old ones too');
+});
+
+test('a person\'s grade is listed once, with its newest change (Dec. 1, 2026)',()=>{
+  const g=(id,grade,from,to,seen)=>({key:`grade:${id}:${grade}:${from??'n'}>${to??'n'}`,kind:'grade',id,grade,from,to,date:seen.slice(0,10),seen});
+  const items=[g('ossoff','word',null,75,'2026-11-24T15:00:00Z'),{key:'site:x',kind:'site',date:'2026-11-23'},g('ossoff','peoplefirst',100,92,'2026-11-22T10:00:00Z'),
+    g('ossoff','peoplefirst',100,94.8,'2026-11-21T10:00:00Z'),g('ossoff','word',null,93.3,'2026-11-21T09:00:00Z'),g('booker','word',null,70,'2026-11-19T09:00:00Z'),g('ossoff','word',null,74,'2026-11-14T09:00:00Z')];
+  assert.deepEqual(newestPerGrade(items).map(x=>x.key),['grade:ossoff:word:n>75','site:x','grade:ossoff:peoplefirst:100>92','grade:booker:word:n>70'],
+    'Ossoff\'s Keeps Their Word once (75, the newest) and People First once; Booker\'s own; other kinds untouched');
+  assert.deepEqual(newestPerGrade(mergeNews({items:items.slice().reverse()},[],{now:Date.parse('2026-11-25T12:00:00Z')})).map(x=>x.key),newestPerGrade(items).map(x=>x.key),'in mergeNews\'s order, newest first');
 });
