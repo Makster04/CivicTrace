@@ -56,6 +56,12 @@ test('merging with the last file: first-file items go by their own date, later o
     'a new item read today is today\'s news, though its own date is older; one not found again stays');
   const stale={key:'s',kind:'lobby',date:'2026-09-29'};
   assert.ok(!mergeNews({items:second},[a,stale],{now:later}).some(x=>x.key==='s'),'an old check found again once out of the window: not news');
+  // A grade change found again the next day (the news build compares with the same monthly log each day) keeps its first
+  // date, so it doesn't come back to the top as if new.
+  const g1={key:'grade:castor:word:n>100',kind:'grade',date:'2026-11-14'},day3=NOV14+3*864e5;
+  const kept=mergeNews({items:mergeNews(null,[g1],{now:NOV14})},[{...g1,date:'2026-11-17'},{key:'n',kind:'site',date:'2026-11-16'}],{now:day3});
+  assert.equal(kept.find(x=>x.key===g1.key).date,'2026-11-14','its first date, not today\'s');
+  assert.deepEqual(kept.map(x=>x.key),['n',g1.key],'the newer item first');
   const gone=mergeNews({items:second},[],{now:later+50*864e5});
   assert.deepEqual(gone,[],'all past 45 days');
 });
