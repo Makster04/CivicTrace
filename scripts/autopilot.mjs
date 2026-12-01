@@ -77,6 +77,16 @@ export const dueJobs=(state,now=new Date())=>JOBS.filter(j=>isDue(j,state[j.key]
 const readJSON=(f,d)=>{try{return JSON.parse(fs.readFileSync(f,'utf8'));}catch{return d;}};
 const writeJSON=(f,v)=>{fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,JSON.stringify(v,null,1)+'\n');};
 const lastLine=s=>String(s||'').trim().split('\n').filter(Boolean).at(-1)||'';
+// Why a step failed: the error itself when it crashed ("TypeError: fetch failed"), not the lines Node prints after it
+// (its stack, the source line and the "Node.js v26.7.0" it ends with), with its cause when it has one (a network error's
+// "getaddrinfo ENOTFOUND www.fec.gov"); otherwise its last line.
+export function errorLine(s){
+  const lines=String(s||'').split('\n').map(l=>l.trimEnd()).filter(l=>l.trim());
+  const err=lines.filter(l=>/^(\w*Error|Error)(\s\[\w+\])?: /.test(l.trim())).at(-1);
+  const cause=lines.map(l=>/^\s*\[cause\]: (?:\w*Error: )?(.+?)[ {]*$/.exec(l)?.[1]).filter(Boolean).at(-1);
+  if(err)return err.trim()+(cause?` (${cause})`:'');
+  return (lines.filter(l=>!/^(Node\.js v\d|\s+at |\s*\^+\s*$|file:\/\/)/.test(l)).at(-1)||'').trim();
+}
 const took=ms=>{const m=Math.round(ms/60000);return m<60?`${m} min`:`${Math.floor(m/60)} h ${m%60} min`;};
 
 // A step, in its own process: node with the flags the scripts need, the environment npm start has (.dev.vars).
@@ -109,7 +119,7 @@ export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(
     if(busy.length){log(`Autopilot: ${job.key} waits: ${busy.join(', ')} is already running here (tried again tomorrow).`);continue;}
     if(job.wait&&fecJustRan){log(`Autopilot: waiting ${job.wait} minutes for the FEC's hourly allowance before ${job.key}…`);await sleep(job.wait*60_000);}
     log(`Autopilot: ${job.key} (${job.what})…`);const t0=now();let failed=null;
-    for(const step of steps){const r=await run(step,job.hours||2);if(r.error){failed=lastLine(r.err)||lastLine(r.out)||String(r.error.message).split('\n')[0];break;}}
+    for(const step of steps){const r=await run(step,job.hours||2);if(r.error){failed=errorLine(r.err)||lastLine(r.out)||String(r.error.message).split('\n')[0];break;}}
     const st=state[job.key]||{};
     if(failed){
       state[job.key]={...st,failedAt:now().toISOString(),failures:(st.failures||0)+1,error:failed.slice(0,300)};

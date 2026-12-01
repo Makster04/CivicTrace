@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import {JOBS,periodStart,isDue,seed,dueJobs,runDue,remind,STATE,REMINDERS} from '../scripts/autopilot.mjs';
+import {JOBS,periodStart,isDue,seed,dueJobs,runDue,remind,errorLine,STATE,REMINDERS} from '../scripts/autopilot.mjs';
 
 const d=s=>new Date(s+'T12:00:00');
 const job=key=>JOBS.find(j=>j.key===key);
@@ -103,4 +103,12 @@ test('a job whose script is already running by hand waits for the next day',asyn
   assert.ok(logs.some(l=>/campaign-sites waits: collect-campaign-text\.mjs is already running here/.test(l)));
   const st=JSON.parse(fs.readFileSync(path.join(root,STATE),'utf8'));assert.ok(!st['campaign-sites'].failures,'not a failure');
   assert.ok(isDue(JOBS.find(j=>j.key==='campaign-sites'),st['campaign-sites'],d('2026-12-02')),'still due, tried again');
+});
+
+test('a crash is reported by its error and its cause, not by the lines Node prints after it',()=>{
+  const crash=['node:internal/deps/undici/undici:13510','      Error.captureStackTrace(err);','            ^','','TypeError: fetch failed','    at node:internal/deps/undici/undici:13510:13',
+    '    at async download (file:///x/scripts/build-corporate-pacs.mjs:80:15) {','  [cause]: Error: getaddrinfo ENOTFOUND www.fec.gov','}','','Node.js v26.7.0'].join('\n');
+  assert.equal(errorLine(crash),'TypeError: fetch failed (getaddrinfo ENOTFOUND www.fec.gov)');
+  assert.equal(errorLine('Reading…\n  Congress.gov didn\'t answer; waiting, then trying again\n'),'Congress.gov didn\'t answer; waiting, then trying again','no crash: the last line');
+  assert.equal(errorLine(''),'');
 });
