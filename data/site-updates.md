@@ -5,6 +5,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 ## December 2026
 
 - **Dec. 1: The home page cards go newest first.** The Latest updates cards on the home page now show the newest updates in the same order as the Latest updates page, instead of taking turns by kind. <!-- not news -->
+- **Dec. 1: Latest updates leaves out grade changes from the switch to Effectiveness.** When Shows Up became Effectiveness, nearly everyone's grade moved at once, and each move was listed as a grade change though nobody's record had changed. Those are gone; Effectiveness changes are listed again from the next monthly score update, measured on the new scale. <!-- not news -->
 
 ## November 2026
 
