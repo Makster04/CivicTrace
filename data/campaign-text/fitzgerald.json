@@ -2,16 +2,40 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "fitzgerald",
  "name": "Scott Fitzgerald",
- "built": "2026-11-29",
+ "built": "2026-12-01",
  "sites": [
   "https://www.scottfitzgeraldforcongress.com/"
  ],
  "years": [
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.scottfitzgeraldforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-03",
+    "url": "https://web.archive.org/web/20201103200558/https://scottfitzgeraldforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201103200558/https://scottfitzgeraldforcongress.com/",
+     "original": "https://scottfitzgeraldforcongress.com/",
+     "date": "2020-11-03",
+     "title": "Scott Fitzgerald For Congress – Fitzgerald For Congress",
+     "text": "## ABOUT\nSoutheastern Wisconsin deserves leaders in Congress who will keep our families safe, rebuild our local economy, and protect our Wisconsin values.\nThat's what Scott Fitzgerald will do in Congress.\nScott Fitzgerald will fight liberal efforts in Congress to defund the police and ensure public safety programs are fully funded — providing families with the stability to live, work and raise a family.\nIn Congress, Scott Fitzgerald will continue working to help Wisconsin’s small businesses recover, and fight for lower taxes and fewer burdensome regulations to get government out of the way of job creators.\nFitzgerald graduated from Hustisford High School in 1981 and earned his Bachelor of Science degree from the University of Wisconsin-Oshkosh in 1985. He purchased and ran the Dodge County Independent News in Juneau, WI, in 1990 and sold it in 1996 to the Watertown Daily Times where he remained as an associate publisher for a number of years.\nFitzgerald joined the US Army Reserve in 1981 and served his country for 27 years, rising to the rank of Lieutenant Colonel.\nFitzgerald and his wife, Lisa, own a small horse farm in rural Clyman. They have three sons: Scott, Brennan, and Connor.\nIn Congress, Scott Fitzgerald will take the fight to Nancy Pelosi and the radical liberals pushing socialism.\nScott Fitzgerald will work in Congress to grow our economy and help small businesses recover.\nScott Fitzgerald will work to deliver high-quality, affordable healthcare for Wisconsin families and seniors.\nScott Fitzgerald is a proud and loyal supporter of Wisconsin law enforcement – always.\nScott Fitzgerald served 27 years in the Army Reserve, rising to the rank of Lieutenant Colonel. He’ll fight to defend our country and honor those who served.\nScott Fitzgerald will defend Wisconsin values like the right to life and the 2nd Amendment.\nTo mail a contribution, please send to:\nScott Fitzgerald for Congress, PO Box 102\nJuneau, WI 53039"
+    }
+   ],
+   "unread": [
+    "the list of scottfitzgeraldforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

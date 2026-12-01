@@ -2,17 +2,63 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "ellzey",
  "name": "Jake Ellzey",
- "built": "2026-11-28",
+ "built": "2026-12-01",
  "sites": [
   "https://ellzeyfortexas.com/",
   "https://ellzeyforcongress.com/"
  ],
  "years": [
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://ellzeyfortexas.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-08-06",
+    "url": "https://web.archive.org/web/20180806133042/http://ellzeyfortexas.com/"
+   },
+   "pages": [],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://ellzeyforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-08-16",
+    "url": "https://web.archive.org/web/20180816110632/https://www.ellzeyforcongress.com/"
+   },
+   "pages": [],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://ellzeyfortexas.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-01",
+    "url": "https://web.archive.org/web/20201101083118/https://www.ellzeyfortexas.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201101083118/https://www.ellzeyfortexas.com/",
+     "original": "https://www.ellzeyfortexas.com/",
+     "date": "2020-11-01",
+     "title": "Jake Ellzey | Ellzey For Texas",
+     "text": "I took an oath to defend the Constitution.\nI pledge to never waver in defending our conservative values.\n## CONSERVATIVE REPUBLICAN JAKE ELLZEY\nJake decided to become a fighter pilot when, at age 7, his dad took him on his first plane ride.\nA graduate of the U.S. Naval Academy, Ellzey served as a fighter pilot and completed his service as the Air Boss on the U.S.S. Ronald Reagan aircraft carrier. In his 20 years of service, Ellzey was deployed nine times, including to Afghanistan and Iraq. He served five combat tours by air and one by ground with Seal Team 5. For his service, Jake received two bronze stars and eight air medals. After retiring from the military, Ellzey became a successful local businessman, a commercial airline pilot, and also served Texas as Commissioner on the Texas Veterans Commission.\nJake and his wife Shelby are raising their two children, McCall and Jack, on ten acres in Ellis County. Strong proponents for public schools, Jake and Shelby’s children attend Midlothian ISD schools.\n## JAKE'S PRIORITIES\nProtect Private Property Rights\nStop High-Speed Rail\nImprove and Protect Public Education\nKeep the Texas Economy Growing\nStand Up for Veterans\nLower property Taxes\nDefend the 2nd Amendment\nProtect the Right to Life"
+    }
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",
@@ -71,9 +117,6 @@
      "title": "Ellzeyforcongress • Just blog",
      "text": "It is hard to believe that some 20 years ago the situation in Belarusian business and shopping was radically different. Landlords on the commercial real estate market have to try hard to adjust to the expectations of interested customers, but they do their job quite successfully. However, sellers in the commercial real estate market do not think to give up, but improve their skills every day and willingly adjust to changing circumstances. Therefore, a visit to such shopping and entertainment centers leaves no one indifferent. The main area discussed in this article is the economic changes in Belarus, which may …\nLocated between 80 ° 04 ‘and 88 ° 12’ East and 26 ° 22 ‘and 30 ° 27’ North, between China (from the north) and India (from the south, west and east). The territory is divided into three parts: the central part of the Himalayas (Greater Himalayas); mountainous areas with terraced slopes leading to fertile valleys where the bulk of Nepal’s population lives; terai (25-30 km strip of plains along the border with India). Nepal has 8 of the 10 highest mountains in the world, including Chomolungma (8850 m). The lowest point in Nepal is 70 m. Main minerals: quartz, …\nIn 1992, an anti-landlord peasant movement began in a number of regions of the country, the suppression of which caused an even greater alienation of the peasantry from the official power. The Maoists began their armed struggle in the winter of 1995. On February 4, 1996, the leader of the United Popular Front, Baburam Bhattarai, presented a list of “40 demands” to Prime Minister Sh.B. Deub, proposing to meet before February 17. The memorandum included 40 demands, among which were the abolition of the monarchy, the announcement of a new constitution and the creation of the People’s Republic of Nepal, …\nAfter nearly a decade of relative stability in the late 1980s, the socio-economic situation of the population deteriorated sharply, caused by the aggravation of Nepal-Indian relations. In February 1990, the Nepalese Congress and the United Left Front launched a political campaign against the Panchayat system, relying on the support of the people of the Kathmandu Valley and many localities in the Terai and Lesser Himalayas. Despite the prohibition of the Movement for the Restoration of Democracy, which united the main parties, the protest demonstrations continued for two months. On April 1, after months of bloody clashes, during which about 500 …\nMahendra died in 1972, and the throne was succeeded by his eldest son Bir Bikram Birendra, who was formally crowned in 1975. He initially took steps to democratize the government, but without any noticeable redistribution of power. The slowdown in the pace of development, growing corruption among officials and rising prices again led to popular unrest. Under pressure from students and street demonstrations in cities in 1979, Birendra called a 1980 referendum on the future of the panchayat system. According to official data, 55% of the electorate were in favor of keeping it, 45% were against, but in reality the …\nViewing the parliamentary system as inconsistent with Nepalese conditions, the king announced a new constitution on December 15, 1962. According to the provisions of the 1962 constitution, all power in the state – executive, legislative and judicial – belonged to the king and emanated from him; the king was the chairman of the Council of Ministers and could appoint members of the cabinet at his discretion. The Constitution also established the Panchayat system of government (Panchayat is the name of the self-government bodies in the countries of South Asia). In accordance with the basic law, a multi-stage system of panchayats …"
     }
-   ],
-   "unread": [
-    "the list of ellzeyforcongress.com's saved pages"
    ],
    "posts": []
   },

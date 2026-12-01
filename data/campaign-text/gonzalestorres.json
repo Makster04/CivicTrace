@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "gonzalestorres",
  "name": "Angela Gonzales-Torres",
- "built": "2026-11-29",
+ "built": "2026-12-01",
  "sites": [
   "https://www.angela4congress.com/"
  ],
@@ -82,10 +82,35 @@
      "date": "2026-11-03",
      "title": "Tax the Rich, Not the Rest of Us",
      "text": "Angela wants to\n## Tax the Rich, Not the Rest of Us\nMake the wealthy pay their fair share.\nWashington is cutting Medicaid and SNAP while billionaires get tax breaks. The American people, across all parties and backgrounds, agrees this has to change — a 2025 Harris Poll found 71% of respondents support a billionaire tax.\nSupport a federal wealth tax on the ultra-rich. Angela will support Bernie Sanders’ and Ro Khanna’s Make Billionaires Pay Their Fair Share Act.\nFund housing, healthcare, education, and climate resilience with the revenue\nCalifornians should vote Yes on Prop 40 this November; the one-time 5% billionaire tax that will help fund hospitals, food assistant programs, and public education across the state."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103114540/https://www.angela4congress.com/issues/climate-action",
+     "original": "https://www.angela4congress.com/issues/climate-action",
+     "date": "2026-11-03",
+     "title": "Climate Action Now",
+     "text": "Angela is fighting for\n## Climate Action Now\nThe climate crisis is a daily reality in CA-34. From polluted air and toxic runoff to the urban heat island effect, working-class and immigrant communities across our district are disproportionately impacted by environmental harm — the result of decades of environmental racism, underinvestment, and corporate influence on policy. Boyle Heights alone carries a pollution burden about 63% above the county average.\nA Green New Deal That Centers Our Communities\nMassive federal investment in renewable energy infrastructure — solar, wind, battery storage — for homes, schools, and public buildings\nUnionized, family-sustaining green jobs prioritizing communities hit hardest by industrial pollution, displacement, and job loss\nJob training and workforce development in clean energy, construction, public transit, and environmental restoration\nUrban Greening for Health and Resilience\nFunding for community parks, urban forests, and green corridors to reduce extreme heat and improve air quality\nInvestment in rooftop gardens, green schoolyards, and permeable infrastructure to reduce flooding and boost cooling\nPrioritizing investment in census tracts with high asthma rates, low tree canopy, and extreme heat exposure\nInvesting in Community-Led Climate Solutions\nNative plant installations promoting local biodiversity and traditional ecological knowledge\nMedicinal workshops and educational programs rooted in ancestral practices\nUrban agriculture and food sovereignty projects: community gardens, co-ops, composting hubs\nDeclare a climate emergency and hold Big Oil accountable\nThis summer's Lineage warehouse fire in Boyle Heights, which sent smoke and ammonia into the neighborhood, is a direct example of what happens when hazardous operations are sited near working-class communities of color\nSupport a national climate emergency declaration in Congress, in line with the National Climate Emergency Act (Ocasio-Cortez/Blumenauer/Sanders)\nA polluters-pay climate superfund, following New York's and Vermont's models\nA windfall profits tax on oil and gas companies\nEnd federal fossil fuel subsidies\nStronger federal siting and health-review requirements for hazardous facilities near residential communities\nCodify Justice40 into law\nExtend clean energy savings, like community solar, to renters following Illinois' CEJA model"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103114551/https://www.angela4congress.com/issues/education-youth-empowerment",
+     "original": "https://www.angela4congress.com/issues/education-youth-empowerment",
+     "date": "2026-11-03",
+     "title": "Education & Youth Empowerment",
+     "text": "Angela is fighting for\n## Education & Youth Empowerment\nIn CA-34, too many young people are being denied the future they deserve because of systemic disparities in our education system. Underfunded schools, overcrowded classrooms, and the crushing burden of student debt disproportionately impact working-class families, students of color, and those with disabilities or justice system involvement.\nInvesting in Early Childhood and Special Education\nEarly childhood education programs supporting brain development, social skills, and school readiness\nHead Start and Early Head Start, with expanded access in low-income communities\nFull funding for IDEA (Individuals with Disabilities Education Act)\nTuition-Free Public College and Student Debt Cancellation\nAdvocate for full student debt cancellation of up to $50,000 per borrower, particularly for low- and middle-income individuals\nSupport legislation to transition to tuition-free public higher education, including community colleges and public universities\nPush for expanded Pell Grant funding and cost-of-living assistance for students from working families\nHigher Education as a Pathway to Rehabilitation\nAngela will champion guaranteed Department of Rehabilitation funding for higher degrees, ensuring formerly incarcerated individuals have access to college as a tool for personal transformation and reentry — reducing recidivism while investing in people's potential, not their punishment."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103114534/https://www.angela4congress.com/issues/immigration-reform-community-advocacy",
+     "original": "https://www.angela4congress.com/issues/immigration-reform-community-advocacy",
+     "date": "2026-11-03",
+     "title": "Abolish ICE & Immigration Justice",
+     "text": "Angela is fighting for\n## Abolish ICE & Immigration Justice\nCA-34 is home to one of the largest immigrant populations in the country — and our district's strength is rooted in the diversity, resilience, and contributions of immigrant families. Angela is the daughter of a deportee, born before ICE existed, and she has seen what family separation does to a household.\nA Pathway to Citizenship for All\nA pathway for DACA recipients, TPS holders, and essential workers\nProtections against arbitrary deportations and permanent family separation\nLegislative solutions ending reliance on outdated, punitive immigration quotas\nProtecting Mixed-Status Families and Expanding Access to Services\nFull access to essential social services for mixed-status households — healthcare, housing support, pandemic relief\nEnding discriminatory policies that exclude immigrants from federally funded programs\nExpanding eligibility for driver's licenses, in-state tuition, and other state-level supports regardless of status\nFederal protections against ICE surveillance in sensitive locations like schools, hospitals, and courthouses\nInvesting in Legal Aid and Community Integration\nLegal representation in immigration court, especially for asylum seekers and unaccompanied minors\nCommunity integration programs: ESL classes, workforce development, civic engagement\nModernized, humane asylum processes that respect international law\nIf we are moving forward with Abolish ICE framing, add:\nAbolish ICE and end the mass deportation apparatus\nOppose AI surveillance tools built for immigration enforcement, including commercial AI and facial recognition\nA right to counsel in immigration proceedings\nProtect schools, clinics, courthouses, and workplaces from enforcement actions\nEnforce labor law so employers can't use the threat of calling ICE to silence workers\nEnd for-profit immigration detention"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103114529/https://www.angela4congress.com/issues/criminal-justice-reform",
+     "original": "https://www.angela4congress.com/issues/criminal-justice-reform",
+     "date": "2026-11-03",
+     "title": "Criminal Justice Reform",
+     "text": "Angela believes in\n## Criminal Justice Reform\nAngela's background helping formerly incarcerated individuals access higher education shapes her approach: reduce recidivism, invest in community-led prevention, and stop treating public safety as separate from economic opportunity.\nSecure federal funding for local initiatives like LA's Office of Community Beautification's Graffiti Abatement program and Beautify LA Grant\nInvest in youth gang-prevention education curriculum\nPrioritize working directly with community organizations already doing restorative justice and crime-prevention work, and build federal policy around what they've learned\nMake higher education a pathway to rehabilitation and opportunity\nEnd for-profit prisons and detention camps"
     }
-   ],
-   "unread": [
-    "the list of angela4congress.com's saved pages"
    ],
    "posts": []
   }

@@ -2,16 +2,88 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "gmoore",
  "name": "Gwen Moore",
- "built": "2026-11-29",
+ "built": "2026-12-01",
  "sites": [
   "https://www.gwenmooreforcongress.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.gwenmooreforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-10-29",
+    "url": "https://web.archive.org/web/20161029000440/http://www.gwenmooreforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161029000440/http://www.gwenmooreforcongress.com/",
+     "original": "http://www.gwenmooreforcongress.com/",
+     "date": "2016-10-29",
+     "title": "Home - Gwen Moore for U.S. Congress",
+     "text": "I cherish this responsibility and will work very hard to maintain your trust in Congress.\nTHANKS SO MUCH FOR VISITING MY VIRTUAL CAMPAIGN HEADQUARTERS\nYou can help make the difference TODAY by contributing to my campaign. You can give $10, $25, $50, $100, $250, $500, $1,000 or more.\nJoin the campaign today by volunteering your time and resources. Your support will ensure a successful campaign.\nSIGNUP FOR UPDATES\nBe the first to know about important campaign information. Sign up for our email updates TODAY!\nMilwaukee, Wisconsin — Yesterday, Republican presidential candidate Donald Trump visited Wisconsin and accused Democratic leaders and their policies of failing\n“Fat pigs,” “dogs,” “disgusting.” That’s what Donald Trump has called women. Is that what he sees in the daughters, mothers,\nGwen Moore to propose bill requiring tests for returns with itemized deductions of more than $150,000, in response to right’s\nCongresswoman Gwen Moore (D-WI) endorsed Hillary Clinton for president on MSNBC’s Hardball shortly after the fourth Republican debate.\n## P.O. Box 16646, Milwaukee, WI 53216\n202-741-7213 | 414-690-3576 | Fax: 202-379-9018"
+    }
+   ],
+   "unread": [
+    "the list of gwenmooreforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.gwenmooreforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-06",
+    "url": "https://web.archive.org/web/20181106175632/https://www.gwenmooreforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181106175632/https://www.gwenmooreforcongress.com/",
+     "original": "https://www.gwenmooreforcongress.com/",
+     "date": "2018-11-06",
+     "title": "Home - Gwen Moore for U.S. Congress",
+     "text": "I cherish this responsibility and will work very hard to maintain your trust in Congress.\nTHANKS SO MUCH FOR VISITING MY VIRTUAL CAMPAIGN HEADQUARTERS\n## Stay connected to the campaign! Sign up for email updates!\nWith the Nov. 6 election one month away it is vital all Wisconsinites have an up-to-date voter registration, as well\nFive Democratic lawmakers, each survivors of sexual assault and domestic abuse, are calling for a delay in the Senate vote\nMembers of the U.S. House of Representatives who survived sexual assault and domestic violence called for suspending Brett Kavanaugh’s confirmation\nThe same day Brett Kavanaugh and Christine Blasey Ford testified before the Senate Judiciary Committee, House Democrats spoke out about\n## P.O. Box 16646, Milwaukee, WI 53216\n202-741-7213 | 414-690-3576 | Fax: 202-379-9018"
+    }
+   ],
+   "unread": [
+    "the list of gwenmooreforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.gwenmooreforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-10-11",
+    "url": "https://web.archive.org/web/20201011114303/https://gwenmooreforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201011114303/https://gwenmooreforcongress.com/",
+     "original": "https://gwenmooreforcongress.com/",
+     "date": "2020-10-11",
+     "title": "Gwen Moore for U.S. Congress",
+     "text": "## Dear Voter in the 4th Congressional District:\nHopefully this finds you and yours safe and well during these incredibly uncertain times. We can never put politics over one’s safety and health. Using the link below, you can download my nomination papers for the August primary and November general election.\nIf you believe in my work and would like to see me on the primary and general election ballots, please take a moment, download the forms, sign my papers and send them back in. Right now, none of us should be out and about in the public unless we absolutely have to – that’s why this effort by mail is so critical.\nDownload Nomination Papers\nScroll to Top"
+    }
+   ],
+   "unread": [
+    "the list of gwenmooreforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

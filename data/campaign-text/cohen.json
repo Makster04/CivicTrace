@@ -2,16 +2,102 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "cohen",
  "name": "Steve Cohen",
- "built": "2026-11-28",
+ "built": "2026-12-01",
  "sites": [
   "https://cohenforcongress.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://cohenforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-10-11",
+    "url": "https://web.archive.org/web/20161011203806/http://cohenforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161011203806/http://cohenforcongress.com/",
+     "original": "http://cohenforcongress.com/",
+     "date": "2016-10-11",
+     "title": "Steve Cohen for Congress - Keep Goin' With Cohen!",
+     "text": "## Steve Cohen\nfor Congress Tennessee's 9th\nOctober 7, 2016\nOctober 5, 2016\nJuly 28, 2016\nJuly 25, 2016\nJuly 18, 2016\nApril 28, 2016\nMarch 24, 2016\nFebruary 10, 2016\nFebruary 8, 2016"
+    },
+    {
+     "url": "https://web.archive.org/web/20161029020340/http://cohenforcongress.com/congressman-cohen-scores-100-on-american-association-of-university-women-voting-record/",
+     "original": "http://cohenforcongress.com/congressman-cohen-scores-100-on-american-association-of-university-women-voting-record/",
+     "date": "2016-10-29",
+     "title": "Congressman Cohen Scores 100% on American Association of University Women Voting Record | Steve Cohen for Congress",
+     "text": "## Congressman Cohen Scores 100% on American Association of University Women Voting Record\nPosted February 10, 2016 · Add Comment\nCongressman Steve Cohen has earned a 100% score on the American Association of University Women Action Fund (AAUW) Voting Record.\nThe AAUW rated members of the House of Representatives based on how they voted on issues such as votes for the Paycheck Fairness Act, the HALT Act to stop campus sexual harassment and assault, and the Justice for Victims of Human Trafficking Act, and votes against the Defund Planned Parenthood Act, among others. The full list and full report can be read here.\nFounded in 1881, the AAUW partners with over 500 univerities to represent over 150,000 members at 1500 branches."
+    }
+   ],
+   "unread": [
+    "the list of cohenforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://cohenforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-06",
+    "url": "https://web.archive.org/web/20181106134002/http://cohenforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181106134002/http://cohenforcongress.com/",
+     "original": "http://cohenforcongress.com/",
+     "date": "2018-11-06",
+     "title": "Steve Cohen for Congress - Keep Goin' With Cohen!",
+     "text": "## Steve Cohen\nfor Congress Tennessee's 9th\nJanuary 27, 2017\nDecember 23, 2016\nNovember 10, 2016\nNovember 7, 2016\nOctober 31, 2016\nOctober 28, 2016\nOctober 24, 2016"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017152850/http://cohenforcongress.com/cohen-earns-a-on-drug-policy-action-scorecard/",
+     "original": "http://cohenforcongress.com/cohen-earns-a-on-drug-policy-action-scorecard/",
+     "date": "2018-10-17",
+     "title": "Cohen Earns “A” on Drug Policy Action Scorecard | Steve Cohen for Congress",
+     "text": "## Cohen Earns “A” on Drug Policy Action Scorecard\nPosted October 28, 2016 · Add Comment\nCongressman Steve Cohen has earned an “A” on the Drug Policy Action Scorecard, being singled out as a leader:”The lead sponsor of the CARERS Act in the House, an advocate for clemency, and always quick to hold the DEA accountable, Rep. Cohen is a strong champion of drug policy reform. His exchanges with the drug czar and the head of the DEA are the stuff of legends.”\nAll Members of Congress are scored based upon how they performed in key votes, such as:\n- Blumenauer Veterans Amendment 2015 — YEA\nAn amendment to prohibit the Veterans Administration from using federal funds to restrict VA health practitioners from recommending or discussing medical marijuana with veteran patients as treatment for pain, PTSD, or other conditions. Under current regulations, veterans have had to seek medical marijuana recommendations outside of the VA system. The amendment failed 210 to 213.\n- Massie Hemp Amendment 2015 — YEA\nAn amendment barring the U.S. Department of Justice and Drug Enforcement Administration from spending federal funds to block implementation of a federal law passed in Congress in 2013 that allows hemp cultivation for academic and agricultural research purposes in states that allow it. The amendment passed 289 to 132.\n- McClintock Marijuana Amendment 2015 — YEA\nAn amendment barring the U.S. Justice Department from spending any federal funds to undermine the implementation of state medical and non-medical marijuana laws. The amendment failed 206 to 222.\n- Rohrabacher Medical Marijuana Amendment 2015 — YEA\nAn amendment barring the U.S. Department of Justice from spending any federal funds to undermine state medical marijuana laws. The amendment passed 242 to 186.\n- Bonamici Hemp Amendment 2015 — YEA\nAn amendment barring the U.S. Justice Department from spending any federal funds to undermine state laws that allow hemp cultivation. The amendment passed 282 to 146.\n- Blumenauer Veterans Amendment 2016 — YEA\nAn amendment to prohibit the Veterans Administration from using federal funds to restrict VA health practitioners from recommending or discussing medical marijuana with veteran patients as treatment for pain, PTSD, or other conditions. Under current regulations, veterans have had to seek medical marijuana recommendations outside of the VA system. The amendment passed 233 to 189.\n- The Dangerous Synthetic Drug Control Act 2016 – NAY\nA bill that adds 22 novel psychoactive drug compounds to Schedule I of the federal Controlled Substances Act. The bill was authored and passed in response to media hysteria surrounding novel psychoactive compounds commonly known as “K2” and “Spice” as well as synthetic versions of opioids and other substances. The bill passed 258 to 101.\nA nonpartisan, not-for-profit organization, Drug Policy Action undertakes a wide range of activities including political advocacy permitted by 501(c)(4) organizations. With your support, we work to pass new drug laws and policies grounded in science, compassion, health and human rights — and to elect candidates at every level who support these principles."
+    }
+   ],
+   "unread": [
+    "the list of cohenforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://cohenforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-03",
+    "url": "https://web.archive.org/web/20201103195336/http://cohenforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201103195336/http://cohenforcongress.com/",
+     "original": "http://cohenforcongress.com/",
+     "date": "2020-11-03",
+     "title": "Steve Cohen for Congress - Keep Goin' With Cohen!",
+     "text": "## Steve Cohen\nfor Congress Tennessee's 9th\nAugust 5, 2020\nJuly 9, 2020\nJuly 6, 2020\nJuly 1, 2020\nJune 30, 2020\nOfficial website of the re-election campaign of Congressman Steve Cohen, Democrat, Tennessee's 9th Congressional District\nSteve Cohen for Congress - Keep Goin' With Cohen!"
+    }
+   ],
+   "unread": [
+    "the list of cohenforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",
