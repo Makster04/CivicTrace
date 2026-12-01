@@ -2,6 +2,10 @@
 
 Each dated line below becomes a "Site update" card on the home page and the Latest updates page, its bold title as the headline (`scripts/build-news.mjs`, through `public/news.json`, rebuilt daily while `npm start` runs). Write the title as a headline. A maintenance-only line ends with `<!-- not news -->` and is left out. Newest first, under a heading for its month (`## November 2026`).
 
+## December 2026
+
+- **Dec. 1: The home page cards go newest first.** The Latest updates cards on the home page now show the newest updates in the same order as the Latest updates page, instead of taking turns by kind. <!-- not news -->
+
 ## November 2026
 
 - **Nov. 29: Grades with a plus or minus.** Grades are now more specific, like a school report card: A+ is 97% and up, A 93%, A− 90%, and so on down to D− at 60%, with F below 60%. The percentages behind them haven't changed. The full scale is on the methodology page, and each step has its own color, from teal-green for A+ through yellow and orange to red for F.

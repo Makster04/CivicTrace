@@ -14,7 +14,7 @@ import houseFile from '../public/house.json' with {type:'json'};
 const house=withRemovedHouse(houseFile);
 import senateFile from '../public/senate.json' with {type:'json'};
 const senate=withRemovedSenate(senateFile);
-import {TICKER,raceItems,siteItems,ratingItems,liveItems,newsItems,fecItems,legalItems,allItems,mixKinds,stripData,stripHTML,cardItems,cardHTML,cardsHTML,amountShort,assetShort,pacShort,latestHTML,shortDate,mountTicker,mountCards,isFresh,seatLabel,pagePeople} from '../public/ticker.js';
+import {TICKER,raceItems,siteItems,ratingItems,liveItems,newsItems,fecItems,legalItems,allItems,stripData,stripHTML,cardItems,cardHTML,cardsHTML,amountShort,assetShort,pacShort,latestHTML,shortDate,mountTicker,mountCards,isFresh,seatLabel,pagePeople} from '../public/ticker.js';
 import {tickerRecent,tickerMerge,tickerList,getTicker,feedSignature,statement,TICKER_KINDS,TICKER_DAYS,TICKER_VERSION} from '../src/refresh.mjs';
 import {promiseTopic} from '../public/ticker.js';
 import {openDatabase} from '../scripts/sqlite.mjs';
@@ -120,10 +120,7 @@ test('FEC reports: one item a report date, with how many campaigns and who raise
   assert.deepEqual([items[0].tag,items[0].href,items[0].date],['FEC reports','#rankings','2026-10-14']);
 });
 
-test('the strip: the newest stock trades and PAC checks in 45 days, newest first; mixing kinds in turn',()=>{
-  const n=(key,kind,date,extra={})=>({key,kind,tag:kind,date,order:2,parts:[key],...extra});
-  assert.deepEqual(mixKinds([n('g1','grade','2026-11-13'),n('g2','grade','2026-11-12'),n('g3','grade','2026-11-11'),n('p1','promise','2026-11-10'),n('t1','trade','2026-11-09'),n('p2','promise','2026-11-08')]).map(x=>x.key),
-    ['g1','p1','t1','g2','p2','g3'],'one of each kind in turn, the newest kind first');
+test('the strip: the newest stock trades and PAC checks in 45 days, newest first',()=>{
   const live={items:[{kind:'trade',subject:'ossoff',id:'t1',disclosed:'2026-11-12',type:'sale',ticker:'AAPL',amount:'$1,001 - $15,000'},{kind:'trade',subject:'ossoff',id:'t2',disclosed:'2026-10-20',type:'purchase',ticker:'MSFT'},
     {kind:'trade',subject:'ossoff',id:'t3',disclosed:'2026-08-01',type:'purchase',ticker:'OLD'}]};
   const news={items:[{key:'l1',kind:'lobby',tracker:'defense',pac:'THE BOEING COMPANY PAC',amount:1000,date:'2026-10-12',ids:['tonko','kamlagerdove']},{key:'g',kind:'grade',id:'marshall',grade:'word',from:67,to:85,fromLetter:'D',toLetter:'B',why:'x',date:'2026-11-14'}]};
@@ -157,7 +154,7 @@ test('legal cases dated in 45 days, with their Legal Trouble points',()=>{
   assert.equal(text(items[0]),'Peltola (D): An open case (open investigation, 15 points in Legal Trouble)');
 });
 
-test('the cards: races still counting first, then each kind in turn, at most 16; each card\'s markup',()=>{
+test('the cards: races still counting first, then newest first as on the page, at most 16; each card\'s markup',()=>{
   const news={items:[...[1,2,3].map(i=>({key:`g${i}`,kind:'grade',id:'marshall',grade:'word',from:60,to:85,fromLetter:'D',toLetter:'B',why:'8 more promises checked',date:'2026-11-1'+i})),
     {key:'p',kind:'promise',id:'booker',promise:'decriminalize-drugs@2021-04-21',topic:'decriminalize-drugs',status:'partly',date:'2026-11-13'},
     {key:'l1',kind:'lobby',tracker:'defense',pac:'THE BOEING COMPANY PAC',amount:1000,date:'2026-10-12',ids:['tonko','kamlagerdove']},
@@ -167,9 +164,10 @@ test('the cards: races still counting first, then each kind in turn, at most 16;
   assert.equal(cards[0].kind,'warn','the race still counting first');assert.ok(cards.length<=TICKER.cards);
   assert.ok(!cards.some(x=>['trade','new'].includes(x.kind)),'trades stay on the strip; the ratings read on the page');
   assert.ok(cards.some(x=>x.kind==='site'),'site updates are cards too (since Nov. 25, 2026)');
-  const kinds=cards.slice(1,8).map(x=>x.kind==='call'?'race':x.kind);assert.equal(new Set(kinds).size,kinds.length,'each kind in turn');
+  const page=all.filter(x=>!['trade','new'].includes(x.kind));
+  assert.deepEqual(cards.map(x=>x.key),[...page.filter(x=>x.pinned),...page.filter(x=>!x.pinned)].slice(0,TICKER.cards).map(x=>x.key),'the page\'s order, newest first; no taking turns by kind (Dec. 1, 2026)');
   const portraits={booker:{file:'portraits/booker.webp'}};
-  const html=k=>cardHTML(cards.find(x=>x.kind===k),{people,portraits});
+  const html=k=>cardHTML(all.find(x=>x.kind===k),{people,portraits});
   assert.match(html('warn'),/Race · still counting · Nov \d+.*Alaska Senate.*%<\/b>/s);
   assert.match(html('grade'),/<b class="gr-D">D<\/b> <span class="upd-arrow">→<\/span> <b class="gr-B">B<\/b> <small>85%<\/small>/);
   assert.match(html('promise'),/<img src="\/portraits\/booker.webp".*Partly kept.*Drug decriminalization promise \(Apr 2021\)/s);
