@@ -1,7 +1,8 @@
 // The site's news, for the ticker under the top bar and the Latest updates page (public/ticker.js), written to
 // public/news.json (approved 2026-11-14):
 //   grade     a grade that moved since the last six-score log (scripts/scores-monthly.mjs, the page's own scoring), or
-//             someone newly graded or no longer graded: Keeps Their Word, Effectiveness and People First, for everyone graded
+//             someone newly graded or no longer graded: Keeps Their Word, Effectiveness and People First, for everyone graded;
+//             not a move that only reflects a change in how the grade is worked out (SCORING_CHANGES)
 //   promise   a reviewed promise verdict (data/promise-reviews.json: kept, partially kept, broken, allegedly broken),
 //             dated by the review
 //   lobby     a tracker's PAC checks to sitting members, from this cycle's FEC bulk files (pas2 and cm in .local/fec-bulk/):
@@ -78,6 +79,19 @@ export function gradeNews(before,now,date,{wholeNumbers=false}={}){
       fromLetter:from==null?null:gradeMark(from),toLetter:to==null?null:gradeMark(to),why:gradeWhy(g,a,b),date});
   }
   return out;
+}
+// Changes in how a grade is worked out that move it for everyone at once (formula changes, once approved). Until the
+// monthly score log is taken under the new scoring, a move in that grade only reflects the change, not anything the
+// person did, so it isn't news; nor are that grade's earlier moves, whose numbers are on the old scale. A grade change
+// stays only when it's measured from a log taken on or after the change (since Dec. 1, 2026: the switch to
+// Effectiveness had put a grade change for nearly everyone at the top of Latest updates).
+export const SCORING_CHANGES=[{grade:'showsup',date:'2026-11-29',what:'Shows Up became Effectiveness'}];
+// Whether an item stands: anything but a grade change does; a grade change does when its grade's scoring hasn't
+// changed, or when its "from" is a score from a log taken since the change (entries: the score log's).
+export function onCurrentScoring(x,entries,changes=SCORING_CHANGES){
+  if(x.kind!=='grade')return true;
+  const since=changes.filter(c=>c.grade===x.grade).map(c=>c.date).sort().at(-1);if(!since)return true;
+  return (entries||[]).some(e=>formulaOf(e)==='six'&&String(e.date)>=since&&(e.scores?.[x.id]?.[x.grade]?.pct??null)===(x.from??null));
 }
 // Reviewed verdicts: reviews is data/promise-reviews.json's "people", promises public/promises.json's. Each keeps the
 // promise's topic (the question it's checked against, which the ticker names in a few words), not its words.
@@ -193,14 +207,15 @@ export async function writeNews({now=Date.now(),dir=process.env.FEC_BULK_DIR||pa
   const coi=conflictNews(readIf('public/conflicts.json'),prev?.conflicts,today);fresh.push(...coi.items);
   const checks=await trackerChecks(dir,cycle);if(checks)fresh.push(...lobbyNews(checks));
   const ie=path.join(dir,`independent_expenditure_${cycle}.csv`);if(fs.existsSync(ie))fresh.push(...superPacNews(await readIeRecords(ie)));
-  const items=mergeNews(prev,fresh,{now}).filter(x=>x.kind!=='conflict'||coi.scores[x.id]===x.to||!(x.id in coi.scores));
+  const merged=mergeNews(prev,fresh,{now}).filter(x=>x.kind!=='conflict'||coi.scores[x.id]===x.to||!(x.id in coi.scores));
+  const items=merged.filter(x=>onCurrentScoring(x,scoreLog?.entries)),scoringOnly=merged.length-items.length;
   const out={about:'The site\'s news for the ticker and the Latest updates page: grade changes, Conflicts of Interest scores, reviewed promise verdicts, site updates, the trackers\' PAC checks and their super PACs\' spending. See scripts/build-news.mjs.',
     built:today,since:last?.date||null,bulk:{checks:!!checks,superPacs:fs.existsSync(ie)},conflicts:coi.scores,items};
   const file=local?NEWS_FILES.local:NEWS_FILES.committed;
   fs.mkdirSync(path.dirname(path.join(ROOT,file)),{recursive:true});
   fs.writeFileSync(path.join(ROOT,file),JSON.stringify(out));
   const n=k=>items.filter(x=>x.kind===k).length;
-  log(`Wrote ${file.split(path.sep).join('/')}: ${n('grade')} grade changes, ${n('conflict')} Conflicts of Interest scores, ${n('site')} site updates, ${n('promise')} reviewed verdicts, ${n('lobby')} PAC check groups, ${n('superpac')} super PAC filings${checks?'':' (no bulk files on disk: the last file\'s PAC checks kept)'}.`);
+  log(`Wrote ${file.split(path.sep).join('/')}: ${n('grade')} grade changes, ${n('conflict')} Conflicts of Interest scores, ${n('site')} site updates, ${n('promise')} reviewed verdicts, ${n('lobby')} PAC check groups, ${n('superpac')} super PAC filings${checks?'':' (no bulk files on disk: the last file\'s PAC checks kept)'}.${scoringOnly?` Left out ${scoringOnly} grade changes that only reflect a change in scoring.`:''}`);
   return out;
 }
 

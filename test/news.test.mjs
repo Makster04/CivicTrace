@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {NEWS_DAYS,GRADES,gradeWhy,gradeNews,promiseNews,lobbyNews,superPacNews,mergeNews} from '../scripts/build-news.mjs';
+import {NEWS_DAYS,GRADES,gradeWhy,gradeNews,promiseNews,lobbyNews,superPacNews,mergeNews,SCORING_CHANGES,onCurrentScoring} from '../scripts/build-news.mjs';
 
 const NOV14=Date.parse('2026-11-14T15:00:00Z');
 
@@ -106,4 +106,20 @@ test('a Conflicts of Interest score is news when it\'s new or moves, with the in
   assert.match(first.items[0].why,/1 interested organization: Acme/);
   assert.equal(conflictNews({people:{h:rec(true)}},first.scores,'2026-11-26').items.length,0,'no news when nothing moved');
   assert.deepEqual(conflictNews({people:{h:rec(false)}},first.scores,'2026-11-26').items.map(x=>[x.from,x.to]),[[88,100]]);
+});
+
+test('a change in how a grade is worked out isn\'t news: that grade\'s changes wait for a log taken under the new scoring (Dec. 1, 2026)',()=>{
+  assert.deepEqual(SCORING_CHANGES.map(c=>[c.grade,c.date]),[['showsup','2026-11-29']],'the switch to Effectiveness');
+  const g=(id,grade,from,to)=>({key:`grade:${id}:${grade}:${from??'n'}>${to??'n'}`,kind:'grade',id,grade,from,to,date:'2026-11-30'});
+  const nov10={date:'2026-11-10',formula:'six',scores:{a:{showsup:{pct:91},word:{pct:67}},b:{showsup:{pct:72}}}};
+  const items=[g('a','showsup',91,78.4),g('b','showsup',72,73.5),g('a','word',67,85),{key:'site:x',kind:'site',date:'2026-11-30'}];
+  assert.deepEqual(items.filter(x=>onCurrentScoring(x,[nov10])).map(x=>x.key),['grade:a:word:67>85','site:x'],
+    'before a log under the new scoring: no Effectiveness changes, from before the switch (old scale) or after it (the switch itself)');
+  const dec1={date:'2026-12-01',formula:'six',scores:{a:{showsup:{pct:78.4}}}};
+  const later=[g('a','showsup',78.4,81),g('c','showsup',null,80)];
+  assert.deepEqual([...items,...later].filter(x=>onCurrentScoring(x,[nov10,dec1])).map(x=>x.key),['grade:a:word:67>85','site:x','grade:a:showsup:78.4>81','grade:c:showsup:n>80'],
+    'measured from the Dec. 1 log: news again, newly graded included');
+  assert.ok(onCurrentScoring(g('a','showsup',91,78.4),[nov10],[]),'with no scoring change, every grade change stands');
+  const src=fs.readFileSync(new URL('../scripts/build-news.mjs',import.meta.url),'utf8');
+  assert.ok(src.includes('const items=merged.filter(x=>onCurrentScoring(x,scoreLog?.entries))'),'the news file leaves them out, old ones too');
 });
