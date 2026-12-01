@@ -2,7 +2,7 @@
  "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "valdez",
  "name": "Claire Valdez",
- "built": "2026-11-26",
+ "built": "2026-12-01",
  "counts": {
   "bills": 421,
   "votes": 12
@@ -1067,19 +1067,6 @@
    "state": "NY",
    "session": "2025-2026",
    "year": "2026",
-   "identifier": "A 3506",
-   "title": "Prohibits and regulates the discovery and disclosure of immigration status; repealer",
-   "role": "cosponsor",
-   "date": "2026-02-11",
-   "url": "https://openstates.org/ny/bills/2025-2026/A3506/",
-   "source": "Open States",
-   "votes": [],
-   "key": "NY-A3506-2026"
-  },
-  {
-   "state": "NY",
-   "session": "2025-2026",
-   "year": "2026",
    "identifier": "A 7738",
    "title": "Prohibits the sale of certain products that contain regulated perfluoroalkyl and polyfluoroalkyl substances; and provides penalties for violations",
    "role": "cosponsor",
@@ -1466,6 +1453,19 @@
    "source": "Open States",
    "votes": [],
    "key": "NY-A1318-2026"
+  },
+  {
+   "state": "NY",
+   "session": "2025-2026",
+   "year": "2026",
+   "identifier": "A 1390",
+   "title": "Authorizes the transfer of pregnant and postpartum incarcerated individuals to residential treatment facilities",
+   "role": "cosponsor",
+   "date": "2026-01-07",
+   "url": "https://openstates.org/ny/bills/2025-2026/A1390/",
+   "source": "Open States",
+   "votes": [],
+   "key": "NY-A1390-2026"
   },
   {
    "state": "NY",
@@ -1882,6 +1882,19 @@
    "source": "Open States",
    "votes": [],
    "key": "NY-A4870-2026"
+  },
+  {
+   "state": "NY",
+   "session": "2025-2026",
+   "year": "2026",
+   "identifier": "A 4875",
+   "title": "Enacts the \"language access expansion act\"",
+   "role": "cosponsor",
+   "date": "2026-01-07",
+   "url": "https://openstates.org/ny/bills/2025-2026/A4875/",
+   "source": "Open States",
+   "votes": [],
+   "key": "NY-A4875-2026"
   },
   {
    "state": "NY",
@@ -2552,19 +2565,6 @@
    "source": "Open States",
    "votes": [],
    "key": "NY-A2130-2026"
-  },
-  {
-   "state": "NY",
-   "session": "2025-2026",
-   "year": "2026",
-   "identifier": "A 6101",
-   "title": "Establishes the \"Not on our dime!: Ending New York funding of Israeli settler violence act\" to prohibit not-for-profit corporations from engaging in unauthorized support of Israeli settlement activity",
-   "role": "cosponsor",
-   "date": "2026-01-05",
-   "url": "https://openstates.org/ny/bills/2025-2026/A6101/",
-   "source": "Open States",
-   "votes": [],
-   "key": "NY-A6101-2026"
   },
   {
    "state": "NY",

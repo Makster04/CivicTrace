@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "mendoza",
  "name": "JoAnna Mendoza",
- "built": "2026-11-29",
+ "built": "2026-12-01",
  "sites": [
   "https://www.joannamendoza.com/"
  ],
@@ -85,24 +85,6 @@
     }
    ],
    "posts": [
-    {
-     "date": "2026-10-09",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/joannamendoza.com/post/3mxhajd6bzp2t",
-     "text": "This race will determine the future of Southern Arizona, and every single vote matters. Track your ballot at Arizona.Vote to make sure yours is counted."
-    },
-    {
-     "date": "2026-10-09",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/joannamendoza.com/post/3mxhsduimy42m",
-     "text": "I was out in Red Rock yesterday knocking doors with our team, because flipping #AZ06 takes putting in the work, one door at a time. That’s what I’m doing now, and it’s exactly what I’ll keep doing in Congress. Join us for the next one!"
-    },
-    {
-     "date": "2026-10-10",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/joannamendoza.com/post/3mxjw4zu5ed2m",
-     "text": "Every door I knock reminds me of what’s at stake in this election. Early voting is happening right now, so if you haven’t cast your ballot yet, there’s no better time than today."
-    },
     {
      "date": "2026-10-11",
      "source": "bluesky",

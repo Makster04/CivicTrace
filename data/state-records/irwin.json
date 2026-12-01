@@ -2,10 +2,10 @@
  "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "irwin",
  "name": "Jacqui Irwin",
- "built": "2026-11-26",
+ "built": "2026-12-01",
  "counts": {
   "bills": 2250,
-  "votes": 1804
+  "votes": 1803
  },
  "bills": [
   {
@@ -1461,6 +1461,26 @@
     }
    ],
    "key": "CA-HR129-2026"
+  },
+  {
+   "state": "CA",
+   "session": "20252026",
+   "year": "2026",
+   "identifier": "HR 117",
+   "title": "Relative to Section 230 of the federal Communications Decency Act of 1996.",
+   "role": "cosponsor",
+   "date": "2026-08-06",
+   "url": "https://openstates.org/ca/bills/20252026/HR117/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2026-06-23",
+     "motion": "Be adopted. To third reading.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-HR117-2026"
   },
   {
    "state": "CA",
@@ -4413,32 +4433,6 @@
     }
    ],
    "key": "CA-ACR11-2025"
-  },
-  {
-   "state": "CA",
-   "session": "20252026",
-   "year": "2025",
-   "identifier": "HR 7",
-   "title": "Relative to Enrolled Agents' Day.",
-   "role": "cosponsor",
-   "date": "2025-02-18",
-   "url": "https://openstates.org/ca/bills/20252026/HR7/",
-   "source": "Open States",
-   "votes": [
-    {
-     "date": "2025-02-10",
-     "motion": "Be adopted. To Consent Calendar.",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-02-18",
-     "motion": "HR 7 Ta Consent Calendar Second Day",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-HR7-2025"
   },
   {
    "state": "CA",

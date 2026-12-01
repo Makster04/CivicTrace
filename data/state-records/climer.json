@@ -2,12 +2,25 @@
  "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "climer",
  "name": "Wes Climer",
- "built": "2026-11-26",
+ "built": "2026-12-01",
  "counts": {
-  "bills": 769,
+  "bills": 770,
   "votes": 276
  },
  "bills": [
+  {
+   "state": "SC",
+   "session": "2025-2026",
+   "year": "2026",
+   "identifier": "S 1213",
+   "title": "Hutson-Etherredge Companies, 150th anniversary",
+   "role": "sponsor",
+   "date": "2026-06-25",
+   "url": "https://openstates.org/sc/bills/2025-2026/S1213/",
+   "source": "Open States",
+   "votes": [],
+   "key": "SC-S1213-2026"
+  },
   {
    "state": "SC",
    "session": "2025-2026",
@@ -27,7 +40,7 @@
     },
     {
      "date": "2026-02-04",
-     "motion": "to adopt",
+     "motion": "to adopt amendment",
      "option": "no",
      "result": "fail"
     },
@@ -64,12 +77,6 @@
    "source": "Open States",
    "votes": [
     {
-     "date": "2026-04-15",
-     "motion": "3rd Reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
      "date": "2026-05-14",
      "motion": "to adopt the conference report",
      "option": "yes",
@@ -78,6 +85,12 @@
     {
      "date": "2026-04-15",
      "motion": "to lay on the table",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-04-15",
+     "motion": "3rd Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -652,7 +665,7 @@
    "session": "2025-2026",
    "year": "2026",
    "identifier": "S 908",
-   "title": "Michael �Mike� Carlisle",
+   "title": "Michael “Mike” Carlisle",
    "role": "sponsor",
    "date": "2026-02-11",
    "url": "https://openstates.org/sc/bills/2025-2026/S908/",
@@ -789,22 +802,10 @@
    "source": "Open States",
    "votes": [
     {
-     "date": "2025-05-07",
-     "motion": "2nd Reading",
+     "date": "2025-05-08",
+     "motion": "Cloture Motion",
      "option": "yes",
      "result": "pass"
-    },
-    {
-     "date": "2025-05-08",
-     "motion": "to adopt",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2025-05-08",
-     "motion": "to adopt",
-     "option": "no",
-     "result": "fail"
     },
     {
      "date": "2025-05-08",
@@ -814,9 +815,21 @@
     },
     {
      "date": "2025-05-08",
-     "motion": "Cloture Motion",
+     "motion": "to adopt amendment",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2025-05-07",
+     "motion": "2nd Reading",
      "option": "yes",
      "result": "pass"
+    },
+    {
+     "date": "2025-05-08",
+     "motion": "to adopt amendment",
+     "option": "no",
+     "result": "fail"
     },
     {
      "date": "2025-05-08",
@@ -950,6 +963,12 @@
    "source": "Open States",
    "votes": [
     {
+     "date": "2025-02-13",
+     "motion": "to lay on the table",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
      "date": "2025-05-06",
      "motion": "to adopt amendment",
      "option": "yes",
@@ -958,12 +977,6 @@
     {
      "date": "2025-02-13",
      "motion": "2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-02-13",
-     "motion": "to lay on the table",
      "option": "yes",
      "result": "pass"
     },
@@ -1250,14 +1263,8 @@
    "source": "Open States",
    "votes": [
     {
-     "date": "2025-03-06",
-     "motion": "to lay on the table",
-     "option": "yes",
-     "result": "fail"
-    },
-    {
-     "date": "2025-02-27",
-     "motion": "to set for Special Order",
+     "date": "2025-03-26",
+     "motion": "2nd Reading",
      "option": "yes",
      "result": "pass"
     },
@@ -1268,8 +1275,14 @@
      "result": "pass"
     },
     {
-     "date": "2025-03-26",
-     "motion": "2nd Reading",
+     "date": "2025-03-06",
+     "motion": "to lay on the table",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2025-02-27",
+     "motion": "to set for Special Order",
      "option": "yes",
      "result": "pass"
     }
@@ -3324,19 +3337,6 @@
     }
    ],
    "key": "SC-S610-2024"
-  },
-  {
-   "state": "SC",
-   "session": "2025-2026",
-   "year": "2024",
-   "identifier": "S 1213",
-   "title": "South Carolina Student Physical Privacy Act",
-   "role": "sponsor",
-   "date": "2024-03-27",
-   "url": "https://openstates.org/sc/bills/2025-2026/S1213/",
-   "source": "Open States",
-   "votes": [],
-   "key": "SC-S1213-2024"
   },
   {
    "state": "SC",
@@ -6256,6 +6256,19 @@
    "source": "LegiScan",
    "votes": [],
    "key": "SC-S1181-2023"
+  },
+  {
+   "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
+   "identifier": "S1213",
+   "title": "South Carolina Student Physical Privacy Act",
+   "role": "sponsor",
+   "date": "2024-03-27",
+   "url": "https://legiscan.com/SC/bill/S1213/2023",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "SC-S1213-2023"
   },
   {
    "state": "SC",
