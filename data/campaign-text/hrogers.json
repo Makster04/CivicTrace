@@ -2,16 +2,77 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "hrogers",
  "name": "Harold Rogers",
- "built": "2026-11-27",
+ "built": "2026-11-30",
  "sites": [
   "https://www.congressmanhalrogers.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.congressmanhalrogers.com/",
+   "saved": false,
+   "pages": [],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.congressmanhalrogers.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-08-23",
+    "url": "https://web.archive.org/web/20180823200724/https://congressmanhalrogers.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20180823200724/https://congressmanhalrogers.com/",
+     "original": "https://congressmanhalrogers.com/",
+     "date": "2018-08-23",
+     "title": "Hal Rogers for Congress",
+     "text": "## Working for You\nGetting Things Done for Kentucky\nMarch 5, 2018\nHal Rogers for Congress\nSteve Hensley recently sat down with Congressman Hal Rogers for an edition of Issues and Answers. The two talked about a host of topics that included the legacy of Reverend Billy Graham, school safety, and energy prices in Eastern Kentucky, among other topics. When it came to school safety Rogers believes there is much to … Continued\n## Like this:\n%d bloggers like this:"
+    }
+   ],
+   "notSaved": [
+    "https://congressmanhalrogers.com/2018/03/05/wymt-issues-and-answers"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.congressmanhalrogers.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-09-26",
+    "url": "https://web.archive.org/web/20200926013118/https://congressmanhalrogers.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20200926013118/https://congressmanhalrogers.com/",
+     "original": "https://congressmanhalrogers.com/",
+     "date": "2020-09-26",
+     "title": "Hal Rogers for Congress",
+     "text": "March 5, 2018\nHal Rogers for Congress\nSteve Hensley recently sat down with Congressman Hal Rogers for an edition of Issues and Answers. The two talked about a host of topics that included the legacy of Reverend Billy Graham, school safety, and energy prices in Eastern Kentucky, among other topics. When it came to school safety Rogers believes there is much to … Continued\n## Like this:\n%d bloggers like this:"
+    },
+    {
+     "url": "https://web.archive.org/web/20190521234836/https://congressmanhalrogers.com/2018/03/05/wymt-issues-and-answers/",
+     "original": "https://congressmanhalrogers.com/2018/03/05/wymt-issues-and-answers/",
+     "date": "2019-05-21",
+     "title": "WYMT Issues & Answers: Congressman Hal Rogers – Hal Rogers for Congress",
+     "text": "## WYMT Issues & Answers: Congressman Hal Rogers\nMarch 5, 2018\nHal Rogers for Congress\nSteve Hensley recently sat down with Congressman Hal Rogers for an edition of Issues and Answers.\nThe two talked about a host of topics that included the legacy of Reverend Billy Graham, school safety, and energy prices in Eastern Kentucky, among other topics.\nWhen it came to school safety Rogers believes there is much to be done before approaching the removal of guns.\n“But before we get to guns there’s a lot of low hanging things like those that we can get to in a bipartisan way,” said the Congressman.\nThe Issues and Answers was filmed just a handful of weeks after a shooter opened up on high school students in Florida.\nRogers said his district that includes 30 South and Eastern Kentucky counties had a handful of copycat threats following the shooting.\n“15 school kids were arrested for terroristic threatening, harassment. 15 in just my district,” Rogers said.\nThe two talked about the rise in electric prices people are seeing.\n“I let AEP, American Electric Power, and Kentucky Electric Power know I wanted to see results,” Rogers said.\nRogers met with AEP officials before the Issues and Answers. AEP released a statement following the meeting and said customers will start seeing the Public Service Commission mandated rate decrease in March bills.\nRogers said even with the decrease rates are still too high.\n“One man told me his monthly bill jumped from $189 to $486,” Rogers said.\nYou can watch the entire episode in the videos above.\n## Related\n%d bloggers like this:"
+    }
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

@@ -2,16 +2,78 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "ntorres",
  "name": "Norma J. Torres",
- "built": "2026-11-26",
+ "built": "2026-11-30",
  "sites": [
   "https://normatorres.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://normatorres.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-11-08",
+    "url": "https://web.archive.org/web/20161108203747/http://www.normatorres.com/"
+   },
+   "pages": [],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://normatorres.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-10-29",
+    "url": "https://web.archive.org/web/20181029012209/https://normatorres.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181029012209/https://normatorres.com/",
+     "original": "https://normatorres.com/",
+     "date": "2018-10-29",
+     "title": "Norma Torres – Norma Torres for Congress",
+     "text": "JOIN OUR WINNING TEAM!\n## &times;\nNorma wants to continue to fight against Trump's bigoted policies for the great state of California."
+    },
+    {
+     "url": "https://web.archive.org/web/20181018074149/https://normatorres.com/wp-includes/customize/class-wp-customize-background-position-control.php",
+     "original": "https://normatorres.com/wp-includes/customize/class-wp-customize-background-position-control.php",
+     "date": "2018-10-18",
+     "title": "",
+     "text": "Fatal error : Class 'WP_Customize_Control' not found in /home3/h9u38de1/normatorres.com/wp-includes/customize/class-wp-customize-background-position-control.php on line 17"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://normatorres.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-01",
+    "url": "https://web.archive.org/web/20201101041205/https://normatorres.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201101041205/https://normatorres.com/",
+     "original": "https://normatorres.com/",
+     "date": "2020-11-01",
+     "title": "Norma Torres – Norma Torres for Congress",
+     "text": "JOIN OUR WINNING TEAM!\n## &times;\nNorma wants to continue to fight against Trump's bigoted policies for the great state of California."
+    }
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

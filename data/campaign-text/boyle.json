@@ -2,16 +2,120 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "boyle",
  "name": "Brendan F. Boyle",
- "built": "2026-11-28",
+ "built": "2026-12-01",
  "sites": [
   "https://www.voteboyle.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.voteboyle.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-11-05",
+    "url": "https://web.archive.org/web/20161105163831/http://voteboyle.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161105163831/http://voteboyle.com/",
+     "original": "http://voteboyle.com/",
+     "date": "2016-11-05",
+     "title": "Brendan Boyle for Congress",
+     "text": "Comment are off\nCould technology have prevented the Philadelphia train derailment? Craig Melvin on MSNBC’s ‘The Ed Show’ asks Rep. Brendan...\nComment are off\nImagine departing from Philadelphia and arriving in New York City in 32 minutes, or Washington in less than an hour. Imagine being able to speed...\nComment are off\nOn February 25, Congressman Boyle attended a hearing with the House Foreign Affairs Committee where Secretary of State John Kerry testified on...\nEileen MarieBefore I vote on Tuesday, are you for or against Philadelphia being a sanctuary city ? Or has it already happening and we have to voice in the matter. 3 hours ago\nWe have a few slots left for volunteers to help out at the polls on Election day and these positions are paid. If you or anyone you know would be interested in making some money and helping Kevin toward a big win, please email either azellner@voteboyle.com or scott.heppard@voteboyle.com to sign up! ... Read More Read More\nSarah ConnollyAll the very best Kevin boyle 3 days ago\nEric Saferstein*** ASYMMETRIC CYBER-SECURITY THREAT ***\nBrendan Boyle --- If you're willing to publicly acknowledge my concerns on national television, I'll make a $1,000 donation to a mutually agreed upon charity and a matching contribution to your campaign. You don't even have to attempt an answer. Just raise the issue. agsaf.org/the-rick-rescorla-comparison\nEvery NFL stadium has 50,000 - 100,000 active wireless devices capable of receiving real-time, false information. Shouldn't the NFL explicitly warn its fans that legitimate emergency evacuation orders would NEVER be delivered via their personal cell phones?\nReason being, if something like this were to happen... it's almost certainly a malicious hoax designed to create a stampede. Hint: official stadium evac orders come from the public address system in tandem with the video monitors. NOT CELL PHONES.\nJust some common sense, public safety info that nobody's allowed to talk about. The federal government and private industry won't go anywhere near this generic cyber-security threat... unless there's a tragedy first. This is not complex. It's merely the modern, technological equivalent of shouting FIRE in a crowded theater.\nThe following presidential candidates blocked me for posting this material - Kasich, Rubio, Huckabee, Carson, Santorum, Pataki, Chafee, Gary Johnson and Rand Paul.\nThe following NFL teams - Steelers, Bengals, Raiders, Seahawks, Panthers, Eagles, Texans, Saints, Titans, Cardinals, Bills, Jaguars, Ravens, Broncos, Rams, Browns.\nagsaf.org (Artificially Generated Stampede Awareness Foundation) 3 days ago\nKathleen McGuinnessGood luck Kevin. 3 days ago\nPaul CarboneBrendan, I'm in .. not looking to be paid, call 215-663-8943 3 days ago\n## OUR WEBSITE"
+    },
+    {
+     "url": "https://web.archive.org/web/20161108181527/http://voteboyle.com:80/on-the-issues/",
+     "original": "http://voteboyle.com:80/on-the-issues/",
+     "date": "2016-11-08",
+     "title": "Brendan Boyle for Congress &raquo; ON THE ISSUES",
+     "text": "## ON THE ISSUES\n## Boyle4PA\n## OUR WEBSITE"
+    },
+    {
+     "url": "https://web.archive.org/web/20160923204003/http://voteboyle.com/newsite/on-the-issues/",
+     "original": "http://voteboyle.com/newsite/on-the-issues/",
+     "date": "2016-09-23",
+     "title": "Brendan Boyle for Congress &raquo; ON THE ISSUES",
+     "text": "## ON THE ISSUES\n## Boyle4PA\n## OUR WEBSITE"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.voteboyle.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-06",
+    "url": "https://web.archive.org/web/20181106133315/https://voteboyle.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181106133315/https://voteboyle.com/",
+     "original": "https://voteboyle.com/",
+     "date": "2018-11-06",
+     "title": "Brendan F. Boyle | U.S. Congress – Representing Pennsylvania's 13th District",
+     "text": "Representing Pennsylvania's 13th District\nJoin Our Campaign\nTestimonials & Endorsements\nFind out about Brendan’s work across the district.\nJoin Team Boyle\nTestimonials & Endorsements\nMake a Contribution\n## LATEST NEWS FROM BRENDAN\nPhiladelphia Public Record: Boyle Pushes Through Air Force Contract for N.E. Philadelphia\nThe Intelligencer: Boyle Introduces Bill to compensate Veterans Exposed to PFAS Chemicals\nCNN: In Syria, is the Worst Yet to Come?\nPhiladelphia Inquirer: Trump Weakens America by Overlooking North Korean Human Rights Issues\nNortheast Times: Buy American 2.0 Act to Help Create American Jobs\nFox 29: Congressman Boyle Talks about Stopping Gun Violence\nCity and State PA: Boyle Poised To Impact Midterms – On His Own Terms\nPhilly Voice: Philly Congressman Introduces ‘Stable Genius’ act challenging Trump’s mental fitness\n## Keep Up with Brendan\nUpdates from Brendan!"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017172905/https://voteboyle.com/2018/08/30/philadelphia-inquirer-trump-weakens-america-by-overlooking-north-korean-human-rights-issues/",
+     "original": "https://voteboyle.com/2018/08/30/philadelphia-inquirer-trump-weakens-america-by-overlooking-north-korean-human-rights-issues/",
+     "date": "2018-10-17",
+     "title": "Philadelphia Inquirer: Trump Weakens America by Overlooking North Korean Human Rights Issues – Brendan F. Boyle | U.S. Congress",
+     "text": "Representing Pennsylvania's 13th District\n## Philadelphia Inquirer: Trump Weakens America by Overlooking North Korean Human Rights Issues\nAugust 30, 2018\nBy U.S. Rep. Brendan F. Boyle\nIn 2015, I voted against the Iran nuclear agreement because I disagreed with the strategy of decoupling Iran’s nuclear threat from its other malign activities.\nPresident Obama had painstakingly negotiated a credible deal, but I believed that denuclearization of Iran could never truly be achievable without also addressing its gross human rights violations and regionally destabilizing behavior. In my view, transparency on issues such as support for terrorism and detention of dissidents serves as a bellwether for a dictatorship’s readiness to disarm peacefully.\nToday, President Trump claims “there is no longer a nuclear threat from North Korea,” but he has accomplished little more than a pinkie-swear with Kim Jung Un. In fact, he downplayed Kim’s human rights atrocities during the Singapore summit and referred to the North Korean leader as “smart” and beloved by his people.\nThere is compelling evidence that the Kim regime runs political prison camps and commits torture, abductions, and forced abortion, among other crimes. As many as 120,000 people are likely detained, living under what can only be described as torturous conditions.\nTransparency on human rights, coupled with clear details on verification, must be part of any negotiation. Dan Blumenthal, the Asia Director at the American Enterprise Institutes, recently wrote that “the full transparency that denuclearization would demand could also lay bare the Kim family’s many crimes – slave-labor camps and mass murder among them.” The reverse is also true – forcing the Kim regime to lift the veil over his family’s crimes and ongoing repression in North Korea would indicate its readiness to be transparent on its denuclearization.\nAs a member of the House Foreign Affairs Committee, I plan on doing everything in my ability to make sure human rights remains a priority in our negotiations with North Korea. That is why I, along with Republican Rep. Ralph Norman of South Carolina, introduced legislation to prohibit the lifting of economic sanctions on North Korea without certification that it is improving its atrocious human rights record. Our legislation aims to strengthen the hand of American diplomats by allowing – and requiring – them to raise human rights issues during negotiations. America is stronger when we speak with our values, especially when dealing with an authoritarian regime like that of North Korea.\nHuman rights must always be a core tenet of American foreign policy. That’s why the way in which we negotiate with regimes like North Korea – and not simply the outcome of those negotiations – ought to be of concern to the American people. We must be steadfast and consistent in the principles that truly make America great.\nWe are at the beginning of a negotiation, and any President deserves some space to reach a deal. But President Trump’s impulsiveness and apparent willingness to ignore human rights issues demands that Congress play a strong oversight role. We must not allow him to compromise our core values for the sake of reaching any deal. Our core values are not negotiable.\nMany of my Republican colleagues in the House of Representatives joined me in 2015 in voting to hold the Iran regime accountable for its human rights record. It’s time for those same voices to speak up again. I hope Democrats and Republicans will stand together to demand that we not abandon our values or the common cause we share with our allies. The ultimate success of any engagement with North Korea will depend upon it.\nBrendan F. Boyle is a Democratic member of the U.S. House of Representatives, representing Pennsylvania’s 13th Congressional District since Jan. 3, 2015.\nRead the original article here"
+    }
+   ],
+   "notSaved": [
+    "https://voteboyle.com/2018/10/26/philadelphia-public-record-boyle-pushes-through-air-force-contract-for-n-e-philadelphia"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.voteboyle.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-01",
+    "url": "https://web.archive.org/web/20201101055425/https://voteboyle.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201101055425/https://voteboyle.com/",
+     "original": "https://voteboyle.com/",
+     "date": "2020-11-01",
+     "title": "Brendan F. Boyle | U.S. Congress – Representing Pennsylvania's 2nd District",
+     "text": "Join Our Campaign\nTestimonials & Endorsements\nFind out about Brendan’s work across the district.\nJoin Team Boyle\nTestimonials & Endorsements\nMake a Contribution\n## LATEST NEWS FROM BRENDAN\nCongressman Boyle on the new Democratic Majority\nThe Irish Echo: Boyle Sounds Alarm Over Sessions Resignation\nThe Inquirer: Democrat Brendan Boyle Re-Elected to the House with Win in PA’s Second Congressional District\nThe Inquirer: The Blue Collar Caucus is Actually Working for Blue-Collar Americans / Opinion\nPhiladelphia Public Record: Boyle Pushes Through Air Force Contract for N.E. Philadelphia\nThe Intelligencer: Boyle Introduces Bill to compensate Veterans Exposed to PFAS Chemicals\nCNN: In Syria, is the Worst Yet to Come?\nPhiladelphia Inquirer: Trump Weakens America by Overlooking North Korean Human Rights Issues\n## Keep Up with Brendan\nUpdates from Brendan!"
+    },
+    {
+     "url": "https://web.archive.org/web/20201030210704/https://voteboyle.com/2018/10/26/philadelphia-public-record-boyle-pushes-through-air-force-contract-for-n-e-philadelphia/",
+     "original": "https://voteboyle.com/2018/10/26/philadelphia-public-record-boyle-pushes-through-air-force-contract-for-n-e-philadelphia/",
+     "date": "2020-10-30",
+     "title": "Philadelphia Public Record: Boyle Pushes Through Air Force Contract for N.E. Philadelphia – Brendan F. Boyle | U.S. Congress",
+     "text": "## Philadelphia Public Record: Boyle Pushes Through Air Force Contract for N.E. Philadelphia\nOctober 26, 2018\nOctober 11, 2018\nBy: Tony West\nCongressman Brendan Boyle (D-Phila.) celebrated the U.S. Air Force’s announcement to award Boeing and Leonardo, the parent company of AgustaWestland in Northeast Philadelphia, the contract to build as many as 84 UH-1N replacement helicopters in Northeast Philadelphia. It would not have happened but for the Boyle Amendment, which allowed Boeing-Leonardo to compete openly for the contract through a fair bidding process.\nLast year, language originally contained in HR 2810, the National Defense Authorization Bill for 2018, pushed a sole-source contract to another company, regardless of its bid, at the taxpayer’s expense. Boyle’s amendment removed the sole-source language to instead use a fair, competitive, and open process. As a result of that process, Boeing-Leonardo was awarded the contract. This has proved fruitful for a major manufacturer in the Northeast.\n“The Air Force’s announcement is excellent news for the city of Philadelphia, specifically Northeast Philadelphia, and the United States Air Force,” said Rep. Boyle. “These are 500 jobs that now will be right here in our area. This is a great day for Philadelphia’s hard-working and talented workers.”\nBoeing’s MH-139 helicopter derives from the Leonardo AW139 helicopter, which will be assembled at its Northeast Philadelphia plant, with Boeing integrating military-specific components at its facility south of the city. The UH-1N replacement program is a priority for the Air Force and many members of Congress, House and Senate. The Air Force UH-1N Huey primarily accomplishes two vital national-security missions, nuclear missile security and Continuity of Government, and supports five homeland-security missions."
+    },
+    {
+     "url": "https://web.archive.org/web/20201030210707/https://voteboyle.com/2018/08/30/philadelphia-inquirer-trump-weakens-america-by-overlooking-north-korean-human-rights-issues/",
+     "original": "https://voteboyle.com/2018/08/30/philadelphia-inquirer-trump-weakens-america-by-overlooking-north-korean-human-rights-issues/",
+     "date": "2020-10-30",
+     "title": "Philadelphia Inquirer: Trump Weakens America by Overlooking North Korean Human Rights Issues – Brendan F. Boyle | U.S. Congress",
+     "text": "## Philadelphia Inquirer: Trump Weakens America by Overlooking North Korean Human Rights Issues\nAugust 30, 2018\nBy U.S. Rep. Brendan F. Boyle\nIn 2015, I voted against the Iran nuclear agreement because I disagreed with the strategy of decoupling Iran’s nuclear threat from its other malign activities.\nPresident Obama had painstakingly negotiated a credible deal, but I believed that denuclearization of Iran could never truly be achievable without also addressing its gross human rights violations and regionally destabilizing behavior. In my view, transparency on issues such as support for terrorism and detention of dissidents serves as a bellwether for a dictatorship’s readiness to disarm peacefully.\nToday, President Trump claims “there is no longer a nuclear threat from North Korea,” but he has accomplished little more than a pinkie-swear with Kim Jung Un. In fact, he downplayed Kim’s human rights atrocities during the Singapore summit and referred to the North Korean leader as “smart” and beloved by his people.\nThere is compelling evidence that the Kim regime runs political prison camps and commits torture, abductions, and forced abortion, among other crimes. As many as 120,000 people are likely detained, living under what can only be described as torturous conditions.\nTransparency on human rights, coupled with clear details on verification, must be part of any negotiation. Dan Blumenthal, the Asia Director at the American Enterprise Institutes, recently wrote that “the full transparency that denuclearization would demand could also lay bare the Kim family’s many crimes – slave-labor camps and mass murder among them.” The reverse is also true – forcing the Kim regime to lift the veil over his family’s crimes and ongoing repression in North Korea would indicate its readiness to be transparent on its denuclearization.\nAs a member of the House Foreign Affairs Committee, I plan on doing everything in my ability to make sure human rights remains a priority in our negotiations with North Korea. That is why I, along with Republican Rep. Ralph Norman of South Carolina, introduced legislation to prohibit the lifting of economic sanctions on North Korea without certification that it is improving its atrocious human rights record. Our legislation aims to strengthen the hand of American diplomats by allowing – and requiring – them to raise human rights issues during negotiations. America is stronger when we speak with our values, especially when dealing with an authoritarian regime like that of North Korea.\nHuman rights must always be a core tenet of American foreign policy. That’s why the way in which we negotiate with regimes like North Korea – and not simply the outcome of those negotiations – ought to be of concern to the American people. We must be steadfast and consistent in the principles that truly make America great.\nWe are at the beginning of a negotiation, and any President deserves some space to reach a deal. But President Trump’s impulsiveness and apparent willingness to ignore human rights issues demands that Congress play a strong oversight role. We must not allow him to compromise our core values for the sake of reaching any deal. Our core values are not negotiable.\nMany of my Republican colleagues in the House of Representatives joined me in 2015 in voting to hold the Iran regime accountable for its human rights record. It’s time for those same voices to speak up again. I hope Democrats and Republicans will stand together to demand that we not abandon our values or the common cause we share with our allies. The ultimate success of any engagement with North Korea will depend upon it."
+    }
+   ],
+   "unread": [
+    "the list of voteboyle.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

@@ -2,16 +2,91 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "mcgovern",
  "name": "James P. McGovern",
- "built": "2026-11-27",
+ "built": "2026-11-30",
  "sites": [
   "https://jimmcgovern.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://jimmcgovern.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-10-30",
+    "url": "https://web.archive.org/web/20161030060318/http://www.jimmcgovern.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161030060318/http://www.jimmcgovern.com/",
+     "original": "http://www.jimmcgovern.com/",
+     "date": "2016-10-30",
+     "title": "JimMcGovern.com",
+     "text": "PO Box 60405 Worcester, MA 01606"
+    }
+   ],
+   "notSaved": [
+    "http://www.jimmcgovern.com/homehealthevent"
+   ],
+   "unread": [
+    "the list of jimmcgovern.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://jimmcgovern.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-10-27",
+    "url": "https://web.archive.org/web/20181027175645/https://www.jimmcgovern.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181027175645/https://www.jimmcgovern.com/",
+     "original": "https://www.jimmcgovern.com/",
+     "date": "2018-10-27",
+     "title": "Jim McGovern for Congress",
+     "text": "Jim McGovern for Congress - https://www.jimmcgovern.com\nIn Congress, Jim works to defend human rights, reform our campaign finance system, end hunger, and create an economy where everyone can thrive. Get the latest updates.\nPatrick and Jess saw how vitally important service dogs are for veterans who have sustained disabling injuries. They told me about their veteran friends with service dogs. And they told me more veterans need well-trained service dogs.\nI'm proud to have authored the Wounded Warrior Service Act to provide funding to train service dogs. With Patrick and Jess' help, we recently secured $10 million for this vital program.\nPublic health, our children's future, and our planet depend on us taking immediate steps to reverse the effects of global warming. This crisis is solvable. But Donald Trump and his EPA are not interested in solving problems. They only care about fossil fuel industry profits.\nToday is World Food Day, celebrated each year to create global awareness and action to eliminate hunger.\nThere is no reason that people anywhere should be hungry – especially not here, in one of the wealthiest countries on the planet. Hunger is a political problem – and solving it is one of my top priorities in Congress.\n## Meet Jim\nJim McGovern represents the 2nd District of the Commonwealth of Massachusetts. He has earned a national reputation as a tireless advocate for his district and as a champion for food security, human rights, campaign finance reform, social justice and peace."
+    }
+   ],
+   "unread": [
+    "the list of jimmcgovern.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://jimmcgovern.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-03",
+    "url": "https://web.archive.org/web/20201103101606/https://www.jimmcgovern.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201103101606/https://www.jimmcgovern.com/",
+     "original": "https://www.jimmcgovern.com/",
+     "date": "2020-11-03",
+     "title": "Jim McGovern for Congress",
+     "text": "Jim McGovern for Congress - https://www.jimmcgovern.com\nIn Congress, Jim works to defend human rights, reform our campaign finance system, end hunger, and create an economy where everyone can thrive. Get the latest updates.\nWe've been waiting for this day for four years. Tomorrow, we take back our country. Make sure you know where to cast your vote:\nIt's been a joy to be able to get out into the community and talk to voters! We're working to ensure everyone has accurate information during this unprecedented election – because the stakes are too high to leave anyone's voice out!\nMy opponent didn't like that I called her out during our debate last week for promoting QAnon. But she still refuses to denounce this violent ideology that has been labeled a domestic terror threat by Donald Trump's own FBI.\nAs hard it is to wrap my head around the idea that people believe this garbage, what's even more concerning is that some of those people are candidates for federal elected office.\n## Meet Jim\nJim McGovern represents the 2nd District of the Commonwealth of Massachusetts. He has earned a national reputation as a tireless advocate for his district and as a champion for food security, human rights, campaign finance reform, social justice and peace."
+    }
+   ],
+   "unread": [
+    "the list of jimmcgovern.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

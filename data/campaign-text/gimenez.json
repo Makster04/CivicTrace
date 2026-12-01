@@ -2,16 +2,47 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "gimenez",
  "name": "Carlos A. Gimenez",
- "built": "2026-11-26",
+ "built": "2026-11-30",
  "sites": [
   "https://carlosgimenezforcongress.com/"
  ],
  "years": [
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://carlosgimenezforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-01",
+    "url": "https://web.archive.org/web/20201101091003/https://carlosgimenezforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201101091003/https://carlosgimenezforcongress.com/",
+     "original": "https://carlosgimenezforcongress.com/",
+     "date": "2020-11-01",
+     "title": "Carlos Gimenez for Congress | Common Sense Leadership - Common Sense Leadership for South Florida",
+     "text": "Common Sense Leadership\nfor South Florida\nBorn in Cuba in 1954, Gimenez immigrated to the United States with his family following the Cuban Revolution in 1960. His family settled in Miami’s Little Havana neighborhood and Gimenez has been a Miami-Dade resident ever since. Mayor Gimenez has dedicated his life to his community and the people of Miami-Dade County as a firefighter, an administrator and as an elected public servant.\nCarlos has spent the last nine years fighting to lower taxes, balance the budget, protect the environment and more. Now, he’s building on this record as a candidate for Congress. In order to better serve South Florida, Carlos wants to hear directly from you. Tell him what matters to you and how you want to see him advocate for you on Day One in Congress!\n## Check out the latest updates from the campaign:\nI’m not opposed to the ACA, I support making it better. Many promises were not kept - premiums are too high and Floridians couldn’t keep their own doctor. We need more competition in the market in order to begin fixing the ACA. #FL26 pic.twitter.com/Ka1HMS4LMO\n— Carlos Gimenez for Congress (@CarlosGimenezFL) November 1, 2020\nLong overdue redesign of Miami-Dade's public buses will ensure rider safety in the age of COVID-19. READ MORE ⬇️⬇️ https://t.co/bPu9UvDbAl\n— Carlos Gimenez for Congress (@CarlosGimenezFL) October 31, 2020\nWhile my opponent spends time outside of #FL26 with the leaders of her party, I am spending these last few days before the election meeting with the people that really matter, the constituents of this amazing community. pic.twitter.com/XhK5pmeMbz\n— Carlos Gimenez for Congress (@CarlosGimenezFL) October 31, 2020\nI'm proud to fight alongside Leroy in our community. This job is about putting people over politics & ensuring results are our first priority. As Mayor, I worked across the aisle to deliver for South Florida & that's exactly what I'll do in Congress. #FL26 pic.twitter.com/W0obSnH7xy\n— Carlos Gimenez for Congress (@CarlosGimenezFL) October 31, 2020\nGood Morning Florida Keys! TODAY from 8:30am to 5pm is your last chance to vote early. Find your nearest available early voting station here ➡️ https://t.co/Og0IhtzCsn #FL26 pic.twitter.com/CkSGUtzTAq\n— Carlos Gimenez for Congress (@CarlosGimenezFL) October 31, 2020\nWith just TWO DAY left to participate in early voting in Miami-Dade, make sure you’re using every resource available to you. Voters can check out the wait time BEFORE they go to vote → https://t.co/SmF1OQhASO #FL26 pic.twitter.com/ZF7aahJYOp\n— Carlos Gimenez for Congress (@CarlosGimenezFL) October 31, 2020\nMy opponent is in favor of the Green New Deal and that will destroy our economy. If we do what her party wants to do we’ll be hurting poor and middle-class families. pic.twitter.com/XElB2rQpyX\n— Carlos Gimenez for Congress (@CarlosGimenezFL) October 31, 2020\nICYMI: I joined @AndyKorge on @themanlive this past Wednesday to discuss everything from my priorities in Congress if elected to what it's been like responding to COVID-19 in Miami-Dade. Check out the full interview ⬇️ https://t.co/BMwCCxSJsd\n— Carlos Gimenez for Congress (@CarlosGimenezFL) October 30, 2020\nIf you haven’t early voted and are planning to, make your plan today! If you’re voting in person, make sure you’re social distancing and wearing a facemask. Find out more here: https://t.co/lPXJagLcXS pic.twitter.com/ZyN3R3vyYc\n— Carlos Gimenez for Congress (@CarlosGimenezFL) October 30, 2020\nThe @carnegie_hero award pays tribute to those who risk great injury to come to the health of others. Mr. Lowrie’s bravery saved a young girl’s life at great cost to his own safety. Congratulations, Donald -- we can’t think of anyone more deserving.https://t.co/ihcJo9oJis\n— Carlos Gimenez for Congress (@CarlosGimenezFL) October 30, 2020"
+    },
+    {
+     "url": "https://web.archive.org/web/20201029154702/https://carlosgimenezforcongress.com/take-now-issue-priority-surveyvv/",
+     "original": "https://carlosgimenezforcongress.com/take-now-issue-priority-surveyvv/",
+     "date": "2020-10-29",
+     "title": "Take Now: Issue Priority Survey - Carlos Gimenez for Congress",
+     "text": "Carlos Gimenez for Congress | Common Sense Leadership"
+    }
+   ],
+   "unread": [
+    "the list of carlosgimenezforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

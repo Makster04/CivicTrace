@@ -2,16 +2,40 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "rtorres",
  "name": "Ritchie Torres",
- "built": "2026-11-28",
+ "built": "2026-11-30",
  "sites": [
   "https://www.torres.nyc/"
  ],
  "years": [
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.torres.nyc/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-03",
+    "url": "https://web.archive.org/web/20201103200610/https://www.torres.nyc/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201103200610/https://www.torres.nyc/",
+     "original": "https://www.torres.nyc/",
+     "date": "2020-11-03",
+     "title": "Ritchie Torres for Congress | Your Fighter For The Bronx",
+     "text": "## TORRES\nDemocrat for Congress, NY-15\nWhat the people of NY15 need to know\nCongress | Torres for Congress | United States\nRitchie Torres for Congress | Your Fighter For The Bronx\nLaundry, Distribution, & Food Service Workers United, SEIU\nYou’re in preview mode. You need to head to your published site to share photos.\nTell your visitors a little about your item.\nAdd a description to your item so your visitors can know the story behind your image or video. Tell them about where it was taken, what kind of equipment you used and the story that lead up to the moment.\nCustomize your cart icon with a different style and color\nSet Up Your Payment Method to Start Selling\nVisitors cannot make a purchase because you haven’t set up your payment method yet. To set up your payment method, go to the Store tab and click ‘Get Paid.’\nCheckout for selected items is unavailable at this time. Please contact us, to complete your purchase.\nYou can only sell your images. To upload your own, go to ‘Manage Media.’\nWe’ve reached the end of the checkout preview. To open for business and accept online orders from your customers, upgrade to a Business and eCommerce plan.\nWe are not able to accept online payments\nPlease contact us to complete your purchase. Thanks.\nGive customers the option to pay online by credit card, Paypal and more.\nSorry, there's a technical issue and Wix Art Store couldn't be loaded. Click refresh or try again later.\nSorry, but we're experiencing a technical issue. Try refreshing the page or check back later.\nYour visitors will be able to download your original images (but not any free Wix images).\nWelcome to My Art Store. Click an Image to Buy It.\nTrying to fetch from new server with url: https://www.torres.nyc/pro-gallery-webapp/v1/galleries/6bc86ef6-0ba4-40c8-be72-146c629d6753?offset=0&limit=50&externalId=ba073c7d-a0e0-4ed8-bbf4-c0dd6e6f2fd0&state=PUBLISHED&lang=enen-us"
+    }
+   ],
+   "unread": [
+    "the list of torres.nyc's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

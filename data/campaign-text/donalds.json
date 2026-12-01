@@ -2,16 +2,82 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "donalds",
  "name": "Byron Donalds",
- "built": "2026-11-26",
+ "built": "2026-11-30",
  "sites": [
   "https://www.byrondonalds.com/"
  ],
  "years": [
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.byrondonalds.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-01",
+    "url": "https://web.archive.org/web/20201101031648/https://www.byrondonalds.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201101031648/https://www.byrondonalds.com/",
+     "original": "https://www.byrondonalds.com/",
+     "date": "2020-11-01",
+     "title": "Byron Donalds for Congress",
+     "text": "## Why Byron Donalds\nByron Donalds is a conservative leader who will bring the fight to the swamp creatures in Washington, DC. He's everything the fake news media says doesn't exist: a Trump supporting, liberty loving, pro-life, pro-2nd Amendment black man. That's what we need to drain the swamp.\nByron Donalds is a conservative champion for Southwest Florida. He has a proven record of banning sanctuary cities, fighting for taxpayers, and defending our constitutional rights. Raised by a single mom, Byron Donalds learned that anyone can achieve the American Dream with hard work. Byron has worked in the finance, insurance and banking industries in Southwest Florida. He’s currently a partner in a local financial firm. As a state legislator, Byron fought to clean our water, protect our seniors, expand school choice, and enact criminal justice reform. Byron Donalds lives in Naples, Florida with his wife Erika and their three sons.\n## Endorsed by:\n100% Rating from Florida Right to Life"
+    },
+    {
+     "url": "https://web.archive.org/web/20201028023439/https://www.byrondonalds.com/foreign_policy",
+     "original": "https://www.byrondonalds.com/foreign_policy",
+     "date": "2020-10-28",
+     "title": "Foreign Policy - Byron Donalds for Congress",
+     "text": "## Foreign Policy\nA federal government actually responsible and held accountable to the people wouldn’t play political games, and wouldn’t allow petty politics to play a factor in decisions that involve the safety of our brave soldiers in the field of a battle. As a nation, we must bring an end to endless wars that cost taxpayers billions, and the ultimate sacrifice of our men and women in uniform.\nTo maintain our status as the #1 economy in the world, the federal government must create tax policy that allows American companies to compete freely and fairly with their foreign counterparts, while only regulating when absolutely necessary.\nWe must continue to stand strong against China and Russia as they attempt to expand their sphere of influence, and communism, on the world. Most importantly, America must remain the leader of the free world and the voice of liberty across the globe."
+    },
+    {
+     "url": "https://web.archive.org/web/20201028023003/https://www.byrondonalds.com/family_policy",
+     "original": "https://www.byrondonalds.com/family_policy",
+     "date": "2020-10-28",
+     "title": "Florida Family Action Announcement - Byron Donalds for Congress",
+     "text": "Florida Family Action Announcement\nPosted on Sunday, July 12, 2020 by Byron Donalds\n## Florida Family Action Announcement\nPosted on Sunday, July 12, 2020 by Byron Donalds\nJuly 14, 2020 at 10am - 11am\nOld Lee County Courthouse,\n2120 Main St\nFort Myers, FL 33901"
+    },
+    {
+     "url": "https://web.archive.org/web/20201028034953/https://www.byrondonalds.com/federal_policy",
+     "original": "https://www.byrondonalds.com/federal_policy",
+     "date": "2020-10-28",
+     "title": "United States Federal Policy - Byron Donalds for Congress",
+     "text": "United States Federal Policy\n## United States Federal Policy\nA federal government actually responsible and held accountable to the people wouldn’t play political games, and wouldn’t allow petty politics to play a factor in decisions that involve the safety of our brave soldiers in the field of a battle. As a nation, we must bring an end to endless wars that cost taxpayers millions, and the ultimate sacrifice of our men and women in uniform.\nIn order to compete with emerging foreign economies, our federal government must create tax policy that allows American companies to compete freely and fairly with their foreign counterparts, while only regulating when absolutely necessary.\nAs a nation, we must exert leadership in addressing the long-term threat of nuclear proliferation, especially the risk of Weapons of Mass Destruction and nuclear weapons winding up in the hands of terrorists. We must continue to stand strong against China and Russia as they attempt to expand their sphere of influence, and communism, on the world. Most importantly, as a nation, America must remain the leader of the free world and the voice of liberty across the globe."
+    },
+    {
+     "url": "https://web.archive.org/web/20200619112308/https://www.byrondonalds.com/stand_against_radical_gun_grabbers",
+     "original": "https://www.byrondonalds.com/stand_against_radical_gun_grabbers",
+     "date": "2020-06-19",
+     "title": "Stand against radical gun-grabbers - Byron Donalds for Congress",
+     "text": "Stand against radical gun-grabbers\nAdd Your Name\n## Stand against radical gun-grabbers\nTell the radical gun-grabbers you want a tested, tried, and proven conservative you can TRUST in Congress.\nStand with a proven fighter. Send a message to the left and anti-gun so-called “Republicans” that you stand with a proven defender of Constitutional Rights. There’s ONLY ONE CANDIDATE in this race who has voted AGAINST the law to take away gun rights from 18,19, and 20 year-olds and “red flag laws”. The other candidates either voted for gun control or have never faced the pressure.\nAdd your name and join me in the fight against radical gun-grabbers!"
+    },
+    {
+     "url": "https://web.archive.org/web/20201101234041/https://www.byrondonalds.com/stand_up_against_socialism",
+     "original": "https://www.byrondonalds.com/stand_up_against_socialism",
+     "date": "2020-11-01",
+     "title": "Stand Up Against Socialism - Byron Donalds for Congress",
+     "text": "Stand Up Against Socialism\n## Stand Up Against Socialism\nThe House of Representatives is under siege by radical socialists who have no respect or reverence for our country. Now more than ever we need your help to take back the house from those who wish to impose government control on the people of this country."
+    },
+    {
+     "url": "https://web.archive.org/web/20191118032229/http://byrondonalds.com:80/tom-cotton-joe-biden-has-been-wrong-on-foreign-policy-national-security-for-decades/",
+     "original": "http://byrondonalds.com:80/tom-cotton-joe-biden-has-been-wrong-on-foreign-policy-national-security-for-decades/",
+     "date": "2019-11-18",
+     "title": "Tom Cotton: Joe Biden has been wrong on foreign policy, national security for decades – Byron Donalds",
+     "text": "Conservative leadership will preserve the Florida we love.\n## Tom Cotton: Joe Biden has been wrong on foreign policy, national security for decades\n– David Sherfinski at The Washington Times\nResponding to a statement from Vice President Joseph R. Biden Jr. that GOP senators’ March 9 letter to Iranian leaders was “beneath the dignity” of the Senate, Sen. Tom Cotton of Arkansas said Tuesday that Mr. Biden has been wrong on foreign policy for decades.\n“Joe Biden, as Barack Obama’s own secretary of defense has said, has been wrong about nearly every major foreign policy and national security decision in the last 40 years,” Mr. Cotton said on MSNBC’s “Morning Joe,” alluding to a line from a book by former Defense Secretary Robert Gates.\n## Related Articles\nJul 23 2015\nMar 13 2015\n## Leave a reply\nYour email address will not be published. Fields marked * are mandatory."
+    }
+   ],
+   "notSaved": [
+    "https://www.byrondonalds.com/issues"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

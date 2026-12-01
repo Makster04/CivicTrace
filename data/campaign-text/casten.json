@@ -2,16 +2,72 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "casten",
  "name": "Sean Casten",
- "built": "2026-11-27",
+ "built": "2026-11-30",
  "sites": [
   "https://castenforcongress.com/"
  ],
  "years": [
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://castenforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-06",
+    "url": "https://web.archive.org/web/20181106163923/https://castenforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181106163923/https://castenforcongress.com/",
+     "original": "https://castenforcongress.com/",
+     "date": "2018-11-06",
+     "title": "Sean Casten for Congress – Sean Casten is an entrepreneur and scientist running to represent Illinois's 6th district in Congress.",
+     "text": "## &times;\nYOU DESERVE A CONGRESSMAN ON YOUR SIDE\n## Sean Casten is a respected scientist, clean energy entrepreneur, and author — as well as a dedicated husband and father living in Downers Grove.\nSean has devoted his career to building businesses that profitably reduce greenhouse gas emissions — an economic and environmental win-win. As our representative in Congress, he will bring that same approach to Washington, working to find and implement practical solutions to the challenges our country and community face.\nFor nearly two decades, Sean founded and ran multiple start-up businesses that created hundreds of new clean energy jobs. Sean’s businesses lowered energy costs and reduced pollution by increasing overall energy efficiency. That kept manufacturing plants more competitive, cleaner, and helped preserve more than 6,000 good-paying American manufacturing jobs. He understands how to build our economy while keeping our air and water clean and safe — because he’s done it. Sean has shown that being a good steward of the world goes hand-in-glove with strengthening our economy.\nIn Congress, Sean will fight for affordable health care and access to coverage for all Americans. He will revisit Peter Roskam’s immoral tax plan that is saddling our country with crippling debt and could force cuts to Social Security and Medicare. And Sean will fight for every woman’s right to make her own reproductive health care decisions and ensure that all women have access to preventative care, including cancer screenings.\nSean will listen to those he is elected to represent, make decisions based upon facts instead of ideology, and get things done for Illinois families.\n## Sean Casten will fight for us\nWashington isn’t working for our families for a simple reason: Facts are taking a back seat to politics when informing policy. That’s just wrong. Sean knows that facts matter, and ignoring facts is a sure way to hurt people. His facts-first approach to every issue is informed by data, expert input, and the reality we face.\nSean will fight to preserve commonsense protections for patients, help expand coverage for those who need affordable care, and lower costs as we move to make sure health coverage is truly universal.\nJobs and Growing our Economy\nTo grow our economy and create jobs, we need to invest in infrastructure and job training programs.\nIn a global economy, we won’t be the land of 21st-century jobs without a substantial commitment to investing in public education.\nJoin our grassroots team to flip IL-06\nIL-06 is a critical battleground district, and Sean needs your help to build a winning grassroots campaign. Make a donation of any amount today to join the team to flip this seat.\n*If you've saved your information with ActBlue Express, your donation will go through immediately."
+    },
+    {
+     "url": "https://web.archive.org/web/20181023201921/https://castenforcongress.com/issues/",
+     "original": "https://castenforcongress.com/issues/",
+     "date": "2018-10-23",
+     "title": "Issues – Sean Casten for Congress",
+     "text": "Sean on the Issues\n## Sean Casten will fight for us\nWashington isn’t working for our families for a simple reason: Facts are taking a back seat to politics when informing policy. That’s just wrong. Sean knows that facts matter, and ignoring facts is a sure way to hurt people. His facts-first approach to every issue is informed by data, expert input, and the reality we face.\nVeterans, Servicemembers, and Military Families\nThe Right to Vote\nThe most fundamental right as Americans is the right to vote. U.S. Citizens are being routinely disenfranchized by arcane laws and policies designed to thin voter rolls, particularly affecting low-income and minority Americans. This is wrong. We should be strengthening our democracy, not dismantling it.\nJobs and Growing our Economy\nTo grow our economy and create jobs, we need to invest in infrastructure and job training programs.\nSean will fight to preserve commonsense protections for patients, help expand coverage for those who need affordable care, and lower costs as we move to make sure health coverage is truly universal.\nWomen’s Rights and Opportunity\nEqual work for equal pay and full reproductive freedom are just the start of a long-overdue agenda to empower women.\nIn a global economy, we won’t be the land of 21st-century jobs without a substantial commitment to investing in public education.\nEnergy and Climate Policy\nSean’s career as a scientist and clean energy entrepreneur has shown that you don’t have to choose between protecting the planet and creating jobs.\nWe’ve made extraordinary progress as a society in expanding equality for LGBTQ Americans, but we still have work to do.\nDuring his work with the Chicago Council on Global Affairs, Sean investigated what comprehensive immigration reform should look like. Under Donald Trump and Peter Roskam, nothing has been done to fix this broken system.\nIn Congress, Sean will work to implement common-sense gun reforms that the overwhelming majority of Americans demand.\nJoin our grassroots team to flip IL-06\nIL-06 is a critical battleground district, and Sean needs your help to build a winning grassroots campaign. Make a donation of any amount today to join the team to flip this seat.\n*If you've saved your information with ActBlue Express, your donation will go through immediately."
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://castenforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-03",
+    "url": "https://web.archive.org/web/20201103084529/https://castenforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201103084529/https://castenforcongress.com/",
+     "original": "https://castenforcongress.com/",
+     "date": "2020-11-03",
+     "title": "Sean Casten for Congress – Sean Casten is an entrepreneur and scientist running to represent Illinois's 6th district in Congress.",
+     "text": "## Sean Casten is a respected scientist, clean energy entrepreneur, and author — as well as a dedicated husband and father living in Downers Grove.\nSean Casten represents Illinois’ 6th Congressional District, located in Chicago’s western suburbs. He is serving as a freshman in the 116th Congress, and is the first Democrat to represent the 6th District in nearly 50 years.\nWashington isn’t working for our families for a simple reason: Facts are taking a back seat to politics when informing policy. That’s just wrong. Sean knows that facts matter, and ignoring facts is a sure way to hurt people. His facts-first approach to every issue is informed by data, expert input, and the reality we face.\nJoin our grassroots team to keep IL-06\n*If you've saved your information with ActBlue Express, your donation will go through immediately."
+    },
+    {
+     "url": "https://web.archive.org/web/20201005134910/https://castenforcongress.com/issues/",
+     "original": "https://castenforcongress.com/issues/",
+     "date": "2020-10-05",
+     "title": "Issues – Sean Casten for Congress",
+     "text": "Sean on the Issues\n## Sean Casten is fighting for us\nWashington isn’t working for our families for a simple reason: Facts are taking a back seat to politics when informing policy. That’s just wrong. Sean knows that facts matter, and ignoring facts is a sure way to hurt people. His facts-first approach to every issue is informed by data, expert input, and the reality we face.\nVeterans, Servicemembers, and Military Families\nWe must take bold action to ensure that our country lives up to its founding principle that all people are created equal.\nThe Right to Vote\nThe most fundamental right as Americans is the right to vote. U.S. Citizens are being routinely disenfranchized by arcane laws and policies designed to thin voter rolls, particularly affecting low-income and minority Americans. This is wrong. We should be strengthening our democracy, not dismantling it.\nJobs and Growing our Economy\nTo grow our economy and create jobs, we need to invest in infrastructure and job training programs.\nSean is working to preserve commonsense protections for patients, help expand coverage for those who need affordable care, and lower costs as we move to make sure health coverage is truly universal.\nWomen’s Rights and Opportunity\nEqual work for equal pay and full reproductive freedom are just the start of a long-overdue agenda to empower women.\nIn a global economy, we won’t be the land of 21st-century jobs without a substantial commitment to investing in public education.\nEnergy and Climate Policy\nSean’s career as a scientist and clean energy entrepreneur has shown that you don’t have to choose between protecting the planet and creating jobs.\nWe’ve made extraordinary progress as a society in expanding equality for LGBTQ Americans, but we still have work to do.\nDuring his work with the Chicago Council on Global Affairs, Sean investigated what comprehensive immigration reform should look like. Under Donald Trump, nothing has been done to fix this broken system.\nIn Congress, Sean will work to implement common-sense gun reforms that the overwhelming majority of Americans demand.\nJoin our grassroots team to keep IL-06\n*If you've saved your information with ActBlue Express, your donation will go through immediately."
+    }
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

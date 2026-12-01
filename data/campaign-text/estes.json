@@ -2,17 +2,134 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "estes",
  "name": "Ron Estes",
- "built": "2026-11-27",
+ "built": "2026-11-30",
  "sites": [
   "https://www.estesforcongress.com/",
   "https://www.realronestes.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.estesforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-06",
+    "url": "https://web.archive.org/web/20181106125609/https://estesforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181106125609/https://estesforcongress.com/",
+     "original": "https://estesforcongress.com/",
+     "date": "2018-11-06",
+     "title": "Ron Estes for Congress",
+     "text": "Vote Ron Estes Nov. 6\n## Recent News\nAs a female voter in the upcoming midterm elections, I was appalled after watching the Wichita Eagle/KPTS debate between Rep. Ron Estes and James Thompson. What did we learn about James Thompson in the first few minutes of the debate? He enjoys punching drunk people, if they punch first, and he’s ready to fight, fight,\nWICHITA, Kan. – Today, Congressman Ron Estes released his first ad of the 2018 election cycle. The ad is just over 90 seconds and will be featured on digital and social outlets. The ad, part of a comprehensive campaign to re-elect Ron Estes, reflects Congressman Estes’ work engineering common sense solutions and championing our Kansas\nToday, Congressman Ron Estes announced that the campaign to represent the Fourth Congressional District will feature five debates and forums. The debates will give Kansas voters the chance to see the stark contrast between Estes’ common-sense approach to problem solving and James Thompson’s radical, socialist agenda. The debates and forums are as follows: Pratt Chamber of Commerce Forum (8/30) Kansas\nThank you for visiting my campaign website. If your intention was to visit my official House of Representatives website, please click here.\n* indicates required"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017152357/https://estesforcongress.com/issues/",
+     "original": "https://estesforcongress.com/issues/",
+     "date": "2018-10-17",
+     "title": "Ron Estes for Congress",
+     "text": "## Changing the Culture of Washington\nThe insiders run too much in Washington. One of the biggest problems in Washington is the revolving door between Congress and the lobbying industry. Congressional votes should be based on the best interests of their districts and the nation, not on lining up a high paying lobbyist job. I support legislation that would prevent a former member of Congress from working as a lobbyist for five years following the completion of their term. This five-year ban would help shut the revolving door and lessen the influence of special interests in Washington. Also, I oppose special perks for members of Congress, which is why I support legislation that would require Congress to live by the same rules as the American people.\n## Economic Growth\nThe 4th district has felt the pain inflicted by the Obama administration on our economy. Manufacturing jobs have disappeared and millions of Americans and many Kansans have left the labor force. As an engineer in the private sector, working in the aerospace industry and as former Sedgwick County Treasurer, I have seen firsthand what it takes to create jobs and the problems that occur when government gets in the way. I am committed to fighting to roll back the burdensome regulations and out of control spending that keep the economy from reaching its full potential. I will work for common-sense solutions that prioritize the American people over government red tape.\nGrowing up on my family’s farm that has been in operation for over 100 years, I’ve seen firsthand the effects of onerous government regulations on farmers. I will fight the intrusive arm of the EPA and other agencies. I will support free and fair trade so that Kansas farmers can continue to feed the world. I will work to put an end to burdensome tax policies that harm our family farms.\n## National Security\nISIS and Iran have been emboldened by the disastrous foreign policies of President Obama. Those who wish to do us harm have grown stronger as the Middle East continues to unravel. For the past eight years, the Obama administration has turned its back on our strongest ally in the region, Israel. The United States must play a leadership role in taking the fight to ISIS and exit the disastrous Iran deal. In addition, we must have better safeguards in place to prevent radical Islamic terrorists from gaining entry to our nation.\nFor decades, Washington insiders have ignored the realities on our Southern border. This is unacceptable. The American people are not safe when we do not know who is entering and leaving our country. Securing the border must be our first priority. Our immigration process must deter criminals and terrorists from entering illegally while providing a fair, efficient process for law abiding individuals wishing to pursue the American dream.\n## Health Care\nObamacare has failed our nation. Promise after promise has been broken. Democratic leaders promised us we could keep our health insurance plans. This was not true. We were told that Obamacare would lower premiums. Instead premiums and deductibles have skyrocketed. Skyrocketing premiums force families to choose between necessities or health care. That is wrong. Obamacare must be repealed. Families and individuals in the 4th district should be the primary voice in making their healthcare decisions, not unelected Washington bureaucrats. I support replacing Obamacare with a state based free market solution that gives each of us greater authority over our health care decisions.\n## ​​Defend Constitutional Rights and Religious Liberties\nI will never support the Federal Government​ taking power further away from We the People. From our second amendment rights, to the education of our children, to our right to worship as we choose, our liberties must be protected from those who would use power to tell us what to believe and how we educate our children.\n​I believe that every human being has an inalienable right to life. I am proudly pro-life, and as your Congressman, I will lead the fight to protect the unborn. One of my top priorities will be to defund Planned Parenthood. American taxpayers should not be forced to fund organizations that perform abortions.\n## Taxes\nIndividuals in the private sector grow the economy, not the government. A simplified, fairer, flatter tax code free of ad-hoc deductions and tax breaks will relieve the burden placed on American families and reign in the power of the IRS bureaucracy. Rolling back this authority and reforming our tax code will transfer power from the IRS bureaucrats back to the taxpayers.\n## 2nd Amendment\nThe 2nd Amendment is a cornerstone of our Bill of Rights. I firmly believe that every law-abiding citizen has a right to defend themselves, their family, and their property. I will fight against efforts in Washington to take away these rights. I am a proud NRA member, and as your Congressman, I will support the rights of gun owners, sportsmen, and hunters.\n## ​​Balanced Budget\nFamilies in the 4th district know they have to balance their budgets. Business owners understand they won’t be in business long without a balanced budget. The federal government should not play by a different set of rules. I support a balanced budget amendment that will force the federal government to get its financial house in order."
+    },
+    {
+     "url": "https://web.archive.org/web/20170705113113/https://estesforcongress.com/friends-of-the-fraternal-order-of-police-pac-endorses-estes/",
+     "original": "https://estesforcongress.com/friends-of-the-fraternal-order-of-police-pac-endorses-estes/",
+     "date": "2017-07-05",
+     "title": "Ron Estes for Congress",
+     "text": "## Friends of the Fraternal Order of Police PAC endorses Estes\nWICHITA–State Treasurer Ron Estes has earned the endorsement of the Wichita chapter of the Friends of the Fraternal Order of Police PAC, the Estes campaign announced Thursday.\n“I am extremely honored to have the support of the Wichita Friends of the Fraternal Order of Police,” Treasurer Estes said. “These are the men and women who protect and serve our community with distinction every day.”\n“If elected to serve in Congress, I pledge to do everything I can to support the safety and professionalism of law enforcement officers. Further, I will do everything I can to support the families of law enforcement in the Fourth District and across the country,” Estes added.\nThe announcement is the latest n a recent string of important endorsements, including the Kansas Farm Bureau (VOTE FBF), the National Rifle Association, and Kansans for Life\nThe Friends of the Fraternal Order of Police Political Action Committee represents over 600 law enforcement officers of the Wichita Police Department. Wichita’s chapter is the largest Fraternal Order of Police in Kansas.\nThe endorsement announcement came shortly before Estes participated in the Wichita Crime Commission forum Thursday.\n## Recent Posts\nApril 7, 2017\nApril 3, 2017\nApril 1, 2017\nMarch 23, 2017\nMarch 21, 2017"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017161044/https://estesforcongress.com/issues/embed/",
+     "original": "https://estesforcongress.com/issues/embed/",
+     "date": "2018-10-17",
+     "title": "Issues – Ron Estes for Congress",
+     "text": "Changing the Culture of Washington The insiders run too much in Washington. One of the biggest problems in Washington is the revolving door between Congress and the lobbying industry. Congressional votes should be based on the best interests of their districts and the nation, not on lining up a high paying lobbyist job. I support … Continue reading Issues\n## HTML Embed\nCopy and paste this URL into your WordPress site to embed\nCopy and paste this code into your site to embed"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.realronestes.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-09-14",
+    "url": "https://web.archive.org/web/20180914120024/https://www.realronestes.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20180914120024/https://www.realronestes.com/",
+     "original": "https://www.realronestes.com/",
+     "date": "2018-09-14",
+     "title": "The Real Ron Estes",
+     "text": "WICHITAN RON ESTES\nANNOUNCES PRIMARY CAMPAIGN FOR U.S. CONGRESS\n“When our leaders let us down, it’s time to step up,” said Ron Estes, Republican candidate for Congress. “This is a campaign about Kansas and our values. We deserve more than another rubber stamp from the D.C. Swamp. ”\nWICHITA, Kan. – Today, Ron Estes announced his intention to seek the Republican nomination for Kansas’ Fourth Congressional District seat.\nEstes, a father of two who lives in Wichita with his wife Ellen, is a first-time candidate. He is running because our status quo elected leaders refuse to represent the people of Kansas’ Fourth District – ignoring town halls, avoiding constituents, running huge deficits, and more. The incumbent is a perfect representative of “The Swamp” in Washington, D.C.\n“I love the people of Kansas, and our current representative is an embarrassment,” Estes said. “The incumbent has become the epitome of the DC Swamp. I believe Kansas Republicans deserve a Rep. Ron Estes who will show up and represent Fourth District Kansans. I feel compelled to run in and win this primary to defend our Kansas values.”\nEstes said his priorities will be representing the interests of Fourth District voters instead of the interests of campaign donors.\n“Focusing on the people is the only way to end gridlock in Washington, D.C.,” Estes said. “Our leaders have let us down, and it’s time for change from the status quo.”\nGet updates from Republican candidate Ron Estes at www.RealRonEstes.com .\nDo you like this page?"
+    }
+   ],
+   "notSaved": [
+    "https://www.realronestes.com/issues"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.estesforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-03",
+    "url": "https://web.archive.org/web/20201103161518/https://estesforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201103161518/https://estesforcongress.com/",
+     "original": "https://estesforcongress.com/",
+     "date": "2020-11-03",
+     "title": "Ron Estes for Congress",
+     "text": "## Recent News\nThis year, there’s a clear choice on the ballot. Democrats have said they want to defund, destroy and dismantle our institutions. They are running on hate and fear, and their plans to shut down our economy and keep schools closed will have devastating effects on our families, small businesses and children. Instead, Republicans have made\nKansas manufacturing is a major industry with more than 2,500 manufacturing firms throughout the state. Whether it’s aerospace, machinery, ag equipment or vehicle parts, there’s so much that is made right here in Kansas. As our nation recovers from the COVID-19 pandemic, we must work to rebuild our economy by bringing our manufacturing jobs back\nIt was not long ago that we had a booming economy, wages were rising, and unemployment rates for all Americans were at historic lows. Thanks to the Tax Cuts and Jobs Act, deregulation, and pro-growth policies from Republicans and President Trump, the American economy was the envy of the world. More importantly, so many Americans\nThank you for visiting my campaign website. If your intention was to visit my official House of Representatives website, please click here.\n* indicates required"
+    },
+    {
+     "url": "https://web.archive.org/web/20200830054552/https://estesforcongress.com/issues/",
+     "original": "https://estesforcongress.com/issues/",
+     "date": "2020-08-30",
+     "title": "Ron Estes for Congress",
+     "text": "## Changing the Culture of Washington\nThe insiders run too much in Washington. One of the biggest problems in Washington is the revolving door between Congress and the lobbying industry. Congressional votes should be based on the best interests of their districts and the nation, not on lining up a high paying lobbyist job. I support legislation that would prevent a former member of Congress from working as a lobbyist for five years following the completion of their term. This five-year ban would help shut the revolving door and lessen the influence of special interests in Washington. Also, I oppose special perks for members of Congress, which is why I support legislation that would require Congress to live by the same rules as the American people.\n## Economic Growth\nThe 4th district has felt the pain inflicted by the Obama administration on our economy. Manufacturing jobs have disappeared and millions of Americans and many Kansans have left the labor force. As an engineer in the private sector, working in the aerospace industry and as former Sedgwick County Treasurer, I have seen firsthand what it takes to create jobs and the problems that occur when government gets in the way. I am committed to fighting to roll back the burdensome regulations and out of control spending that keep the economy from reaching its full potential. I will work for common-sense solutions that prioritize the American people over government red tape.\nGrowing up on my family’s farm that has been in operation for over 100 years, I’ve seen firsthand the effects of onerous government regulations on farmers. I will fight the intrusive arm of the EPA and other agencies. I will support free and fair trade so that Kansas farmers can continue to feed the world. I will work to put an end to burdensome tax policies that harm our family farms.\n## National Security\nISIS and Iran have been emboldened by the disastrous foreign policies of President Obama. Those who wish to do us harm have grown stronger as the Middle East continues to unravel. For the past eight years, the Obama administration has turned its back on our strongest ally in the region, Israel. The United States must play a leadership role in taking the fight to ISIS and exit the disastrous Iran deal. In addition, we must have better safeguards in place to prevent radical Islamic terrorists from gaining entry to our nation.\nFor decades, Washington insiders have ignored the realities on our Southern border. This is unacceptable. The American people are not safe when we do not know who is entering and leaving our country. Securing the border must be our first priority. Our immigration process must deter criminals and terrorists from entering illegally while providing a fair, efficient process for law abiding individuals wishing to pursue the American dream.\n## Health Care\nObamacare has failed our nation. Promise after promise has been broken. Democratic leaders promised us we could keep our health insurance plans. This was not true. We were told that Obamacare would lower premiums. Instead premiums and deductibles have skyrocketed. Skyrocketing premiums force families to choose between necessities or health care. That is wrong. Obamacare must be repealed. Families and individuals in the 4th district should be the primary voice in making their healthcare decisions, not unelected Washington bureaucrats. I support replacing Obamacare with a state based free market solution that gives each of us greater authority over our health care decisions.\n## ​​Defend Constitutional Rights and Religious Liberties\nI will never support the Federal Government​ taking power further away from We the People. From our second amendment rights, to the education of our children, to our right to worship as we choose, our liberties must be protected from those who would use power to tell us what to believe and how we educate our children.\n​I believe that every human being has an inalienable right to life. I am proudly pro-life, and as your Congressman, I will lead the fight to protect the unborn. One of my top priorities will be to defund Planned Parenthood. American taxpayers should not be forced to fund organizations that perform abortions.\n## Taxes\nIndividuals in the private sector grow the economy, not the government. A simplified, fairer, flatter tax code free of ad-hoc deductions and tax breaks will relieve the burden placed on American families and reign in the power of the IRS bureaucracy. Rolling back this authority and reforming our tax code will transfer power from the IRS bureaucrats back to the taxpayers.\n## 2nd Amendment\nThe 2nd Amendment is a cornerstone of our Bill of Rights. I firmly believe that every law-abiding citizen has a right to defend themselves, their family, and their property. I will fight against efforts in Washington to take away these rights. I am a proud NRA member, and as your Congressman, I will support the rights of gun owners, sportsmen, and hunters.\n## ​​Balanced Budget\nFamilies in the 4th district know they have to balance their budgets. Business owners understand they won’t be in business long without a balanced budget. The federal government should not play by a different set of rules. I support a balanced budget amendment that will force the federal government to get its financial house in order."
+    }
+   ],
+   "unread": [
+    "the list of estesforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.realronestes.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-06-16",
+    "url": "https://web.archive.org/web/20200616212734/http://www.realronestes.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20200616212734/http://www.realronestes.com/",
+     "original": "http://www.realronestes.com/",
+     "date": "2020-06-16",
+     "title": "realronestes – Menyediakan Artikel Seputar Permainan Judi Online, Untuk Kalian Yang Masih Baru Dalam Dunia Perjudian Via Online",
+     "text": "Menyediakan Artikel Seputar Permainan Judi Online, Untuk Kalian Yang Masih Baru Dalam Dunia Perjudian Via Online\nMasih ingat dengan togel, slot, casino, poker dan domino? Kini semua permainan judi tersebut sudah bisa kalian mainkan dengan sangat nyaman setiap harinya. Para pemasang bisa menggunakan fasilitas daring untuk bisa menikmati taruhan dengan mudah seperti penggunaan website maupun aplikasi, jadi judi online merupakan solusi yang terbaik untuk menikmati taruhan yang bebas kerugian di Indonesia. […]\nJika anda tergiur dengan keuntungan yang didapatkan dari permainan Domino, anda hanya tinggal mendaftarkannya saja di situs-situs Dominoqq yang kini banyak di dunia internet. Namun anda juga perlu hati-hati ya untuk mencari situs Dominoqq yang terpercaya, karena sekarang ini banyak sekali situs Dominoqq palsu yang kerjaannya hanya menjebak serta menipu calon pelanggan. Nah setelah anda […]\nDidalam dunia perjudian situs togel terpercaya sudah menjadi rahasia umum bahwa situs togel terpercaya memang sudah banyak yang sulit untuk dibuka atau dalam arti lain itu di blokir. Di blokir oleh siapa? Di blokir oleh menkominfo. Yang mana situs perjudian itu sudah mulai terendus oleh pemerintah. Namun yang diblokir bukan situsnya, tetapi akses nya. Yang […]\nDalam setiap permainan judi ada beberapa hal yang perlu dipahami di antaranya adalah aturan permainan hingga proses taruhan yang perlu dipahami. Permainan judi yang berbeda memiliki tingkat kesulitan dan kemudahan yang berbeda-beda, misalnya pada permainan togel online. Di dalam permainan tersebut setiap player harus melakukan pemasangan taruhan kemudian menunggu hasil pengeluaran untuk melihat menang atau […]\nKartu poker online merupakan nama permainan yang kepopulerannya tidak diragukan lagi. Hampir di seluruh kalangan masyarakat Indonesia telah mengenal permainan ini. Permainan yang memakai kartu remi ini bahkan telah terkenal hingga seluruh dunia, sehinga saat ini orang-orang ramai mempelajari teknik win poker atau cara untuk memenangkan permainan poker online. Pada beberapa negara, permainan ini pernah […]\nPernahkah terlintas pikiran kenapa harus diadakan turnamen judi? Mungkin pertanyaan ini juga banyak terlintas di benak mereka yang mencoba peruntungan dengan bermain judi. Sebenarnya turnamen judi online tergolong baru dalam dunia kompetisi permainan. Bandar judi internet tersebut menawarkan Odds yang tinggi untuk setiap pertandingan di dalamnya. Meski memiliki beragam permainan, bandar cukup pintar menempatkan Odds […]"
+    }
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

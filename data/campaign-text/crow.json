@@ -2,16 +2,38 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "crow",
  "name": "Jason Crow",
- "built": "2026-11-26",
+ "built": "2026-11-30",
  "sites": [
   "https://jasoncrow.org/"
  ],
  "years": [
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://jasoncrow.org/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-04",
+    "url": "https://web.archive.org/web/20181104205150/http://jasoncrow.org/"
+   },
+   "pages": [],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://jasoncrow.org/",
+   "saved": false,
+   "pages": [],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

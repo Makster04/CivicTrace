@@ -2,17 +2,105 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "mfume",
  "name": "Kweisi Mfume",
- "built": "2026-11-27",
+ "built": "2026-11-30",
  "sites": [
   "https://mfumeforcongress.com/",
   "https://mfumeforsenate.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://mfumeforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-01-10",
+    "url": "https://web.archive.org/web/20160110160745/http://mfumeforcongress.com/"
+   },
+   "pages": [],
+   "posts": []
+  },
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://mfumeforsenate.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-09-04",
+    "url": "https://web.archive.org/web/20160904074456/http://mfumeforsenate.com/"
+   },
+   "pages": [],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://mfumeforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-02",
+    "url": "https://web.archive.org/web/20181102233046/http://mfumeforcongress.com/"
+   },
+   "pages": [],
+   "unread": [
+    "the list of mfumeforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://mfumeforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-03",
+    "url": "https://web.archive.org/web/20201103161041/https://mfumeforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201103161041/https://mfumeforcongress.com/",
+     "original": "https://mfumeforcongress.com/",
+     "date": "2020-11-03",
+     "title": "Home - Mfume for Congress",
+     "text": "## Democratic Nominee\nU.S. Congress, Maryland – 7th District\nPRESIDENTIAL GENERAL ELECTION:\n## ENDORSEMENTS\nU.S. Senator Ben Cardin\nU.S. House of Representatives Majority Leader, Steny Hoyer\nCongressman Dutch Ruppersberger\nCongressman John Sarbanes\nCongressman Anthony Brown\nCongressman David Trone\nBaltimore County Executive Johnny Olszewski Jr.\nPrince George’s County Executive Angela D. Alsobrooks\nBaltimore City Council President Brandon Scott\nHoward County State’s Attorney Richard H. Gibson, Jr.\nHoward County Sheriff Marcus Harris\nState Senator Delores G. Kelley\nState Senator Charles Edward Sydnor, III\nFormer State Senator Joan Carter-Conway\nFormer State Senator Shirley Nathan-Pulliam\nHonorable Duchy Trachtenberg\nState Delegate Ben Brooks\nState Delegate Eric Ebersole\nState Delegate Pat Young\nState Delegate Keith Haynes\nState Delegate Carl W. Jackson\nBaltimore City Councilwoman Sharon Green Middleton\nBaltimore County Councilman Julian Jones\nBaltimore County Councilman Izzy Patoka\nBaltimore County Councilman Tom Quirk\nFormer Democratic Central Committee Member Ethel Hill, Esq.\nPrince George’s County Councilwoman Jolene Ivey\nState Delegate Julian Ivey\nMontgomery County Councilman Tom Hucker\n## MY PRIORITIES\nCongressman Mfume served as both Vice-Chair and later Chairman of the Congressional Black Caucus. He was regularly designated to preside as Speaker Pro Tempore of the House of Representatives. While in his third term, he was chosen by the Speaker of the House to serve on the Ethics Committee and the Joint Economic Committee of the House and Senate where he was later elected Chairman.\n- Ensure our medical professionals have access to Personal Protective Equipment (PPE)\n- Secure funding for real small businesses to help people keep their jobs\n- Fight for federal resources needed to combat crime\n- Expand Obamacare to cover everyone and preserve Medicare and Medicaid\n- Pass sensible gun laws including an assault weapons ban and universal background checks\n- Work to protect the environment and combat climate change\n- Stand up for working families by raising the minimum wage\n- Protect and defend Social Security and retirement pensions\n- Fight to lower the cost of prescription medications\n- Support quality public education, new school construction, and policies to eliminate student debt\n- Ensure our medical professionals have access to Personal Protective Equipment (PPE)\n- Secure funding for real small businesses to help people keep their jobs\n- Fight for federal resources needed to combat crime\n- Expand Obamacare to cover everyone and preserve Medicare and Medicaid\n- Pass sensible gun laws including an assault weapons ban and universal background checks\n- Work to protect the environment and combat climate change\n- Stand up for working families by raising the minimum wage\n- Protect and defend Social Security and retirement pensions\n- Fight to lower the cost of prescription medications\n- Support quality public education, new school construction, and policies to eliminate student debt\n## On Maryland’s 7th Congressional District Election:\nWhere is Maryland’s 7th Congressional District?\nMaryland’s 7th Congressional District covers portions of the City of Baltimore, Baltimore County, and Howard County, respectively.\nWhat is the date for the Presidential General election for Maryland’s 7th Congressional District?\nTuesday, November 3, 2020\nUse this link to\naccess and verify your voter registration information\nUse this link to update your voter registration information\nUse this link to register to vote\n## BECOME A VOLUNTEER\nThere’s too much at stake in this upcoming special election for you not to be directly involved. We would love to have your expertise and presence on this campaign. Just click on the link below and let us know what days, times and operations are good for you.\n## Mail:\nMfume for Congress\nPO Box 31649\nBaltimore MD 21207"
+    }
+   ],
+   "unread": [
+    "the list of mfumeforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://mfumeforsenate.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-10-25",
+    "url": "https://web.archive.org/web/20201025051753/https://www.mfumeforsenate.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201025051753/https://www.mfumeforsenate.com/",
+     "original": "https://www.mfumeforsenate.com/",
+     "date": "2020-10-25",
+     "title": "Mfumeforsenate.com - Mfumeforsenate Blog",
+     "text": "## Nothing Found\nIt seems we can’t find what you’re looking for. Perhaps searching can help."
+    }
+   ],
+   "unread": [
+    "the list of mfumeforsenate.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

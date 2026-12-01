@@ -2,17 +2,91 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "james",
  "name": "John James",
- "built": "2026-11-27",
+ "built": "2026-11-30",
  "sites": [
   "https://www.johnjamesmi.com/",
   "https://www.johnjamesforsenate.com/"
  ],
  "years": [
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.johnjamesmi.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-08-05",
+    "url": "https://web.archive.org/web/20180805195925/http://johnjamesmi.com/"
+   },
+   "pages": [],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.johnjamesforsenate.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-06",
+    "url": "https://web.archive.org/web/20181106130511/https://johnjamesforsenate.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181106130511/https://johnjamesforsenate.com/",
+     "original": "https://johnjamesforsenate.com/",
+     "date": "2018-11-06",
+     "title": "John James for US Senate from Michigan - Official Site",
+     "text": "## Battle Tested\nA husband, father, combat veteran, and businessman, John James is a conservative Republican. The former Army Captain and West Point graduate is President of James Group International, a supply-chain logistics company in Detroit.\nCO-PILOTS: Today is the day! Tell everyone you know to exercise their rights as Americans and VOTE JOHN JAMES. 🗳 Po… https://t.co/IbyKhpRH6i6 November 2018, 11:00 am\nElizabeth, John John and Hudson. Your love, encouragement & sacrifice gives me the strength to fight for our future… https://t.co/bnHHufZ9of6 November 2018, 5:03 am\nPO Box 27363, Lansing, MI 48909\n## &times;\nVote John James on Tuesday, November 6"
+    },
+    {
+     "url": "https://web.archive.org/web/20181023203843/https://johnjamesforsenate.com/issues/",
+     "original": "https://johnjamesforsenate.com/issues/",
+     "date": "2018-10-23",
+     "title": "John James for US Senate from Michigan - Official Site",
+     "text": "## Issues\nA Passion for Service: Faith & Family, God & Country, Service before Self.\nCombat Veteran who understands National Security – We will begin work to develop strategies to address our debt, improve our cyber defenses, and give our military the resources that they need to keep Americans safe. Those who love America and protect its interests will be shown great generosity. Those who attack America and its allies will have no hope for survival.\nBusiness Leader who understands Economic Opportunity – Michigan families want good paying jobs, safe communities and a fair shot at the American Dream. I understand how to create jobs, because I’ve done it before. I will prioritize quality of life and quality of future for ALL Michigan families.\nConservative Outsider who supports the Trump Agenda – Actions speak louder than words and from tax relief for working families to the elimination of overbearing government regulations, President Trump is keeping his promises to the American people.\nWe need a job creator in the US Senate, someone who has signed the front and back of a paycheck and who understands economic opportunity. Understanding that jobs are part of the solution. But not the only solution. We have to upscale existing labor force. We need to increase entrepreneurship which allows everyone to achieve the American dream.\nSupporting and defending the Constitution of the United States means abiding by it as written. I will fight to preserve separation of powers, fight for limited government and will approve justices who will interpret the constitution as written.\nI understand how to secure a border because I’ve done it before. Sovereign nations must have secure borders and entry points. I support Kate’s Law and I will support defunding ‘sanctuary cities,’ or as I call them, ‘outlaw cities’.\n“A well-regulated Militia, being necessary to the security of a free State, the right of the people to keep and bear Arms, SHALL NOT be infringed.” Enough said!\nI am 100% Pro-Life. Always have been. Always will be.\nWe must to do a better job preparing our service members for life outside of the military, because re-integrating into civilian life should not be the toughest battle that we (vets) face.\nProtecting Social Security for our seniors today and saving it for our grandchildren tomorrow are moral obligations. Hard working and honest Michiganders of all generations are owed a return on their lifelong investment into the System.\nHealth care costs continue to rise and Senator Stabenow fails to find solutions for Michigan families. We must find cost effective, patient centered, medical solutions that provide quality health care at low cost. We must focus on prevention and allow families to have choice in their approach to health care.\nOur debt is a national security threat. We must rein in spending! I would support a balanced budget amendment and will work to cut waste and consolidate or eliminate entire departments in the federal bureaucracy.\nPot holes and blighted buildings have no place in Michigan’s future. I will work to ensure an infrastructure package that is more than simply repairing our legacy but building our future.\nMichigan is a global leader in the agriculture and automotive industries. I support free, but fair trade. We must ensure that our trade deals and federal regulations make sense, do not put Michigan-made goods at a disadvantage and keep jobs in Michigan.\nDependency should not be the destiny of any American. Michigan deserves a Senator who will work to eliminate poverty, not just make it more comfortable.\nWe are a nation of immigrants but we are also a nation of laws. We welcome legal immigrants, but illegal immigration is a direct affront to our laws and to those who abide by them. We must end illegal immigration.\nMichigan’s food and agricultural industry includes over 52,000 farms, employing over 900,000 Michiganders. To remain a global leader in agriculture we must ensure that federal regulations make sense and do not put Michigan farmers on an unequal playing field with our competitors.\nEvery child in Michigan should be career or college ready when he or she leaves high school. Parents and local communities should be empowered to determine the best way to achieve this goal, not Washington.\nOur Great Lakes are a national treasure which also supports a robust fish and tourism industry here in Michigan. I will champion policies and programs that not only protect environmental quality throughout the Great Lakes but will protect them from invasive species such as Asian carp.\n📣CALLING ALL CO-PILOTS📣\n14 days to Election Day, NOW is the time! Sign up for call to action Saturdays! 💪🇺🇸🦅… https://t.co/olD3XMaYbb23 October 2018, 7:07 pm\nPO Box 27363, Lansing, MI 48909"
+    }
+   ],
+   "unread": [
+    "the list of johnjamesforsenate.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.johnjamesforsenate.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-03",
+    "url": "https://web.archive.org/web/20201103155208/https://johnjamesforsenate.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201103155208/https://johnjamesforsenate.com/",
+     "original": "https://johnjamesforsenate.com/",
+     "date": "2020-11-03",
+     "title": "Home - John James for U.S. Senate",
+     "text": "## John James\nFaith and Family.\nGod and Country.\nService before Self.\n## Meet John\nJohn James is a soldier, job-creator, and patriot. From the boardroom to the battlefield, John has proven that he will work with anyone and everyone in order to complete the mission. John believes in Faith and Family, God and Country and is committed to defending the American dream and expanding access to it.\n## How You Can Help\nAre you fired up about John’s campaign?\nCOVID has turned our ground game into teams of virtual phone bankers. Lace up your boots and hit the phones to help us turn out the vote.\n## Grassroots Fundraising\nWe’re a grassroots campaign.\nThat means our Co-Pilots are the most important people on our team and every dollar you raise makes a massive impact. Get more involved and take your grassroots efforts to the next level.\n## Your Voice Matters\nJohn’s fighting to be your voice in Washington.\nLet him know where you stand on the most important issues — like repatriating the American Dream, standing up to China, and restoring the economy."
+    },
+    {
+     "url": "https://web.archive.org/web/20201102194542/https://johnjamesforsenate.com/nickel-promise/",
+     "original": "https://johnjamesforsenate.com/nickel-promise/",
+     "date": "2020-11-02",
+     "title": "Nickel Promise - John James for U.S. Senate",
+     "text": "## Nickel Promise\nthe recipients of\nthe Nickel Promise\n## “A Committment to Serving the Community”\nWhat is John James’ Nickel Promise? For every dollar donated to John James’ campaign a nickel – or 5% of campaign contributions– will be donated to start making a positive impact on the lives of Michiganders, today. Spending in the 2020 election cycle is expected to top $10 billion, and John isn’t going to wait until after Election Day to get better results for Michigan. He is going to start now.\nSo, why a nickel? John got the idea for the Nickel Promise from his Nickel Ride when he was training to be an Army aviator. The “nickel ride” is the first time that a U.S. Army flight student hops into a helicopter and takes flight. At the end of their inaugural ride, the student presents to their flight instructor a nickel from the year they were born.\nSince the announcement of the Nickel Promise six months ago, the John James for Senate campaign has given over a million dollars to charitable organizations and causes."
+    }
+   ],
+   "unread": [
+    "the list of johnjamesforsenate.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

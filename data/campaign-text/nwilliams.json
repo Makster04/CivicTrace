@@ -2,16 +2,40 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "nwilliams",
  "name": "Nikema Williams",
- "built": "2026-11-26",
+ "built": "2026-11-30",
  "sites": [
   "https://nikemaforcongress.com/"
  ],
  "years": [
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://nikemaforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-03",
+    "url": "https://web.archive.org/web/20201103061431/https://www.nikemaforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201103061431/https://www.nikemaforcongress.com/",
+     "original": "https://www.nikemaforcongress.com/",
+     "date": "2020-11-03",
+     "title": "Nikema for Congress",
+     "text": "## Senator Nikema has been a fearless advocate for women and working families her entire life. Now she is taking that fight to Congress.\nNikema continues to lead the fight to expand access to quality affordable healthcare, fully and equitably fund our public schools, protect our voting rights and our ability to thrive - not merely survive.\nShe understands that this election is the most important of our lifetime. Nikema is a leader who lives out loud and on purpose. She will continue to fight for the dignity and opportunity for all of Georgia’s Fifth Congressional District."
+    }
+   ],
+   "notSaved": [
+    "https://www.nikemaforcongress.com/issues-new"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

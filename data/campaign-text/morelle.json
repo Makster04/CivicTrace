@@ -2,16 +2,71 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "morelle",
  "name": "Joseph D. Morelle",
- "built": "2026-11-28",
+ "built": "2026-12-01",
  "sites": [
   "https://www.votemorelle.com/"
  ],
  "years": [
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.votemorelle.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-06",
+    "url": "https://web.archive.org/web/20181106171408/https://www.votemorelle.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181106171408/https://www.votemorelle.com/",
+     "original": "https://www.votemorelle.com/",
+     "date": "2018-11-06",
+     "title": "Joe Morelle for Congress",
+     "text": "## ABOUT JOE\nI am inspired by the promise of a future that is as strong, as resilient, and as bold as the people who call this great community home. I believe that, together, we can pick up Louise Slaughter's mantle and fight to protect the fundamental ideals we all share: the need to ensure universal healthcare for all; to protect a woman's right to choose; to keep our streets and children safe from the terror of gun violence; to create stronger economic opportunities for our working families; to fight against the opioid epidemic plaguing communities across our nation; and to dismantle the racial inequities that keep us all from achieving our full potential.\nWe need real leaders in Congress who are going to stand up and fight for the hardworking men and women in our community and ensure that our upstate values have a strong, unrelenting voice in Washington. With your help and support, we can build a brighter future for our community and all people who call this great nation home.\nI was born and raised in Upstate New York and I have lived in the same Irondequoit neighborhood for most of my life. My father was a veteran of the Korean War and a lifetime member of the Plumbers and Pipefitters’ Union. Both he and my mother believed, with every ounce of their beings, in the value of hard work and the principles of honesty and integrity. These are values and lessons they instilled in me at a young age and they are values which drove my pursuit of a career in public service. From Monroe County Legislature to the State Assembly, I am proud to have spent three decades serving this community that I love dearly.\nI care deeply about the future of Monroe County families and the direction of our nation. That is why I have spent my life in public service fighting to ease the burden on hardworking families, create opportunity for our children by strengthening our economy and our education system, and ensure our neighborhoods are safer and stronger than ever before.\nThere is undoubtedly a great deal of work before us, but I look forward to talking to my neighbors, listening to your concerns, and putting my experience to work for this incredible community.\n## FIGHTING FOR US\nCREATING JOBS &\nGROWING OUR ECONOMY\nAs a former small business owner, Joe understands what it takes to create jobs and build an economy that works for working people. Over the years, Joe has championed numerous job creation and economic development initiatives. His work with the Finger Lakes Regional Economic Development Council has helped bring hundreds of good-paying jobs to the Rochester area and he has authored millions in business tax cuts and credits to help ease the burden on local business owners.\nEXPANDING ACCESS TO QUALITY AFFORDABLE HEALTHCARE\nProtecting access to healthcare has been one of Joe’s top priorities throughout his career in public service. He has fought to expand access to healthcare for millions of previously uninsured, sponsored landmark autism health insurance law requiring carriers to cover the cost of autism screening and treatment, and was instrumental in passing legislation to address the scourge of opioid abuse plaguing our neighborhoods.\nFIGHTING FOR OUR\nJoe continues to fight day in and day out to create a better future for our community. That is why he worked to pass legislation to ban assault rifles and strengthen gun background checks and helped make New York State one of the first in the nation to legalize marriage equality.\n## STAY IN TOUCH\n1150 University Ave., Bldg. 5\nRochester, NY 14607"
+    }
+   ],
+   "unread": [
+    "the list of votemorelle.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.votemorelle.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-03",
+    "url": "https://web.archive.org/web/20201103201755/https://www.votemorelle.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201103201755/https://www.votemorelle.com/",
+     "original": "https://www.votemorelle.com/",
+     "date": "2020-11-03",
+     "title": "Joe Morelle for Congress",
+     "text": "## ABOUT JOE\nJoe was born and raised in Upstate New York and has lived in the same Irondequoit neighborhood for most of his life. The son of a Korean war veteran and lifelong Plumbers and Pipefitters union member, Joe learned early on from his parents the value of hard work and the principles of honesty and integrity. These ideals led him to pursue public service, where he has represented our community first in the County Legislature, then in the New York State Assembly as Majority Leader, and now in the United States House of Representatives where he serves on the Budget, Education and Labor, and Rules committees.\n## STRENGTHENING OUR\nJoe believes the most important investment we can make in our community is to invest in the people who call it home. As a former small business owner, Joe understands what it takes to build an economy that works for working people. That is why he is fighting to expand access to childcare for working families, increase the availability of affordable housing, strengthen workforce training programs, and create a national living wage.\nEvery day Joe goes to work fighting to protect and advance our Democratic values and stand up to those who seek to erode them. In Washington, Joe has helped lead the charge to combat the effects of climate change, he is working tirelessly to enact common-sense gun reform measures, he remains committed to protecting a woman’s right to choose, and he will continue to fight for the equal rights of all people who call our nation home.\n## FIXING HEALTH CARE\nExpanding access to healthcare and lowering costs remains one of Joe’s top priorities. During his first year in Congress, Joe has helped lead efforts to end surprise medical billing, lower the cost of prescription drugs, and maintain critical protections for people with preexisting conditions. And Joe will continue to fight back against President Trump’s efforts to dismantle the Affordable Care Act.\n## FIGHTING FOR OUR VALUES\n1150 University Ave., Bldg. 5\nRochester, NY 14607"
+    },
+    {
+     "url": "https://web.archive.org/web/20200920013728/https://www.votemorelle.com/fighting-for-us",
+     "original": "https://www.votemorelle.com/fighting-for-us",
+     "date": "2020-09-20",
+     "title": "Fighting For Us - Joe Morelle for Congress",
+     "text": "Official campaign site of Joe Morelle - Democratic candidate for the U.S. House of Representative in New York's 25th Congressional District.\nJoe Morelle is fighting to protect and expand access to healthcare, Medicare and Social Security. Joe believes we must protect the rights of women, build an economy that works for everyone, bring an end to senseless and inhumane immigration policies. Learn more about how Joe is fighting for us.\nJoe Morelle, Issues, Policy, Policies, Fighting For Us\nFighting For Us - Joe Morelle for Congress\nIn Congress, Joe will never stop fighting to make health care accessible to every woman, man, and child in this country. He believes that every American should be guaranteed access to the quality, affordable health insurance they deserve.\nJoe believes that at all costs we must honor the commitment and protect the promise of Medicare and Social Security. In addition, Joe believes that we need to do more to ensure that Americans are able to maintain a high quality of life as they age.\nProtecting Aging Americans - Joe Morelle for Congress\nJoe has established himself as a strong ally in the fight to protect the rights of all women. He has taken action to defend a woman’s right to make her own healthcare decisions, to enshrine women’s equality in our nation’s Constitution, to bolster resources and protections for survivors of...\nSince our nation’s founding immigrants have been arriving on our shores and borders in pursuit of the limitless hope and promise that is the American Dream. Immigrants, from every corner of the globe, brought with them the new ideas and relentless work ethic that helped shape our society...\nIn Congress, Joe is working to ensure that active-duty military personnel and veterans have access to the resources and support they have been promised. This starts with protecting and modernizing the critical services and programs our veterans rely on and opposing attempts to place the VA...\nHonoring Our Veterans - Joe Morelle for Congress\nAs Donald Trump and leaders in Washington are dismantling critical environmental protections and advancing a dangerous brand of junk-science that threatens the health of our planet and the well-being of future generations, Joe Morelle is fighting back and doing all he can to preserve our environment and protect our...\nProtecting Our Environment - Joe Morelle for Congress\nIf elected to Congress, Joe will fight tirelessly to develop and implement comprehensive addiction prevention and treatment strategies that prevent future generations from falling victim to the cycle of addiction.\nCombating Opioid Addiction - Joe Morelle for Congress\nFree and fair elections are the bedrock of our democracy and that is why Joe believes we must be vigilant in protecting the sacred rights of voters and safeguard our elections against the influence of dark money and foreign interference.\nElection Protction & Voting Rights - Joe Morelle for Congress\nIn Rochester, far too many families and individuals continue to struggle to get ahead. Wages are stagnant while the cost of living continues to skyrocket. Private corporations are achieving record-breaking profits while working families are scraping by living paycheck-to-paycheck.\nThroughout his time in public service, Joe has been on the front lines in the fight for equal rights an in Congress he has kept up this fight through his work to pass legislation that protects and guarantees the dignity, respect, and equality every person deserves.\nJoe has a proven track record of delivering the resources and support our schools and students need to succeed. In Congress, Joe is fighting for full and equitable funding of our schools, to advance solutions that will close the achievement gap...\nImproving K-12 Education - Joe Morelle for Congress\nJoe believes that the American dream has always been intrinsically tied to the promise of educational opportunity. Joe is committed to defending this promise at all costs and that is why he is fighting to expand access to higher education, address the skyrocketing cost of college tuition...\nExpanding Access to Higher Education - Joe Morelle for Congress\nSince being elected to Congress, Joe has authored and co-sponsored legislation that takes critical steps to ban assault weapons, make mandatory universal background checks and keep illegal guns off our streets.\nCommon Sense Gun Reform - Joe Morelle for Congress"
+    }
+   ],
+   "unread": [
+    "the list of votemorelle.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

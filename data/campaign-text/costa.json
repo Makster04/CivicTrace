@@ -2,16 +2,100 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "costa",
  "name": "Jim Costa",
- "built": "2026-11-26",
+ "built": "2026-11-30",
  "sites": [
   "https://www.jimcosta.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.jimcosta.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-10-31",
+    "url": "https://web.archive.org/web/20161031075011/http://www.jimcosta.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161031075011/http://www.jimcosta.com/",
+     "original": "http://www.jimcosta.com/",
+     "date": "2016-10-31",
+     "title": "Jim Costa For Congress",
+     "text": "## Keeping Us Safe\nOr sign in with Facebook or Twitter.\n## Endorse Jim Costa For Congressman\nIn The News\nApril 26, 2014\nApril 16, 2014\nApril 10, 2014\nRequest A Lawn Sign\nLucha Por Las Familias\n\"As your voice in Congress, one basic principle guides me: the Valley comes first.\"\n“As a lifelong Valley resident and your voice in Congress, one basic principle guides me: The Valley comes first. My family came here as immigrants in 1899 pursuing the American Dream. They found it. I am determined to keep that Dream..."
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.jimcosta.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-10-23",
+    "url": "https://web.archive.org/web/20181023200127/http://www.jimcosta.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181023200127/http://www.jimcosta.com/",
+     "original": "http://www.jimcosta.com/",
+     "date": "2018-10-23",
+     "title": "Jim Costa For Congress",
+     "text": "## Keeping Us Safe\nOr sign in with Facebook or Twitter.\n## Endorse Jim Costa For Congressman\nIn The News\nJune 18, 2018\nJune 17, 2018\nJune 10, 2018\nApril 03, 2018\nMarch 29, 2018\nRequest A Lawn Sign\nLucha Por Las Familias\n\"As your voice in Congress, one basic principle guides me: the Valley comes first.\"\nMy family immigrated to the Valley, where we have been farming for 112 years. Our story is the American story of immigration, families who come here to build a better life. Now more than ever, we need leaders with the experience..."
+    },
+    {
+     "url": "https://web.archive.org/web/20181023201136/http://www.jimcosta.com/no_denial_here_solving_california_s_water_problems_remains_a_top_priority",
+     "original": "http://www.jimcosta.com/no_denial_here_solving_california_s_water_problems_remains_a_top_priority",
+     "date": "2018-10-23",
+     "title": "No Denial Here: Solving California's Water Problems Remains A Top Priority - Jim Costa For Congress",
+     "text": "## No Denial Here: Solving California's Water Problems Remains A Top Priority\nJune 10, 2018\nBY JIM COSTA\nIn a May 10 column on Temperance Flat Reservoir, Bee columnist Marek Warszawski called out local lawmakers who supported the project and said we were in a “state of denial.”\nLet me be clear: I am not in denial.\nCalifornia’s water issues are complex and not easy to solve.\nFor more than 30 years, I have worked to improve water supply reliability for the San Joaquin Valley and all of California. I take every opportunity to explore solutions to California’s water woes. This includes sharing our problems with key officials like Agriculture Secretary Sonny Perdue, who I met in February at San Luis Reservoir to discuss the scope of California’s water challenges.\nWhen I say, “I’m not giving up,” I mean it – I will never stop working to ensure water security for the Valley. This is a national security issue. Without flowing water, we cannot feed America or sustain our quality of life. Our future depends on a clean, reliable water supply.\nWe must use every tool we have to create long-term water solutions that help maintain our agriculture economy, supply our cities, improve water quality and protect the environment. That means managing the water we do have more effectively, investing in new water infrastructure, increasing conservation and water recycling programs, and adopting responsible and innovative business management practices. And, it means staying open to new ideas.\nWe have made progress. Here are some of the areas we have had success:\n- While I was in the California Legislature, I authored legislation to create the Kern County Water Bank, and led the passage of four water bonds providing more than $2 billion dollars to improve California’s water system and provide clean, safe, reliable drinking water.\n- In Congress, I secured approval of the Madera Irrigation District’s Water Bank, the San Luis Intertie, and the North Valley Regional Recycled Water Project – bringing hundreds of thousands more acre-feet of water to the San Joaquin Valley.\n- I also worked for more than four years on a bipartisan basis to get the Water Infrastructure Improvements for the Nation (WIIN) Act signed into law in December 2016. It increased pumping flexibility to move water to the Valley and provided over $515 million for water infrastructure projects, including $335 million for surface storage projects like Temperance Flat, Sites Reservoir, San Luis Reservoir, and Shasta Reservoir.\nThis month, I introduced legislation with fellow California Congressmen Jeff Denham, R-Turlock, John Garamendi, D-Walnut Grove, and Tom McClintock, R-Elk Grove, to cut through red tape to raise the spillway gates at New Exchequer Dam and improve water supply reliability for Merced County. This would provide an additional 57,000 acre-feet for irrigation, groundwater replenishment and environmental benefits.\nMy family and I have farmed in the Valley for 112 years. I know personally the importance of a reliable water supply.\nWe can all agree that water is a top Valley priority. We are the first to experience the negative impacts of drought. Solving our water problems requires a well-rounded approach that incorporates tools of all sizes and shapes. No single project can fix it all. But we cannot stop fighting. It will take us all working together – across party lines – to secure our future.\nDemocrat Rep. Jim Costa represents California’s 16th District, which includes Fresno, Madera, and Merced counties.\nDo you like this post?"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.jimcosta.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-01",
+    "url": "https://web.archive.org/web/20201101011238/https://www.jimcosta.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201101011238/https://www.jimcosta.com/",
+     "original": "https://www.jimcosta.com/",
+     "date": "2020-11-01",
+     "title": "Jim Costa For Congress",
+     "text": "Your browser does not support the video tag\n## I Promise\nI will fight to protect our immigrants and DREAMers, expand access to healthcare, clean up our air and water, and more.\nKeeping Families Together\n## Lucha Por Las Familias.\nFight For Our Valley.\nJoin the Campaign\nJim has been on the frontlines in the fight to protect our immigrant communities and will continue to be a key partner of mine as we take on the Trump Administration’s dangerous, anti-immigrant policies.\nJim has been a reliable partner and I have seen, up close, his work for the Central Valley’s residents, to ensure they have clean and reliable water and affordable and accessible health care.\nJim Costa has been a longtime champion for the LGBTQ community, working tirelessly to ensure LGBTQ Americans can live in a safer nation with respect and dignity.\nJim Costa has the courage to take on the challenges facing our nation and democracy. Jim will stand up to the Trump Administration, demand accountability and ensure we protect the integrity of our elections.\n## Update: COVID 19\nAs our nation grapples with the current public health crisis, I am providing regular updates and links to resources that may be helpful to you and your family. Please click here for more information related to the COVID19 pandemic and related resources."
+    },
+    {
+     "url": "https://web.archive.org/web/20200920182708/https://www.jimcosta.com/governor_gavin_newsom_stands_with_congressman_jim_costa_for_re_election",
+     "original": "https://www.jimcosta.com/governor_gavin_newsom_stands_with_congressman_jim_costa_for_re_election",
+     "date": "2020-09-20",
+     "title": "Governor Gavin Newsom Stands with Congressman Jim Costa for Re-election - Jim Costa For Congress",
+     "text": "## Governor Gavin Newsom Stands with Congressman Jim Costa for Re-election\nPosted on June 26, 2019\nCalifornia Governor Gavin Newsom has endorsed Jim Costa for re-election to the United States Congress. In endorsing Congressman Costa, Governor Newsom praised Costa’s commitment for a brighter, healthier future for the Valley.\nGovernor Newsom said: “I’m proud to support Jim Costa for re-election and to continue partnering with him to build a brighter future for the Valley, including access to health care and clean water and air.”\nCongressman Costa said: “I am honored to receive the support of our Governor, Gavin Newsom. I have long admired the Governor’s commitment to ensuring Californians can raise their families in safe and healthy neighborhoods. Governor Newsom has been and will continue to be one of my closest partners in ensuring we continue to deliver positive results for the Valley and California.”\nAmong the Valley’s most pressing and perennial issues is access to clean and reliable water supplies. Costa has been at the forefront of this issue since first being elected to represent the Valley, having secured over $290 million in funding for water improvements.\nWithin the first week of his inauguration, Governor Newsom made a clear commitment to helping communities like those in the Valley find clean sources of water, proposing $190 million for safe drinking water projects.\nCongressman Costa continued: “I am looking forward to continuing to work with Governor Newsom to ensure the Valley receives its fair share so that all of our families have the quality of life they deserve.”\n# # #\nJim Costa represents California’s 16th Congressional District, which includes portions of Fresno, Madera and Merced Counties. He was re-elected to Congress in November 2018 by a decisive 15% margin over his opponent. During his service in Congress, Costa has delivered over $300 million for veterans’ services, expanded access to higher education, and improved access to healthcare.\n## Sign in with\n## Create an account"
+    },
+    {
+     "url": "https://web.archive.org/web/20200920173521/https://www.jimcosta.com/no_denial_here_solving_california_s_water_problems_remains_a_top_priority",
+     "original": "https://www.jimcosta.com/no_denial_here_solving_california_s_water_problems_remains_a_top_priority",
+     "date": "2020-09-20",
+     "title": "No Denial Here: Solving California's Water Problems Remains A Top Priority - Jim Costa For Congress",
+     "text": "## No Denial Here: Solving California's Water Problems Remains A Top Priority\nPosted on June 10, 2018\nBY JIM COSTA\nIn a May 10 column on Temperance Flat Reservoir, Bee columnist Marek Warszawski called out local lawmakers who supported the project and said we were in a “state of denial.”\nLet me be clear: I am not in denial.\nCalifornia’s water issues are complex and not easy to solve.\nFor more than 30 years, I have worked to improve water supply reliability for the San Joaquin Valley and all of California. I take every opportunity to explore solutions to California’s water woes. This includes sharing our problems with key officials like Agriculture Secretary Sonny Perdue, who I met in February at San Luis Reservoir to discuss the scope of California’s water challenges.\nWhen I say, “I’m not giving up,” I mean it – I will never stop working to ensure water security for the Valley. This is a national security issue. Without flowing water, we cannot feed America or sustain our quality of life. Our future depends on a clean, reliable water supply.\nWe must use every tool we have to create long-term water solutions that help maintain our agriculture economy, supply our cities, improve water quality and protect the environment. That means managing the water we do have more effectively, investing in new water infrastructure, increasing conservation and water recycling programs, and adopting responsible and innovative business management practices. And, it means staying open to new ideas.\nWe have made progress. Here are some of the areas we have had success:\n- While I was in the California Legislature, I authored legislation to create the Kern County Water Bank, and led the passage of four water bonds providing more than $2 billion dollars to improve California’s water system and provide clean, safe, reliable drinking water.\n- In Congress, I secured approval of the Madera Irrigation District’s Water Bank, the San Luis Intertie, and the North Valley Regional Recycled Water Project – bringing hundreds of thousands more acre-feet of water to the San Joaquin Valley.\n- I also worked for more than four years on a bipartisan basis to get the Water Infrastructure Improvements for the Nation (WIIN) Act signed into law in December 2016. It increased pumping flexibility to move water to the Valley and provided over $515 million for water infrastructure projects, including $335 million for surface storage projects like Temperance Flat, Sites Reservoir, San Luis Reservoir, and Shasta Reservoir.\nThis month, I introduced legislation with fellow California Congressmen Jeff Denham, R-Turlock, John Garamendi, D-Walnut Grove, and Tom McClintock, R-Elk Grove, to cut through red tape to raise the spillway gates at New Exchequer Dam and improve water supply reliability for Merced County. This would provide an additional 57,000 acre-feet for irrigation, groundwater replenishment and environmental benefits.\nMy family and I have farmed in the Valley for 112 years. I know personally the importance of a reliable water supply.\nWe can all agree that water is a top Valley priority. We are the first to experience the negative impacts of drought. Solving our water problems requires a well-rounded approach that incorporates tools of all sizes and shapes. No single project can fix it all. But we cannot stop fighting. It will take us all working together – across party lines – to secure our future.\nDemocrat Rep. Jim Costa represents California’s 16th District, which includes Fresno, Madera, and Merced counties.\n## Sign in with\n## Create an account"
+    }
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

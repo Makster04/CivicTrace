@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "harrigan",
  "name": "Pat Harrigan",
- "built": "2026-11-28",
+ "built": "2026-11-30",
  "sites": [
   "https://www.harriganforcongress.com/"
  ],
@@ -37,9 +37,6 @@
      "text": "## Your Cart\nPay with browser.\nNo items found.\nProduct is not available in this quantity.\n## The Issues\nIf you have questions that are not listed here, send them to us via email.\n## Sed lectus\nVideo, Movie, Marketing\n## Pellentesque posuere\nVideo, Movie, Marketing\n## We worked with the world’s biggest brands and the most innovative companies.\n* Add some extra context to your point with this small paragraph text.\n## Relationships based on trust.\n\"I cannot recommend Fold highly enough. I worked with Albor to launch Webflow at the end of 2021.\"\n## Company Name\n\"Not only they are extremely knowledgable in Webflow, but they also has an excellent design aesthetic...\"\n## Company Name\n\"100% up time, great support and many possibilities to make efficient sales campaigns, just love it Fold team.\""
     }
    ],
-   "unread": [
-    "the list of harriganforcongress.com's saved pages"
-   ],
    "posts": []
   },
   {
@@ -66,9 +63,6 @@
      "title": "Pat on the Issues | Pat Harrigan for Congress",
      "text": "ENDORSED BY PRESIDENT DONALD J. TRUMP\n## Your Cart\nPay with browser.\nNo items found.\nProduct is not available in this quantity.\n## The Issues\nIf you have questions that are not listed here, send them to us via email.\n## Sed lectus\nVideo, Movie, Marketing\n## Pellentesque posuere\nVideo, Movie, Marketing\n## We worked with the world’s biggest brands and the most innovative companies.\n* Add some extra context to your point with this small paragraph text.\n## Relationships based on trust.\n\"I cannot recommend Fold highly enough. I worked with Albor to launch Webflow at the end of 2021.\"\n## Company Name\n\"Not only they are extremely knowledgable in Webflow, but they also has an excellent design aesthetic...\"\n## Company Name\n\"100% up time, great support and many possibilities to make efficient sales campaigns, just love it Fold team.\""
     }
-   ],
-   "unread": [
-    "the list of harriganforcongress.com's saved pages"
    ],
    "posts": []
   },

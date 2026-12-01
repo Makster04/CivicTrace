@@ -2,16 +2,82 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "nadler",
  "name": "Jerrold Nadler",
- "built": "2026-11-28",
+ "built": "2026-11-30",
  "sites": [
   "https://www.jerrynadler.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.jerrynadler.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-10-29",
+    "url": "https://web.archive.org/web/20161029012523/http://www.jerrynadler.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161029012523/http://www.jerrynadler.com/",
+     "original": "http://www.jerrynadler.com/",
+     "date": "2016-10-29",
+     "title": "Jerry Nadler for Congress |",
+     "text": "## The Latest from Congressman Nadler\nToday, the New York League of Conservation Voters (NYLCV) announced its endorsement of Congressman Jerry Nadler for re-election ahead of the Democratic Primary on Tuesday, June 28th.\n4 months 1 week ago FROM News Clip\nGreat to be with @LindaBRosenthal & @cfdnyc making calls for @HillaryClinton! Thank you to everyone who came out. https://t.co/ZvBYBlCapW\n1 day 53 min ago FROM TWITTER\nLying about charity to 9/11 victims is disgusting. Donald Trump is an embarrassment to our nation. nydn.us/2egIxjK\n2 weeks 51 min ago FROM FACEBOOK\nFocused on serving the people of New York's Tenth Congressional District, and on the most pressing issues facing our country -- the economy, our security, health care and education.\nCongressman Jerrold “Jerry” Nadler represents the Tenth Congressional District of New York\nView photos from the campaign and events around the district."
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.jerrynadler.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-06",
+    "url": "https://web.archive.org/web/20181106171446/https://www.jerrynadler.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181106171446/https://www.jerrynadler.com/",
+     "original": "https://www.jerrynadler.com/",
+     "date": "2018-11-06",
+     "title": "Jerry Nadler for Congress |",
+     "text": "## The Latest from Congressman Nadler\n1 month 2 days ago FROM News Clip\nI’m voting right now. Lines are long. I waited for over an hour. Make your plans to vote today. Polls are open… https://t.co/HQXO96BbPn\n55 min 59 sec ago FROM TWITTER\n‪We need your help for the final push tomorrow! After you vote, join our buses to swing districts to help carry Democrats over the finish line. Save your seat: VoteBlueNYC.com ‬\n1 day 3 hours ago FROM FACEBOOK\nFocused on serving the people of New York's Tenth Congressional District, and on the most pressing issues facing our country -- the economy, our security, health care and education.\nCongressman Jerrold “Jerry” Nadler represents the Tenth Congressional District of New York\nView photos from the campaign and events around the district."
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.jerrynadler.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-03",
+    "url": "https://web.archive.org/web/20201103201922/https://www.jerrynadler.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201103201922/https://www.jerrynadler.com/",
+     "original": "https://www.jerrynadler.com/",
+     "date": "2020-11-03",
+     "title": "The Latest from Congressman Nadler | Jerry Nadler for Congress",
+     "text": "There are three easy steps to vote safely by mail!\n4 months ago FROM News\nElection Day is here- polls in New York City are open until 9PM! Find where you vote here: https://t.co/OHXXl0dm8T… https://t.co/hCg5dCtrAj\n29 minutes ago\nFocused on serving the people of New York's Tenth Congressional District, and on the most pressing issues facing our country -- the economy, our security, health care and education.\nCongressman Jerrold \"Jerry\" Nadler represents the Tenth Congressional District of New York.\n## Photo Gallery\nView Photos from the campaign and events around the district."
+    }
+   ],
+   "unread": [
+    "the list of jerrynadler.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

@@ -2,16 +2,109 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "cole",
  "name": "Tom Cole",
- "built": "2026-11-28",
+ "built": "2026-12-01",
  "sites": [
   "https://www.tomcoleforcongress.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.tomcoleforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-10-30",
+    "url": "https://web.archive.org/web/20161030092145/http://www.tomcoleforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161030092145/http://www.tomcoleforcongress.com/",
+     "original": "http://www.tomcoleforcongress.com/",
+     "date": "2016-10-30",
+     "title": "Tom Cole for Congress",
+     "text": "## Congressman Tom Cole\nTrusted Leadership for Oklahoma's 4th Congressional District\n## Updates from the Campaign Trail\nJuly 27, 2016\nOne of the greatest aspirations we have in this nation is the concept of the “American Dream.” The idea that any person, regardless of race, ethnicity, gender or religion can achieve prosperity,...\nJuly 19, 2016\nAs the Republican Party looks forward to Thursday’s formal nomination of businessman Donald Trump as its Presidential standard-bearer for the November election, many members of the party are sti...\nJuly 20, 2016\nNPR's Robert Siegel talks to Oklahoma Rep. Tom Cole, who is also the deputy majority whip for the Republican Party.\nJuly 16, 2016\nBy RANDY KREHBIEL\nWorld Staff Writer\nWeek ahead: Congress is in recess until after Labor Day.\nZero for Zika: Fourth District Rep. Tom Cole was among six Republicans — three ...\n## About Tom\nTom Cole has spent his career in service to Oklahoma. In Congress, Tom is a leading advocate for a strong national defense and protecting taxpayers and promoting small businesses.\n## About the District\nThe 4th Congressional District of Oklahoma is comprised of 15 counties: Carter, Cleveland, Comanche, Cotton, Garvin, Grady, Jefferson, Love, McClain, Murray, Pontotoc, Stephens, and Tillman; as well as a small portion of Oklahoma County and Canadian County.\n## About Tom\nTom Cole has spent his career in service to Oklahoma. In Congress, Tom is a leading advocate for a strong national defense and protecting taxpayers and promoting small businesses.\n## About the District\nThe 4th Congressional District of Oklahoma is comprised of 15 counties: Carter, Cleveland, Comanche, Cotton, Garvin, Grady, Jefferson, Love, McClain, Murray, Pontotoc, Stephens, and Tillman; as well as a small portion of Oklahoma County and Canadian County.\n## Congressman Tom Cole\nTrusted Leadership for Oklahoma's 4th Congressional District"
+    },
+    {
+     "url": "https://web.archive.org/web/20161028235543/http://www.tomcoleforcongress.com/on_the_issues",
+     "original": "http://www.tomcoleforcongress.com/on_the_issues",
+     "date": "2016-10-28",
+     "title": "On the Issues - Tom Cole for Congress",
+     "text": "## On the Issues\nMarch 23, 2016\nTom successfully fought to end the oil export ban to create more Oklahoma jobs. Studies show that ending the export ban will result in over $700 billion dollars in new investment and over 1 mill...\nMarch 23, 2016\nTom continues to fight for policies that will allow the private sector to flourish. The best way for the government to create jobs is to get out of the way and let American ingenuity and entrepr...\nMarch 23, 2016\nWhen President Obama tried to eliminate seven AWACS airplanes at Tinker Air Force Base, Tom stood strong and protected our military men and women from this dangerous and unnecessary cut. The AWA...\nMarch 23, 2016\nTom has always believed that border security is the most important component of our immigration policy. Tom voted in favor of the Secure Fence Act of 2006, which authorized the buildin...\nMarch 23, 2016\nTom has voted 68 times to repeal Obamacare. This disastrous law was passed when Democrats overwhelmingly held control of Congress. This law has been such a disaster for average Americans, that e...\nMarch 23, 2016\nTom has long been a strong supporter of our veterans. The son of an Air Force veteran, he has been honored by the Oklahoma Veterans Council for his work to advance the care and quality of life f...\nMarch 23, 2016\nTom has voted every year for the lowest proposed budget, and has worked hard to develop a balanced budget. The most recent version of this budget cuts $5.5 trillion in spending and makes structu...\nMarch 23, 2016\nTom led the successful fight to end taxpayer funding of political‎ conventions and redirected the savings to fund research into pediatric diseases. He has also offered legislation to end taxpaye...\nMarch 23, 2016\nTom successfully fought to make the 2001 tax cuts permanent for 98 percent of American workers and took President Obama’s proposed tax increases off the table. In the past year alone, Tom has wo...\nMarch 23, 2016\nTom has a 100% rating from the National Right to Life Committee and has always fought to protect the unborn. Even before videos uncovered the heinous actions of Planned Parenthood, Tom took acti...\nMarch 23, 2016\nTom recognizes the seriousness of the ongoing fight against radical Islamic terrorism and believes we should do whatever it takes to defeat ISIS and bring stability to the threats from...\n## Congressman Tom Cole\nTrusted Leadership for Oklahoma's 4th Congressional District\n## Congressman Tom Cole\nTrusted Leadership for Oklahoma's 4th Congressional District"
+    }
+   ],
+   "unread": [
+    "the list of tomcoleforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.tomcoleforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-10-24",
+    "url": "https://web.archive.org/web/20181024072633/http://www.tomcoleforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181024072633/http://www.tomcoleforcongress.com/",
+     "original": "http://www.tomcoleforcongress.com/",
+     "date": "2018-10-24",
+     "title": "Tom Cole for Congress",
+     "text": "## Congressman Tom Cole\nTrusted Leadership for Oklahoma's 4th Congressional District\n## Updates from the Campaign Trail\nJune 26, 2018\nFor Immediate Release : June 26 th , 2018\n(Norman, OK) – Tom Cole relea...\nSeptember 25, 2017\nvia The Edmond Sun:\nBy Tom Cole U.S. Congress...\nApril 11, 2018\n(Norman, OK) - Citing his record of accomplishment and common-sense, conservative values, Tom Cole today formally filed his candidacy for another term representing Oklahoma’s F...\nSeptember 19, 2017\nvia The McCarville Report:\nOklahoma Congressman Tom Cole liked what he heard Tuesday when President Trump addressed the United Nat...\n## About Tom\nTom Cole has spent his career in service to Oklahoma. In Congress, Tom is a leading advocate for a strong national defense and protecting taxpayers and promoting small businesses.\n## About the District\nThe 4th Congressional District of Oklahoma is comprised of 15 counties: Carter, Cleveland, Comanche, Cotton, Garvin, Grady, Jefferson, Love, McClain, Murray, Pontotoc, Stephens, and Tillman; as well as a small portion of Oklahoma County and Canadian County.\n## About Tom\nTom Cole has spent his career in service to Oklahoma. In Congress, Tom is a leading advocate for a strong national defense and protecting taxpayers and promoting small businesses.\n## About the District\nThe 4th Congressional District of Oklahoma is comprised of 15 counties: Carter, Cleveland, Comanche, Cotton, Garvin, Grady, Jefferson, Love, McClain, Murray, Pontotoc, Stephens, and Tillman; as well as a small portion of Oklahoma County and Canadian County.\n## Congressman Tom Cole\nTrusted Leadership for Oklahoma's 4th Congressional District"
+    },
+    {
+     "url": "https://web.archive.org/web/20181024082600/http://www.tomcoleforcongress.com/on_the_issues",
+     "original": "http://www.tomcoleforcongress.com/on_the_issues",
+     "date": "2018-10-24",
+     "title": "On the Issues - Tom Cole for Congress",
+     "text": "## On the Issues\nMarch 23, 2016\nTom successfully fought to end the oil export ban to create more Oklahoma jobs. Studies show that ending the export ban will result in over $700 billion dollars in new investment and over 1 mill...\nMarch 23, 2016\nTom continues to fight for policies that will allow the private sector to flourish. The best way for the government to create jobs is to get out of the way and let American ingenuity and entrepr...\nMarch 23, 2016\nWhen President Obama tried to eliminate seven AWACS airplanes at Tinker Air Force Base, Tom stood strong and protected our military men and women from this dangerous and unnecessary cut. The AWA...\nMarch 23, 2016\nTom has always believed that border security is the most important component of our immigration policy. Tom voted in favor of the Secure Fence Act of 2006, which authorized the buildin...\nMarch 23, 2016\nTom has voted 68 times to repeal Obamacare. This disastrous law was passed when Democrats overwhelmingly held control of Congress. This law has been such a disaster for average Americans, that e...\nMarch 23, 2016\nTom has long been a strong supporter of our veterans. The son of an Air Force veteran, he has been honored by the Oklahoma Veterans Council for his work to advance the care and quality of life f...\nMarch 23, 2016\nTom has voted every year for the lowest proposed budget, and has worked hard to develop a balanced budget. The most recent version of this budget cuts $5.5 trillion in spending and makes structu...\nMarch 23, 2016\nTom led the successful fight to end taxpayer funding of political‎ conventions and redirected the savings to fund research into pediatric diseases. He has also offered legislation to end taxpaye...\nMarch 23, 2016\nTom successfully fought to make the 2001 tax cuts permanent for 98 percent of American workers and took President Obama’s proposed tax increases off the table. In the past year alone, Tom has wo...\nMarch 23, 2016\nTom has a 100% rating from the National Right to Life Committee and has always fought to protect the unborn. Even before videos uncovered the heinous actions of Planned Parenthood, Tom took acti...\nMarch 23, 2016\nTom recognizes the seriousness of the ongoing fight against radical Islamic terrorism and believes we should do whatever it takes to defeat ISIS and bring stability to the threats from...\n## Congressman Tom Cole\nTrusted Leadership for Oklahoma's 4th Congressional District\n## Congressman Tom Cole\nTrusted Leadership for Oklahoma's 4th Congressional District"
+    }
+   ],
+   "unread": [
+    "the list of tomcoleforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.tomcoleforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-01",
+    "url": "https://web.archive.org/web/20201101190106/http://www.tomcoleforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201101190106/http://www.tomcoleforcongress.com/",
+     "original": "http://www.tomcoleforcongress.com/",
+     "date": "2020-11-01",
+     "title": "Tom Cole for Congress",
+     "text": "## Congressman Tom Cole\nTrusted Leadership for Oklahoma's 4th Congressional District\n## Updates from the Campaign Trail\nAugust 26, 2020\n\"Congressman Tom Cole of Oklahoma has attended every Republican convention since 1976. But this year, he’ll be watching from a distance. Cole joins Judy Woodruff to discuss the 'hopeful' content...\nJune 22, 2020\nPresident Donald Trump endorses Tom Cole for Oklahoma's Fourth District following weekend rally in Tulsa and citing Cole's proven record of fighting for the people of Oklahoma.\nJune 30, 2020\nFor Immediate Release : June 30 th , 2020\nJune 21, 2020\nTom Cole fights for the people of the Fourth District. Share to\n## About Tom\nTom Cole has spent his career in service to Oklahoma. In Congress, Tom is a leading advocate for a strong national defense and protecting taxpayers and promoting small businesses.\n## About the District\nThe 4th Congressional District of Oklahoma is comprised of 15 counties: Carter, Cleveland, Comanche, Cotton, Garvin, Grady, Jefferson, Love, McClain, Murray, Pontotoc, Stephens, and Tillman; as well as a small portion of Oklahoma County and Canadian County.\n## About Tom\nTom Cole has spent his career in service to Oklahoma. In Congress, Tom is a leading advocate for a strong national defense and protecting taxpayers and promoting small businesses.\n## About the District\nThe 4th Congressional District of Oklahoma is comprised of 15 counties: Carter, Cleveland, Comanche, Cotton, Garvin, Grady, Jefferson, Love, McClain, Murray, Pontotoc, Stephens, and Tillman; as well as a small portion of Oklahoma County and Canadian County.\n## Congressman Tom Cole\nTrusted Leadership for Oklahoma's 4th Congressional District"
+    },
+    {
+     "url": "https://web.archive.org/web/20201031051327/http://www.tomcoleforcongress.com/on_the_issues",
+     "original": "http://www.tomcoleforcongress.com/on_the_issues",
+     "date": "2020-10-31",
+     "title": "On the Issues - Tom Cole for Congress",
+     "text": "## On the Issues\nMarch 23, 2016\nTom successfully fought to end the oil export ban to create more Oklahoma jobs. Studies show that ending the export ban will result in over $700 billion dollars in new investment and over 1 mill...\nMarch 23, 2016\nTom continues to fight for policies that will allow the private sector to flourish. The best way for the government to create jobs is to get out of the way and let American ingenuity and entrepr...\nMarch 23, 2016\nWhen President Obama tried to eliminate seven AWACS airplanes at Tinker Air Force Base, Tom stood strong and protected our military men and women from this dangerous and unnecessary cut. The AWA...\nMarch 23, 2016\nTom has always believed that border security is the most important component of our immigration policy. Tom voted in favor of the Secure Fence Act of 2006, which authorized the buildin...\nMarch 23, 2016\nTom has voted 68 times to repeal Obamacare. This disastrous law was passed when Democrats overwhelmingly held control of Congress. This law has been such a disaster for average Americans, that e...\nMarch 23, 2016\nTom has long been a strong supporter of our veterans. The son of an Air Force veteran, he has been honored by the Oklahoma Veterans Council for his work to advance the care and quality of life f...\nMarch 23, 2016\nTom has voted every year for the lowest proposed budget, and has worked hard to develop a balanced budget. The most recent version of this budget cuts $5.5 trillion in spending and makes structu...\nMarch 23, 2016\nTom led the successful fight to end taxpayer funding of political‎ conventions and redirected the savings to fund research into pediatric diseases. He has also offered legislation to end taxpaye...\nMarch 23, 2016\nTom successfully fought to make the 2001 tax cuts permanent for 98 percent of American workers and took President Obama’s proposed tax increases off the table. In the past year alone, Tom has wo...\nMarch 23, 2016\nTom has a 100% rating from the National Right to Life Committee and has always fought to protect the unborn. Even before videos uncovered the heinous actions of Planned Parenthood, Tom took acti...\nMarch 23, 2016\nTom recognizes the seriousness of the ongoing fight against radical Islamic terrorism and believes we should do whatever it takes to defeat ISIS and bring stability to the threats from...\n## Congressman Tom Cole\nTrusted Leadership for Oklahoma's 4th Congressional District\n## Congressman Tom Cole\nTrusted Leadership for Oklahoma's 4th Congressional District"
+    }
+   ],
+   "unread": [
+    "the list of tomcoleforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",
@@ -84,6 +177,13 @@
      "date": "2022-11-05",
      "title": "Preserving Our Second Amendment - Tom Cole",
      "text": "## Preserving Our Second Amendment\nTom has an A rating with the NRA and has been proud to stand strong for our second amendment rights. Tom has been invaluable, fighting against the Far-Left’s agenda in the House of Representatives to weaken the God-given and constitutionally protected right of every American to be able to protect themselves and their families."
+    },
+    {
+     "url": "https://web.archive.org/web/20221105075307/https://tomcoleforcongress.com/issues/national-security/",
+     "original": "https://tomcoleforcongress.com/issues/national-security/",
+     "date": "2022-11-05",
+     "title": "National Security - Tom Cole",
+     "text": "## National Security\nOklahomans know very well the importance that the state plays in keeping our nation safe. From protecting our military installations from cuts and continuing to work to add missions, to continually winning pay raises for our military men and women, Tom fights every day for those in uniform and the state of Oklahoma.\nTom also believes in keeping defense spending prioritized to meet the ever-increasing threats of near-peer adversaries in China and Russia. Tom will work every day to make sure we have a military that is the best equipped and best led in the world.\nFurthermore, Tom also opposes the disastrous Iran Deal that has allowed Iran to grow their efforts in backing radical Islamic terrorists without true checks on their nuclear programs."
     }
    ],
    "unread": [
@@ -163,6 +263,27 @@
      "date": "2024-11-05",
      "title": "American Energy Independence - Tom Cole",
      "text": "## American Energy Independence\nTom successfully fought to end the oil export ban and continues to fight for American Energy Independence and Oklahoma’s economy by standing up to Far-Left Democrats who want to put hardworking Oklahomans out of work and place an estimated $65,000 per family tax burden on families with the Green New Deal.\n## Keep up with the Campaign via Email"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105090457/https://tomcoleforcongress.com/issues/veterans/",
+     "original": "https://tomcoleforcongress.com/issues/veterans/",
+     "date": "2024-11-05",
+     "title": "Veterans - Tom Cole",
+     "text": "## Veterans\nTom has long been a strong supporter of our veterans. The son of an Air Force veteran, he has been honored by the Oklahoma Veterans Council and the VFW of Oklahoma for his work to advance the care and quality of life for Oklahoma veterans and their families. When reports emerged of severe mismanagement at the Department of Veterans Affairs, Tom helped win an additional 10% increase in funding for veterans’ health and services.\n## Keep up with the Campaign via Email"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105090743/https://tomcoleforcongress.com/issues/preserving-our-second-amendment/",
+     "original": "https://tomcoleforcongress.com/issues/preserving-our-second-amendment/",
+     "date": "2024-11-05",
+     "title": "Preserving Our Second Amendment - Tom Cole",
+     "text": "## Preserving Our Second Amendment\nTom has an A rating with the NRA and has been proud to stand strong for our second amendment rights. Tom has been invaluable, fighting against the Far-Left’s agenda in the House of Representatives to weaken the God-given and constitutionally protected right of every American to be able to protect themselves and their families.\n## Keep up with the Campaign via Email"
+    },
+    {
+     "url": "https://web.archive.org/web/20241105090742/https://tomcoleforcongress.com/issues/national-security/",
+     "original": "https://tomcoleforcongress.com/issues/national-security/",
+     "date": "2024-11-05",
+     "title": "National Security - Tom Cole",
+     "text": "## National Security\nOklahomans know very well the importance that the state plays in keeping our nation safe. From protecting our military installations from cuts and continuing to work to add missions, to continually winning pay raises for our military men and women, Tom fights every day for those in uniform and the state of Oklahoma.\nTom also believes in keeping defense spending prioritized to meet the ever-increasing threats of near-peer adversaries in China and Russia. Tom will work every day to make sure we have a military that is the best equipped and best led in the world.\nFurthermore, Tom also opposes the disastrous Iran Deal that has allowed Iran to grow their efforts in backing radical Islamic terrorists without true checks on their nuclear programs.\n## Keep up with the Campaign via Email"
     }
    ],
    "unread": [
@@ -242,6 +363,34 @@
      "date": "2026-11-03",
      "title": "American Energy Independence - Tom Cole",
      "text": "## American Energy Independence\nTom successfully fought to end the oil export ban and continues to fight for American Energy Independence and Oklahoma’s economy by standing up to Far-Left Democrats who want to put hardworking Oklahomans out of work and place an estimated $65,000 per family tax burden on families with the Green New Deal."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103133458/https://tomcoleforcongress.com/issues/veterans/",
+     "original": "https://tomcoleforcongress.com/issues/veterans/",
+     "date": "2026-11-03",
+     "title": "Veterans - Tom Cole",
+     "text": "## Veterans\nTom has long been a strong supporter of our veterans. The son of an Air Force veteran, he has been honored by the Oklahoma Veterans Council and the VFW of Oklahoma for his work to advance the care and quality of life for Oklahoma veterans and their families. When reports emerged of severe mismanagement at the Department of Veterans Affairs, Tom helped win an additional 10% increase in funding for veterans’ health and services and has continued to deliver historic funding and oversight for our nation’s best."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103135552/https://tomcoleforcongress.com/issues/securing-our-elections/",
+     "original": "https://tomcoleforcongress.com/issues/securing-our-elections/",
+     "date": "2026-11-03",
+     "title": "Securing Our Elections - Tom Cole",
+     "text": "## Securing Our Elections\nTom believes that every American should feel secure about our elections system. That’s why he’s supported the SAVE and SAVE American Act, which mandates voter ID across the country and the requirement of being an American citizen if you are going to vote in our elections. He also sponsored legislation to prevent private entities from influencing elections by using private grants to county election boards (Zucker bucks) to drive out turnout and partisan districts."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103135548/https://tomcoleforcongress.com/issues/preserving-our-second-amendment/",
+     "original": "https://tomcoleforcongress.com/issues/preserving-our-second-amendment/",
+     "date": "2026-11-03",
+     "title": "Preserving Our Second Amendment - Tom Cole",
+     "text": "## Preserving Our Second Amendment\nTom has an A rating with the NRA and has been proud to stand strong for our second amendment rights. Tom has been invaluable, fighting against the Far-Left’s agenda in the House of Representatives to weaken the God-given and constitutionally protected right of every American to be able to protect themselves and their families."
+    },
+    {
+     "url": "https://web.archive.org/web/20261103133755/https://tomcoleforcongress.com/issues/national-security/",
+     "original": "https://tomcoleforcongress.com/issues/national-security/",
+     "date": "2026-11-03",
+     "title": "National Security - Tom Cole",
+     "text": "## National Security\nOklahomans know very well the importance that the state plays in keeping our nation safe. From protecting our military installations from cuts and continuing to work to add missions, to continually winning pay raises for our military men and women, Tom fights every day for those in uniform and the state of Oklahoma.\nTom also believes in keeping defense spending prioritized to meet the ever-increasing threats of near-peer adversaries in China and Russia. Tom will work every day to make sure we have a military that is the best equipped and best led in the world.\nFurthermore, Tom also opposed the disastrous Iran Deal which has led to President Trump’s decision to strike Iran and degrade their ability to threaten the United States and their neighbors."
     }
    ],
    "unread": [

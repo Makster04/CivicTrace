@@ -2,16 +2,128 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "ykim",
  "name": "Young Kim",
- "built": "2026-11-26",
+ "built": "2026-11-30",
  "sites": [
   "https://www.youngkimforcongress.com/"
  ],
  "years": [
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.youngkimforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-01-12",
+    "url": "https://web.archive.org/web/20180112180304/https://www.youngkimforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20180112180304/https://www.youngkimforcongress.com/",
+     "original": "https://www.youngkimforcongress.com/",
+     "date": "2018-01-12",
+     "title": "Young Kim for Congress",
+     "text": "## Thanks for visiting my campaign website.\nStay tuned for more updates.\n## LATEST NEWS\n\"We have an opportunity to elect an outstanding community leader to Congress – Young Kim. I can attest to Young’s dedication and abilities because she worked for me for almost 20 years, serving as a key advisor and community liaison. She knows our district, its people and its needs. She is a tireless and dedicated public servant. In Congress, Young will be an effective voice for middle class families and for policies that keep our country secure, grow jobs and increase economic opportunities for the people of our 39th district.”\nCongressman, 39th Congressional District\n“Young Kim will provide the people of the 39th district the same brand of energetic, enthusiastic and dedicated representation they have grown accustomed to with Ed Royce. Young knows the district and the issues and she knows how to put together a winning campaign.\"\nCongresswoman, 45th Congressional District"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.youngkimforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-03",
+    "url": "https://web.archive.org/web/20201103052253/https://www.youngkimforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201103052253/https://www.youngkimforcongress.com/",
+     "original": "https://www.youngkimforcongress.com/",
+     "date": "2020-11-03",
+     "title": "Young Kim for Congress",
+     "text": "## LATEST NEWS\nYoung showed herself to be a dedicated public servant who always puts the interests of her community above anything else. We are confident that as a Congresswoman, Young will always fight for lower taxes and advocate for the rights of taxpayers.\nHoward Jarvis Taxpayer Association\nYoung Kim has proven to be a consistent supporter of small business while serving in the California Assembly. As a small business owner herself, Young will continue to advocate on behalf of small businesses for lowering taxes, reducing regulations, and ending frivolous lawsuits that target small business owners.\nNational Federation of Independent Business"
+    },
+    {
+     "url": "https://web.archive.org/web/20201102163701/https://www.youngkimforcongress.com/issues/",
+     "original": "https://www.youngkimforcongress.com/issues/",
+     "date": "2020-11-02",
+     "title": "Issues | Young Kim for U.S. Representative",
+     "text": "Young Kim on The Issues\n## Combatting COVID-19 Head-On and Reinvigorating Our Economy\nAs our nation faces the fight of our lifetime, Young understands the important role congressional leaders must play to guide our nation through this crisis and ensure it comes out the other end stronger and more prepared than ever before.\nYoung will work to ensure Americans have access to quality and affordable healthcare that can help them through this crisis and will work with federal officials to minimize the damage of this pandemic and put in place guardrails to prevent a resurgence or future pandemic.\nAs a Congresswoman, Young will work with her colleagues to study the early missteps responding to this pandemic and invest in our emergency preparedness. Young will work on bipartisan legislation that invests in our economy, gives small businesses the resources they need to recover, and brings jobs back quickly.\n## Fighting to Create Jobs and Strengthen the Economy\nAs a small business owner, Young knows what it takes to create an environment where jobs can be created and workers can thrive.\nYoung believes that the hard working men and women of Southern California are taxed and regulated enough. She will fight to keep taxes low so that individuals and families can keep more of their hard earned dollars because they know how best to spend their money, not Washington politicians.\nYoung will fight to help create and keep good paying jobs right here in Southern California. She will work to reduce unnecessary regulations, increase trade, and work with state and local leaders to create an environment where business can prosper and create good paying jobs.\n## Keeping America Safe\nYoung knows that keeping Americans safe and secure is vital in order to enjoy the freedoms and the prosperity we cherish.\nAt home, Young knows we must make sure that our first responders have the equipment that they need to deal with new and evolving threats to our security.\nAbroad, Young believes that America should be a leader in the world by standing up for the values that have made our country great and given so many hope. We should work to build consensus in the international community to improve our world while showing resolve in the face of rogue nations and terrorism.\n## Honoring Our Veterans\nYoung believes that we owe a great debt to those who have served in our nation’s armed services. She will fight to make sure that veterans receive the quality care that they were promised by working to reform the VA and increase accessibility in Southern California.\n## Immigration\nAs a proud immigrant, Young wants people from around the world to be able to legally immigrate to our country, become citizens, and achieve the American dream. However, our immigration system is broken and must be fixed. Young will work with anyone who is willing to reform our immigration system, increase border security, and make sure that those brought to this country as children without legal documentation are treated fairly and with compassion.\n## Empowering Teachers and Investing In Our Schools\nTop-down, one-size-fits-all policies from Washington don’t work in our local schools. Young believes that our parents and teachers know best how local students learn and succeed. She will fight for increased STEM education funding and to make sure education dollars go to teachers and classrooms not bureaucrats in Sacramento or Washington, D.C.\n## Making Healthcare & Prescription Drugs Affordable & Accessible\nThe path to affordable, available, and accessible healthcare starts with a free and open market. It’s basic economics – when there is a competitive marketplace, costs are driven down. Extreme healthcare proposals that advocate for the government takeover of healthcare – like single-payer healthcare- would eliminate private insurance and drastically increase taxes while failing to improve the quality and affordability of critical health services. Young believes in market-based solutions that give Americans the care they deserve while driving down the unacceptable costs of prescription drugs.\nAs homelessness continues to rise in California, we need to build a strategic and compassionate approach to solving this crisis. From local services that provide mental health services to job recruitment support, Young understands what it takes to begin to combat the growing homelessness in our state."
+    },
+    {
+     "url": "https://web.archive.org/web/20200923001841/https://www.youngkimforcongress.com/a-look-at-gil-cisneros-not-so-independent-record/",
+     "original": "https://www.youngkimforcongress.com/a-look-at-gil-cisneros-not-so-independent-record/",
+     "date": "2020-09-23",
+     "title": "A Look at Gil Cisneros' Not So Independent Record | Young Kim for U.S. Representative",
+     "text": "Cisneros Promised to be an Independent Representative then Voted 100% with Nancy Pelosi\nFullerton, CA – In 2018, while trying to get elected, Congressman Gil Cisneros promised voters he would be an ‘independent leader’ and assured them he would be a moderate representative that would reflect their values. 39th District voters trusted that Cisneros would work in a bipartisan way and buck his party’s leadership when they pushed policies that went against their interests. And why wouldn’t they, Gil Cisneros promised…\nOnce he got to Congress, it didn’t take long for Gil Cisneros to abandon his promises of independence and moderation:\nFirst, Gil Cisneros pledged not to support Nancy Pelosi when she ran for Speaker of the House of Representatives. Then with his very first vote, he did just that. From that day forward, he has followed his party’s leadership wherever they have led him, leaving a trail of broken promises in his wake.\nNext, Cisneros followed up his first broken promise by abandoning his pledge to be an independent representative and voting with Nancy Pelosi a stunning 100% of the time.\nEvery time Nancy Pelosi needed Gil Cisneros to side with her over his constituents, he was happy to do it. Cisneros loyally voted with Pelosi time and time again. When his party leadership asked him to vote for a national version of California’s disastrous job killing AB 5 law, Cisneros loyally complied. And when Pelosi asked Cisneros to choose his party over getting much needed aid to the 39th District, Cisneros voted for a partisan relief bill that had no chance of becoming law.\nCisneros even shredded his promise not to accept any PAC donations and accepted $1 million from PACs, including tens of thousands from Pelosi and House Democratic leadership. He was even caught lying to voters and a reporter about his deceit.\nIt’s now clearer than ever that Gil Cisneros cannot be trusted to represent the people of the 39th District. Cisneros is willing to say one thing to get elected and do another when he gets to Washington.\nSee Young Kim for Congress’ ad highlighting Cisneros’ broken promise here.\n# # #"
+    },
+    {
+     "url": "https://web.archive.org/web/20200923005112/https://www.youngkimforcongress.com/icymi-young-kim-pens-op-ed-on-police-reform/",
+     "original": "https://www.youngkimforcongress.com/icymi-young-kim-pens-op-ed-on-police-reform/",
+     "date": "2020-09-23",
+     "title": "ICYMI: Young Kim Pens Op-Ed on Police Reform | Young Kim for U.S. Representative",
+     "text": "Fullerton, CA – This week, former Assemblywoman Young Kim, authored an opinion piece in the Orange County Register opposing the defunding of police and offering policies to reform law enforcement and address concerns from communities across the nation.\nSee highlights from the piece below:\n“What happened to George Floyd was wrong and should never happen to any American. No American should be deprived of their right to life, liberty, and happiness in that manner by those sworn to protect us. You cannot see what happened to George Floyd without being shaken to your core. The lack of compassion and care for human life by the officer and those with him, are horrifying and inexcusable.”\n“There is no denying that some minority communities have grown to distrust the police. That is a problem and we should work to make sure that our minority communities have strong relationships and trust in law enforcement.\nOne proposal that has been gaining momentum in the media and in cities across America is defunding or dismantling police departments. This is irresponsible and not the solution to the issues we face. The vast majority of our law enforcement officers heroically serve and protect us. They have one of the most difficult jobs in our society. All communities count on law enforcement when they or their property are in peril. Abolishing or drastically cutting law enforcement budgets will not make our communities safer but rather leave those in need of protection vulnerable.”\n“Let us work together as a community to move forward. We must work with our law enforcement to address the issues that have been raised over the years and ensure that we do better.\nAs we have seen over the years a small number of officers abuse their power and commit acts that are unacceptable from those sworn to protect us. As a community and country, we can take steps to address these issues.\nLaw enforcement must first make sure any officers who abuse their power are held accountable for their actions. Increasing transparency to ensure that officers who are fired for gross misconduct are not unwittingly hired by a different department and put back on the streets should also be a priority.”\n“Law enforcement should also reevaluate their use of force regulations as well as increase training to prevent instances of police brutality and decrease unnecessary use of force. Congress can assist by providing funds for training and prioritize de-escalation practices. Federally, we can also ensure law enforcement grants prioritize those departments that are practicing responsible policing techniques, employing body cameras, and are working to build bonds of trust with their communities.\nLet us use this tragedy to move forward and make progress together as a country. That starts with treating each other with respect regardless of our race or occupation and having honest conversations without accusations or judgement. Let us turn our outrage to constructive action that will build up our community and work with our local law enforcement to increase trust and understanding. Change starts with each one of us taking personal responsibility. We can all do our part to be better for our fellow citizens and work together to ensure that the promise of America is available for all.”"
+    },
+    {
+     "url": "https://web.archive.org/web/20201101163013/https://www.youngkimforcongress.com/website-launched-highlighting-cisneros-broken-promises/",
+     "original": "https://www.youngkimforcongress.com/website-launched-highlighting-cisneros-broken-promises/",
+     "date": "2020-11-01",
+     "title": "Website Launched Highlighting Cisneros' Broken Promises | Young Kim for U.S. Representative",
+     "text": "Cisneros’ Record of Broken Promises has Been the Centerpiece of the Race for the 39th District\nFullerton, CA – Young Kim for Congress has unveiled a website highlighting Gil Cisneros’ record of broken promises during his first term in Congress. As a candidate, Cisneros made promises to 39th District voters that he had no intention of keeping- to be a moderate representative, not to take PAC contributions, and to oppose Nancy Pelosi’s run for Speaker of the House. He has spent his time in Congress putting his interest ahead of his constituents’ and breaking those promises one by one.\nLyingGil.com exposes those lies in his own words and lays out the choice for voters in November. They have to choose between Gil Cisneros, a lying politician who never makes a promise he can’t break and Young Kim, who has dedicated her career to fighting for the 39th District community and is a trusted leader committed to working in a bipartisan way to get real results.\nView the website here.\n# # #"
+    },
+    {
+     "url": "https://web.archive.org/web/20201024142047/https://www.youngkimforcongress.com/es/issues/",
+     "original": "https://www.youngkimforcongress.com/es/issues/",
+     "date": "2020-10-24",
+     "title": "Issues | Young Kim for U.S. Representative",
+     "text": "## Combatting COVID-19 Head-On and Reinvigorating Our Economy\nAs our nation faces the fight of our lifetime, Young understands the important role congressional leaders must play to guide our nation through this crisis and ensure it comes out the other end stronger and more prepared than ever before.\nYoung will work to ensure Americans have access to quality and affordable healthcare that can help them through this crisis and will work with federal officials to minimize the damage of this pandemic and put in place guardrails to prevent a resurgence or future pandemic.\nAs a Congresswoman, Young will work with her colleagues to study the early missteps responding to this pandemic and invest in our emergency preparedness. Young will work on bipartisan legislation that invests in our economy, gives small businesses the resources they need to recover, and brings jobs back quickly.\n## Luchando para Crear Empleos y Fortalecer la Economía:\nComo propietaria de una pequeña empresa, Young sabe lo que se necesita para crear un entorno en el que se puedan crear empleos y hacer que puedan prosperar los trabajadores.\nYoung cree que los hombres y mujeres trabajadores del sur de California pagan suficiente en impuestos. Ella luchará para mantener los impuestos bajos para que las personas y familias puedan guardar la mayor parte de sus ganancias porque solo ellos saben cuál es la mejor forma de gastar su dinero.\nYoung luchará para ayudar a crear y mantener empleos bien remunerados aquí en nuestra comunidad. Trabajará para reducir las regulaciones innecesarias, para aumentar el comercio y para trabajar con los líderes estatales y locales para crear un entorno en el que las empresas puedan prosperar y crear puestos de trabajo bien remunerados.\n## Manteniendo a Salvo a los Estados Unidos:\nYoung sabe que mantener seguros a los estadounidenses es vital para disfrutar de las libertades y la prosperidad que apreciamos.\nEn nuestro país, Young sabe que debemos asegurarnos de que nuestros servicios de primera respuesta tengan el equipo que necesitan para ocuparse de las amenazas nuevas y cambiantes a nuestra seguridad.\nAl extranjero, Young cree que los Estados Unidos debe ser un líder en el mundo al proteger los valores que han hecho nuestro país tan magnífico y que han dado esperanza a tantos. Deberíamos esforzarnos por generar consenso en la comunidad internacional para mejorar nuestro mundo y a la vez mostrar determinación frente a las naciones rebeldes y el terrorismo.\n## Honrando a nuestros veteranos:\nYoung cree que les debemos una gran deuda a aquellos que han servido en nuestros servicios armados. Ella luchará para asegurarse de que ellos reciban la atención médica que merecen. Ella trabajará para reformar la Oficina de Asuntos de Veteranos (VA) además de aumentar el acceso en el sur de California.\n## Inmigración:\nComo inmigrante orgullosa, Young desea que personas de todas partes del mundo puedan inmigrar legalmente a nuestro país, puedan hacerse ciudadanos, y logren el Sueño Americano. Sin embargo, nuestro sistema de inmigración no funciona y debe ser dirigido. Young trabajará con cualquier persona que esté dispuesta a reformar nuestro sistema de inmigración, aumentará la seguridad fronteriza y garantizará que las personas traídas a este país como niños, sin documentación legal, reciban trato justo y compasivo.\n## Apoyando a Maestros e Invirtiendo en Nuestras Escuelas:\nLas pólizas de una sola talla de parte de Washington no funcionan en nuestras escuelas locales. Young cree que nuestros padres y maestros saben mejor cómo los estudiantes locales aprenden. Ella luchará por aumento de fondos de educación STEM y para asegurar que tales fondos de educación vayan a los maestros y salones, no a los burócratas en Sacramento o Washington, D.C.\n## Making Healthcare & Prescription Drugs Affordable & Accessible\nThe path to affordable, available, and accessible healthcare starts with a free and open market. It’s basic economics – when there is a competitive marketplace, costs are driven down. Extreme healthcare proposals that advocate for the government takeover of healthcare – like single-payer healthcare- would eliminate private insurance and drastically increase taxes while failing to improve the quality and affordability of critical health services. Young believes in market-based solutions that give Americans the care they deserve while driving down the unacceptable costs of prescription drugs.\nAs homelessness continues to rise in California, we need to build a strategic and compassionate approach to solving this crisis. From local services that provide mental health services to job recruitment support, Young understands what it takes to begin to combat the growing homelessness in our state."
+    },
+    {
+     "url": "https://web.archive.org/web/20200927024504/https://www.youngkimforcongress.com/issue/empowering-teachers-and-investing-in-our-schools/",
+     "original": "https://www.youngkimforcongress.com/issue/empowering-teachers-and-investing-in-our-schools/",
+     "date": "2020-09-27",
+     "title": "Empowering Teachers and Investing In Our Schools |",
+     "text": "Top-down, one-size-fits-all policies from Washington don’t work in our local schools. Young believes that our parents and teachers know best how local students learn and succeed. She will fight for increased STEM education funding and to make sure education dollars go to teachers and classrooms not bureaucrats in Sacramento or Washington, D.C."
+    },
+    {
+     "url": "https://web.archive.org/web/20200927035214/https://www.youngkimforcongress.com/issue/fighting-to-create-jobs-and-strengthen-the-economy/",
+     "original": "https://www.youngkimforcongress.com/issue/fighting-to-create-jobs-and-strengthen-the-economy/",
+     "date": "2020-09-27",
+     "title": "Fighting to Create Jobs and Strengthen the Economy |",
+     "text": "As a small-business owner, Young knows what it takes to create an environment where jobs can be created and workers can thrive.\nYoung believes that the hard working men and women of Southern California are taxed and regulated enough. She will fight to keep taxes low so that individuals and families can keep more of their hard earned dollars because they know how best to spend their money, not Washington politicians.\nYoung will fight to help create and keep good paying jobs right here in Southern California. She will work to reduce unnecessary regulations, increase trade, and work with state and local leaders to create an environment where business can prosper and create good paying jobs."
+    },
+    {
+     "url": "https://web.archive.org/web/20200927031653/https://www.youngkimforcongress.com/issue/honoring-our-veterans/",
+     "original": "https://www.youngkimforcongress.com/issue/honoring-our-veterans/",
+     "date": "2020-09-27",
+     "title": "Honoring Our Veterans |",
+     "text": "Young believes that we owe a great debt to those who have served in our nation’s armed services. She will fight to make sure that veterans receive the quality care that they were promised by working to reform the VA and increase accessibility in Southern California."
+    },
+    {
+     "url": "https://web.archive.org/web/20200927030955/https://www.youngkimforcongress.com/issue/immigration/",
+     "original": "https://www.youngkimforcongress.com/issue/immigration/",
+     "date": "2020-09-27",
+     "title": "Immigration |",
+     "text": "As a proud immigrant, Young wants people from around the world to be able to legally immigrate to our country, become citizens, and achieve the American dream. However, our immigration system is broken and must be fixed. Young will work with anyone who is willing to reform our immigration system, increase boarder security, and make sure that those brought to this country as children without legal documentation are treated fairly and with compassion."
+    },
+    {
+     "url": "https://web.archive.org/web/20200927041250/https://www.youngkimforcongress.com/issue/keeping-america-safe/",
+     "original": "https://www.youngkimforcongress.com/issue/keeping-america-safe/",
+     "date": "2020-09-27",
+     "title": "Keeping America Safe |",
+     "text": "Young knows that keeping Americans safe and secure is vital in order to enjoy the freedoms and the prosperity we cherish.\nAt home, Young knows we must make sure that our first responders have the equipment that they need to deal with new and evolving threats to our security.\nAbroad, Young believes that America should be a leader in the world by standing up for the values that have made our country great and given so many hope. We should work to build consensus in the international community to improve our world while showing resolve in the face of rouge nations and terrorism."
+    }
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

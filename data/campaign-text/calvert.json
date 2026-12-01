@@ -2,16 +2,151 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "calvert",
  "name": "Ken Calvert",
- "built": "2026-11-26",
+ "built": "2026-11-30",
  "sites": [
   "https://www.calvertforcongress.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.calvertforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-10-19",
+    "url": "https://web.archive.org/web/20161019163941/http://calvertforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161019163941/http://calvertforcongress.com/",
+     "original": "http://calvertforcongress.com/",
+     "date": "2016-10-19",
+     "title": "Ken Calvert for Congress",
+     "text": "## Congressman of the 44th District of California\nThe Official Campaign Site of Congressman Ken Calvert\nOctober 10, 2016\nToday, Congressman Ken Calvert issued the following statement:\n“I agree with virtually all Americans – including Mr. Trump – that the comments from the 2005 recording were offensive, demeaning to women and beyond the pale. Mr. Trump has rightfully apologized and he should continue to express those sentiments.\nI continue to believe electing Hillary Clinton will only further lead our nation down the wrong path, economically and in terms of national security.\nSeptember 14, 2016\nToday, Representative Ken Calvert (CA-42) announced that the Riverside Sheriffs’ Association has endorsed his campaign for the 42nd Congressional District.\n“Our Riverside County Sheriffs do an extraordinary job keeping our county and many of our cities safe every day,” said Rep. Calvert. “I’m honored to have the support of the Riverside Sheriffs’ Association and incredibly proud to stand together with them during these difficult times.”\nSeptember 30, 2016\nThis is outrageous! In addition to trying to release more felons out of prison, the California Democratic Party has succeeded in allowing felons to vote from prison. When you vote this election, remember which party is fighting for you and which one is fighting for felons.\nAugust 11, 2016\nMail theft is a growing problem in Riverside County and I’m relieved that the U.S. Attorney and our local law enforcements have worked to take these criminals off the street. These crimes often cost victims significant money and cause a major inconvenience. I believe we must continue to aggressively pursue mail theft criminals and increase the penalties for these crimes.\n## Meet Ken\n## Optional:"
+    },
+    {
+     "url": "https://web.archive.org/web/20161019175020/http://calvertforcongress.com/issue/economy/",
+     "original": "http://calvertforcongress.com/issue/economy/",
+     "date": "2016-10-19",
+     "title": "Ken Calvert for Congress &raquo; Economy",
+     "text": "## Economy\nI began working in our family business in Corona at a young age. Before long, I started and ran my own business, learning valuable lessons about small business along the way. With an economics degree from San Diego State University and decades of community leadership and business experience, I understand what it means to sign the front of a payroll check, and what that paycheck means to families.\nEconomic opportunity and wage growth continue to be stagnant, that’s why I’m leading the effort in Congress to eliminate the number of job-killing Obama bureaucrats that create more red-tape than jobs. We need to help the private sector create jobs by reversing policies that threaten them. Higher taxes, cap-and-trade regulations, health care fines and regulations, out of control spending and huge debt burdens, all give employers a reason to worry before they decide to expand their workforce.\nI believe we must cut taxes for families and businesses, cut federal spending and focus our limited spending on real infrastructure projects that put people to work today and improve all our lives tomorrow.\n## Meet Ken\n## Optional:"
+    },
+    {
+     "url": "https://web.archive.org/web/20161019175031/http://calvertforcongress.com/issue/education/",
+     "original": "http://calvertforcongress.com/issue/education/",
+     "date": "2016-10-19",
+     "title": "Ken Calvert for Congress &raquo; Education",
+     "text": "## Education\nCommunities across our country must constantly ask themselves if our children are getting the best possible education. I support using meaningful performance-based pay systems to improve teacher quality and effectiveness. If we are going to give our students the best education, we must reward teachers who excel and give an extra effort.\nI also believe that in order for the U.S. to remain competitive in the 21st Century economy we must emphasize math and science education. Our next generation’s engineers and scientists will need strong foundations in math and the hard sciences in order to compete with rising powers like China and India.\n## Meet Ken\n## Optional:"
+    },
+    {
+     "url": "https://web.archive.org/web/20161019175045/http://calvertforcongress.com/issue/energy/",
+     "original": "http://calvertforcongress.com/issue/energy/",
+     "date": "2016-10-19",
+     "title": "Ken Calvert for Congress &raquo; Energy",
+     "text": "## Energy\nI believe the best way to confront our country’s energy challenges is by adopting an “all of the above” energy policy that takes aggressive steps towards reducing our dependence on foreign sources of energy. Federal incentives and coordinated research in developing energy efficiency and renewable energy technologies are a critical component of solving our energy problems. Furthermore, we must continue to take advantage of the natural resources available to us here at home. Domestic energy production creates jobs and boosts our economy.\nI have and will continue to oppose efforts to impose harmful regulations, taxes and fines that will kill jobs in America and raise energy prices for hard working families. Economists across the board agree that a carbon tax would result in significant job losses and dramatic increases in gasoline prices. I will not place these additional burdens on my constituents.\n## Meet Ken\n## Optional:"
+    },
+    {
+     "url": "https://web.archive.org/web/20161019175056/http://calvertforcongress.com/issue/health-care/",
+     "original": "http://calvertforcongress.com/issue/health-care/",
+     "date": "2016-10-19",
+     "title": "Ken Calvert for Congress &raquo; Health Care",
+     "text": "## Health Care\nI voted against ObamaCare and believe it should be repealed. I believe Congress should repeal and replace ObamaCare with a renewed focus on the health care reform elements most Americans agree on.\nHere are just some of the elements Congress could change without needing to spend trillions of dollars on a government takeover of our health care system:\n- Ensure patients with pre-existing health conditions are not denied coverage by insurance companies;\n- Increase competition by removing the restrictions that prevent insurance plans from being sold across state lines;and\n- Enact meaningful tort reforms that prevent windfall judgments for trial lawyers and artificially inflate health insurance rates.\n## Meet Ken\n## Optional:"
+    },
+    {
+     "url": "https://web.archive.org/web/20161019175108/http://calvertforcongress.com/issue/immigration/",
+     "original": "http://calvertforcongress.com/issue/immigration/",
+     "date": "2016-10-19",
+     "title": "Ken Calvert for Congress &raquo; Immigration",
+     "text": "## Immigration\nAs most Americans know, our immigration policies are broken. The worst step we can take is to grant amnesty to people who entered our country illegally. I oppose amnesty because it sends a horrible message to those who entered our country legally and to those thinking about immigrating to America in the future.\nI believe the best policy for addressing our illegal immigration problems is for Congress to make the E-Verify employment verification system, a program I created in 1996, mandatory for all employers. That is why I continue to lead the effort in Congress to make E-Verify mandatory nationwide. By making E-Verify mandatory, Congress can turn off the job magnet that keeps illegal immigrants in our country.\n## Meet Ken\n## Optional:"
+    },
+    {
+     "url": "https://web.archive.org/web/20161019175118/http://calvertforcongress.com/issue/infrastructure/",
+     "original": "http://calvertforcongress.com/issue/infrastructure/",
+     "date": "2016-10-19",
+     "title": "Ken Calvert for Congress &raquo; Infrastructure",
+     "text": "## Infrastructure\nSouthern California, as well as the rest of the nation, continues to be in dire need of improvements to our transportation systems. Our roads and highways seem to constantly play catch-up with demand, which results in what feels like continuous congestion. Congress must take bold steps and make important investments in our transportation systems to meet our challenges and reduce congestion.\nWe must also make investments in our water supply infrastructure as well as start applying some common sense to our regulatory decisions. California can make itself immune to droughts if we simply maximize conservation, water reclamation (recycling), and improve ocean water desalination technology. Additionally, we must reverse the federally-imposed pumping restrictions in the California Bay Delta which are having a devastating impact on California farmers and businesses.\n## Meet Ken\n## Optional:"
+    },
+    {
+     "url": "https://web.archive.org/web/20161019175128/http://calvertforcongress.com/issue/national-security/",
+     "original": "http://calvertforcongress.com/issue/national-security/",
+     "date": "2016-10-19",
+     "title": "Ken Calvert for Congress &raquo; National Security",
+     "text": "## National Security\nOur country continues to face national security threats and challenges around the world. The terror attack in San Bernardino brought the war against radical Islamic extremists to our doorstep. I want to give our military the assets and ability to eliminate these threats overseas before they come to our shores. I voted to stop Obama’s Syrian and Iraqi refugee program.\nThe U.S. must support our allies and hold our adversaries accountable for their actions and defend against rogue states with nuclear ambitions, such as Iran and North Korea . America must defend itself from a position of strength, not weakness and keep all options on the table to protect our homeland from attack. I remain committed to providing our brave military personnel, and their families, the support they have earned and deserve.\n## Meet Ken\n## Optional:"
+    }
+   ],
+   "unread": [
+    "the list of calvertforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.calvertforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-10-23",
+    "url": "https://web.archive.org/web/20181023200543/https://www.calvertforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181023200543/https://www.calvertforcongress.com/",
+     "original": "https://www.calvertforcongress.com/",
+     "date": "2018-10-23",
+     "title": "Home - Ken Calvert for Congress | CalvertForCongress.comKen Calvert for Congress | CalvertForCongress.com | Ken Calvert for Congress | CalvertForCongress.com",
+     "text": "## About Ken Calvert\nIn the House of Representatives, Representative Calvert's priorities have been supporting the military in\nour national defense, improving our local and national economies, strengthening our borders and reforming\nthe immigration system, creating long-term solutions to California's energy and water problems, working\ntowards the implementation and funding of new transportation corridors vital to Riverside County's future,\nand much more.\nApril 20, 2018\nToday, the National Federation of Independent Business (NFIB) announced it endorsed Ken Calvert’s re-election to represent California’s 42nd Congressional District in the House of Representatives. NFIB is the nation’s leading small business advocacy organization. “It is an honor to receive the support of American job creators who are the backbone of our economy,” said […]\nJanuary 28, 2018\nEvery time I think Democrats in California state government can’t stoop any lower, they outdo themselves. Some of their greatest hits in recent years include a gasoline tax hike that can’t be used to expand our roads; a sanctuary state policy that protects criminal illegal immigrants; and a new law to soften the penalty for knowingly exposing people to HIV.\nJanuary 10, 2018\nI look forward to campaigning in 2018 to represent the 42nd Congressional District in the U.S. House of Representatives. It’s been my honor and privilege to represent my constituents in the House and advocate for meaningful solutions to the challenges and opportunities we face.\nThank you for standing with me! Please consider making a contribution to help me continue the fight for\nconservative principles. - Ken"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017144945/https://www.calvertforcongress.com/issues/",
+     "original": "https://www.calvertforcongress.com/issues/",
+     "date": "2018-10-17",
+     "title": "On The Issues: Where I Stand - Ken Calvert for Congress | CalvertForCongress.comKen Calvert for Congress | CalvertForCongress.com",
+     "text": "## On The Issues: Where I Stand\nAs a former small business owner, I know what it’s like to sign the front of a paycheck and how much those paychecks mean to hardworking families. I will continue to support policies that create jobs and grow wages.\nI supported tax cuts because you deserve to keep more of your hard-earned money. I also voted to eliminate job-killing red-tape so American businesses can better compete in the global economy. These votes resulted in bonuses, higher wages, and investments to expand small businesses.\nI created E-Verify through legislation and I’m leading the effort in Congress to make its use mandatory nationwide. The only way to fix our broken immigration system is by restoring the rule of law, securing our border, providing for robust interior enforcement and ending the cycle of amnesties.\nWe need a healthcare system that gives families more options to find care that fits their needs. We don’t need a government-run system that puts medical decisions in the hands of D.C. bureaucrats who would ration care.\nI oppose California’s gas tax hike and voted to de-fund the high-speed rail boondoggle. Let’s take the money being wasted on the high-speed rail project and re-direct it to transportation projects that will ease congestion now.\nWe must keep Americans safe from all threats. I support eliminating terrorist groups overseas before they threaten us at home. I stand with law enforcement who does an extraordinary job. I am committed to providing for our military and honoring our promises to veterans ."
+    }
+   ],
+   "unread": [
+    "the list of calvertforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.calvertforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-03",
+    "url": "https://web.archive.org/web/20201103052254/https://www.calvertforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201103052254/https://www.calvertforcongress.com/",
+     "original": "https://www.calvertforcongress.com/",
+     "date": "2020-11-03",
+     "title": "Home - Ken Calvert for Congress | CalvertForCongress.comKen Calvert for Congress | CalvertForCongress.com | Ken Calvert for Congress | CalvertForCongress.com",
+     "text": "## About Ken Calvert\nIn the House of Representatives, Representative Calvert's priorities have been supporting the military in\nour national defense, improving our local and national economies, strengthening our borders and reforming\nthe immigration system, creating long-term solutions to California's energy and water problems, working\ntowards the implementation and funding of new transportation corridors vital to Riverside County's future,\nand much more.\nOctober 06, 2020\nToday, the Ken Calvert for Congress campaign announced that Riverside County Sheriff Chad Bianco has endorsed Congressman Ken Calvert in the 42nd Congressional District. “Riverside County Sheriff Chad Bianco is on the frontlines trying to keep our communities safe and I am honored to receive his endorsement,” said Calvert. “I’m committed to working with Sheriff […]\nSeptember 28, 2020\nToday, the Ken Calvert for Congress campaign announced that the National Federation of Independent Business (NFIB) has endorsed Congressman Ken Calvert in the 42nd Congressional District. “As a former small business owner I am thrilled to once again receive the endorsement of the NFIB,” said Rep. Calvert. “Now, more than ever, our job creators are […]\nSeptember 22, 2020\nToday, the Ken Calvert for Congress campaign announced that the Riverside Sheriffs’ Association has endorsed Congressman Ken Calvert in the 42nd Congressional District. “I am tremendously grateful to receive the support of the Riverside Sheriffs’ Association,” said Calvert. “I have a clear and consistent record of standing with our law enforcement officers. I will continue […]\nThank you for standing with me! Please consider making a contribution to help me continue the fight for\nconservative principles. - Ken"
+    },
+    {
+     "url": "https://web.archive.org/web/20200711042552/https://www.calvertforcongress.com/issues/",
+     "original": "https://www.calvertforcongress.com/issues/",
+     "date": "2020-07-11",
+     "title": "On The Issues: Where I Stand - Ken Calvert for Congress | CalvertForCongress.comKen Calvert for Congress | CalvertForCongress.com",
+     "text": "## On The Issues: Where I Stand\nAs a former small business owner, I know what it’s like to sign the front of a paycheck and how much those paychecks mean to hardworking families. I will continue to support policies that create jobs and grow wages.\nI supported tax cuts because you deserve to keep more of your hard-earned money. I also voted to eliminate job-killing red-tape so American businesses can better compete in the global economy. These votes resulted in bonuses, higher wages, and investments to expand small businesses.\nI created E-Verify through legislation and I’m leading the effort in Congress to make its use mandatory nationwide. The only way to fix our broken immigration system is by restoring the rule of law, securing our border, providing for robust interior enforcement and ending the cycle of amnesties.\nWe need a healthcare system that gives families more options to find care that fits their needs. We don’t need a government-run system that puts medical decisions in the hands of D.C. bureaucrats who would ration care.\nI want to solve our traffic congestion challenges by expanding our roads and improving our region’s work/housing imbalance. Let’s take the money being wasted on the high-speed rail project and re-direct it to transportation projects that will ease congestion now.\nWe must keep Americans safe from all threats. I support confronting threats to our national security before they impact us at home. I stand with law enforcement who does an extraordinary job. I am committed to providing for our military and honoring our promises to veterans ."
+    }
+   ],
+   "unread": [
+    "the list of calvertforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

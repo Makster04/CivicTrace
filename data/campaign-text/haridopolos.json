@@ -2,16 +2,42 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "haridopolos",
  "name": "Mike Haridopolos",
- "built": "2026-11-26",
+ "built": "2026-11-30",
  "sites": [
   "https://www.mike4congress.com/",
   "https://www.mike2012.com/"
  ],
  "years": [
+  2016,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.mike4congress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-10-08",
+    "url": "https://web.archive.org/web/20161008200843/http://www.mike4congress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161008200843/http://www.mike4congress.com/",
+     "original": "http://www.mike4congress.com/",
+     "date": "2016-10-08",
+     "title": "Elect Michael McRedmond - Home",
+     "text": "Elect Michael McRedmond\nJobs & Unemployment\nWar on Drugs\nLower the Drinking Age\nWhat is a Libertarian?\nThe Philosophy of Liberty\nWhat does Liberty really mean?\nNew, Innovative Solutions.\nElect Michael McRedmond\n## ​Receive Updates!\nGet in contact with Michael's campaign and help us reaffirm \"liberty and justice for all.\"\n## America in 2016\nLibertarian Solutions are practical -- we work diligently every day to make our little corner of the universe better. In principle and in practice, we seek to create a better, freer society for everyone. We want a system that recognizes and respects your rights as a unique individual ... that lets us live, work, play and dream in our own way.\nNew Economic Realities\nThe latest move by the Government to allow more price increases to help the economy along is intended to open a small window of relief to people that are unemployed or underemployed. The question, however, is whether more cash in the system can be stopped once it starts. This question is important because so many people have stopped searching for work. Many are not in the system at all and will not benefit from any tax breaks or direct assistance.\nNew Solutions Needed\nThe up-is-down, down-is-up, nature of the economy in 2016 makes the same old policy recommendations irrelevant. Solutions posed by partisans (D, R and, yes, L) are missing the mark. People want to hear new solutions to their feeling of loss of economic position and opportunity due to an economy dominated by huge public and private debt and the threat of a major economic downturn.\n## Colorado's 5th Congressional District District\nColorado's 5th Congressional District is a congressional district in the U.S. state of Colorado . The district lies in the center of the state and mostly comprises Colorado Springs and its suburbs including Cimarron Hills and Fort Carson .\nWho We Are\nLibertarians believe the answer to America’s political problems is a free market economy and a legal system that recognizes all individuals living within the borders of our nation have equal standing before the law. We strive for a free market economy conjoined with a dedication to individual civil liberty and personal freedom and a foreign policy of non-intervention, deterrence and unrestricted trade with all nations .\nLibertarians believe in the American heritage of liberty, responsibility and enterprise. We are dedicated to preserving this precious heritage for our children and grandchildren.\nFree and Independent\nLibertarians believe that being free and independent is a great way to live. We want a system which encourages all people to choose what they want from life; that lets them live, love, work, play, and dream their own way.\nCaring For People\nThe Libertarian way is people-centered approach to politics. We believe each individual is unique. We want a system which respects the individual and allows him to discover the best within himself and develop his full potential.\nThe Libertarian way is based on the ethical principle of self-ownership. Each individual has the right to control his or her own body, action, speech, and property.\nThe Libertarian Party is for all who don’t want to push other people around and don’t want to be pushed around themselves. Live and let live is the Libertarian way.\n## J ohn Hospers- ​First LP\nPresidential Candidate 1972\n## Support\nDesigned by: Libertarian Leadership\nJobs & Unemployment\nWar on Drugs\nLower the Drinking Age\nWhat is a Libertarian?\nThe Philosophy of Liberty\nWhat does Liberty really mean?"
+    }
+   ],
+   "notSaved": [
+    "http://www.mike4congress.com/economic-issues.html",
+    "http://www.mike4congress.com/civil-issues.html",
+    "http://www.mike4congress.com/social-issues.html"
+   ],
+   "posts": []
+  },
   {
    "year": 2024,
    "electionDay": "2024-11-05",

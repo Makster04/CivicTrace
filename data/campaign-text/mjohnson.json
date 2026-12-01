@@ -2,16 +2,124 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "mjohnson",
  "name": "Mike Johnson",
- "built": "2026-11-27",
+ "built": "2026-11-30",
  "sites": [
   "https://mikejohnsonforlouisiana.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://mikejohnsonforlouisiana.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-10-28",
+    "url": "https://web.archive.org/web/20161028235929/http://www.mikejohnsonforlouisiana.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161028235929/http://www.mikejohnsonforlouisiana.com/",
+     "original": "http://www.mikejohnsonforlouisiana.com/",
+     "date": "2016-10-28",
+     "title": "Mike Johnson for Congress",
+     "text": "## Stand with Mike!\nHelp Mike Johnson bring conservative, constitutional principles to Washington.\nGet to know Mike Johnson and why he is running for Congress.\nWe need your help! The liberal politicians in Washington and the radical policies of Barack Obama are threatening our children’s future. Please donate today and help us fight back!"
+    },
+    {
+     "url": "https://web.archive.org/web/20161028235107/http://www.mikejohnsonforlouisiana.com/proven_record",
+     "original": "http://www.mikejohnsonforlouisiana.com/proven_record",
+     "date": "2016-10-28",
+     "title": "Proven Record - Mike Johnson for Congress",
+     "text": "## Proven Record\n## Join our email List!"
+    },
+    {
+     "url": "https://web.archive.org/web/20160915014422/http://www.mikejohnsonforlouisiana.com:80/record",
+     "original": "http://www.mikejohnsonforlouisiana.com:80/record",
+     "date": "2016-09-15",
+     "title": "Proven Record - Mike Johnson for Congress",
+     "text": "## Proven Record\nNamed \"MVP for Business\" by the Louisiana Association of Business and Industry\nNamed “Business Champion” by the Southwest Louisiana Chamber of Commerce\nReceived “Family, Faith and Freedom” Award by the Family Research Council\nReceived \"Champion for the Faith\" Award by the Southern Baptist Convention\n\"A\" rated by the National Rifle Association\nEndorsed by Gun Owners of America\nEndorsed by Family Research Council Action\nEndorsed by The Conservative Leadership PAC\nEndorsed by the Bossier Parish Republican Party\nPerfect 100% voting record with Louisiana Right to LIfe\nPerfect 100% voting record with Louisiana Family Forum\nPerfect 100% voting record with Louisiana Sheriff's and Deputies' Association\n## Join our email List!"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://mikejohnsonforlouisiana.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-10-23",
+    "url": "https://web.archive.org/web/20181023201525/https://www.mikejohnsonforlouisiana.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181023201525/https://www.mikejohnsonforlouisiana.com/",
+     "original": "https://www.mikejohnsonforlouisiana.com/",
+     "date": "2018-10-23",
+     "title": "Home - Mike Johnson for Louisiana",
+     "text": "## About Mike Johnson\nMike is a dedicated husband and father of four, as well as a constitutional law attorney who has devoted his life and career to fighting for the fundamental freedoms and traditional values that have always been a priority to the people of Louisiana.\n## IN THE NEWS\nAhead of the Nov. 6 elections, northwest Louisiana’s representative in Washington DC, Mike Johnson, said Americans are experiencing an “extraordinary time in the nation’s politics.” Although Johnson (LA-04) is running for re-election in November, he looked ahead to when the dust settles in January 2019. He noted that Louisiana is in position to have a … Continue reading Congressman Mike Johnson says Louisiana positioned for great things in 2019\nThe six sitting Louisiana congressmen are “positioned really well to have a lot of influence in the next Congress,” U.S. Rep. Mike Johnson said Tuesday. Johnson, R-Benton, told the American Press editorial board that House Majority Whip Steve Scalise, R-Jefferson, has a “very good chance” of becoming the next speaker of the House if the … Continue reading Johnson: Louisiana could have influence in next Congress"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017161532/https://www.mikejohnsonforlouisiana.com/issues/",
+     "original": "https://www.mikejohnsonforlouisiana.com/issues/",
+     "date": "2018-10-17",
+     "title": "Issues - Mike Johnson for Louisiana",
+     "text": "## PROVEN FIGHTER IN WASHINGTON\nAfter serving just one term, Mike is already being recognized in Congress as one of the leading defenders of our fundamental freedoms, traditional values and conservative economic principles. He is an unusually effective advocate for the hardworking people of Louisiana’s Fourth District, and has held nearly 40 town hall meetings, met with thousands across the region, and resolved hundreds of constituent casework issues since taking office.\n## A RECORD of PRINCIPLED LEADERSHIP\n- RESULTS FOR OUR ECONOMY: Mike has fought for lower taxes and less bureaucracy, leading to an increase in pay for over 90% of American workers, record low unemployment, more jobs and more opportunity for\n- RESULTS FOR OUR VALUES: Mike has fought for and achieved landmark victories for life, liberty, faith, freedom, and the rule of law, and been recognized as Louisiana’s most conservative member in Congress.\n- RESULTS FOR OUR TROOPS: Mike has fought for critical funding for Barksdale AFB and Ft. Polk JRTC, including a 2.4% pay raise for our men and women in uniform.\n## KEEPING his CAMPAIGN PROMISES\n- ENDING crony capitalism and restoring a free market with integrity and greater opportunity for all Americans.\n- STRENGTHENING our military and HONORING our veterans.\n- DEFENDING our religious liberty and ADVANCING a culture that recognizes the sanctity of every human life.\n- PROTECTING and preserving our 2nd Amendment rights UNLEASHING our energy and manufacturing sectors for greater economic opportunity.\n- RESTORING and improving our roads and infrastructure."
+    },
+    {
+     "url": "https://web.archive.org/web/20180130161945/http://www.mikejohnsonforlouisiana.com:80/proven_record",
+     "original": "http://www.mikejohnsonforlouisiana.com:80/proven_record",
+     "date": "2018-01-30",
+     "title": "Proven Record - Mike Johnson for Congress",
+     "text": "## Proven Record\nEndorsed by Lt. Gov. Billy Nungesser\nEndorsed by U.S. Senator David Vitter\nEndorsed by Former Congressman Jim McCrery\nEndorsed by the Webster Parish Republican Party\nEndorsed by the Caddo Parish Republican Party\nEndorsed by the DeSoto Parish Republican Party\nEndorsed by the St. Landry Parish Republican Party\nEndorsed by Allen Parish Sheriff – Doug Hebert\nEndorsed by Beauregard Parish Sheriff – Ricky Moss\nEndorsed by Bienville Parish Sheriff – John Ballance\nEndorsed by Bossier Parish Sheriff – Julian Whittington\nEndorsed by Caddo Parish Sheriff – Steve Prator\nEndorsed by Claiborne Parish Sheriff –Ken Bailey\nEndorsed by DeSoto Parish Sheriff – Rodney Arbuckle\nEndorsed by Sabine Parish Sheriff – Ronny Richardson\nEndorsed by St. Landry Parish Sheriff – Bobby Guidroz\nEndorsed by Red River Parish Sheriff – Glen Edwards\nEndorsed by Vernon Parish Sheriff – Sam Craft\nEndorsed by Webster Parish Sheriff – Gary Sexton\nEndorsed by Union Parish Sheriff – Dusty Gates\nEndorsed by FreedomWorks\nEndorsed by the Home School Legal Defense Association\nEndorsed by the Motorcycle Rider Foundation PAC\nEndorsed by the Associated Builders and Contractors PAC\nDo you like this page?\n## Join our email List!\nStay up to date with our campaign to bring principled, conservative leadership to Washington. Join our email list today."
+    },
+    {
+     "url": "https://web.archive.org/web/20181017182852/https://www.mikejohnsonforlouisiana.com/issues/embed/",
+     "original": "https://www.mikejohnsonforlouisiana.com/issues/embed/",
+     "date": "2018-10-17",
+     "title": "Issues - Mike Johnson for Louisiana",
+     "text": "On The Issues PROVEN FIGHTER IN WASHINGTON After serving just one term, Mike is already being recognized in Congress as one of the leading defenders of our fundamental freedoms, traditional values and conservative economic principles. He is an unusually effective advocate for the hardworking people of Louisiana’s Fourth District, and has held nearly 40 town … Continue reading Issues\n## HTML Embed\nCopy and paste this URL into your WordPress site to embed\nCopy and paste this code into your site to embed"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://mikejohnsonforlouisiana.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-01",
+    "url": "https://web.archive.org/web/20201101030502/https://mikejohnsonforlouisiana.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201101030502/https://mikejohnsonforlouisiana.com/",
+     "original": "https://mikejohnsonforlouisiana.com/",
+     "date": "2020-11-01",
+     "title": "Home - Mike Johnson for Louisiana",
+     "text": "## About Mike Johnson\nMike is a dedicated husband and father of four, as well as a constitutional law attorney who has devoted his life and career to fighting for the fundamental freedoms and traditional values that have always been a priority to the people of Louisiana.\n## IN THE NEWS\nBOSSIER, La. – More than $2.2 million in federal grants to improve telemedicine and distance learning is headed to Louisiana, U.S. Rep. Mike Johnson announced Thursday. These investments, administered through the U.S. Department of Agriculture (USDA), are awarded to the following: Sabine Parish School Board – $864,881 This Rural Development investment will be used to … Continue reading Sabine schools get federal funds to improve distance learning\nU.S. Representative Mike Johnson (LA-04) today announced more than $2.2 million in federal grants to improve telemedicine and distance learning for Louisianians in the Fourth Congressional District. These investments, administered through the U.S. Department of Agriculture (USDA), will be used to do the following: Improve distance learning for Science, Technology, Engineering and Math (STEM) courses … Continue reading Hospital receives part of $2.2M grant\nBOSSIER, La. – U.S. Representative Mike Johnson (LA-04) today announced more than $2.2 million in federal grants to improve telemedicine and distance learning for Louisianians in the Fourth Congressional District. These investments, administered through the U.S. Department of Agriculture (USDA), will be used to do the following: Improve distance learning for Science, Technology, Engineering and … Continue reading JOHNSON ANNOUNCES MORE THAN $2.2 MILLION IN GRANTS TO IMPROVE TELEMEDICINE AND DISTANCE LEARNING OPPORTUNITIES FOR LOUISIANIANS"
+    },
+    {
+     "url": "https://web.archive.org/web/20200711064443/https://www.mikejohnsonforlouisiana.com/issues/",
+     "original": "https://www.mikejohnsonforlouisiana.com/issues/",
+     "date": "2020-07-11",
+     "title": "Issues - Mike Johnson for Louisiana",
+     "text": "## PROVEN FIGHTER IN WASHINGTON\nAfter serving just one term, Mike is already being recognized in Congress as one of the leading defenders of our fundamental freedoms, traditional values and conservative economic principles. He is an unusually effective advocate for the hardworking people of Louisiana’s Fourth District, and has held nearly 40 town hall meetings, met with thousands across the region, and resolved hundreds of constituent casework issues since taking office.\n## A RECORD of PRINCIPLED LEADERSHIP\n- RESULTS FOR OUR ECONOMY: Mike has fought for lower taxes and less bureaucracy, leading to an increase in pay for over 90% of American workers, record low unemployment, more jobs and more opportunity for\n- RESULTS FOR OUR VALUES: Mike has fought for and achieved landmark victories for life, liberty, faith, freedom, and the rule of law, and been recognized as Louisiana’s most conservative member in Congress.\n- RESULTS FOR OUR TROOPS: Mike has fought for critical funding for Barksdale AFB and Ft. Polk JRTC, including a 2.4% pay raise for our men and women in uniform.\n## KEEPING his CAMPAIGN PROMISES\n- ENDING crony capitalism and restoring a free market with integrity and greater opportunity for all Americans.\n- STRENGTHENING our military and HONORING our veterans.\n- DEFENDING our religious liberty and ADVANCING a culture that recognizes the sanctity of every human life.\n- PROTECTING and preserving our 2nd Amendment rights UNLEASHING our energy and manufacturing sectors for greater economic opportunity.\n- RESTORING and improving our roads and infrastructure."
+    }
+   ],
+   "unread": [
+    "the list of mikejohnsonforlouisiana.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

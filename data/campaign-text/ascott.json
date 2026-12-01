@@ -2,16 +2,79 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "ascott",
  "name": "Austin Scott",
- "built": "2026-11-27",
+ "built": "2026-11-30",
  "sites": [
   "https://www.scottforga.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.scottforga.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-10-19",
+    "url": "https://web.archive.org/web/20161019164248/http://scottforga.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161019164248/http://scottforga.com/",
+     "original": "http://scottforga.com/",
+     "date": "2016-10-19",
+     "title": "Austin Scott",
+     "text": "## Austin Scott is a committed conservative representing our Georgia values and free market principles in Congress. Together, we can protect the personal freedoms, individual liberties, and economic opportunities of the next generation.\nAustin resides in Tifton, GA with his wife Vivien, their son Wells and daughter Gabriela.\nHis experience ranges from the cattle farm to the board room–and he has an agenda to strengthen local businesses and benefit Georgia families.\nHe proudly represents Georgia’s 8th Congressional District and serves on the House Armed Services Committee and the Agriculture Committee.\nHe graduated from the University of Georgia and spent 20 years running his own small business. He supports limited government, small business job growth, a strong national defense, and a healthy agricultural economy.\n“Once he makes a commitment, his word is his bond.”\n- National Rifle Association\n- National Right to Life\n- Citizens Against Government Waste"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.scottforga.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-10-23",
+    "url": "https://web.archive.org/web/20181023200708/http://scottforga.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181023200708/http://scottforga.com/",
+     "original": "http://scottforga.com/",
+     "date": "2018-10-23",
+     "title": "Austin Scott",
+     "text": "## Austin Scott is a committed conservative representing our Georgia values and free market principles in Congress. Together, we can protect the personal freedoms, individual liberties, and economic opportunities of the next generation.\nAustin resides in Tifton, GA with his wife Vivien, their son Wells and daughter Gabriela.\nHis experience ranges from the cattle farm to the board room–and he has an agenda to strengthen local businesses and benefit Georgia families.\nHe proudly represents Georgia’s 8th Congressional District and serves on the House Armed Services Committee and the Agriculture Committee.\nHe graduated from the University of Georgia and spent 20 years running his own small business. He supports limited government, small business job growth, a strong national defense, and a healthy agricultural economy.\n“Once he makes a commitment, his word is his bond.”\n- National Rifle Association\n- National Right to Life\n- Citizens Against Government Waste"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.scottforga.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-01",
+    "url": "https://web.archive.org/web/20201101022548/http://scottforga.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201101022548/http://scottforga.com/",
+     "original": "http://scottforga.com/",
+     "date": "2020-11-01",
+     "title": "Austin Scott",
+     "text": "## Austin Scott is a committed conservative representing our Georgia values and free market principles in Congress. Together, we can protect the personal freedoms, individual liberties, and economic opportunities of the next generation.\nAustin resides in Tifton, GA with his wife Vivien, their son Wells and daughter Gabriela.\nHis experience ranges from the cattle farm to the board room–and he has an agenda to strengthen local businesses and benefit Georgia families.\nHe proudly represents Georgia’s 8th Congressional District and serves on the House Armed Services Committee and the Agriculture Committee.\nHe graduated from the University of Georgia and spent 20 years running his own small business. He supports limited government, small business job growth, a strong national defense, and a healthy agricultural economy.\n“Once he makes a commitment, his word is his bond.”\n- National Rifle Association\n- National Right to Life\n- Citizens Against Government Waste"
+    }
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

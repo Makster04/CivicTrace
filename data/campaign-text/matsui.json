@@ -2,16 +2,88 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "matsui",
  "name": "Doris O. Matsui",
- "built": "2026-11-26",
+ "built": "2026-11-30",
  "sites": [
   "https://www.matsuiforcongress.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.matsuiforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-11-06",
+    "url": "https://web.archive.org/web/20161106001305/http://www.matsuiforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161106001305/http://www.matsuiforcongress.com/",
+     "original": "http://www.matsuiforcongress.com/",
+     "date": "2016-11-06",
+     "title": "Doris Matsui",
+     "text": "## About Congresswoman Doris Matsui\nCongresswoman Doris Matsui has been the U.S. Representative for California’s 6th Congressional District since 2005. As a Member of Congress, Doris works to ensure that the voices of her district’s constituents are heard in Congress, and fights for the needs of the Sacramento region.\nShe represents the issues that are important to all in the region, including creating jobs, improving economic security for working families, ensuring access to affordable, quality health care and education, supporting our seniors,\nand improving the Sacramento region’s flood protection and transportation infrastructure.\n## Join the campaign!\nClick to contribute to Doris' re-election campaign. Together, let's return Congress to the productive, constructive legislative body we all know it can be.\nGrassroots supporters are the heart and soul of this campaign. Click to get involved today and help Doris win re-election on November 4th.\n## About\nCongresswoman Doris Matsui's works for the people of California’s 6th Congressional District. She focuses on issues such as creating jobs, ensuring access to high quality health care, preserving Social Security and Medicare, bringing our troops home, funding our schools, and responding to climate change.\n## Doris Matsui For Congress Releases First TV/Digital Ad of 2016 Congressional District 6 Campaign\nSacramento, CA -- Today, Matsui for Congress began airing its first television and online digital ad as U.S. Representative Doris Matsui seeks re-election to represent the people in California’s 6th Congressional District.\n## Matsui, Influential Leaders Praise Hillary Clinton's New National Service Plan\n“Hillary Clinton’s plan for a National Service Reserve demonstrates her commitment to our next generation of leaders. Since the creation of AmeriCorps 20 years ago...I have seen how it has positively shaped communities. Hillary’s plan to significantly expand AmeriCorps will give more young people the opportunity to serve and carry on the spirit of service.” – Congresswoman Doris Matsui\n## Matsui to Join Leader Pelosi, Democratic Women of the House, in Address to Democratic National Convention\nThe Democratic National Convention Committee has announced that Congresswoman Doris Matsui will join House Democratic Leader Nancy Pelosi, and the Democratic Women of the House, to address the Democratic National Convention on Tuesday, July 26."
+    }
+   ],
+   "unread": [
+    "the list of matsuiforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.matsuiforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-01",
+    "url": "https://web.archive.org/web/20181101143151/http://www.matsuiforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181101143151/http://www.matsuiforcongress.com/",
+     "original": "http://www.matsuiforcongress.com/",
+     "date": "2018-11-01",
+     "title": "Doris Matsui",
+     "text": "## About Congresswoman Doris Matsui\nCongresswoman Doris Matsui has been the U.S. Representative for California’s 6th Congressional District since 2005. As a Member of Congress, Doris works to ensure that the voices of her district’s constituents are heard in Congress, and fights for the needs of the Sacramento region.\nShe represents the issues that are important to all in the region, including creating jobs, improving economic security for working families, ensuring access to affordable, quality health care and education, supporting our seniors,\nand improving the Sacramento region’s flood protection and transportation infrastructure.\n## Join the campaign!\nClick to contribute to Doris' re-election campaign. Together, let's return Congress to the productive, constructive legislative body we all know it can be.\nGrassroots supporters are the heart and soul of this campaign. Click to get involved today and help Doris win re-election on November 6th.\n## About\nCongresswoman Doris Matsui's works for the people of California’s 6th Congressional District. She focuses on issues such as creating jobs, ensuring access to high quality health care, preserving Social Security and Medicare, bringing our troops home, funding our schools, and responding to climate change."
+    }
+   ],
+   "unread": [
+    "the list of matsuiforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.matsuiforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-10-09",
+    "url": "https://web.archive.org/web/20201009055939/http://www.matsuiforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201009055939/http://www.matsuiforcongress.com/",
+     "original": "http://www.matsuiforcongress.com/",
+     "date": "2020-10-09",
+     "title": "Doris Matsui",
+     "text": "## About Congresswoman Doris Matsui\nCongresswoman Doris Matsui has been the U.S. Representative for California’s 6th Congressional District since 2005. As a Member of Congress, Doris works to ensure that the voices of her district’s constituents are heard in Congress, and fights for the needs of the Sacramento region.\nShe represents the issues that are important to all in the region, including creating jobs, improving economic security for working families, ensuring access to affordable, quality health care and education, supporting our seniors,\nand improving the Sacramento region’s flood protection and transportation infrastructure.\n## Join the campaign!\nClick to contribute to Doris' re-election campaign. Together, let's return Congress to the productive, constructive legislative body we all know it can be.\nGrassroots supporters are the heart and soul of this campaign. Click to get involved today and help Doris win re-election on November 6th.\n## About\nCongresswoman Doris Matsui's works for the people of California’s 6th Congressional District. She focuses on issues such as creating jobs, ensuring access to high quality health care, preserving Social Security and Medicare, bringing our troops home, funding our schools, and responding to climate change."
+    }
+   ],
+   "unread": [
+    "the list of matsuiforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

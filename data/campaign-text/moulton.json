@@ -2,16 +2,119 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "moulton",
  "name": "Seth Moulton",
- "built": "2026-11-27",
+ "built": "2026-11-30",
  "sites": [
   "https://www.sethmoulton.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.sethmoulton.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-11-02",
+    "url": "https://web.archive.org/web/20161102032844/http://www.sethmoulton.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161102032844/http://www.sethmoulton.com/",
+     "original": "http://www.sethmoulton.com/",
+     "date": "2016-11-02",
+     "title": "Seth Moulton for Congress",
+     "text": "## Latest News\nLatest piece of bile from Donald Trump is personal\nWashington, D.C. -- Congressman Seth Moulton (D-MA), a Marine veteran who served four tours of duty in Iraq, released the following statement in response to Donald Trump's latest outrageous statement, this time praising Saddam Hussein:\nBy Seth Moulton, June 23 2016 Op-Ed for The Washington Post Losing a friend in war is always hard. Losing a friend to a battle we already fought and won is worse. That's how my close friend Lt. Col. Ehab Hashem Moshen was killed recently by the Islamic State near...\nCongressman Seth Moulton released the following statement regarding Secretary Hillary Clinton's foreign policy address that was delivered today in San Diego, California:\n\"The differences between Secretary Clinton and Donald Trump are stark. Donald Trump's foreign policy ideas are reckless, morally corrupt, and contradict our fundamental values as Americans.\nAs the 2016 commercial fishing season gets underway, I'd like to share some recent accomplishments that demonstrate my commitment to stand up for our fishermen and our coastal communities.\n## Connect with Seth"
+    },
+    {
+     "url": "https://web.archive.org/web/20161028235109/http://www.sethmoulton.com/issues",
+     "original": "http://www.sethmoulton.com/issues",
+     "date": "2016-10-28",
+     "title": "Issues - Seth Moulton for Congress",
+     "text": "## Issues\nI have always felt lucky to come from northeastern Massachusetts—and I am lucky to represent the people I live and grew up with in Congress. We’re a district of vibrant small towns and family-run businesses with revolutionary history from the 18th century and revolutionary innovation in the 21st. I’m proud to have been born and raised here, and to have lived in the sixth district most of my life—and I believe we ought to be proud of the representative we send to Washington.\nThroughout my life, I’ve always been a fixer and a builder. From working blue collar jobs throughout high school and college to spending four tours in Iraq trying to rebuild a country, fix a broken government, and build a democracy, I have always been someone willing to tackle the tough work required to build a better future.\nWhen I look at America today, it’s hard to see anything that’s as broken as our Congress. It’s a place where I believe I can make a difference—where the pragmatic leadership I learned in my four deployments during the war can contribute to the solutions we desperately need. The Marines in my platoon came together from across the country, with many different backgrounds and beliefs, yet we all rose above those differences to do what is best for America. And when we partnered with Iraqi political and military leaders, we worked across even deeper cultural divides to achieve goals larger than ourselves. We didn’t worry about our own agendas—we put the country first, focused on the mission, and worked as hard as we could. We need that spirit in Washington.\nI believe in America’s future, and I’m not cynical about our ability to have true leadership in Congress. I want our country and our district to live up to the fullest measures of their potential—and I want to help provide the leadership that gets us there. I’ve seen people come together to succeed in too many difficult situations to lose faith in our ability to meet our biggest challenges.\nI've got a comprehensive plan for the 6th district. You can read it all here, and learn about some of my specific issue positions below.\nISIS presents a clear threat to American interests and American national security. They have killed Americans abroad, and made clear their desire to attack Americans here at home. ISIS is an evil organization and our policy should be to defeat them. However, that does not mean we should use American ground troops.\nCongress is failing our veterans. As a veteran myself, I see it firsthand. We have never had fewer veterans in Congress in our nation’s history, so it’s not surprising that so few Members of Congress understand the urgency of the problem. We can’t solve these problems overnight, but with the right leadership we can begin to fix the system and give veterans the opportunities they have earned.\nLike millions of Americans, I'm still paying student loan bills every month. I understand firsthand the challenges that come with college debt. I will work to lower both student loan interest rates and tuition costs for today’s college students, so the next generation is not burdened by a mountain of college loan debt.\nOf the 109 firearm laws passed in state legislatures in the year following the Newtown shooting, 70 of the new laws eased restrictions on gun usage and availability. We need common-sense, bipartisan gun reform. Universal background checks and No Fly, No Buy.\nSocial Security is one of our greatest achievements of the last century, and a contract between generations that we must honor. However, the current system is threatened because it does not cope with ongoing demographic changes. As our population ages, we need to support those seniors that paid into the system and ensure that future generations also benefit. That's why we need to eliminate the payroll tax cap.\nCongress needs to create the economic environment to spur growth and create new jobs. Instead, today’s Congress is standing in the way and standing by—standing in the way of job growth with partisan gridlock and taxes that hurt small businesses, and standing by as the middle class gets squeezed.\nI believe fundamentally in a woman’s right to make her own health care decisions, and I do not believe the government should come between a woman and her doctor. I will stand up to extremists in Congress who want to restrict women's rights.\nAs someone with experience in health care, I believe better health care is not just a right, but also smart policy—good health care means better lives, stronger communities, and economic innovation. America spends 52% more per capita on health care than any other country in the world, and yet we rank 12th in health care results. Better health care policy should improve both—improving outcomes across the board, for everyone in America, while also reducing costs and inefficiencies.\nEquality is the civil rights fight of our generation. My brother is gay, and it’s fundamentally wrong that he and I don’t share the same rights just because of who he is.\nThe United States is a nation of immigrants, and our country thrives off the diverse backgrounds of its citizens. While the entry of undocumented immigrants presents a challenge to our nation’s Border Patrol, it is critical that blocking illegal immigration not come at the cost of hampering the healthy, legal immigrants who continue to grow our economy, create jobs (immigrants are twice as likely to start new businesses), and make our country strong.\nThe role of Congress is to protect American citizens, our economy, and our resources. Congress needs firm leadership to lessen GHG emissions and to hold private companies accountable for environmental degradation while still encouraging economic growth. With the proper structures and incentives, businesses should be advocates for environmental stewardship and innovation, not opponents.\nI will support expanding the frequency and speed of commuter rail service, to attract more passengers and reduce its environmental impact, by converting it to electric-powered trains. Most modern commuter rail systems worldwide use electric trains, but the MBTA still uses diesel locomotives. Electric trains have faster acceleration, so trip times can be up to 30% faster. They also can be split into shorter trains, making it economical to operate frequent all-day services, every 10 or 15 minutes, more like the T in Boston. Together, these changes can double ridership. Electric trains are quieter and they do not emit any fumes.\nWe’ve got a big problem in America today. Corporations and special interests think they can buy support in Congress with massive secret contributions. The sad thing is, they’re right. In the wake of Citizens United, special interests have spent hundreds of millions of dollars trying to cheat the system and manipulate Congress. That's not good for democracy, and it's not good for getting things done. If we want to fix Congress, we have to get rid of special interest money and the politicians it has bought.\nNowhere has the government’s private-public partnership efforts yielded more progress than scientific research. From the early days of Silicon Valley to the ongoing work of DARPA, federal efforts have allowed scientific research to flourish. I studied physics in college and worked in a lab dependent on federal grants for the important research we did. It is critical that we leverage the scale of government to protect and advance the sciences. Scientific research is an investment in our economy and an investment in our future.\nAlzheimer’s Disease is one of the greatest health care challenges we face as a nation. We have a moral obligation to care for the Baby Boomers who will be disproportionately afflicted with the disease, and we have an economic responsibility to address the tremendous burden it puts on our country. Yet to date, our spending on research and treatment has been paltry at best. Alzheimer’s is also an issue that is deeply personal to me. My grandmother developed Alzherimer’s at only 63, and I had to grow up watching her slowly deteriorate.\nI have always felt lucky to come from northeastern Massachusetts—and I would be lucky to represent the people I live and grew up with in Congress. We’re a district of vibrant small towns and family-run businesses, Revolutionary history from the 18th century and revolutionary innovation in the 21st. I’m proud to have been born and raised here, and to have lived in the sixth district most of my life—and I believe we ought to be proud of the representative we send to Washington. I've got a comprehensive plan for the 6th district.\nSeth Moulton believes that service to our nation and to our community is important. I agree and am signing his petition - please join me.\nDo you like this page?"
+    },
+    {
+     "url": "https://web.archive.org/web/20161028235130/http://www.sethmoulton.com/seth_moulton_statement_on_hillary_clinton_foreign_policy_address",
+     "original": "http://www.sethmoulton.com/seth_moulton_statement_on_hillary_clinton_foreign_policy_address",
+     "date": "2016-10-28",
+     "title": "Seth's statement on Hillary Clinton's Foreign Policy Address - Seth Moulton for Congress",
+     "text": "## Seth's statement on Hillary Clinton's Foreign Policy Address\nPosted by Garrett Law 741.20pc on June 02, 2016\nCongressman Seth Moulton released the following statement regarding Secretary Hillary Clinton's foreign policy address that was delivered today in San Diego, California:\n\"The differences between Secretary Clinton and Donald Trump are stark. Donald Trump's foreign policy ideas are reckless, morally corrupt, and contradict our fundamental values as Americans.\n\"If President, Trump has said he would allow more countries to get nuclear weapons, have the U.S. back out of NATO, and kill innocent family members of terrorist fighters. These policies would abandon our allies and create more terrorists, putting our national security at risk and our troops on the front lines in greater danger.\n\"Secretary Clinton has the experience and vision to keep our country safe and lead our country as we confront a challenging world.\"\n## Hillary Clinton Delivers Major National Security Address\nIn a major speech on Thursday, June 2, Hillary Clinton painted a clear picture for the American people of the choice they will face this November -- a choice between steady, principled American leadership, and a dangerously uncertain future governed by an unprepared, misguided and temperamentally unfit commander-in-chief.\nDo you like this post?\n## Connect with Seth"
+    },
+    {
+     "url": "https://web.archive.org/web/20161028235118/http://www.sethmoulton.com/vets-issues-team",
+     "original": "http://www.sethmoulton.com/vets-issues-team",
+     "date": "2016-10-28",
+     "title": "Veterans for Seth - Seth Moulton for Congress",
+     "text": "## Join with other Vets to show you support Seth Moulton\nImproving health care for veterans is a top priority for Seth Moulton. As a Marine, he served four tours of duty in Iraq. In a remarkable sign of his dedication to the issue, Seth chose to forego his Congressional health care and is getting all of his care at the VA.\nIn his first year as a Congressman, Seth introduced 5 bills to improve Veterans health care. The first 4 are part of the VETS package, and are aimed at improving VA training programs. The 5th is the Faster Care for Vets Act, which would make it much easier to schedule appointments at the VA.\nIt will take a lot of work to get even common-sense legislation passed, but by finding common sense solutions and working together, we will make progress.\nAdd your name below to join the Veterans for Seth Moulton action team.\n586 your names\n## Will you sign?\nLike this to spread the word:"
+    }
+   ],
+   "unread": [
+    "the list of sethmoulton.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.sethmoulton.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-02",
+    "url": "https://web.archive.org/web/20181102170737/https://sethmoulton.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181102170737/https://sethmoulton.com/",
+     "original": "https://sethmoulton.com/",
+     "date": "2018-11-02",
+     "title": "Seth Moulton for Congress",
+     "text": "Seth Moulton is Democrat and a veteran now serving in Congress. In Iraq he saw problems and solved them, no excuses. He’s doing the same to bring a new generation of leadership to Washington."
+    }
+   ],
+   "unread": [
+    "the list of sethmoulton.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.sethmoulton.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-03",
+    "url": "https://web.archive.org/web/20201103211635/https://sethmoulton.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201103211635/https://sethmoulton.com/",
+     "original": "https://sethmoulton.com/",
+     "date": "2020-11-03",
+     "title": "Seth Moulton for Congress",
+     "text": "## Seth Moulton is working to put people over politics, ensure that every American has the opportunity to succeed, and tackle the towering challenges of today and tomorrow.\nJoin Team Moulton.\nSeth Moulton is Democrat and a veteran now serving in Congress. In Iraq he saw problems and solved them, no excuses. He’s doing the same to bring a new generation of leadership to Washington."
+    },
+    {
+     "url": "https://web.archive.org/web/20191019052554/https://sethmoulton.com/results",
+     "original": "https://sethmoulton.com/results",
+     "date": "2019-10-19",
+     "title": "Results — Seth Moulton for Congress",
+     "text": "## Learn what Seth has accomplished each year in Congress\nSeth and his team are delivering results for Massachusetts families — and for hardworking Americans across the country. After his first term, Seth was rated the most effective freshman Democrat lawmaker by the Center for Effective Lawmaking, and he hasn't slowed down. Click on the links below to learn about some of Seth's accomplishments each year in Congress:"
+    }
+   ],
+   "notSaved": [
+    "https://sethmoulton.com/priorities"
+   ],
+   "unread": [
+    "the list of sethmoulton.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",
@@ -158,6 +261,20 @@
      "date": "2026-11-03",
      "title": "Putting Working Families First | Seth Moulton for Massachusetts",
      "text": "## Putting Working Families First\nMassachusetts has some of the highest childcare costs in the country. Parents have enough on their plates without being squeezed by the skyrocketing cost of raising children while also caring for aging grandparents.\n- Increased Funding for Childcare : We should be expanding the childcare workforce, paying childcare workers more, and building new childcarecenters. Parking lot attendants often get paid more to watch cars than childcare workers get paid to take care of our children. We should also make it possible to co-locate childcare and senior care facilities.\n- Support for Full-year Head Start : Every child deserves the opportunity for success, and yet about 20% of Head Start staff positions nationwide were recently vacant due to low pay. I have fought to secure millions in federal funding for Lynn’s Head Start campus—creating 15 new classrooms and space for hundreds of children in a model of year-round early education that strengthens families.\n- Expanded Child Tax Credit : The CTC cuts child poverty and provides peace of mind to parents. We should make permanent the improved child tax credit that was passed during the pandemic despite repeated Republican efforts to cut it.\n- Expanded Vocational Ed: Cover GED and trade school feesand greatly expand apprenticeship programs.The skills needed for careers that last a lifetime will change over time. A lifetime of learning must not only be accessible but rewarding. Pell Grants also need to help young people cover the actual cost of getting an education today.\n- Support Job and Manufacturing Training : I helped bring together GE, labor, and educators to launch a nearly $8 million investment in Lynn’s E-Team machinist training initiative. Together, we can build an expanded pipeline for high-skill, high-wage jobs in advanced manufacturing and deliver lasting results in job placement, wage growth, and opportunity for working families.\n## Let’s change the game, together. Power our momentum today:"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103081505/https://sethmoulton.com/issue/fighting-back-against-trumps-war-on-americans/",
+     "original": "https://sethmoulton.com/issue/fighting-back-against-trumps-war-on-americans/",
+     "date": "2026-11-03",
+     "title": "Fighting Back Against Trump's War on Americans | Seth Moulton for Massachusetts",
+     "text": "## Fighting Back Against Trump’s War on Americans\nWe need to stop Donald Trump in his tracks. These are some things Democrats can do to fight MAGA harder:\n- No Troops in Cities: Hard line. Amend the Insurrection Act to prohibit the use of federal military forces in civilian areas for political gain.\n- No Masks for ICE: I never wore a mask when people were shooting at me in the Marines. Our police officers don’t wear masks on patrol. I will fight to require ICE and other federal officers to stop being cowards and show who they are — no secret police.\n- Defend Education and Free Thought: The First Amendment is more important than the Second. We need to team up with Republicans whose schools are being threatened by the Trump Administration as well.\n- Fight for Unity: It’s not enough just to oppose Trump. Democrats should be the party of American values: freedom, truth, justice, and inclusive politics. I have always championed national service (e.g. AmeriCorps and Peace Corps) but we should renew our commitment to bring Americans together through service while also building community resilience. Trump is against all of this, so standing up to the Trump Administration requires working across the aisle.\n## Let’s change the game, together. Power our momentum today:"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103081535/https://sethmoulton.com/issue/healthcare-that-works-for-people-not-corporations/",
+     "original": "https://sethmoulton.com/issue/healthcare-that-works-for-people-not-corporations/",
+     "date": "2026-11-03",
+     "title": "Healthcare That Works for People, Not Corporations | Seth Moulton for Massachusetts",
+     "text": "## Healthcare That Works for People, Not Corporations\nMassachusetts communities have seen firsthand what happens when investors take over running our nursing homes and hospitals. The private equity industry gutted Steward Health Care and left the system bankrupt. The closures in Dorchester and Ayer didn’t just eliminate buildings, they ripped out critical lifelines. That’s what happens when profit comes before patients.\nBut I’ve also experienced one-size-fits-all government healthcare firsthand because I made a commitment, when I got elected, to continue my care at the VA. That’s why I still support President Obama’s plan for a strong public option, one that can actually compete with private insurers and drive down costs for families.\nHealthcare is a human right. We need a public option, not a private equity option.\n- Create a National Public Option health care plan that competes directly with private insurers and lowers premiums for everyone. Recruit the best doctors and managers to run it, and learn from all the VA’s mistakes.\n- Ban Leveraged Buyouts of hospitals and essential healthcare providers by private equity and hedge funds. Private-equity hospitals have lower survival rates.\n- Establish an Extended Exit Liability for Private Equity : This will claw back profits when investors bankrupt hospitals or abandon care.\n## Let’s change the game, together. Power our momentum today:"
     }
    ],
    "unread": [

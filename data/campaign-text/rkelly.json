@@ -2,17 +2,122 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "rkelly",
  "name": "Robin L. Kelly",
- "built": "2026-11-27",
+ "built": "2026-11-30",
  "sites": [
   "https://www.robinkellyforcongress.com/",
   "https://robinforsenate.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.robinkellyforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-10-13",
+    "url": "https://web.archive.org/web/20161013125122/http://www.robinkellyforcongress.com:80/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161013125122/http://www.robinkellyforcongress.com:80/",
+     "original": "http://www.robinkellyforcongress.com:80/",
+     "date": "2016-10-13",
+     "title": "www.robinkellyforcongress.com",
+     "text": "## Selecting a Custom\nChoosing to have a custom-built home is an exciting but sometimes frightening experience. Will you put your dream home in reliable hands? Ultimately, you'll want a contractor who can deliver aesthetic appeal as well as quality results all around. Try following these guidelines to get started.\n## Do Your Homework\nTake all the time you need to select the right custom home builder for your project. After all, there can only be one right choice; a contractor you can work with. The home construction company you hire must bring to the table a level of expertise, commitment, and impeccable attention to detail that you and your hard-earned money deserve.\n## Vet the Experts\nNext, you need a custom home builder who demonstrates a high level of integrity. Are they recognized for excellence in their industry? Have their employees received education in the home building arena? You will discover that real professionals regularly attend seminars and trade shows to continually expand their knowledge of modern construction.\n## Confirm Project Management\nConstruction projects can lead to customer dissatisfaction when the custom home builder doesn't manage the project properly. They must plan for and successfully oversee all aspects of the project, from hiring subcontractors and adjusting timelines to compliance with government regulations and staying within the stated budget."
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://robinforsenate.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-03-07",
+    "url": "https://web.archive.org/web/20160307191623/http://robinforsenate.com/"
+   },
+   "pages": [],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.robinkellyforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-01",
+    "url": "https://web.archive.org/web/20181101120318/http://www.robinkellyforcongress.com:80/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181101120318/http://www.robinkellyforcongress.com:80/",
+     "original": "http://www.robinkellyforcongress.com:80/",
+     "date": "2018-11-01",
+     "title": "www.robinkellyforcongress.com",
+     "text": "## Selecting a Custom\nChoosing to have a custom-built home is an exciting but sometimes frightening experience. Will you put your dream home in reliable hands? Ultimately, you'll want a contractor who can deliver aesthetic appeal as well as quality results all around. Try following these guidelines to get started.\n## Do Your Homework\nTake all the time you need to select the right custom home builder for your project. After all, there can only be one right choice; a contractor you can work with. The home construction company you hire must bring to the table a level of expertise, commitment, and impeccable attention to detail that you and your hard-earned money deserve.\n## Vet the Experts\nNext, you need a custom home builder who demonstrates a high level of integrity. Are they recognized for excellence in their industry? Have their employees received education in the home building arena? You will discover that real professionals regularly attend seminars and trade shows to continually expand their knowledge of modern construction.\n## Confirm Project Management\nConstruction projects can lead to customer dissatisfaction when the custom home builder doesn't manage the project properly. They must plan for and successfully oversee all aspects of the project, from hiring subcontractors and adjusting timelines to compliance with government regulations and staying within the stated budget."
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.robinkellyforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-10-26",
+    "url": "https://web.archive.org/web/20201026101443/http://robinkellyforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201026101443/http://robinkellyforcongress.com/",
+     "original": "http://robinkellyforcongress.com/",
+     "date": "2020-10-26",
+     "title": "robinkellyforcongress.com",
+     "text": "## The United States\nFor over two hundred years, people from all around the world dream of coming to the United States\n## Immigration is a Process\nIn order to immigrate to the United States, the right immigration application must be filled out, turned in to the proper authority, and approved. Depending on the reason for immigration, the type of application will vary. For example, a foreigner can apply for a work visa for employment in the U.S., a refugee can ask for protection status within the U.S., or a U.S. citizen can apply to bring a new spouse from a foreign country to the United States.\n## Reasons for Immigration\nWhile the most common reason for immigration is associated with families leaving their homeland and moving to the United States to find a fresh start, there are other reasons to become an immigrant. A U.S. citizen can apply to bring an immediate family relative to the U.S. Work Visas can be obtained for temporary residence in order to work in the U.S., but they are not a substitute for permanent immigration.\n## Immigration Restrictions\nUnfortunately, not all immigration applicants will be accepted to come into the United States. For example, there are limits to how many people from a single country can migrate to the U.S, there is also a limit to how many refugees and asylum seekers the U.S. can accept. If a family member or sponsor is unsure if someone qualifies, an immigration lawyer can help offer advice on how to complete the process.\n## Immigrant vs. Refugee\nA refugee or asylum seeker application will vary differently from a normal immigration application. As a refugee, an application is usually sent from a country acting as a transition from their home country to the United States. As an asylum seeker, an application can be completed at a port of entry to the U.S. or within a year of residing in the U.S. Evidence for the reason why the applicant cannot return to their country must be proven.\n## Complexities of Immigration\nWhile it may sound simple at first glance, the immigration process can become very complicated. A visitor may want to change their visa into an immigration application, or an asylum seeker may reach the U.S. safely but have trouble finding the right application. Each immigration case will be different and approval times may vary, but eventually, citizenship status can be a reality."
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://robinforsenate.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-01",
+    "url": "https://web.archive.org/web/20201101145124/https://www.robinforsenate.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201101145124/https://www.robinforsenate.com/",
+     "original": "https://www.robinforsenate.com/",
+     "date": "2020-11-01",
+     "title": "Robin Kimbrough Hayes for U.S. Senate",
+     "text": "Passion for Tennessee\n## THANK YOU!\nThank you for all of your support over these months. When I started the race, I just wanted to bring hope to the lives of those I met on the journey because we need it. If I brought you joy, hope, and renewed your faith in any way, I won. I am thrilled that Senator-to-be Marquita Bradshaw took the lead, and I have officially endorsed her campaign, and look forward to everyone joining me in supporting her to change the cultural of our nation. Click here for official Press Statement and Endorsement: https://www.robinforsenate.com/press-statement.\nI am glad that I was in the race and my name was on the ballot with Marquita, James, Gary, and Mark, and I found joy on the journey. So many times we see others in the race, whatever it is, and we are on the side-lines saying \"I should have, would have, could have.\" I was overjoyed at the close of the polls that I was there. Run for office, run for your call, run for your life, and just see what might happened.\n## I AM RUNNING AGAIN STAY TUNED FOR 2022\nI will be running for another office in 2022. Stay tuned. To God be the glory! Passion for Tennessee!\n As we affirm the humanity of others, we give ourselves permission to be fully human. Passion for Tennessee. \n— Robin Kimbrough Hayes\nTennessee's official state wildflower is the purple passionflower (Passiflora Incarnata), also known as the maypop, wild apricot, or ocoee by the native Cherokee for whom it was staple food and medicinal plant for thousands of years. The name was given by early Christian missionaries who saw in its design symbols of the Crucifixion - the three crosses, the crown of thorns, nails and cords.\n\"Arise! For this matter is your responsibility, but we will be with you; be courageous and act.” – Ezra 10:4\n## My Platform\nAccess to Quality Healthcare and Resources for All (from the common cold to COVID-19)\nReform the Criminal Justice System\nProactive Gun Reform to Protect the Lives of Children and Victims of Violence\nSupport and protection of families, women and children\nForeign Relations Promoting Peace, Not War\nEnvironmental Justice and Protection for Our Planet\n## COVID-19 Prevention Health and Economic Support\nCOVID-19 is a pandemic spreading across the globe. To prevent the wide-spread of a pandemic in the United States requires proactive steps, including proper funding for the Center for Disease Control to do research on viruses and to conduct other studies necessary to keep our nation healthy and safe."
+    },
+    {
+     "url": "https://web.archive.org/web/20200817062257/https://www.robinforsenate.com/flight-plan",
+     "original": "https://www.robinforsenate.com/flight-plan",
+     "date": "2020-08-17",
+     "title": "Platform — Robin Kimbrough Hayes for U.S. Senate",
+     "text": "Passion for Tennessee\nPlatform — Robin Kimbrough Hayes for U.S. Senate"
+    }
+   ],
+   "unread": [
+    "the list of robinforsenate.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

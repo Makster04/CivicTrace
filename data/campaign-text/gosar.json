@@ -2,16 +2,80 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "gosar",
  "name": "Paul A. Gosar",
- "built": "2026-11-26",
+ "built": "2026-11-30",
  "sites": [
   "https://www.drpaulgosar.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.drpaulgosar.com/",
+   "saved": false,
+   "pages": [],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.drpaulgosar.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-06",
+    "url": "https://web.archive.org/web/20181106123757/http://drpaulgosar.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181106123757/http://drpaulgosar.com/",
+     "original": "http://drpaulgosar.com/",
+     "date": "2018-11-06",
+     "title": "Dr. Paul Gosar for Congress",
+     "text": "Energy and Natural Resources\nImmigration and Border Security\nJobs and the Economy\nMilitary and Veterans\nSanctity of Life\nThose of my siblings who chose to film ads against me are all liberal Democrats who hate President Trump. These disgruntled Hillary supporters are related by blood to me but like leftists everywhere, they put political ideology before family. Lenin, Mao, and Kim Jung Un would be proud.\nIt is unfortunate that my opponent chose to use family political differences to launch attacks on me rather than focusing on the issues. There is a reason he engaged in this shameful attack, it’s that he is wrong on the issues and doesn’t want anyone to focus on his leftist positions.\nNot one of my siblings lives in Arizona and my opponent's policies are out of sync with what Arizona wants and the country needs. I will not be deterred from fighting for our conservative values regardless of these underhanded tactics.\n94,000 Arizonans in my district just voted for me. I got the highest vote total for any congressional House race in Arizona last month.\nYou can’t pick your family. We all have crazy aunts and relatives etc and my family is no different. I hope they find peace in their hearts and let go of all the hate.\nTo the six angry Democrat Gosars—see you at Mom and Dad’s house!\n## Congressman Paul Gosar\nRepresents Arizona’s Fourth Congressional District and is currently serving his fourth term. Prior to being elected to Congress, he had no political experience. After receiving his D.D.S. from Creighton, he went on to open his own dentistry practice, which he owned for 25 years. He has been a resident of rural Arizona for nearly 30 years. Read More →"
+    }
+   ],
+   "notSaved": [
+    "http://drpaulgosar.com/issues"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.drpaulgosar.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-03",
+    "url": "https://web.archive.org/web/20201103180428/https://drpaulgosar.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201103180428/https://drpaulgosar.com/",
+     "original": "https://drpaulgosar.com/",
+     "date": "2020-11-03",
+     "title": "Dr. Paul Gosar for Congress",
+     "text": "A Conservative Voice for Arizona’s 4th Congressional District\nDr. Paul Gosar\n“It is my privilege to be your voice in Congress and I’m proud of the things we’ve done for Arizona.”\nCalling all guys named Bill Barr. Hello? This thing on? Civil rights division? https://t.co/AISebhlxeD\nSo @AdamCrigler flies across the country to vote. The rest of us can at least drive to our nearest poll. #vote… https://t.co/4tKn25uhQd\nThe future of our big beautiful country is at stake tomorrow. Our great President @realDonaldTrump had our back for… https://t.co/7xy7Hk2CtR\nLet’s get @BarnettforAZ to help me and @RepAndyBiggsAZ in Congress. Ruben Gallego is way too left for Arizona. If… https://t.co/xHxAzr4qv1\n@ChairmanAustin @drewsexton23 @zhenryaz"
+    },
+    {
+     "url": "https://web.archive.org/web/20201102023617/https://drpaulgosar.com/issues",
+     "original": "https://drpaulgosar.com/issues",
+     "date": "2020-11-02",
+     "title": "Issues — Dr. Paul Gosar for Congress",
+     "text": "Dr. Gosar on the Issues\n## 2ND AMENDMENT\nOur Constitutional right to keep and bear arms is absolute and I oppose efforts to create a national gun registry and other anti-gun legislation that erodes our gun rights. My strong support of the 2nd Amendment has earned me a career “A” voting record from the NRA and Gun Owners of America.\n## DEBT & SPENDING\nThe U.S. national debt is now more than $22 trillion. Yet, the Federal Government continues to borrow over 40% of every dollar it spends. I will continue to support true spending cuts and a Balanced Budget Amendment to the Constitution, which is why I was named “Hero of the Taxpayer” by Citizens Against Government Waste.\n## ENERGY & natural resources\nAs Chairman of the Congressional Western Caucus and Chairman of the House Subcommittee on Minerals and Energy, I have been a leader in Congress for U.S. energy independence. I’ve also worked tirelessly to open up federal lands in Arizona to reasonable usages for agriculture and natural resource development.\n## healthcare\nObamacare is one of the most costly pieces of big government legislation ever rammed through the Congress and I have voted repeatedly for repeal. I support patient-centered reforms that preserve your right to see the doctor of your choice, protects small businesses, and lowers costs.\n## immigration & border security\nI support President Trump’s border wall and have worked with the Trump Administration to finally address the threats posed by our porous borders. I fought the Obama Administration’s amnesty efforts, including those led by the so-called “Gang of 8,” and continue to be an outspoken leader on border security. I’ve earned an A+ from NumbersUSA and 100% from Federation for American Immigration Reform.\n## infrastructure\nA strong, reliable infrastructure promotes interstate commerce, creates economic growth and prosperity, and creates more jobs and stability for our families. As Co-Chairman of the I-11 Caucus, I have focused on expanding I-11 into a full-blown interstate between Phoenix and Las Vegas, connecting two major metropolitan areas which remain the only major urban areas of their size that remain unlinked.\n## JOBs & economy\nBy cutting red tape and regulations, lowering all taxes, and demanding fair trade policies, we can grow our economy and create better paying jobs. Economic growth originates from the hard-working entrepreneurial spirit of the American people and the best thing we can do to reignite job growth in this country is to get the federal government out of the way. My support for pro-growth policies has earned me a 100% from the National Federation of Independent Business, the Small Business and Entrepreneurship Council, and the Campaign for Working Families.\n## Military & Veterans\nOur nation must honor its commitment to those who have served our country, and to the families of those who’ve made the ultimate sacrifice. This includes making sure we keep our promises with respect to health care and retirement benefits. I will never support harmful cuts to military spending in order to fund costly, liberal, big government programs. I was a leader in exposing the abuses at the VA and helped institute reforms that protect our veterans.\n## NATIONAL DEFENSE\nMaintaining national security is one of the federal government’s primary responsibilities under the Constitution. We must ensure the people of the United States are protected by providing for our common defense. But it’s also important that we not forget our national debt of more than $22 trillion. Congress needs to work with the Pentagon to identify wasteful and duplicative programs that can be consolidated or removed in order to ensure our defense budget is being spent responsibly. My support for a strong national defense earned me a 100% from the American Security Council.\n## RELIGIOUS LIBERTY\nOur core religious freedoms, guarded by the First Amendment, are under assault by progressives and social justice warriors. They want to silence those who embrace traditional values and institute morally-relative policies that tear apart our social fabric. I will continue to staunchly defend our religious liberties which is why I’ve earned a 100% from the Christian Coalition, Concerned Women of America, Eagle Forum, Faith & Freedom Coalition, and the Family Research Council.\n## sanctity of life\nI believe in the sanctity of life and have spent my career protecting the rights of the unborn. But being pro-life is about more than trying to end this tragic practice, which is why I’ve also worked to reduce barriers to adoption, and promote policies that support groups offering hope and assistance to mothers facing crisis pregnancies. My efforts have earned me a 100% from National Right to Life.\n## TAXES\nOne of the signature accomplishments of the Trump Administration is federal tax reform. In addition to providing economic stimulus that has resulted in the fast economic growth we’ve seen in a generation, it has allowed small businesses to make capital investments that have helped create new jobs and brought unemployment to historic lows. I’ve signed Americans for Tax Reform’s Taxpayer Protection Pledge and earned a 100% from Americans for Prosperity, 92% from the National Tax Limitation Committee, 90% from the National Taxpayers Union."
+    }
+   ],
+   "unread": [
+    "the list of drpaulgosar.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

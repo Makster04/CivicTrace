@@ -2,16 +2,88 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "desaulnier",
  "name": "Mark DeSaulnier",
- "built": "2026-11-26",
+ "built": "2026-11-30",
  "sites": [
   "https://desaulnierforcongress.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://desaulnierforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-11-06",
+    "url": "https://web.archive.org/web/20161106092429/http://desaulnierforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161106092429/http://desaulnierforcongress.com/",
+     "original": "http://desaulnierforcongress.com/",
+     "date": "2016-11-06",
+     "title": "Mark DeSaulnier For Congress",
+     "text": "A passionate progressive, fighting for Contra Costa County\nBy Mark DeSaulnier on December 06, 2015\nIt was an honor to see so many of of our regions outstanding women leaders at our campaign event November 13th, in Walnut Creek. Thank you to Senator Loni Hancock and former Congresswoman Ellen Tauscher for their inspirational words about the critical need for women’s participation in public service. I…\nBy Mark DeSaulnier on August 25, 2015\nI am honored to have the support of our LGBT community.\nBy Mark DeSaulnier on July 19, 2015\nI always enjoy meeting up with friends at El Cerrito’s annual 4th of July celebration.\nThere are no events.\nJanuary 29, 2014 By admin\nOctober 03, 2014 By Mark DeSaulnier\nOctober 19, 2014 By Mark DeSaulnier\nOctober 18, 2014 By Mark DeSaulnier\nDecember 06, 2015 By Mark DeSaulnier\nAugust 25, 2015 By Mark DeSaulnier\nJuly 19, 2015 By Mark DeSaulnier\nJuly 03, 2015 By Mark DeSaulnier\nMark DeSaulnier on If you missed last Sunday’s Coffee in Richmond you can join us on Saturday 10/4 On Saturday, Oct. 4th,… Read More\nJ Katz on George Miller Endorses a Successor Great Choice! Read More\njohn & Joni Gilkison on Endorse Mark for Congress Mark will be a… Read More\nBeverly Hill on Endorse Mark for Congress I have known this… Read More\n## Statements of support\n“I know Mark DeSaulnier exceedingly well. Mark is the most qualified and capable candidate to carry on my work in Congress on behalf of the residents in the 11th District. He is progressive, results-driven, and has a deep connection to the communities and neighborhoods in this district. Most importantly, Mark embodies the issues and values that I have fought for throughout my career.” George Miller"
+    }
+   ],
+   "unread": [
+    "the list of desaulnierforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://desaulnierforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-10-23",
+    "url": "https://web.archive.org/web/20181023200243/http://desaulnierforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181023200243/http://desaulnierforcongress.com/",
+     "original": "http://desaulnierforcongress.com/",
+     "date": "2018-10-23",
+     "title": "Mark DeSaulnier For Congress",
+     "text": "A passionate progressive, fighting for Contra Costa County\nBy Mark DeSaulnier on January 13, 2018\nDear Friends, You can help our re-election campaign by signing our Signature in Lieu of Filing Fee Petition and inviting neighbors to support Mark by signing the petition as well. Each signature on the petition reduces our election filing fee by 87 cents. The signatures also help us demonstrate grassroots…\nBy Mark DeSaulnier on January 07, 2018\nI am extremely grateful for all of the volunteers, supporters and contributors who made our 2018 campaign kickoff a success. Thank you all for your support!\nBy Mark DeSaulnier on October 01, 2017\nThere are no events.\nJanuary 29, 2014 By admin\nOctober 03, 2014 By Mark DeSaulnier\nMarch 06, 2017 By Mark DeSaulnier\nJanuary 30, 2013 By admin\nJanuary 13, 2018 By Mark DeSaulnier\nJanuary 07, 2018 By Mark DeSaulnier\nOctober 01, 2017 By Mark DeSaulnier\nAugust 30, 2017 By Mark DeSaulnier\nSophie Johnson on 2016 Town Hall Slideshow This is so helpful!… Read More\nMark DeSaulnier on If you missed last Sunday’s Coffee in Richmond you can join us on Saturday 10/4 On Saturday, Oct. 4th,… Read More\nJ Katz on George Miller Endorses a Successor Great Choice! Read More\njohn & Joni Gilkison on Endorse Mark for Congress Mark will be a… Read More\n## Statements of support\n“I know Mark DeSaulnier exceedingly well. Mark is the most qualified and capable candidate to carry on my work in Congress on behalf of the residents in the 11th District. He is progressive, results-driven, and has a deep connection to the communities and neighborhoods in this district. Most importantly, Mark embodies the issues and values that I have fought for throughout my career.” George Miller"
+    }
+   ],
+   "unread": [
+    "the list of desaulnierforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://desaulnierforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-01",
+    "url": "https://web.archive.org/web/20201101053738/http://desaulnierforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201101053738/http://desaulnierforcongress.com/",
+     "original": "http://desaulnierforcongress.com/",
+     "date": "2020-11-01",
+     "title": "Mark DeSaulnier For Congress",
+     "text": "A passionate progressive, fighting for Contra Costa County\nBy Mark DeSaulnier on November 02, 2018\nStatement of Qualifications Thank you for granting me the opportunity to serve Contra Costa as your Representative in Congress. Please take a few minutes to watch a recap of the work we have done together for our community and our country. I would be honored to have your vote on…\nBy Mark DeSaulnier on October 30, 2018\nWalnut Creek, CA – Today, in the wake of the massacre of 11 Jewish Americans at the Tree of Life Synagogue, on the heels of President Trump’s visit to Pittsburgh, PA, and one week before the midterm election, Congressman Mark DeSaulnier (D-Concord) called on the National Republican Congressional Committee (NRCC) to…\nBy Mark DeSaulnier on October 27, 2018\nAs a long-time business owner, a single father who raised two sons in Contra Costa County, and a public official, I understand the issues that matter to Contra Costa families. I am honored and humbled to have the opportunity to serve you as your Congressman in the United States House…\nThere are no events.\nJanuary 29, 2014 By admin\nOctober 03, 2014 By Mark DeSaulnier\nMarch 06, 2017 By Mark DeSaulnier\nJanuary 30, 2013 By admin\nNovember 02, 2018 By Mark DeSaulnier\nOctober 30, 2018 By Mark DeSaulnier\nOctober 27, 2018 By Mark DeSaulnier\nSophie Johnson on 2016 Town Hall Slideshow This is so helpful!… Read More\nMark DeSaulnier on If you missed last Sunday’s Coffee in Richmond you can join us on Saturday 10/4 On Saturday, Oct. 4th,… Read More\nJ Katz on George Miller Endorses a Successor Great Choice! Read More\njohn & Joni Gilkison on Endorse Mark for Congress Mark will be a… Read More\n## Statements of support\n“I know Mark DeSaulnier exceedingly well. Mark is the most qualified and capable candidate to carry on my work in Congress on behalf of the residents in the 11th District. He is progressive, results-driven, and has a deep connection to the communities and neighborhoods in this district. Most importantly, Mark embodies the issues and values that I have fought for throughout my career.” George Miller"
+    }
+   ],
+   "unread": [
+    "the list of desaulnierforcongress.com's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

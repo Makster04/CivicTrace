@@ -2,17 +2,41 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "scholten",
  "name": "Hillary J. Scholten",
- "built": "2026-11-27",
+ "built": "2026-11-30",
  "sites": [
   "https://jasonminnicozzi.com/",
   "https://www.hillaryscholten.com/"
  ],
  "years": [
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.hillaryscholten.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-03",
+    "url": "https://web.archive.org/web/20201103135701/https://www.hillaryscholten.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201103135701/https://www.hillaryscholten.com/",
+     "original": "https://www.hillaryscholten.com/",
+     "date": "2020-11-03",
+     "title": "Hillary Scholten for Congress",
+     "text": "“My experience working with families at a local homeless shelter, advocating for the rights of working families here in Grand Rapids, and advising the Department of Justice on immigration policy during the Obama Administration has prepared me to go to Congress and deliver for West Michigan.”\nHillary's story is a West Michigan story.\n## Other\nHillary Scholten for Congress\nP.O. Box 6233\nGrand Rapids, MI 49516\nMention or description of any of Hillary Scholten’s prior employment, including Mel Trotter Ministries or the United States Department of Justice, does not imply endorsement."
+    }
+   ],
+   "notSaved": [
+    "https://www.hillaryscholten.com/issues"
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

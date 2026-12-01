@@ -2,16 +2,177 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "bost",
  "name": "Mike Bost",
- "built": "2026-11-27",
+ "built": "2026-11-30",
  "sites": [
   "https://bostforcongress.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://bostforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-11-04",
+    "url": "https://web.archive.org/web/20161104234307/http://bostforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161104234307/http://bostforcongress.com/",
+     "original": "http://bostforcongress.com/",
+     "date": "2016-11-04",
+     "title": "Bost for Congress Home - Bost for Congress",
+     "text": "## Latest News\nOctober 30, 2016\nOur Southern Illinois readers have legitimate concerns about jobs, flood control and the future of the coal industry. No candidate has all the answers, but freshman U.S. Rep. Mike Bost, R-Murphysboro, offers the best mix of experience and practicality to protect his 12th District constituents’ best interests. Bost, 55, says he is willing to work with… Read more &raquo;\nOctober 30, 2016\nU.S. Rep. Mike Bost has learned a lot in his first term as the 12th District Congressman. It’s clear from talking to Bost just how much he has learned: From the adjustment to serving counties outside of his Murphysboro home base, like Madison, Monroe and St. Clair, where the majority of the district’s population lives,… Read more &raquo;\nOctober 30, 2016\nWhen considering what Washington can do to us or for us, the slew of national issues and debates fades. What really seems to be important is what happens close to home: All politics is local. To narrow the focus further, our relationship with the federal government comes down to jobs and federal decisions that impact… Read more &raquo;\nOctober 21, 2016\nMURPYSBORO, IL – The Illinois Farm Bureau today endorses Rep. Mike Bost during an agriculture tour through Perry, Franklin, Williamson, and Jackson counties. Bost was joined by IFB President Richard Guebert, who presented the endorsement and joined Bost and other farm bureau representatives on the tour. “Mike Bost listens to and works hard for farmers… Read more &raquo;\nOctober 19, 2016\nALTON, IL – The Illinois Education Association (IEA) today endorsed Rep. Mike Bost for re-election due to his strong record in support of public education in Metro East and Southern Illinois. “Mike Bost has never hesitated to be a strong voice for our schools and students in the Metro East and Southern Illinois,” said Kathi Griffin,… Read more &raquo;"
+    },
+    {
+     "url": "https://web.archive.org/web/20161029001137/http://bostforcongress.com/issues/",
+     "original": "http://bostforcongress.com/issues/",
+     "date": "2016-10-29",
+     "title": "Bost for Congress Issues - Bost for Congress",
+     "text": "## Improving Agriculture\nAgriculture is another key industry that Mike believes the government should support and further develop. Throughout his career in the Illinois State House, Mike has fought to keep property taxes and equipment taxes low in an effort to support the farm industry. He will bring that same type of philosophy as a Member of Congress. Providing our farmers and ranchers with the tools they need to help mitigate against risk, in a fiscally responsible way, is beneficial to agricultural communities, consumers, and the taxpayer.\nMoving Toward Energy Independence\nFor too long, we have lacked a long-term energy plan. It’s time to stop talking about the need to becoming more energy independent and start working on an agenda, in a bipartisan manner, to actually move us closer to it. Mike believes that America can and should be energy independent, and that a focus on exploration, innovation and technology are the keys to harnessing our own natural resources. As a leader in the Illinois State House, Mike was the chief negotiator for the Illinois Hydraulic Fracturing Regulation Act in 2013, which will allow the state to expand and grow its energy production with the potential to creating thousands of good, high paying jobs in Southern Illinois.\nAccessible & Affordable Healthcare\nObamacare is more than a broken website. The website was just the tip of the iceberg and as the full implementation of Obamacare continues to roll out. Mike Bost believes that individuals, families and small businesses understand their health care needs better than government bureaucrats. We can agree with the provisions of allowing younger Americans to remain on their parent’s insurance, banning insurance companies from denying pre-existing condition and removing lifetime caps however, it does not mean Obamacare is the right answer as it fails to address the affordability of quality health care.\nThere are several steps that we can take to lower costs and increase the number of insured without creating the government bureaucracy as Obamacare did. Mike supports allowing businesses and associations to pull together their health plans to obtain larger health care premium discounts from major health insurers, full federal income tax deductibility for co-payments, deductibles, out-of-pocket costs and premiums and encourage more, not less competition, in the Medicare system by expanding, not shrinking, the popular Medicare Advantage program. We need to support measures that reduce costs, which will ultimately affect the price of premiums and the number of people who can afford insurance.\nMoving Our Economy Forward\nWith more and more people living paycheck to paycheck, Mike would advocate for policies that promotes economic growth and be an strong advocate for working Americans. Instead of hindering job creation with an overly complicated tax system and government overregulation, we should promote policies that allow the entrepreneurial spirit to flourish.\nWe must overhaul our tax code – making it less complicated for individuals and small businesses while also reining in burdensome government regulations to compete in a global market.\nReining in Government Spending\nMoney doesn’t grow on trees but those in Washington often think it does. For too long, legislators went to Washington with a focus of “how much to spend” instead of “what to cut.” Because of that mindset, federal spending is out-of-control with growing deficits that place the burden on future generations.\nJust as Americans must balance their own household budgets, Congress should be held to the same standards. The next Congress must make decisions that balance our federal budget in a reasonable, responsible way that leaves a country to our children and grandchildren better than the one we inherited.\nProviding for a National Defense\nWith growing threats to U.S. interests around the world, we must ensure our military is the best-trained and most advanced in the world so we meet the challenges of today and preparing for threats of tomorrow. As a U.S. Marine, Mike is committed to a strong national defense. He believes that any defense budget cuts directly impact the strength of our military today, and in the future, especially to Scott Air Force Base – a vital economic engine to Southern Illinois.\nIn the Illinois House, Mike has been a voice for Scott Air Force Base and will continue to be as the area’s congressional representative.\nProtecting Social Security & Medicare\nThose counting on Social Security and Medicare should not have to worry about the promises that were made to them are kept. Mike opposes efforts to privatize, raise the retirement age or increase the payroll tax.\nCongress must work together to prevent the financial collapse of these programs by promoting bipartisan efforts to address systemic problems and ensure its longevity for current and future generations.\nGuaranteeing 2nd Amendment Rights\nWe have a constitutionally protected right to keep and bear arms and it must be preserved and defended at all levels of government. Just as he has done as a member of the Illinois legislator, Mike will be a strong advocate for the 2nd Amendment."
+    },
+    {
+     "url": "https://web.archive.org/web/20161019174738/http://bostforcongress.com/issues/embed/",
+     "original": "http://bostforcongress.com/issues/embed/",
+     "date": "2016-10-19",
+     "title": "Issues - Bost for Congress",
+     "text": "Improving Agriculture Agriculture is another key industry that Mike believes the government should support and further develop. Throughout his career in the Illinois State House, Mike has fought to keep property taxes and equipment taxes low in an effort to support the farm industry. He will bring that same type of philosophy as a Member … Continue reading Issues\n## HTML Embed\nCopy and paste this URL into your WordPress site to embed\nCopy and paste this code into your site to embed"
+    },
+    {
+     "url": "https://web.archive.org/web/20150203142043/https://www.bostforcongress.com/2014/08/bost-assembles-senior-citizen-coalition-advise-policy/",
+     "original": "https://www.bostforcongress.com/2014/08/bost-assembles-senior-citizen-coalition-advise-policy/",
+     "date": "2015-02-03",
+     "title": "Bost for Congress Bost assembles senior citizen coalition to advise on policy - Bost for Congress",
+     "text": "## Bost assembles senior citizen coalition to advise on policy\nAugust 3, 2014\nCARBONDALE,IL – The Congressional Campaign of Mike Bost (R-Murphysboro) has assembled a coalition of senior citizens from around the 12 Congressional District to gather input on key issues facing our nation’s older population.\n“Senior citizens issues will be a top legislative priority of mine, if elected. I’m pledging to fight for their rights so they are not left behind,” Bost said.\nThe Bost campaign is also quick to point out that by listening to the policy concerns of the area’s seniors they will better be advised on their needs. The founding members and towns of the senior coalition are listed below.\nLaura Dean Thomas of Marion, Don Metzler of Alton, Charles Hanfelder of E ast Alton, Craig Galloway and William Bremen of Belleville, Martin & Katherine Twenhafel of Jacob, June Combs of Chester , Fred Boch, Mary Thurman, Ron Davinroy, and Barb Viviano of O’Fallon, Benny & Sue Frank of DeSoto, Harlan Gerrish of Lebanon, Donald Bigham of Mt. Vernon, Ray Doerr of Vergennes, Benita Coffel of Christopher, Roger Abney of Cobden, Betty Odum of Anna, Joan Kennedy, Gene & Gladys Crawshaw, Jama Berger, Louise Mileur, Betty Frischkorn, Mary Guida, Don Siefert, Earl & Sue Hunziker; all of Murphysboro , Jane Harris and Betty Morefield of Carbondale , Amy & Dennis Trinkle of Pinckneyville , and Lucy Skibinski of Caseyville."
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://bostforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-04",
+    "url": "https://web.archive.org/web/20181104081551/http://bostforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181104081551/http://bostforcongress.com/",
+     "original": "http://bostforcongress.com/",
+     "date": "2018-11-04",
+     "title": "Bost for Congress Home - Bost for Congress",
+     "text": "## Latest News\nNovember 2, 2018\nHypocrite Brendan Kelly is at it again. He’s once again relying on the extreme liberal wing of his party to fund his campaign. This time he’s enlisted the help of Senator Elizabeth Warren, who wants to abolish ICE and implement socialized medicine. “Brendan Kelly is a wolf in sheep’s clothing,” said Dustin Rhodes, Campaign Manager… Read more &raquo;\nOctober 30, 2018\nBrendan Kelly’s abysmal record of protecting victims of sexual assault was exposed yet again this week, as KSDK detailed the 2017 case of a St. Clair County sheriff’s deputy who twice raped a woman in Cahokia. When Brendan Kelly had the opportunity to deliver justice for the victim, he instead issued two “official misconduct” charges… Read more &raquo;\nOctober 23, 2018\nCarbondale – Bost For Congress Campaign Manager Dustin Rhodes released the following statement after Tuesday night’s candidate debate in Carbondale. “Mike Bost effectively made his closing argument for reelection this evening. He shared his record of working across the aisle to grow jobs, cut taxes, help our veterans, and keep our classrooms safe. Brendan Kelly,… Read more &raquo;\nOctober 21, 2018\nMURPHYSBORO – U.S. Representative Mike Bost (IL-12) today announced that President Donald Trump plans to visit Southern Illinois for a campaign rally on Saturday, October 27. “I’m honored to have the president visit Southern Illinois,” said Bost. “President Trump enjoys wide support in Southern Illinois for good reason. I’ve worked with him to bring 800… Read more &raquo;\nOctober 17, 2018\nMARION, IL – The Council of Prison Locals C-33 today announced its endorsement of U.S. Representative Mike Bost (IL-12) for re-election to Congress. Council of Prison Locals C-33, a part of the American Federation of Government Employees (AFGE), represents more than 30,000 bargaining unit employees in the United States. The Council is made of workers… Read more &raquo;"
+    },
+    {
+     "url": "https://web.archive.org/web/20181021003159/http://bostforcongress.com:80/issues/",
+     "original": "http://bostforcongress.com:80/issues/",
+     "date": "2018-10-21",
+     "title": "Bost for Congress Issues - Bost for Congress",
+     "text": "## Improving Agriculture\nProtecting our agricultural economy is vital to the sustainability of Southern Illinois. That’s why Mike has fought to reduce regulatory burdens that strangle our farmers and ranchers.\nHe’s also worked to provide our producers with the tools they need to help mitigate against risk in a fiscally responsible way through the Farm Bill.\nAdditionally, Mike has sponsored critical legislation to help beginning farmers and ranchers access credit. He’s also voted to make major investments in rural broadband that would benefit under-served areas like Southern Illinois.\n## Moving Toward Energy Independence\nSouthern Illinois has a proud heritage of coal mining and contains significant coal deposits. Recently, new technologies have developed to more efficiently produce energy from this coal with less pollution. Unfortunately, there remain those opposed to any use of fossil fuels.\nMike has consistently supported an all-of-the above energy policy that makes use of all our nation’s resources. As Southern Illinois families struggle with higher energy bills, Mike believes it’s common sense to use the resources that are proven and affordable.\n## Moving Our Economy Forward\nMike has fought for policies that allow working families to keep more of their hard-earned money and promote economic growth.\nMike voted for Tax Reform legislation, which gives an average tax cut of over $2,2000 to Southern Illinois families. He’s also voted to roll back job-killing regulations left over by the Obama Administration.\n## Accessible & Affordable Healthcare\nMike believes that Southern Illinoisans should have the right to make their own health care choices. That’s why he supports allowing businesses and associations to pull together their health plans to obtain larger health care premium discounts from major health insurers.\nHe wants to encourage more, not less competition, in the Medicare system by expanding, not shrinking, the popular Medicare Advantage program. We need to support measures that reduce costs, which will ultimately affect the price of premiums and the number of people who can afford insurance.\nReining in Government Spending\nMoney doesn’t grow on trees, but those in Washington often think it does. For too long, legislators went to Washington with a focus of “how much to spend” instead of “what to cut.” Because of that mindset, federal spending is out-of-control with growing deficits that place the burden on future generations.\nJust as Americans must balance their own household budgets, Congress should be held to the same standards. Congress must make decisions that balance our federal budget in a reasonable, responsible way that leaves a country to our children and grandchildren better than the one we inherited.\nProviding for Our National Defense\nAs a U.S. Marine, Mike is committed to a strong national defense. With growing threats to U.S. interests around the world, he knows we must ensure our military is the best-trained and most advanced in the world so we meet the challenges of today and prepare for threats of tomorrow.\nMike is a strong supporter of a robust defense budget and a proud advocate for Scott Air Force Base – a vital economic engine to Southern Illinois.\nProtecting Social Security & Medicare\nThose counting on Social Security and Medicare should not have to worry about the promises that were made to them are kept. Mike opposes efforts to privatize, raise the retirement age or increase the payroll tax.\nCongress must work together to prevent the financial collapse of these programs by promoting bipartisan efforts to address systemic problems and ensure its longevity for current and future generations.\nGuaranteeing 2nd Amendment Rights\nWe have a constitutionally protected right to keep and bear arms and it must be preserved and defended at all levels of government. Period."
+    },
+    {
+     "url": "https://web.archive.org/web/20181017161329/http://bostforcongress.com/correcting-record-brendan-kelly/",
+     "original": "http://bostforcongress.com/correcting-record-brendan-kelly/",
+     "date": "2018-10-17",
+     "title": "Bost for Congress Correcting the Record on Brendan Kelly (again) - Bost for Congress",
+     "text": "## Correcting the Record on Brendan Kelly (again)\nSeptember 14, 2018\nOnce again, Brendan Kelly is proving himself to be just another corrupt machine politician with his new Pelosi-funded attack ad filled with lies and half-truths. In the 30-second television spot, Kelly stretches the truth about Bost’s pay and tax reform legislation that put money back in the pockets of middle-class families in Southern Illinois.\nSo, let’s correct the record (again):\nClaim: Bost “voted to raise his own pay…”\nReality: Mike Bost has voted over a dozen times in Congress to freeze his own pay. While serving in the Illinois House of Representatives, Bost repeatedly introduced legislation that rejected an automatic pay raise for legislators.\nClaim: Bost “gave a tax giveaway” to big banks…\nReality: Mike Bost voted for tax reform legislation that gives the average Southern Illinois family an extra $2,200 in their pockets every year. The same legislation has been credited with unprecedented job creation, small business optimism, and low unemployment. Our economy is growing at a rate we haven’t seen in decades. If Brendan Kelly wants to raise taxes on Southern Illinois families and put a stop to these positive economic trends, he should come out and say so."
+    },
+    {
+     "url": "https://web.archive.org/web/20181017170530/http://bostforcongress.com/issue-survey/",
+     "original": "http://bostforcongress.com/issue-survey/",
+     "date": "2018-10-17",
+     "title": "Bost for Congress Issue Survey - Bost for Congress",
+     "text": "## Issue Survey\nThank you for taking the time to take this quick, five-question survey. It is important to our campaign to know what matters most to you."
+    },
+    {
+     "url": "https://web.archive.org/web/20181017154936/http://bostforcongress.com/police-officers-endorse-mike-bost-re-election/",
+     "original": "http://bostforcongress.com/police-officers-endorse-mike-bost-re-election/",
+     "date": "2018-10-17",
+     "title": "Bost for Congress Police Officers Endorse Mike Bost for Re-Election - Bost for Congress",
+     "text": "## Police Officers Endorse Mike Bost for Re-Election\nSeptember 19, 2018\nMURPHYSBORO, IL – The Illinois Fraternal Order of Police today announced its endorsement of U.S. Representative Mike Bost (IL-12) for re-election. The Fraternal Order of Police, founded in 1915, is the largest organization of sworn law enforcement officers in the United States.\n“As a former first responder, myself, I’ve always served as a voice for those who dedicate their lives to protecting and serving others,” said Bost. “I’m honored to receive the endorsement of the Illinois Fraternal Order of Police and I’m thankful for the men and women in blue who put their lives on the line every single day.”\n“Mike Bost has proven that he backs the blue, so we are pleased and proud to back him in his re-election bid,” said FOP State Lodge President Chris Southwood. “Mike is a strong voice for the men and women in law enforcement and for the citizens of the 12th Congressional District.”\nWith a proud tradition of officers representing officers, the FOP is the most respected and most recognized police organization in the country. The Illinois FOP, chartered in 1963, is the second largest State Lodge, proudly representing more than 34,000 active duty and retired police officers – more than 10 percent of all FOP members nationwide."
+    },
+    {
+     "url": "https://web.archive.org/web/20181017160256/http://bostforcongress.com/police-officers-endorse-mike-bost-re-election/fop-illinoisofficial-625x360/",
+     "original": "http://bostforcongress.com/police-officers-endorse-mike-bost-re-election/fop-illinoisofficial-625x360/",
+     "date": "2018-10-17",
+     "title": "Bost for Congress FOP-IllinoisOFFICIAL-625x360 - Bost for Congress",
+     "text": "## FOP-IllinoisOFFICIAL-625×360\nSeptember 17, 2018"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017194018/http://bostforcongress.com/correcting-record-brendan-kelly/embed/",
+     "original": "http://bostforcongress.com/correcting-record-brendan-kelly/embed/",
+     "date": "2018-10-17",
+     "title": "Correcting the Record on Brendan Kelly (again) - Bost for Congress",
+     "text": "Correcting the Record on Brendan Kelly (again)\nOnce again, Brendan Kelly is proving himself to be just another corrupt machine politician with his new Pelosi-funded attack ad filled with lies and half-truths. In the 30-second television spot, Kelly stretches the truth about Bost’s pay and tax reform legislation that put money back in the pockets of middle-class families in Southern Illinois. So, … Continue reading Correcting the Record on Brendan Kelly (again)\n## HTML Embed\nCopy and paste this URL into your WordPress site to embed\nCopy and paste this code into your site to embed"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017205415/http://bostforcongress.com/issue-survey/embed/",
+     "original": "http://bostforcongress.com/issue-survey/embed/",
+     "date": "2018-10-17",
+     "title": "Issue Survey - Bost for Congress",
+     "text": "Thank you for taking the time to take this quick, five-question survey. It is important to our campaign to know what matters most to you.\n## HTML Embed\nCopy and paste this URL into your WordPress site to embed\nCopy and paste this code into your site to embed"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017163117/http://bostforcongress.com/issues/embed/",
+     "original": "http://bostforcongress.com/issues/embed/",
+     "date": "2018-10-17",
+     "title": "Issues - Bost for Congress",
+     "text": "Improving Agriculture Protecting our agricultural economy is vital to the sustainability of Southern Illinois. That’s why Mike has fought to reduce regulatory burdens that strangle our farmers and ranchers. He’s also worked to provide our producers with the tools they need to help mitigate against risk in a fiscally responsible way through the Farm Bill. Additionally, Mike … Continue reading Issues\n## HTML Embed\nCopy and paste this URL into your WordPress site to embed\nCopy and paste this code into your site to embed"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017194001/http://bostforcongress.com/police-officers-endorse-mike-bost-re-election/embed/",
+     "original": "http://bostforcongress.com/police-officers-endorse-mike-bost-re-election/embed/",
+     "date": "2018-10-17",
+     "title": "Police Officers Endorse Mike Bost for Re-Election - Bost for Congress",
+     "text": "Police Officers Endorse Mike Bost for Re-Election\nMURPHYSBORO, IL – The Illinois Fraternal Order of Police today announced its endorsement of U.S. Representative Mike Bost (IL-12) for re-election. The Fraternal Order of Police, founded in 1915, is the largest organization of sworn law enforcement officers in the United States. “As a former first responder, myself, I’ve always served as a voice for … Continue reading Police Officers Endorse Mike Bost for Re-Election\n## HTML Embed\nCopy and paste this URL into your WordPress site to embed\nCopy and paste this code into your site to embed"
+    },
+    {
+     "url": "https://web.archive.org/web/20181017194123/http://bostforcongress.com/issues/economy/embed/",
+     "original": "http://bostforcongress.com/issues/economy/embed/",
+     "date": "2018-10-17",
+     "title": "Economy - Bost for Congress",
+     "text": "## HTML Embed\nCopy and paste this URL into your WordPress site to embed\nCopy and paste this code into your site to embed"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://bostforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-03",
+    "url": "https://web.archive.org/web/20201103084623/http://bostforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201103084623/http://bostforcongress.com/",
+     "original": "http://bostforcongress.com/",
+     "date": "2020-11-03",
+     "title": "Bost for Congress Home - Bost for Congress",
+     "text": "## Latest News\nOctober 28, 2020\nMURPHYSBORO, IL – U.S. Representative Mike Bost (IL-12) today announced that the Illinois Fraternal Order of Police have endorsed his reelection campaign. “On behalf of the 34,500 plus members statewide, I am proud to announce that the Illinois Fraternal Order of Police has voted unanimously to endorse Mike Bost in his campaign for reelection to the… Read more &raquo;\nOctober 26, 2020\nMURPHYSBORO, IL – U.S. Representative Mike Bost (IL-12) today announced that the Council of Prison Locals C-33 has endorsed his reelection campaign. Council of Prison Locals C-33, a part of the American Federation of Government Employees (AFGE), represents more than 30,000 bargaining unit employees in the United States. The Council is comprised of workers in virtually… Read more &raquo;\nOctober 21, 2020\nMURPHYSBORO, IL – U.S. Representative Mike Bost (IL-12) announced today that his reelection campaign has been endorsed by the Illinois Education Association (IEA), an organization representing 138,000 educators across Illinois. “Today, I am proud to announce that the Illinois Education Association has endorsed Congressman Mike Bost in this election,” said Kathi Griffin, president of the Illinois… Read more &raquo;\nOctober 14, 2020\nMURPHYSBORO, IL – U.S. Representative Mike Bost (IL-12) was joined by Bernie Harsy, president of United Mine Workers Local 1825, to announce that Bost’s re-election campaign has been endorsed by the United Mine Workers of America. “For many years, the United Mine Workers of America struggled to get legislation passed to guarantee health care and pensions for… Read more &raquo;\nOctober 13, 2020\nMURPHYSBORO, IL – U.S. Representative Mike Bost (IL-12) today announced that his re-election campaign has been endorsed by the National Association of Letter Carriers and the National Rural Letter Carriers’ Association, two of the most influential postal workers’ unions in America. “I am proud to be endorsed by the National Association of Letter Carriers and the National… Read more &raquo;"
+    },
+    {
+     "url": "https://web.archive.org/web/20200714011522/http://bostforcongress.com/issues/",
+     "original": "http://bostforcongress.com/issues/",
+     "date": "2020-07-14",
+     "title": "Bost for Congress Issues - Bost for Congress",
+     "text": "## Improving Agriculture\nProtecting our agricultural economy is vital to the sustainability of Southern Illinois. That’s why Mike has fought to reduce regulatory burdens that strangle our farmers and ranchers.\nHe’s also worked to provide our producers with the tools they need to help mitigate against risk in a fiscally responsible way through the Farm Bill.\nAdditionally, Mike has sponsored critical legislation to help beginning farmers and ranchers access credit. He’s also voted to make major investments in rural broadband that would benefit under-served areas like Southern Illinois.\n## Moving Toward Energy Independence\nSouthern Illinois has a proud heritage of coal mining and contains significant coal deposits. Recently, new technologies have developed to more efficiently produce energy from this coal with less pollution. Unfortunately, there remain those opposed to any use of fossil fuels.\nMike has consistently supported an all-of-the above energy policy that makes use of all our nation’s resources. As Southern Illinois families struggle with higher energy bills, Mike believes it’s common sense to use the resources that are proven and affordable.\n## Moving Our Economy Forward\nMike has fought for policies that allow working families to keep more of their hard-earned money and promote economic growth.\nMike voted for Tax Reform legislation, which gives an average tax cut of over $2,2000 to Southern Illinois families. He’s also voted to roll back job-killing regulations left over by the Obama Administration.\n## Accessible & Affordable Healthcare\nMike believes that Southern Illinoisans should have the right to make their own health care choices. That’s why he supports allowing businesses and associations to pull together their health plans to obtain larger health care premium discounts from major health insurers.\nHe wants to encourage more, not less competition, in the Medicare system by expanding, not shrinking, the popular Medicare Advantage program. We need to support measures that reduce costs, which will ultimately affect the price of premiums and the number of people who can afford insurance.\nReining in Government Spending\nMoney doesn’t grow on trees, but those in Washington often think it does. For too long, legislators went to Washington with a focus of “how much to spend” instead of “what to cut.” Because of that mindset, federal spending is out-of-control with growing deficits that place the burden on future generations.\nJust as Americans must balance their own household budgets, Congress should be held to the same standards. Congress must make decisions that balance our federal budget in a reasonable, responsible way that leaves a country to our children and grandchildren better than the one we inherited.\nProviding for Our National Defense\nAs a U.S. Marine, Mike is committed to a strong national defense. With growing threats to U.S. interests around the world, he knows we must ensure our military is the best-trained and most advanced in the world so we meet the challenges of today and prepare for threats of tomorrow.\nMike is a strong supporter of a robust defense budget and a proud advocate for Scott Air Force Base – a vital economic engine to Southern Illinois.\nProtecting Social Security & Medicare\nThose counting on Social Security and Medicare should not have to worry about the promises that were made to them are kept. Mike opposes efforts to privatize, raise the retirement age or increase the payroll tax.\nCongress must work together to prevent the financial collapse of these programs by promoting bipartisan efforts to address systemic problems and ensure its longevity for current and future generations.\nGuaranteeing 2nd Amendment Rights\nWe have a constitutionally protected right to keep and bear arms and it must be preserved and defended at all levels of government. Period."
+    }
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",

@@ -2,16 +2,100 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "lieu",
  "name": "Ted Lieu",
- "built": "2026-11-26",
+ "built": "2026-11-30",
  "sites": [
   "https://tedlieu.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://tedlieu.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-11-03",
+    "url": "https://web.archive.org/web/20161103215903/http://www.tedlieu.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20161103215903/http://www.tedlieu.com/",
+     "original": "http://www.tedlieu.com/",
+     "date": "2016-11-03",
+     "title": "Democrat running for Congress. State Senator and a Lieutenant Colonel in the Air Force Reserves.",
+     "text": "## Welcome!\nThank you for visiting my campaign web site. If your intention was to visit my official House of Representatives web site please click here.\nDo you like this page?\nor sign in with Facebook, Twitter or email.\nSign in with Facebook, Twitter or email.\nCreated with NationBuilder"
+    },
+    {
+     "url": "https://web.archive.org/web/20150607001014/http://www.tedlieu.com/issues",
+     "original": "http://www.tedlieu.com/issues",
+     "date": "2015-06-07",
+     "title": "Issues - Ted Lieu for Congress",
+     "text": "## Ted Lieu - A Champion For What Matters\n- Providing college students with low-interest loans\n- Expanding funding for public schools\n- Strengthening the Affordable Care Act\n- Protecting Social Security and Medicare\n- Raising the minimum wage\n- Fighting for middle class families\n- Protecting and supporting our veterans\n- Reducing climate change\nTed Lieu firmly believes an elected official's job is to protect the vulnerable and those without a voice. That's why he wrote numerous laws that protected children from sex offenders, cracked down on predatory lenders, helped victims of domestic violence by allowing law enforcement to seize firearms, prevented abuse of animals, and wrote the first law in the nation to ban gay conversion therapy.\nMore issues to come, so check back with us soon.\nDo you like this page?\nor sign in with Facebook, Twitter or email.\nSign in with Facebook, Twitter or email.\nCreated with NationBuilder"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://tedlieu.com/",
+   "saved": true,
+   "capture": {
+    "date": "2018-10-23",
+    "url": "https://web.archive.org/web/20181023200040/http://www.tedlieu.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20181023200040/http://www.tedlieu.com/",
+     "original": "http://www.tedlieu.com/",
+     "date": "2018-10-23",
+     "title": "Ted Lieu for Congress",
+     "text": "## Welcome!\nThank you for visiting my campaign webs site. Now more than ever, it is critical to actively participate in our democracy in order to ensure that our government reflects the needs of all people. With daily reminders that the Trump Administration is trying to take away health insurance, damage our environment, separate families and commit our military to fighting wars without authorization from Congress, now is a vital time for us to discuss how we can get involved and act to protect our nation.\nIt is truly an honor to serve as your voice in Washington.\nNote: If your intention was to visit Congressman Lieu's official House of Representatives web site please click here.\nDo you like this page?\nor sign in with Facebook, Twitter or email.\nSign in with Facebook, Twitter or email.\nCreated with NationBuilder"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://tedlieu.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-11-02",
+    "url": "https://web.archive.org/web/20201102165658/http://www.tedlieu.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20201102165658/http://www.tedlieu.com/",
+     "original": "http://www.tedlieu.com/",
+     "date": "2020-11-02",
+     "title": "Ted Lieu for Congress",
+     "text": "## Welcome!\nThank you for visiting my campaign webs site. Now more than ever, it is critical to actively participate in our democracy in order to ensure that our government reflects the needs of all people. With daily reminders that the Trump Administration is trying to take away health insurance, damage our environment, separate families and commit our military to fighting wars without authorization from Congress, now is a vital time for us to discuss how we can get involved and act to protect our nation.\nIt is truly an honor to serve as your voice in Washington.\nNote: If your intention was to visit Congressman Lieu's official House of Representatives web site please click here.\nDo you like this page?"
+    },
+    {
+     "url": "https://web.archive.org/web/20201030113204/http://www.tedlieu.com/2019_priorities",
+     "original": "http://www.tedlieu.com/2019_priorities",
+     "date": "2020-10-30",
+     "title": "Tell Ted Your Priorities - Ted Lieu for Congress",
+     "text": "## Tell me what issues you want us to focus on >>\nConduct Oversight of the Trump Administration\nFight Climate Change\nIncrease Support for Veterans\nDefend Women's Rights\nProtect LGBTQ Rights\nProtect Robert Mueller\nIncrease Cyber Security\nCreate Good Jobs\nExpand Affordable Healthcare\nDo you like this survey?"
+    },
+    {
+     "url": "https://web.archive.org/web/20201026100447/http://www.tedlieu.com/rep_lieu_statement_clarifying_position_on_measure_n",
+     "original": "http://www.tedlieu.com/rep_lieu_statement_clarifying_position_on_measure_n",
+     "date": "2020-10-26",
+     "title": "Rep Lieu statement clarifying position on Measure N - Ted Lieu for Congress",
+     "text": "## Rep Lieu statement clarifying position on Measure N\nFebruary 28, 2020\nFor Immediate Release\nLOS ANGELES – Today, Rep. Ted Lieu (D-Calif.) issued the following statement regarding Measure N in Calabasas:\n“The federal government has very little to do with local land use decisions. However, I endorsed Measure N because I support keeping the 80 units of affordable housing at Avalon Calabasas. I was informed yesterday that the Measure would also result in an additional 161 units of market rate housing. I was not aware of that fact when I endorsed the Measure. My failure to do adequate due diligence is on me. I now no longer endorse Measure N and am neutral on the Measure. I believe this issue is best left up to the voters and local elected officials.”\nDo you like this post?"
+    }
+   ],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",
