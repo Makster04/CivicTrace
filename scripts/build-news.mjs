@@ -2,7 +2,8 @@
 // public/news.json (approved 2026-11-14):
 //   grade     a grade that moved since the last six-score log (scripts/scores-monthly.mjs, the page's own scoring), or
 //             someone newly graded or no longer graded: Keeps Their Word, Effectiveness and People First, for everyone graded;
-//             not a move that only reflects a change in how the grade is worked out (SCORING_CHANGES)
+//             not a move that only reflects a change in how the grade is worked out (SCORING_CHANGES); a person's grade
+//             is listed once, with its newest change (newestPerGrade)
 //   promise   a reviewed promise verdict (data/promise-reviews.json: kept, partially kept, broken, allegedly broken),
 //             dated by the review
 //   lobby     a tracker's PAC checks to sitting members, from this cycle's FEC bulk files (pas2 and cm in .local/fec-bulk/):
@@ -92,6 +93,13 @@ export function onCurrentScoring(x,entries,changes=SCORING_CHANGES){
   if(x.kind!=='grade')return true;
   const since=changes.filter(c=>c.grade===x.grade).map(c=>c.date).sort().at(-1);if(!since)return true;
   return (entries||[]).some(e=>formulaOf(e)==='six'&&String(e.date)>=since&&(e.scores?.[x.id]?.[x.grade]?.pct??null)===(x.from??null));
+}
+// A person's grade listed once, with its newest change (since Dec. 1, 2026: each move against the same monthly log was
+// its own item, so one person could be listed several times in a grade with different numbers). items: newest first,
+// as mergeNews returns them.
+export function newestPerGrade(items){
+  const seen=new Set(),k=x=>`${x.id}:${x.grade}`;
+  return items.filter(x=>x.kind!=='grade'||(!seen.has(k(x))&&!!seen.add(k(x))));
 }
 // Reviewed verdicts: reviews is data/promise-reviews.json's "people", promises public/promises.json's. Each keeps the
 // promise's topic (the question it's checked against, which the ticker names in a few words), not its words.
@@ -208,14 +216,15 @@ export async function writeNews({now=Date.now(),dir=process.env.FEC_BULK_DIR||pa
   const checks=await trackerChecks(dir,cycle);if(checks)fresh.push(...lobbyNews(checks));
   const ie=path.join(dir,`independent_expenditure_${cycle}.csv`);if(fs.existsSync(ie))fresh.push(...superPacNews(await readIeRecords(ie)));
   const merged=mergeNews(prev,fresh,{now}).filter(x=>x.kind!=='conflict'||coi.scores[x.id]===x.to||!(x.id in coi.scores));
-  const items=merged.filter(x=>onCurrentScoring(x,scoreLog?.entries)),scoringOnly=merged.length-items.length;
+  const current=merged.filter(x=>onCurrentScoring(x,scoreLog?.entries)),items=newestPerGrade(current);
+  const scoringOnly=merged.length-current.length,older=current.length-items.length;
   const out={about:'The site\'s news for the ticker and the Latest updates page: grade changes, Conflicts of Interest scores, reviewed promise verdicts, site updates, the trackers\' PAC checks and their super PACs\' spending. See scripts/build-news.mjs.',
     built:today,since:last?.date||null,bulk:{checks:!!checks,superPacs:fs.existsSync(ie)},conflicts:coi.scores,items};
   const file=local?NEWS_FILES.local:NEWS_FILES.committed;
   fs.mkdirSync(path.dirname(path.join(ROOT,file)),{recursive:true});
   fs.writeFileSync(path.join(ROOT,file),JSON.stringify(out));
   const n=k=>items.filter(x=>x.kind===k).length;
-  log(`Wrote ${file.split(path.sep).join('/')}: ${n('grade')} grade changes, ${n('conflict')} Conflicts of Interest scores, ${n('site')} site updates, ${n('promise')} reviewed verdicts, ${n('lobby')} PAC check groups, ${n('superpac')} super PAC filings${checks?'':' (no bulk files on disk: the last file\'s PAC checks kept)'}.${scoringOnly?` Left out ${scoringOnly} grade changes that only reflect a change in scoring.`:''}`);
+  log(`Wrote ${file.split(path.sep).join('/')}: ${n('grade')} grade changes, ${n('conflict')} Conflicts of Interest scores, ${n('site')} site updates, ${n('promise')} reviewed verdicts, ${n('lobby')} PAC check groups, ${n('superpac')} super PAC filings${checks?'':' (no bulk files on disk: the last file\'s PAC checks kept)'}.${scoringOnly?` Left out ${scoringOnly} grade changes that only reflect a change in scoring.`:''}${older?` Kept each person's newest change in a grade (${older} older ones left out).`:''}`);
   return out;
 }
 
