@@ -235,3 +235,18 @@ test('a run with --from 2022 keeps the campaigns before 2022 that were read befo
   assert.deepEqual(now.sites,['https://electjon.com/']);
   assert.deepEqual(keepEarlier(null,{from:2022,to:2026,years:[2024],sites:[],campaigns:[]}),{years:[2024],sites:[],campaigns:[]});
 });
+
+test('a site listed as not theirs (another candidate with the same name) is never kept for them',async()=>{
+  const {keepEarlier,notTheirs}=await import('../scripts/collect-campaign-text.mjs');
+  const not=notTheirs({notCampaignSites:['https://rickallenforcongress.com/','www.other.org']});
+  assert.deepEqual([...not],['rickallenforcongress.com','other.org']);
+  assert.equal(notTheirs({}).size,0);
+  const c=(year,site)=>({year,site,saved:true,pages:[{url:site}],posts:[]});
+  const before={sites:['https://www.rickwallenforcongress.com/','https://rickallenforcongress.com/'],years:[2016,2018],campaigns:[c(2016,'https://www.rickwallenforcongress.com/'),c(2016,'https://rickallenforcongress.com/')]};
+  const now=keepEarlier(before,{from:2022,to:2026,years:[2024],sites:[],campaigns:[],not});
+  assert.deepEqual(now.campaigns.map(x=>x.site),['https://www.rickwallenforcongress.com/'],'what was saved from it is dropped');
+  assert.deepEqual(now.sites,['https://www.rickwallenforcongress.com/']);
+  const people=JSON.parse(fs.readFileSync(new URL('../data/config.json',import.meta.url),'utf8')).people;
+  assert.deepEqual(people.find(p=>p.id==='allen').notCampaignSites,['https://rickallenforcongress.com/'],'a Georgia 2nd District candidate, not Rep. Rick W. Allen (12th)');
+  for(const id of ['scholten','salinas'])assert.deepEqual(people.find(p=>p.id===id).notCampaignSites,['https://jasonminnicozzi.com/'],'a North Carolina state senate candidate');
+});

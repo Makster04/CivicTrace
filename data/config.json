@@ -9921,7 +9921,10 @@
       "stateLegYears": null,
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "notCampaignSites": [
+        "https://rickallenforcongress.com/"
+      ]
     },
     {
       "id": "blair",
@@ -12807,7 +12810,10 @@
       "stateLegYears": null,
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "notCampaignSites": [
+        "https://jasonminnicozzi.com/"
+      ]
     },
     {
       "id": "walberg",
@@ -17253,7 +17259,10 @@
       "stateLegYears": null,
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "notCampaignSites": [
+        "https://jasonminnicozzi.com/"
+      ]
     },
     {
       "id": "boyle",
