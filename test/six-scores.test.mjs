@@ -200,3 +200,11 @@ test('the Ideology number is in the color of its place on the bar, wherever it s
   assert.match(app,/<b\$\{leanStyle\(x\.lean\)\}>\$\{signed\(x\.lean\)\}<\/b><span>/);
   assert.match(app,/'Not placed yet':`<b\$\{leanStyle\(x\.lean\)\}>\$\{signed\(x\.lean\)\} ?<\/b> · /);
 });
+
+test('each score asks its question in everyday words, with what it\'s built from underneath (Dec. 2, 2026)',()=>{
+  for(const x of SIX){assert.match(x.q,/\?$/,`${x.key} asks a question`);assert.match(x.q2,/[.?]$/,`${x.key} says what it\'s built from`);}
+  const by=Object.fromEntries(SIX.map(x=>[x.key,x]));
+  assert.match(by.unbought.q,/^Are they bought and paid for by special interests/);
+  assert.match(by.aboveboard.q,/^Part of the swamp\?/);assert.match(by.aboveboard.q2,/Red flags, not proof of wrongdoing\.$/);
+  assert.match(by.peoplefirst.q,/^Main Street or Wall Street\?/);
+});

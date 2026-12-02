@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 2: Each score asks its question.** Every score tab now opens with the question it answers, like "Are they bought and paid for by special interests, or funded by everyday people like you?", with what it's built from underneath. <!-- not news -->
 - **Dec. 2: Two grades get plainer names.** Plays by the Rules is now Ethics Record: conflicts of interest, filing disclosures on time, and legal trouble. People First is now Working Families First: whether their votes and bills favor working families or business interests. The grades themselves haven't changed.
 - **Dec. 2: Big Money Independence's parts have plainer names.** Small-Donor Support, PAC Money by Type, Share from PACs, Bundled Donations, Stocks Owned, Stock Trading, Independence Bonuses and Reform Pledges (before: Donor, PAC Penalty, PAC Reliance, Bundled Gifts Penalty, Stock Penalty, Trade Penalty, Bonuses, Pledges and bills). Stock Trading's explanation now says why trading in office matters: lawmakers get inside information before the public. The scoring is the same. <!-- not news -->
 - **Dec. 2: Conflicts of Interest updates name Ethics Record.** Each Conflicts of Interest card in Latest updates is now labeled Ethics Record, the score it's part of, and says plainly what it found: ties to groups with business before the member's committees, or none. <!-- not news -->
