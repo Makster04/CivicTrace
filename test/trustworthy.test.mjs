@@ -52,7 +52,8 @@ test('fact-check ratings: the scale, Pinocchios, and nothing off it',()=>{
   const {file}=buildTruth({exports:{ossoff:{claims:[]}},records:{},publishers:pubs,built:'2026-12-02'});
   assert.deepEqual([file.publishers,file.people],[['PolitiFact'],{}],'no claims, no entry');
   const fcs=JSON.parse(read('../data/fact-checkers.json')).publishers;
-  assert.ok(Object.values(fcs).length>=10&&Object.values(fcs).every(p=>p.status==='pending'),'no fact-checker is cleared until its terms are checked');
+  assert.ok(Object.values(fcs).length>=10&&Object.values(fcs).every(p=>p.checked&&p.terms),'each fact-checker\'s terms are noted');
+  assert.deepEqual(Object.entries(fcs).filter(([,p])=>p.status==='allowed').map(([k])=>k),['factcheck-org'],'only FactCheck.org allows it (Dec. 2, 2026); PolitiFact and Check Your Fact need written permission, the others couldn\'t be read');
 });
 
 test('the export keeps only claims the person made',()=>{
