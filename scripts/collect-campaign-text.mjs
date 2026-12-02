@@ -3,7 +3,8 @@
 // Threads posts. Text only: no video or audio. Steps 2–4 (finding each promise, matching it to what they did, and the
 // verdict) read what this writes.
 //   npm run campaign:collect                    everyone with a profile on the site
-//   npm run campaign:collect -- --only collins  one person
+//   npm run campaign:collect -- --only collins  one person (or several: --only collins,huffman; with --everyone for a
+//                                               House member or senator without a full profile)
 //   npm run campaign:collect -- --pages 20      issue pages read for each campaign (default 12)
 //   npm run campaign:collect -- --redo          read every campaign again (otherwise only the ones that failed)
 //   npm run campaign:collect -- --everyone      since Nov. 26, 2026: every sitting senator and House member and every
@@ -271,7 +272,7 @@ export function campaignPeople({research,senate,house,elect,config},{everyone=fa
     for(const p of house?.members||[])add({...p,chamber:'H',inOffice:true});
     for(const p of elect?.members||[])add({...p,chamber:p.district==null&&!/-\d+$/.test(p.seat||'')?'S':'H',inOffice:false});
   }
-  const list=out.filter(p=>!only||p.id===only);
+  const ids=only?new Set(String(only).split(',').map(s=>s.trim()).filter(Boolean)):null,list=out.filter(p=>!ids||ids.has(p.id));
   return [...list.filter(p=>!has(p.id)),...list.filter(p=>has(p.id))];
 }
 

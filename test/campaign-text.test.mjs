@@ -182,6 +182,7 @@ test('--everyone adds every senator, House member and member-elect once, whoever
   assert.deepEqual([by.quigley.chamber,by.quigley.inOffice],['H',true]);
   assert.deepEqual([by.carl.chamber,by.carl.inOffice],['H',false]);
   assert.deepEqual(campaignPeople(files,{everyone:true,only:'quigley'}).map(p=>p.id),['quigley']);
+  assert.deepEqual(campaignPeople(files,{everyone:true,only:'quigley, carl'}).map(p=>p.id),['quigley','carl'],'several, comma-separated');
 });
 
 test('the FEC: a request it doesn\'t answer (its hourly allowance used up) makes the answer busy, not "no website"',async()=>{
