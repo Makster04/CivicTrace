@@ -1,6 +1,6 @@
 {
  "about": "State legislature bills tagged to the alignment questions, for approval: {person: {question: [[the side passing the bill takes, bill key from data/state-records/<id>.json, the bill, what they did]]}}. Once approved, the side and key go in data/question-state-acts.json and npm run state:acts writes public/question-state.json.",
- "status": "proposed",
+ "status": "approved 2026-12-02: 36 tags moved into data/question-state-acts.json",
  "people": {
   "climer": {
    "term-limits": [
