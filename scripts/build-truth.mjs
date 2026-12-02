@@ -9,7 +9,8 @@
 //                 with the record it was checked against.
 // public/truth.json: {about, built, scale, publishers: [allowed names], people: {id: {claims: [{kind: 'factcheck', claim,
 // date, publisher, rating, label, url} | {kind: 'record', claim, date, url, where, record: {text, url}, matches}]}}}, newest
-// first. Trustworthy counts a part only with 5 checked claims or more (public/six-scores.js TRUSTWORTHY.minClaims).
+// first. Trustworthy counts the part only with 5 checked claims or more, at least 1 of them a published fact-check
+// (public/six-scores.js TRUSTWORTHY).
 //   npm run truth:build
 import fs from 'node:fs';
 import path from 'node:path';

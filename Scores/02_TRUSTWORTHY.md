@@ -51,7 +51,7 @@ Campaign Promises Kept = 100% × (Kept + ½ × Partially kept) ÷ (Kept + Partia
 Truthful Statements = 100% × (True + ¾ × Mostly true + ½ × Half true + ¼ × Mostly false + vote claims that match the roll calls) ÷ checked claims
 ```
 
-- **A part without enough drops out** and the other counts in full. Campaign Promises Kept needs 3 decided promises. Truthful Statements needs 5 checked claims.
+- **A part without enough drops out** and the other counts in full. Campaign Promises Kept needs 3 decided promises. Truthful Statements needs 5 checked claims, at least 1 of them a published fact-check (since Dec. 2, 2026), so what they say about their own votes can't grade them alone.
 - **Kept:** they voted for, sponsored or cosponsored it, on at least 2 bills, and nothing afterward went against it.
 - **Partially kept (½):** they backed a version that goes only partway.
 - **Broken:** they voted against it, on at least 2 bills (or backed it, then voted against it on 2 later bills).
@@ -70,7 +70,7 @@ Truthful Statements = 100% × (True + ¾ × Mostly true + ½ × Half true + ¼ �
 
 - **Fact-checkers' terms (checked Dec. 2, 2026):** only FactCheck.org is cleared in `data/fact-checkers.json`. PolitiFact and Check Your Fact need written permission. The Washington Post's, AP's, Reuters', USA Today's, Snopes' and AFP's terms couldn't be read, and Lead Stories gives none. Until PolitiFact agrees, few people have 5 fact-checked claims.
 - **Fact-checks for more people:** the local refresh reads fact-checks only for the people it tracks with IDs (the full profiles).
-- **Vote claims:** the first batch, 51 checks for 34 people (all match the roll calls), waits for approval in `data/statement-batches/2026-12-02-votes-1-approval.json`. Only 69 of the 609 vote sentences found name a bill the tools can identify; the rest name none, or name it in words the alias list doesn't have.
+- **Vote claims:** 51 checked for 34 people (approved Dec. 2, 2026), and all match the roll calls. Nobody's grade moves yet: no one has 5 checked claims with a fact-check among them (Jahana Hayes has 5 vote claims and no fact-check). Only 69 of the 609 vote sentences found name a bill the tools can identify; the rest name none, or name it in words the alias list doesn't have.
 - **Implied promises:** none approved yet.
 - **Promises waiting on a verdict (Dec. 2, 2026):** 332 promises for 98 people, and 41 people graded.
   - The 12 "allegedly broken" verdicts were reviewed Dec. 2: 4 confirmed, 6 found kept, 1 not a promise and 1 unclear.

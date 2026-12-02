@@ -19,7 +19,7 @@ const st=a=>({assessment:a});
 const fc=rating=>({kind:'factcheck',claim:'x',rating,url:'https://example.org/'+Math.random()});
 
 test('the formula: 70% promises and 30% truthful statements; a part without enough drops out',()=>{
-  assert.deepEqual(TRUSTWORTHY,{promises:0.70,truth:0.30,minClaims:5});
+  assert.deepEqual(TRUSTWORTHY,{promises:0.70,truth:0.30,minClaims:5,minFactChecks:1});
   assert.deepEqual(TRUTH_POINTS,{'true':1,'mostly-true':0.75,'half-true':0.5,'mostly-false':0.25,'false':0});
   assert.equal(SIX.find(s=>s.key==='word').name,'Trustworthy');
   assert.equal(keepsTheirWord,trustworthy,'the old name still works');
@@ -33,7 +33,12 @@ test('the formula: 70% promises and 30% truthful statements; a part without enou
   const onlyTruth=trustworthy({statements:[st('consistent')]},{truth});
   assert.deepEqual([onlyTruth.pct,onlyTruth.weights.truth],[65,1],'1 promise: Truthful Statements counts in full');
   const none=trustworthy({},{});
-  assert.equal(none.pct,null);assert.match(none.why,/3 counted promises \(0 so far\) or 5 checked claims \(0 so far\)/);
+  assert.equal(none.pct,null);assert.match(none.why,/3 counted promises \(0 so far\) or at least 5 checked claims, at least one of them a published fact-check \(0 so far, 0 fact-checked\)/);
+  // Since Dec. 2, 2026: what they say about their own votes can't grade them alone.
+  const votes={claims:Array.from({length:5},()=>({kind:'record',claim:'I voted for it',matches:true}))};
+  assert.deepEqual([truthfulStatements(votes).n,truthfulStatements(votes).pct],[5,null],'5 vote claims, no fact-check: not counted');
+  assert.equal(truthfulStatements({claims:[...votes.claims,fc('false')]}).pct,83.3,'one fact-check among them and it counts');
+  assert.equal(trustworthy({},{truth:votes}).pct,null);
   assert.deepEqual(none.needs.map(n=>n[1]),[false,false]);
   assert.equal(claimPoints({kind:'factcheck',rating:'misleading'}),null,'off the scale: not counted');
   assert.equal(claimPoints({kind:'record',matches:false}),0);
