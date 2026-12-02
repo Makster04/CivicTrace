@@ -2258,3 +2258,10 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .st2-part-b .kw-check { margin: 0 18px 12px; }
 .st2-part-b .tw-claim .kw-meta { margin: 4px 0 0; }
 .st2-part-b .tw-more { margin: 0 0 8px; }
+/* A state legislator's bills and votes, from the saved copy (since Dec. 2, 2026). */
+.sb-stats { margin: 4px 0 12px; font-size: .92rem; color: var(--ink-2); }
+.sb-stats b { color: var(--ink); font-family: var(--font-mono); font-weight: 600; }
+.sb-y, .sb-n { font-weight: 700; }
+.sb-y { color: var(--good); } .sb-n { color: var(--crit); }
+.sb-tag { display: inline-block; margin-top: 4px; padding: 2px 10px; border: 1px solid var(--line-2); border-radius: 999px; font-size: .8rem; color: var(--ink-2); background: var(--surface); }
+.sb-more-row { margin: 6px 0 10px; }

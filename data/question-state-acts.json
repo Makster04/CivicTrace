@@ -1,4 +1,441 @@
 {
  "about": "State legislature bills tagged to the alignment questions: {person: {question: [[the side passing the bill takes, bill key from data/state-records/<id>.json]]}}. What the person did on it (sponsored, cosponsored, voted) gives their side. Read by npm run state:acts (scripts/state-acts.mjs), which writes public/question-state.json.",
- "people": {}
+ "people": {
+  "talarico": {
+   "abortion": [
+    [
+     1,
+     "TX-HB5310-2025"
+    ],
+    [
+     1,
+     "TX-HJR204-2025"
+    ],
+    [
+     1,
+     "TX-HB819-2023"
+    ],
+    [
+     1,
+     "TX-HJR56-2023"
+    ]
+   ],
+   "marijuana": [
+    [
+     0,
+     "TX-HB5307-2025"
+    ],
+    [
+     0,
+     "TX-HB1831-2023"
+    ],
+    [
+     0,
+     "TX-HB4089-2021"
+    ]
+   ],
+   "medicaid-funding": [
+    [
+     0,
+     "TX-HB652-2023"
+    ],
+    [
+     0,
+     "TX-HB590-2019"
+    ]
+   ],
+   "union-rights": [
+    [
+     0,
+     "TX-HB5315-2025"
+    ],
+    [
+     0,
+     "TX-HB3268-2023"
+    ]
+   ],
+   "drug-prices": [
+    [
+     0,
+     "TX-HB40-2021"
+    ],
+    [
+     0,
+     "TX-SB827-2021"
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     0,
+     "TX-HB236-2023"
+    ],
+    [
+     0,
+     "TX-HB3507-2019"
+    ]
+   ],
+   "tax-the-rich": [
+    [
+     0,
+     "TX-HB4453-2021"
+    ]
+   ],
+   "climate-regulations": [
+    [
+     0,
+     "TX-HB57-2023"
+    ],
+    [
+     0,
+     "TX-HB2206-2021"
+    ]
+   ],
+   "mental-health-funding": [
+    [
+     0,
+     "TX-HB5306-2025"
+    ],
+    [
+     0,
+     "TX-HB2588-2023"
+    ],
+    [
+     0,
+     "TX-HB19-2019"
+    ],
+    [
+     0,
+     "TX-HB4079-2021"
+    ]
+   ],
+   "affordable-housing": [
+    [
+     0,
+     "TX-HB3792-2025"
+    ]
+   ],
+   "universal-preschool": [
+    [
+     0,
+     "TX-HB4469-2023"
+    ]
+   ],
+   "ranked-choice": [
+    [
+     0,
+     "TX-HB2825-2023"
+    ]
+   ],
+   "public-pensions": [
+    [
+     0,
+     "TX-HB3214-2021"
+    ]
+   ]
+  },
+  "turek": {
+   "medicaid-funding": [
+    [
+     0,
+     "IA-HF408-2025"
+    ],
+    [
+     0,
+     "IA-HF2205-2024"
+    ],
+    [
+     0,
+     "IA-HF2108-2024"
+    ]
+   ],
+   "union-rights": [
+    [
+     0,
+     "IA-HF281-2025"
+    ],
+    [
+     0,
+     "IA-HF677-2025"
+    ],
+    [
+     0,
+     "IA-HF520-2023"
+    ]
+   ],
+   "election-day-holiday": [
+    [
+     0,
+     "IA-HF287-2025"
+    ],
+    [
+     0,
+     "IA-HF407-2023"
+    ]
+   ],
+   "school-vouchers": [
+    [
+     1,
+     "IA-HF199-2025"
+    ]
+   ],
+   "first-time-buyers": [
+    [
+     0,
+     "IA-HF697-2023"
+    ]
+   ],
+   "marijuana": [
+    [
+     0,
+     "IA-HF442-2023"
+    ]
+   ],
+   "donation-limits": [
+    [
+     0,
+     "IA-HF2430-2026"
+    ],
+    [
+     0,
+     "IA-HF286-2025"
+    ],
+    [
+     0,
+     "IA-HF288-2025"
+    ]
+   ],
+   "automatic-registration": [
+    [
+     0,
+     "IA-HF290-2025"
+    ],
+    [
+     0,
+     "IA-HF444-2023"
+    ]
+   ]
+  },
+  "jackson": {
+   "election-day-holiday": [
+    [
+     0,
+     "ME-LD1239-2023"
+    ],
+    [
+     0,
+     "ME-LD286-2021"
+    ]
+   ],
+   "homeless-funding": [
+    [
+     0,
+     "ME-LD2-2023"
+    ],
+    [
+     0,
+     "ME-LD1293-2023"
+    ],
+    [
+     0,
+     "ME-LD501-2019"
+    ]
+   ],
+   "universal-preschool": [
+    [
+     0,
+     "ME-LD1799-2023"
+    ]
+   ],
+   "paid-leave": [
+    [
+     0,
+     "ME-LD1964-2023"
+    ],
+    [
+     0,
+     "ME-LD69-2019"
+    ],
+    [
+     0,
+     "ME-LD1823-2021"
+    ]
+   ],
+   "drug-prices": [
+    [
+     0,
+     "ME-LD1117-2021"
+    ],
+    [
+     0,
+     "ME-LD1499-2019"
+    ],
+    [
+     0,
+     "ME-LD1829-2023"
+    ]
+   ],
+   "union-rights": [
+    [
+     0,
+     "ME-LD449-2021"
+    ],
+    [
+     0,
+     "ME-LD1451-2019"
+    ],
+    [
+     0,
+     "ME-LD1211-2019"
+    ],
+    [
+     0,
+     "ME-LD829-2009"
+    ],
+    [
+     0,
+     "ME-LD801-2009"
+    ],
+    [
+     0,
+     "ME-LD1041-2019"
+    ]
+   ],
+   "minimum-wage": [
+    [
+     0,
+     "ME-LD447-2011"
+    ],
+    [
+     0,
+     "ME-LD403-2009"
+    ],
+    [
+     0,
+     "ME-LD192-2009"
+    ],
+    [
+     0,
+     "ME-LD734-2021"
+    ]
+   ],
+   "electoral-college": [
+    [
+     0,
+     "ME-LD816-2019"
+    ],
+    [
+     0,
+     "ME-LD1578-2023"
+    ]
+   ],
+   "ranked-choice": [
+    [
+     0,
+     "ME-LD1083-2019"
+    ],
+    [
+     0,
+     "ME-LD202-2021"
+    ]
+   ],
+   "automatic-registration": [
+    [
+     0,
+     "ME-LD1463-2019"
+    ]
+   ],
+   "climate-regulations": [
+    [
+     0,
+     "ME-LD1679-2019"
+    ]
+   ],
+   "public-pensions": [
+    [
+     0,
+     "ME-LD1537-2019"
+    ]
+   ],
+   "equal-pay": [
+    [
+     0,
+     "ME-LD1703-2023"
+    ]
+   ],
+   "corporate-tax": [
+    [
+     0,
+     "ME-LD403-2019"
+    ],
+    [
+     0,
+     "ME-LD784-2017"
+    ]
+   ],
+   "noncitizen-voting": [
+    [
+     0,
+     "ME-LD1195-2009"
+    ]
+   ],
+   "gmo-labels": [
+    [
+     0,
+     "ME-LD718-2013"
+    ]
+   ],
+   "right-to-repair": [
+    [
+     0,
+     "ME-LD1977-2019"
+    ],
+    [
+     0,
+     "ME-LD788-2013"
+    ]
+   ],
+   "contraception": [
+    [
+     0,
+     "ME-LD1954-2021"
+    ]
+   ],
+   "free-school-meals": [
+    [
+     0,
+     "ME-LD1679-2021"
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     0,
+     "ME-LD2238-2023"
+    ],
+    [
+     0,
+     "ME-LD2224-2023"
+    ],
+    [
+     1,
+     "ME-LD1401-2017"
+    ]
+   ],
+   "medicaid-funding": [
+    [
+     0,
+     "ME-LD1640-2013"
+    ]
+   ],
+   "abortion": [
+    [
+     1,
+     "ME-LD1619-2023"
+    ],
+    [
+     0,
+     "ME-LD972-2013"
+    ]
+   ]
+  }
+ }
 }

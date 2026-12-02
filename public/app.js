@@ -3569,6 +3569,40 @@ function stateRecordBlock(s){
     ${r.searched?`<p class="small muted" style="margin-top:8px"><b>What was searched:</b> ${esc(r.searched)}</p>`:''}
   </section>`;
 }
+// A state legislator's bills and votes from the saved copy (public/state-records/<id>.json, npm run state:acts, since
+// Dec. 2, 2026), so they show without the live refresh: the bills they sponsored or cosponsored, newest first, with the
+// votes that decided each and the issue questions it counts toward in Ideology; filters, and 10 at a time.
+const SB_SHOW=10;
+const hasStateRecord=s=>!s.stateRecord&&!!((s.stateLeg||[]).length||s.recordType==='state_legislator');
+function mountStateBills(s,host){
+  if(!host)return;
+  fetch(`/state-records/${encodeURIComponent(s.id)}.json`,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null).then(rec=>{
+    if(!host.isConnected)return;
+    // No saved copy yet: the refresh's live state record instead.
+    if(!rec?.bills?.length){host.innerHTML='';window.RecordLive?.profile(s,host,['stateBills']);return;}
+    const B=rec.bills,QB=Object.fromEntries((QUESTIONS.questions||[]).map(q=>[q.id,q])),ROLE={sponsor:'Sponsored',cosponsor:'Cosponsored'};
+    const F=[['all','All',()=>true],['sponsor','Sponsored',b=>b.r==='sponsor'],['cosponsor','Cosponsored',b=>b.r==='cosponsor'],['voted','Voted on',b=>!!b.v],['tagged','Counts in Ideology',b=>!!b.q]];
+    const votes=B.reduce((t,b)=>t+(b.v?.length||0),0),n=Object.fromEntries(F.map(([k,,f])=>[k,B.filter(f).length]));
+    const row=b=>`<div class="vote sb-row"><div class="d">${esc(fmtDate(b.d))}</div><div>
+      <div class="t">${b.u?`<a href="${esc(b.u)}" target="_blank" rel="noopener">${esc(b.t)}</a>`:esc(b.t)}</div>
+      <div class="s">${esc(`${b.s} ${b.i} (${b.y})`)} · <b>${esc(ROLE[b.r]||'Listed')}</b></div>
+      ${(b.v||[]).map(([d,o,m])=>`<div class="s"><span class="sb-${o==='yes'?'y':'n'}">Voted ${o}</span>${m?` on ${esc(m)}`:''}${d?` · ${esc(fmtDate(d))}`:''}</div>`).join('')}
+      ${(b.q||[]).map(([q,side])=>QB[q]?`<div class="s"><span class="sb-tag">Counts in Ideology: “${esc(QB[q].label||QB[q].q)}” (the bill takes the ${esc(QB[q].sides[side])} side)</span></div>`:'').join('')}
+    </div></div>`;
+    host.innerHTML=`<div class="kicker">State legislature · not a congressional record</div><h3 style="margin-top:4px">State legislative record</h3>
+      ${(s.stateLeg||[]).length&&!stateServiceBlock(s)?`<ul class="list small" style="margin:6px 0 10px">${s.stateLeg.map(e=>`<li>${esc(e)}</li>`).join('')}</ul>`:''}
+      <p class="sb-stats"><b>${n.all.toLocaleString('en-US')}</b> bills · <b>${n.sponsor.toLocaleString('en-US')}</b> sponsored · <b>${n.cosponsor.toLocaleString('en-US')}</b> cosponsored · <b>${votes.toLocaleString('en-US')}</b> votes that decided a bill · <b>${n.tagged}</b> count in Ideology</p>
+      <div class="kw-filters sb-filters" role="group" aria-label="Show bills">${F.filter(([k])=>k==='all'||n[k]).map(([k,l],i)=>`<button type="button" class="kw-chip${i?'':' on'}" data-f="${k}" aria-pressed="${i?'false':'true'}">${esc(l)} ${n[k].toLocaleString('en-US')}</button>`).join('')}</div>
+      <div class="sb-list"></div><div class="sb-more-row"></div>
+      <p class="small muted">Sources: Open States and LegiScan, refreshed monthly. Listed: the bills ${esc(s.short||s.name)} sponsored or cosponsored, with their votes on them; their votes on other bills aren't collected yet. Only votes that decide a bill are shown (passage, third reading, enactment, concurring with the other chamber, a veto override), not amendments or motions to table or postpone. A bill counts in Ideology once it's tagged by hand to the issue question it decides.</p>`;
+    const list=host.querySelector('.sb-list'),more=host.querySelector('.sb-more-row');let f='all',shown=SB_SHOW;
+    const draw=()=>{const L=B.filter(F.find(x=>x[0]===f)[2]);list.innerHTML=L.slice(0,shown).map(row).join('');
+      more.innerHTML=L.length>shown?`<button type="button" class="qt-more sb-more">Show ${Math.min(20,L.length-shown)} more →</button> <button type="button" class="qt-more sb-all">Show all ${L.length.toLocaleString('en-US')}</button>`:'';
+      more.querySelector('.sb-more')?.addEventListener('click',()=>{shown+=20;draw();});more.querySelector('.sb-all')?.addEventListener('click',()=>{shown=L.length;draw();});};
+    host.querySelectorAll('.sb-filters .kw-chip').forEach(b=>b.addEventListener('click',()=>{host.querySelectorAll('.sb-filters .kw-chip').forEach(c=>{const o=c===b;c.classList.toggle('on',o);c.setAttribute('aria-pressed',o?'true':'false');});f=b.dataset.f;shown=SB_SHOW;draw();}));
+    draw();
+  });
+}
 function recordHeading(s){
   return {state_legislator:'State legislative record',executive:'Record in executive office',member_of_congress:'Bills sponsored in Congress',senator:'Bills sponsored in the Senate',former_member_of_congress:'Record in Congress',none:'Other documented record (no voting record)'}[s.recordType]||'Documented record';
 }
@@ -4251,7 +4285,7 @@ function recordInto(s,host){
   const SV=inc?(s.chamber==='S'?DATA.votes:[]):(s.senateVotes?DATA.votes.filter(v=>s.id in v.pos):[]);
   const HV=inc?(s.chamber==='H'?DATA.hvotes:[]):(s.ideoKind==='house'?DATA.hvotes.filter(v=>s.id in v.pos):[]);
   const ev=evidenceOf(s);
-  const jump=[SV.length&&['rec-sv','Senate votes'],HV.length&&['rec-hv','House votes'],!inc&&['rec-other',recordHeading(s)],committeesOf(s).length&&['rec-cmte','Committees'],(s.stateRecord?['rec-state','State legislative record']:stateServiceBlock(s)&&['rec-state','State legislative service']),['live-records','Latest official records']].filter(Boolean);
+  const jump=[SV.length&&['rec-sv','Senate votes'],HV.length&&['rec-hv','House votes'],!inc&&['rec-other',recordHeading(s)],committeesOf(s).length&&['rec-cmte','Committees'],(s.stateRecord?['rec-state','State legislative record']:stateServiceBlock(s)&&['rec-state','State legislative service']),hasStateRecord(s)&&['state-bills','State legislative record'],['live-records','Latest official records']].filter(Boolean);
   host.innerHTML=`
   <h2 id="m-record" style="margin-top:34px">Votes, committees & official actions</h2>
   <p class="intro">${inc?`${esc(s.short)}'s positions on consequential ${CH[s.chamber].name} roll calls, sponsored bills`:esc(REC_LABEL[s.recordType]||'')+'. '+esc({member_of_congress:'Positions on key House roll calls and notable sponsored bills',senator:'Positions on key Senate roll calls and notable sponsored bills',former_member_of_congress:'Votes and bills from '+s.short+"'s time in Congress",state_legislator:'Recorded votes and bills from '+s.short+"'s time in a state legislature",executive:'No legislative votes in executive office; major official actions are listed instead',none:'No legislative voting record; documented public actions and commitments are listed instead'}[s.recordType]||'')}${hasStateLeg(s)&&s.recordType!=='state_legislator'?', a separate state legislative record':''}. Each item links to its source. Your match uses the coded evidence from these records.</p>
@@ -4264,13 +4298,16 @@ function recordInto(s,host){
     <div>${s.record.map(r=>`<div class="vote"><div class="d">${esc(r.date||'')}</div><div><div class="t">${esc(r.title)}</div><div class="s">${esc(r.detail)}</div><div class="s muted">${esc(r.area||'')}${r.src?` · <a href="${esc(r.src.u)}" target="_blank" rel="noopener">${esc(r.src.t)} ↗</a>`:''}${(r.more||[]).map(m=>` · <a href="${esc(m.u)}" target="_blank" rel="noopener">${esc(m.t)} ↗</a>`).join('')}</div></div><div class="pos"><span class="chip ${posClass(r.position)}">${esc(r.position||'')}</span></div></div>`).join('')}</div></section>`}
   ${committeeBlock(s)}
   <div id="rec-state">${stateRecordBlock(s)||stateServiceBlock(s)}</div>
+  ${hasStateRecord(s)?'<section class="recsec state" id="state-bills"><p class="small muted">Loading the state legislative record…</p></section>':''}
   <section id="live-records" style="margin-top:28px"></section>`;
+  mountStateBills(s,host.querySelector('#state-bills'));
   host.querySelectorAll('#rec-sv,#rec-hv').forEach(sec=>{const V=sec.id==='rec-sv'?SV:HV;const f=sec.querySelector('[data-vf]'),L=sec.querySelector('[data-vl]');
     const draw=a=>{L.innerHTML=V.filter(v=>!a||v.area===a).slice().sort((x,y)=>y.date.localeCompare(x.date)).map(v=>{const p=v.pos[s.id]||'—';return `<div class="vote"><div class="d">${v.date}</div><div><div class="t"><a href="${voteUrl(v)}" target="_blank" rel="noopener">${esc(v.short)}</a></div><div class="s">${esc(v.issue)} · ${esc(v.result)}</div><div class="s muted">${esc(v.area)}</div><div class="s" style="margin:4px 0">${leanTag(v)}</div>${billDetails(v)}</div><div class="pos">${voteText(v,p)}</div></div>`}).join('');};
     draw('');f.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;f.querySelector('.active').classList.remove('active');b.classList.add('active');draw(b.dataset.a);});});
   host.querySelectorAll('.jump a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const t=document.getElementById(a.getAttribute('href').slice(1));if(t)t.scrollIntoView({behavior:'smooth',block:'start'});}));
   bindTips(host);
-  window.RecordLive.profile(s,host.querySelector('#live-records'),['crs','official-acts','stateBills','committees','votes']);
+  // The saved state record (above) takes the place of the refresh's live one, which reads the same bills.
+  window.RecordLive.profile(s,host.querySelector('#live-records'),hasStateRecord(s)?['crs','official-acts','committees','votes']:['crs','official-acts','stateBills','committees','votes']);
 }
 
 // ---------- Promises Delivered tab: the grade, then every statement check behind it ----------

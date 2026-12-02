@@ -164,7 +164,7 @@ test('the page: a basic profile shows the service and the State legislative reco
   const app=await fs.readFile(new URL('../public/app.js',import.meta.url),'utf8');
   assert.match(app,/function stateServiceBlock\(s\)/);
   assert.match(app,/<div id="rec-state">\$\{stateRecordBlock\(s\)\|\|stateServiceBlock\(s\)\}<\/div>/,'in the record on the Ideology tab');
-  assert.match(app,/\['crs','official-acts','stateBills','committees','votes'\]\);/,'which reads the state record');
+  assert.match(app,/hasStateRecord\(s\)\?\['crs','official-acts','committees','votes'\]:\['crs','official-acts','stateBills','committees','votes'\]\);/,'which reads the state record live, unless the saved copy shows it (Dec. 2, 2026)');
   assert.match(app,/if\(!s\.elect\|\|!\(s\.stateLeg\|\|\[\]\)\.length\)return '';/,'members-elect only: the full profiles have their reviewed state record');
   assert.match(app,/\(s\.stateLegYears\|\|\[\]\)\[1\]<2010\?`Open States and LegiScan cover state legislatures from about 2010/,'a career before then says so');
   const live=await fs.readFile(new URL('../public/live.js',import.meta.url),'utf8');

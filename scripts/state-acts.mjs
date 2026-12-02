@@ -64,6 +64,19 @@ export function buildStateActs(tags,{questions,records}){
   return {problems,out};
 }
 
+// The profile's copy of a state record (public/state-records/<id>.json, since Dec. 2, 2026), so the bills and votes show
+// without the live refresh: each bill they sponsored or cosponsored, newest first, with only the votes that decide it and
+// the questions it's tagged to (tags: their rows in data/question-state-acts.json). Short keys keep it small:
+// {person, name, built, bills: [{k key, s state, i identifier, y year, t title, r role, d date, u link, v: [[date, yes|no,
+// motion]], q: [[question, side]]}]}.
+export function publicRecord(rec,tags){
+  const byBill={};for(const [q,list] of Object.entries(tags||{}))for(const [side,key] of list)(byBill[key]||=[]).push([q,side]);
+  const bills=(rec.bills||[]).map(b=>{const v=(b.votes||[]).map(x=>[x.date||null,VOTE[String(x.option||'').toLowerCase()],String(x.motion||'').replace(/\s*R[CV]\s*#\s*\d+\s*$/,'')]).filter((x,i,a)=>x[1]&&decidesBill(x[2])&&a.findIndex(y=>y.join('|')===x.join('|'))===i);
+    return {k:b.key,s:b.state,i:b.identifier,y:b.year,t:b.title,r:b.role||null,d:b.date||null,u:b.url||null,...(v.length?{v}:{}),...(byBill[b.key]?{q:byBill[b.key]}:{})};});
+  bills.sort((a,b)=>String(b.d||'').localeCompare(String(a.d||'')));
+  return {person:rec.person,name:rec.name,built:rec.built,bills};
+}
+
 function main(){
   const args=process.argv.slice(2);
   if(args.includes('--queue')){
@@ -85,7 +98,11 @@ function main(){
   if(problems.length){console.error(problems.join('\n'));process.exit(1);}
   fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify({about:'What members-elect, and profiles who served in a state legislature, did there on the alignment questions: {person: {question: [[side, kind (s sponsored, c cosponsored, state a vote), date, bill, link, what they did]]}}. Each bill tagged by hand in data/question-state-acts.json with the side it takes; written by npm run state:acts (scripts/state-acts.mjs). Counted in public/question-scores.js like a member of Congress\'s bills and votes.',
     built:new Date().toISOString().slice(0,10),people:out}));
+  const pub=path.join(ROOT,'public','state-records');fs.mkdirSync(pub,{recursive:true});let written=0;
+  for(const f of fs.existsSync(path.join(ROOT,RECORDS))?fs.readdirSync(path.join(ROOT,RECORDS)).filter(f=>f.endsWith('.json')):[]){
+    const rec=read(`${RECORDS}/${f}`);fs.writeFileSync(path.join(pub,f),JSON.stringify(publicRecord(rec,tags[rec.person||f.slice(0,-5)])));written++;}
   const n=Object.values(out).reduce((t,b)=>t+Object.values(b).reduce((u,l)=>u+l.length,0),0);
+  console.log(`Wrote public/state-records/ for ${written} people.`);
   console.log(`${n} state actions for ${Object.keys(out).length} people on ${new Set(Object.values(out).flatMap(Object.keys)).size} questions.`);
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)main();
