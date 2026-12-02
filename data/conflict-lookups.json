@@ -9156,6 +9156,3179 @@
     "agencies": {}
    },
    "checked": "2026-12-01"
+  },
+  "North Star Advisors LLC Spouse Self-employment": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Harvard University": {
+   "lobbying": {
+    "match": [
+     "HARVARD UNIVERSITY"
+    ],
+    "as": "Harvard University",
+    "description": null,
+    "issues": [
+     "BUD",
+     "EDU",
+     "HCR",
+     "MED",
+     "MMM",
+     "TAX"
+    ],
+    "filings": 8,
+    "spent": 230000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "O'NEILL, ATHY & CASEY, P.C.",
+      "url": "https://lda.gov/filings/public/filing/6cad7136-a223-4302-995d-b56fc19afc0c/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "O'NEILL, ATHY & CASEY, P.C.",
+      "url": "https://lda.gov/filings/public/filing/2d0a7092-69e1-4ff4-9820-a1500edc7012/print/"
+     },
+     {
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "O'NEILL, ATHY & CASEY, P.C.",
+      "url": "https://lda.gov/filings/public/filing/b975c90f-ec89-46ec-bf87-adb88f604707/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "HARVARD UNIVERSITY",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "D.E. Shaw Spouse": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Singum Global Advisors Spouse": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "McKinsey Spouse Speech": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "CVC Advisers Company Spouse Speech": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Welsh, Carson, Anderson & Stowe Spouse Speech": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "AIM Summit FZ LLC Spouse Speech": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "World 50, Inc Spouse Speech": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Siemens AG Spouse Speech": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Institute for Human Sciences (IWM) Spouse Speech": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "University of Minnesota Spouse Speech": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "International Association of Privacy Professionals Spouse Speech": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Creative Artists Agency Book advance": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "New Hampshire Legal Assistance Leave of absence during government service": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "New Hampshire Women's Foundation Leave of absence during government service": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Warren B Redman Center at UNH School of Law Leave of absence due to government service": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "New Hampshire World Affairs Council Leave of absence during government service": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "River Source Life Insurance Distribution from insurance policy": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "National Electrical Benefit Fund": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Embassy of Switzerland, Member of Congress Study Group Tour": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Center for Strategic International Study": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Aspen Institute, Inc.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "ASPEN INSTITUTE, INC. (THE)",
+    "agencies": {
+     "U.S. International Development Finance Corporation": 27000,
+     "Department of Defense": 24500,
+     "Millennium Challenge Corporation": 21600,
+     "National Aeronautics and Space Administration": 13950,
+     "Agency for International Development": 13950,
+     "Department of Transportation": 26400
+    }
+   },
+   "checked": "2026-12-02"
+  },
+  "HCHCJR LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "HCHCJR LLC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Medical Research Trials LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Premier Research Inc. Annual payment of medical license fees and liability insurance.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Tusk Strategies": {
+   "lobbying": {
+    "match": [
+     "TUSK STRATEGIES"
+    ],
+    "as": "Tusk Strategies",
+    "description": "Political strategy and advocacy.",
+    "issues": [
+     "ANI",
+     "IND"
+    ],
+    "filings": 6,
+    "spent": 68000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "STARZYK & ASSOCIATES, LLC",
+      "url": "https://lda.gov/filings/public/filing/4f2429d8-7ea3-4e65-97cd-47591b90ed70/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "THUNDERBIRD STRATEGIC LLC",
+      "url": "https://lda.gov/filings/public/filing/eb7cba3d-4a2f-42eb-9089-db890ed2d6fb/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "STARZYK & ASSOCIATES, LLC",
+      "url": "https://lda.gov/filings/public/filing/252ea2a3-a3b4-449b-aa65-3c3653de1231/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "TUSK STRATEGIES, INC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Pembroke College Foundation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Oceans Cove Sales Income (SP)": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  ", Director F&J Pallone Realty, LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Sasakawa Peace Foundation USA and Former Members of Congress": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Morning Consult": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "MORNING CONSULT LLC",
+    "agencies": {
+     "Consumer Financial Protection Bureau": 132600
+    }
+   },
+   "checked": "2026-12-02"
+  },
+  "Shop My Shelf Inc.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Congressional Hispanic Leadership Institute": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "CONGRESSIONAL HISPANIC LEADERSHIP INSTITUTE INC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Lowenstein Sandler LLP Continuing participation in a defined contribution plan managed by former employer. Employer no longer contributes to the plan.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Newark Beth Israel Hospital": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "R Squared Consulting": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "R SQUARED CONSULTING",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Center for Popular Democracy": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "CENTER FOR POPULAR DEMOCRACY, INC.",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "RepresentWomen": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "REPRESENTWOMEN INC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Drovers Cove LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Resources Plus Nevada LLC Uncompensated Board Member Nevada Partners, Inc.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "The Aspen Institute & Gates Foundation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Northport-East Northport UFSD": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Suffolk County and me. Deferred compensation plan investment offered by my former employer, Suffolk County.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "New York State and me. Defined benefit plan to be received upon eligibility.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Main Street Republican": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "The Governing Majority": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Portugal - Bayport, NY Climate Solutions Foundation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Emperial Risk Management Inc Spouse- Distributions,Income": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Morgan Park Summer Music Festival": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "The Ripon Society and the Franklin Center for Global Policy": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "CSIS and ;Howard G Buffett Foundation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Skipjack Film Productions Inc. - 401(k) Spouse": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Skipjack Film Productions Inc.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "SKIPJACK FILM PRODUCTIONS INC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "JFK Redevelopment Community Advisory Council": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "New York University": {
+   "lobbying": {
+    "match": [
+     "NEW YORK UNIVERSITY"
+    ],
+    "as": "New York University",
+    "description": "Higher education",
+    "issues": [
+     "BUD",
+     "CPI",
+     "EDU",
+     "HCR",
+     "IMM",
+     "MMM",
+     "SCI",
+     "TAX"
+    ],
+    "filings": 8,
+    "spent": 1010000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "NEW YORK UNIVERSITY",
+      "url": "https://lda.gov/filings/public/filing/6165e0b2-62c8-4533-a373-6c94956d3ba8/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "NEW YORK UNIVERSITY",
+      "url": "https://lda.gov/filings/public/filing/dd18a046-901f-4f02-9d73-4b0f89fb1b89/print/"
+     },
+     {
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "CORNERSTONE GOVERNMENT AFFAIRS, INC.",
+      "url": "https://lda.gov/filings/public/filing/9773b40c-1b67-4ced-afa3-9d2e182d25fc/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "NEW YORK UNIVERSITY",
+    "agencies": {
+     "Department of Health and Human Services": 31373419,
+     "Department of Veterans Affairs": 49415365,
+     "Department of Defense": 10342083,
+     "Department of the Interior": 75102,
+     "Department of Transportation": 74839
+    }
+   },
+   "checked": "2026-12-02"
+  },
+  "Wayne Kye, DDS": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "American Board of Periodontology Spouse": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Scarsdale Dental Center Spouse": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "SLIM Dental & Associates Spouse": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "University of Michigan Alumni Association": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  ", Treasurer Greater Purpose Foundation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Cooperative for Assistance & Relief Everywhere, Inc.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "COOPERATIVE FOR ASSISTANCE AND RELIEF EVERYWHERE, INC.",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Advisory Council (Uncompensated) Congressional Hispanic Caucus Institute": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Richmond County Republican Committee": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  ", Board of Directors DREAM Dominican Republic Education And Mentoring Program": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  ", Board of Directors New York Empowerment Zone Corp - Empire State Develop Corp": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  ", Board of Directors West Harlem Development Corporation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "United Arab Emirates (MECEA)": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "National Hispanic Institute Inc, Alexandria Ocasio Cortez Continued participation in 401k plan.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "UJA-Federation of New York": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Westchester County": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "WESTCHESTER, COUNTY OF",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Rye Beach Pharmacy": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "RYE BEACH PHARMACY INC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Port Chester-Rye Brook Chamber of Commerce": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "PORT CHESTER RYE BROOK CHAMBER OF COMMERCE INC.",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Greater New York Hospital Association": {
+   "lobbying": {
+    "match": [
+     "GREATER NEW YORK HOSPITAL ASSOCIATION"
+    ],
+    "as": "Greater New York Hospital Association",
+    "description": "trade association comprised of hospitals and continuing care facilities",
+    "issues": [
+     "BUD",
+     "HCR",
+     "MMM"
+    ],
+    "filings": 32,
+    "spent": 4550000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "IMPACT HEALTH POLICY PARTNERS",
+      "url": "https://lda.gov/filings/public/filing/104c38e1-7947-4caa-9892-f8b7c9a6b0fd/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "CARD & ASSOCIATES, LLC",
+      "url": "https://lda.gov/filings/public/filing/e9ef4db7-c34b-435f-a502-dee573010010/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "GREATER NEW YORK HOSPITAL ASSOCIATION",
+      "url": "https://lda.gov/filings/public/filing/76ca1495-7676-4373-a92d-059eac5cd27d/print/"
+     }
+    ]
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "YouTube (Google) spouse's": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "SEEC Institute": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Syracuse City School District": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "SYRACUSE CITY SCHOOL DISTRICT",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "HBC LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "HBC COMPANY, LLC",
+    "agencies": {
+     "Department of Transportation": 199393
+    }
+   },
+   "checked": "2026-12-02"
+  },
+  "LIBERTY STRATEGIES": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "LIBERTY STRATEGIES INC.",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Mid York Press": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "THE MID-YORK PRESS INC.",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Compliance Mid-York Press, Inc.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "US Israel Educational Association": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Ways & Means Trip to South America countries": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Ex-Officio Board Member One Roc": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "TogetherNow Council on Integrated Care": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Rochester Health Innovation Collaborative": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Catholic Health": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "84.51 (Owned by Kroger)": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "UN Foundation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Sardinia Ready Mix, Inc.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Financial Services": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Congressional Services Funeral Cong. Shelia Jackson Lee": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Congressional Delegation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Franklin Center-Ripon Society": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "University of Findlay": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "UNIVERSITY OF FINDLAY",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Farmers & Merchants State Bank": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Brighthouse Life Insurance": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Leetonia Exempted Village School District": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "R-Sons Limited Partnership": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Diversified Digital Solutions": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "CBCI": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "CBCI LLC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Dr. Kamran Haydar": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Franklin County Ohio": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "FRANKLIN COUNTY, OHIO",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Adelphi Bank": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Law Center Association at the University of Florida's College of Law": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "The Ripon Society": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "University Hospital System": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "International Conservation Caucus Foundation and Moore Found": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Climate Solutions Foundation Educational Trip": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "United States Capitol Historical Society": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "UNITED STATES CAPITOL HISTORICAL SOCIETY",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Institute of American Indian Arts": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "INSTITUTE OF AMERICAN INDIAN ARTS",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "CACI INC-FEDERAL": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "CACI, INC. - FEDERAL",
+    "agencies": {
+     "General Services Administration": 7617515181,
+     "Department of Defense": 7082557517,
+     "Department of Homeland Security": 1080014802,
+     "National Aeronautics and Space Administration": 317431333,
+     "Department of the Interior": 138347113,
+     "Department of Health and Human Services": 35092554
+    }
+   },
+   "checked": "2026-12-02"
+  },
+  "US Assoc of Former Members of Congress": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "The Ripon Society and Franklin Center for Global Policy Exch": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "American Law Institute (ALI)": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Duke University School of Law (Durham, NC, US)": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Free tuition, room, and board at Duke Law School": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Charles Schwab RMD - Required Minimum Distribution": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "RB2EH Enterprises": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Northwest Permanente": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "The Sustainable Energy and Environment Coalition (SEEC) Inst": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "CASA of Oregon/Office of Rural and Farmworker Housing": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Power of Women in Medicine Summit": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "PacificSource Health Plans": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Oregon PERS Individual Account Program": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Ivory Coast Management": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "IVORY COAST MANAGEMENT LLC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Self and Strategies 360 Continued participation in Strategies 360's 401(k) plan": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Self and National Treasury Employees Union Continued participation in NTEU's 401(k) plan": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "U.S. Assoc of Former Members of Congress & The Korea Society": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "The United Nations Foundation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "MaST School": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Princeton University lecturer": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "American Innovation Project": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Stoker Strategies, LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Hyper Bicycles Inc.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "HYPER BICYCLES, INC.",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Robert M. Gates Global Policy Center": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Ballard Spahr LLP": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "BALLARD SPAHR LLP",
+    "agencies": {
+     "Department of Veterans Affairs": 13745071
+    }
+   },
+   "checked": "2026-12-02"
+  },
+  "27128 Independence Point LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Irrational Capital": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "IRRATIONAL CAPITAL LLC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Former Members of Congress: the Congressional Study Groups": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Pride Mobility 401(k) Distribution": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "1988 Myself and Pride Mobility Products Corporation Ongoing participation in 401k and ESOP program.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "H2O TO GO INC.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "H2O TO GO, INC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "H2O TO GO": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "H2O  TO GO",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Aspen Institute & Rockefeller Foundation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Juniata Valley Boy Scout Council": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Emeritus The Madian Museum": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Emeritus Hyundai Hope on Wheels": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Kobre & Kim LLP Spouse Nonemployee compensation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Mesamar LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  ".": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Robert Bosch Stiftung": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "F-Prime": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Blue Cross Blue Shield Rhode Island Spouse Board Member Compensation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "S.C. National Guard": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "of AGW LLC AGW LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "PH Health Care Services, Inc.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "PH HEALTH CARE SERVICES, INC.",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "PH Health Care Services, Inc. Spouses Business": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Mississippi Air National Guard Air National Guard Compensation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Non-Managing Member KPWT Holdings, LLC Non-Managing Member MWC Holdings, LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "First Land Company": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Landover One": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Laurel Creek": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "LAUREL CREEK",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Catawba": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Landcaster Land": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Piedmont Hills": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "GBC Rock Hill": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "GBC ROCK HILL LLC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Galleria Land": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Firstover Corners": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "India Hook Development": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Four Bells": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Carmel-Norm": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Cowland": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "COWLAND LLC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Landover Beach": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Ralph David": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "4 Norm": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Kanawah": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "(uncompensated) Allen University": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "(uncompensated) Congressional Black Caucus Education & Leadership Institute": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Little, Brown and": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Company York NY - Washington, DC Little, Brown and Company": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Little, Brown and Company": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Dice Financial Services Group": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "DICE FINANCIAL SERVICES GROUP INC.",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "OSAIC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Vantage Point Solutions 401k former employer": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "National Healthcare Corporation; Hickman County Board of Education": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Tennessee Technological University Foundation, Inc. (TN Nonprofit)": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Heyward/HK, LP": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Bay Capital Partners, LP": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "BAY CAPITAL",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Pavilion Land Partnership, LP": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "PAVILION LAND COMPANY LLC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Broad River/MP, LP": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Tech Farms, LLC (TN Nonprofit LLC)": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Carter-Haston Multifamily Value Fund V HNW, L.P.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Carter-Haston Investment Partners III AC, LP Sponsoring Committee Member Tennessee Future Farmers of America Foundation, Inc.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Smith Fork Ventures, Inc.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Consumer Technology Association": {
+   "lobbying": {
+    "match": [
+     "CONSUMER TECHNOLOGY ASSOCIATION"
+    ],
+    "as": "Consumer Technology Association",
+    "description": "trade association",
+    "issues": [
+     "ADV",
+     "BAN",
+     "COM",
+     "CPI",
+     "CPT",
+     "CSP",
+     "ENG",
+     "ENV",
+     "FIN",
+     "HCR",
+     "HOM",
+     "IMM",
+     "LAW",
+     "LBR",
+     "MIA",
+     "SCI",
+     "TAX",
+     "TRA",
+     "TRD"
+    ],
+    "filings": 46,
+    "spent": 9240000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "MCDERMOTT+ LLC",
+      "url": "https://lda.gov/filings/public/filing/b042b370-22fd-4565-a747-5179d42aae2b/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+      "url": "https://lda.gov/filings/public/filing/99dc5360-4f49-4551-bf0c-60623a74fd02/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "MCDERMOTT+ LLC",
+      "url": "https://lda.gov/filings/public/filing/0bc1643e-3dfa-47ed-b7c2-8d399be3d057/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "CONSUMER TECHNOLOGY ASSOCIATION",
+    "agencies": {
+     "Department of Energy": 30000,
+     "Department of Homeland Security": 37600
+    }
+   },
+   "checked": "2026-12-02"
+  },
+  "Darkhorse Strategy LLC Self Employment": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "DFAS (US ARMY/TN ARMY NATIONAL GUARD)": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "American City Business Journals Inc": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Main Street Health": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "MAIN STREET HEALTH",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Darkhorse Strategy, LLC TNARNG Operations Officer TN Army National Guard": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Tennessee Higher Education Commission": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Spouse & American City Business Journals 401K Plan": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "KUSA, LLC Council Member United States Holocaust Memorial Council": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "The Ripon Society & The Franklin Center for Global Policy": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Circuit Playhouse / Playhouse on the Square": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Rockefeller Foundation/The Aspen Institute": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Ignis Montis Investments, LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "U.S. Israel Education Association": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Bill Maher Show": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Huron Capital LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Seven, LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "TMG Sportswear LP": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Asita, LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "ASITA, LLC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "ACG STRATEGIES, LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "TERRELL SHARE CENTER": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Organization of Iranian American Communities- US (OIAC)": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "HARRIS COUNTY DEFERRED COMPENSATION PLAN": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "West Texas Guidance and Counseling": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Angelo State University Teaching": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "(Col) United States Air Force Reserves": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Gentry Creek Energy LLC Teaching Position Angelo State University": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Aspen Institute, Inc. and the Rockefeller Foundation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Int'l Conservation Caucus Fdn., Gordon & Betty Moore Fdn.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "EPIC - Economic Policy Innovation Center": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Former Members of Congress (MECEA)": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "HPI Storage Fund III LP": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Alvarado Brookshire Center, LP": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "CGAB Investments, LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "LCAM Limited Company": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "701 Penn LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "HPI Storage Fund IV, LP": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Covey Plantation, LP": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "CAGoldman Enterprises LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Covey Plano, LP": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Teachers": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Proprietor R & B Weber Properties, LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Weber Family Business LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "The Aspen Institute &": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Gates Foundation Italy - Washington, DC American Israel Education Foundation Inc.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "US Israel Education Association": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Department of Justice": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "DEPARTMENT OF JUSTICE",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "German Marshall Fund Charles F Kettering Foundation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Cooperative for Assistance and Relief Everywhere (CARE)": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "J Street Education Foundation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Fidelity": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Fissionaire Spouse Fee": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Executive Committee Member National Eagle Scout Association": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Pinterest": {
+   "lobbying": {
+    "match": [
+     "PINTEREST INC.",
+     "PINTEREST, INC.",
+     "PINTEREST, INC",
+     "PINTEREST"
+    ],
+    "as": "Pinterest",
+    "description": "Visual discovery platform",
+    "issues": [
+     "CPI",
+     "CSP",
+     "LAW",
+     "MIA",
+     "SCI",
+     "SMB",
+     "TAX",
+     "TEC",
+     "TRD"
+    ],
+    "filings": 32,
+    "spent": 2260000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "KOUNTOUPES DENHAM CARR & REID, LLC",
+      "url": "https://lda.gov/filings/public/filing/5fc3c48a-6d75-470f-a5ce-f3bc09e65a19/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+      "url": "https://lda.gov/filings/public/filing/91e0f4b3-ed05-4952-9e5c-3b225f479bb8/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "KOUNTOUPES DENHAM CARR & REID, LLC",
+      "url": "https://lda.gov/filings/public/filing/0a29e302-9c71-4175-9034-13dcb41942d6/print/"
+     }
+    ]
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Harris County My": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Harris County Houston Sports Authority": {
+   "lobbying": {
+    "match": [
+     "HARRIS COUNTY-HOUSTON SPORTS AUTHORITY"
+    ],
+    "as": "Harris County Houston Sports Authority",
+    "description": "Organization preparing Harris County and Houston for the 2026 FIFA World Cup",
+    "issues": [
+     "ECN"
+    ],
+    "filings": 5,
+    "spent": 50000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "FOLEY & LARDNER LLP",
+      "url": "https://lda.gov/filings/public/filing/d5b22738-8b4c-4ff2-ad29-a6737fc22eeb/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "FOLEY & LARDNER LLP",
+      "url": "https://lda.gov/filings/public/filing/d1283e64-faf9-4278-bd25-16c4d00f543b/print/"
+     },
+     {
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "FOLEY & LARDNER LLP",
+      "url": "https://lda.gov/filings/public/filing/2a18bd5c-50a0-4690-9a01-b645cf8b5ddd/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "HARRIS COUNTY-HOUSTON SPORTS AUTHORITY",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Tenant Rented out DC Condo": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Atlas Sand Company, LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "ATLAS SAND COMPANY LLC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Young America's Foundation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Young Americans for Liberty": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Lamar Consolidated Ind Sch Dist": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Information Technology and Innovation Foundation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "INFORMATION TECHNOLOGY AND INNOVATION FOUNDATION",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "US-Asia Institute": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "US- ASIA INSTITUTE",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Economic Policy Inovation Center": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Davey O'Brien Foundation Sole Director & President JRW Corporation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Bush School of Government and Public Service Sole Director & President Vestry Holding, LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  ", President, Chairman, & Secretary Renzel Boulevard Car Wash, Inc.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "DJD Creative Spouse": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Boswell Project Spouse": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "DDG Creative Spouse": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "DDG Media Spouse": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Victoria Independent School District": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "VICTORIA INDEPENDENT SCHOOL DISTRICT",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Proprietor H.C. Rentals Advisory Council Member Congressional Hispanic Caucus Institute Advisory Council": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Empowerment 401(k) Distribution": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Disputed Disposition Dialogues, LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Black Diamond Investments, LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "BLACK DIAMOND INVESTMENTS LLC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Tougaloo College": {
+   "lobbying": {
+    "match": [
+     "TOUGALOO COLLEGE"
+    ],
+    "as": "Tougaloo College",
+    "description": "Institution of Higher Education.",
+    "issues": [
+     "EDU"
+    ],
+    "filings": 2,
+    "spent": 5000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "JOHN LADD & ASSOCIATES, INC.",
+      "url": "https://lda.gov/filings/public/filing/9133c679-5491-46c3-b35a-2d0a6b6bee37/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "JOHN LADD & ASSOCIATES, INC.",
+      "url": "https://lda.gov/filings/public/filing/0f263ab6-5577-43b1-8105-e187e28bf75f/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "TOUGALOO COLLEGE",
+    "agencies": {
+     "Department of Health and Human Services": 16443732
+    }
+   },
+   "checked": "2026-12-02"
+  },
+  "Texas State House": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Berkshire Hathaway Life Insurance Legal": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Prudential Tax Services LLC Legal": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Embassy of India": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Taipei Economic and Cultural Representative Office in the US": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Open Channels Group": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "OPEN CHANNELS GROUP LLC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Raben Group LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "RABEN GROUP, LLC (THE)",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Collaborative for Gender and Reproductive Equity/Rockefeller Philanthropy": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Amala Foundation Spouse": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Avow, Inc. Spouse": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Congressional Hispanic Caucus Insititute": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Congressional Progressive Caucus PAC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Education Consultant Spouse": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Friedrich Ebert Foundation (MECEA)": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Heinrich Boll Foundation (MECEA)": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Embassy of Switzerland (MECEA)": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Denmark (MECEA)": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "European Union Visitors Program (MECEA)": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Texas Children's Hospital": {
+   "lobbying": {
+    "match": [
+     "TEXAS CHILDREN'S HOSPITAL"
+    ],
+    "as": "Texas Children's Hospital",
+    "description": "Hospital",
+    "issues": [
+     "BUD",
+     "FOR",
+     "HCR",
+     "MED",
+     "MMM"
+    ],
+    "filings": 16,
+    "spent": 1160000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+      "url": "https://lda.gov/filings/public/filing/1ce9375c-1e84-4d9e-8b3f-383d1c1ebdd9/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "TEXAS CHILDREN'S HOSPITAL",
+      "url": "https://lda.gov/filings/public/filing/6f4313c4-09c3-4100-965e-3bd48827ddd0/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+      "url": "https://lda.gov/filings/public/filing/b4348d97-9ea6-401a-86b2-c08a7a097146/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "TEXAS CHILDREN'S HOSPITAL",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Baylor University": {
+   "lobbying": {
+    "match": [
+     "BAYLOR UNIVERSITY"
+    ],
+    "as": "Baylor University",
+    "description": "University",
+    "issues": [
+     "AGR",
+     "BUD",
+     "COM",
+     "DEF",
+     "EDU",
+     "SCI",
+     "TAX"
+    ],
+    "filings": 32,
+    "spent": 1060000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "AMERICAN DEFENSE INTERNATIONAL",
+      "url": "https://lda.gov/filings/public/filing/b5d9aaeb-c45c-4cef-b129-def474f72ed1/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "ARNOLD & PORTER KAYE SCHOLER LLP",
+      "url": "https://lda.gov/filings/public/filing/d389106d-7f50-44cf-9ec1-efb4cf66e380/print/"
+     },
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "BAYLOR UNIVERSITY",
+      "url": "https://lda.gov/filings/public/filing/9f2c67dd-4198-4edb-85a6-d681c57e8bb5/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "BAYLOR UNIVERSITY",
+    "agencies": {
+     "Department of Defense": 3042231
+    }
+   },
+   "checked": "2026-12-02"
+  },
+  "United States Military Academy at West Point": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Bill Huthnance (Houston, TX, US) Flight": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "(uncompensated) Raise the Future": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "(uncompensated) Utah Sports Commission": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Premier Family Medical Divestiture agreement for medical practice over 5-year term": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "BNY Mellon Disbursement Agent NFL Bert Bell": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Westgate Royalty, Inc Book": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Melaleuca, Inc. sale of products": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Mentor Second Chance 4 Youth": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "HNO Green Fuels": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Post Hill Press, LLC and Filer Agreement for Continued publication of books written by filer": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "The Federalist Society": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Outreach America": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "OUTREACH AMERICA",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "House In The Woods, LLC Spouse Compensation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "House of Delegates - Virginia Delegate for Virginia": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "SEAL Team PT, Inc.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "SEAL TEAM PT INC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "American Israel Foundation Inc.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Spouse self-employed": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Moss and Rocovich, Attorneys at Law, PC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Congressional Institute": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Faith and Politics Institute": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Consortium for Art and Culture in America": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "US Department of State": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Jobs for America's Graduates": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "& Director Friends of Don Beyer, Inc": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Broad Street LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Pacific Boulevard LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Old Brown LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Brotherly Love LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "The Sting LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Wild Leap LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "WILD LEAP LLC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Love's Wasteland LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Swallow LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Pownal LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "US Asia Institute": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "US- ASIA INSTITUTE",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Self and Oregon Environmental Council Continued participation in OEC's 401(k) plan": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Palo Alto University": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "PALO ALTO UNIVERSITY INC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Northern Virginia Transportation Commission": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "NORTHERN VIRGINIA TRANSPORTATION COMMISSION",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Fairfax County": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "FAIRFAX, COUNTY OF",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  ", Board of Supervisors Fairfax County": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Northern Virginia Regional Commission": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "NORTHERN VIRGINIA REGIONAL COMMISSION",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Metropolitan Washington Council of Government": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "George Mason University Fairfax Campus Advisory Board": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  ", Board of Directors Virginia Association of Counties": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  ", Operations Board Virginia Railway Express": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "National Capital Region Transportation Planning Board": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "One Source VI": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Department of Veterans Affairs": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "DEPARTMENT OF VETERANS AFFAIRS",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "AT&T Defined Benefit Plan Spouse": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Microsoft Deferred Compensation Plan (Fidelity) Spouse Deferred Compensation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Ripon Soc/Franklin Center for Global Policy Exchange": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Kelley Drye & Warren LLP": {
+   "lobbying": {
+    "match": [
+     "KELLEY DRYE & WARREN"
+    ],
+    "as": "Kelley Drye & Warren LLP",
+    "description": "Law firm",
+    "issues": [
+     "AGR",
+     "ANI",
+     "HCR",
+     "NAT",
+     "TRA"
+    ],
+    "filings": 8,
+    "spent": 96000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "CAPITOL CONNECTIONS, LLC",
+      "url": "https://lda.gov/filings/public/filing/d828302b-9c92-4ee2-94eb-dae210c8bb43/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "CAPITOL CONNECTIONS, LLC",
+      "url": "https://lda.gov/filings/public/filing/724c8fa5-a0dd-4e41-a528-41f9a2b9f8eb/print/"
+     },
+     {
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "CAPITOL CONNECTIONS, LLC",
+      "url": "https://lda.gov/filings/public/filing/a9be8231-0a85-416b-893b-fe25431ac82a/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "KELLEY DRYE & WARREN LLP",
+    "agencies": {
+     "Pension Benefit Guaranty Corporation": 515993
+    }
+   },
+   "checked": "2026-12-02"
+  },
+  "Capitol Connections LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "CAPITOL CONNECTIONS LLC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Ex-officio Board Member State Fair Park": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Aspen Institute & Gates Foundation": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "US FMC & The Korea Society": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Aspen Institute & Carnegie Corp. of NY": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Ripon Society & Frankin Center for Global Policy Exchange": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Spokane County": {
+   "lobbying": {
+    "match": [
+     "SPOKANE COUNTY"
+    ],
+    "as": "Spokane County",
+    "description": "County Government",
+    "issues": [
+     "BUD"
+    ],
+    "filings": 8,
+    "spent": 130000,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "CAPITOL PATH CONSULTING LLC FKA CULTON CONSULTING LLC",
+      "url": "https://lda.gov/filings/public/filing/9076b2b4-0502-4319-bf4a-707fa8926ae6/print/"
+     },
+     {
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "CAPITOL PATH CONSULTING LLC FKA CULTON CONSULTING LLC",
+      "url": "https://lda.gov/filings/public/filing/55f0eceb-e57d-4b70-89a2-c214ea275b8d/print/"
+     },
+     {
+      "year": 2024,
+      "period": "fourth_quarter",
+      "registrant": "CAPITOL PATH CONSULTING LLC FKA CULTON CONSULTING LLC",
+      "url": "https://lda.gov/filings/public/filing/fc3049b9-0969-4890-857a-a78561911cf6/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "SPOKANE, COUNTY OF",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Full Court Press": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "FULL COURT PRESS",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "India MECEA": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "American Israel Education Foundation Inc": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Essential Workers for Democracy Spouse employment": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "King County Previously earned": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Tacoma Public Schools": {
+   "lobbying": {
+    "match": [
+     "TACOMA PUBLIC SCHOOLS"
+    ],
+    "as": "Tacoma Public Schools",
+    "description": "Federal education policies and programs",
+    "issues": [
+     "BUD",
+     "EDU",
+     "LBR"
+    ],
+    "filings": 8,
+    "spent": 77500,
+    "sample": [
+     {
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "COVINO SMITH & SIMON (FORMERLY SIMON AND COMPANY, INC.)",
+      "url": "https://lda.gov/filings/public/filing/ae119acb-66b4-4219-bcb4-37b76874875a/print/"
+     },
+     {
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "COVINO SMITH & SIMON (FORMERLY SIMON AND COMPANY, INC.)",
+      "url": "https://lda.gov/filings/public/filing/581d92a3-666a-4eac-a671-b06111eeeda3/print/"
+     },
+     {
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "COVINO SMITH & SIMON (FORMERLY SIMON AND COMPANY, INC.)",
+      "url": "https://lda.gov/filings/public/filing/b79f5429-30ed-4380-baad-14339087085f/print/"
+     }
+    ]
+   },
+   "contracts": {
+    "recipient": "TACOMA PUBLIC SCHOOLS",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
   }
  }
 }
