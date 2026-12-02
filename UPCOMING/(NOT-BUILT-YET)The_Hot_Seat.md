@@ -3,6 +3,14 @@
 **Status:** Upcoming idea. Nothing is built yet.
 **Last updated:** Dec. 2, 2026
 
+**People who'd be most useful for this part:**
+- **News data engineer:** pulls in articles from the Guardian, Media Cloud, the New York Times and GDELT, removes duplicates, and groups stories about the same event.
+- **NLP specialist (entity linking and event detection):** works out which member an article is about, and spots when a story is new instead of a rehash.
+- **Geospatial analyst:** handles Find your members. Matching an address or ZIP code to a district is trickier than it sounds, because some ZIP codes cross district lines.
+- **Political scientist (quantitative):** decides what counts as a "notable" break with their party or a "key" missed vote, so the automatic categories aren't noise.
+Anomaly detection person: flags Money Moves, like stock trades close to related votes or sudden spending spikes in a race.
+- **Research journalist or fact-checker:** not a DS role, but needed for the reviewed categories and the sourcing rules.
+
 ## What it is
 
 A tab showing what's happening with members of Congress right now, sorted into categories, that helps people contact their own senators and representative about it. Every item shows where its information came from.
