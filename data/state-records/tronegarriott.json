@@ -1,13 +1,33 @@
 {
- "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
+ "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "tronegarriott",
  "name": "Sarah Trone Garriott",
- "built": "2026-12-01",
+ "built": "2026-12-02",
  "counts": {
-  "bills": 223,
-  "votes": 0
+  "bills": 229,
+  "votes": 7
  },
  "bills": [
+  {
+   "state": "IA",
+   "session": "91st General Assembly",
+   "year": "2025",
+   "identifier": "HF 2591",
+   "title": "A bill for an act relating to open enrollment, student transfers, and interscholastic athletic eligibility requirements, and including effective date provisions. (Formerly HF 2034.) Effective date: 06/02/2026, 08/01/2026.",
+   "role": null,
+   "date": "2026-04-14",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=91&ba=HF2591",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-04-14",
+     "motion": "Shall the motion to concur be adopted?",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF2591-2025"
+  },
   {
    "state": "IA",
    "session": "2025-2026",
@@ -1609,6 +1629,32 @@
   },
   {
    "state": "IA",
+   "session": "90th General Assembly",
+   "year": "2023",
+   "identifier": "SF 496",
+   "title": "A bill for an act relating to children and students, including establishing a parent's or guardian's right to make decisions affecting the parent's or guardian's child, authorizing the parent or guardian of a student enrolled in a school district to enroll the student in another attendance center within the same school district in certain specified circumstances, prohibiting instruction related to gender identity and sexual orientation in school districts, charter schools, and innovation zone schools in kindergarten through grade six, and modifying provisions related to student health screenings, school district library programs, the educational program provided to students enrolled in school districts, accredited nonpublic schools, and charter schools, other duties of school districts, accredited nonpublic schools, the department of education, the board of educational examiners, and the governing boards of charter schools and innovation zone schools, competent private instruction, and special education, and including effective date provisions. (Formerly SSB 1145.) Effective date: 05/26/2023, 07/01/2023.",
+   "role": null,
+   "date": "2023-04-19",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=90&ba=SF496",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-04-19",
+     "motion": "Shall the motion to concur be adopted?",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "0000-00-00",
+     "motion": "Shall the motion to concur be adopted?",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF496-2023"
+  },
+  {
+   "state": "IA",
    "session": "2023-2024",
    "year": "2023",
    "identifier": "SJR 11",
@@ -2116,6 +2162,26 @@
   },
   {
    "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "SF 2285",
+   "title": "A bill for an act relating to zoning by counties and cities, and including effective date provisions. (Formerly SF 2096.) Effective date: 07/01/2022, 04/21/2022.",
+   "role": null,
+   "date": "2022-03-30",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=89&ba=SF2285",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-03-30",
+     "motion": "Shall the motion to concur be adopted?",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF2285-2021"
+  },
+  {
+   "state": "IA",
    "session": "2021-2022",
    "year": "2022",
    "identifier": "SR 105",
@@ -2376,6 +2442,144 @@
   },
   {
    "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF 847",
+   "title": "A bill for an act modifying provisions relating to city and county powers and educational programs, requirements, funding, tax credits and deductions, open enrollment, supplementary weighting, and including effective date, applicability, and retroactive applicability provisions. (Formerly HF 808, HSB 240.) Effective date: Enactment, 07/01/2021. Applicability date: 07/01/2021, 07/01/2020, 01/01/2021.",
+   "role": null,
+   "date": "2021-05-19",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=89&ba=HF847",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-19",
+     "motion": "Shall the motion to concur be adopted?",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF847-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HJR 5",
+   "title": "A joint resolution proposing an amendment to the Constitution of the State of Iowa that the Constitution of the State of Iowa does not recognize, grant, or secure a right to abortion or require the public funding of abortion. (Formerly HSB 41.)",
+   "role": null,
+   "date": "2021-05-19",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=89&ba=HJR5",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-19",
+     "motion": "Shall the motion to concur be adopted?",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HJR5-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "SF 568",
+   "title": "A bill for an act relating to the conduct of elections, including nominations, procedures for proposed amendments to the Iowa Constitution, and absentee voting, and including effective date provisions. (Formerly SSB 1237.) Effective date: Enactment, 01/01/2022.",
+   "role": null,
+   "date": "2021-05-19",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=89&ba=SF568",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-19",
+     "motion": "Shall the motion to concur be adopted?",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF568-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "SR8",
+   "title": "A resolution honoring and congratulating Lois Brownell for her dedicated service to the State of Iowa.",
+   "role": "sponsor",
+   "date": "2021-05-19",
+   "url": "https://legiscan.com/IA/bill/SR8/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-SR8-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "SR4",
+   "title": "A resolution honoring the achievements and contributions of Steve Ovel.",
+   "role": "sponsor",
+   "date": "2021-03-17",
+   "url": "https://legiscan.com/IA/bill/SR4/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-SR4-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "SJR14",
+   "title": "A joint resolution recognizing the fossil crinoid as the state fossil.",
+   "role": "sponsor",
+   "date": "2021-03-02",
+   "url": "https://legiscan.com/IA/bill/SJR14/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-SJR14-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "SF471",
+   "title": "A bill for an act relating to occupational safety and health standards, employment matters, reporting requirements, and civil liability concerning COVID-19, providing penalties and remedies, and including effective date provisions.",
+   "role": "sponsor",
+   "date": "2021-02-25",
+   "url": "https://legiscan.com/IA/bill/SF471/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-SF471-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "SF437",
+   "title": "A bill for an act relating to the child and dependent care credit and the early childhood development credit available against the individual income tax, and including retroactive applicability provisions.",
+   "role": "sponsor",
+   "date": "2021-02-23",
+   "url": "https://legiscan.com/IA/bill/SF437/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-SF437-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "SF407",
+   "title": "A bill for an act relating to marijuana, including the manufacture, delivery, and possession of marijuana, providing fees, providing penalties, and including effective date provisions.",
+   "role": "sponsor",
+   "date": "2021-02-19",
+   "url": "https://legiscan.com/IA/bill/SF407/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-SF407-2021"
+  },
+  {
+   "state": "IA",
    "session": "2021-2022",
    "year": "2021",
    "identifier": "SF 290",
@@ -2389,6 +2593,32 @@
   },
   {
    "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "SF406",
+   "title": "A bill for an act relating to marijuana, including the manufacture, delivery, and possession of marijuana and the licensure of retail marijuana, providing fees, including excise taxes, establishing funds, and including penalties.",
+   "role": "sponsor",
+   "date": "2021-02-18",
+   "url": "https://legiscan.com/IA/bill/SF406/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-SF406-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "SF412",
+   "title": "A bill for an act establishing an essential worker hazard pay grant fund and program to be administered by the economic development authority, and including effective date provisions.",
+   "role": "sponsor",
+   "date": "2021-02-18",
+   "url": "https://legiscan.com/IA/bill/SF412/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-SF412-2021"
+  },
+  {
+   "state": "IA",
    "session": "2021-2022",
    "year": "2021",
    "identifier": "SF 214",
@@ -2399,6 +2629,19 @@
    "source": "Open States",
    "votes": [],
    "key": "IA-SF214-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "SF325",
+   "title": "A bill for an act relating to the Iowa small business relief program, making appropriations, and including effective date provisions.",
+   "role": "sponsor",
+   "date": "2021-02-11",
+   "url": "https://legiscan.com/IA/bill/SF325/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-SF325-2021"
   },
   {
    "state": "IA",
@@ -2438,6 +2681,19 @@
    "source": "Open States",
    "votes": [],
    "key": "IA-SF213-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "SF273",
+   "title": "A bill for an act relating to the double up food bucks program, making a supplemental appropriation, and including effective and applicability date provisions.",
+   "role": "sponsor",
+   "date": "2021-02-08",
+   "url": "https://legiscan.com/IA/bill/SF273/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-SF273-2021"
   },
   {
    "state": "IA",
@@ -2503,162 +2759,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IA-SF210-2021"
-  },
-  {
-   "state": "IA",
-   "session": "2021-2022",
-   "year": "2021",
-   "identifier": "SF 208",
-   "title": "A bill for an act relating to water bottle filling stations and lead testing in school districts.",
-   "role": "sponsor",
-   "date": "2021-02-02",
-   "url": "https://openstates.org/ia/bills/2021-2022/SF208/",
-   "source": "Open States",
-   "votes": [],
-   "key": "IA-SF208-2021"
-  },
-  {
-   "state": "IA",
-   "session": "2021-2022",
-   "year": "2021",
-   "identifier": "SF 137",
-   "title": "A bill for an act relating to a family leave and medical leave insurance program that provides for paid, job-protected leave for certain family leave and medical leave reasons for eligible employees of specified employers.",
-   "role": "sponsor",
-   "date": "2021-02-01",
-   "url": "https://openstates.org/ia/bills/2021-2022/SF137/",
-   "source": "Open States",
-   "votes": [],
-   "key": "IA-SF137-2021"
-  },
-  {
-   "state": "IA",
-   "session": "2021-2022",
-   "year": "2021",
-   "identifier": "SF 166",
-   "title": "A bill for an act relating to dental provider reimbursement under the dental wellness plan.",
-   "role": "sponsor",
-   "date": "2021-02-01",
-   "url": "https://openstates.org/ia/bills/2021-2022/SF166/",
-   "source": "Open States",
-   "votes": [],
-   "key": "IA-SF166-2021"
-  },
-  {
-   "state": "IA",
-   "session": "2021-2022",
-   "year": "2021",
-   "identifier": "SF 157",
-   "title": "A bill for an act relating to community action agencies, making an appropriation, and including effective and applicability date provisions.",
-   "role": "sponsor",
-   "date": "2021-01-27",
-   "url": "https://openstates.org/ia/bills/2021-2022/SF157/",
-   "source": "Open States",
-   "votes": [],
-   "key": "IA-SF157-2021"
-  },
-  {
-   "state": "IA",
-   "session": "2021-2022",
-   "year": "2021",
-   "identifier": "SF 138",
-   "title": "A bill for an act relating to the rights of employees infected with COVID-19 under the state workers’ compensation program.",
-   "role": "sponsor",
-   "date": "2021-01-26",
-   "url": "https://openstates.org/ia/bills/2021-2022/SF138/",
-   "source": "Open States",
-   "votes": [],
-   "key": "IA-SF138-2021"
-  },
-  {
-   "state": "IA",
-   "session": "2021-2022",
-   "year": "2021",
-   "identifier": "SF 139",
-   "title": "A bill for an act relating to wage discrimination under the Iowa civil rights Act of 1965, making penalties applicable, and establishing an equal pay task force.",
-   "role": "sponsor",
-   "date": "2021-01-26",
-   "url": "https://openstates.org/ia/bills/2021-2022/SF139/",
-   "source": "Open States",
-   "votes": [],
-   "key": "IA-SF139-2021"
-  },
-  {
-   "state": "IA",
-   "session": "2021-2022",
-   "year": "2021",
-   "identifier": "SF 141",
-   "title": "A bill for an act concerning employment matters involving public employees including collective bargaining, educator employment matters, and city civil service requirements, and including effective date, applicability, and transition provisions.",
-   "role": "sponsor",
-   "date": "2021-01-26",
-   "url": "https://openstates.org/ia/bills/2021-2022/SF141/",
-   "source": "Open States",
-   "votes": [],
-   "key": "IA-SF141-2021"
-  },
-  {
-   "state": "IA",
-   "session": "2021-2022",
-   "year": "2021",
-   "identifier": "SF 146",
-   "title": "A bill for an act relating to provision of the state family planning network under the Medicaid program, and including effective date and repeal provisions.",
-   "role": "sponsor",
-   "date": "2021-01-26",
-   "url": "https://openstates.org/ia/bills/2021-2022/SF146/",
-   "source": "Open States",
-   "votes": [],
-   "key": "IA-SF146-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "SF154",
-   "title": "A bill for an act relating to reimbursement of hospitals for days awaiting placement through private insurance and the Medicaid program.",
-   "role": "sponsor",
-   "date": "2021-01-25",
-   "url": "https://legiscan.com/IA/bill/SF154/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-SF154-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "SF158",
-   "title": "A bill for an act restricting the state transportation commission from allocating certain primary road fund moneys to counties and cities unless the applicable projects comply with federal buy America requirements.",
-   "role": "sponsor",
-   "date": "2021-01-25",
-   "url": "https://legiscan.com/IA/bill/SF158/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-SF158-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "SF177",
-   "title": "A bill for an act relating to the state child care assistance eligibility requirements and provider reimbursement rates.",
-   "role": "sponsor",
-   "date": "2021-01-27",
-   "url": "https://legiscan.com/IA/bill/SF177/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-SF177-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "SF186",
-   "title": "A bill for an act making an appropriation to the department of workforce development for deposit in the Iowa employer innovation fund and requiring a transfer of a portion of the moneys to the Iowa child care challenge fund.",
-   "role": "sponsor",
-   "date": "2021-01-28",
-   "url": "https://legiscan.com/IA/bill/SF186/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-SF186-2021"
   },
   {
    "state": "IA",
@@ -2740,6 +2840,19 @@
   },
   {
    "state": "IA",
+   "session": "2021-2022",
+   "year": "2021",
+   "identifier": "SF 208",
+   "title": "A bill for an act relating to water bottle filling stations and lead testing in school districts.",
+   "role": "sponsor",
+   "date": "2021-02-02",
+   "url": "https://openstates.org/ia/bills/2021-2022/SF208/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IA-SF208-2021"
+  },
+  {
+   "state": "IA",
    "session": "89th General Assembly",
    "year": "2021",
    "identifier": "SF209",
@@ -2779,133 +2892,146 @@
   },
   {
    "state": "IA",
-   "session": "89th General Assembly",
+   "session": "2021-2022",
    "year": "2021",
-   "identifier": "SF273",
-   "title": "A bill for an act relating to the double up food bucks program, making a supplemental appropriation, and including effective and applicability date provisions.",
+   "identifier": "SF 137",
+   "title": "A bill for an act relating to a family leave and medical leave insurance program that provides for paid, job-protected leave for certain family leave and medical leave reasons for eligible employees of specified employers.",
    "role": "sponsor",
-   "date": "2021-02-08",
-   "url": "https://legiscan.com/IA/bill/SF273/2021",
-   "source": "LegiScan",
+   "date": "2021-02-01",
+   "url": "https://openstates.org/ia/bills/2021-2022/SF137/",
+   "source": "Open States",
    "votes": [],
-   "key": "IA-SF273-2021"
+   "key": "IA-SF137-2021"
+  },
+  {
+   "state": "IA",
+   "session": "2021-2022",
+   "year": "2021",
+   "identifier": "SF 166",
+   "title": "A bill for an act relating to dental provider reimbursement under the dental wellness plan.",
+   "role": "sponsor",
+   "date": "2021-02-01",
+   "url": "https://openstates.org/ia/bills/2021-2022/SF166/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IA-SF166-2021"
   },
   {
    "state": "IA",
    "session": "89th General Assembly",
    "year": "2021",
-   "identifier": "SF325",
-   "title": "A bill for an act relating to the Iowa small business relief program, making appropriations, and including effective date provisions.",
+   "identifier": "SF186",
+   "title": "A bill for an act making an appropriation to the department of workforce development for deposit in the Iowa employer innovation fund and requiring a transfer of a portion of the moneys to the Iowa child care challenge fund.",
    "role": "sponsor",
-   "date": "2021-02-11",
-   "url": "https://legiscan.com/IA/bill/SF325/2021",
+   "date": "2021-01-28",
+   "url": "https://legiscan.com/IA/bill/SF186/2021",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-SF325-2021"
+   "key": "IA-SF186-2021"
+  },
+  {
+   "state": "IA",
+   "session": "2021-2022",
+   "year": "2021",
+   "identifier": "SF 157",
+   "title": "A bill for an act relating to community action agencies, making an appropriation, and including effective and applicability date provisions.",
+   "role": "sponsor",
+   "date": "2021-01-27",
+   "url": "https://openstates.org/ia/bills/2021-2022/SF157/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IA-SF157-2021"
   },
   {
    "state": "IA",
    "session": "89th General Assembly",
    "year": "2021",
-   "identifier": "SF406",
-   "title": "A bill for an act relating to marijuana, including the manufacture, delivery, and possession of marijuana and the licensure of retail marijuana, providing fees, including excise taxes, establishing funds, and including penalties.",
+   "identifier": "SF177",
+   "title": "A bill for an act relating to the state child care assistance eligibility requirements and provider reimbursement rates.",
    "role": "sponsor",
-   "date": "2021-02-18",
-   "url": "https://legiscan.com/IA/bill/SF406/2021",
+   "date": "2021-01-27",
+   "url": "https://legiscan.com/IA/bill/SF177/2021",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-SF406-2021"
+   "key": "IA-SF177-2021"
+  },
+  {
+   "state": "IA",
+   "session": "2021-2022",
+   "year": "2021",
+   "identifier": "SF 138",
+   "title": "A bill for an act relating to the rights of employees infected with COVID-19 under the state workers’ compensation program.",
+   "role": "sponsor",
+   "date": "2021-01-26",
+   "url": "https://openstates.org/ia/bills/2021-2022/SF138/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IA-SF138-2021"
+  },
+  {
+   "state": "IA",
+   "session": "2021-2022",
+   "year": "2021",
+   "identifier": "SF 139",
+   "title": "A bill for an act relating to wage discrimination under the Iowa civil rights Act of 1965, making penalties applicable, and establishing an equal pay task force.",
+   "role": "sponsor",
+   "date": "2021-01-26",
+   "url": "https://openstates.org/ia/bills/2021-2022/SF139/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IA-SF139-2021"
+  },
+  {
+   "state": "IA",
+   "session": "2021-2022",
+   "year": "2021",
+   "identifier": "SF 141",
+   "title": "A bill for an act concerning employment matters involving public employees including collective bargaining, educator employment matters, and city civil service requirements, and including effective date, applicability, and transition provisions.",
+   "role": "sponsor",
+   "date": "2021-01-26",
+   "url": "https://openstates.org/ia/bills/2021-2022/SF141/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IA-SF141-2021"
+  },
+  {
+   "state": "IA",
+   "session": "2021-2022",
+   "year": "2021",
+   "identifier": "SF 146",
+   "title": "A bill for an act relating to provision of the state family planning network under the Medicaid program, and including effective date and repeal provisions.",
+   "role": "sponsor",
+   "date": "2021-01-26",
+   "url": "https://openstates.org/ia/bills/2021-2022/SF146/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IA-SF146-2021"
   },
   {
    "state": "IA",
    "session": "89th General Assembly",
    "year": "2021",
-   "identifier": "SF407",
-   "title": "A bill for an act relating to marijuana, including the manufacture, delivery, and possession of marijuana, providing fees, providing penalties, and including effective date provisions.",
+   "identifier": "SF154",
+   "title": "A bill for an act relating to reimbursement of hospitals for days awaiting placement through private insurance and the Medicaid program.",
    "role": "sponsor",
-   "date": "2021-02-19",
-   "url": "https://legiscan.com/IA/bill/SF407/2021",
+   "date": "2021-01-25",
+   "url": "https://legiscan.com/IA/bill/SF154/2021",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-SF407-2021"
+   "key": "IA-SF154-2021"
   },
   {
    "state": "IA",
    "session": "89th General Assembly",
    "year": "2021",
-   "identifier": "SF412",
-   "title": "A bill for an act establishing an essential worker hazard pay grant fund and program to be administered by the economic development authority, and including effective date provisions.",
+   "identifier": "SF158",
+   "title": "A bill for an act restricting the state transportation commission from allocating certain primary road fund moneys to counties and cities unless the applicable projects comply with federal buy America requirements.",
    "role": "sponsor",
-   "date": "2021-02-18",
-   "url": "https://legiscan.com/IA/bill/SF412/2021",
+   "date": "2021-01-25",
+   "url": "https://legiscan.com/IA/bill/SF158/2021",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-SF412-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "SF437",
-   "title": "A bill for an act relating to the child and dependent care credit and the early childhood development credit available against the individual income tax, and including retroactive applicability provisions.",
-   "role": "sponsor",
-   "date": "2021-02-23",
-   "url": "https://legiscan.com/IA/bill/SF437/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-SF437-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "SF471",
-   "title": "A bill for an act relating to occupational safety and health standards, employment matters, reporting requirements, and civil liability concerning COVID-19, providing penalties and remedies, and including effective date provisions.",
-   "role": "sponsor",
-   "date": "2021-02-25",
-   "url": "https://legiscan.com/IA/bill/SF471/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-SF471-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "SJR14",
-   "title": "A joint resolution recognizing the fossil crinoid as the state fossil.",
-   "role": "sponsor",
-   "date": "2021-03-02",
-   "url": "https://legiscan.com/IA/bill/SJR14/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-SJR14-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "SR4",
-   "title": "A resolution honoring the achievements and contributions of Steve Ovel.",
-   "role": "sponsor",
-   "date": "2021-03-17",
-   "url": "https://legiscan.com/IA/bill/SR4/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-SR4-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "SR8",
-   "title": "A resolution honoring and congratulating Lois Brownell for her dedicated service to the State of Iowa.",
-   "role": "sponsor",
-   "date": "2021-05-19",
-   "url": "https://legiscan.com/IA/bill/SR8/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-SR8-2021"
+   "key": "IA-SF158-2021"
   }
  ]
 }

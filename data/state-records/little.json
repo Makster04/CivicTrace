@@ -1,13 +1,33 @@
 {
- "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
+ "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "little",
  "name": "Matt Little",
- "built": "2026-12-01",
+ "built": "2026-12-02",
  "counts": {
-  "bills": 235,
-  "votes": 0
+  "bills": 304,
+  "votes": 81
  },
  "bills": [
+  {
+   "state": "MN",
+   "session": "91st Legislature 2020 7th Special Session",
+   "year": "2020",
+   "identifier": "HF 19",
+   "title": "2020 Workers' Compensation Advisory Council recommendations adopted, community behavioral health clinic reimbursement requirements modified, assisted living requirement changes made, previous appropriations modified, and money appropriated.",
+   "role": null,
+   "date": "2020-12-14",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0019&ssn=7&y=2020",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-12-14",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF19-2020"
+  },
   {
    "state": "MN",
    "session": "2020s5",
@@ -20,6 +40,66 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-SF36-2020"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2020 5th Special Session",
+   "year": "2020",
+   "identifier": "SF 2",
+   "title": "Military veteran offenders restorative justice sentence guidance to courts for criminal offenses related to service-related disorder",
+   "role": null,
+   "date": "2020-10-12",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0002&ssn=5&y=2020",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-10-12",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF2-2020"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2020 4th Special Session",
+   "year": "2020",
+   "identifier": "SF 1",
+   "title": "Military veteran offenders restorative justice sentence",
+   "role": null,
+   "date": "2020-09-11",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0001&ssn=4&y=2020",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-09-11",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF1-2020"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2020 3rd Special Session",
+   "year": "2020",
+   "identifier": "HF 2",
+   "title": "Ensuring Police Excellence and Improving Community Relations Advisory Council first meeting effective date delayed. peace officer training requirement effective dates delayed, and Peace Officer Standards and Training Board appropriation modified to permit staff hiring.",
+   "role": null,
+   "date": "2020-08-12",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0002&ssn=3&y=2020",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-08-12",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF2-2020"
   },
   {
    "state": "MN",
@@ -49,6 +129,212 @@
   },
   {
    "state": "MN",
+   "session": "91st Legislature 2020 1st Special Session",
+   "year": "2020",
+   "identifier": "HF 105",
+   "title": "COVID-19; executive order relating to use of telemedicine in the state medical cannabis program extended, human services program waivers and modifications issued by the commissioner of human services pursuant to executive orders during the peacetime emergency extended, 60-day period to transition affected programs off waivers and modifications following expiration of the peacetime emergency, and money appropriated.",
+   "role": null,
+   "date": "2020-06-19",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0105&ssn=1&y=2020",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-19",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF105-2020"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2020 1st Special Session",
+   "year": "2020",
+   "identifier": "HF 33",
+   "title": "Pre-K through grade 12 education policy changes made including general education, education excellence, teacher licensing, health and safety, special education, and early childhood education; and report changes made.",
+   "role": null,
+   "date": "2020-06-19",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0033&ssn=1&y=2020",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-19",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF33-2020"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2020 1st Special Session",
+   "year": "2020",
+   "identifier": "HF 41",
+   "title": "Child care assistance provider reimbursement rates modified, and money appropriated.",
+   "role": null,
+   "date": "2020-06-19",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0041&ssn=1&y=2020",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-19",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF41-2020"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2020 1st Special Session",
+   "year": "2020",
+   "identifier": "SF 3",
+   "title": "Law enforcement use of force reporting requirements",
+   "role": null,
+   "date": "2020-06-16",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0003&ssn=1&y=2020",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-16",
+     "motion": "Senate: Third reading Passed",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF3-2020"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2020 1st Special Session",
+   "year": "2020",
+   "identifier": "SF 49",
+   "title": "Law enforcement hiring information access expansion",
+   "role": null,
+   "date": "2020-06-16",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0049&ssn=1&y=2020",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-16",
+     "motion": "Senate: Third reading Passed",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF49-2020"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2020 1st Special Session",
+   "year": "2020",
+   "identifier": "HF 11",
+   "title": "Human services; various provisions modified relating to child care, custody, support, foster care, disability services, community supports, civil commitment, maltreatment of minors, child protection, and child support; and various other provisions changed and modified.",
+   "role": null,
+   "date": "2020-06-15",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0011&ssn=1&y=2020",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-15",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF11-2020"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "SF 3358",
+   "title": "Minimum age for safe amusement ride operation establishment; lawn care equipment operation by 16 and 17 year olds authorization",
+   "role": null,
+   "date": "2020-05-16",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3358&ssn=0&y=2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-04-20",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-05-16",
+     "motion": "Senate: Third reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF3358-2019"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "HF 627",
+   "title": "Law enforcement policies required on best practices for eyewitness identifications.",
+   "role": null,
+   "date": "2020-05-14",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0627&ssn=0&y=2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-05-14",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF627-2019"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "HF 331",
+   "title": "Tobacco; charter schools added to prohibition of tobacco in schools, tobacco sale age increased, administrative penalties increased, municipal license of tobacco provision added, and alternative penalties allowed.",
+   "role": null,
+   "date": "2020-05-13",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0331&ssn=0&y=2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-05-13",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF331-2019"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "HF 1883",
+   "title": "Foster care student enrollment in school required, and foster youth school enrollment report required.",
+   "role": null,
+   "date": "2020-05-11",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1883&ssn=0&y=2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-05-11",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF1883-2019"
+  },
+  {
+   "state": "MN",
    "session": "2019-2020",
    "year": "2020",
    "identifier": "SF 4573",
@@ -59,6 +345,92 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-SF4573-2020"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "SF 979",
+   "title": "Child care training timelines extension and clarification",
+   "role": null,
+   "date": "2020-04-27",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0979&ssn=0&y=2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-04-27",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF979-2019"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "SF 1098",
+   "title": "Prescription Drug Pricing Transparency Act",
+   "role": null,
+   "date": "2020-04-20",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1098&ssn=0&y=2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-04-20",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF1098-2019"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "SF 3197",
+   "title": "Family child care licensing variances county agency publication and information distribution requirement; supervision definition modification",
+   "role": null,
+   "date": "2020-04-20",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3197&ssn=0&y=2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-04-20",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF3197-2019"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "HF 3100",
+   "title": "Insulin; dependent child notice required, Alec Smith Insulin Affordability Act established, reports required, public awareness campaign required, and money appropriated.",
+   "role": null,
+   "date": "2020-04-14",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF3100&ssn=0&y=2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-03-12",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-04-14",
+     "motion": "Senate: Third reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF3100-2019"
   },
   {
    "state": "MN",
@@ -447,8 +819,181 @@
    "date": "2019-05-24",
    "url": "https://openstates.org/mn/bills/2019s1/SF14/",
    "source": "Open States",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2020-08-12",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "MN-SF14-2019"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "HF 400",
+   "title": "Opiate product registration fee and the Opiate Epidemic Response Advisory Council established, licensure and registration fees modified, prescription drug and controlled substance sections modified, reports required, and money appropriated.",
+   "role": null,
+   "date": "2019-05-20",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0400&ssn=0&y=2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-01",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2019-05-20",
+     "motion": "Senate: Third reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF400-2019"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "HF 637",
+   "title": "Health-related professions temporary license suspensions and background checks modified.",
+   "role": null,
+   "date": "2019-05-19",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0637&ssn=0&y=2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-19",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF637-2019"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "HF 990",
+   "title": "Residential mortgage originators licensing requirements exemption added, and conformity with federal truth in lending requirements provided.",
+   "role": null,
+   "date": "2019-05-18",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0990&ssn=0&y=2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-18",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF990-2019"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "SF 1229",
+   "title": "Parity between mental health benefits and other medical benefits requirement; health and commerce commissioners accountability requirement",
+   "role": null,
+   "date": "2019-05-17",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1229&ssn=0&y=2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-17",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF1229-2019"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "SF 1100",
+   "title": "Prairie Island Indian Community to exercise concurrent state law enforcement jurisdictional authority",
+   "role": null,
+   "date": "2019-05-08",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1100&ssn=0&y=2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-08",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF1100-2019"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "SF 955",
+   "title": "Health licensing technical changes; mental health professionals duty to warn and reciprocity expansion",
+   "role": null,
+   "date": "2019-05-07",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0955&ssn=0&y=2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-07",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF955-2019"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "HF 1244",
+   "title": "Public drainage system acquisition and compensation of ditch buffer strips accelerated, and runoff and sediment option provided when charging for public drainage ditch repairs.",
+   "role": null,
+   "date": "2019-05-06",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1244&ssn=0&y=2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-06",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF1244-2019"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "SF 2307",
+   "title": "Trichloroethylene (TCE) emissions response account and stakeholder group creation; TCE emissions fines disposition",
+   "role": null,
+   "date": "2019-05-02",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2307&ssn=0&y=2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-02",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF2307-2019"
   },
   {
    "state": "MN",
@@ -465,6 +1010,105 @@
   },
   {
    "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "SF2856",
+   "title": "Income tax calculation for nonresidents modification",
+   "role": "sponsor",
+   "date": "2019-04-30",
+   "url": "https://legiscan.com/MN/bill/SF2856/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF2856-2019"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "HF 2208",
+   "title": "Omnibus jobs and economic development, energy and climate, and telecommunications policy and finance bill.",
+   "role": null,
+   "date": "2019-04-29",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF2208&ssn=0&y=2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-29",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "MN-HF2208-2019"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "SF 1703",
+   "title": "Credit union conversion, merger or consolidation supermajority requirements elimination",
+   "role": null,
+   "date": "2019-04-29",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1703&ssn=0&y=2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-29",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF1703-2019"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "HF 50",
+   "title": "Cell phone use prohibited by person operating a vehicle while vehicle is in motion or a part of traffic, and voice-activated hands-free mode exception provided.",
+   "role": null,
+   "date": "2019-04-11",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0050&ssn=0&y=2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-03-25",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-11",
+     "motion": "Senate: Third reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF50-2019"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "SF 75",
+   "title": "Cell phone use while driving provisions modifications; texting while driving penalties increase; improper use of wireless communications devices",
+   "role": null,
+   "date": "2019-04-08",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0075&ssn=0&y=2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-08",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF75-2019"
+  },
+  {
+   "state": "MN",
    "session": "2019-2020",
    "year": "2019",
    "identifier": "SF 2581",
@@ -475,6 +1119,26 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-SF2581-2019"
+  },
+  {
+   "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "SF 1339",
+   "title": "Light rail transit (LRT) operators subject to reckless and careless driving law provisions",
+   "role": null,
+   "date": "2019-04-01",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1339&ssn=0&y=2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-01",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF1339-2019"
   },
   {
    "state": "MN",
@@ -1310,6 +1974,19 @@
   },
   {
    "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "SF805",
+   "title": "Assisted living and home care rights and consumer protections; nursing home, housing with services establishments provisions modifications; assisted living licensure",
+   "role": "cosponsor",
+   "date": "2019-02-04",
+   "url": "https://legiscan.com/MN/bill/SF805/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF805-2019"
+  },
+  {
+   "state": "MN",
    "session": "2019-2020",
    "year": "2019",
    "identifier": "SF 809",
@@ -1752,6 +2429,19 @@
   },
   {
    "state": "MN",
+   "session": "91st Legislature 2019-2020",
+   "year": "2019",
+   "identifier": "SF204",
+   "title": "Cell phone use while driving prohibition",
+   "role": "cosponsor",
+   "date": "2019-01-17",
+   "url": "https://legiscan.com/MN/bill/SF204/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF204-2019"
+  },
+  {
+   "state": "MN",
    "session": "2019-2020",
    "year": "2019",
    "identifier": "SF 218",
@@ -1999,42 +2689,328 @@
   },
   {
    "state": "MN",
-   "session": "91st Legislature 2019-2020",
-   "year": "2019",
-   "identifier": "SF204",
-   "title": "Cell phone use while driving prohibition",
-   "role": "cosponsor",
-   "date": "2019-01-17",
-   "url": "https://legiscan.com/MN/bill/SF204/2019",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 3310",
+   "title": "Child care licensing provisions modifications",
+   "role": null,
+   "date": "2018-05-19",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3310&ssn=0&y=2017",
    "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF204-2019"
+   "votes": [
+    {
+     "date": "2018-05-07",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-05-19",
+     "motion": "Senate: Third reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF3310-2017"
   },
   {
    "state": "MN",
-   "session": "91st Legislature 2019-2020",
-   "year": "2019",
-   "identifier": "SF2856",
-   "title": "Income tax calculation for nonresidents modification",
-   "role": "sponsor",
-   "date": "2019-04-30",
-   "url": "https://legiscan.com/MN/bill/SF2856/2019",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SR274",
+   "title": "A Senate resolution commending Rosemount High School Principal John Wollersheim for his many years of dedicated service to the education profession, students, and community",
+   "role": "cosponsor",
+   "date": "2018-05-19",
+   "url": "https://legiscan.com/MN/bill/SR274/2017",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-SF2856-2019"
+   "key": "MN-SR274-2017"
   },
   {
    "state": "MN",
-   "session": "91st Legislature 2019-2020",
-   "year": "2019",
-   "identifier": "SF805",
-   "title": "Assisted living and home care rights and consumer protections; nursing home, housing with services establishments provisions modifications; assisted living licensure",
-   "role": "cosponsor",
-   "date": "2019-02-04",
-   "url": "https://legiscan.com/MN/bill/SF805/2019",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 3265",
+   "title": "Minnesota assessment of parenting for children and youth and child foster care governing provisions modified, and foster care sibling bill of rights established.",
+   "role": null,
+   "date": "2018-05-17",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF3265&ssn=0&y=2017",
    "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF805-2019"
+   "votes": [
+    {
+     "date": "2018-05-17",
+     "motion": "Senate: Third reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF3265-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 2565",
+   "title": "Unemployment insurance advisory council recommendations adoption",
+   "role": null,
+   "date": "2018-05-17",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2565&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-17",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF2565-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 2869",
+   "title": "Motor carriers tariff filing requirement elimination",
+   "role": null,
+   "date": "2018-05-17",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2869&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-17",
+     "motion": "Senate: Third reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF2869-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 3638",
+   "title": "Little Alan's Law; carbon monoxide dangers in fish houses awareness increase; snowmobiles, all-terrain vehicles, and motorboats in operation full incorporation into the DWI law establishment",
+   "role": null,
+   "date": "2018-05-17",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3638&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-02",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-05-17",
+     "motion": "Senate: Third reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF3638-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 3196",
+   "title": "Step therapy protocol and override for prescription drug coverage established.",
+   "role": null,
+   "date": "2018-05-15",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF3196&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-15",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF3196-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 2802",
+   "title": "Regulatory certainty provided to municipalities that construct publicly owned treatment works to comply with new or modified effluent limitations.",
+   "role": null,
+   "date": "2018-05-14",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF2802&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-14",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF2802-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 2945",
+   "title": "Intensive residential treatment and adult crisis response service provider entity requirements modified.",
+   "role": null,
+   "date": "2018-05-14",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF2945&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-14",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF2945-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 3015",
+   "title": "Correction order posting requirements for child care licensing modified.",
+   "role": null,
+   "date": "2018-05-14",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF3015&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-14",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF3015-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 390",
+   "title": "Penalties for obstructing trunk highway, airport, or transit traffic increased.",
+   "role": null,
+   "date": "2018-05-14",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0390&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-14",
+     "motion": "Senate: Third reading Passed",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF390-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 3504",
+   "title": "Carbon reduction facility designation for certain nuclear energy electric generating facilities",
+   "role": null,
+   "date": "2018-05-14",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3504&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-14",
+     "motion": "Senate: Third reading Passed",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF3504-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 2685",
+   "title": "Positive support strategies training rule child care providers exemption",
+   "role": null,
+   "date": "2018-05-07",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2685&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-07",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF2685-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 3245",
+   "title": "Energy improvements program modification; residential property assessed clean energy (PACE) loans consumer protections authorization; energy conservation loans use expansion",
+   "role": null,
+   "date": "2018-05-07",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3245&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-07",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF3245-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 3415",
+   "title": "Allied health professions licensing renewal conversion to birth month renewal cycle; licensed mental health professionals duty to warn and reciprocity expansion; technical changes",
+   "role": null,
+   "date": "2018-05-07",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3415&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-07",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF3415-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 3463",
+   "title": "Liability and joint and severable liability for trespass to critical infrastructure establishment; recruiting or educating individuals to trespass on or damage critical infrastructure crime establishment",
+   "role": null,
+   "date": "2018-05-07",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3463&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-07",
+     "motion": "Senate: Third reading Passed",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF3463-2017"
   },
   {
    "state": "MN",
@@ -2090,6 +3066,106 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 2483",
+   "title": "Adult foster care and community residential setting license capacity, home and community-based services plan review and evaluation and intervention services, community support and coordinated service and support plans, and housing support modifications; Hennepin county BI and CADI waiver customized living",
+   "role": null,
+   "date": "2018-05-02",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2483&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-02",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF2483-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 2836",
+   "title": "Health plan company contractually preventing pharmacists from informing patients of price differentials prohibition; synchronization of prescription drug refills",
+   "role": null,
+   "date": "2018-05-01",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2836&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-01",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF2836-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 2849",
+   "title": "Ultrasound imaging viewing opportunity by patient prior to abortion",
+   "role": null,
+   "date": "2018-05-01",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2849&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-01",
+     "motion": "Senate: Third reading Passed",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF2849-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 2865",
+   "title": "Physician assistant advisory council members term limits elimination",
+   "role": null,
+   "date": "2018-05-01",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2865&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-01",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF2865-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 3066",
+   "title": "Mental health providers requirements modifications",
+   "role": null,
+   "date": "2018-05-01",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3066&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-01",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF3066-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2018",
    "identifier": "SF 3279",
@@ -2113,6 +3189,79 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-SR240-2018"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 3755",
+   "title": "Carbon monoxide detection device requirements relating to watercraft modified.",
+   "role": null,
+   "date": "2018-04-25",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF3755&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-25",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF3755-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF4036",
+   "title": "Dennison sewage treatment project appropriation description modification",
+   "role": "sponsor",
+   "date": "2018-04-25",
+   "url": "https://legiscan.com/MN/bill/SF4036/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF4036-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 3158",
+   "title": "Mortgage loan originator licensing requirements modified.",
+   "role": null,
+   "date": "2018-04-19",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF3158&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-19",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF3158-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 3596",
+   "title": "Minimum biodiesel content level for diesel fuel modification at certain times; number 1 diesel exemption extension",
+   "role": null,
+   "date": "2018-04-19",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3596&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-19",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF3596-2017"
   },
   {
    "state": "MN",
@@ -2246,6 +3395,32 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF3548",
+   "title": "Military retirement pay income tax subtractions expansion",
+   "role": "cosponsor",
+   "date": "2018-03-19",
+   "url": "https://legiscan.com/MN/bill/SF3548/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF3548-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF3469",
+   "title": "Warriors memorial highway designation in Apple Valley and Rosemount",
+   "role": "cosponsor",
+   "date": "2018-03-15",
+   "url": "https://legiscan.com/MN/bill/SF3469/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF3469-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2018",
    "identifier": "SF 3278",
@@ -2256,6 +3431,19 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-SF3278-2018"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF3152",
+   "title": "Lakeville Ames Arena improvements bond issue and appropriation",
+   "role": "sponsor",
+   "date": "2018-03-12",
+   "url": "https://legiscan.com/MN/bill/SF3152/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF3152-2017"
   },
   {
    "state": "MN",
@@ -2272,6 +3460,19 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF3054",
+   "title": "Disabled veterans homestead valuation exclusion increase",
+   "role": "cosponsor",
+   "date": "2018-03-08",
+   "url": "https://legiscan.com/MN/bill/SF3054/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF3054-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2018",
    "identifier": "SF 3134",
@@ -2282,6 +3483,19 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-SF3134-2018"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF2779",
+   "title": "Centralized register of individuals voluntarily choosing to be ineligible to purchase firearms for a self-determined period of time creation by Bureau of Criminal Apprehension (BCA) requirement",
+   "role": "cosponsor",
+   "date": "2018-03-01",
+   "url": "https://legiscan.com/MN/bill/SF2779/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF2779-2017"
   },
   {
    "state": "MN",
@@ -2350,6 +3564,19 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF2586",
+   "title": "Cigarette excise tax increase and annual inflation adjustment establishment; premium cigar tax rate increase; appropriation",
+   "role": "cosponsor",
+   "date": "2018-02-22",
+   "url": "https://legiscan.com/MN/bill/SF2586/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF2586-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2018",
    "identifier": "SR 155",
@@ -2389,6 +3616,98 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SR130",
+   "title": "A Senate resolution honoring Coach Larry Thompson for his accomplishments",
+   "role": "sponsor",
+   "date": "2018-02-20",
+   "url": "https://legiscan.com/MN/bill/SR130/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SR130-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF2443",
+   "title": "Uncodified appropriation and tax laws expiration provisions",
+   "role": "cosponsor",
+   "date": "2017-05-22",
+   "url": "https://legiscan.com/MN/bill/SF2443/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF2443-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 359",
+   "title": "Adult foster care licensing provisions modification; home and community-based services individualized home supports addition; setting and licensing requirements and planning and case management requirements under waiver modifications",
+   "role": null,
+   "date": "2017-05-21",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0359&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-11",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-05-21",
+     "motion": "Senate: Third reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF359-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 1339",
+   "title": "Trespass crime modification to include trespassing on a school bus",
+   "role": null,
+   "date": "2017-05-19",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1339&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-19",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF1339-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 1186",
+   "title": "Mental health service provisions modified, mental health practitioner definition modified, and certified peer specialist certification requirements modified.",
+   "role": null,
+   "date": "2017-05-18",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1186&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-18",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF1186-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2017",
    "identifier": "SF 2401",
@@ -2399,6 +3718,270 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-SF2401-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 3",
+   "title": "REAL ID Act implementation authorized, driver's license and Minnesota identification card requirements amended, data practices provided, report required, and money appropriated.",
+   "role": null,
+   "date": "2017-05-17",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0003&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-06",
+     "motion": "Senate: Third reading Failed to pass",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2017-03-30",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-05-17",
+     "motion": "Senate: Third reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF3-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 1354",
+   "title": "Police and firefighters civil service commissions and department employees provisions modifications",
+   "role": null,
+   "date": "2017-05-16",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1354&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-16",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF1354-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 788",
+   "title": "Body camera recordings prerequisite of pretrial filing of transcript for admission into evidence elimination",
+   "role": null,
+   "date": "2017-05-16",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0788&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-16",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF788-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 593",
+   "title": "Real estate appraiser investigation, background check, and disciplinary action requirements changed.",
+   "role": null,
+   "date": "2017-05-08",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0593&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-08",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF593-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 474",
+   "title": "Medical Practice Board criminal background checks authorized, and physicians exempted from criminal background checks under the Interstate Medical Licensure Compact.",
+   "role": null,
+   "date": "2017-05-04",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0474&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-04",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF474-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 809",
+   "title": "Abortion funding from state-sponsored health programs limited.",
+   "role": null,
+   "date": "2017-05-04",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0809&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-04",
+     "motion": "Senate: Third reading Passed",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF809-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 812",
+   "title": "Abortion performing facility licensure required, licensing fee required, and money appropriated.",
+   "role": null,
+   "date": "2017-05-04",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0812&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-04",
+     "motion": "Senate: Third reading Passed",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF812-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 1020",
+   "title": "Awards and trophies purchase spending cap elimination",
+   "role": null,
+   "date": "2017-05-04",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1020&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-18",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-05-04",
+     "motion": "Senate: Third reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF1020-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 1293",
+   "title": "Workers compensation provisions modifications; workers compensation advisory council recommendations and department of labor and industry (DLI) proposals adoption; forbearance of accounts owed to a special compensation fund authorization; intervention procedures modification; rulemaking authorization",
+   "role": null,
+   "date": "2017-05-01",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1293&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-01",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF1293-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 1549",
+   "title": "Unemployment insurance advisory council policy recommendations adoption",
+   "role": null,
+   "date": "2017-04-27",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1549&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-27",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF1549-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 400",
+   "title": "State contracts; vendor discrimination against Israel prohibited.",
+   "role": null,
+   "date": "2017-04-24",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0400&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-24",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF400-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 13",
+   "title": "Incorporator and director powers and duties modified, mergers and conversions regulated, and definitions modified.",
+   "role": null,
+   "date": "2017-04-18",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0013&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-18",
+     "motion": "Senate: Third reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF13-2017"
   },
   {
    "state": "MN",
@@ -2428,6 +4011,32 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF2029",
+   "title": "Electric vehicles registration tax and operation in managed lanes modifications",
+   "role": "sponsor",
+   "date": "2017-03-13",
+   "url": "https://legiscan.com/MN/bill/SF2029/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF2029-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF2032",
+   "title": "Landfill cleanup program modification; responsible persons indemnification",
+   "role": "cosponsor",
+   "date": "2017-03-13",
+   "url": "https://legiscan.com/MN/bill/SF2032/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF2032-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2017",
    "identifier": "SF 1970",
@@ -2438,6 +4047,32 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-SF1970-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF1986",
+   "title": "Pipeline dual-training programs modifications and appropriation",
+   "role": "sponsor",
+   "date": "2017-03-09",
+   "url": "https://legiscan.com/MN/bill/SF1986/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF1986-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF2016",
+   "title": "Support Our Troops account grants for disability access home improvements authorization",
+   "role": "sponsor",
+   "date": "2017-03-09",
+   "url": "https://legiscan.com/MN/bill/SF2016/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF2016-2017"
   },
   {
    "state": "MN",
@@ -2467,6 +4102,32 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF1919",
+   "title": "Greater Minnesota business development public infrastructure grant program modification",
+   "role": "sponsor",
+   "date": "2017-03-08",
+   "url": "https://legiscan.com/MN/bill/SF1919/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF1919-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF1846",
+   "title": "Pipeline dual-training programs modification and appropriation",
+   "role": "cosponsor",
+   "date": "2017-03-06",
+   "url": "https://legiscan.com/MN/bill/SF1846/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF1846-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2017",
    "identifier": "SF 932",
@@ -2490,6 +4151,32 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-SF1594-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF1610",
+   "title": "Extended employment service providers for persons with severe disabilities rate increase authorization and appropriation",
+   "role": "cosponsor",
+   "date": "2017-03-01",
+   "url": "https://legiscan.com/MN/bill/SF1610/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF1610-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF1404",
+   "title": "Individual health coverage cancellation by contacting health plan company or MNsure authorization",
+   "role": "sponsor",
+   "date": "2017-02-27",
+   "url": "https://legiscan.com/MN/bill/SF1404/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF1404-2017"
   },
   {
    "state": "MN",
@@ -2519,6 +4206,19 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF1398",
+   "title": "Secure electronic storage of certain motor vehicle records authorization",
+   "role": "cosponsor",
+   "date": "2017-02-23",
+   "url": "https://legiscan.com/MN/bill/SF1398/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF1398-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2017",
    "identifier": "SF 1187",
@@ -2529,6 +4229,32 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-SF1187-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF1284",
+   "title": "Adoption related information and original birth records access and affidavits of disclosure and nondisclosure provisions modifications; contact preference form establishment and appropriation",
+   "role": "sponsor",
+   "date": "2017-02-22",
+   "url": "https://legiscan.com/MN/bill/SF1284/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF1284-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF1316",
+   "title": "Omnibus veterans and military affairs finance and policy bill",
+   "role": "cosponsor",
+   "date": "2017-02-22",
+   "url": "https://legiscan.com/MN/bill/SF1316/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF1316-2017"
   },
   {
    "state": "MN",
@@ -2545,6 +4271,19 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF1130",
+   "title": "Veterans hiring preference establishment on the legislature and state courts",
+   "role": "cosponsor",
+   "date": "2017-02-20",
+   "url": "https://legiscan.com/MN/bill/SF1130/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF1130-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2017",
    "identifier": "SF 1166",
@@ -2555,6 +4294,19 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-SF1166-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF1175",
+   "title": "Social security benefits income tax subtraction authorization",
+   "role": "cosponsor",
+   "date": "2017-02-20",
+   "url": "https://legiscan.com/MN/bill/SF1175/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF1175-2017"
   },
   {
    "state": "MN",
@@ -2571,6 +4323,32 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF1076",
+   "title": "Transportation department (DOT) best practices adoption to improve objectivity and transparency in project selection process requirement and report",
+   "role": "sponsor",
+   "date": "2017-02-16",
+   "url": "https://legiscan.com/MN/bill/SF1076/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF1076-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF1100",
+   "title": "Individual income tax reduction for certain filers",
+   "role": "cosponsor",
+   "date": "2017-02-16",
+   "url": "https://legiscan.com/MN/bill/SF1100/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF1100-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2017",
    "identifier": "SF 968",
@@ -2581,6 +4359,19 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-SF968-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF861",
+   "title": "Disabled veterans homestead credit maximum exclusion amount extension and increase",
+   "role": "cosponsor",
+   "date": "2017-02-13",
+   "url": "https://legiscan.com/MN/bill/SF861/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF861-2017"
   },
   {
    "state": "MN",
@@ -2597,6 +4388,32 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF475",
+   "title": "Parent contact information on birth certificates classification clarification",
+   "role": "cosponsor",
+   "date": "2017-01-30",
+   "url": "https://legiscan.com/MN/bill/SF475/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF475-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF286",
+   "title": "Social security benefits phased-in income tax subtraction establishment",
+   "role": "cosponsor",
+   "date": "2017-01-23",
+   "url": "https://legiscan.com/MN/bill/SF286/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF286-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2017",
    "identifier": "SF 303",
@@ -2610,6 +4427,32 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF201",
+   "title": "Statutory or home rule charter city two-thirds vote for interim ordinance imposition; interim housing ordinance imposition 10-day notice and public hearing requirements",
+   "role": "cosponsor",
+   "date": "2017-01-19",
+   "url": "https://legiscan.com/MN/bill/SF201/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF201-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF165",
+   "title": "Refundable student loan income tax credit authorization and appropriation",
+   "role": "cosponsor",
+   "date": "2017-01-17",
+   "url": "https://legiscan.com/MN/bill/SF165/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF165-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2017",
    "identifier": "SF 100",
@@ -2620,6 +4463,19 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-SF100-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF71",
+   "title": "Disabled veterans homestead property tax exclusion modification",
+   "role": "cosponsor",
+   "date": "2017-01-11",
+   "url": "https://legiscan.com/MN/bill/SF71/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-SF71-2017"
   },
   {
    "state": "MN",
@@ -2651,357 +4507,6 @@
    "state": "MN",
    "session": "90th Legislature 2017-2018",
    "year": "2017",
-   "identifier": "SF1076",
-   "title": "Transportation department (DOT) best practices adoption to improve objectivity and transparency in project selection process requirement and report",
-   "role": "sponsor",
-   "date": "2017-02-16",
-   "url": "https://legiscan.com/MN/bill/SF1076/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF1076-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF1100",
-   "title": "Individual income tax reduction for certain filers",
-   "role": "cosponsor",
-   "date": "2017-02-16",
-   "url": "https://legiscan.com/MN/bill/SF1100/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF1100-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF1130",
-   "title": "Veterans hiring preference establishment on the legislature and state courts",
-   "role": "cosponsor",
-   "date": "2017-02-20",
-   "url": "https://legiscan.com/MN/bill/SF1130/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF1130-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF1175",
-   "title": "Social security benefits income tax subtraction authorization",
-   "role": "cosponsor",
-   "date": "2017-02-20",
-   "url": "https://legiscan.com/MN/bill/SF1175/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF1175-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF1284",
-   "title": "Adoption related information and original birth records access and affidavits of disclosure and nondisclosure provisions modifications; contact preference form establishment and appropriation",
-   "role": "sponsor",
-   "date": "2017-02-22",
-   "url": "https://legiscan.com/MN/bill/SF1284/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF1284-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF1316",
-   "title": "Omnibus veterans and military affairs finance and policy bill",
-   "role": "cosponsor",
-   "date": "2017-02-22",
-   "url": "https://legiscan.com/MN/bill/SF1316/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF1316-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF1398",
-   "title": "Secure electronic storage of certain motor vehicle records authorization",
-   "role": "cosponsor",
-   "date": "2017-02-23",
-   "url": "https://legiscan.com/MN/bill/SF1398/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF1398-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF1404",
-   "title": "Individual health coverage cancellation by contacting health plan company or MNsure authorization",
-   "role": "sponsor",
-   "date": "2017-02-27",
-   "url": "https://legiscan.com/MN/bill/SF1404/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF1404-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF1610",
-   "title": "Extended employment service providers for persons with severe disabilities rate increase authorization and appropriation",
-   "role": "cosponsor",
-   "date": "2017-03-01",
-   "url": "https://legiscan.com/MN/bill/SF1610/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF1610-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF165",
-   "title": "Refundable student loan income tax credit authorization and appropriation",
-   "role": "cosponsor",
-   "date": "2017-01-17",
-   "url": "https://legiscan.com/MN/bill/SF165/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF165-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF1846",
-   "title": "Pipeline dual-training programs modification and appropriation",
-   "role": "cosponsor",
-   "date": "2017-03-06",
-   "url": "https://legiscan.com/MN/bill/SF1846/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF1846-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF1919",
-   "title": "Greater Minnesota business development public infrastructure grant program modification",
-   "role": "sponsor",
-   "date": "2017-03-08",
-   "url": "https://legiscan.com/MN/bill/SF1919/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF1919-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF1986",
-   "title": "Pipeline dual-training programs modifications and appropriation",
-   "role": "sponsor",
-   "date": "2017-03-09",
-   "url": "https://legiscan.com/MN/bill/SF1986/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF1986-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF201",
-   "title": "Statutory or home rule charter city two-thirds vote for interim ordinance imposition; interim housing ordinance imposition 10-day notice and public hearing requirements",
-   "role": "cosponsor",
-   "date": "2017-01-19",
-   "url": "https://legiscan.com/MN/bill/SF201/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF201-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF2016",
-   "title": "Support Our Troops account grants for disability access home improvements authorization",
-   "role": "sponsor",
-   "date": "2017-03-09",
-   "url": "https://legiscan.com/MN/bill/SF2016/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF2016-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF2029",
-   "title": "Electric vehicles registration tax and operation in managed lanes modifications",
-   "role": "sponsor",
-   "date": "2017-03-13",
-   "url": "https://legiscan.com/MN/bill/SF2029/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF2029-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF2032",
-   "title": "Landfill cleanup program modification; responsible persons indemnification",
-   "role": "cosponsor",
-   "date": "2017-03-13",
-   "url": "https://legiscan.com/MN/bill/SF2032/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF2032-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF2443",
-   "title": "Uncodified appropriation and tax laws expiration provisions",
-   "role": "cosponsor",
-   "date": "2017-05-22",
-   "url": "https://legiscan.com/MN/bill/SF2443/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF2443-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF2586",
-   "title": "Cigarette excise tax increase and annual inflation adjustment establishment; premium cigar tax rate increase; appropriation",
-   "role": "cosponsor",
-   "date": "2018-02-22",
-   "url": "https://legiscan.com/MN/bill/SF2586/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF2586-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF2779",
-   "title": "Centralized register of individuals voluntarily choosing to be ineligible to purchase firearms for a self-determined period of time creation by Bureau of Criminal Apprehension (BCA) requirement",
-   "role": "cosponsor",
-   "date": "2018-03-01",
-   "url": "https://legiscan.com/MN/bill/SF2779/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF2779-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF286",
-   "title": "Social security benefits phased-in income tax subtraction establishment",
-   "role": "cosponsor",
-   "date": "2017-01-23",
-   "url": "https://legiscan.com/MN/bill/SF286/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF286-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF3054",
-   "title": "Disabled veterans homestead valuation exclusion increase",
-   "role": "cosponsor",
-   "date": "2018-03-08",
-   "url": "https://legiscan.com/MN/bill/SF3054/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF3054-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF3152",
-   "title": "Lakeville Ames Arena improvements bond issue and appropriation",
-   "role": "sponsor",
-   "date": "2018-03-12",
-   "url": "https://legiscan.com/MN/bill/SF3152/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF3152-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF3469",
-   "title": "Warriors memorial highway designation in Apple Valley and Rosemount",
-   "role": "cosponsor",
-   "date": "2018-03-15",
-   "url": "https://legiscan.com/MN/bill/SF3469/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF3469-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF3548",
-   "title": "Military retirement pay income tax subtractions expansion",
-   "role": "cosponsor",
-   "date": "2018-03-19",
-   "url": "https://legiscan.com/MN/bill/SF3548/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF3548-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF4036",
-   "title": "Dennison sewage treatment project appropriation description modification",
-   "role": "sponsor",
-   "date": "2018-04-25",
-   "url": "https://legiscan.com/MN/bill/SF4036/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF4036-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF475",
-   "title": "Parent contact information on birth certificates classification clarification",
-   "role": "cosponsor",
-   "date": "2017-01-30",
-   "url": "https://legiscan.com/MN/bill/SF475/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF475-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
    "identifier": "SF48",
    "title": "Byllebsy dam capital improvements bond issue and appropriation",
    "role": "sponsor",
@@ -3010,58 +4515,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "MN-SF48-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF71",
-   "title": "Disabled veterans homestead property tax exclusion modification",
-   "role": "cosponsor",
-   "date": "2017-01-11",
-   "url": "https://legiscan.com/MN/bill/SF71/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF71-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SF861",
-   "title": "Disabled veterans homestead credit maximum exclusion amount extension and increase",
-   "role": "cosponsor",
-   "date": "2017-02-13",
-   "url": "https://legiscan.com/MN/bill/SF861/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SF861-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SR130",
-   "title": "A Senate resolution honoring Coach Larry Thompson for his accomplishments",
-   "role": "sponsor",
-   "date": "2018-02-20",
-   "url": "https://legiscan.com/MN/bill/SR130/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SR130-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "SR274",
-   "title": "A Senate resolution commending Rosemount High School Principal John Wollersheim for his many years of dedicated service to the education profession, students, and community",
-   "role": "cosponsor",
-   "date": "2018-05-19",
-   "url": "https://legiscan.com/MN/bill/SR274/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-SR274-2017"
   }
  ]
 }
