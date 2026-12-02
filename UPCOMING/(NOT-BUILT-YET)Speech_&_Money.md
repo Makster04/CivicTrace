@@ -3,6 +3,14 @@
 **Status:** Upcoming idea. Not built.
 **Last updated:** Dec. 2, 2026
 
+**People who'd be most useful for this part:**
+- **NLP specialist (stance detection and topic classification):** the core role. Sorts speeches by issue and side, and tells "mentions an issue" apart from "takes a side."
+- **Text reuse specialist:** finds speeches that repeat a group's own wording, with plagiarism-style matching.
+- **Computational social scientist ("text as data" in political science):** knows the research methods for measuring positions from speeches.
+- **Local-model ML engineer:** runs free models on your own machine efficiently, since paid services are out.
+- **Labeling lead:** builds the hand-checked examples the model learns from and is tested against, and runs the review process.
+- **Statistician (causal inference background):** designs the "before or after the money" comparisons so they don't suggest money changed anyone's mind.
+
 ## What it is
 
 Comparing what politicians *say* on an issue with the sides taken by the groups that fund them or spend for them. Each comparison is made against their party, and checks whether the statement came before or after the money.
