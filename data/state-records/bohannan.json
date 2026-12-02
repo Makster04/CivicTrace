@@ -1,11 +1,11 @@
 {
- "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
+ "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "bohannan",
  "name": "Christina Bohannan",
- "built": "2026-12-01",
+ "built": "2026-12-02",
  "counts": {
-  "bills": 33,
-  "votes": 0
+  "bills": 34,
+  "votes": 1
  },
  "bills": [
   {
@@ -85,6 +85,26 @@
    "source": "Open States",
    "votes": [],
    "key": "IA-HF377-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF 228",
+   "title": "A bill for an act relating to voluntary diversity plans under the state's open enrollment law and including effective date provisions. (Formerly HSB 64.) Effective date: 05/10/2021.",
+   "role": null,
+   "date": "2021-04-20",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=89&ba=HF228",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-20",
+     "motion": "Shall the House concur with the Senate amendment H–1361?",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF228-2021"
   },
   {
    "state": "IA",

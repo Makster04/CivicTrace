@@ -1,11 +1,11 @@
 {
- "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
+ "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "jamesia",
  "name": "Lindsay James",
- "built": "2026-12-01",
+ "built": "2026-12-02",
  "counts": {
-  "bills": 194,
-  "votes": 0
+  "bills": 248,
+  "votes": 73
  },
  "bills": [
   {
@@ -215,6 +215,26 @@
    "source": "Open States",
    "votes": [],
    "key": "IA-HR101-2026"
+  },
+  {
+   "state": "IA",
+   "session": "91st General Assembly",
+   "year": "2025",
+   "identifier": "SF 615",
+   "title": "A bill for an act relating to work requirements for the Iowa health and wellness plan, public assistance programs, an information technology fund, the public assistance modernization fund, and the Medicaid for employed people with disabilities program, and including effective date provisions. (Formerly SF 599, SF 363.) Effective date: 06/06/2025, 07/01/2025.",
+   "role": null,
+   "date": "2025-05-14",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=91&ba=SF615",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-14",
+     "motion": "Shall the House concur in the Senate amendment H–1342?",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF615-2025"
   },
   {
    "state": "IA",
@@ -1312,105 +1332,457 @@
    "state": "IA",
    "session": "89th General Assembly",
    "year": "2021",
-   "identifier": "HF120",
-   "title": "A bill for an act modifying the elements defining hate crimes, and providing penalties.",
-   "role": "sponsor",
-   "date": "2021-01-21",
-   "url": "https://legiscan.com/IA/bill/HF120/2021",
+   "identifier": "HF 2549",
+   "title": "A bill for an act relating to the establishment of a mental health professional loan repayment program within the college student aid commission. (Formerly HF 2137, HSB 537.) Effective date: 07/01/2022.",
+   "role": null,
+   "date": "2022-05-23",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=89&ba=HF2549",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF120-2021"
+   "votes": [
+    {
+     "date": "2022-05-23",
+     "motion": "Shall the House concur in the Senate amendment H–8366?",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF2549-2021"
   },
   {
    "state": "IA",
    "session": "89th General Assembly",
    "year": "2021",
-   "identifier": "HF123",
-   "title": "A bill for an act relating to the choice of doctor to treat an injured employee under workers' compensation laws and including applicability date provisions.",
+   "identifier": "HR108",
+   "title": "A resolution recognizing and affirming support for Ukrainian sovereignty and firmly stating that the people of Iowa stand on the side of freedom and individual self-determination and self-governance.",
    "role": "sponsor",
-   "date": "2021-01-21",
-   "url": "https://legiscan.com/IA/bill/HF123/2021",
+   "date": "2022-03-03",
+   "url": "https://legiscan.com/IA/bill/HR108/2021",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-HF123-2021"
+   "key": "IA-HR108-2021"
   },
   {
    "state": "IA",
    "session": "89th General Assembly",
    "year": "2021",
-   "identifier": "HF128",
-   "title": "A bill for an act relating to the sale or transfer of firearms, providing penalties, and including applicability provisions.",
+   "identifier": "HR106",
+   "title": "A resolution to recognize the Iowa Small Business Development Centers and honor 2022 award winners.",
    "role": "sponsor",
-   "date": "2021-01-21",
-   "url": "https://legiscan.com/IA/bill/HF128/2021",
+   "date": "2022-03-01",
+   "url": "https://legiscan.com/IA/bill/HR106/2021",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-HF128-2021"
+   "key": "IA-HR106-2021"
   },
   {
    "state": "IA",
    "session": "89th General Assembly",
    "year": "2021",
-   "identifier": "HF130",
-   "title": "A bill for an act relating to law enforcement profiling by standardizing collection and centralizing the compilation and reporting of officer stop and compliance data, providing for officer training, creating a community policing advisory board, providing for penalties and remedies, and including effective date provisions.",
+   "identifier": "HF2508",
+   "title": "A bill for an act relating to the refilling and dispensing of a prescription in emergency situations, including associated insurance coverage.",
    "role": "sponsor",
-   "date": "2021-01-21",
-   "url": "https://legiscan.com/IA/bill/HF130/2021",
+   "date": "2022-02-23",
+   "url": "https://legiscan.com/IA/bill/HF2508/2021",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-HF130-2021"
+   "key": "IA-HF2508-2021"
   },
   {
    "state": "IA",
    "session": "89th General Assembly",
    "year": "2021",
-   "identifier": "HF135",
-   "title": "A bill for an act allowing registered voters to make applications for absentee ballots through electronic means and making penalties applicable.",
+   "identifier": "HF2509",
+   "title": "A bill for an act establishing a targeted small business grant fund and a targeted small business grant program within the economic development authority, and making appropriations.",
    "role": "sponsor",
-   "date": "2021-01-21",
-   "url": "https://legiscan.com/IA/bill/HF135/2021",
+   "date": "2022-02-23",
+   "url": "https://legiscan.com/IA/bill/HF2509/2021",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-HF135-2021"
+   "key": "IA-HF2509-2021"
   },
   {
    "state": "IA",
    "session": "89th General Assembly",
    "year": "2021",
-   "identifier": "HF136",
-   "title": "A bill for an act restoring the right to register to vote and to vote and hold elective office for certain persons and including effective date provisions.",
+   "identifier": "HF2510",
+   "title": "A bill for an act relating to hospital practices including those involving sepsis protocols and the rights of a parent of a minor patient.",
    "role": "sponsor",
-   "date": "2021-01-21",
-   "url": "https://legiscan.com/IA/bill/HF136/2021",
+   "date": "2022-02-23",
+   "url": "https://legiscan.com/IA/bill/HF2510/2021",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-HF136-2021"
+   "key": "IA-HF2510-2021"
   },
   {
    "state": "IA",
    "session": "89th General Assembly",
    "year": "2021",
-   "identifier": "HF137",
-   "title": "A bill for an act providing for ongoing absentee voter status.",
+   "identifier": "HF2511",
+   "title": "A bill for an act relating to prescription refills in emergency situations and insurance coverage for prescription insulin.",
    "role": "sponsor",
-   "date": "2021-01-21",
-   "url": "https://legiscan.com/IA/bill/HF137/2021",
+   "date": "2022-02-23",
+   "url": "https://legiscan.com/IA/bill/HF2511/2021",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-HF137-2021"
+   "key": "IA-HF2511-2021"
   },
   {
    "state": "IA",
    "session": "89th General Assembly",
    "year": "2021",
-   "identifier": "HF138",
-   "title": "A bill for an act providing for the registration of eligible electors upon review of electronic records received from state agencies and including effective date provisions.",
+   "identifier": "HF2512",
+   "title": "A bill for an act relating to long-term services and supports provided under the Medicaid program, and including effective date provisions.",
    "role": "sponsor",
-   "date": "2021-01-21",
-   "url": "https://legiscan.com/IA/bill/HF138/2021",
+   "date": "2022-02-23",
+   "url": "https://legiscan.com/IA/bill/HF2512/2021",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-HF138-2021"
+   "key": "IA-HF2512-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF2513",
+   "title": "A bill for an act prohibiting discrimination based upon racial biases and stereotypes associated with hair texture, hair type, and protective hairstyles in education, employment, housing, and public accommodations.",
+   "role": "sponsor",
+   "date": "2022-02-23",
+   "url": "https://legiscan.com/IA/bill/HF2513/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2513-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF2514",
+   "title": "A bill for an act relating to campaign finance, including expenditures, attribution statements, and reports, and making penalties applicable.",
+   "role": "sponsor",
+   "date": "2022-02-23",
+   "url": "https://legiscan.com/IA/bill/HF2514/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2514-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF2363",
+   "title": "A bill for an act relating to the medical cannabidiol Act.",
+   "role": "sponsor",
+   "date": "2022-02-10",
+   "url": "https://legiscan.com/IA/bill/HF2363/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2363-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF2191",
+   "title": "A bill for an act relating to the commutation of sentence procedure for class \"A\" felons.",
+   "role": "sponsor",
+   "date": "2022-02-01",
+   "url": "https://legiscan.com/IA/bill/HF2191/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2191-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HR102",
+   "title": "A resolution honoring the life and service of Representative John Landon.",
+   "role": "sponsor",
+   "date": "2022-01-31",
+   "url": "https://legiscan.com/IA/bill/HR102/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HR102-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF2110",
+   "title": "A bill for an act prohibiting discrimination based on an individual's texture or style of hair.",
+   "role": "sponsor",
+   "date": "2022-01-26",
+   "url": "https://legiscan.com/IA/bill/HF2110/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2110-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF2033",
+   "title": "A bill for an act relating to reimbursement of providers under the Medicaid program.",
+   "role": "sponsor",
+   "date": "2022-01-14",
+   "url": "https://legiscan.com/IA/bill/HF2033/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2033-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF 228",
+   "title": "A bill for an act relating to voluntary diversity plans under the state's open enrollment law and including effective date provisions. (Formerly HSB 64.) Effective date: 05/10/2021.",
+   "role": null,
+   "date": "2021-04-20",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=89&ba=HF228",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-20",
+     "motion": "Shall the House concur with the Senate amendment H–1361?",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF228-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF817",
+   "title": "A bill for an act relating to the exclusion of certain unemployment compensation from the individual income tax, and including effective date and retroactive applicability provisions.",
+   "role": "sponsor",
+   "date": "2021-03-10",
+   "url": "https://legiscan.com/IA/bill/HF817/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF817-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF687",
+   "title": "A bill for an act related to health insurance coverage for the assessment or diagnosis of a health condition, illness, or disease related to COVID-19, and for the administration of COVID-19 vaccines, and including effective date and retroactive applicability provisions.",
+   "role": "sponsor",
+   "date": "2021-02-24",
+   "url": "https://legiscan.com/IA/bill/HF687/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF687-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF688",
+   "title": "A bill for an act relating to COVID-19 vaccine clinics, making an appropriation, and providing effective and applicability dates.",
+   "role": "sponsor",
+   "date": "2021-02-24",
+   "url": "https://legiscan.com/IA/bill/HF688/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF688-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF689",
+   "title": "A bill for an act relating to oversight of expenditures of federal funds relating to the COVID-19 pandemic, and including effective date provisions.",
+   "role": "sponsor",
+   "date": "2021-02-24",
+   "url": "https://legiscan.com/IA/bill/HF689/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF689-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF657",
+   "title": "A bill for an act making an appropriation to the Iowa finance authority for the Iowa eviction and foreclosure prevention program, extending the temporary halt on residential evictions, and including effective date provisions.",
+   "role": "sponsor",
+   "date": "2021-02-23",
+   "url": "https://legiscan.com/IA/bill/HF657/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF657-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF659",
+   "title": "A bill for an act establishing a school district pandemic recovery competitive grant program in the department of education and making appropriations.",
+   "role": "sponsor",
+   "date": "2021-02-23",
+   "url": "https://legiscan.com/IA/bill/HF659/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF659-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF668",
+   "title": "A bill for an act relating to the Iowa child and dependent care credit by increasing the Iowa net income threshold levels for purposes of calculating the Iowa child and dependent care credit available against the individual income tax, making appropriations, and including retroactive applicability provisions.",
+   "role": "sponsor",
+   "date": "2021-02-23",
+   "url": "https://legiscan.com/IA/bill/HF668/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF668-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF608",
+   "title": "A bill for an act making an appropriation to the Iowa small business relief program, and including effective date provisions.",
+   "role": "sponsor",
+   "date": "2021-02-18",
+   "url": "https://legiscan.com/IA/bill/HF608/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF608-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF609",
+   "title": "A bill for an act relating to nonprofit food banks, and making an appropriation.",
+   "role": "sponsor",
+   "date": "2021-02-18",
+   "url": "https://legiscan.com/IA/bill/HF609/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF609-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF612",
+   "title": "A bill for an act relating to reimbursement rates for health care services provided to covered persons by telehealth, and including retroactive applicability provisions.",
+   "role": "sponsor",
+   "date": "2021-02-18",
+   "url": "https://legiscan.com/IA/bill/HF612/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF612-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF613",
+   "title": "A bill for an act relating to the state child care assistance eligibility requirements, and making an appropriation.",
+   "role": "sponsor",
+   "date": "2021-02-18",
+   "url": "https://legiscan.com/IA/bill/HF613/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF613-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF617",
+   "title": "A bill for an act providing small businesses with income, franchise, moneys and credits, and gross premiums tax credits for providing child care benefits to employees of the small business, making appropriations, and including retroactive applicability date provisions.",
+   "role": "sponsor",
+   "date": "2021-02-18",
+   "url": "https://legiscan.com/IA/bill/HF617/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF617-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF573",
+   "title": "A bill for an act relating to the minimum per hour wage provided to home health aides under the Medicaid program, and making an appropriation.",
+   "role": "sponsor",
+   "date": "2021-02-17",
+   "url": "https://legiscan.com/IA/bill/HF573/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF573-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF574",
+   "title": "A bill for an act designating snow plow operators as public safety employees for purposes of public employee collective bargaining and including applicability provisions.",
+   "role": "sponsor",
+   "date": "2021-02-17",
+   "url": "https://legiscan.com/IA/bill/HF574/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF574-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF579",
+   "title": "A bill for an act exempting from the state sales tax and use tax the purchase price of tangible personal property or specified digital products sold and services furnished to a nonprofit food bank.",
+   "role": "sponsor",
+   "date": "2021-02-17",
+   "url": "https://legiscan.com/IA/bill/HF579/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF579-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF581",
+   "title": "A bill for an act relating to the exclusion of certain unemployment compensation from the individual income tax, and including effective date and retroactive applicability provisions.",
+   "role": "sponsor",
+   "date": "2021-02-17",
+   "url": "https://legiscan.com/IA/bill/HF581/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF581-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF462",
+   "title": "A bill for an act relating to the operation of railroad trains by a crew of two or more persons, providing penalties, and including effective date provisions.",
+   "role": "sponsor",
+   "date": "2021-02-10",
+   "url": "https://legiscan.com/IA/bill/HF462/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF462-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF471",
+   "title": "A bill for an act prohibiting discrimination based on an individual's texture or style of hair.",
+   "role": "sponsor",
+   "date": "2021-02-10",
+   "url": "https://legiscan.com/IA/bill/HF471/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF471-2021"
   },
   {
    "state": "IA",
@@ -1533,716 +1905,615 @@
    "state": "IA",
    "session": "89th General Assembly",
    "year": "2021",
-   "identifier": "HF2033",
-   "title": "A bill for an act relating to reimbursement of providers under the Medicaid program.",
+   "identifier": "HF120",
+   "title": "A bill for an act modifying the elements defining hate crimes, and providing penalties.",
    "role": "sponsor",
-   "date": "2022-01-14",
-   "url": "https://legiscan.com/IA/bill/HF2033/2021",
+   "date": "2021-01-21",
+   "url": "https://legiscan.com/IA/bill/HF120/2021",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-HF2033-2021"
+   "key": "IA-HF120-2021"
   },
   {
    "state": "IA",
    "session": "89th General Assembly",
    "year": "2021",
-   "identifier": "HF2110",
-   "title": "A bill for an act prohibiting discrimination based on an individual's texture or style of hair.",
+   "identifier": "HF123",
+   "title": "A bill for an act relating to the choice of doctor to treat an injured employee under workers' compensation laws and including applicability date provisions.",
    "role": "sponsor",
-   "date": "2022-01-26",
-   "url": "https://legiscan.com/IA/bill/HF2110/2021",
+   "date": "2021-01-21",
+   "url": "https://legiscan.com/IA/bill/HF123/2021",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-HF2110-2021"
+   "key": "IA-HF123-2021"
   },
   {
    "state": "IA",
    "session": "89th General Assembly",
    "year": "2021",
-   "identifier": "HF2191",
-   "title": "A bill for an act relating to the commutation of sentence procedure for class \"A\" felons.",
+   "identifier": "HF128",
+   "title": "A bill for an act relating to the sale or transfer of firearms, providing penalties, and including applicability provisions.",
    "role": "sponsor",
-   "date": "2022-02-01",
-   "url": "https://legiscan.com/IA/bill/HF2191/2021",
+   "date": "2021-01-21",
+   "url": "https://legiscan.com/IA/bill/HF128/2021",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-HF2191-2021"
+   "key": "IA-HF128-2021"
   },
   {
    "state": "IA",
    "session": "89th General Assembly",
    "year": "2021",
-   "identifier": "HF2363",
-   "title": "A bill for an act relating to the medical cannabidiol Act.",
+   "identifier": "HF130",
+   "title": "A bill for an act relating to law enforcement profiling by standardizing collection and centralizing the compilation and reporting of officer stop and compliance data, providing for officer training, creating a community policing advisory board, providing for penalties and remedies, and including effective date provisions.",
    "role": "sponsor",
-   "date": "2022-02-10",
-   "url": "https://legiscan.com/IA/bill/HF2363/2021",
+   "date": "2021-01-21",
+   "url": "https://legiscan.com/IA/bill/HF130/2021",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-HF2363-2021"
+   "key": "IA-HF130-2021"
   },
   {
    "state": "IA",
    "session": "89th General Assembly",
    "year": "2021",
-   "identifier": "HF2508",
-   "title": "A bill for an act relating to the refilling and dispensing of a prescription in emergency situations, including associated insurance coverage.",
-   "role": "sponsor",
-   "date": "2022-02-23",
-   "url": "https://legiscan.com/IA/bill/HF2508/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2508-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF2509",
-   "title": "A bill for an act establishing a targeted small business grant fund and a targeted small business grant program within the economic development authority, and making appropriations.",
-   "role": "sponsor",
-   "date": "2022-02-23",
-   "url": "https://legiscan.com/IA/bill/HF2509/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2509-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF2510",
-   "title": "A bill for an act relating to hospital practices including those involving sepsis protocols and the rights of a parent of a minor patient.",
-   "role": "sponsor",
-   "date": "2022-02-23",
-   "url": "https://legiscan.com/IA/bill/HF2510/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2510-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF2511",
-   "title": "A bill for an act relating to prescription refills in emergency situations and insurance coverage for prescription insulin.",
-   "role": "sponsor",
-   "date": "2022-02-23",
-   "url": "https://legiscan.com/IA/bill/HF2511/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2511-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF2512",
-   "title": "A bill for an act relating to long-term services and supports provided under the Medicaid program, and including effective date provisions.",
-   "role": "sponsor",
-   "date": "2022-02-23",
-   "url": "https://legiscan.com/IA/bill/HF2512/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2512-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF2513",
-   "title": "A bill for an act prohibiting discrimination based upon racial biases and stereotypes associated with hair texture, hair type, and protective hairstyles in education, employment, housing, and public accommodations.",
-   "role": "sponsor",
-   "date": "2022-02-23",
-   "url": "https://legiscan.com/IA/bill/HF2513/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2513-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF2514",
-   "title": "A bill for an act relating to campaign finance, including expenditures, attribution statements, and reports, and making penalties applicable.",
-   "role": "sponsor",
-   "date": "2022-02-23",
-   "url": "https://legiscan.com/IA/bill/HF2514/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2514-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF462",
-   "title": "A bill for an act relating to the operation of railroad trains by a crew of two or more persons, providing penalties, and including effective date provisions.",
-   "role": "sponsor",
-   "date": "2021-02-10",
-   "url": "https://legiscan.com/IA/bill/HF462/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF462-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF471",
-   "title": "A bill for an act prohibiting discrimination based on an individual's texture or style of hair.",
-   "role": "sponsor",
-   "date": "2021-02-10",
-   "url": "https://legiscan.com/IA/bill/HF471/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF471-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF573",
-   "title": "A bill for an act relating to the minimum per hour wage provided to home health aides under the Medicaid program, and making an appropriation.",
-   "role": "sponsor",
-   "date": "2021-02-17",
-   "url": "https://legiscan.com/IA/bill/HF573/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF573-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF574",
-   "title": "A bill for an act designating snow plow operators as public safety employees for purposes of public employee collective bargaining and including applicability provisions.",
-   "role": "sponsor",
-   "date": "2021-02-17",
-   "url": "https://legiscan.com/IA/bill/HF574/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF574-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF579",
-   "title": "A bill for an act exempting from the state sales tax and use tax the purchase price of tangible personal property or specified digital products sold and services furnished to a nonprofit food bank.",
-   "role": "sponsor",
-   "date": "2021-02-17",
-   "url": "https://legiscan.com/IA/bill/HF579/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF579-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF581",
-   "title": "A bill for an act relating to the exclusion of certain unemployment compensation from the individual income tax, and including effective date and retroactive applicability provisions.",
-   "role": "sponsor",
-   "date": "2021-02-17",
-   "url": "https://legiscan.com/IA/bill/HF581/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF581-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF608",
-   "title": "A bill for an act making an appropriation to the Iowa small business relief program, and including effective date provisions.",
-   "role": "sponsor",
-   "date": "2021-02-18",
-   "url": "https://legiscan.com/IA/bill/HF608/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF608-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF609",
-   "title": "A bill for an act relating to nonprofit food banks, and making an appropriation.",
-   "role": "sponsor",
-   "date": "2021-02-18",
-   "url": "https://legiscan.com/IA/bill/HF609/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF609-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF612",
-   "title": "A bill for an act relating to reimbursement rates for health care services provided to covered persons by telehealth, and including retroactive applicability provisions.",
-   "role": "sponsor",
-   "date": "2021-02-18",
-   "url": "https://legiscan.com/IA/bill/HF612/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF612-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF613",
-   "title": "A bill for an act relating to the state child care assistance eligibility requirements, and making an appropriation.",
-   "role": "sponsor",
-   "date": "2021-02-18",
-   "url": "https://legiscan.com/IA/bill/HF613/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF613-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF617",
-   "title": "A bill for an act providing small businesses with income, franchise, moneys and credits, and gross premiums tax credits for providing child care benefits to employees of the small business, making appropriations, and including retroactive applicability date provisions.",
-   "role": "sponsor",
-   "date": "2021-02-18",
-   "url": "https://legiscan.com/IA/bill/HF617/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF617-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF657",
-   "title": "A bill for an act making an appropriation to the Iowa finance authority for the Iowa eviction and foreclosure prevention program, extending the temporary halt on residential evictions, and including effective date provisions.",
-   "role": "sponsor",
-   "date": "2021-02-23",
-   "url": "https://legiscan.com/IA/bill/HF657/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF657-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF659",
-   "title": "A bill for an act establishing a school district pandemic recovery competitive grant program in the department of education and making appropriations.",
-   "role": "sponsor",
-   "date": "2021-02-23",
-   "url": "https://legiscan.com/IA/bill/HF659/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF659-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF668",
-   "title": "A bill for an act relating to the Iowa child and dependent care credit by increasing the Iowa net income threshold levels for purposes of calculating the Iowa child and dependent care credit available against the individual income tax, making appropriations, and including retroactive applicability provisions.",
-   "role": "sponsor",
-   "date": "2021-02-23",
-   "url": "https://legiscan.com/IA/bill/HF668/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF668-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF687",
-   "title": "A bill for an act related to health insurance coverage for the assessment or diagnosis of a health condition, illness, or disease related to COVID-19, and for the administration of COVID-19 vaccines, and including effective date and retroactive applicability provisions.",
-   "role": "sponsor",
-   "date": "2021-02-24",
-   "url": "https://legiscan.com/IA/bill/HF687/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF687-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF688",
-   "title": "A bill for an act relating to COVID-19 vaccine clinics, making an appropriation, and providing effective and applicability dates.",
-   "role": "sponsor",
-   "date": "2021-02-24",
-   "url": "https://legiscan.com/IA/bill/HF688/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF688-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF689",
-   "title": "A bill for an act relating to oversight of expenditures of federal funds relating to the COVID-19 pandemic, and including effective date provisions.",
-   "role": "sponsor",
-   "date": "2021-02-24",
-   "url": "https://legiscan.com/IA/bill/HF689/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF689-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HF817",
-   "title": "A bill for an act relating to the exclusion of certain unemployment compensation from the individual income tax, and including effective date and retroactive applicability provisions.",
-   "role": "sponsor",
-   "date": "2021-03-10",
-   "url": "https://legiscan.com/IA/bill/HF817/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF817-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HR102",
-   "title": "A resolution honoring the life and service of Representative John Landon.",
-   "role": "sponsor",
-   "date": "2022-01-31",
-   "url": "https://legiscan.com/IA/bill/HR102/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HR102-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HR106",
-   "title": "A resolution to recognize the Iowa Small Business Development Centers and honor 2022 award winners.",
-   "role": "sponsor",
-   "date": "2022-03-01",
-   "url": "https://legiscan.com/IA/bill/HR106/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HR106-2021"
-  },
-  {
-   "state": "IA",
-   "session": "89th General Assembly",
-   "year": "2021",
-   "identifier": "HR108",
-   "title": "A resolution recognizing and affirming support for Ukrainian sovereignty and firmly stating that the people of Iowa stand on the side of freedom and individual self-determination and self-governance.",
-   "role": "sponsor",
-   "date": "2022-03-03",
-   "url": "https://legiscan.com/IA/bill/HR108/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HR108-2021"
-  },
-  {
-   "state": "IA",
-   "session": "88th General Assembly",
-   "year": "2019",
-   "identifier": "HCR105",
-   "title": "A concurrent resolution celebrating July 2, 2019, as the 100th anniversary of the State of Iowa ratifying the Nineteenth Amendment to the United States Constitution. (See HR 102.)",
-   "role": "sponsor",
-   "date": null,
-   "url": "https://legiscan.com/IA/bill/HCR105/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HCR105-2019"
-  },
-  {
-   "state": "IA",
-   "session": "88th General Assembly",
-   "year": "2019",
    "identifier": "HF135",
-   "title": "A bill for an act relating to long-term services and supports and certain capitation rates under the Medicaid program, and including effective date provisions.",
+   "title": "A bill for an act allowing registered voters to make applications for absentee ballots through electronic means and making penalties applicable.",
    "role": "sponsor",
-   "date": "2019-01-25",
-   "url": "https://legiscan.com/IA/bill/HF135/2019",
+   "date": "2021-01-21",
+   "url": "https://legiscan.com/IA/bill/HF135/2021",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-HF135-2019"
+   "key": "IA-HF135-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF136",
+   "title": "A bill for an act restoring the right to register to vote and to vote and hold elective office for certain persons and including effective date provisions.",
+   "role": "sponsor",
+   "date": "2021-01-21",
+   "url": "https://legiscan.com/IA/bill/HF136/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF136-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF137",
+   "title": "A bill for an act providing for ongoing absentee voter status.",
+   "role": "sponsor",
+   "date": "2021-01-21",
+   "url": "https://legiscan.com/IA/bill/HF137/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF137-2021"
+  },
+  {
+   "state": "IA",
+   "session": "89th General Assembly",
+   "year": "2021",
+   "identifier": "HF138",
+   "title": "A bill for an act providing for the registration of eligible electors upon review of electronic records received from state agencies and including effective date provisions.",
+   "role": "sponsor",
+   "date": "2021-01-21",
+   "url": "https://legiscan.com/IA/bill/HF138/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF138-2021"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF163",
-   "title": "A bill for an act prohibiting employers and employment agencies from seeking the criminal record or criminal history from applicants for employment under certain circumstances, establishing a criminal history employment application task force, providing penalties, and including effective date provisions.",
-   "role": "sponsor",
-   "date": "2019-01-30",
-   "url": "https://legiscan.com/IA/bill/HF163/2019",
+   "identifier": "HF 2485",
+   "title": "A bill for an act establishing an exception to the number of children allowed to be present for child care at any one time in a child development home under certain conditions. (Formerly HF 2378.) Effective date: 07/01/2020.",
+   "role": null,
+   "date": "2020-06-13",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF2485",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF163-2019"
+   "votes": [
+    {
+     "date": "2020-03-09",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-13",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF2485-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2049",
-   "title": "A bill for an act requiring school employee training and protocols relating to children's mental health, requiring that suicide prevention information be included on secondary student identification cards, and including effective date and applicability provisions.",
-   "role": "sponsor",
-   "date": "2020-01-21",
-   "url": "https://legiscan.com/IA/bill/HF2049/2019",
+   "identifier": "HF 594",
+   "title": "A bill for an act relating to medical procedures including abortion and limitations regarding the withdrawal of a life-sustaining procedure from a minor child. (Formerly HF 233.) Effective date: 07/01/2020.",
+   "role": null,
+   "date": "2020-06-13",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF594",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2049-2019"
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Passed House",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2019-03-11",
+     "motion": "Passed House",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-13",
+     "motion": "Passed House",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF594-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2053",
-   "title": "A bill for an act relating to limitations on cost-sharing related to insurance coverage of insulin.",
-   "role": "sponsor",
-   "date": "2020-01-21",
-   "url": "https://legiscan.com/IA/bill/HF2053/2019",
+   "identifier": "SF 457",
+   "title": "A bill for an act relating to the criminal and juvenile justice system by modifying criminal penalties, surcharges, fines, fees, and costs, creating and modifying funds, making appropriations and allocating revenues, modifying installment agreements, modifying civil claims for reimbursement, restitution, and collection of court debt, and providing effective date provisions. (Formerly SSB 1059 and SF 225.) Effective date: 06/25/2020, 07/15/2020, 01/01/2021.",
+   "role": null,
+   "date": "2020-06-13",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=SF457",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2053-2019"
+   "votes": [
+    {
+     "date": "2020-06-13",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF457-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2075",
-   "title": "A bill for an act relating to employee organization elections administered by the public employment relations board and including effective date and applicability provisions.",
-   "role": "sponsor",
-   "date": "2020-01-22",
-   "url": "https://legiscan.com/IA/bill/HF2075/2019",
+   "identifier": "HF 2629",
+   "title": "A bill for an act relating to the future ready Iowa Act and other efforts to strengthen Iowa's workforce, including provisions relating to apprenticeship training programs, a child care challenge program for working Iowans, computer science educational standards, a scholarship program, and the senior year plus program, and including effective date and retroactive applicability provisions. (Formerly HF 2384, HSB 607.) Effective date: 07/01/2021, 07/01/2020. Applicability date: 07/01/2020.",
+   "role": null,
+   "date": "2020-06-12",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF2629",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2075-2019"
+   "votes": [
+    {
+     "date": "2020-06-10",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-12",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF2629-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2127",
-   "title": "A bill for an act establishing a moratorium relating to the construction, including expansion, of certain confinement feeding operation structures, requesting an interim study committee, and including effective date provisions.",
+   "identifier": "HF2645",
+   "title": "A bill for an act relating to a program that assists schools and school districts in purchasing fresh farm produce, making appropriations, and including effective date and retroactive applicability provisions.",
    "role": "sponsor",
-   "date": "2020-01-27",
-   "url": "https://legiscan.com/IA/bill/HF2127/2019",
+   "date": "2020-06-11",
+   "url": "https://legiscan.com/IA/bill/HF2645/2019",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-HF2127-2019"
+   "key": "IA-HF2645-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2148",
-   "title": "A bill for an act relating to the education of kindergarten through grade twelve students with characteristics of dyslexia and the preparation and licensure of practitioners who provide instruction to such students.",
+   "identifier": "HF2646",
+   "title": "A bill for an act relating to annual reports submitted by law enforcement agencies to the attorney general regarding information collected during traffic, bicycle, or pedestrian stops.",
    "role": "sponsor",
-   "date": "2020-01-28",
-   "url": "https://legiscan.com/IA/bill/HF2148/2019",
+   "date": "2020-06-11",
+   "url": "https://legiscan.com/IA/bill/HF2646/2019",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-HF2148-2019"
+   "key": "IA-HF2646-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2231",
-   "title": "A bill for an act relating to medication policies for transferring prisoners and inmates under the purview of the department of corrections or a county sheriff.",
-   "role": "sponsor",
-   "date": "2020-02-04",
-   "url": "https://legiscan.com/IA/bill/HF2231/2019",
+   "identifier": "SF 2268",
+   "title": "A bill for an act establishing the minimum age relative to various activities relating to tobacco, tobacco products, alternative nicotine products, vapor products, and cigarettes, making penalties applicable, and including effective date provisions. (Formerly SSB 3016.) Effective date: 06/29/2020.",
+   "role": null,
+   "date": "2020-06-11",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=SF2268",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2231-2019"
+   "votes": [
+    {
+     "date": "2020-06-11",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF2268-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2284",
-   "title": "A bill for an act relating to state child care assistance, including income eligibility and waiting list guidelines and copayment requirements.",
-   "role": "sponsor",
-   "date": "2020-02-07",
-   "url": "https://legiscan.com/IA/bill/HF2284/2019",
+   "identifier": "SF 272",
+   "title": "A bill for an act relating to the provision of debt management services in connection with educational loans, and making penalties applicable. (Formerly SSB 1066.) Effective date: 07/01/2020.",
+   "role": null,
+   "date": "2020-06-11",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=SF272",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2284-2019"
+   "votes": [
+    {
+     "date": "2020-06-11",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF272-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2290",
-   "title": "A bill for an act providing small businesses with income, franchise, moneys and credits, and gross premiums tax credits for providing child care benefits to employees of the small business, and including applicability date provisions.",
-   "role": "sponsor",
-   "date": "2020-02-07",
-   "url": "https://legiscan.com/IA/bill/HF2290/2019",
+   "identifier": "SF 2360",
+   "title": "A bill for an act relating to classroom management and related practitioner preparation procedures for reporting classroom violence and assaults, to corporal punishment, establishing a grant program and fund for creation of therapeutic classrooms, providing claims reimbursement to school districts for costs relating to therapeutic classrooms, making appropriations, and including effective date provisions. (Formerly SF 2190, SSB 3080.) Effective date: 06/29/2020, 07/01/2021, 07/01/2020.",
+   "role": null,
+   "date": "2020-06-10",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=SF2360",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2290-2019"
+   "votes": [
+    {
+     "date": "2020-06-10",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF2360-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2305",
-   "title": "A bill for an act relating to human trafficking prevention training, by providing for certification of lodging providers who have voluntarily completed training and prohibiting the use of public funds to procure lodging, facilities, or services from noncertified lodging providers.",
-   "role": "sponsor",
-   "date": "2020-02-10",
-   "url": "https://legiscan.com/IA/bill/HF2305/2019",
+   "identifier": "SF 2261",
+   "title": "A bill for an act relating to the provision of behavioral health services including via telehealth in a school setting. (Formerly SF 2100.) Effective date: 07/01/2020.",
+   "role": null,
+   "date": "2020-06-04",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=SF2261",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2305-2019"
+   "votes": [
+    {
+     "date": "2020-06-04",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF2261-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2327",
-   "title": "A bill for an act relating to preexisting condition protections and including applicability provisions.",
-   "role": "sponsor",
-   "date": "2020-02-10",
-   "url": "https://legiscan.com/IA/bill/HF2327/2019",
+   "identifier": "SF 2348",
+   "title": "A bill for an act relating to the restoration of voting rights to certain convicted persons and including effective date provisions. (Formerly SF 2129.) Contingent effective date.",
+   "role": null,
+   "date": "2020-06-03",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=SF2348",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2327-2019"
+   "votes": [
+    {
+     "date": "2020-06-03",
+     "motion": "Passed House",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF2348-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2342",
-   "title": "A bill for an act appropriating moneys to the Iowa resources enhancement and protection fund.",
-   "role": "sponsor",
-   "date": "2020-02-11",
-   "url": "https://legiscan.com/IA/bill/HF2342/2019",
+   "identifier": "HF 2452",
+   "title": "A bill for an act relating to the disposal and acquisition of city water utilities, including at-risk systems. (Formerly HSB 517.) Effective date: 07/01/2020.",
+   "role": null,
+   "date": "2020-03-11",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF2452",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2342-2019"
+   "votes": [
+    {
+     "date": "2020-03-11",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF2452-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2351",
-   "title": "A bill for an act relating to property law by modifying provisions relating to rental properties, manufactured home communities, mobile home parks, and manufactured mobile home communities, modifying provisions governing actions relating to such properties, making penalties applicable, and including effective date and applicability provisions.",
-   "role": "sponsor",
-   "date": "2020-02-12",
-   "url": "https://legiscan.com/IA/bill/HF2351/2019",
+   "identifier": "HF 2499",
+   "title": "A bill for an act relating to dispensing fees and copayments for partially dispensed quantities of prescription drugs. (Formerly HSB 582.)",
+   "role": null,
+   "date": "2020-03-11",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF2499",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2351-2019"
+   "votes": [
+    {
+     "date": "2020-03-11",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF2499-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2371",
-   "title": "A bill for an act relating to campaign finance, including expenditures, attribution statements, and reports, and making penalties applicable.",
-   "role": "sponsor",
-   "date": "2020-02-13",
-   "url": "https://legiscan.com/IA/bill/HF2371/2019",
+   "identifier": "HF 2553",
+   "title": "A bill for an act related to pharmacy benefits managers and prescription drug prices, and including applicability provisions. (Formerly HSB 685.)",
+   "role": null,
+   "date": "2020-03-10",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF2553",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2371-2019"
+   "votes": [
+    {
+     "date": "2020-03-10",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF2553-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2400",
-   "title": "A bill for an act providing for a feasibility study regarding a certain passenger rail service, and making appropriations.",
-   "role": "sponsor",
-   "date": "2020-02-17",
-   "url": "https://legiscan.com/IA/bill/HF2400/2019",
+   "identifier": "HF 2589",
+   "title": "A bill for an act concerning the medical cannabidiol Act and marijuana. (Formerly HSB 653.) Effective date: 07/01/2020.",
+   "role": null,
+   "date": "2020-03-10",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF2589",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2400-2019"
+   "votes": [
+    {
+     "date": "2020-03-10",
+     "motion": "Passed House",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF2589-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2465",
-   "title": "A bill for an act relating to pharmacy benefit managers and the cost of prescription drug benefits, and including applicability provisions.",
-   "role": "sponsor",
-   "date": "2020-02-20",
-   "url": "https://legiscan.com/IA/bill/HF2465/2019",
+   "identifier": "HF 2592",
+   "title": "A bill for an act concerning benefits under the municipal fire and police retirement system. (Formerly HSB 551.)",
+   "role": null,
+   "date": "2020-03-10",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF2592",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2465-2019"
+   "votes": [
+    {
+     "date": "2020-03-10",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF2592-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2466",
-   "title": "A bill for an act establishing a mental health and disability services risk pool and risk pool board, making appropriations, and including effective date provisions.",
-   "role": "sponsor",
-   "date": "2020-02-20",
-   "url": "https://legiscan.com/IA/bill/HF2466/2019",
+   "identifier": "SF 2119",
+   "title": "A bill for an act relating to controlled substances, including amending the controlled substance schedules, removing certain references to marijuana, making penalties applicable, and including effective date provisions. (Formerly SSB 3050.) Effective date: 06/01/2020.",
+   "role": null,
+   "date": "2020-03-10",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=SF2119",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2466-2019"
+   "votes": [
+    {
+     "date": "2020-03-10",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF2119-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2467",
-   "title": "A bill for an act relating to expansion of the 1st five program statewide, and making an appropriation.",
-   "role": "sponsor",
-   "date": "2020-02-20",
-   "url": "https://legiscan.com/IA/bill/HF2467/2019",
+   "identifier": "SF 2275",
+   "title": "A bill for an act relating to eluding or attempting to elude a pursuing law enforcement vehicle and providing penalties. (Formerly SSB 3035.) Effective date: 07/01/2020.",
+   "role": null,
+   "date": "2020-03-10",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=SF2275",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2467-2019"
+   "votes": [
+    {
+     "date": "2020-03-10",
+     "motion": "Passed House",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF2275-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2545",
-   "title": "A bill for an act relating to the establishment of a grant program and grant fund administered by the department of human services to provide grants for new or expanded licensed child care centers and new or expanded registered child development homes.",
-   "role": "sponsor",
-   "date": "2020-02-25",
-   "url": "https://legiscan.com/IA/bill/HF2545/2019",
+   "identifier": "SF 2299",
+   "title": "A bill for an act relating to background checks for employees and students of certain facilities, providers, programs, and agencies. (Formerly SSB 3179.) Effective date: 07/01/2020.",
+   "role": null,
+   "date": "2020-03-10",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=SF2299",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2545-2019"
+   "votes": [
+    {
+     "date": "2020-03-10",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF2299-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2546",
-   "title": "A bill for an act relating to the child and dependent care credit available against the individual income tax, and including retroactive applicability provisions.",
-   "role": "sponsor",
-   "date": "2020-02-25",
-   "url": "https://legiscan.com/IA/bill/HF2546/2019",
+   "identifier": "HF 2138",
+   "title": "A bill for an act relating to insurance coverage for prescription insulin drugs. (Formerly HSB 501.)",
+   "role": null,
+   "date": "2020-03-09",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF2138",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2546-2019"
+   "votes": [
+    {
+     "date": "2020-03-09",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF2138-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2579",
-   "title": "A bill for an act relating to the treatment of adoptive parent employees and making penalties applicable.",
-   "role": "sponsor",
-   "date": "2020-02-27",
-   "url": "https://legiscan.com/IA/bill/HF2579/2019",
+   "identifier": "HF 2270",
+   "title": "A bill for an act relating to child care reimbursement rates under the state child care assistance program. (Formerly HF 2067.)",
+   "role": null,
+   "date": "2020-03-09",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF2270",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2579-2019"
+   "votes": [
+    {
+     "date": "2020-03-09",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF2270-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF 2271",
+   "title": "A bill for an act relating to the definition of infant and toddler and preschool child for the purposes of child care provider reimbursement rates under the state child care assistance program. (Formerly HF 2128.)",
+   "role": null,
+   "date": "2020-03-09",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF2271",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-03-09",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF2271-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF 2424",
+   "title": "A bill for an act establishing a graduated eligibility phase-out program for state child care assistance. (Formerly HF 2203.)",
+   "role": null,
+   "date": "2020-03-09",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF2424",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-03-09",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF2424-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF 2600",
+   "title": "A bill for an act establishing a child care workforce state matching grants program and fund administered by the early childhood Iowa state board to award matching state grants to eligible communities and making an appropriation. (Formerly HF 2488, HF 2171.)",
+   "role": null,
+   "date": "2020-03-09",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF2600",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-03-09",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF2600-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF 2417",
+   "title": "A bill for an act relating to the treatment of adoptive parent employees and making penalties applicable. (Formerly HSB 633.)",
+   "role": null,
+   "date": "2020-03-05",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF2417",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-03-05",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF2417-2019"
   },
   {
    "state": "IA",
@@ -2313,92 +2584,898 @@
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2645",
-   "title": "A bill for an act relating to a program that assists schools and school districts in purchasing fresh farm produce, making appropriations, and including effective date and retroactive applicability provisions.",
-   "role": "sponsor",
-   "date": "2020-06-11",
-   "url": "https://legiscan.com/IA/bill/HF2645/2019",
+   "identifier": "SF 2259",
+   "title": "A bill for an act relating to liability arising from the donation of equipment by a municipality, fire department, emergency medical services provider, or law enforcement agency. (Formerly SF 2179.) Effective date: 07/01/2020.",
+   "role": null,
+   "date": "2020-03-04",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=SF2259",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2645-2019"
+   "votes": [
+    {
+     "date": "2020-03-04",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF2259-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF2646",
-   "title": "A bill for an act relating to annual reports submitted by law enforcement agencies to the attorney general regarding information collected during traffic, bicycle, or pedestrian stops.",
-   "role": "sponsor",
-   "date": "2020-06-11",
-   "url": "https://legiscan.com/IA/bill/HF2646/2019",
+   "identifier": "HF 2512",
+   "title": "A bill for an act relating to county zoning procedures, and including effective date and applicability provisions. (Formerly HSB 632.) Effective date: 06/01/2020. Applicability date: 07/01/2020.",
+   "role": null,
+   "date": "2020-02-27",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF2512",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF2646-2019"
+   "votes": [
+    {
+     "date": "2020-02-27",
+     "motion": "Passed House",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF2512-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF287",
-   "title": "A bill for an act relating to the midwest interstate passenger rail compact, and including effective date provisions.",
+   "identifier": "HF2579",
+   "title": "A bill for an act relating to the treatment of adoptive parent employees and making penalties applicable.",
    "role": "sponsor",
-   "date": "2019-02-06",
-   "url": "https://legiscan.com/IA/bill/HF287/2019",
+   "date": "2020-02-27",
+   "url": "https://legiscan.com/IA/bill/HF2579/2019",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-HF287-2019"
+   "key": "IA-HF2579-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF383",
-   "title": "A bill for an act relating to public school funding by establishing the state percent of growth and the categorical state percent of growth for the budget year beginning July 1, 2019, specifying citation references, modifying provisions relating to the property tax replacement payments, and including effective date provisions.",
-   "role": "sponsor",
-   "date": "2019-02-14",
-   "url": "https://legiscan.com/IA/bill/HF383/2019",
+   "identifier": "HF 2269",
+   "title": "A bill for an act relating to the Medicaid home and community-based services elderly waiver monthly budget maximum. (Formerly HF 2051.) Effective date: 07/01/2020.",
+   "role": null,
+   "date": "2020-02-26",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF2269",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF383-2019"
+   "votes": [
+    {
+     "date": "2020-02-26",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF2269-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF440",
-   "title": "A bill for an act relating to delayed deposit services by limiting the annual percentage rate for fees and requiring a delayed deposit repayment option in certain circumstances and making penalties applicable.",
+   "identifier": "HF2545",
+   "title": "A bill for an act relating to the establishment of a grant program and grant fund administered by the department of human services to provide grants for new or expanded licensed child care centers and new or expanded registered child development homes.",
    "role": "sponsor",
-   "date": "2019-02-20",
-   "url": "https://legiscan.com/IA/bill/HF440/2019",
+   "date": "2020-02-25",
+   "url": "https://legiscan.com/IA/bill/HF2545/2019",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-HF440-2019"
+   "key": "IA-HF2545-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF447",
-   "title": "A bill for an act relating to the dispensing of insulin in emergency situations, and providing for insurance coverage. (See HF 700.)",
+   "identifier": "HF2546",
+   "title": "A bill for an act relating to the child and dependent care credit available against the individual income tax, and including retroactive applicability provisions.",
    "role": "sponsor",
-   "date": "2019-02-20",
-   "url": "https://legiscan.com/IA/bill/HF447/2019",
+   "date": "2020-02-25",
+   "url": "https://legiscan.com/IA/bill/HF2546/2019",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-HF447-2019"
+   "key": "IA-HF2546-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF455",
+   "identifier": "HF 2222",
+   "title": "A bill for an act relating to a determination of the availability of mental health services in the state including the value of pursuing a Medicaid institutions for mental diseases waiver, and including effective date provisions. (Formerly HF 2073.)",
+   "role": null,
+   "date": "2020-02-24",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF2222",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-24",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF2222-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF2465",
+   "title": "A bill for an act relating to pharmacy benefit managers and the cost of prescription drug benefits, and including applicability provisions.",
+   "role": "sponsor",
+   "date": "2020-02-20",
+   "url": "https://legiscan.com/IA/bill/HF2465/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2465-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF2466",
+   "title": "A bill for an act establishing a mental health and disability services risk pool and risk pool board, making appropriations, and including effective date provisions.",
+   "role": "sponsor",
+   "date": "2020-02-20",
+   "url": "https://legiscan.com/IA/bill/HF2466/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2466-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF2467",
+   "title": "A bill for an act relating to expansion of the 1st five program statewide, and making an appropriation.",
+   "role": "sponsor",
+   "date": "2020-02-20",
+   "url": "https://legiscan.com/IA/bill/HF2467/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2467-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF2400",
+   "title": "A bill for an act providing for a feasibility study regarding a certain passenger rail service, and making appropriations.",
+   "role": "sponsor",
+   "date": "2020-02-17",
+   "url": "https://legiscan.com/IA/bill/HF2400/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2400-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF2371",
+   "title": "A bill for an act relating to campaign finance, including expenditures, attribution statements, and reports, and making penalties applicable.",
+   "role": "sponsor",
+   "date": "2020-02-13",
+   "url": "https://legiscan.com/IA/bill/HF2371/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2371-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF2351",
+   "title": "A bill for an act relating to property law by modifying provisions relating to rental properties, manufactured home communities, mobile home parks, and manufactured mobile home communities, modifying provisions governing actions relating to such properties, making penalties applicable, and including effective date and applicability provisions.",
+   "role": "sponsor",
+   "date": "2020-02-12",
+   "url": "https://legiscan.com/IA/bill/HF2351/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2351-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF2342",
+   "title": "A bill for an act appropriating moneys to the Iowa resources enhancement and protection fund.",
+   "role": "sponsor",
+   "date": "2020-02-11",
+   "url": "https://legiscan.com/IA/bill/HF2342/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2342-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF2305",
    "title": "A bill for an act relating to human trafficking prevention training, by providing for certification of lodging providers who have voluntarily completed training and prohibiting the use of public funds to procure lodging, facilities, or services from noncertified lodging providers.",
    "role": "sponsor",
-   "date": "2019-02-20",
-   "url": "https://legiscan.com/IA/bill/HF455/2019",
+   "date": "2020-02-10",
+   "url": "https://legiscan.com/IA/bill/HF2305/2019",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-HF455-2019"
+   "key": "IA-HF2305-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF2327",
+   "title": "A bill for an act relating to preexisting condition protections and including applicability provisions.",
+   "role": "sponsor",
+   "date": "2020-02-10",
+   "url": "https://legiscan.com/IA/bill/HF2327/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2327-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF2284",
+   "title": "A bill for an act relating to state child care assistance, including income eligibility and waiting list guidelines and copayment requirements.",
+   "role": "sponsor",
+   "date": "2020-02-07",
+   "url": "https://legiscan.com/IA/bill/HF2284/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2284-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF2290",
+   "title": "A bill for an act providing small businesses with income, franchise, moneys and credits, and gross premiums tax credits for providing child care benefits to employees of the small business, and including applicability date provisions.",
+   "role": "sponsor",
+   "date": "2020-02-07",
+   "url": "https://legiscan.com/IA/bill/HF2290/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2290-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF2231",
+   "title": "A bill for an act relating to medication policies for transferring prisoners and inmates under the purview of the department of corrections or a county sheriff.",
+   "role": "sponsor",
+   "date": "2020-02-04",
+   "url": "https://legiscan.com/IA/bill/HF2231/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2231-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF2148",
+   "title": "A bill for an act relating to the education of kindergarten through grade twelve students with characteristics of dyslexia and the preparation and licensure of practitioners who provide instruction to such students.",
+   "role": "sponsor",
+   "date": "2020-01-28",
+   "url": "https://legiscan.com/IA/bill/HF2148/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2148-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF2127",
+   "title": "A bill for an act establishing a moratorium relating to the construction, including expansion, of certain confinement feeding operation structures, requesting an interim study committee, and including effective date provisions.",
+   "role": "sponsor",
+   "date": "2020-01-27",
+   "url": "https://legiscan.com/IA/bill/HF2127/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2127-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF2075",
+   "title": "A bill for an act relating to employee organization elections administered by the public employment relations board and including effective date and applicability provisions.",
+   "role": "sponsor",
+   "date": "2020-01-22",
+   "url": "https://legiscan.com/IA/bill/HF2075/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2075-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF2049",
+   "title": "A bill for an act requiring school employee training and protocols relating to children's mental health, requiring that suicide prevention information be included on secondary student identification cards, and including effective date and applicability provisions.",
+   "role": "sponsor",
+   "date": "2020-01-21",
+   "url": "https://legiscan.com/IA/bill/HF2049/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2049-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF2053",
+   "title": "A bill for an act relating to limitations on cost-sharing related to insurance coverage of insulin.",
+   "role": "sponsor",
+   "date": "2020-01-21",
+   "url": "https://legiscan.com/IA/bill/HF2053/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF2053-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "SF 603",
+   "title": "A bill for an act relating to use of concurrent enrollment programs for teaching certain subjects required under the educational standards, to the enrollment of pupils under concurrent enrollment program agreements between certain accredited nonpublic schools and community colleges, and to the criminal offense of sexual exploitation by a school employee providing instruction under a concurrent enrollment program, making penalties applicable, and including retroactive and other applicability provisions. (Formerly SSB 1163, SF 488.) Effective 7-1-19.",
+   "role": null,
+   "date": "2019-04-26",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=SF603",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-26",
+     "motion": "Passed House",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF603-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "SF 548",
+   "title": "A bill for an act relating to the acquisition, donation, or sale of real property for specified purposes. (Formerly SSB 1221.) Effective 7-1-19.",
+   "role": null,
+   "date": "2019-04-18",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=SF548",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-18",
+     "motion": "Passed House",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF548-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "SF 570",
+   "title": "A bill for an act providing for immunity from civil liability for licensed architects and professional engineers providing disaster emergency assistance under specified circumstances and including effective date provisions. (Formerly SF 68.) Effective 5-10-19.",
+   "role": null,
+   "date": "2019-04-18",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=SF570",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-18",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF570-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "SF 572",
+   "title": "A bill for an act relating to controlled substances, including amending information collection and reporting requirements under the Iowa prescription monitoring program, amending the controlled substance schedules, removing certain references to marijuana, making penalties applicable, and including effective date provisions. (Formerly SSB 1230.)",
+   "role": null,
+   "date": "2019-04-18",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=SF572",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Passed House",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-18",
+     "motion": "Passed House",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF572-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF 609",
+   "title": "A bill for an act to legalize the participation in the instructional support program by the Bennett community school district, and providing an effective date. WHEREAS, section 257.18 authorizes a school district to participate in the instructional support program, if the board of directors of the school district takes action by adopting a resolution to participate in the program and after twenty-eight days following the board's action, the secretary of the board does not receive a petition asking that the question to approve or disapprove the board's action be submitted to the voters of the school district; and WHEREAS, on April 9, 2018, the board of directors of the Bennett community school district duly adopted a resolution to participate in the instructional support program in compliance with section 257.18; and WHEREAS, on April 12, 2018, the action of the board of directors of the Bennett community school district was certified to the department of management; and WHEREAS, the certification of the board's action was in error since it did not comply with the twenty-eight-day requirement; and WHEREAS, the secretary of the board has not received a petition asking that the question to approve or disapprove the board's action be submitted to the voters of the school district; NOW THEREFORE, Effective 5-9-19.",
+   "role": null,
+   "date": "2019-04-17",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF609",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-17",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF609-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF 767",
+   "title": "A bill for an act relating to motor vehicle taxes and fees, including registration fees for certain electric vehicles, an excise tax on hydrogen used as special fuel, and an excise tax on electricity used as electric fuel, providing penalties, making penalties applicable, and including effective date provisions. (Formerly HF 725 and HSB 197.) Various effective dates, see bill.",
+   "role": null,
+   "date": "2019-04-17",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF767",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-17",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF767-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "SF 302",
+   "title": "A bill for an act relating to motor vehicles operated by an automated driving system, and making penalties applicable. (Formerly SSB 1128.) Effective 7-1-19.",
+   "role": null,
+   "date": "2019-04-16",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=SF302",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-16",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF302-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "SF 563",
+   "title": "A bill for an act relating to pharmacy benefit managers and information related to the management of prescription drug benefits, and including applicability provisions. (Formerly SF 347.) Effective 7-1-19.",
+   "role": null,
+   "date": "2019-04-16",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=SF563",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-16",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF563-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "SF 506",
+   "title": "A bill for an act relating to procedural requirements for the merger of state credit unions. (Formerly SSB 1177.) Effective 7-1-19.",
+   "role": null,
+   "date": "2019-04-10",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=SF506",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-10",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF506-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "SF 140",
+   "title": "A bill for an act relating to special minor's driver's licenses for students attending accredited nonpublic schools. (Formerly SSB 1033.) Effective 7-1-19.",
+   "role": null,
+   "date": "2019-04-03",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=SF140",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-03",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF140-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "SF 246",
+   "title": "A bill for an act relating to requirements for eligibility under the all Iowa opportunity scholarship program. (Formerly SSB 1052.) Effective 7-1-19.",
+   "role": null,
+   "date": "2019-04-03",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=SF246",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-03",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-SF246-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF 638",
+   "title": "A bill for an act relating to landlord remedies and procedures relating to failure to timely pay rent, abandonment, and forcible entry and detainer. (Formerly HSB 116.)",
+   "role": null,
+   "date": "2019-03-28",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF638",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Passed House",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2019-03-28",
+     "motion": "Passed House",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF638-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF 680",
+   "title": "A bill for an act relating to prescription drug benefits, pharmacies, pharmacy benefit managers, making penalties applicable, and including applicability provisions. (Formerly HF 573.)",
+   "role": null,
+   "date": "2019-03-28",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF680",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-03-28",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF680-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF 590",
+   "title": "A bill for an act relating to tax return preparers, and providing penalties. (Formerly HSB 147.) Effective 7-1-19.",
+   "role": null,
+   "date": "2019-03-21",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF590",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-03-21",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF590-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF 690",
+   "title": "A bill for an act relating to mental health and disability services, including the establishment of a children's behavioral health system and a children's behavioral health system state board, and requiring certain children's behavioral health core services. (Formerly HSB 206.) Effective 7-1-19.",
+   "role": null,
+   "date": "2019-03-21",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF690",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-03-21",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF690-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF 691",
+   "title": "A bill for an act relating to funding of county mental health and disability services by modifying provisions relating to the use of specified excess cash flow funds, and including effective date and retroactive applicability provisions. (Formerly HF 548.) Effective 5-1-19.",
+   "role": null,
+   "date": "2019-03-21",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF691",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-03-21",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF691-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF 625",
+   "title": "A bill for an act relating to the integration of Medicaid and healthy and well kids in Iowa program eligibility, payment, and administrative functions under the department of human services. (Formerly HSB 183.) Effective 7-1-19.",
+   "role": null,
+   "date": "2019-03-20",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF625",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-03-20",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF625-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF 423",
+   "title": "A bill for an act relating to the suspension of Medicaid coverage for an inmate of a public institution. (Formerly HF 209.) Effective 7-1-19.",
+   "role": null,
+   "date": "2019-03-19",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF423",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-03-19",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF423-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF 518",
+   "title": "A bill for an act relating to reimbursement for dually eligible Medicare and Medicaid members receiving the Medicare hospice benefit and Medicaid-only members electing the hospice benefit in a nursing facility. (Formerly HF 295.) Effective 7-1-19.",
+   "role": null,
+   "date": "2019-03-19",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF518",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-03-19",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF518-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF 644",
+   "title": "A bill for an act relating to juvenile justice, including provisions relating to child foster care and parent visitation in child in need of assistance proceedings. (Formerly HSB 184.) Effective 7-1-19.",
+   "role": null,
+   "date": "2019-03-19",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF644",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-03-19",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF644-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF 338",
+   "title": "A bill for an act relating to claiming the adoption tax credit for qualified adoption expenses paid or incurred during a tax year and including retroactive applicability provisions. (Formerly HSB 108.)",
+   "role": null,
+   "date": "2019-03-12",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF338",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-03-12",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF338-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF 623",
+   "title": "A bill for an act relating to prior authorization for medication-assisted treatment under the Medicaid program. (Formerly HSB 200.) Effective 7-1-19.",
+   "role": null,
+   "date": "2019-03-12",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF623",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-03-12",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF623-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF724",
+   "title": "A bill for an act establishing an agriculture climate adaptation advisory task force and providing for an agriculture climate adaptation report.",
+   "role": "sponsor",
+   "date": "2019-03-12",
+   "url": "https://legiscan.com/IA/bill/HF724/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF724-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF630",
+   "title": "A bill for an act relating to mental health supports and services for children and adults, including the establishment of a mental health professional fellowship program.",
+   "role": "sponsor",
+   "date": "2019-03-06",
+   "url": "https://legiscan.com/IA/bill/HF630/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF630-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF613",
+   "title": "A bill for an act relating to criteria for and funding of approved local preschool programs and including effective date and applicability provisions.",
+   "role": "sponsor",
+   "date": "2019-03-05",
+   "url": "https://legiscan.com/IA/bill/HF613/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF613-2019"
   },
   {
    "state": "IA",
@@ -2456,40 +3533,157 @@
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF613",
-   "title": "A bill for an act relating to criteria for and funding of approved local preschool programs and including effective date and applicability provisions.",
-   "role": "sponsor",
-   "date": "2019-03-05",
-   "url": "https://legiscan.com/IA/bill/HF613/2019",
+   "identifier": "HF 291",
+   "title": "A bill for an act relating to the community spouse resource allowance under the Medicaid program. (Formerly HSB 75.) Effective 7-1-19.",
+   "role": null,
+   "date": "2019-02-20",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF291",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF613-2019"
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-20",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF291-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF630",
-   "title": "A bill for an act relating to mental health supports and services for children and adults, including the establishment of a mental health professional fellowship program.",
-   "role": "sponsor",
-   "date": "2019-03-06",
-   "url": "https://legiscan.com/IA/bill/HF630/2019",
+   "identifier": "HF 292",
+   "title": "A bill for an act relating to the frequency of the reporting of the annual analysis and findings relative to Medicaid managed care member appeals. (Formerly HSB 76.)",
+   "role": null,
+   "date": "2019-02-20",
+   "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=88&ba=HF292",
    "source": "LegiScan",
-   "votes": [],
-   "key": "IA-HF630-2019"
+   "votes": [
+    {
+     "date": "0000-00-00",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-20",
+     "motion": "Passed House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IA-HF292-2019"
   },
   {
    "state": "IA",
    "session": "88th General Assembly",
    "year": "2019",
-   "identifier": "HF724",
-   "title": "A bill for an act establishing an agriculture climate adaptation advisory task force and providing for an agriculture climate adaptation report.",
+   "identifier": "HF440",
+   "title": "A bill for an act relating to delayed deposit services by limiting the annual percentage rate for fees and requiring a delayed deposit repayment option in certain circumstances and making penalties applicable.",
    "role": "sponsor",
-   "date": "2019-03-12",
-   "url": "https://legiscan.com/IA/bill/HF724/2019",
+   "date": "2019-02-20",
+   "url": "https://legiscan.com/IA/bill/HF440/2019",
    "source": "LegiScan",
    "votes": [],
-   "key": "IA-HF724-2019"
+   "key": "IA-HF440-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF447",
+   "title": "A bill for an act relating to the dispensing of insulin in emergency situations, and providing for insurance coverage. (See HF 700.)",
+   "role": "sponsor",
+   "date": "2019-02-20",
+   "url": "https://legiscan.com/IA/bill/HF447/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF447-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF455",
+   "title": "A bill for an act relating to human trafficking prevention training, by providing for certification of lodging providers who have voluntarily completed training and prohibiting the use of public funds to procure lodging, facilities, or services from noncertified lodging providers.",
+   "role": "sponsor",
+   "date": "2019-02-20",
+   "url": "https://legiscan.com/IA/bill/HF455/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF455-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF383",
+   "title": "A bill for an act relating to public school funding by establishing the state percent of growth and the categorical state percent of growth for the budget year beginning July 1, 2019, specifying citation references, modifying provisions relating to the property tax replacement payments, and including effective date provisions.",
+   "role": "sponsor",
+   "date": "2019-02-14",
+   "url": "https://legiscan.com/IA/bill/HF383/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF383-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF287",
+   "title": "A bill for an act relating to the midwest interstate passenger rail compact, and including effective date provisions.",
+   "role": "sponsor",
+   "date": "2019-02-06",
+   "url": "https://legiscan.com/IA/bill/HF287/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF287-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF163",
+   "title": "A bill for an act prohibiting employers and employment agencies from seeking the criminal record or criminal history from applicants for employment under certain circumstances, establishing a criminal history employment application task force, providing penalties, and including effective date provisions.",
+   "role": "sponsor",
+   "date": "2019-01-30",
+   "url": "https://legiscan.com/IA/bill/HF163/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF163-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HF135",
+   "title": "A bill for an act relating to long-term services and supports and certain capitation rates under the Medicaid program, and including effective date provisions.",
+   "role": "sponsor",
+   "date": "2019-01-25",
+   "url": "https://legiscan.com/IA/bill/HF135/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HF135-2019"
+  },
+  {
+   "state": "IA",
+   "session": "88th General Assembly",
+   "year": "2019",
+   "identifier": "HCR105",
+   "title": "A concurrent resolution celebrating July 2, 2019, as the 100th anniversary of the State of Iowa ratifying the Nineteenth Amendment to the United States Constitution. (See HR 102.)",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/IA/bill/HCR105/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IA-HCR105-2019"
   },
   {
    "state": "IA",

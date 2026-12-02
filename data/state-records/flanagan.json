@@ -1,11 +1,11 @@
 {
- "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
+ "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "flanagan",
  "name": "Peggy Flanagan",
- "built": "2026-12-01",
+ "built": "2026-12-02",
  "counts": {
-  "bills": 282,
-  "votes": 11
+  "bills": 328,
+  "votes": 67
  },
  "bills": [
   {
@@ -103,6 +103,72 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 3310",
+   "title": "Child care licensing provisions modifications",
+   "role": null,
+   "date": "2018-05-19",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3310&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-15",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-05-19",
+     "motion": "House: Repassage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF3310-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 3463",
+   "title": "Liability and joint and severable liability for trespass to critical infrastructure establishment; recruiting or educating individuals to trespass on or damage critical infrastructure crime establishment",
+   "role": null,
+   "date": "2018-05-19",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3463&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-19",
+     "motion": "House: Passage",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF3463-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 3265",
+   "title": "Minnesota assessment of parenting for children and youth and child foster care governing provisions modified, and foster care sibling bill of rights established.",
+   "role": null,
+   "date": "2018-05-17",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF3265&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-17",
+     "motion": "House: Repassage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF3265-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2018",
    "identifier": "HF 4511",
@@ -129,6 +195,46 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 3610",
+   "title": "Penalty for assaulting a police officer enhanced, and dissemination of personal information about law enforcement officials criminalized.",
+   "role": null,
+   "date": "2018-05-16",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF3610&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-16",
+     "motion": "House: Passage",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF3610-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 3674",
+   "title": "Collective bargaining agreement and compensation plan information required to be submitted to the Legislative Coordinating Commission.",
+   "role": null,
+   "date": "2018-05-16",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF3674&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-16",
+     "motion": "House: Passage",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF3674-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2018",
    "identifier": "HF 4508",
@@ -139,6 +245,66 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-HF4508-2018"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 3638",
+   "title": "Little Alan's Law; carbon monoxide dangers in fish houses awareness increase; snowmobiles, all-terrain vehicles, and motorboats in operation full incorporation into the DWI law establishment",
+   "role": null,
+   "date": "2018-05-16",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3638&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-16",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF3638-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 2685",
+   "title": "Positive support strategies training rule child care providers exemption",
+   "role": null,
+   "date": "2018-05-15",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2685&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-15",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF2685-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 3143",
+   "title": "Traumatic brain injury advisory committee, American Indian advisory council, formulary committee, and the American Indian child welfare advisory council expiration dates extension",
+   "role": null,
+   "date": "2018-05-15",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3143&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-15",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF3143-2017"
   },
   {
    "state": "MN",
@@ -168,6 +334,46 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 3421",
+   "title": "Outdoor heritage money appropriated from outdoor heritage, clean water, and arts and cultural heritage funds; requirements modified for expending money from legacy funds; game and fish provisions modified; state capitol preservation commission provision modified; and capitol art exhibit advisory committee established.",
+   "role": null,
+   "date": "2018-05-14",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF3421&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-14",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF3421-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 2849",
+   "title": "Ultrasound imaging viewing opportunity by patient prior to abortion",
+   "role": null,
+   "date": "2018-05-10",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2849&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-10",
+     "motion": "House: Passage",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF2849-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2018",
    "identifier": "HF 3688",
@@ -181,6 +387,66 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 390",
+   "title": "Penalties for obstructing trunk highway, airport, or transit traffic increased.",
+   "role": null,
+   "date": "2018-05-08",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0390&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-08",
+     "motion": "House: Passage",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF390-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 2945",
+   "title": "Intensive residential treatment and adult crisis response service provider entity requirements modified.",
+   "role": null,
+   "date": "2018-05-07",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF2945&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-07",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF2945-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 3015",
+   "title": "Correction order posting requirements for child care licensing modified.",
+   "role": null,
+   "date": "2018-05-07",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF3015&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-07",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF3015-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2018",
    "identifier": "HF 4487",
@@ -191,6 +457,46 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-HF4487-2018"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 2865",
+   "title": "Physician assistant advisory council members term limits elimination",
+   "role": null,
+   "date": "2018-05-07",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2865&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-07",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF2865-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 3066",
+   "title": "Mental health providers requirements modifications",
+   "role": null,
+   "date": "2018-05-07",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3066&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-07",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF3066-2017"
   },
   {
    "state": "MN",
@@ -311,6 +617,32 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 3755",
+   "title": "Carbon monoxide detection device requirements relating to watercraft modified.",
+   "role": null,
+   "date": "2018-05-01",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF3755&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-12",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-05-01",
+     "motion": "House: Repassage, as amended by the Senate",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF3755-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2018",
    "identifier": "HF 2574",
@@ -425,6 +757,19 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-HF4353-2018"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF4382",
+   "title": "Special education online system addressing achievement and opportunity gaps provided; special education cross-subsidy, teacher recruitment and retention, school safety, and paraprofessional support funded; report required; and money appropriated.",
+   "role": "cosponsor",
+   "date": "2018-04-12",
+   "url": "https://legiscan.com/MN/bill/HF4382/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF4382-2017"
   },
   {
    "state": "MN",
@@ -779,6 +1124,32 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF3955",
+   "title": "Vehicle forfeiture expanded in prostitution offenses.",
+   "role": "cosponsor",
+   "date": "2018-03-19",
+   "url": "https://legiscan.com/MN/bill/HF3955/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3955-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF4032",
+   "title": "Greater Minnesota child care facility capital grant program established, grant funding provided, bonds issued, and money appropriated.",
+   "role": "cosponsor",
+   "date": "2018-03-19",
+   "url": "https://legiscan.com/MN/bill/HF4032/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF4032-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2018",
    "identifier": "HF 1507",
@@ -854,6 +1225,19 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-HF3516-2018"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF3605",
+   "title": "Local community grants to increase child care providers authorized, report required, and money appropriated.",
+   "role": "cosponsor",
+   "date": "2018-03-12",
+   "url": "https://legiscan.com/MN/bill/HF3605/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3605-2017"
   },
   {
    "state": "MN",
@@ -1039,6 +1423,19 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF3117",
+   "title": "Grant program to increase student access to licensed library media specialists established, report required, and money appropriated.",
+   "role": "cosponsor",
+   "date": "2018-02-26",
+   "url": "https://legiscan.com/MN/bill/HF3117/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3117-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2018",
    "identifier": "HF 96",
@@ -1104,6 +1501,26 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 1354",
+   "title": "Police and firefighters civil service commissions and department employees provisions modifications",
+   "role": null,
+   "date": "2017-05-22",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1354&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-22",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF1354-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2017",
    "identifier": "HF 2228",
@@ -1156,6 +1573,26 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 359",
+   "title": "Adult foster care licensing provisions modification; home and community-based services individualized home supports addition; setting and licensing requirements and planning and case management requirements under waiver modifications",
+   "role": null,
+   "date": "2017-05-19",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0359&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-19",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF359-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2017",
    "identifier": "HF 1640",
@@ -1195,6 +1632,38 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 3",
+   "title": "REAL ID Act implementation authorized, driver's license and Minnesota identification card requirements amended, data practices provided, report required, and money appropriated.",
+   "role": null,
+   "date": "2017-05-17",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0003&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-23",
+     "motion": "House: Passage",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-31",
+     "motion": "House: Refuse to Concur",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-05-17",
+     "motion": "House: Repassage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF3-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2017",
    "identifier": "HF 2664",
@@ -1205,6 +1674,19 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-HF2664-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF2667",
+   "title": "Chechnya; a resolution urging action to halt the persecution of gay men in Chechnya.",
+   "role": "cosponsor",
+   "date": "2017-05-15",
+   "url": "https://legiscan.com/MN/bill/HF2667/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF2667-2017"
   },
   {
    "state": "MN",
@@ -1312,6 +1794,32 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 474",
+   "title": "Medical Practice Board criminal background checks authorized, and physicians exempted from criminal background checks under the Interstate Medical Licensure Compact.",
+   "role": null,
+   "date": "2017-05-10",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0474&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-29",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-05-10",
+     "motion": "House: Repassage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF474-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2017",
    "identifier": "HF 2650",
@@ -1325,6 +1833,66 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 678",
+   "title": "Law enforcement memorial special license plates established.",
+   "role": null,
+   "date": "2017-05-08",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0678&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-08",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF678-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 1549",
+   "title": "Unemployment insurance advisory council policy recommendations adoption",
+   "role": null,
+   "date": "2017-05-08",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1549&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-08",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF1549-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 1186",
+   "title": "Mental health service provisions modified, mental health practitioner definition modified, and certified peer specialist certification requirements modified.",
+   "role": null,
+   "date": "2017-05-04",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1186&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-04",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF1186-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2017",
    "identifier": "HF 2167",
@@ -1335,6 +1903,19 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-HF2167-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF2647",
+   "title": "Cleaning product ingredient labeling required.",
+   "role": "sponsor",
+   "date": "2017-05-04",
+   "url": "https://legiscan.com/MN/bill/HF2647/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF2647-2017"
   },
   {
    "state": "MN",
@@ -1403,6 +1984,92 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "SF 1020",
+   "title": "Awards and trophies purchase spending cap elimination",
+   "role": null,
+   "date": "2017-05-01",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1020&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-01",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF1020-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 400",
+   "title": "State contracts; vendor discrimination against Israel prohibited.",
+   "role": null,
+   "date": "2017-04-27",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0400&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-23",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-27",
+     "motion": "House: Repassage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF400-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 809",
+   "title": "Abortion funding from state-sponsored health programs limited.",
+   "role": null,
+   "date": "2017-04-24",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0809&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-24",
+     "motion": "House: Passage",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF809-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 812",
+   "title": "Abortion performing facility licensure required, licensing fee required, and money appropriated.",
+   "role": null,
+   "date": "2017-04-24",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0812&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-24",
+     "motion": "House: Passage",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF812-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2017",
    "identifier": "HF 1619",
@@ -1439,6 +2106,26 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-HF2600-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 593",
+   "title": "Real estate appraiser investigation, background check, and disciplinary action requirements changed.",
+   "role": null,
+   "date": "2017-04-20",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0593&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-20",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF593-2017"
   },
   {
    "state": "MN",
@@ -1832,6 +2519,19 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF2450",
+   "title": "Council on Minnesotans of African Heritage grant funding provided, and money appropriated.",
+   "role": "cosponsor",
+   "date": "2017-03-20",
+   "url": "https://legiscan.com/MN/bill/HF2450/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF2450-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2017",
    "identifier": "HF 262",
@@ -2089,6 +2789,19 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-HF2388-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF2395",
+   "title": "Mental health treatment for communities of color funding provided, and money appropriated.",
+   "role": "cosponsor",
+   "date": "2017-03-13",
+   "url": "https://legiscan.com/MN/bill/HF2395/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF2395-2017"
   },
   {
    "state": "MN",
@@ -2352,6 +3065,19 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF1723",
+   "title": "Prenatal care access disparity study and report required, and money appropriated.",
+   "role": "cosponsor",
+   "date": "2017-02-27",
+   "url": "https://legiscan.com/MN/bill/HF1723/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF1723-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2017",
    "identifier": "HF 1778",
@@ -2495,6 +3221,26 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF1180",
+   "title": "Hands free cell phone use while driving mandated.",
+   "role": "cosponsor",
+   "date": "2017-02-13",
+   "url": "https://legiscan.com/MN/bill/HF1180/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-16",
+     "motion": "House: Suspension of Rules",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "MN-HF1180-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2017",
    "identifier": "HF 973",
@@ -2544,6 +3290,91 @@
    "source": "Open States",
    "votes": [],
    "key": "MN-HF756-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF869",
+   "title": "Social Security benefit subtraction allowed.",
+   "role": "cosponsor",
+   "date": "2017-02-06",
+   "url": "https://legiscan.com/MN/bill/HF869/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF869-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF 13",
+   "title": "Incorporator and director powers and duties modified, mergers and conversions regulated, and definitions modified.",
+   "role": null,
+   "date": "2017-02-02",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0013&ssn=0&y=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-02",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF13-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF770",
+   "title": "Direct injectable drug medical assistance reimbursement provisions modified.",
+   "role": "cosponsor",
+   "date": "2017-02-02",
+   "url": "https://legiscan.com/MN/bill/HF770/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF770-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF699",
+   "title": "Golden Valley; Highway 55 and Douglas Drive intersection improvement funding provided, bonds issued, and money appropriated.",
+   "role": "sponsor",
+   "date": "2017-02-01",
+   "url": "https://legiscan.com/MN/bill/HF699/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF699-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF727",
+   "title": "Chemicals of high concern in children's products regulated.",
+   "role": "cosponsor",
+   "date": "2017-02-01",
+   "url": "https://legiscan.com/MN/bill/HF727/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF727-2017"
+  },
+  {
+   "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF728",
+   "title": "Veterans support funding provided including support for domestic abuse prevention, mental health services, chemical abuse treatment, veterans homelessness prevention, compensation to honor guards, and veterans courts; veterans nursing home tax credit provided; and money appropriated.",
+   "role": "cosponsor",
+   "date": "2017-02-01",
+   "url": "https://legiscan.com/MN/bill/HF728/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF728-2017"
   },
   {
    "state": "MN",
@@ -2625,6 +3456,19 @@
   },
   {
    "state": "MN",
+   "session": "90th Legislature 2017-2018",
+   "year": "2017",
+   "identifier": "HF414",
+   "title": "Valuation exclusion for improvements to homestead and commercial-industrial property authorized.",
+   "role": "cosponsor",
+   "date": "2017-01-23",
+   "url": "https://legiscan.com/MN/bill/HF414/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF414-2017"
+  },
+  {
+   "state": "MN",
    "session": "2017-2018",
    "year": "2017",
    "identifier": "HF 475",
@@ -2651,52 +3495,6 @@
   },
   {
    "state": "MN",
-   "session": "2017-2018",
-   "year": "2017",
-   "identifier": "HF 121",
-   "title": "Patients with kidney disease or kidney failure treated with kidney dialysis allowed to enroll in the patient registry for use of medical cannabis.",
-   "role": "cosponsor",
-   "date": "2017-01-11",
-   "url": "https://openstates.org/mn/bills/2017-2018/HF121/",
-   "source": "Open States",
-   "votes": [],
-   "key": "MN-HF121-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "HF1180",
-   "title": "Hands free cell phone use while driving mandated.",
-   "role": "cosponsor",
-   "date": "2017-02-13",
-   "url": "https://legiscan.com/MN/bill/HF1180/2017",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2018-05-16",
-     "motion": "House: Suspension of Rules",
-     "option": "yes",
-     "result": "fail"
-    }
-   ],
-   "key": "MN-HF1180-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "HF1723",
-   "title": "Prenatal care access disparity study and report required, and money appropriated.",
-   "role": "cosponsor",
-   "date": "2017-02-27",
-   "url": "https://legiscan.com/MN/bill/HF1723/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF1723-2017"
-  },
-  {
-   "state": "MN",
    "session": "90th Legislature 2017-2018",
    "year": "2017",
    "identifier": "HF219",
@@ -2710,198 +3508,16 @@
   },
   {
    "state": "MN",
-   "session": "90th Legislature 2017-2018",
+   "session": "2017-2018",
    "year": "2017",
-   "identifier": "HF2395",
-   "title": "Mental health treatment for communities of color funding provided, and money appropriated.",
+   "identifier": "HF 121",
+   "title": "Patients with kidney disease or kidney failure treated with kidney dialysis allowed to enroll in the patient registry for use of medical cannabis.",
    "role": "cosponsor",
-   "date": "2017-03-13",
-   "url": "https://legiscan.com/MN/bill/HF2395/2017",
-   "source": "LegiScan",
+   "date": "2017-01-11",
+   "url": "https://openstates.org/mn/bills/2017-2018/HF121/",
+   "source": "Open States",
    "votes": [],
-   "key": "MN-HF2395-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "HF2450",
-   "title": "Council on Minnesotans of African Heritage grant funding provided, and money appropriated.",
-   "role": "cosponsor",
-   "date": "2017-03-20",
-   "url": "https://legiscan.com/MN/bill/HF2450/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF2450-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "HF2647",
-   "title": "Cleaning product ingredient labeling required.",
-   "role": "sponsor",
-   "date": "2017-05-04",
-   "url": "https://legiscan.com/MN/bill/HF2647/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF2647-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "HF2667",
-   "title": "Chechnya; a resolution urging action to halt the persecution of gay men in Chechnya.",
-   "role": "cosponsor",
-   "date": "2017-05-15",
-   "url": "https://legiscan.com/MN/bill/HF2667/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF2667-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "HF3117",
-   "title": "Grant program to increase student access to licensed library media specialists established, report required, and money appropriated.",
-   "role": "cosponsor",
-   "date": "2018-02-26",
-   "url": "https://legiscan.com/MN/bill/HF3117/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF3117-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "HF3605",
-   "title": "Local community grants to increase child care providers authorized, report required, and money appropriated.",
-   "role": "cosponsor",
-   "date": "2018-03-12",
-   "url": "https://legiscan.com/MN/bill/HF3605/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF3605-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "HF3955",
-   "title": "Vehicle forfeiture expanded in prostitution offenses.",
-   "role": "cosponsor",
-   "date": "2018-03-19",
-   "url": "https://legiscan.com/MN/bill/HF3955/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF3955-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "HF4032",
-   "title": "Greater Minnesota child care facility capital grant program established, grant funding provided, bonds issued, and money appropriated.",
-   "role": "cosponsor",
-   "date": "2018-03-19",
-   "url": "https://legiscan.com/MN/bill/HF4032/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF4032-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "HF414",
-   "title": "Valuation exclusion for improvements to homestead and commercial-industrial property authorized.",
-   "role": "cosponsor",
-   "date": "2017-01-23",
-   "url": "https://legiscan.com/MN/bill/HF414/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF414-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "HF4382",
-   "title": "Special education online system addressing achievement and opportunity gaps provided; special education cross-subsidy, teacher recruitment and retention, school safety, and paraprofessional support funded; report required; and money appropriated.",
-   "role": "cosponsor",
-   "date": "2018-04-12",
-   "url": "https://legiscan.com/MN/bill/HF4382/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF4382-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "HF699",
-   "title": "Golden Valley; Highway 55 and Douglas Drive intersection improvement funding provided, bonds issued, and money appropriated.",
-   "role": "sponsor",
-   "date": "2017-02-01",
-   "url": "https://legiscan.com/MN/bill/HF699/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF699-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "HF727",
-   "title": "Chemicals of high concern in children's products regulated.",
-   "role": "cosponsor",
-   "date": "2017-02-01",
-   "url": "https://legiscan.com/MN/bill/HF727/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF727-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "HF728",
-   "title": "Veterans support funding provided including support for domestic abuse prevention, mental health services, chemical abuse treatment, veterans homelessness prevention, compensation to honor guards, and veterans courts; veterans nursing home tax credit provided; and money appropriated.",
-   "role": "cosponsor",
-   "date": "2017-02-01",
-   "url": "https://legiscan.com/MN/bill/HF728/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF728-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "HF770",
-   "title": "Direct injectable drug medical assistance reimbursement provisions modified.",
-   "role": "cosponsor",
-   "date": "2017-02-02",
-   "url": "https://legiscan.com/MN/bill/HF770/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF770-2017"
-  },
-  {
-   "state": "MN",
-   "session": "90th Legislature 2017-2018",
-   "year": "2017",
-   "identifier": "HF869",
-   "title": "Social Security benefit subtraction allowed.",
-   "role": "cosponsor",
-   "date": "2017-02-06",
-   "url": "https://legiscan.com/MN/bill/HF869/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF869-2017"
+   "key": "MN-HF121-2017"
   },
   {
    "state": "MN",
@@ -2920,300 +3536,755 @@
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF1041",
-   "title": "Decola Ponds and Medicine Lake Road watershed; flood damage reduction measures funding provided, bonds issued, and money appropriated.",
-   "role": "cosponsor",
-   "date": "2015-02-18",
-   "url": "https://legiscan.com/MN/bill/HF1041/2015",
+   "identifier": "HF 3142",
+   "title": "Health carrier required to update website; provisions amended relating to all-payer claims data, statewide trauma system, home care, assisted living, body art, hearing instrument dispensers, and food, beverage, and lodging establishments; Zika virus response activities directed; medical faculty license requirements adopted; medical cannabis program provisions changed; work group established; an appropriation canceled; and money appropriated.",
+   "role": null,
+   "date": "2016-05-22",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF3142&ssn=0&y=2015",
    "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF1041-2015"
+   "votes": [
+    {
+     "date": "2016-05-12",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-22",
+     "motion": "House: Repassage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF3142-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF1276",
-   "title": "Children's product chemicals of high concern regulated.",
-   "role": "cosponsor",
-   "date": "2015-02-26",
-   "url": "https://legiscan.com/MN/bill/HF1276/2015",
+   "identifier": "SF 1111",
+   "title": "School bus flagger motor vehicle driver stop requirement; bus passenger seat belt violations application to bus driver prohibition",
+   "role": null,
+   "date": "2016-05-21",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1111&ssn=0&y=2015",
    "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF1276-2015"
+   "votes": [
+    {
+     "date": "2016-05-13",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-21",
+     "motion": "House: Repassage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF1111-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF1620",
-   "title": "Conversion therapy with children or vulnerable adults prohibited, and medical assistance coverage for conversion therapy prohibited.",
-   "role": "cosponsor",
-   "date": "2015-03-09",
-   "url": "https://legiscan.com/MN/bill/HF1620/2015",
+   "identifier": "SF 2527",
+   "title": "Outdoor heritage fund and clean water fund appropriations and prior appropriations modifications; Lessard-Sams outdoor heritage council provisions modifications; White Bear Lake augmentation authorization; legacy fund provisions modifications; prior arts and cultural heritage appropriations modifications",
+   "role": null,
+   "date": "2016-05-21",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2527&ssn=0&y=2015",
    "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF1620-2015"
+   "votes": [
+    {
+     "date": "2016-05-09",
+     "motion": "House: Passage",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-21",
+     "motion": "House: Repassage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF2527-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF2045",
-   "title": "Student support service personnel grant program established, postsecondary institution grant program established, and money appropriated.",
-   "role": "cosponsor",
-   "date": "2015-03-19",
-   "url": "https://legiscan.com/MN/bill/HF2045/2015",
+   "identifier": "SF 3208",
+   "title": "Legislative task force on access to affordable child care establishment",
+   "role": null,
+   "date": "2016-05-21",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3208&ssn=0&y=2015",
    "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF2045-2015"
+   "votes": [
+    {
+     "date": "2016-05-21",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF3208-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF2166",
-   "title": "Organ harvesting; a resolution expressing concern over reports of forced organ harvesting from prisoners for their spiritual beliefs and other minority groups in the People's Republic of China.",
-   "role": "cosponsor",
-   "date": "2015-04-07",
-   "url": "https://legiscan.com/MN/bill/HF2166/2015",
+   "identifier": "SF 498",
+   "title": "Portable recording system (body camera) data classification, destruction and regulation; legislative auditor review requirement",
+   "role": null,
+   "date": "2016-05-21",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0498&ssn=0&y=2015",
    "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF2166-2015"
+   "votes": [
+    {
+     "date": "2016-05-16",
+     "motion": "House: Passage",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-21",
+     "motion": "House: Repassage",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF498-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF2346",
-   "title": "St. Louis Park; Perspectives Family Center facility expansion and renovation funding provided, bonds issued, and money appropriated.",
+   "identifier": "HF3482",
+   "title": "Identity theft crimes statute of limitations extended.",
    "role": "cosponsor",
-   "date": "2015-05-15",
-   "url": "https://legiscan.com/MN/bill/HF2346/2015",
+   "date": "2016-05-20",
+   "url": "https://legiscan.com/MN/bill/HF3482/2015",
    "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF2346-2015"
+   "votes": [
+    {
+     "date": "2016-05-02",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-12",
+     "motion": "House: Repassage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF3482-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF2448",
-   "title": "State fund to pay for unreimbursed special education costs created, tuition bill-backs to the resident school district eliminated, special education excess cost aid increased, and money appropriated.",
-   "role": "cosponsor",
-   "date": "2016-03-08",
-   "url": "https://legiscan.com/MN/bill/HF2448/2015",
+   "identifier": "HF 3585",
+   "title": "Labor agreements and compensation plans ratified, affirmative approval required before interim implementation of state employee collective bargaining agreements, exclusive representatives prohibited from requiring political contributions, and open meetings required.",
+   "role": null,
+   "date": "2016-05-20",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF3585&ssn=0&y=2015",
    "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF2448-2015"
+   "votes": [
+    {
+     "date": "2016-05-20",
+     "motion": "House: Passage",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF3585-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF2672",
-   "title": "Medically necessary gender dysphoria and prescribed drugs for treatment of gender dysphoria medical assistance coverage required.",
-   "role": "cosponsor",
-   "date": "2016-03-08",
-   "url": "https://legiscan.com/MN/bill/HF2672/2015",
+   "identifier": "SF 2414",
+   "title": "Long-term care ombudsman office, chemical and mental health treatment services, and miscellaneous policy provisions modifications; psychologists duty to warn extension to postdegree supervised students, alcohol and drug counseling practicum students and postdegree professional practice and to students and interns practicing marriage and family therapy under supervision; durable medical equipment medical assistance (MA) payment rate modification; Minnesota eligibility system executive steering committee establishment",
+   "role": null,
+   "date": "2016-05-20",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2414&ssn=0&y=2015",
    "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF2672-2015"
+   "votes": [
+    {
+     "date": "2016-05-20",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF2414-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF2704",
-   "title": "Vehicle forfeiture provisions modified to include more than one owner of a vehicle.",
-   "role": "cosponsor",
-   "date": "2016-03-08",
-   "url": "https://legiscan.com/MN/bill/HF2704/2015",
+   "identifier": "SF 3481",
+   "title": "Controlled substance crimes thresholds modifications; marijuana plants and controlled substance trace amounts possession new offenses creation; lower level controlled substance crimes mandatory minimum sentences elimination; community justice reinvestment account establishment; appropriation",
+   "role": null,
+   "date": "2016-05-20",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3481&ssn=0&y=2015",
    "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF2704-2015"
+   "votes": [
+    {
+     "date": "2016-05-20",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF3481-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF2717",
-   "title": "Chemicals of high concern in children's products regulated.",
-   "role": "cosponsor",
-   "date": "2016-03-08",
-   "url": "https://legiscan.com/MN/bill/HF2717/2015",
+   "identifier": "SF 3589",
+   "title": "REAL ID Act requirements authorization, implementation, limitation, and appropriation; resident lifetime game and fish license information driver's license or state ID care placement authorization; New Brighton driver's license agent",
+   "role": null,
+   "date": "2016-05-17",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3589&ssn=0&y=2015",
    "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF2717-2015"
+   "votes": [
+    {
+     "date": "2016-05-17",
+     "motion": "House: Passage",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF3589-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF2805",
-   "title": "Grow Your Own teacher residency pilot program established, and money appropriated.",
-   "role": "cosponsor",
-   "date": "2016-03-10",
-   "url": "https://legiscan.com/MN/bill/HF2805/2015",
+   "identifier": "HF 2294",
+   "title": "Marriage license five-day waiting period eliminated.",
+   "role": null,
+   "date": "2016-05-13",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF2294&ssn=0&y=2015",
    "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF2805-2015"
+   "votes": [
+    {
+     "date": "2016-05-13",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF2294-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF2811",
-   "title": "Head Start waiting lists fully funded, report required, and money appropriated.",
-   "role": "cosponsor",
-   "date": "2016-03-10",
-   "url": "https://legiscan.com/MN/bill/HF2811/2015",
+   "identifier": "SF 2548",
+   "title": "90-day supply of prescription drug dispensed by pharmacist authorization",
+   "role": null,
+   "date": "2016-05-13",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2548&ssn=0&y=2015",
    "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF2811-2015"
+   "votes": [
+    {
+     "date": "2016-05-13",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF2548-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF2895",
-   "title": "State and local jail and prison inmates required to be housed in publicly owned and operated jails and prisons, and state and county contracting with private prisons prohibited.",
-   "role": "cosponsor",
-   "date": "2016-03-10",
-   "url": "https://legiscan.com/MN/bill/HF2895/2015",
+   "identifier": "HF 1372",
+   "title": "Animal care trusts provided, probate provisions modified, Revised Uniform Fiduciary Access to Digital Assets Act enacted and related statute references updated, receivership and assignment provisions clarified, short form of assignment provided for recording with a deed to transfer real property, fees clarified, and other business organization clarifying changes made.",
+   "role": null,
+   "date": "2016-05-12",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1372&ssn=0&y=2015",
    "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF2895-2015"
+   "votes": [
+    {
+     "date": "2016-05-12",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-HF1372-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF2897",
-   "title": "Firearm transfer criminal background check required, and transfers excepted.",
+   "identifier": "HF4005",
+   "title": "Minimum wage increase phase-in provided, low income workers enabled to meet basic needs, working family tax credit increased, increased child care assistance provided to all low income workers, Minnesota emergency employment development program reestablished, welfare costs to taxpayers reduced, rulemaking authorized, and money appropriated.",
    "role": "cosponsor",
-   "date": "2016-03-10",
-   "url": "https://legiscan.com/MN/bill/HF2897/2015",
+   "date": "2016-05-12",
+   "url": "https://legiscan.com/MN/bill/HF4005/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF2897-2015"
+   "key": "MN-HF4005-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF2928",
-   "title": "Felony-level assaults motivated by bias maximum penalty increased.",
-   "role": "cosponsor",
-   "date": "2016-03-10",
-   "url": "https://legiscan.com/MN/bill/HF2928/2015",
+   "identifier": "SF 2426",
+   "title": "Inmate mental health treatment co-payment exclusion",
+   "role": null,
+   "date": "2016-05-11",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2426&ssn=0&y=2015",
    "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF2928-2015"
+   "votes": [
+    {
+     "date": "2016-05-11",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF2426-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF2963",
-   "title": "Family and medical leave benefit insurance program established, wage tax imposed, rulemaking authorized, account created, and money appropriated.",
-   "role": "cosponsor",
-   "date": "2016-03-14",
-   "url": "https://legiscan.com/MN/bill/HF2963/2015",
+   "identifier": "SF 2555",
+   "title": "Temporary family health care dwellings zoning regulation; temporary dwelling permits establishment",
+   "role": null,
+   "date": "2016-05-11",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2555&ssn=0&y=2015",
    "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF2963-2015"
+   "votes": [
+    {
+     "date": "2016-05-11",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF2555-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3060",
-   "title": "Medical assistance and MinnesotaCare continuous eligibility created.",
+   "identifier": "HF3995",
+   "title": "Driver education program access expanded for low income students, driver education work group established, report required, and money appropriated.",
    "role": "cosponsor",
-   "date": "2016-03-14",
-   "url": "https://legiscan.com/MN/bill/HF3060/2015",
+   "date": "2016-05-09",
+   "url": "https://legiscan.com/MN/bill/HF3995/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3060-2015"
+   "key": "MN-HF3995-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3091",
-   "title": "St. Louis Park; Wooddale Avenue light rail transit station funding provided, bonds issued, and money appropriated.",
-   "role": "cosponsor",
-   "date": "2016-03-14",
-   "url": "https://legiscan.com/MN/bill/HF3091/2015",
+   "identifier": "SF 2498",
+   "title": "Co-occurring mental health and chemical dependency disorders screening modification",
+   "role": null,
+   "date": "2016-05-09",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2498&ssn=0&y=2015",
    "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF3091-2015"
+   "votes": [
+    {
+     "date": "2016-05-09",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF2498-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3092",
-   "title": "St. Louis Park; Beltline Boulevard light rail transit station funding provided, bonds issued, and money appropriated.",
-   "role": "cosponsor",
-   "date": "2016-03-14",
-   "url": "https://legiscan.com/MN/bill/HF3092/2015",
+   "identifier": "SF 2869",
+   "title": "Debt settlement services tax debt inclusion authorization",
+   "role": null,
+   "date": "2016-05-05",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2869&ssn=0&y=2015",
    "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF3092-2015"
+   "votes": [
+    {
+     "date": "2016-05-05",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF2869-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3093",
-   "title": "St. Louis Park; Louisiana Avenue rail transit station funding provided, bonds issued, and money appropriated.",
-   "role": "cosponsor",
-   "date": "2016-03-14",
-   "url": "https://legiscan.com/MN/bill/HF3093/2015",
+   "identifier": "SF 2896",
+   "title": "Child foster care providers foster care, mental health and fetal alcohol spectrum disorder training requirement",
+   "role": null,
+   "date": "2016-05-05",
+   "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2896&ssn=0&y=2015",
    "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF3093-2015"
+   "votes": [
+    {
+     "date": "2016-05-05",
+     "motion": "House: Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MN-SF2896-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3094",
-   "title": "St. Louis Park; noise barrier 2011 appropriation modified.",
+   "identifier": "HF3981",
+   "title": "Metropolitan Airports Commission required to regulate transportation network companies the same as taxicabs.",
    "role": "cosponsor",
-   "date": "2016-03-14",
-   "url": "https://legiscan.com/MN/bill/HF3094/2015",
+   "date": "2016-05-02",
+   "url": "https://legiscan.com/MN/bill/HF3981/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3094-2015"
+   "key": "MN-HF3981-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3095",
-   "title": "St. Louis Park; noise barrier 2011 appropriation modified.",
+   "identifier": "HF3962",
+   "title": "Meatpacking worker terms clarified, and notification in languages other than English and Spanish provided.",
    "role": "cosponsor",
-   "date": "2016-03-14",
-   "url": "https://legiscan.com/MN/bill/HF3095/2015",
+   "date": "2016-04-25",
+   "url": "https://legiscan.com/MN/bill/HF3962/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3095-2015"
+   "key": "MN-HF3962-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3100",
-   "title": "Affirmative consent standards in campus sexual assault policies required, sexual violence grant program established, consent curriculum development funding provided, sexual violence prevention grant funding provided, and money appropriated.",
+   "identifier": "HF3936",
+   "title": "Peace officer initiated use of force cases required to be prosecuted by a special prosecutor, Special Prosecution Board and special prosecutorial office established, grand jury use in peace officer initiated use of force cases prohibited, and money appropriated.",
    "role": "cosponsor",
-   "date": "2016-03-14",
-   "url": "https://legiscan.com/MN/bill/HF3100/2015",
+   "date": "2016-04-15",
+   "url": "https://legiscan.com/MN/bill/HF3936/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3100-2015"
+   "key": "MN-HF3936-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3937",
+   "title": "Children's mental health grant funding provided, and money appropriated.",
+   "role": "cosponsor",
+   "date": "2016-04-15",
+   "url": "https://legiscan.com/MN/bill/HF3937/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3937-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3887",
+   "title": "Capitol complex child care facility construction and operation funding provided, bonds issued, and money appropriated.",
+   "role": "sponsor",
+   "date": "2016-04-11",
+   "url": "https://legiscan.com/MN/bill/HF3887/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3887-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3738",
+   "title": "Intermediate care facilities for persons with developmental disabilities and home and community based service provider reimbursement rates modified.",
+   "role": "cosponsor",
+   "date": "2016-03-31",
+   "url": "https://legiscan.com/MN/bill/HF3738/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3738-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3701",
+   "title": "Regional American Indian contextualized adult basic education and career development program provided, and money appropriated.",
+   "role": "cosponsor",
+   "date": "2016-03-30",
+   "url": "https://legiscan.com/MN/bill/HF3701/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3701-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3640",
+   "title": "Child care provider requirements review by human services commissioner required, and report required.",
+   "role": "sponsor",
+   "date": "2016-03-29",
+   "url": "https://legiscan.com/MN/bill/HF3640/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3640-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3641",
+   "title": "Perpich Center for Arts Education asset preservation and predesign work funding provided, bonds issued, and money appropriated.",
+   "role": "sponsor",
+   "date": "2016-03-29",
+   "url": "https://legiscan.com/MN/bill/HF3641/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3641-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3648",
+   "title": "Electronic incapacitation cuff use in persons who are in custody or for a criminal offense prohibited, and penalties provided.",
+   "role": "cosponsor",
+   "date": "2016-03-29",
+   "url": "https://legiscan.com/MN/bill/HF3648/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3648-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3694",
+   "title": "Fossil fuel divestment report mandated.",
+   "role": "cosponsor",
+   "date": "2016-03-29",
+   "url": "https://legiscan.com/MN/bill/HF3694/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3694-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3564",
+   "title": "Guardian ad litem duties and responsibilities in custody and dissolution proceedings amended.",
+   "role": "cosponsor",
+   "date": "2016-03-24",
+   "url": "https://legiscan.com/MN/bill/HF3564/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3564-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3529",
+   "title": "Adult basic education revenue for innovative programs funding increased, and money appropriated.",
+   "role": "cosponsor",
+   "date": "2016-03-23",
+   "url": "https://legiscan.com/MN/bill/HF3529/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3529-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3380",
+   "title": "Golden Valley; Douglas Drive and Highway 55 intersection improvement funding provided, bonds issued, and money appropriated.",
+   "role": "sponsor",
+   "date": "2016-03-21",
+   "url": "https://legiscan.com/MN/bill/HF3380/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3380-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3381",
+   "title": "Golden Valley; community center funding provided, bonds issued, and money appropriated.",
+   "role": "sponsor",
+   "date": "2016-03-21",
+   "url": "https://legiscan.com/MN/bill/HF3381/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3381-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3386",
+   "title": "Innovative adult basic education program grants provided, and money appropriated.",
+   "role": "sponsor",
+   "date": "2016-03-21",
+   "url": "https://legiscan.com/MN/bill/HF3386/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3386-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3390",
+   "title": "Veterans support including support for domestic abuse prevention, mental health services, chemical abuse treatment, veterans homelessness prevention, compensation to honor guards, and veterans courts funding provided; veterans nursing home tax credit provided; and money appropriated.",
+   "role": "cosponsor",
+   "date": "2016-03-21",
+   "url": "https://legiscan.com/MN/bill/HF3390/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3390-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3435",
+   "title": "Child care business start-up manual, grants to promote child care business start-up and expansion provided, report required, and money appropriated.",
+   "role": "cosponsor",
+   "date": "2016-03-21",
+   "url": "https://legiscan.com/MN/bill/HF3435/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3435-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3436",
+   "title": "Child care legislative task force created, and report to legislature and governor required.",
+   "role": "cosponsor",
+   "date": "2016-03-21",
+   "url": "https://legiscan.com/MN/bill/HF3436/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3436-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3437",
+   "title": "Family child care licensors oversight and training required, and training curriculum development required.",
+   "role": "sponsor",
+   "date": "2016-03-21",
+   "url": "https://legiscan.com/MN/bill/HF3437/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3437-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3452",
+   "title": "MinneK voluntary prekindergarten program created, age range for early learning scholarships expanded, Head Start waiting list eliminated, education grants and loan forgiveness for prospective early education teachers created, early childhood learning and child protection facilities funding provided, report required, bonds issued, and money appropriated.",
+   "role": "cosponsor",
+   "date": "2016-03-21",
+   "url": "https://legiscan.com/MN/bill/HF3452/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3452-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3259",
+   "title": "Glass-Steagall Act; a resolution memorializing congress to support efforts to reinstate the separation of commercial and investment banking functions in effect under the Glass-Steagall Act and supporting H.R. No. 381.",
+   "role": "cosponsor",
+   "date": "2016-03-17",
+   "url": "https://legiscan.com/MN/bill/HF3259/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3259-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3286",
+   "title": "Child care assistance program reimbursement rates modified.",
+   "role": "sponsor",
+   "date": "2016-03-17",
+   "url": "https://legiscan.com/MN/bill/HF3286/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3286-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3305",
+   "title": "Child foster care provider training required.",
+   "role": "cosponsor",
+   "date": "2016-03-17",
+   "url": "https://legiscan.com/MN/bill/HF3305/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3305-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3340",
+   "title": "Collaborative urban educator program modified to increase the number of teachers of color in Minnesota schools, and money appropriated.",
+   "role": "cosponsor",
+   "date": "2016-03-17",
+   "url": "https://legiscan.com/MN/bill/HF3340/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3340-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF3344",
+   "title": "Civil right to vote of an individual restored upon release from incarceration or upon sentencing if no incarceration is imposed, notice required, and county attorney obligation to promptly investigate voter registration and eligibility repealed.",
+   "role": "cosponsor",
+   "date": "2016-03-17",
+   "url": "https://legiscan.com/MN/bill/HF3344/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF3344-2015"
   },
   {
    "state": "MN",
@@ -3336,404 +4407,300 @@
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3259",
-   "title": "Glass-Steagall Act; a resolution memorializing congress to support efforts to reinstate the separation of commercial and investment banking functions in effect under the Glass-Steagall Act and supporting H.R. No. 381.",
+   "identifier": "HF2963",
+   "title": "Family and medical leave benefit insurance program established, wage tax imposed, rulemaking authorized, account created, and money appropriated.",
    "role": "cosponsor",
-   "date": "2016-03-17",
-   "url": "https://legiscan.com/MN/bill/HF3259/2015",
+   "date": "2016-03-14",
+   "url": "https://legiscan.com/MN/bill/HF2963/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3259-2015"
+   "key": "MN-HF2963-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3286",
-   "title": "Child care assistance program reimbursement rates modified.",
-   "role": "sponsor",
-   "date": "2016-03-17",
-   "url": "https://legiscan.com/MN/bill/HF3286/2015",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF3286-2015"
-  },
-  {
-   "state": "MN",
-   "session": "89th Legislature 2015-2016",
-   "year": "2015",
-   "identifier": "HF3305",
-   "title": "Child foster care provider training required.",
+   "identifier": "HF3060",
+   "title": "Medical assistance and MinnesotaCare continuous eligibility created.",
    "role": "cosponsor",
-   "date": "2016-03-17",
-   "url": "https://legiscan.com/MN/bill/HF3305/2015",
+   "date": "2016-03-14",
+   "url": "https://legiscan.com/MN/bill/HF3060/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3305-2015"
+   "key": "MN-HF3060-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3340",
-   "title": "Collaborative urban educator program modified to increase the number of teachers of color in Minnesota schools, and money appropriated.",
+   "identifier": "HF3091",
+   "title": "St. Louis Park; Wooddale Avenue light rail transit station funding provided, bonds issued, and money appropriated.",
    "role": "cosponsor",
-   "date": "2016-03-17",
-   "url": "https://legiscan.com/MN/bill/HF3340/2015",
+   "date": "2016-03-14",
+   "url": "https://legiscan.com/MN/bill/HF3091/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3340-2015"
+   "key": "MN-HF3091-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3344",
-   "title": "Civil right to vote of an individual restored upon release from incarceration or upon sentencing if no incarceration is imposed, notice required, and county attorney obligation to promptly investigate voter registration and eligibility repealed.",
+   "identifier": "HF3092",
+   "title": "St. Louis Park; Beltline Boulevard light rail transit station funding provided, bonds issued, and money appropriated.",
    "role": "cosponsor",
-   "date": "2016-03-17",
-   "url": "https://legiscan.com/MN/bill/HF3344/2015",
+   "date": "2016-03-14",
+   "url": "https://legiscan.com/MN/bill/HF3092/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3344-2015"
+   "key": "MN-HF3092-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3380",
-   "title": "Golden Valley; Douglas Drive and Highway 55 intersection improvement funding provided, bonds issued, and money appropriated.",
-   "role": "sponsor",
-   "date": "2016-03-21",
-   "url": "https://legiscan.com/MN/bill/HF3380/2015",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF3380-2015"
-  },
-  {
-   "state": "MN",
-   "session": "89th Legislature 2015-2016",
-   "year": "2015",
-   "identifier": "HF3381",
-   "title": "Golden Valley; community center funding provided, bonds issued, and money appropriated.",
-   "role": "sponsor",
-   "date": "2016-03-21",
-   "url": "https://legiscan.com/MN/bill/HF3381/2015",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF3381-2015"
-  },
-  {
-   "state": "MN",
-   "session": "89th Legislature 2015-2016",
-   "year": "2015",
-   "identifier": "HF3386",
-   "title": "Innovative adult basic education program grants provided, and money appropriated.",
-   "role": "sponsor",
-   "date": "2016-03-21",
-   "url": "https://legiscan.com/MN/bill/HF3386/2015",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF3386-2015"
-  },
-  {
-   "state": "MN",
-   "session": "89th Legislature 2015-2016",
-   "year": "2015",
-   "identifier": "HF3390",
-   "title": "Veterans support including support for domestic abuse prevention, mental health services, chemical abuse treatment, veterans homelessness prevention, compensation to honor guards, and veterans courts funding provided; veterans nursing home tax credit provided; and money appropriated.",
+   "identifier": "HF3093",
+   "title": "St. Louis Park; Louisiana Avenue rail transit station funding provided, bonds issued, and money appropriated.",
    "role": "cosponsor",
-   "date": "2016-03-21",
-   "url": "https://legiscan.com/MN/bill/HF3390/2015",
+   "date": "2016-03-14",
+   "url": "https://legiscan.com/MN/bill/HF3093/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3390-2015"
+   "key": "MN-HF3093-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3435",
-   "title": "Child care business start-up manual, grants to promote child care business start-up and expansion provided, report required, and money appropriated.",
+   "identifier": "HF3094",
+   "title": "St. Louis Park; noise barrier 2011 appropriation modified.",
    "role": "cosponsor",
-   "date": "2016-03-21",
-   "url": "https://legiscan.com/MN/bill/HF3435/2015",
+   "date": "2016-03-14",
+   "url": "https://legiscan.com/MN/bill/HF3094/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3435-2015"
+   "key": "MN-HF3094-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3436",
-   "title": "Child care legislative task force created, and report to legislature and governor required.",
+   "identifier": "HF3095",
+   "title": "St. Louis Park; noise barrier 2011 appropriation modified.",
    "role": "cosponsor",
-   "date": "2016-03-21",
-   "url": "https://legiscan.com/MN/bill/HF3436/2015",
+   "date": "2016-03-14",
+   "url": "https://legiscan.com/MN/bill/HF3095/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3436-2015"
+   "key": "MN-HF3095-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3437",
-   "title": "Family child care licensors oversight and training required, and training curriculum development required.",
-   "role": "sponsor",
-   "date": "2016-03-21",
-   "url": "https://legiscan.com/MN/bill/HF3437/2015",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF3437-2015"
-  },
-  {
-   "state": "MN",
-   "session": "89th Legislature 2015-2016",
-   "year": "2015",
-   "identifier": "HF3452",
-   "title": "MinneK voluntary prekindergarten program created, age range for early learning scholarships expanded, Head Start waiting list eliminated, education grants and loan forgiveness for prospective early education teachers created, early childhood learning and child protection facilities funding provided, report required, bonds issued, and money appropriated.",
+   "identifier": "HF3100",
+   "title": "Affirmative consent standards in campus sexual assault policies required, sexual violence grant program established, consent curriculum development funding provided, sexual violence prevention grant funding provided, and money appropriated.",
    "role": "cosponsor",
-   "date": "2016-03-21",
-   "url": "https://legiscan.com/MN/bill/HF3452/2015",
+   "date": "2016-03-14",
+   "url": "https://legiscan.com/MN/bill/HF3100/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3452-2015"
+   "key": "MN-HF3100-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3482",
-   "title": "Identity theft crimes statute of limitations extended.",
+   "identifier": "HF2805",
+   "title": "Grow Your Own teacher residency pilot program established, and money appropriated.",
    "role": "cosponsor",
-   "date": "2016-05-20",
-   "url": "https://legiscan.com/MN/bill/HF3482/2015",
+   "date": "2016-03-10",
+   "url": "https://legiscan.com/MN/bill/HF2805/2015",
    "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2016-05-02",
-     "motion": "House: Passage",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2016-05-12",
-     "motion": "House: Repassage",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MN-HF3482-2015"
+   "votes": [],
+   "key": "MN-HF2805-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3529",
-   "title": "Adult basic education revenue for innovative programs funding increased, and money appropriated.",
+   "identifier": "HF2811",
+   "title": "Head Start waiting lists fully funded, report required, and money appropriated.",
    "role": "cosponsor",
-   "date": "2016-03-23",
-   "url": "https://legiscan.com/MN/bill/HF3529/2015",
+   "date": "2016-03-10",
+   "url": "https://legiscan.com/MN/bill/HF2811/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3529-2015"
+   "key": "MN-HF2811-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3564",
-   "title": "Guardian ad litem duties and responsibilities in custody and dissolution proceedings amended.",
+   "identifier": "HF2895",
+   "title": "State and local jail and prison inmates required to be housed in publicly owned and operated jails and prisons, and state and county contracting with private prisons prohibited.",
    "role": "cosponsor",
-   "date": "2016-03-24",
-   "url": "https://legiscan.com/MN/bill/HF3564/2015",
+   "date": "2016-03-10",
+   "url": "https://legiscan.com/MN/bill/HF2895/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3564-2015"
+   "key": "MN-HF2895-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3640",
-   "title": "Child care provider requirements review by human services commissioner required, and report required.",
-   "role": "sponsor",
-   "date": "2016-03-29",
-   "url": "https://legiscan.com/MN/bill/HF3640/2015",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF3640-2015"
-  },
-  {
-   "state": "MN",
-   "session": "89th Legislature 2015-2016",
-   "year": "2015",
-   "identifier": "HF3641",
-   "title": "Perpich Center for Arts Education asset preservation and predesign work funding provided, bonds issued, and money appropriated.",
-   "role": "sponsor",
-   "date": "2016-03-29",
-   "url": "https://legiscan.com/MN/bill/HF3641/2015",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF3641-2015"
-  },
-  {
-   "state": "MN",
-   "session": "89th Legislature 2015-2016",
-   "year": "2015",
-   "identifier": "HF3648",
-   "title": "Electronic incapacitation cuff use in persons who are in custody or for a criminal offense prohibited, and penalties provided.",
+   "identifier": "HF2897",
+   "title": "Firearm transfer criminal background check required, and transfers excepted.",
    "role": "cosponsor",
-   "date": "2016-03-29",
-   "url": "https://legiscan.com/MN/bill/HF3648/2015",
+   "date": "2016-03-10",
+   "url": "https://legiscan.com/MN/bill/HF2897/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3648-2015"
+   "key": "MN-HF2897-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3694",
-   "title": "Fossil fuel divestment report mandated.",
+   "identifier": "HF2928",
+   "title": "Felony-level assaults motivated by bias maximum penalty increased.",
    "role": "cosponsor",
-   "date": "2016-03-29",
-   "url": "https://legiscan.com/MN/bill/HF3694/2015",
+   "date": "2016-03-10",
+   "url": "https://legiscan.com/MN/bill/HF2928/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3694-2015"
+   "key": "MN-HF2928-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3701",
-   "title": "Regional American Indian contextualized adult basic education and career development program provided, and money appropriated.",
+   "identifier": "HF2448",
+   "title": "State fund to pay for unreimbursed special education costs created, tuition bill-backs to the resident school district eliminated, special education excess cost aid increased, and money appropriated.",
    "role": "cosponsor",
-   "date": "2016-03-30",
-   "url": "https://legiscan.com/MN/bill/HF3701/2015",
+   "date": "2016-03-08",
+   "url": "https://legiscan.com/MN/bill/HF2448/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3701-2015"
+   "key": "MN-HF2448-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3738",
-   "title": "Intermediate care facilities for persons with developmental disabilities and home and community based service provider reimbursement rates modified.",
+   "identifier": "HF2672",
+   "title": "Medically necessary gender dysphoria and prescribed drugs for treatment of gender dysphoria medical assistance coverage required.",
    "role": "cosponsor",
-   "date": "2016-03-31",
-   "url": "https://legiscan.com/MN/bill/HF3738/2015",
+   "date": "2016-03-08",
+   "url": "https://legiscan.com/MN/bill/HF2672/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3738-2015"
+   "key": "MN-HF2672-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3887",
-   "title": "Capitol complex child care facility construction and operation funding provided, bonds issued, and money appropriated.",
-   "role": "sponsor",
-   "date": "2016-04-11",
-   "url": "https://legiscan.com/MN/bill/HF3887/2015",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MN-HF3887-2015"
-  },
-  {
-   "state": "MN",
-   "session": "89th Legislature 2015-2016",
-   "year": "2015",
-   "identifier": "HF3936",
-   "title": "Peace officer initiated use of force cases required to be prosecuted by a special prosecutor, Special Prosecution Board and special prosecutorial office established, grand jury use in peace officer initiated use of force cases prohibited, and money appropriated.",
+   "identifier": "HF2704",
+   "title": "Vehicle forfeiture provisions modified to include more than one owner of a vehicle.",
    "role": "cosponsor",
-   "date": "2016-04-15",
-   "url": "https://legiscan.com/MN/bill/HF3936/2015",
+   "date": "2016-03-08",
+   "url": "https://legiscan.com/MN/bill/HF2704/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3936-2015"
+   "key": "MN-HF2704-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3937",
-   "title": "Children's mental health grant funding provided, and money appropriated.",
+   "identifier": "HF2717",
+   "title": "Chemicals of high concern in children's products regulated.",
    "role": "cosponsor",
-   "date": "2016-04-15",
-   "url": "https://legiscan.com/MN/bill/HF3937/2015",
+   "date": "2016-03-08",
+   "url": "https://legiscan.com/MN/bill/HF2717/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3937-2015"
+   "key": "MN-HF2717-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3962",
-   "title": "Meatpacking worker terms clarified, and notification in languages other than English and Spanish provided.",
+   "identifier": "HF2346",
+   "title": "St. Louis Park; Perspectives Family Center facility expansion and renovation funding provided, bonds issued, and money appropriated.",
    "role": "cosponsor",
-   "date": "2016-04-25",
-   "url": "https://legiscan.com/MN/bill/HF3962/2015",
+   "date": "2015-05-15",
+   "url": "https://legiscan.com/MN/bill/HF2346/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3962-2015"
+   "key": "MN-HF2346-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3981",
-   "title": "Metropolitan Airports Commission required to regulate transportation network companies the same as taxicabs.",
+   "identifier": "HF2166",
+   "title": "Organ harvesting; a resolution expressing concern over reports of forced organ harvesting from prisoners for their spiritual beliefs and other minority groups in the People's Republic of China.",
    "role": "cosponsor",
-   "date": "2016-05-02",
-   "url": "https://legiscan.com/MN/bill/HF3981/2015",
+   "date": "2015-04-07",
+   "url": "https://legiscan.com/MN/bill/HF2166/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3981-2015"
+   "key": "MN-HF2166-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF3995",
-   "title": "Driver education program access expanded for low income students, driver education work group established, report required, and money appropriated.",
+   "identifier": "HF2045",
+   "title": "Student support service personnel grant program established, postsecondary institution grant program established, and money appropriated.",
    "role": "cosponsor",
-   "date": "2016-05-09",
-   "url": "https://legiscan.com/MN/bill/HF3995/2015",
+   "date": "2015-03-19",
+   "url": "https://legiscan.com/MN/bill/HF2045/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF3995-2015"
+   "key": "MN-HF2045-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF4005",
-   "title": "Minimum wage increase phase-in provided, low income workers enabled to meet basic needs, working family tax credit increased, increased child care assistance provided to all low income workers, Minnesota emergency employment development program reestablished, welfare costs to taxpayers reduced, rulemaking authorized, and money appropriated.",
+   "identifier": "HF1620",
+   "title": "Conversion therapy with children or vulnerable adults prohibited, and medical assistance coverage for conversion therapy prohibited.",
    "role": "cosponsor",
-   "date": "2016-05-12",
-   "url": "https://legiscan.com/MN/bill/HF4005/2015",
+   "date": "2015-03-09",
+   "url": "https://legiscan.com/MN/bill/HF1620/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF4005-2015"
+   "key": "MN-HF1620-2015"
   },
   {
    "state": "MN",
    "session": "89th Legislature 2015-2016",
    "year": "2015",
-   "identifier": "HF859",
-   "title": "Minnesota Council on Economic Education grant funding provided, and money appropriated.",
+   "identifier": "HF1276",
+   "title": "Children's product chemicals of high concern regulated.",
    "role": "cosponsor",
-   "date": "2015-02-12",
-   "url": "https://legiscan.com/MN/bill/HF859/2015",
+   "date": "2015-02-26",
+   "url": "https://legiscan.com/MN/bill/HF1276/2015",
    "source": "LegiScan",
    "votes": [],
-   "key": "MN-HF859-2015"
+   "key": "MN-HF1276-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF1041",
+   "title": "Decola Ponds and Medicine Lake Road watershed; flood damage reduction measures funding provided, bonds issued, and money appropriated.",
+   "role": "cosponsor",
+   "date": "2015-02-18",
+   "url": "https://legiscan.com/MN/bill/HF1041/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF1041-2015"
   },
   {
    "state": "MN",
@@ -3747,6 +4714,19 @@
    "source": "LegiScan",
    "votes": [],
    "key": "MN-HF913-2015"
+  },
+  {
+   "state": "MN",
+   "session": "89th Legislature 2015-2016",
+   "year": "2015",
+   "identifier": "HF859",
+   "title": "Minnesota Council on Economic Education grant funding provided, and money appropriated.",
+   "role": "cosponsor",
+   "date": "2015-02-12",
+   "url": "https://legiscan.com/MN/bill/HF859/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MN-HF859-2015"
   }
  ]
 }
