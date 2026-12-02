@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import {DatabaseSync} from 'node:sqlite';
-import {mergeBills,billNumber,stateBillKey,exportStateRecords,datasetBills,fillFromDataset,legiscanFill} from '../scripts/export-state-records.mjs';
+import {mergeBills,billNumber,stateBillKey,exportStateRecords,datasetBills,fillFromDataset,legiscanFill,votedBills,legiscanVotes} from '../scripts/export-state-records.mjs';
 import {billQuestions,billActions,buildStateActs,decidesBill} from '../scripts/state-acts.mjs';
 import {searchTests} from '../scripts/question-statements.mjs';
 import {personStances,stateItems} from '../public/question-scores.js';
@@ -105,4 +105,31 @@ test("LegiScan's datasets fill in a bill listed by number: its title, their role
   assert.deepEqual(out.map(x=>[x.title,x.role]),[['Minimum wage; raise to $15','sponsor'],['Border security; funding','cosponsor']]);
   assert.equal(asked.length,2,'one dataset list and one dataset');
   await legiscanFill([b],{personId:77,get,cacheDir:dir});assert.equal(asked.length,3,'the dataset is kept: only the list is asked again');
+});
+
+test('their votes on other bills on the issue questions: deciding votes only, bills already listed kept once (Dec. 2, 2026)',async()=>{
+  const tests=searchTests({minimum_wage:{any:['minimum wage']}});
+  const Z=zipOf({'IL/2019-2020_101st/bill/SB0001.json':JSON.stringify({bill:{bill_number:'SB0001',title:'Minimum wage; raise to $15',sponsors:[{people_id:9,sponsor_type_id:1}],state_link:'https://ilga.gov/SB1',
+      votes:[{roll_call_id:11,date:'2019-02-07',desc:'Third Reading'},{roll_call_id:12,date:'2019-02-06',desc:'Amendment No. 1 Adopted'}]}}),
+    'IL/2019-2020_101st/bill/HB0040.json':JSON.stringify({bill:{bill_number:'HB0040',title:'Minimum wage; tip credit',votes:[{roll_call_id:13,date:'2019-03-01',desc:'Third Reading'}]}}),
+    'IL/2019-2020_101st/bill/HB0099.json':JSON.stringify({bill:{bill_number:'HB0099',title:'Fishing licenses',votes:[{roll_call_id:14,date:'2019-03-02',desc:'Third Reading'}]}}),
+    'IL/2019-2020_101st/vote/11.json':JSON.stringify({roll_call:{roll_call_id:11,date:'2019-02-07',desc:'Third Reading',passed:1,votes:[{people_id:77,vote_text:'Nay'}]}}),
+    'IL/2019-2020_101st/vote/12.json':JSON.stringify({roll_call:{roll_call_id:12,date:'2019-02-06',desc:'Amendment No. 1 Adopted',passed:1,votes:[{people_id:77,vote_text:'Yea'}]}}),
+    'IL/2019-2020_101st/vote/13.json':JSON.stringify({roll_call:{roll_call_id:13,date:'2019-03-01',desc:'Third Reading',passed:0,votes:[{people_id:77,vote_text:'Yea'}]}}),
+    'IL/2019-2020_101st/vote/14.json':JSON.stringify({roll_call:{roll_call_id:14,date:'2019-03-02',desc:'Third Reading',passed:1,votes:[{people_id:77,vote_text:'Yea'}]}})});
+  const ds=datasetBills(Z),v=votedBills(ds,77,{state:'IL',session:'101st General Assembly',year:'2019',tests});
+  assert.deepEqual(v.map(b=>[b.identifier,b.key,b.role,b.votes.map(x=>[x.option,x.motion])]).sort(),[['HB 40','IL-HB40-2019',null,[['yes','Third Reading']]],['SB 1','IL-SB1-2019',null,[['no','Third Reading']]]],'a no on a bill they didn\'t back; not the amendment, not a bill off the questions');
+  const listed={state:'IL',session:'101st General Assembly',year:'2019',identifier:'HB 40',title:'Minimum wage; tip credit',role:'sponsor',date:'2019-01-10',url:'u',source:'Open States',votes:[]};listed.key=stateBillKey(listed);
+  const get=async url=>/getDatasetList/.test(url)?{datasetlist:[{session_id:1,session_name:'101st General Assembly',year_start:2019,year_end:2020,dataset_hash:'h',access_key:'k'},{session_id:2,session_name:'99th',year_start:2015,year_end:2016,dataset_hash:'h',access_key:'k'}]}:{dataset:{zip:Z.toString('base64')}};
+  const out=await legiscanVotes([listed],{personId:77,state:'IL',years:[2019,2022],get,cacheDir:fs.mkdtempSync(path.join(os.tmpdir(),'lv-')),tests});
+  assert.equal(out.length,2,'HB 40 kept once, SB 1 added');
+  assert.equal(out.find(b=>billNumber(b.identifier)==='HB40').role,'sponsor');assert.deepEqual(out.find(b=>billNumber(b.identifier)==='HB40').votes.map(x=>x.option),['yes'],'and gets its vote');
+  assert.equal(out.find(b=>b.identifier==='SB 1').votes[0].option,'no');
+});
+
+test('a bill tagged once counts for everyone whose record has it (Dec. 2, 2026)',async()=>{
+  const {personTags}=await import('../scripts/state-acts.mjs');
+  const rec={bills:[{key:'TX-HB1-2025'},{key:'TX-HB2-2025'}]};
+  assert.deepEqual(personTags({abortion:[[1,'TX-HB9-2025']]},{'TX-HB1-2025':[['minimum-wage',0]],'TX-HB7-2025':[['abortion',0]]},rec),{abortion:[[1,'TX-HB9-2025']],'minimum-wage':[[0,'TX-HB1-2025']]},'only bills on their record');
+  assert.deepEqual(personTags({'minimum-wage':[[0,'TX-HB1-2025']]},{'TX-HB1-2025':[['minimum-wage',0]]},rec),{'minimum-wage':[[0,'TX-HB1-2025']]},'once');
 });

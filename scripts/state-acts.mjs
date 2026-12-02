@@ -46,6 +46,14 @@ export function billActions(bill,side){
   return out;
 }
 // Checks the tags against the questions and the exported bills; {problems, out} with out as public/question-state.json's people.
+// A person's tags: their own (people) and, since Dec. 2, 2026, each bill tagged once for everyone (bills: {bill key:
+// [[question, side]]}) that's on their record, as {question: [[side, bill key]]}, each bill once per question.
+export function personTags(own,shared,rec){
+  const out={};const add=(q,side,key)=>{const l=(out[q]||=[]);if(!l.some(x=>x[1]===key))l.push([side,key]);};
+  for(const [q,list] of Object.entries(own||{}))for(const [side,key] of list)add(q,side,key);
+  if(shared&&rec)for(const b of rec.bills||[])for(const [q,side] of shared[b.key]||[])add(q,side,b.key);
+  return out;
+}
 export function buildStateActs(tags,{questions,records}){
   const problems=[],out={},qs=new Set(questions.map(q=>q.id));
   for(const [pid,byQ] of Object.entries(tags||{})){
@@ -64,6 +72,19 @@ export function buildStateActs(tags,{questions,records}){
   return {problems,out};
 }
 
+// The profile's copy of a state record (public/state-records/<id>.json, since Dec. 2, 2026), so the bills and votes show
+// without the live refresh: each bill they sponsored or cosponsored, newest first, with only the votes that decide it and
+// the questions it's tagged to (tags: their rows in data/question-state-acts.json). Short keys keep it small:
+// {person, name, built, bills: [{k key, s state, i identifier, y year, t title, r role, d date, u link, v: [[date, yes|no,
+// motion]], q: [[question, side]]}]}.
+export function publicRecord(rec,tags){
+  const byBill={};for(const [q,list] of Object.entries(tags||{}))for(const [side,key] of list)(byBill[key]||=[]).push([q,side]);
+  const bills=(rec.bills||[]).map(b=>{const v=(b.votes||[]).map(x=>[x.date||null,VOTE[String(x.option||'').toLowerCase()],String(x.motion||'').replace(/\s*R[CV]\s*#\s*\d+\s*$/,'')]).filter((x,i,a)=>x[1]&&decidesBill(x[2])&&a.findIndex(y=>y.join('|')===x.join('|'))===i);
+    return {k:b.key,s:b.state,i:b.identifier,y:b.year,t:b.title,r:b.role||null,d:b.date||null,u:b.url||null,...(v.length?{v}:{}),...(byBill[b.key]?{q:byBill[b.key]}:{})};});
+  bills.sort((a,b)=>String(b.d||'').localeCompare(String(a.d||'')));
+  return {person:rec.person,name:rec.name,built:rec.built,bills};
+}
+
 function main(){
   const args=process.argv.slice(2);
   if(args.includes('--queue')){
@@ -71,6 +92,13 @@ function main(){
     const dir=path.join(ROOT,RECORDS),only=args.filter(a=>!a.startsWith('--'));
     const ids=fs.existsSync(dir)?fs.readdirSync(dir).filter(f=>f.endsWith('.json')).map(f=>f.slice(0,-5)).filter(id=>!only.length||only.includes(id)):[];
     if(!ids.length){console.log('No exported state records yet: run npm run state:export on the computer that runs npm start, and push data/state-records/.');return;}
+    // --by-bill: each bill once, with everyone on the site who sponsored, cosponsored or voted on it, for tagging once
+    // under "bills" (since Dec. 2, 2026).
+    if(args.includes('--by-bill')){const by=new Map();
+      for(const id of ids){const r=read(`${RECORDS}/${id}.json`);for(const b of r.bills){const qs=billQuestions(b.title,tests);if(!qs.length)continue;
+        const e=by.get(b.key)||by.set(b.key,{b,qs,who:[]}).get(b.key);e.who.push(`${id} (${[b.role,...(b.votes||[]).filter(v=>decidesBill(v.motion)).map(v=>`voted ${v.option}`)].filter(Boolean).join(', ')||'listed'})`);}}
+      for(const [key,{b,qs,who}] of [...by].sort((x,y)=>y[1].who.length-x[1].who.length||x[0].localeCompare(y[0])))console.log(`${qs.join(',')} | ${key} | ${who.join('; ')} | ${String(b.title||'').slice(0,300)}`);
+      return;}
     for(const id of ids.sort()){
       const r=read(`${RECORDS}/${id}.json`),lines=[];
       for(const b of r.bills){const qs=billQuestions(b.title,tests);if(!qs.length)continue;
@@ -80,12 +108,18 @@ function main(){
     }
     return;
   }
-  const tags=readIf(TAGS)?.people||{};
+  const file=readIf(TAGS)||{},own=file.people||{},shared=file.bills||{},tags={};
+  const ids=new Set([...Object.keys(own),...(Object.keys(shared).length&&fs.existsSync(path.join(ROOT,RECORDS))?fs.readdirSync(path.join(ROOT,RECORDS)).filter(f=>f.endsWith('.json')).map(f=>f.slice(0,-5)):[])]);
+  for(const id of ids){const t=personTags(own[id],shared,readIf(`${RECORDS}/${id}.json`));if(Object.keys(t).length)tags[id]=t;}
   const {problems,out}=buildStateActs(tags,{questions:read('public/questions.json').questions,records:id=>readIf(`${RECORDS}/${id}.json`)});
   if(problems.length){console.error(problems.join('\n'));process.exit(1);}
   fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify({about:'What members-elect, and profiles who served in a state legislature, did there on the alignment questions: {person: {question: [[side, kind (s sponsored, c cosponsored, state a vote), date, bill, link, what they did]]}}. Each bill tagged by hand in data/question-state-acts.json with the side it takes; written by npm run state:acts (scripts/state-acts.mjs). Counted in public/question-scores.js like a member of Congress\'s bills and votes.',
     built:new Date().toISOString().slice(0,10),people:out}));
+  const pub=path.join(ROOT,'public','state-records');fs.mkdirSync(pub,{recursive:true});let written=0;
+  for(const f of fs.existsSync(path.join(ROOT,RECORDS))?fs.readdirSync(path.join(ROOT,RECORDS)).filter(f=>f.endsWith('.json')):[]){
+    const rec=read(`${RECORDS}/${f}`);fs.writeFileSync(path.join(pub,f),JSON.stringify(publicRecord(rec,tags[rec.person||f.slice(0,-5)])));written++;}
   const n=Object.values(out).reduce((t,b)=>t+Object.values(b).reduce((u,l)=>u+l.length,0),0);
+  console.log(`Wrote public/state-records/ for ${written} people.`);
   console.log(`${n} state actions for ${Object.keys(out).length} people on ${new Set(Object.values(out).flatMap(Object.keys)).size} questions.`);
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)main();

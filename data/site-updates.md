@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 2: Ideology for Talarico, Turek and Jackson, from their state legislatures.** James Talarico (Texas), Josh Turek (Iowa) and Troy Jackson (Maine) had no record in Congress to place them. 86 of their state bills are now tagged to the issue questions, so their Ideology shows: Talarico −67 and Turek −64 (very liberal), Jackson −52 (liberal). Each profile now lists their state bills and the votes that decided them, with the ones that count in Ideology marked.
 - **Dec. 2: The border wall question counts the 2025 tax and spending law.** It set aside about $46.5 billion to build the wall, so a vote for it counts as a vote to fund the wall, in Ideology and in promises about the wall. <!-- not news -->
 - **Dec. 2: Trustworthy's promises sit under their verdicts.** On a Trustworthy tab, opening Kept, Broken, Allegedly broken or any other verdict in the Score breakdown now shows the promises with that verdict, and each fact-check rating shows its claims. The long lists further down are gone, so the tab is about two-thirds shorter. <!-- not news -->
 - **Dec. 2: Each score asks its question.** Every score tab now opens with the question it answers, like "Are they bought and paid for by special interests, or funded by everyday people like you?", with what it's built from underneath. <!-- not news -->

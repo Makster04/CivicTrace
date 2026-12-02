@@ -26,13 +26,21 @@ export function recordClaimIn(sentence,names=[]){
   const subj=['I',"I've",'I have',...names.filter(Boolean)].map(n=>n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|');
   return new RegExp(String.raw`\b(?:${subj})\s+(?:also\s+|proudly\s+|already\s+|recently\s+|repeatedly\s+|consistently\s+|have\s+|has\s+|then\s+)*${ACTS}\b`).test(String(sentence||''));
 }
+// State legislature bills named in a sentence (since Dec. 2, 2026): "HB 1234", "H.B. 1234", "SB 31", "LD 1619", "HF 281",
+// "AB 5", "HJR 12", as "HB 1234" (federal "H.R." and "S." numbers are left to billNumbers).
+export function stateBillsIn(t){
+  const out=new Set();
+  for(const m of String(t||'').matchAll(/\b(H\.?\s?J\.?\s?R|S\.?\s?J\.?\s?R|H\.?\s?C\.?\s?R|H\.?\s?B|S\.?\s?B|L\.?\s?D|H\.?\s?F|S\.?\s?F|A\.?\s?B)\.?\s?(\d{1,5})\b/g))out.add(`${m[1].replace(/[^A-Za-z]/g,'').toUpperCase()} ${Number(m[2])}`);
+  return [...out];
+}
 // One person's candidates from their documents ([{text, date, url, where}]).
 export function recordClaims(docs,names=[]){
   const out=[],seen=new Set();
   for(const d of docs)for(const line of String(d.text||'').split(/\n+/))for(const s of sentences(line)){
     const t=s.trim();if(t.length<25||t.length>500||!recordClaimIn(t,names))continue;
     const k=t.toLowerCase();if(seen.has(k))continue;seen.add(k);
-    out.push({text:t,date:d.date||null,url:d.url||null,where:d.where||null,bills:[...new Set([...billNumbers(t,d.date||'2026-01-01'),...aliasesIn(t)])]});
+    const st=stateBillsIn(t);
+    out.push({text:t,date:d.date||null,url:d.url||null,where:d.where||null,bills:[...new Set([...billNumbers(t,d.date||'2026-01-01'),...aliasesIn(t)])],...(st.length?{stateBills:st}:{})});
   }
   return out.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
 }

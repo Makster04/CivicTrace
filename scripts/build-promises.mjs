@@ -84,6 +84,18 @@ export const chamberOfRef=ref=>/#S|^\d+-s(?:j?res|conres|amdt)?-/.test(String(re
 // (sitting members) or their record (a former member: their first to last action on file, in the chamber most of them
 // were in). dirs: Map bioguide -> {since, chamber}. elect: true for a 2026 winner who hasn't taken office yet (a former
 // member keeps their old window too, for promises made while they served).
+// State legislators (since Dec. 2, 2026): someone with no record in Congress has their promises checked against their
+// state legislature record: their tagged state bills (public/question-state.json, {question: [[side, kind, date, bill,
+// link, what they did]]}) as actions [ref "state:<bill>", s|c|y|n, date, side, {t: bill, u: link}], one count per bill as
+// in Congress. Nothing on file shows what the rest of their legislature did, so a promise with no action of theirs waits
+// for a reviewer (allegedly broken counts only once one confirms it).
+export function stateEvidence(items){
+  const out={};
+  for(const [q,list] of Object.entries(items||{}))for(const [side,kind,date,bill,link,why] of list||[]){
+    if(!date||![0,1].includes(side))continue;
+    (out[q]||=[]).push([`state:${bill}`,kind==='s'||kind==='c'?kind:/^Voted no/i.test(why||'')?'n':'y',date,side,{t:bill,u:link||null}]);}
+  return out;
+}
 export function officeWindow(person,{dirs,evidence,elect,today}){
   const acts=Object.values(evidence||{}).flat(),dates=acts.map(a=>a[2]).filter(Boolean).sort();
   const dir=person?.bioguide&&dirs?.get(person.bioguide),takes=elect?{takes:true}:{};
@@ -124,16 +136,16 @@ export function judge(promise,acts,office,{today,grace=GRACE_MONTHS,review=null,
   const won='Won in 2026; checked once they take office.';
   if(!office.from)return {...base,status:'not-tested',rule:'not-in-office',why:office.takes?won:'Not in Congress, so there is no vote or bill of theirs to check yet.'};
   const start=promise.date>office.from?promise.date:office.from,end=office.current?today:office.to;
-  if(start>end)return {...base,status:'not-tested',rule:'not-in-office',why:office.takes?won:`Made after they left Congress (their last action on file is from ${fmt(office.to)}).`};
+  if(start>end)return {...base,status:'not-tested',rule:'not-in-office',why:office.takes?won:office.state?`Made after their last action on file in the state legislature (${fmt(office.to)}), so nothing of theirs after it can be checked yet.`:`Made after they left Congress (their last action on file is from ${fmt(office.to)}).`};
   if(promise.reactive)return {...base,status:'not-tested',rule:'nothing-to-oppose',why:'A promise to oppose or defend against something, and nothing on it has come up for them to act on.'};
   const deadline=addMonths(start,grace),house=office.chamber==='S'?'Senate':'House';
   if(deadline<=end){const m=monthsBetween(start,end),span=m>=24?`${Math.floor(m/12)} years`:plural(m,'month');
     const others=activity?activity(promise.qs.map(([q])=>q),office.chamber,start,end):null;
     if(others===0)return {...base,status:'unclear',rule:'no-record',why:`No bill or vote on it from them in ${span} in office after the promise, but none from anyone else in the ${house} either in the records read, so whether there was a bill to join is for a reviewer.`};
     const said=spoke?` They last spoke on it on ${fmt(spoke)}.`:' Nothing they said on it since is on file.';
-    return {...base,status:'alleged',rule:'no-action',why:`No bill on it introduced, sponsored or cosponsored, and no vote on it, in ${span} in office after the promise${others?`, while other members of the ${house} acted on it ${others===1?'once':`${others.toLocaleString('en-US')} times`}`:''}.${said}`};}
+    return {...base,status:'alleged',rule:'no-action',why:`No bill on it introduced, sponsored or cosponsored, and no vote on it, in ${span} in ${office.state?'the state legislature':'office'} after the promise${others?`, while other members of the ${house} acted on it ${others===1?'once':`${others.toLocaleString('en-US')} times`}`:''}.${said}`};}
   if(office.current)return {...base,status:'no-action',rule:'grace',deadline,why:`Nothing on it yet. Counted as allegedly broken if there's still no bill or vote on it by ${fmt(deadline)}.`};
-  return {...base,status:'not-tested',rule:'left-office',why:office.takes?won:`They left Congress within ${grace} months of the promise.`};
+  return {...base,status:'not-tested',rule:'left-office',why:office.takes?won:`They left ${office.state?'the state legislature':'Congress'} within ${grace} months of the promise.`};
 }
 
 // Every member's actions on each question by chamber, sorted by date: activity(questions, chamber, from, to, except)
@@ -167,13 +179,14 @@ export function impliedPromise(e){
 // deadline and review that can change its status.
 export const compactPromise=p=>({key:p.key,qs:p.qs,status:p.status,date:p.date,kind:p.kind,...(p.deadline?{deadline:p.deadline}:{}),...(p.reviewed?{reviewed:p.reviewed}:{})});
 export const PROMISE_DIR='public/promises';
-export function buildPromises({statements,people,evidence,campaign,dirs,elect,reviews={},activity=null,today,implied={}}){
+export function buildPromises({statements,people,evidence,campaign,dirs,elect,reviews={},activity=null,today,implied={},state=null}){
   const out={},queue=[],skipped=[];
   for(const person of people){
     const tags=statements[person.id]||{},theirs=implied?.[person.id]||[];if(!Object.keys(tags).length&&!theirs.length)continue;
     const names=[person.short,String(person.name||'').split(/\s+/)[0]].filter((n,i,a)=>n&&a.indexOf(n)===i);
-    const docs=campaignDocs(campaign(person.id)),ev=person.bioguide?evidence(person.bioguide)||{}:{};
-    const office=officeWindow(person,{dirs,evidence:ev,elect:elect(person),today});
+    const docs=campaignDocs(campaign(person.id));let ev=person.bioguide?evidence(person.bioguide)||{}:{};
+    const inState=!Object.keys(ev).length&&state?.(person.id);if(inState)ev=stateEvidence(inState);
+    const office={...officeWindow(person,{dirs,evidence:ev,elect:elect(person),today}),...(inState?{state:true}:{})};
     const groups=new Map();
     for(const [q,list] of Object.entries(tags))for(const [side,quote,date,url,where] of list){
       const k=`${norm(quote)}|${date}`;const g=groups.get(k)||{quote,date,url,where,qs:[]};g.qs.push([q,side]);groups.set(k,g);}
@@ -184,7 +197,7 @@ export function buildPromises({statements,people,evidence,campaign,dirs,elect,re
       const sentence=fullSentence(g.quote,docs),words=promiseWords(sentence||g.quote,names);
       if(!words&&review?.status!=='promise')continue;
       const acts=g.qs.flatMap(([q])=>(ev[q]||[]).map(a=>[q,...a]));
-      const others=activity&&((qs,chamber,from,to)=>activity(qs,chamber,from,to,person.bioguide));
+      const others=activity&&!inState&&((qs,chamber,from,to)=>activity(qs,chamber,from,to,person.bioguide));
       const spoke=g.qs.flatMap(([q])=>(tags[q]||[]).map(t=>t[2])).filter(d=>d>g.date).sort().at(-1)||null;
       const v=judge({...g,reactive:!!words?.reactive},acts,office,{today,review:review?.status==='promise'?null:review,activity:others,spoke});
       const p={key,qs:g.qs,quote:g.quote,...(sentence?{sentence}:{}),date:g.date,url:g.url,where:g.where,kind:kindOf(g.where),
@@ -215,7 +228,8 @@ function main(){
   const reviews=has('data/promise-reviews.json')?read('data/promise-reviews.json').people||{}:{};
   const evDir=path.join(ROOT,'public','question-evidence'),everyone=Object.fromEntries(fs.readdirSync(evDir).filter(f=>f.endsWith('.json')).map(f=>[f.slice(0,-5),JSON.parse(fs.readFileSync(path.join(evDir,f),'utf8'))]));
   const implied=has('data/implied-promises.json')?read('data/implied-promises.json').people||{}:{};
-  const {people:out,queue,skipped}=buildPromises({statements,people,dirs,reviews,today,implied,activity:activityIndex(everyone),
+  const QSTATE=has('public/question-state.json')?read('public/question-state.json').people||{}:{};
+  const {people:out,queue,skipped}=buildPromises({statements,people,dirs,reviews,today,implied,activity:activityIndex(everyone),state:id=>QSTATE[id]||null,
     evidence:bg=>has(`public/question-evidence/${bg}.json`)?read(`public/question-evidence/${bg}.json`):null,
     campaign:id=>has(`data/campaign-text/${id}.json`)?read(`data/campaign-text/${id}.json`):null,
     elect:p=>electIds.has(p.id)||(!dirs.has(p.bioguide)&&winners.has(p.id))});
