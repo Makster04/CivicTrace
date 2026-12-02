@@ -32,7 +32,7 @@ test('the monthly log records the grades the profiles show, for every reviewed a
   const day='2026-11-10',e=buildEntry(research,committees,sectors,null,config,day,tallies,files);
   assert.equal(e.formula,'six');assert.deepEqual(e.grades,LOGGED_GRADES);assert.match(e.research,/^[0-9a-f]{12}$/);
   // The page's own path (public/app.js and boot.js, checked below): its scorer, its context and its basic profiles.
-  const scorer=makeScorer(research,committees,sectors.committees,tallies),ctx=sixContext({...files,today:day});
+  const scorer=makeScorer(research,committees,sectors.committees,tallies,{statePvp:files.statePvp||null}),ctx=sixContext({...files,today:day});
   const people=gradedPeople(research,{senate:files.senate.senators,house:files.house.members});
   assert.equal(Object.keys(e.scores).length,people.length);
   // (a provisional Working Families First logs its number, marked provisional)
