@@ -4,7 +4,8 @@
  "name": "Robert F. Onder, Jr.",
  "built": "2026-12-02",
  "sites": [
-  "https://robertonder.com/"
+  "https://robertonder.com/",
+  "https://bobonder.com/"
  ],
  "years": [
   2024,
@@ -17,6 +18,29 @@
    "site": "https://robertonder.com/",
    "saved": false,
    "pages": [],
+   "posts": []
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://bobonder.com/",
+   "saved": true,
+   "capture": {
+    "date": "2024-10-13",
+    "url": "https://web.archive.org/web/20241013224509/http://bobonder.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20241013224509/http://bobonder.com/",
+     "original": "http://bobonder.com/",
+     "date": "2024-10-13",
+     "title": "NameBright - Domain Suspended",
+     "text": "## WARNING!\nbobonder.com is suspended.\n## Please update your contact information\nThis domain will come back online once verified, usually within 24 to 48 hours.\nAny new domain registration, domain transfer, or even updated Whois contact information in a domain name requires validation of the contact information. If the registrant (domain owner) doesn’t do this within 15 days then the registrar must suspend the domain name per ICANN rules.\nIf you are the domain owner, simply validate your contact information to reactivate this domain.\nNeed Help? Call us: +1-720-496-0020"
+    }
+   ],
+   "unread": [
+    "the list of bobonder.com's saved pages"
+   ],
    "posts": []
   },
   {
