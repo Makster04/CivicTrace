@@ -20,6 +20,8 @@ try {
   // Who worked across the aisle this Congress, for Effectiveness (scripts/build-across.mjs).
   const across=fetch('/across.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const conflicts=fetch('/conflicts.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  // Checked claims, for Trustworthy's Truthful Statements (scripts/build-truth.mjs, since Dec. 2, 2026).
+  const truth=fetch('/truth.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const groupRatings=fetch('/group-ratings.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // The alignment questions and everyone's points on them (scripts/build-question-record.mjs), for the Ideology lean,
   // the compass and Your match.
@@ -29,7 +31,7 @@ try {
   const questionStatements=fetch('/question-statements.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // What members-elect and others did in a state legislature, tagged to the questions (scripts/state-acts.mjs).
   const questionState=fetch('/question-state.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
-  // Each profile's promises to voters and whether they kept them (scripts/build-promises.mjs), for Keeps Their Word.
+  // Each profile's promises to voters and whether they kept them (scripts/build-promises.mjs), for Trustworthy.
   const promises=fetch('/promises.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const corporatePacs=fetch('/corporate-pacs.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Each member's tracker money over the last three cycles, for the Tiers page's "Last 6 years" (scripts/build-corporate-pacs.mjs).
@@ -58,6 +60,7 @@ try {
   window.GET_IT_DONE=await getItDone;
   window.ACROSS=await across;
   window.CONFLICTS=await conflicts;
+  window.TRUTH=(await truth)||{people:{}};
   window.GROUP_RATINGS=await groupRatings;
   window.CORP_PACS=await corporatePacs;
   window.TRACKER_HISTORY=await trackerHistory;

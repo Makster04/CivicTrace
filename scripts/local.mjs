@@ -104,7 +104,7 @@ async function updateConflicts(){
     await fs.writeFile(CONFLICTS_STAMP,JSON.stringify({date:today}));
   }finally{conflictsRunning=false;}
 }
-// Keeps Their Word, kept up to date with no one reviewing (since Nov. 28, 2026): once a week, the promise finder reads
+// Trustworthy, kept up to date with no one reviewing (since Nov. 28, 2026): once a week, the promise finder reads
 // the statements collected since (scripts/find-promises.mjs), each sure item takes the finder's own verdict
 // (scripts/review-promises.mjs --auto: the bill named, a clear final vote, nothing in doubt), and the promises are
 // rebuilt (scripts/build-promises.mjs). Items that aren't sure yet stay in the queue, not counted, until the record

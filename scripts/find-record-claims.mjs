@@ -1,0 +1,52 @@
+// Candidates for Trustworthy's own-record checks (since Dec. 2, 2026): sentences where someone says what they did in
+// office ("I voted to…", "I cosponsored…", "I introduced…", or their campaign saying "Jon voted…"), from their campaign
+// text, their floor speeches and the statements the local refresh collected (data/campaign-text, data/record-statements,
+// data/collected-statements), with any bill numbers named. A reviewer checks each against the record (their votes and
+// bills on Congress.gov and Voteview) and adds it to data/record-claims.json ({people: {id: [{claim, date, url, where,
+// record: {text, url}, matches, note, reviewed}]}}); npm run truth:build counts it: matches 1, doesn't 0.
+//   npm run truth:find                      everyone with text
+//   npm run truth:find -- ossoff --print    just these people, listed
+// Writes .local/record-claim-candidates/<id>.json: [{text, date, url, where, bills}], newest first.
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+import {sentences,billNumbers,surnameOf} from '../src/promise-finder.mjs';
+import {campaignDocs,collectedDocs} from './question-statements.mjs';
+
+const root=fileURLToPath(new URL('../',import.meta.url));
+const readIf=f=>{try{return JSON.parse(fs.readFileSync(path.join(root,f),'utf8'));}catch{return null;}};
+const ACTS=String.raw`(?:voted|cast (?:my|the deciding) vote|co-?sponsored|introduced|authored|wrote|sponsored|led the fight|helped pass|passed)`;
+// Does this sentence say what they did in office? names: their surname and first or short name (campaign sites write
+// about them in the third person).
+export function recordClaimIn(sentence,names=[]){
+  const subj=['I',"I've",'I have',...names.filter(Boolean)].map(n=>n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|');
+  return new RegExp(String.raw`\b(?:${subj})\s+(?:also\s+|proudly\s+|already\s+|recently\s+|repeatedly\s+|have\s+|has\s+)*${ACTS}\b`).test(String(sentence||''));
+}
+// One person's candidates from their documents ([{text, date, url, where}]).
+export function recordClaims(docs,names=[]){
+  const out=[],seen=new Set();
+  for(const d of docs)for(const line of String(d.text||'').split(/\n+/))for(const s of sentences(line)){
+    const t=s.trim();if(t.length<25||t.length>500||!recordClaimIn(t,names))continue;
+    const k=t.toLowerCase();if(seen.has(k))continue;seen.add(k);
+    out.push({text:t,date:d.date||null,url:d.url||null,where:d.where||null,bills:billNumbers(t,d.date||'2026-01-01')});
+  }
+  return out.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
+}
+
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
+  const only=process.argv.slice(2).filter(a=>!a.startsWith('--')),print=process.argv.includes('--print');
+  const dirs=['campaign-text','record-statements','collected-statements'],ids=new Set();
+  for(const d of dirs){const p=path.join(root,'data',d);if(fs.existsSync(p))for(const f of fs.readdirSync(p))if(f.endsWith('.json')&&!f.startsWith('_'))ids.add(f.slice(0,-5));}
+  const R=readIf('public/research.json')||{},people=new Map();
+  for(const p of [...(readIf('public/senate.json')?.senators||[]),...(readIf('public/house.json')?.members||[]),...(R.members||[]),...(R.cands||[]),...(R.featured||[])])people.set(p.id,p);
+  const out=path.join(root,'.local','record-claim-candidates');fs.mkdirSync(out,{recursive:true});let total=0,n=0;
+  for(const id of [...ids].sort()){
+    if(only.length&&!only.includes(id))continue;
+    const f=d=>readIf(`data/${d}/${id}.json`),p=people.get(id)||{name:f('campaign-text')?.name||id};
+    const docs=[...campaignDocs(f('campaign-text')),...collectedDocs(f('record-statements')),...collectedDocs(f('collected-statements'))];
+    const list=recordClaims(docs,[surnameOf(p),String(p.name||'').split(/\s+/)[0],p.short]);
+    if(!list.length)continue;fs.writeFileSync(path.join(out,`${id}.json`),JSON.stringify(list));total+=list.length;n++;
+    if(print){console.log(`## ${id}`);for(const c of list)console.log(`  ${c.date} | ${c.bills.join(',')||'-'} | ${c.text.slice(0,300)}`);}
+  }
+  console.log(`Wrote .local/record-claim-candidates/: ${total} sentences about their own record for ${n} people.`);
+}

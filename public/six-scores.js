@@ -1,5 +1,5 @@
 // The six scores on each profile (Scores/, one file a score): Ideology (a position from liberal to conservative,
-// not a grade) and five letter grades, Keeps Their Word, Effectiveness, Big Money Independence, Plays by the Rules and People First. Each returns
+// not a grade) and five letter grades, Trustworthy, Effectiveness, Big Money Independence, Plays by the Rules and People First. Each returns
 // {pct or lean, parts, why, needs}: `parts` is the breakdown shown on the score card (one row per part, with its points or
 // value and how it was figured), `why` says why a score isn't graded yet, and `needs` lists what grading requires and
 // whether each is in hand. Missing data stays unknown: a score without its evidence is "Not graded", never a zero.
@@ -71,18 +71,42 @@ export function ideology(person,issues,{ratings=null,questions=null}={}){
     needs:[['Their record by issue',scored.length>=IDEOLOGY.minIssues],['DW-NOMINATE (Voteview)',dw!=null],['Group scorecards',r.rows.length>0]]};
 }
 
-// ---------- 2. Keeps Their Word ----------
-//   100 × (kept + ½ × partially kept) ÷ (kept + partially kept + broken + allegedly broken),
-//   at least 3.
-// promises: the person's entries in public/promises.json; today: the day "no action yet" deadlines are checked against.
-export function keepsTheirWord(person,{promises=null,today=null}={}){
-  const p=promiseScore(person?.statements,person?.promiseTrackers,promises??person?.promises??[],today);
-  const g=graded(p.pct);
-  return {...g,pct:g?.pct??null,score:p,
-    parts:[{key:'kept',label:'Kept',value:p.kept},{key:'partly',label:'Partially kept (½)',value:p.partly},{key:'broken',label:'Broken',value:p.broken},{key:'alleged',label:'Allegedly broken',value:p.alleged},{key:'clear',label:'Counted',value:p.clear}],
-    why:g?null:`Needs at least ${MIN_CHECKS} counted promises (${p.clear} so far)`,
-    needs:[[`At least ${MIN_CHECKS} promises the record can decide`,p.clear>=MIN_CHECKS]]};
+// ---------- 2. Trustworthy (called Keeps Their Word until Dec. 2, 2026; the key stays "word") ----------
+//   0.70 × Campaign Promises Kept + 0.30 × Truthful Statements (approved Dec. 2, 2026).
+//   Campaign Promises Kept: 100 × (kept + ½ × partially kept) ÷ (kept + partially kept + broken + allegedly broken), at
+//   least 3. Stated promises (their own words) and implied ones (a position they ran on and were backed for, approved by a
+//   reviewer: public/promises.json kind "implied") count the same.
+//   Truthful Statements: 100 × the average of their checked claims (public/truth.json): a fact-checker's rating (true 1,
+//   mostly true ¾, half true ½, mostly false ¼, false 0) or a claim about their own record (matches 1, doesn't 0), at
+//   least 5. A part without enough drops out and the other counts in full.
+export const TRUSTWORTHY={promises:0.70,truth:0.30,minClaims:5};
+export const TRUTH_POINTS={'true':1,'mostly-true':0.75,'half-true':0.5,'mostly-false':0.25,'false':0};
+export const TRUTH_LABEL={'true':'True','mostly-true':'Mostly true','half-true':'Half true','mostly-false':'Mostly false','false':'False'};
+// One checked claim's points, or null when it can't count (an unknown rating, an unsettled record check).
+export const claimPoints=c=>c?.kind==='record'?(c.matches===true?1:c.matches===false?0:null):(TRUTH_POINTS[c?.rating]??null);
+// entry: the person's entry in public/truth.json ({claims: [...]}).
+export function truthfulStatements(entry){
+  const claims=(entry?.claims||[]).filter(c=>claimPoints(c)!=null),fact=claims.filter(c=>c.kind!=='record'),own=claims.filter(c=>c.kind==='record');
+  const points=claims.reduce((t,c)=>t+claimPoints(c),0),n=claims.length;
+  return {pct:n>=TRUSTWORTHY.minClaims?round1(points/n*100):null,n,points,factChecked:fact.length,own:own.length,ownMatch:own.filter(c=>c.matches===true).length,
+    by:Object.fromEntries(Object.keys(TRUTH_POINTS).map(k=>[k,fact.filter(c=>c.rating===k).length]))};
 }
+// promises: the person's entries in public/promises.json; today: the day "no action yet" deadlines are checked against;
+// truth: their entry in public/truth.json.
+export function trustworthy(person,{promises=null,today=null,truth=null}={}){
+  const p=promiseScore(person?.statements,person?.promiseTrackers,promises??person?.promises??[],today),t=truthfulStatements(truth);
+  const on=[['promises',p.pct],['truth',t.pct]].filter(([,v])=>v!=null),w=on.reduce((s,[k])=>s+TRUSTWORTHY[k],0);
+  const g=graded(on.length?on.reduce((s,[k,v])=>s+TRUSTWORTHY[k]*v,0)/w:null);
+  const weight=k=>p.pct==null&&t.pct==null?TRUSTWORTHY[k]:on.some(([x])=>x===k)?TRUSTWORTHY[k]/w:0;
+  return {...g,pct:g?.pct??null,score:p,truth:t,weights:{promises:weight('promises'),truth:weight('truth')},
+    parts:[{key:'promises',label:'Campaign Promises Kept',value:p.pct,weight:weight('promises'),note:`${p.clear} decided`},
+      {key:'truth',label:'Truthful Statements',value:t.pct,weight:weight('truth'),note:`${t.n} checked claim${t.n===1?'':'s'}`},
+      {key:'kept',label:'Kept',value:p.kept},{key:'partly',label:'Partially kept (½)',value:p.partly},{key:'broken',label:'Broken',value:p.broken},{key:'alleged',label:'Allegedly broken',value:p.alleged},{key:'clear',label:'Counted',value:p.clear}],
+    why:g?null:`Needs at least ${MIN_CHECKS} counted promises (${p.clear} so far) or ${TRUSTWORTHY.minClaims} checked claims (${t.n} so far)`,
+    needs:[[`At least ${MIN_CHECKS} promises the record can decide`,p.clear>=MIN_CHECKS],[`At least ${TRUSTWORTHY.minClaims} checked claims (fact-checks, or what they say about their own record)`,t.n>=TRUSTWORTHY.minClaims]]};
+}
+// The name it had before Dec. 2, 2026.
+export const keepsTheirWord=trustworthy;
 
 // ---------- 3. Effectiveness (since Nov. 29, 2026; called Shows Up before, 0.75 × Attendance + 0.25 × Get It Done) ----------
 //   0.30 × Attendance + 0.45 × Lawmaking + 0.25 × Working Across the Aisle. Attendance is required; a part with no
@@ -164,6 +188,10 @@ export const UNBOUGHT_MEANING={
 // The other graded scores' parts in plain words, and why each is good or bad (Nov. 29, 2026; shown when a part's name is
 // hovered), by score and part key. Big Money Independence's are UNBOUGHT_MEANING; Ideology, a position, has none yet.
 export const PART_MEANING={
+  // Trustworthy's two parts (Dec. 2, 2026); the promise verdicts are under word.
+  trust:{
+    promises:['Their promises to voters, in their own words or implied by the backing they ran on, checked against what they did afterward.','Voters choose people on what they say they will do.'],
+    truth:['Their claims as rated by independent fact-checkers, and what they say about their own record checked against it.','You can only judge someone by what they say if what they say is true.']},
   word:{
     kept:['Promises they followed through on with their votes or bills.','Doing what you told voters is the whole point of a promise.'],
     partly:['Promises they acted on only in part; each counts half.','Getting part of the way still means something, but less than keeping it.'],
@@ -190,7 +218,7 @@ export const UNBOUGHT_PAC_GROUP={corporate:'corporate',lobbyist:'lobbyist',trade
 export const UNBOUGHT_PAC_LABEL={corporate:'Corporate',lobbyist:'Lobbyist',trade:'Trade, membership and cooperative',political:'Political (leadership, party, candidate)',ideological:'Ideological',union:'Union and labor',other:'Other and unclassified'};
 const PLEDGE_KINDS=[['corporate-pac','Take no corporate PAC money'],['lobbying','Ban lobbying by former members'],['stock-trading','Ban congressional stock trading'],['citizens-united','Overturn Citizens United']];
 // Their pledge and bill points: per category, a pledge counts (one reviewed as broken doesn't; it counts as broken in
-// Keeps Their Word), otherwise a bill on it they sponsored or cosponsored, otherwise nothing. The corporate-PAC pledge
+// Trustworthy), otherwise a bill on it they sponsored or cosponsored, otherwise nothing. The corporate-PAC pledge
 // (UNBOUGHT.bonus.corporatePacPledge) has no bill; it was listed under Bonuses until Nov. 26, 2026, for the same +1.
 export function unboughtPledges(person,billIndex=[]){
   return PLEDGE_KINDS.map(([kind,label])=>{
@@ -446,7 +474,7 @@ export function peopleFirst(v,cci){
 
 export const SIX=[
   {key:'ideology',name:'Ideology',tag:'POLITICAL POSITION',q:'Where they stand from liberal to conservative, overall and category by category.',grade:false},
-  {key:'word',name:'Keeps Their Word',tag:'PROMISES',q:'The share of their promises they kept, judged by what they did afterward.',grade:true},
+  {key:'word',name:'Trustworthy',tag:'TRUST',q:'Whether they keep the promises they make to voters, and whether what they say is true.',grade:true},
   {key:'showsup',name:'Effectiveness',tag:'JOB PERFORMANCE',q:'Whether they show up to vote, move their bills forward and work with the other party.',grade:true},
   {key:'unbought',name:'Big Money Independence',tag:'MONEY & INDEPENDENCE',q:'How independent their money is from special interests. It doesn\'t measure how they vote.',grade:true},
   {key:'aboveboard',name:'Plays by the Rules',tag:'CONFLICTS & DISCLOSURE',q:'Whether their own money is tied to the power of their office, whether they follow the disclosure rules, and whether they\'re in legal trouble.',grade:true},

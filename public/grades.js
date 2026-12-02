@@ -90,7 +90,7 @@ export function matchScore(choices,evidence){
   return {score:enough?round1(num/effW*100):null,covW,totW,effW,nCov,nChosen:choices.length,need,rows,num};
 }
 
-// Keeps Their Word: four verdicts (approved 2026-11-13).
+// Trustworthy: four verdicts (approved 2026-11-13).
 //   kept 1             they voted for, introduced or (co)sponsored a bill that does what they promised, and nothing they
 //                      did afterward went against it
 //   partly 1/2         partially kept: they acted on part of it (a bill that goes only partway, like $12 when they

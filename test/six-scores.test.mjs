@@ -26,13 +26,14 @@ test('Ideology: a lean on each left–right issue, the overall average, and the 
   assert.deepEqual(ratingsLean([{org:'X',lean:'liberal'}]),{lean:null,rows:[]});
 });
 
-test('Keeps Their Word and Effectiveness (Shows Up before Nov. 29, 2026): the examples in the proposal',()=>{
+test('Trustworthy (Keeps Their Word before Dec. 2, 2026) and Effectiveness (Shows Up before Nov. 29, 2026): the examples in the proposal',()=>{
   const st=a=>({assessment:a});
   // 4 kept, 2 partially kept (one a compromise), 1 broken: 100 × (4 + 0.5 + 0.5) ÷ 7 = 71.
   const w=keepsTheirWord({statements:[st('consistent'),st('consistent'),st('consistent'),st('consistent'),st('partial'),st('compromise'),st('contradiction'),{assessment:'consistent',debate:true}]});
   assert.deepEqual([w.pct,w.letter],[71.4,'C']);
   assert.deepEqual(w.parts.find(p=>p.key==='partly'),{key:'partly',label:'Partially kept (½)',value:2});
-  assert.deepEqual(w.parts.map(p=>p.key),['kept','partly','broken','alleged','clear'],'four verdicts, and the count');
+  assert.deepEqual(w.parts.map(p=>p.key),['promises','truth','kept','partly','broken','alleged','clear'],'the two parts, then the four verdicts and the count');
+  assert.deepEqual([w.parts[0].value,w.parts[0].weight,w.parts[1].value,w.parts[1].weight],[71.4,1,null,0],'no checked claims: promises count in full');
   assert.equal(keepsTheirWord({statements:[st('consistent')]}).pct,null);
   const attendance={source:'https://voteview.com/data',people:{x:{years:{2025:{votes:100,missed:2}},spans:[],missed:{}}},days:{}};
   const getItDone={people:{x:{congresses:{119:{chamber:'S',party:'D',sponsored:10,advanced:4}}}},medians:{119:{S:{D:0.2}}}};
