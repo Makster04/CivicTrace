@@ -16,7 +16,7 @@ import senateFile from '../public/senate.json' with {type:'json'};
 const senate=withRemovedSenate(senateFile);
 import {TICKER,raceItems,siteItems,ratingItems,liveItems,newsItems,fecItems,legalItems,allItems,stripData,stripHTML,cardItems,cardHTML,cardsHTML,amountShort,assetShort,pacShort,latestHTML,shortDate,mountTicker,mountCards,isFresh,seatLabel,pagePeople} from '../public/ticker.js';
 import {tickerRecent,tickerMerge,tickerList,getTicker,feedSignature,statement,TICKER_KINDS,TICKER_DAYS,TICKER_VERSION} from '../src/refresh.mjs';
-import {promiseTopic} from '../public/ticker.js';
+import {promiseTopic,conflictWhy} from '../public/ticker.js';
 import {openDatabase} from '../scripts/sqlite.mjs';
 
 const people=new Map();for(const p of [...house.members,...senate.senators,...research.cands,...research.members])people.set(p.id,p);
@@ -275,7 +275,11 @@ test('Conflicts of Interest scores and README site updates from news.json become
   const items=newsItems(news,{now,people});
   const c=items.find(x=>x.kind==='conflict'&&x.id==='hickenlooper');
   assert.equal(c.href,'#hickenlooper-aboveboard');assert.equal(c.order,1,'a score with interested organizations before a clean 100');
-  assert.match(cardHTML(c,{people}),/Conflicts of Interest · Nov 25.*Newly scored.*76 <small>of 100<\/small>.*Liberty Media/s);
+  assert.match(cardHTML(c,{people}),/Plays by the Rules · Nov 25.*<div>Conflicts of Interest<\/div>.*Newly scored.*76 <small>of 100<\/small>.*Ties to 2 groups with business before their committees: Liberty Media, Chipotle Mexican Grill/s,'labeled with the score it\'s part of (Dec. 2, 2026); older wording rewritten');
+  assert.match(cardHTML(items.find(x=>x.id==='barr'),{people}),/No ties to groups with business before their committees/);
+  assert.match(c.parts[1],/^ Plays by the Rules: Conflicts of Interest 76 of 100 — Ties to 2 groups/);
+  assert.equal(conflictWhy('1 interested organization: Acme'),'Ties to 1 group with business before their committees: Acme');
+  assert.equal(conflictWhy('Ties to 3 groups with business before their committees: A, B, C'),'Ties to 3 groups with business before their committees: A, B, C','new wording kept');
   const s=items.find(x=>x.kind==='site');assert.equal(s.at,null,'a site update goes by its own date');
   assert.match(cardHTML(s,{people}),/Site update · Nov 19.*Alaska is called/s);
   assert.ok(cardItems(items).some(x=>x.kind==='site')&&cardItems(items).some(x=>x.kind==='conflict'));
