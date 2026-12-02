@@ -6346,7 +6346,10 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": "https://aishaforcongress.com/",
+      "campaignSite": "https://aishawahab.com/",
+      "notCampaignSites": [
+        "https://aishaforcongress.com/"
+      ],
       "openstates": null,
       "legiscan": null
     },
@@ -7867,7 +7870,7 @@
       "campaignSite": "https://vargasforcongress.com/",
       "openstates": null,
       "legiscan": null,
-      "campaignSites": [
+      "notCampaignSites": [
         "https://juanvargas.com/"
       ]
     },
@@ -13559,6 +13562,9 @@
       "stateLeg": null,
       "stateLegYears": null,
       "campaignSite": "https://robertonder.com/",
+      "campaignSites": [
+        "https://bobonder.com/"
+      ],
       "openstates": null,
       "legiscan": null
     },
@@ -13599,11 +13605,11 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": "https://markalford.com/",
+      "campaignSite": "https://alfordforcongress.com/",
       "openstates": null,
       "legiscan": null,
-      "campaignSites": [
-        "https://alfordforcongress.com/"
+      "notCampaignSites": [
+        "https://markalford.com/"
       ]
     },
     {
@@ -14107,7 +14113,10 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": "https://dondavis.com/",
+      "campaignSite": "https://votedondavis.com/",
+      "notCampaignSites": [
+        "https://dondavis.com/"
+      ],
       "openstates": null,
       "legiscan": null
     },
@@ -14525,7 +14534,8 @@
       "openstates": null,
       "legiscan": null,
       "campaignSites": [
-        "https://floodforcongress.com/"
+        "https://floodforcongress.com/",
+        "https://mikefloodforcongress.com/"
       ]
     },
     {
@@ -15065,6 +15075,9 @@
       "stateLeg": null,
       "stateLegYears": null,
       "campaignSite": "https://bonniewatsoncoleman.com/",
+      "campaignSites": [
+        "https://bonniewatsoncoleman.org/"
+      ],
       "openstates": null,
       "legiscan": null
     },
@@ -17567,7 +17580,10 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": "https://lloydsmuckerforcongress.com/",
+      "campaignSite": "https://smuckerforcongress.com/",
+      "notCampaignSites": [
+        "https://lloydsmuckerforcongress.com/"
+      ],
       "openstates": null,
       "legiscan": null
     },
