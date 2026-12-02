@@ -31,6 +31,8 @@ Called **Keeps Their Word** until Dec. 2, 2026. Its code key is still `word`.
 - Each stated promise with its verdict, the actions behind it and the reason.
 - Each checked claim with its rating or whether it matches the roll calls, and its source.
 
+Since Dec. 2, 2026 the promises and claims are listed in the Score breakdown: opening Kept, Partially kept, Broken or Allegedly broken shows that verdict's promises; Not counted yet groups its promises by why (waiting for review, unclear, no action yet, not tested yet, listed but not scored); and each Truthful Statements rating shows its claims. Each row shows its first 3, then Show all.
+
 **Each part in plain words** (shown when a part's name is hovered, or on a phone at the top of its row once it's opened; `PART_MEANING` in `public/six-scores.js`):
 
 - **Campaign Promises Kept:** Their promises to voters, in their own words or implied by the backing they ran on, checked against what they did afterward. *Why: Voters choose people on what they say they will do.*
