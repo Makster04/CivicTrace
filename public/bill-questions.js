@@ -51,7 +51,8 @@ export default {
  "119-hr-1": [
   "tax-the-rich",
   "medicaid-funding",
-  "medicaid-work"
+  "medicaid-work",
+  "border-wall"
  ],
  "119-hr-10563": [
   "facial-recognition"
