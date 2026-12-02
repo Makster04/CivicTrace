@@ -55,13 +55,19 @@ export function campaignSite(u){
 // The years someone was on the ballot from `from` to `to`: the FEC's list for the campaign on file; for a sitting House
 // member, every even year since they took office as well (a House member running for the Senate has a Senate record on
 // file, whose list starts this year); without the FEC, a senator's seat years (its class, from research.json's
-// "Class 2 · …"); and this year's election for a candidate.
-export function campaignYears({fecYears,chamber,seat,inOffice,cycle,since},from,to){
+// "Class 2 · …"); and this year's election for a candidate. Since Dec. 2, 2026 also their state legislature races: the
+// election years within the years they served there (stateLegYears), so the promises from those campaigns can be checked
+// against their state record. Most states elect legislators in even years; Virginia, New Jersey, Louisiana and
+// Mississippi in odd ones.
+export const oddYearLegislature=stateLeg=>(stateLeg||[]).some(e=>/\b(New Jersey|Louisiana|Mississippi)\b/.test(e)||(/\bVirginia\b/.test(e)&&!/West Virginia/.test(e)));
+export function campaignYears({fecYears,chamber,seat,inOffice,cycle,since,stateLegYears,stateLeg},from,to){
   const within=y=>y>=from&&y<=to,years=[];
   const fec=Array.isArray(fecYears)&&fecYears.length;if(fec)years.push(...fecYears.map(Number).filter(within));
   if(inOffice&&chamber==='H'){const took=Number(/\b(19|20)\d{2}\b/.exec(String(since||''))?.[0])||from;for(let y=Math.max(from,took-1);y<=to;y++)if(y%2===0)years.push(y);}
   else if(!fec&&inOffice&&chamber==='S'){const c=/Class ([123])/.exec(seat||'');if(c){const first={1:2018,2:2020,3:2016}[c[1]];for(let y=first-6*Math.ceil((first-from)/6);y<=to;y+=6)if(within(y))years.push(y);}}
   if(cycle&&within(cycle))years.push(cycle);
+  if(Array.isArray(stateLegYears)&&Number(stateLegYears[0])){const odd=oddYearLegislature(stateLeg)?1:0,a=Number(stateLegYears[0]),b=Number(stateLegYears[1])||to;
+    for(let y=Math.max(from,a-1);y<=Math.min(to,b);y++)if(y%2===odd)years.push(y);}
   return [...new Set(years)].sort((a,b)=>a-b);
 }
 
@@ -372,7 +378,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     for(const u of [...given,...(fec?.websites||[]),...(fecBusy?before?.sites||[]:[])]){const s=campaignSite(u);if(s&&!sites.has(s.host)&&!not.has(s.host))sites.set(s.host,s);}
     for(const u of given)if(!campaignSite(u))skipped.push(`${p.id}: ${u}`);
     const fecYears=fecBusy?[...new Set([...(fec?.years||[]),...(before?.years||[])])]:fec?.years;
-    const years=campaignYears({fecYears,chamber:p.chamber,seat:p.seat,inOffice:p.inOffice,cycle:config.cycle,since:p.since},from,to),campaigns=[];
+    const years=campaignYears({fecYears,chamber:p.chamber,seat:p.seat,inOffice:p.inOffice,cycle:config.cycle,since:p.since,stateLegYears:p.stateLegYears,stateLeg:p.stateLeg},from,to),campaigns=[];
     const done=new Map((redo?[]:before?.campaigns||[]).filter(c=>c.site&&!c.error&&!c.unread).map(c=>[`${c.year} ${c.site}`,c]));
     const posts=(year,had)=>db?campaignPosts(db,p.id,year):(had||[]);
     // Without the FEC's answer and no site on file, nothing is known yet: their file stays as it is, to try again.

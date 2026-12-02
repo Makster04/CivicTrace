@@ -1606,6 +1606,10 @@ function wordItems(s){
 }
 // One action after (or before) a promise: [question, bill, kind, date, side].
 function pActRow(a,side,meta){
+  // A state legislature bill (since Dec. 2, 2026): its name and link come with the action.
+  if(String(a[1]).startsWith('state:')){const [,ref,kind,date,aside,sm]=a,ok=aside===side,t=sm?.t||ref.slice(6);
+    return `<div class="kw-a"><span class="ic ${ok?'y':'x'}" aria-label="${ok?'goes the promise\'s way':'goes against the promise'}">${ok?'✓':'✕'}</span><span class="what">${esc(PACT[kind]||kind)}</span>
+    <span class="bill">${sm?.u?`<a href="${esc(sm.u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t)}<small>In the state legislature</small></span><span class="d">${esc(fmtDate(date))}</span><span class="o"></span></div>`;}
   const [q,ref,kind,date,aside]=a,bill=ref.split('#')[0],roll=ref.split('#')[1],m=meta?.[q]?.[bill]||[],L=billLink(bill),ok=aside===side;
   const title=m[2]&&String(m[2]).length<=90?m[2]:(m[1]?String(m[1]).replace(/\.$/,''):L.label),sub=m[2]&&String(m[2]).length<=90&&m[1]?m[1]:'';
   const ru=roll?rollUrl(roll):null;

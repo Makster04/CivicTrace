@@ -61,6 +61,7 @@ Truthful Statements = 100% × (True + ¾ × Mostly true + ½ × Half true + ¼ �
 - **Not counted:** unclear cases (until reviewed), no action yet, and not tested yet (for example, a candidate who isn't in office, or a promise with only one bill on it so far).
 - **One bill isn't enough (since Nov. 18, 2026):** when every action after a promise is on a single bill, it isn't called kept or broken. It waits for a second bill, unless a reviewer settles it.
 - **Implied promises** count the same as stated ones once approved. Later actions still count: a bill to restore what was lost can make one partly kept.
+- **State legislators (since Dec. 2, 2026):** someone who never served in Congress has their promises checked against their state legislature record instead: their state bills tagged to the issue questions, with the same rules (2 bills, one count per bill). Each action reads "In the state legislature." A promise made after their last state action is "Not tested yet." Since the rest of their legislature's record isn't on file, a promise with no action of theirs waits for a reviewer before it can read allegedly broken. Their state campaigns are collected too (the election years in the years they served), so promises from those races can be checked.
 - **Fact-check ratings:**
   - True 1, mostly true ¾, half true ½, mostly false ¼, false 0.
   - The Washington Post's one to four Pinocchios count as mostly true through false.
