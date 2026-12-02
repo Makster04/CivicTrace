@@ -4176,7 +4176,9 @@ const stateBillParts=k=>{const m=/^state:([A-Z]{2})-([A-Z]+)(\d+)-(\d{4})$/.exec
 function statePvpMark(k){
   const p=stateBillParts(k),b=p&&window.STATE_PVP?.bills?.[k.slice(6)];if(!b)return null;
   const sides=[...(b.worker||[]),...(b.business||[])].map(([group,pos])=>({group,pos:pos==='for'?'support':'oppose'}));
-  return {title:b.title||`${STATE_NAMES[p.st]||p.st} ${p.type} ${p.num}`,status:'scored',score:b.score,sides,sidesPart:b.score,url:b.url||null,state:p.st};
+  // Iowa's titles open with "A bill for an act" and end with "(Formerly SSB 1237.) Effective date: …": dropped.
+  const t=String(b.title||'').replace(/^An? (?:bill|joint resolution) for an act\s+/i,'').replace(/\s*\((?:Formerly|Effective)[^)]*\)[\s\S]*$/i,'').replace(/\s*Effective date:[\s\S]*$/i,'').replace(/^./,c=>c.toUpperCase());
+  return {title:t||`${STATE_NAMES[p.st]||p.st} ${p.type} ${p.num}`,status:'scored',score:b.score,sides,sidesPart:b.score,url:b.url||null,state:p.st};
 }
 const billUrl=k=>{if(/^state:/.test(k||''))return statePvpMark(k)?.url||null;const eo=/^eo-(\d+)$/.exec(k||'');if(eo)return `https://www.govinfo.gov/link/cpd/executiveorder/${eo[1]}`;const m=/^(\d+)-([a-z]+)-(\d+)$/.exec(k||'');if(!m)return null;const T={hr:'house-bill',s:'senate-bill',hjres:'house-joint-resolution',sjres:'senate-joint-resolution',hconres:'house-concurrent-resolution',sconres:'senate-concurrent-resolution',hres:'house-resolution',sres:'senate-resolution'},A={samdt:'senate-amendment',hamdt:'house-amendment'};return A[m[2]]?`https://www.congress.gov/amendment/${m[1]}th-congress/${A[m[2]]}/${m[3]}`:`https://www.congress.gov/bill/${m[1]}th-congress/${T[m[2]]}/${m[3]}`;};
 const billLabel=k=>{const sp=stateBillParts(k);if(sp)return `${STATE_NAMES[sp.st]||sp.st} ${sp.type} ${sp.num} (${sp.year})`;const eo=/^eo-(\d+)$/.exec(k||'');if(eo)return `Executive Order ${eo[1]}`;const m=/^(\d+)-([a-z]+)-(\d+)$/.exec(k||'');if(!m)return k;const L={hr:'H.R.',s:'S.',hjres:'H.J.Res.',sjres:'S.J.Res.',hconres:'H.Con.Res.',sconres:'S.Con.Res.',hres:'H.Res.',sres:'S.Res.',samdt:'S.Amdt.',hamdt:'H.Amdt.'};return `${L[m[2]]} ${m[3]} (${m[1]}th Congress)`;};
