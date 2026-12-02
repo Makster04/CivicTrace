@@ -1,6 +1,3 @@
-Here's the layout for the new idea, in the same format. I read your Voter Sentiment NLP README first. A few of its tools don't work anymore, so the file includes a section on what would change.
-
-````markdown
 # Where to Campaign (working name)
 
 **Status:** Upcoming idea. Nothing built.
@@ -138,6 +135,3 @@ Decide where it lives (below). Then a small test: one state, Reddit plus local n
 - `.(UPCOMING IDEA)_DarkMoney-Speech.md`: the same issue sorting, used on speeches.
 - `.(UPCOMING IDEA)_TheHotSeat.md`: Find your members.
 - `.01_API_SOURCES_USED.md`: add the new keys once they're in use.
-````
-
-The biggest open choice is the first one under "Still to decide": whether this belongs on Public Ledger or on its own site. As before, nothing in the repo has changed.
