@@ -72,7 +72,8 @@ Truthful Statements = 100% × (True + ¾ × Mostly true + ½ × Half true + ¼ �
 - **Fact-checks for more people:** the local refresh reads fact-checks only for the people it tracks with IDs (the full profiles).
 - **Vote claims:** 51 checked for 34 people (approved Dec. 2, 2026), and all match the roll calls. Nobody's grade moves yet: no one has 5 checked claims with a fact-check among them (Jahana Hayes has 5 vote claims and no fact-check). Only 69 of the 609 vote sentences found name a bill the tools can identify; the rest name none, or name it in words the alias list doesn't have.
 - **Implied promises:** none approved yet.
-- **Promises waiting on a verdict (Dec. 2, 2026):** 332 promises for 98 people, and 41 people graded.
+- **Promises waiting on a verdict (Dec. 2, 2026):** 724 promises for 206 people, and 123 people graded (82 House members added Dec. 2 in 11 reviewed batches of campaign-site and floor-speech tags).
+  - About 25 House members are one counted promise short of a grade, and most of the rest have one or two usable sentences or none. They wait for the campaign websites the December job is reading.
   - The 12 "allegedly broken" verdicts were reviewed Dec. 2: 4 confirmed, 6 found kept, 1 not a promise and 1 unclear.
   - 80 aren't tested yet: the person isn't in office, nothing that decides the promise has come up, or only one bill on it has.
   - 10 have no action yet, not 6 months on.
