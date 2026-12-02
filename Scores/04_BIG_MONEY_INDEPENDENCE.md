@@ -12,7 +12,7 @@
 
 **Each part in plain words** (shown on the tab when the part's name is hovered, or on a phone at the top of its row once it's opened; `UNBOUGHT_MEANING` in `public/six-scores.js`):
 
-- **Donor:** Points for how much of their money comes from regular people giving small amounts, like $200 or less. Checks of $2,000 or more count for little. *Why: When most of the money comes from lots of everyday voters, those voters are who they answer to, not a few wealthy donors.*
+- **Small-Donor Support** (called Donor until Dec. 2, 2026)**:** Points for how much of their money comes from regular people giving small amounts, like $200 or less. Checks of $2,000 or more count for little. *Why: When most of the money comes from lots of everyday voters, those voters are who they answer to, not a few wealthy donors.*
 - **PAC Penalty:** Points off for money from PACs (political action committees), groups that pool money to back candidates. Corporate and lobbyist PACs cost the most, union and issue PACs the least. *Why: PACs give to win access and influence, so their money can pull a politician toward what those groups want.*
 - **PAC Reliance:** Points off for how much of their money comes from PACs of any kind. The bigger the share, the more off. *Why: A politician whose campaign depends on PAC money has a harder time voting against those PACs.*
 - **Bundled Gifts Penalty:** Points off for donations a group collected from its members and handed over together, like checks gathered by AIPAC or Club for Growth. Donation sites like ActBlue and WinRed don't count. *Why: Each gift may be small, but the group gets credit for the whole pile, and it can expect a say in return.*
@@ -33,13 +33,13 @@
 **How it's calculated:**
 
 ```text
-75% + Donor − PAC Penalty − PAC Reliance − Bundled Gifts Penalty − Stock Penalty − Trade Penalty + Bonuses + Pledges
+75% + Small-Donor Support − PAC Penalty − PAC Reliance − Bundled Gifts Penalty − Stock Penalty − Trade Penalty + Bonuses + Pledges
 (never below 0% or above 100%)
 ```
 
 Each part adds or takes off percentage points, so the score is a percentage to one decimal.
 
-- **Donor:** up to +16 (House) or +14 (Senate). Smaller gifts earn more; a campaign funded entirely by small gifts gets the full amount.
+- **Small-Donor Support:** up to +16 (House) or +14 (Senate). Smaller gifts earn more; a campaign funded entirely by small gifts gets the full amount.
 - **PAC Penalty:** each PAC dollar times a rate by type, with corporate PACs costing the most and unions the least. For example, $100,000 from corporate PACs costs a House member 1.5 points and a senator 1. Capped at 30.
 - **PAC Reliance:** up to −10, rising with PACs' share of all receipts.
 - **Bundled Gifts Penalty** (IntegrityIndex.us's Earmark Penalty, renamed Nov. 28, 2026, since "earmark" reads as Congress's spending earmarks): forwarded gifts × 0.00002, so $50,000 costs 1 point. Capped at 30, like the PAC Penalty (since Nov. 18, 2026; IntegrityIndex.us gives no cap). $3.35M routed through AIPAC would otherwise cost 67 points. When not every group has been searched for someone, the total found is a floor: the tab says "at least" and marks the penalty "so far" (since Nov. 20, 2026).
