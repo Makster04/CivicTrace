@@ -1,6 +1,6 @@
 {
  "about": "Tags from the Congressional Record for House members without a Trustworthy grade (batch 12: Huffman, Fong, Chu, Simpson, Jonathan Jackson, Zinke, McIver, Burchett, Kustoff, Gill, Julie Johnson and Wied), each a sentence that commits them, picked by hand: {person: {question: [[side, quote, date, link, where, confidence]]}}. Checked automatically and moved in by npm run statements:accept.",
- "status": "proposed",
+ "status": "accepted automatically 2026-12-02: 3 tags moved into data/question-statements.json",
  "people": {
   "mciver": {
    "gun-purchase-limits": [
