@@ -4,6 +4,16 @@
 **Last updated:** Dec. 2, 2026
 **Based on:** the owner's Voter Sentiment NLP project (github.com/Makster04/Voter_Sentiment_NLP)
 
+**People who'd be most useful for this part:**
+- **NLP specialist (topic classification and sentiment):** the core role. Sorts posts by issue using the site's issue questions, reads the mood around each issue, and checks the model against hand-labeled posts.
+- **Survey statistician (MRP):** corrects the online talk with survey data, so county numbers reflect actual voters and not just the loudest posters. Also figures out how much each number can be trusted.
+- **Geospatial analyst:** places posts in the right state or county, builds the map, and handles House districts that split counties.
+- **Election data analyst:** pulls registered voters, turnout and past margins from the Election Assistance Commission, the Census and the MIT Election Lab, and knows how each state reports them differently.
+- **Data engineer:** builds the weekly pipeline from Reddit, Bluesky, Media Cloud and GDELT through official APIs only, keeps it within rate limits, and stores only counts, not usernames.
+- **Computational social scientist:** knows the research on what online talk can and can't say about voters, and catches the biases (who's online, who posts) before they skew the map.
+- **Data visualization specialist:** makes the map, the issue rankings and the "Where to go" table readable at a glance, with "Not enough data" shown clearly.
+- **Privacy and ethics reviewer:** checks that nothing identifies individual voters, that small places are suppressed, and that the tool can't be used to target protected groups or discourage voting.
+
 ## What it is
 
 A map of what voters in each state and county care about and talk about most in politics, shown with how many voters live there and how close their races are. It helps any candidate see where to go next and which issues to talk about once they're there.
