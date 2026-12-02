@@ -3,6 +3,14 @@
 **Status:** Partial addition.
 **Last updated:** Dec. 2, 2026
 
+**People who'd be most useful for this part**
+- **Campaign finance data analyst:** knows FEC data's quirks, like groups that file but aren't PACs, money forwarded through groups, and double counting.
+- **Entity resolution specialist:** matches the same group or LLC across FEC filings, IRS tax returns and ProPublica, even when names are spelled differently.
+- **Data engineer (big files):** handles the bulk IRS tax-return downloads and reading their grant lists.
+- **Network analyst:** follows grants backward through chains of nonprofits.
+Document AI and OCR specialist: reads TV stations' scanned ad-buy files for the ads that never reach the FEC.
+- **Investigative data journalist:** writes the Methodology explainer in plain words and sanity-checks findings.
+
 ## What's already there
 
 Most of the money trail on each profile is built: campaign money, outside spending, super PAC donors, "lists few donors" flags, nonprofits' tax returns and the eight Trackers. What's built is described in [.03_DarkMoney-Politicians.md](.03_DarkMoney-Politicians.md). This file covers only what's missing.
