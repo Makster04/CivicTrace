@@ -59,7 +59,8 @@ export function campaignSite(u){
 // election years within the years they served there (stateLegYears), so the promises from those campaigns can be checked
 // against their state record. Most states elect legislators in even years; Virginia, New Jersey, Louisiana and
 // Mississippi in odd ones.
-export const oddYearLegislature=stateLeg=>(stateLeg||[]).some(e=>/\b(New Jersey|Louisiana|Mississippi)\b/.test(e)||(/\bVirginia\b/.test(e)&&!/West Virginia/.test(e)));
+// stateLeg: the state's code ("VA", as data/config.json has it) or the offices held ("Virginia House of Delegates, …").
+export const oddYearLegislature=stateLeg=>[].concat(stateLeg||[]).map(String).some(e=>/^(VA|NJ|LA|MS)$/.test(e.trim())||/\b(New Jersey|Louisiana|Mississippi)\b/.test(e)||(/\bVirginia\b/.test(e)&&!/West Virginia/.test(e)));
 export function campaignYears({fecYears,chamber,seat,inOffice,cycle,since,stateLegYears,stateLeg},from,to){
   const within=y=>y>=from&&y<=to,years=[];
   const fec=Array.isArray(fecYears)&&fecYears.length;if(fec)years.push(...fecYears.map(Number).filter(within));

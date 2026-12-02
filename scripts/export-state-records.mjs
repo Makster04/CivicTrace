@@ -38,8 +38,9 @@ export function mergeBills(rows){
   const add=(r,source)=>{const b={state:String(r.state||'').toUpperCase(),session:r.session||null,year:yearOf(r),identifier:r.identifier,title:r.title||null,
     role:r.role||null,date:r.date||null,url:r.url||null,source,votes:(r.votes||[]).filter(v=>v&&v.option)};b.key=stateBillKey(b);if(!out.has(b.key))out.set(b.key,b);};
   for(const r of os)add(r,'Open States');
-  for(const r of ls){const n=billNumber(r.identifier),y=Number(yearOf(r));
-    const dup=[...out.values()].some(b=>b.state===String(r.state||'').toUpperCase()&&billNumber(b.identifier)===n&&(Number(b.year)===y||Number(b.year)===y+1));
+  // The same bill is "S 275" in Open States and "S0275" in LegiScan: compared without the zeros (since Dec. 2, 2026).
+  for(const r of ls){const n=plainNumber(r.identifier),y=Number(yearOf(r));
+    const dup=[...out.values()].some(b=>b.state===String(r.state||'').toUpperCase()&&plainNumber(b.identifier)===n&&(Number(b.year)===y||Number(b.year)===y+1));
     if(!dup)add(r,'LegiScan');}
   return [...out.values()].sort((a,b)=>String(b.date||b.year||'').localeCompare(String(a.date||a.year||''))||a.key.localeCompare(b.key));
 }
@@ -152,7 +153,8 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   if(process.argv.includes('--legiscan')){
     if(!process.env.LEGISCAN_API_KEY){console.log('No LEGISCAN_API_KEY in .dev.vars: run it without --legiscan, or add the key.');process.exit(1);}
     const {requestSource}=await import('../src/sources.mjs');
-    const get=url=>requestSource(url,process.env,{maxChars:40_000_000});
+    // A big state's session dataset (Texas, New York, Tennessee) runs past the usual 40 MB.
+    const get=url=>requestSource(url,process.env,{maxChars:450_000_000,big:true,timeout:300_000});
     const cacheDir=path.join(root,'.local','legiscan'),searches=read('data/question-search.json');delete searches.about;const tests=searchTests(searches);
     // Where and when each served: the legislature's state (the most common on their bills) and stateLegYears in data/config.json.
     const years=Object.fromEntries([...(read('data/config.json').people||[]),...(read('public/members-elect.json').members||[])].filter(p=>p.stateLegYears).map(p=>[p.id,p.stateLegYears]));
