@@ -1,0 +1,4 @@
+{
+ "about": "What people said about their own votes and bills, checked by a reviewer against the record, for Trustworthy's Truthful Statements (since Dec. 2, 2026; npm run truth:find lists candidates). {people: {person id: [{claim (their words), date, url (where they said it), where, record: {text (what the record shows), url (the roll call or bill)}, matches (true or false), note, reviewed (YYYY-MM-DD)}]}}. npm run truth:build counts each: matches 1, doesn't 0.",
+ "people": {}
+}

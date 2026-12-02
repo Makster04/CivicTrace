@@ -1,8 +1,8 @@
-// How much evidence each person has toward the 10-or-more goal (started Nov. 25, 2026): promises for Keeps Their Word,
+// How much evidence each person has toward the 10-or-more goal (started Nov. 25, 2026): promises for Trustworthy,
 // quotes tagged to the alignment questions, and issue stances for Ideology, with what each is still short of and the
 // source most likely to fill it. Everyone the site shows: the full profiles (public/research.json), every senator and
 // House member (public/senate.json, public/house.json) and the members-elect (public/members-elect.json).
-//   promises  public/promises.json: the promises found for Keeps Their Word
+//   promises  public/promises.json: the promises found for Trustworthy
 //   quotes    public/question-statements.json: what they said, tagged to a question with its side
 //   stances   the questions with evidence of where they stand: a vote, bill or official act
 //             (public/question-stances.json, by bioguide ID), a tagged quote, or a tagged state bill they sponsored or

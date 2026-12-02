@@ -2,14 +2,14 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {renderScorecardSvg,fundingParts} from '../public/scorecard.js';
 
-const model={id:'booker',name:'Cory Booker',party:'D',office:'U.S. Senate',state:'New Jersey',raised:18869341.39,cash:23060940.12,period:'Jan 2025–Jun 2026',reviewedAt:'Oct 2, 2026',matchConfigured:false,grades:[{label:'Keeps Their Word',value:null},{label:'Shows Up',value:67,detail:'From roll calls'},{label:'Big Money Independence',value:null},{label:'Plays by the Rules',value:null},{label:'People First',value:100}]};
+const model={id:'booker',name:'Cory Booker',party:'D',office:'U.S. Senate',state:'New Jersey',raised:18869341.39,cash:23060940.12,period:'Jan 2025–Jun 2026',reviewedAt:'Oct 2, 2026',matchConfigured:false,grades:[{label:'Trustworthy',value:null},{label:'Shows Up',value:67,detail:'From roll calls'},{label:'Big Money Independence',value:null},{label:'Plays by the Rules',value:null},{label:'People First',value:100}]};
 const tag=(t,attrs='')=>new RegExp(`${attrs}[^>]*><tspan[^>]*>${t}</tspan>`);
 
 test('the card is on the party\'s color, 4:5, and shows the supplied grades and missing data as missing',()=>{
   const dem=renderScorecardSvg(model),rep=renderScorecardSvg({...model,party:'R',raised:null,cash:null}),ind=renderScorecardSvg({...model,party:'I'});
   assert.match(dem,/<rect width="1000" height="1250" fill="#70acff"\/>/);assert.match(rep,/fill="#ff969c"\/>/);assert.match(ind,/fill="#bbc2cc"\/>/);
   assert.match(dem,/width="1000" height="1250" viewBox="0 0 1000 1250"/);
-  assert.match(dem,tag('67\\.0%'));assert.match(dem,/Keeps Their Word: Not graded yet/);assert.match(dem,tag('\\$18\\.87M'));assert.match(dem,/Jan 2025–Jun 2026/);
+  assert.match(dem,tag('67\\.0%'));assert.match(dem,/Trustworthy: Not graded yet/);assert.match(dem,tag('\\$18\\.87M'));assert.match(dem,/Jan 2025–Jun 2026/);
   assert.match(rep,tag('Not available'));assert.doesNotMatch(rep,/\$0/);
   assert.match(dem,tag('CORY BOOKER'));assert.match(dem,tag('NEW JERSEY · DEMOCRAT · U.S. SENATE'));
 });
@@ -26,8 +26,8 @@ test('download embeds raster portraits only and escapes model text',()=>{
 
 test('the five grades, each once in order, with a bar as long as the score and the grade\'s color',()=>{
   const svg=renderScorecardSvg({...model,grades:[{value:95},{value:85},{value:75},{value:65},{value:16}]});
-  const labels=[...svg.matchAll(/><tspan[^>]*>(KEEPS THEIR WORD|EFFECTIVENESS|BIG MONEY INDEPENDENCE|PLAYS BY THE RULES|PEOPLE FIRST)<\/tspan>/g)].map(m=>m[1]);
-  assert.deepEqual(labels,['KEEPS THEIR WORD','EFFECTIVENESS','BIG MONEY INDEPENDENCE','PLAYS BY THE RULES','PEOPLE FIRST']);
+  const labels=[...svg.matchAll(/><tspan[^>]*>(TRUSTWORTHY|EFFECTIVENESS|BIG MONEY INDEPENDENCE|PLAYS BY THE RULES|PEOPLE FIRST)<\/tspan>/g)].map(m=>m[1]);
+  assert.deepEqual(labels,['TRUSTWORTHY','EFFECTIVENESS','BIG MONEY INDEPENDENCE','PLAYS BY THE RULES','PEOPLE FIRST']);
   assert.match(svg,tag('FIVE GRADES'));assert.doesNotMatch(svg,/FOUR MEASURES|Promises delivered|Ethics/);
   for(const [grade,color,score] of [['A','#138a50',95],['B','#5f8f1e',85],['C','#a87708',75],['D','#bd6416',65],['F','#cc3d4a',16]]){
     assert.match(svg,new RegExp(`fill="${color}"[^>]*font-size="30"[^>]*><tspan[^>]*>${grade}</tspan>`));

@@ -2227,3 +2227,16 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .gs-cell b { font: 800 1.05rem/1 var(--font-display); min-width: 2.2ch; }
 .gs-cell span { font: 500 .8rem/1 var(--font-mono); color: var(--ink-2); }
 .gs-F { grid-column: 1 / -1; max-width: 150px; }
+
+/* Trustworthy (Dec. 2, 2026): implied promises (the signal, the break and the reaction) and the truthful statements list. */
+.tw-imp, .tw-truth { margin: 0 0 26px; }
+.tw-lede { color: var(--ink-2); margin: 0 0 12px; }
+.tw-ex .kw-ph::after { content: none; }
+.tw-three { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 12px 18px 8px; }
+.tw-src { margin-top: 6px !important; font-size: .8rem !important; color: var(--muted) !important; }
+.tw-exnote { font-style: italic; margin-bottom: 14px; }
+.tw-claim { display: flex; gap: 12px; align-items: flex-start; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 0 0 10px; }
+.tw-claim[hidden] { display: none; }
+.tw-claim .kw-meta { margin: 4px 0 0; }
+.tw-cq { margin: 0; font-family: var(--font-display); font-size: 1.02rem; overflow-wrap: anywhere; }
+@media (max-width: 720px) { .tw-three { grid-template-columns: 1fr; } .tw-claim { flex-direction: column; } }

@@ -1,0 +1,15 @@
+{
+ "about": "The fact-checkers Trustworthy's Truthful Statements may count (scripts/build-truth.mjs, since Dec. 2, 2026). A fact-check is kept only when its publisher (matched by \"match\", a pattern for the name Google's Fact Check Tools gives) is \"allowed\": its terms were checked and allow showing its rating, the claim as it quoted it and a link to the fact-check. \"pending\": not checked yet, so nothing from it is counted or shown. When one is cleared, set status to \"allowed\", note what the terms say in \"terms\" and the day in \"checked\", then run npm run truth:build.",
+ "publishers": {
+  "politifact": {"name": "PolitiFact", "match": "politifact", "status": "pending", "terms": null, "checked": null},
+  "factcheck-org": {"name": "FactCheck.org", "match": "factcheck\\.org", "status": "pending", "terms": null, "checked": null},
+  "washington-post": {"name": "The Washington Post", "match": "washington ?post", "status": "pending", "terms": null, "checked": null},
+  "ap": {"name": "Associated Press", "match": "associated press|^ap\\b|ap fact check|apnews", "status": "pending", "terms": null, "checked": null},
+  "reuters": {"name": "Reuters", "match": "reuters", "status": "pending", "terms": null, "checked": null},
+  "usa-today": {"name": "USA Today", "match": "usa ?today", "status": "pending", "terms": null, "checked": null},
+  "snopes": {"name": "Snopes", "match": "snopes", "status": "pending", "terms": null, "checked": null},
+  "afp": {"name": "AFP Fact Check", "match": "\\bafp\\b|agence france", "status": "pending", "terms": null, "checked": null},
+  "lead-stories": {"name": "Lead Stories", "match": "lead stories|leadstories", "status": "pending", "terms": null, "checked": null},
+  "check-your-fact": {"name": "Check Your Fact", "match": "check ?your ?fact", "status": "pending", "terms": null, "checked": null}
+ }
+}

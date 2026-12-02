@@ -1,7 +1,7 @@
 // The site's news, for the ticker under the top bar and the Latest updates page (public/ticker.js), written to
 // public/news.json (approved 2026-11-14):
 //   grade     a grade that moved since the last six-score log (scripts/scores-monthly.mjs, the page's own scoring), or
-//             someone newly graded or no longer graded: Keeps Their Word, Effectiveness and People First, for everyone graded;
+//             someone newly graded or no longer graded: Trustworthy, Effectiveness and People First, for everyone graded;
 //             not a move that only reflects a change in how the grade is worked out (SCORING_CHANGES); a person's grade
 //             is listed once, with its newest change (newestPerGrade)
 //   promise   a reviewed promise verdict (data/promise-reviews.json: kept, partially kept, broken, allegedly broken),
@@ -52,8 +52,9 @@ export function gradeWhy(g,a,b){
   const d=k=>(Number(b?.[k])||0)-(Number(a?.[k])||0),fresh=!a||a.pct==null;
   if(g==='word'){
     if(fresh)return plural(b.counted||0,'promise')+' decided';
-    const c=d('counted'),br=d('broken');
-    return c>0?`${plural(c,'more promise')} checked${br>0?`, ${br} broken`:''}`:c<0?`${plural(-c,'fewer promise')} counted`:'a verdict changed';
+    const c=d('counted'),br=d('broken'),cl=d('claims');
+    // (and since Dec. 2, 2026, checked claims: Trustworthy's Truthful Statements)
+    return c>0?`${plural(c,'more promise')} checked${br>0?`, ${br} broken`:''}`:c<0?`${plural(-c,'fewer promise')} counted`:cl>0?`${plural(cl,'more checked claim')}`:cl<0?`${plural(-cl,'fewer checked claim')}`:'a verdict changed';
   }
   if(g==='showsup'){
     if(fresh)return b.votes!=null?`${plural(b.votes,'roll call')} on record`:'their record was read';

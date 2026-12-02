@@ -1,0 +1,77 @@
+# 2. Trustworthy
+
+Called **Keeps Their Word** until Dec. 2, 2026. Its code key is still `word`.
+
+**Purpose:** whether they keep the promises they make to voters, and whether what they say is true. It measures follow-through and honesty, not whether you agree with them.
+
+**Two parts:**
+
+- **Campaign Promises Kept (70%):** their promises to voters, checked against what they did afterward. These are stated promises in their own words ("I will…") and implied promises (a position they ran on and were backed for, approved by a reviewer).
+- **Truthful Statements (30%):** their claims as rated by independent fact-checkers, plus what they say about their own record, checked against the record.
+
+**What it uses:**
+
+- Promises from campaign sites, speeches, posts, press releases, debates and signed pledges ("I will…", "I'll vote to…").
+- Each promise is matched to the votes and bills that decide it, using only actions dated after the promise.
+- Implied promises, from `data/implied-promises.json` (reviewer-approved). Each needs three parts, each with a source:
+  - **The signal:** sustained backing on one issue (group ratings, endorsements, money from that side), plus their own public words lining up with it. Money or ratings alone aren't enough.
+  - **The break:** a deciding action against it. That's a vote on the issue itself, or a confirmation vote when the nominee's stance on it was the center of the fight and they explained their vote in those terms.
+  - **The reaction:** their backers treated it as a broken commitment, for example by pulling endorsements, dropping ratings or stopping money.
+- Published fact-checks of claims they made, from Google's Fact Check Tools (`npm run truth:export` on the computer with the local database). These count only from fact-checkers cleared in `data/fact-checkers.json`, meaning their terms allow showing the rating, the claim and a link.
+- What they said about their own votes and bills, checked by a reviewer against the record (`data/record-claims.json`; `npm run truth:find` lists candidates).
+
+**What the tab shows:**
+
+- The two parts in the breakdown.
+- Their implied promises, or an example when they have none (Susan Collins and Roe v. Wade).
+- Each stated promise with its verdict, the actions behind it and the reason.
+- Each checked claim with its rating or whether it matches the record, and its source.
+
+**Each part in plain words** (shown when a part's name is hovered, or on a phone at the top of its row once it's opened; `PART_MEANING` in `public/six-scores.js`):
+
+- **Campaign Promises Kept:** Their promises to voters, in their own words or implied by the backing they ran on, checked against what they did afterward. *Why: Voters choose people on what they say they will do.*
+- **Truthful Statements:** Their claims as rated by independent fact-checkers, and what they say about their own record checked against it. *Why: You can only judge someone by what they say if what they say is true.*
+- **Kept:** Promises they followed through on with their votes or bills. *Why: Doing what you told voters is the whole point of a promise.*
+- **Partially kept:** Promises they acted on only in part; each counts half. *Why: Getting part of the way still means something, but less than keeping it.*
+- **Broken:** Promises their own votes went against. *Why: Voters were told one thing and got the opposite.*
+- **Allegedly broken:** Promises to act where they did nothing for a long time while others acted; counted the same as broken. *Why: Doing nothing on a promise can break it as surely as voting against it.*
+- **Not counted yet:** Promises a reviewer still has to decide, ones with no action or test yet, and vague ones. *Why: A promise only counts once the record settles it.*
+
+**How it's calculated:**
+
+```text
+Trustworthy = 70% × Campaign Promises Kept + 30% × Truthful Statements
+
+Campaign Promises Kept = 100% × (Kept + ½ × Partially kept) ÷ (Kept + Partially kept + Broken + Allegedly broken)
+
+Truthful Statements = 100% × (True + ¾ × Mostly true + ½ × Half true + ¼ × Mostly false + claims that match the record) ÷ checked claims
+```
+
+- **A part without enough drops out** and the other counts in full. Campaign Promises Kept needs 3 decided promises. Truthful Statements needs 5 checked claims.
+- **Kept:** they voted for, sponsored or cosponsored it, on at least 2 bills, and nothing afterward went against it.
+- **Partially kept (½):** they backed a version that goes only partway.
+- **Broken:** they voted against it, on at least 2 bills (or backed it, then voted against it on 2 later bills).
+- **Allegedly broken:** 6 months or more in office with no action on it while colleagues were acting on it. Counted as broken once a reviewer confirms it. Until then it's listed as "Allegedly broken · waiting for review" and not counted.
+- **Not counted:** unclear cases (until reviewed), no action yet, and not tested yet (for example, a candidate who isn't in office, or a promise with only one bill on it so far).
+- **One bill isn't enough (since Nov. 18, 2026):** when every action after a promise is on a single bill, it isn't called kept or broken. It waits for a second bill, unless a reviewer settles it.
+- **Implied promises** count the same as stated ones once approved. Later actions still count: a bill to restore what was lost can make one partly kept.
+- **Fact-check ratings:**
+  - True 1, mostly true ¾, half true ½, mostly false ¼, false 0.
+  - The Washington Post's one to four Pinocchios count as mostly true through false.
+  - A rating off that scale ("misleading", "needs context") isn't counted.
+  - Only claims they made count, not claims about them.
+- **For a president:** PolitiFact's tracker also counts.
+
+## THINGS STILL NOT ADDED, UPDATED, OR CALCULATED YET
+
+- **Fact-checkers' terms:** none of the 10 fact-checkers in `data/fact-checkers.json` has been cleared yet, so no fact-check counts or shows. Each needs its terms checked first.
+- **Fact-checks for more people:** the local refresh reads fact-checks only for the people it tracks with IDs (the full profiles).
+- **Own-record checks:** none reviewed yet. `npm run truth:find` lists the candidates.
+- **Implied promises:** none approved yet.
+- **Promises waiting on a verdict (Dec. 2, 2026):** 333 promises for 98 people, and 31 people graded.
+  - 12 "allegedly broken" verdicts wait for a reviewer to confirm them.
+  - 80 aren't tested yet: the person isn't in office, nothing that decides the promise has come up, or only one bill on it has.
+  - 10 have no action yet, not 6 months on.
+  - 7 unclear ones wait for review.
+- **Promise trackers:** PolitiFact's trackers count only for the president. No tracker is read for anyone else.
+- **Debates and interviews on video or audio** aren't read. This is on hold.

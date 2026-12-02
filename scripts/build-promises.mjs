@@ -1,4 +1,4 @@
-// Keeps Their Word: every promise a profiled politician made to voters, and whether they kept it.
+// Trustworthy: every promise a profiled politician made to voters, and whether they kept it.
 //
 // The promises are the statements tagged to the alignment questions (data/question-statements.json: campaign websites,
 // campaign posts, speeches, press releases) whose words commit them to something: "I will…", "I'll vote to…", "Jon will
@@ -27,7 +27,7 @@
 // Writes public/promises.json. Run after npm run statements:record and npm run bills:record.
 // Since Nov. 26, 2026 every sitting senator and House member is judged too, from their tagged floor speeches. Their
 // promises are in public/promises.json only as what the grade needs (compactPromise), and in full in
-// public/promises/<id>.json, which their profile reads when Keeps Their Word opens, so the home page stays quick.
+// public/promises/<id>.json, which their profile reads when Trustworthy opens, so the home page stays quick.
 //   npm run promises:build
 //   npm run promises:build -- --today 2026-11-13   judge as of a given day
 import fs from 'node:fs';
@@ -144,6 +144,22 @@ export function activityIndex(all){
   return (qs,chamber,from,to,except)=>qs.reduce((t,q)=>t+(by[q]?.[chamber]||[]).filter(([d,bg])=>d>from&&d<=to&&bg!==except).length,0);
 }
 const kindOf=where=>/campaign|candidate questionnaire/i.test(where||'')?'campaign':'office';
+// Implied promises (since Dec. 2, 2026): a position they ran on and were backed for, without an "I will…" sentence,
+// approved by a reviewer in data/implied-promises.json ({people: {id: [entry]}}). An entry needs all three parts, each
+// with its text and at least one source ({t, u}): the signal (the backing they had on one issue, and their own words
+// lining up with it), the break (the deciding action against it) and the reaction (the backers treating it as a broken
+// commitment); the question and side it's filed under, the day of the break, the verdict (status, why) and the day it
+// was reviewed. It counts the same as a stated promise. Returns the promise, or {error} saying what's missing.
+export const IMPLIED_PARTS=['signal','break','reaction'];
+export function impliedPromise(e){
+  const day=d=>/^\d{4}-\d{2}-\d{2}$/.test(String(d||'')),bad=[];
+  if(!e?.question)bad.push('no question');if(![0,1].includes(e?.side))bad.push('no side');if(!day(e?.date))bad.push('no date');
+  for(const k of IMPLIED_PARTS)if(!e?.[k]?.text||!(e[k].sources||[]).some(s=>/^https?:\/\//.test(s?.u||'')))bad.push(`the ${k} needs its text and a source`);
+  if(!STATUSES.includes(e?.status))bad.push('no verdict');if(!e?.why)bad.push('no reason');if(!day(e?.reviewed))bad.push('not reviewed');
+  if(bad.length)return {error:bad.join('; ')};
+  return {key:`implied:${e.question}@${e.date}`,qs:[[e.question,e.side]],quote:e.signal.text,date:e.date,url:e.break.sources[0].u,where:'Implied promise',kind:'implied',
+    status:e.status,rule:'reviewed',why:e.why,reviewed:e.reviewed,signal:e.signal,break:e.break,reaction:e.reaction,forN:0,againstN:0,acts:[],before:[],beforeN:0};
+}
 // Every profiled person's promises. statements: data/question-statements.json; people: the profiles; evidence(bioguide)
 // -> their question evidence; campaign(id) -> their campaign text; activity(questions, chamber, from, to, except bioguide)
 // -> how many actions other members took on them (activityIndex).
@@ -151,10 +167,10 @@ const kindOf=where=>/campaign|candidate questionnaire/i.test(where||'')?'campaig
 // deadline and review that can change its status.
 export const compactPromise=p=>({key:p.key,qs:p.qs,status:p.status,date:p.date,kind:p.kind,...(p.deadline?{deadline:p.deadline}:{}),...(p.reviewed?{reviewed:p.reviewed}:{})});
 export const PROMISE_DIR='public/promises';
-export function buildPromises({statements,people,evidence,campaign,dirs,elect,reviews={},activity=null,today}){
-  const out={},queue=[];
+export function buildPromises({statements,people,evidence,campaign,dirs,elect,reviews={},activity=null,today,implied={}}){
+  const out={},queue=[],skipped=[];
   for(const person of people){
-    const tags=statements[person.id];if(!tags)continue;
+    const tags=statements[person.id]||{},theirs=implied?.[person.id]||[];if(!Object.keys(tags).length&&!theirs.length)continue;
     const names=[person.short,String(person.name||'').split(/\s+/)[0]].filter((n,i,a)=>n&&a.indexOf(n)===i);
     const docs=campaignDocs(campaign(person.id)),ev=person.bioguide?evidence(person.bioguide)||{}:{};
     const office=officeWindow(person,{dirs,evidence:ev,elect:elect(person),today});
@@ -176,10 +192,11 @@ export function buildPromises({statements,people,evidence,campaign,dirs,elect,re
         forN:v.forN,againstN:v.againstN,acts:v.acts,before:v.before.sort((a,b)=>b[3].localeCompare(a[3])).slice(0,3),beforeN:v.before.length};
       mine.push(p);if(v.status==='unclear'&&v.rule!=='reviewed')queue.push(`${person.id} ${key}`);
     }
+    for(const e of theirs){const p=impliedPromise(e);if(p.error)skipped.push(`${person.id} ${e?.question||'?'}@${e?.date||'?'}: ${p.error}`);else mine.push(p);}
     const order=Object.fromEntries(STATUSES.map((s,i)=>[s,i]));
     if(mine.length)out[person.id]=mine.sort((a,b)=>order[a.status]-order[b.status]||b.date.localeCompare(a.date));
   }
-  return {people:out,queue};
+  return {people:out,queue,skipped};
 }
 
 function main(){
@@ -197,7 +214,8 @@ function main(){
   for(const r of [...R.races,...(R.liteRaces||[])]){const w=r.result?.winner;if(!w)continue;winners.add(w);for(const n of r.nominees||[])if((n.id||n.fecCand)===w&&n.profile)winners.add(n.profile);}
   const reviews=has('data/promise-reviews.json')?read('data/promise-reviews.json').people||{}:{};
   const evDir=path.join(ROOT,'public','question-evidence'),everyone=Object.fromEntries(fs.readdirSync(evDir).filter(f=>f.endsWith('.json')).map(f=>[f.slice(0,-5),JSON.parse(fs.readFileSync(path.join(evDir,f),'utf8'))]));
-  const {people:out,queue}=buildPromises({statements,people,dirs,reviews,today,activity:activityIndex(everyone),
+  const implied=has('data/implied-promises.json')?read('data/implied-promises.json').people||{}:{};
+  const {people:out,queue,skipped}=buildPromises({statements,people,dirs,reviews,today,implied,activity:activityIndex(everyone),
     evidence:bg=>has(`public/question-evidence/${bg}.json`)?read(`public/question-evidence/${bg}.json`):null,
     campaign:id=>has(`data/campaign-text/${id}.json`)?read(`data/campaign-text/${id}.json`):null,
     elect:p=>electIds.has(p.id)||(!dirs.has(p.bioguide)&&winners.has(p.id))});
@@ -205,10 +223,11 @@ function main(){
   const dir=path.join(ROOT,PROMISE_DIR);fs.rmSync(dir,{recursive:true,force:true});fs.mkdirSync(dir,{recursive:true});
   for(const id of Object.keys(out))if(basicIds.has(id)){
     fs.writeFileSync(path.join(dir,`${id}.json`),JSON.stringify({person:id,built:today,promises:out[id]}));out[id]=out[id].map(compactPromise);}
-  fs.writeFileSync(path.join(ROOT,'public','promises.json'),JSON.stringify({about:'Each profiled politician\'s promises to voters and whether they kept them: {person id: [{key, qs: [[question, side]], quote, sentence (the full sentence a short quote was cut from), date, url, where, kind (campaign or office), status (kept, partly (partially kept), broken, alleged (allegedly broken: no action while others acted), unclear, no-action, not-tested), rule (all-for, all-against, reversal, mixed, one-bill, no-action, grace, not-in-office, left-office, reviewed), why, deadline, forN, againstN, acts: [[question, bill, kind, date, side]] after the promise, before: the latest 3 earlier ones, beforeN}]}. Written by scripts/build-promises.mjs from data/question-statements.json, public/question-evidence/ and data/promise-reviews.json.',
+  fs.writeFileSync(path.join(ROOT,'public','promises.json'),JSON.stringify({about:'Each profiled politician\'s promises to voters and whether they kept them: {person id: [{key, qs: [[question, side]], quote, sentence (the full sentence a short quote was cut from), date, url, where, kind (campaign, office, or implied: a position they ran on and were backed for, approved by a reviewer, with its signal, break and reaction), status (kept, partly (partially kept), broken, alleged (allegedly broken: no action while others acted), unclear, no-action, not-tested), rule (all-for, all-against, reversal, mixed, one-bill, no-action, grace, not-in-office, left-office, reviewed), why, deadline, forN, againstN, acts: [[question, bill, kind, date, side]] after the promise, before: the latest 3 earlier ones, beforeN}]}. Written by scripts/build-promises.mjs from data/question-statements.json, public/question-evidence/ and data/promise-reviews.json.',
     built:today,graceMonths:GRACE_MONTHS,people:out}));
   const all=Object.values(out).flat(),n={};for(const p of all)n[p.status]=(n[p.status]||0)+1;
   console.log(`${all.length} promises for ${Object.keys(out).length} people: ${STATUSES.filter(s=>n[s]).map(s=>`${n[s]} ${s}`).join(', ')}.`);
+  if(skipped.length)console.log(`${skipped.length} implied promise${skipped.length===1?'':'s'} left out (data/implied-promises.json):\n  ${skipped.join('\n  ')}`);
   if(queue.length)console.log(`${queue.length} unclear, for a reviewer (data/promise-reviews.json):\n  ${queue.join('\n  ')}`);
 }
 // The ticker's news (grade changes and reviewed verdicts follow from the promises), after the promises are written.

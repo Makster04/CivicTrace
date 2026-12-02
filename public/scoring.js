@@ -5,7 +5,7 @@ import {billKey,billKeyFromText,promiseScore,tradeChecks,ethicsScore,pvpScore,pv
 import {tradesInDonors,businessLoyalty,BUSINESS_FUNDERS} from './influence.js';
 import {topBusinessDonors,lobbiedBills} from './lobbied.js';
 import {pacTypeOf} from './pac-types.js';
-import {ideology,keepsTheirWord,showsUp,aboveBoard,peopleFirst,behaviorCci} from './six-scores.js';
+import {ideology,trustworthy,showsUp,aboveBoard,peopleFirst,behaviorCci} from './six-scores.js';
 
 export const voteBill=v=>billKeyFromText((v.bill||{}).measure);
 // A president's record entries on bills and orders ({bill: "119-hr-1" or "eo-14251", position: "Signed" or "Vetoed"}).
@@ -91,7 +91,7 @@ export function makeScorer(data,committees={committees:{},people:{}},sectors={},
       const lobbied=s.office?null:lobbiedBills(v.scored,businessDonors(s),ctx.lobbying);
       return {
         ideology:ideology(s,data.issues,{ratings:ctx.ratings?.[s.id]||null,questions:ctx.questions||null}),
-        word:keepsTheirWord(s,{promises:ctx.promises?.[s.id]||null,today:ctx.today||null}),
+        word:trustworthy(s,{promises:ctx.promises?.[s.id]||null,today:ctx.today||null,truth:ctx.truth?.[s.id]||null}),
         showsup:showsUp(s,{attendance:ctx.attendance,getItDone:ctx.getItDone,across:ctx.across,asOfYear}),
         aboveboard:aboveBoard(s,{trades:ctx.trades||reviewedTrades(s),conflicts:ctx.conflicts,asOfYear}),
         peoplefirst:peopleFirst(v,behaviorCci({businessVotes:votes,lobbied})),
@@ -118,7 +118,7 @@ export function gradedPeople(data,{senate=[],house=[]}={}){
 // questions: {list, categories} from public/questions.json, for the Ideology lean (each person's stances are person.qst).
 // promises: public/promises.json (each profile's promises and verdicts); today: the day its "no action yet" deadlines are
 // checked against (default: today). lobbying: public/lobbied-bills.json, who lobbied each scored bill (Lobbied Bills).
-export const sixContext=({attendance=null,getItDone=null,across=null,conflicts=null,ratings=null,questions=null,promises=null,lobbying=null,today=null}={})=>({attendance:attendance||null,getItDone:getItDone||null,across:across||null,conflicts:conflicts||null,ratings:ratings?.people||null,questions:questions||null,promises:promises?.people||null,lobbying:lobbying||null,today:today||new Date().toISOString().slice(0,10)});
+export const sixContext=({attendance=null,getItDone=null,across=null,conflicts=null,ratings=null,questions=null,promises=null,lobbying=null,truth=null,today=null}={})=>({attendance:attendance||null,getItDone:getItDone||null,across:across||null,conflicts:conflicts||null,ratings:ratings?.people||null,questions:questions||null,promises:promises?.people||null,lobbying:lobbying||null,truth:truth?.people||null,today:today||new Date().toISOString().slice(0,10)});
 // The grades the monthly change log records: those that come from the site's own files alone, so they're the same on
 // every page that shows them. Big Money Independence, and Plays by the Rules once a profile has read the refresh's trade records, also use
 // the refresh's saved records, so the log leaves them out for now.

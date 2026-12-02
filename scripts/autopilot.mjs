@@ -32,6 +32,8 @@ export const JOBS=[
   {key:'superpac-races',when:'month',what:'super PAC spending for and against each candidate',hours:4,steps:[['scripts/build-super-pac-races.mjs']]},
   {key:'outside',when:'month',what:'outside spending on the profiles',hours:4,steps:[['scripts/build-outside-spending.mjs']]},
   {key:'statements-export',when:'month',what:'press releases and posts, for tagging',steps:[['scripts/export-statements.mjs']]},
+  // Fact-checks of what they said, for Trustworthy's Truthful Statements (since Dec. 2, 2026).
+  {key:'truth',when:'month',what:'Trustworthy: fact-checked claims',steps:[['scripts/export-truth.mjs'],['scripts/build-truth.mjs']]},
   {key:'state-export',when:'month',what:'state legislature records, for tagging',steps:[['scripts/export-state-records.mjs','--legiscan']]},
   {key:'money',when:'month',what:'campaign totals and money routed through groups (FEC)',wait:60,hours:12,steps:[['scripts/update-campaign-money.mjs'],['scripts/build-bundled.mjs']]},
   {key:'scores-monthly',when:'month',what:'the monthly grade log',steps:[['scripts/scores-monthly.mjs'],['scripts/integrity-preview-monthly.mjs']]},

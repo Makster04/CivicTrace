@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 2: Keeps Their Word is now Trustworthy.** The score now has two parts: Campaign Promises Kept (70%), the promises they made to voters checked against what they did afterward, and Truthful Statements (30%), their claims as rated by independent fact-checkers and what they say about their own record checked against it. Promises can now also be implied: a position someone ran on and was backed for, then acted against, approved by a reviewer with sources for each step. A part without enough (3 decided promises or 5 checked claims) drops out, so no grade moves until claims are checked. In Rankings it's Most and Least Trustworthy.
 - **Dec. 1: The home page cards go newest first.** The Latest updates cards on the home page now show the newest updates in the same order as the Latest updates page, instead of taking turns by kind. <!-- not news -->
 - **Dec. 1: Latest updates leaves out grade changes from the switch to Effectiveness.** When Shows Up became Effectiveness, nearly everyone's grade moved at once, and each move was listed as a grade change though nobody's record had changed. Those are gone; Effectiveness changes are listed again from the next monthly score update, measured on the new scale. <!-- not news -->
 - **Dec. 1: One grade change per person.** Latest updates now lists each person's grade once, with its newest change, instead of every move since the last monthly update. <!-- not news -->
