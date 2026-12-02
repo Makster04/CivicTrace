@@ -183,6 +183,13 @@
     "why": "No Senate version of the Justice in Policing Act was introduced this Congress for her to join, and she didn’t join the 2024 one (S. 4991). She cosponsored a different policing bill, the Preventing Authoritarian Policing Tactics on America’s Streets Act (S. 2386, July 2025).",
     "date": "2026-12-02"
    }
+  },
+  "warner": {
+   "voter-id@2026-03-17": {
+    "status": "alleged",
+    "date": "2026-12-02",
+    "why": "He said \"I support voter ID\" on the Senate floor (Mar. 17, 2026), then voted against the SAVE Act and its versions five times (Mar. 26 to Aug. 8, 2026). The SAVE Act requires photo ID to vote but also proof of citizenship to register, so his votes may have been about the citizenship part; he hasn't backed a voter-ID bill on its own. Allegedly broken rather than broken because the bill mixed the two."
+   }
   }
  }
 }
