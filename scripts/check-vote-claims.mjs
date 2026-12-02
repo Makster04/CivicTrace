@@ -11,6 +11,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import {voteviewFiles,CAST} from '../src/voteview.mjs';
+import {decidesBill} from './state-acts.mjs';
+import {plainNumber} from './export-state-records.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 const readIf=f=>{try{return JSON.parse(fs.readFileSync(path.join(root,f),'utf8'));}catch{return null;}};
@@ -27,6 +29,16 @@ export function billVotes(files,key,icpsr,{congress,chamber}={}){
     question:r.vote_question||'',final:finalVote(r.vote_question),description:String(r.vote_desc||r.dtl_desc||'').slice(0,200),result:r.vote_result||'',cast:votes.get(Number(r.rollnumber))||'Not a member',
     url:`https://voteview.com/rollcall/R${chamber}${congress}${String(Number(r.rollnumber)).padStart(4,'0')}`}));
 }
+// A state legislature bill a claim names ("HB 1234"), looked up in their state record (data/state-records/<id>.json;
+// since Dec. 2, 2026): the bill with that number in the six years up to the claim, their role on it, and their votes on
+// it, each marked final when it decides the bill (passage, third reading, enactment, concurring, a veto override).
+export function stateBillVotes(rec,number,date){
+  const y=Number(String(date||'').slice(0,4))||9999,want=plainNumber(number);
+  return (rec?.bills||[]).filter(b=>plainNumber(b.identifier)===want&&Number(b.year)<=y&&Number(b.year)>=y-6).flatMap(b=>{
+    const base={bill:b.key,congress:null,chamber:'state',description:String(b.title||'').slice(0,200),url:b.url||null,role:b.role||null};
+    const v=(b.votes||[]).filter(x=>x.option==='yes'||x.option==='no').map(x=>({...base,roll:null,date:x.date||null,question:x.motion||'',final:decidesBill(x.motion),result:x.result||'',cast:x.option==='yes'?'Yea':'Nay'}));
+    return v.length?v:[{...base,roll:null,date:b.date||null,question:b.role?`${b.role==='sponsor'?'Sponsored':'Cosponsored'} it`:'On their record',final:false,result:'',cast:'No vote on file'}];});
+}
 const congressOf=d=>Math.floor((Number(String(d||'2026').slice(0,4))-1789)/2)+1;
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
@@ -40,11 +52,12 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   let claims=0,found=0,n=0;
   for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.json')).sort()){
     const id=f.slice(0,-5);if(only.length&&!only.includes(id))continue;
-    const p=people.get(id);if(!p?.bioguide)continue;
-    const list=JSON.parse(fs.readFileSync(path.join(dir,f),'utf8')).filter(c=>c.bills?.length),checked=[];
+    const p=people.get(id),stateRec=readIf(`data/state-records/${id}.json`);if(!p?.bioguide&&!stateRec)continue;
+    const list=JSON.parse(fs.readFileSync(path.join(dir,f),'utf8')).filter(c=>c.bills?.length||c.stateBills?.length),checked=[];
     for(const c of list){
       const votes=[];
-      for(const key of c.bills){
+      if(stateRec)for(const n of c.stateBills||[])votes.push(...stateBillVotes(stateRec,n,c.date));
+      if(p?.bioguide)for(const key of c.bills||[]){
         const [kc,t,num]=key.split('-'),base=Number(kc)||congressOf(c.date),tries=[...new Set([Number(kc),base-1,base-2,base-3,base-4])].filter(x=>x>=101);
         for(const cg of tries)for(const ch of ['H','S']){
           const fl=await load(cg,ch);if(!fl)continue;
