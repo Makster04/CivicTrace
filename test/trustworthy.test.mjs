@@ -1,6 +1,6 @@
 // Trustworthy (approved Dec. 2, 2026; Keeps Their Word before): 70% Campaign Promises Kept + 30% Truthful Statements, a
 // part without enough dropping out; implied promises counted like stated ones; checked claims from cleared fact-checkers
-// and reviewed own-record checks.
+// and reviewed vote claims (only those: the owner's call, Dec. 2, 2026).
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -10,6 +10,7 @@ import {normalizeRating,publisherOf,personClaims,buildTruth} from '../scripts/bu
 import {claimantIs,exportClaims} from '../scripts/export-truth.mjs';
 import {impliedPromise,buildPromises,IMPLIED_PARTS} from '../scripts/build-promises.mjs';
 import {recordClaimIn,recordClaims} from '../scripts/find-record-claims.mjs';
+import {voteviewBill,finalVote,billVotes} from '../scripts/check-vote-claims.mjs';
 import {RANK_BY} from '../public/rankings.js';
 import {JOBS} from '../scripts/autopilot.mjs';
 
@@ -46,8 +47,10 @@ test('fact-check ratings: the scale, Pinocchios, and nothing off it',()=>{
   assert.equal(publisherOf('PolitiFact',pubs).key,'politifact');assert.equal(publisherOf('Someone',pubs),null);
   const x=personClaims({claims:[{claim:'A',publisher:'PolitiFact',rating:'Mostly True',url:'https://p/1',date:'2025-01-02'},{claim:'B',publisher:'Snopes',rating:'False',url:'https://s/1'},
     {claim:'C',publisher:'PolitiFact',rating:'Misleading',url:'https://p/2'},{claim:'A again',publisher:'PolitiFact',rating:'True',url:'https://p/1'}]},
-    [{claim:'I cosponsored it',date:'2025-03-01',url:'https://c/1',record:{text:'Cosponsored S. 46'},matches:true,reviewed:'2026-12-02'},{claim:'Not reviewed',date:'2025-03-01',url:'https://c/2',record:{text:'x'},matches:true}],pubs);
-  assert.deepEqual(x.claims.map(c=>[c.kind,c.rating||c.matches]),[['record',true],['factcheck','mostly-true']],'newest first; the pending fact-checker, the off-scale rating, the repeat and the unreviewed check left out');
+    [{type:'vote',claim:'I voted for S. 46',date:'2025-03-01',url:'https://c/1',record:{text:'Voted yes on passage of S. 46'},matches:true,reviewed:'2026-12-02'},
+     {type:'vote',claim:'Not reviewed',date:'2025-03-01',url:'https://c/2',record:{text:'x'},matches:true},
+     {claim:'I cosponsored it',date:'2025-03-01',url:'https://c/3',record:{text:'Cosponsored S. 46'},matches:true,reviewed:'2026-12-02'}],pubs);
+  assert.deepEqual(x.claims.map(c=>[c.kind,c.rating||c.matches]),[['record',true],['factcheck','mostly-true']],'newest first; the pending fact-checker, the off-scale rating, the repeat, the unreviewed check and the check that isn\'t about a vote left out');
   assert.deepEqual(x.left,{publisher:1,rating:1});
   const {file}=buildTruth({exports:{ossoff:{claims:[]}},records:{},publishers:pubs,built:'2026-12-02'});
   assert.deepEqual([file.publishers,file.people],[['PolitiFact'],{}],'no claims, no entry');
@@ -80,11 +83,23 @@ test('implied promises: all three parts with sources, a verdict and a review, th
   assert.deepEqual(JSON.parse(read('../data/implied-promises.json')).people,{},'none approved yet');
 });
 
-test('own-record candidates: what they say they did in office',()=>{
-  assert.ok(recordClaimIn('I voted for the Inflation Reduction Act.',[]));assert.ok(recordClaimIn('Jon cosponsored the bill to ban stock trading.',['Ossoff','Jon']));
+test('vote claims: what they say about how they voted, and the roll calls on the bill',()=>{
+  assert.ok(recordClaimIn('I voted for the Inflation Reduction Act.',[]));assert.ok(recordClaimIn('Jon consistently voted against the bill to ban stock trading.',['Ossoff','Jon']));
+  assert.ok(recordClaimIn('I have never voted for a tax increase.',[]));
+  assert.ok(!recordClaimIn('Jon cosponsored the bill to ban stock trading.',['Ossoff','Jon']),'only vote claims count (Dec. 2, 2026)');
   assert.ok(!recordClaimIn('I will vote for it.',[]));assert.ok(!recordClaimIn('Republicans voted against it.',[]));
-  const c=recordClaims([{text:'In 2025 I cosponsored S. 46 to protect patients. We must act.',date:'2025-07-01',url:'https://x',where:'Campaign website, 2026'}],[]);
-  assert.deepEqual(c.map(x=>[x.text,x.bills]),[['In 2025 I cosponsored S. 46 to protect patients.',['119-s-46']]]);
+  const c=recordClaims([{text:'In 2025 I voted for S. 46 to protect patients. We must act. I also voted for the Inflation Reduction Act.',date:'2025-07-01',url:'https://x',where:'Campaign website, 2026'}],[]);
+  assert.deepEqual(c.map(x=>[x.text,x.bills]),[['In 2025 I voted for S. 46 to protect patients.',['119-s-46']],['I also voted for the Inflation Reduction Act.',['117-hr-5376']]],'bill numbers and well-known names');
+  assert.deepEqual(['119-hr-1','117-s-2938','112-hconres-13'].map(voteviewBill),['HR1','S2938','HCONRES13']);
+  assert.deepEqual(['On Passage','On Motion to Concur in the Senate Amendment','On Agreeing to the Conference Report','On Motion to Suspend the Rules and Agree','On Passage of the Bill',
+    'On Motion to Recommit','On Agreeing to the Amendment','On Motion to Recommit Conference Report with Instructions','Table Motion to Reconsider'].map(finalVote),[true,true,true,true,true,false,false,false,false]);
+  // Some Congresses' files write numbers as "10713.0".
+  const files={rollcalls:[{rollnumber:'549',bill_number:'HR6833',date:'2022-03-31',vote_question:'On Passage',vote_desc:'Affordable Insulin Now Act',vote_result:'Passed'},{rollnumber:'548',bill_number:'HR6833',date:'2022-03-31',vote_question:'On Motion to Recommit'},{rollnumber:'550',bill_number:'HR6834'}],
+    votes:[{rollnumber:'549.0',icpsr:'21178.0',cast_code:'1.0'},{rollnumber:'548',icpsr:'21178',cast_code:'6'},{rollnumber:'549',icpsr:'99',cast_code:'6'}]};
+  const v=billVotes(files,'117-hr-6833',21178,{congress:117,chamber:'H'});
+  assert.deepEqual(v.map(x=>[x.roll,x.cast,x.final]),[[549,'Yea',true],[548,'Nay',false]]);
+  assert.equal(v[0].url,'https://voteview.com/rollcall/RH1170549');
+  assert.equal(billVotes({...files,votes:[]},'117-hr-6833',21178,{congress:117,chamber:'H'})[0].cast,'Not a member','not in the chamber that day');
 });
 
 test('the tab, Rankings and the monthly job',()=>{

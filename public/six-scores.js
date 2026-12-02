@@ -77,7 +77,7 @@ export function ideology(person,issues,{ratings=null,questions=null}={}){
 //   least 3. Stated promises (their own words) and implied ones (a position they ran on and were backed for, approved by a
 //   reviewer: public/promises.json kind "implied") count the same.
 //   Truthful Statements: 100 × the average of their checked claims (public/truth.json): a fact-checker's rating (true 1,
-//   mostly true ¾, half true ½, mostly false ¼, false 0) or a claim about their own record (matches 1, doesn't 0), at
+//   mostly true ¾, half true ½, mostly false ¼, false 0) or a claim about how they voted, checked against the roll calls (matches 1, doesn't 0), at
 //   least 5. A part without enough drops out and the other counts in full.
 export const TRUSTWORTHY={promises:0.70,truth:0.30,minClaims:5};
 export const TRUTH_POINTS={'true':1,'mostly-true':0.75,'half-true':0.5,'mostly-false':0.25,'false':0};
@@ -103,7 +103,7 @@ export function trustworthy(person,{promises=null,today=null,truth=null}={}){
       {key:'truth',label:'Truthful Statements',value:t.pct,weight:weight('truth'),note:`${t.n} checked claim${t.n===1?'':'s'}`},
       {key:'kept',label:'Kept',value:p.kept},{key:'partly',label:'Partially kept (½)',value:p.partly},{key:'broken',label:'Broken',value:p.broken},{key:'alleged',label:'Allegedly broken',value:p.alleged},{key:'clear',label:'Counted',value:p.clear}],
     why:g?null:`Needs at least ${MIN_CHECKS} counted promises (${p.clear} so far) or ${TRUSTWORTHY.minClaims} checked claims (${t.n} so far)`,
-    needs:[[`At least ${MIN_CHECKS} promises the record can decide`,p.clear>=MIN_CHECKS],[`At least ${TRUSTWORTHY.minClaims} checked claims (fact-checks, or what they say about their own record)`,t.n>=TRUSTWORTHY.minClaims]]};
+    needs:[[`At least ${MIN_CHECKS} promises the record can decide`,p.clear>=MIN_CHECKS],[`At least ${TRUSTWORTHY.minClaims} checked claims (fact-checks, or what they say about how they voted)`,t.n>=TRUSTWORTHY.minClaims]]};
 }
 // The name it had before Dec. 2, 2026.
 export const keepsTheirWord=trustworthy;
@@ -191,7 +191,7 @@ export const PART_MEANING={
   // Trustworthy's two parts (Dec. 2, 2026); the promise verdicts are under word.
   trust:{
     promises:['Their promises to voters, in their own words or implied by the backing they ran on, checked against what they did afterward.','Voters choose people on what they say they will do.'],
-    truth:['Their claims as rated by independent fact-checkers, and what they say about their own record checked against it.','You can only judge someone by what they say if what they say is true.']},
+    truth:['Their claims as rated by independent fact-checkers, and what they say about how they voted checked against the roll calls.','You can only judge someone by what they say if what they say is true.']},
   word:{
     kept:['Promises they followed through on with their votes or bills.','Doing what you told voters is the whole point of a promise.'],
     partly:['Promises they acted on only in part; each counts half.','Getting part of the way still means something, but less than keeping it.'],

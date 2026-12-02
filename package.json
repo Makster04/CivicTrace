@@ -73,6 +73,7 @@
     "truth:export": "node scripts/export-truth.mjs",
     "truth:build": "node scripts/build-truth.mjs",
     "truth:find": "node scripts/find-record-claims.mjs",
+    "truth:votes": "node scripts/check-vote-claims.mjs",
     "promises:build": "node scripts/build-promises.mjs",
     "record:collect": "node --no-warnings=ExperimentalWarning scripts/collect-record.mjs",
     "coverage": "node scripts/coverage.mjs",

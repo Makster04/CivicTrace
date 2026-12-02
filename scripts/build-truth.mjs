@@ -4,8 +4,9 @@
 //                 only from a fact-checker marked "allowed" in data/fact-checkers.json (its terms checked: the rating, the
 //                 claim as the fact-checker quoted it and a link to the fact-check can be shown) and only when its rating
 //                 is on the scale (normalizeRating): true, mostly true, half true, mostly false, false.
-//   own record    data/record-claims.json: what they said about their own votes and bills, checked by a reviewer against
-//                 the record (matches true or false), each with the record it was checked against.
+//   own record    data/record-claims.json: what they said about how they voted (type "vote": only vote claims count, the
+//                 owner's call, Dec. 2, 2026), checked by a reviewer against the roll calls (matches true or false), each
+//                 with the record it was checked against.
 // public/truth.json: {about, built, scale, publishers: [allowed names], people: {id: {claims: [{kind: 'factcheck', claim,
 // date, publisher, rating, label, url} | {kind: 'record', claim, date, url, where, record: {text, url}, matches}]}}}, newest
 // first. Trustworthy counts a part only with 5 checked claims or more (public/six-scores.js TRUSTWORTHY.minClaims).
@@ -52,7 +53,7 @@ export function personClaims(exported,recordChecks,publishers){
     out.push({kind:'factcheck',claim:String(c.claim).slice(0,400),date:day(c.date)?c.date:null,publisher:pub.name,rating,label:c.rating,url:c.url});
   }
   for(const r of recordChecks||[]){
-    if(!r?.claim||!day(r.date)||!https(r.url)||typeof r.matches!=='boolean'||!r.record?.text||!day(r.reviewed))continue;
+    if(r?.type!=='vote'||!r.claim||!day(r.date)||!https(r.url)||typeof r.matches!=='boolean'||!r.record?.text||!day(r.reviewed))continue;
     out.push({kind:'record',claim:String(r.claim).slice(0,400),date:r.date,url:r.url,where:r.where||null,record:{text:r.record.text,url:https(r.record.url)?r.record.url:null},matches:r.matches,note:r.note||null});
   }
   return {claims:out.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))),left};
@@ -65,7 +66,7 @@ export function buildTruth({exports={},records={},publishers={},built=new Date()
     totals.publisher+=left.publisher;totals.rating+=left.rating;totals.claims+=claims.length;
     if(claims.length)people[id]={claims};
   }
-  return {file:{about:'Checked claims for Trustworthy\'s Truthful Statements (scripts/build-truth.mjs): published fact-checks of what each person said, from fact-checkers whose terms allow showing their ratings (data/fact-checkers.json), on the scale true 1, mostly true ¾, half true ½, mostly false ¼, false 0; and what they said about their own votes and bills, checked by a reviewer against the record (matches 1, doesn\'t 0). {people: {id: {claims: [...]}}}, newest first.',
+  return {file:{about:'Checked claims for Trustworthy\'s Truthful Statements (scripts/build-truth.mjs): published fact-checks of what each person said, from fact-checkers whose terms allow showing their ratings (data/fact-checkers.json), on the scale true 1, mostly true ¾, half true ½, mostly false ¼, false 0; and what they said about how they voted, checked by a reviewer against the roll calls (matches 1, doesn\'t 0). {people: {id: {claims: [...]}}}, newest first.',
     built,scale:{'true':1,'mostly-true':0.75,'half-true':0.5,'mostly-false':0.25,'false':0},
     publishers:Object.values(publishers).filter(p=>p?.status==='allowed').map(p=>p.name),people},totals};
 }
