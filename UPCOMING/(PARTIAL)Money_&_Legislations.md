@@ -3,6 +3,13 @@
 **Status:** Partial addition.
 **Last updated:** Dec. 2, 2026
 
+**People who'd be most useful for this part:**
+- **Legislative data analyst:** knows roll calls, amendments and committee procedure, and parses Congress.gov's bill actions and Voteview.
+- **Political scientist:** sets the party comparison baseline, so "voted its way" is judged against how the party voted.
+- **Data visualization specialist:** builds the money-and-votes timeline so it reads at a glance.
+- **NLP specialist (information extraction):** pulls groups' positions out of key-vote letters and scorecards at scale.
+- **Lobbying researcher:** finds which groups took sides on which bills.
+  
 ## What's already there
 
 The Legislation tab and a page for each of the 49 bills. Each page shows each group's side, its money, how open its money is, the vote, and whether the lawmakers it helped voted its way. What's built is described in [.03_DarkMoney-Legislation.md](.03_DarkMoney-Legislation.md). This file covers only what's missing.
