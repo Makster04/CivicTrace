@@ -133,3 +133,14 @@ test('a bill tagged once counts for everyone whose record has it (Dec. 2, 2026)'
   assert.deepEqual(personTags({abortion:[[1,'TX-HB9-2025']]},{'TX-HB1-2025':[['minimum-wage',0]],'TX-HB7-2025':[['abortion',0]]},rec),{abortion:[[1,'TX-HB9-2025']],'minimum-wage':[[0,'TX-HB1-2025']]},'only bills on their record');
   assert.deepEqual(personTags({'minimum-wage':[[0,'TX-HB1-2025']]},{'TX-HB1-2025':[['minimum-wage',0]]},rec),{'minimum-wage':[[0,'TX-HB1-2025']]},'once');
 });
+
+test('the same bill however its number is spelled: "S 275" and LegiScan\'s "S0275" (Dec. 2, 2026)',async()=>{
+  const {plainKey}=await import('../scripts/state-acts.mjs');
+  assert.equal(plainKey('SC-S0275-2025'),'SC-S275-2025');assert.equal(plainKey('TX-HB5310-2025'),'TX-HB5310-2025');assert.equal(plainKey('ME-LD1-2023'),'ME-LD1-2023');
+  const merged=mergeBills([{kind:'state-openstates',r:{id:'o',state:'SC',identifier:'S 275',year:'2025',title:'EV Charging Stations',role:'sponsor',votes:[]}},
+    {kind:'state-legiscan',r:{id:'l',state:'SC',identifier:'S0275',year:'2025',title:'EV Charging Stations'}}]);
+  assert.equal(merged.length,1,'kept once, Open States first');
+  const rec={bills:[{key:'SC-S0001-2021',state:'SC',identifier:'S0001',year:'2021',title:'Fetal Heartbeat',role:'cosponsor',votes:[]}]};
+  const {out,problems}=buildStateActs({x:{abortion:[[0,'SC-S1-2021']]}},{questions:[{id:'abortion'}],records:()=>rec});
+  assert.deepEqual(problems,[]);assert.equal(out.x.abortion.length,1,'a tag finds the bill either way');
+});

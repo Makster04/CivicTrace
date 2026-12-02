@@ -14,6 +14,8 @@ test('election days and the years someone was on the ballot',()=>{
   assert.deepEqual(campaignYears({fecYears:[2026],chamber:'S',stateLegYears:[2018,2026],stateLeg:['Texas House of Representatives, District 50, 2023–present']},2016,2026),[2018,2020,2022,2024,2026]);
   assert.deepEqual(campaignYears({fecYears:[2026],chamber:'S',stateLegYears:[2018,2024],stateLeg:['Virginia House of Delegates, 2018–2024']},2016,2026),[2017,2019,2021,2023,2026]);
   assert.deepEqual(campaignYears({fecYears:[2026],chamber:'H',stateLegYears:[2014,2018],stateLeg:['West Virginia Senate, 2016–2019']},2016,2026),[2016,2018,2026],'West Virginia votes in even years');
+  assert.deepEqual(campaignYears({fecYears:[2026],chamber:'S',stateLegYears:[2018,2024],stateLeg:'TX'},2016,2026),[2018,2020,2022,2024,2026],'the state code, as data/config.json has it');
+  assert.deepEqual(campaignYears({fecYears:[2026],chamber:'S',stateLegYears:[2018,2024],stateLeg:'VA'},2016,2026),[2017,2019,2021,2023,2026]);
   assert.deepEqual(campaignYears({chamber:'S',seat:'Class 3 · on the ballot November 3, 2028',inOffice:true},2016,2026),[2016,2022]);
   assert.deepEqual(campaignYears({chamber:'S',inOffice:false,cycle:2026},2016,2026),[2026]);
 });

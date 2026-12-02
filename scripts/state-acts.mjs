@@ -26,6 +26,9 @@ export function billQuestions(title,tests){
   const t=String(title||'').toLowerCase();if(!t)return [];
   return tests.filter(x=>x.re.some(r=>r.test(t))&&!x.not.some(r=>r.test(t))).map(x=>x.q);
 }
+// A bill key without LegiScan's zero padding ("SC-S0275-2025" -> "SC-S275-2025"), so a tag finds the bill however the
+// sources spelled its number (since Dec. 2, 2026).
+export const plainKey=k=>String(k||'').replace(/^([A-Z]{2})-([A-Z]+)0+(\d)/,'$1-$2$3');
 const VOTE={yes:'yes',yea:'yes',aye:'yes',y:'yes',no:'no',nay:'no',n:'no'};
 // A state vote counts only when it decides the bill, as in Congress (since Dec. 2, 2026): passage, third reading,
 // enactment, concurring with the other chamber, a veto override. A "no" on a motion to table or postpone a bill is a
@@ -51,19 +54,19 @@ export function billActions(bill,side){
 export function personTags(own,shared,rec){
   const out={};const add=(q,side,key)=>{const l=(out[q]||=[]);if(!l.some(x=>x[1]===key))l.push([side,key]);};
   for(const [q,list] of Object.entries(own||{}))for(const [side,key] of list)add(q,side,key);
-  if(shared&&rec)for(const b of rec.bills||[])for(const [q,side] of shared[b.key]||[])add(q,side,b.key);
+  if(shared&&rec){const sh={};for(const [k,v] of Object.entries(shared))sh[plainKey(k)]=v;for(const b of rec.bills||[])for(const [q,side] of sh[plainKey(b.key)]||[])add(q,side,b.key);}
   return out;
 }
 export function buildStateActs(tags,{questions,records}){
   const problems=[],out={},qs=new Set(questions.map(q=>q.id));
   for(const [pid,byQ] of Object.entries(tags||{})){
     const rec=records(pid);if(!rec){problems.push(`${pid}: no exported state records (npm run state:export)`);continue;}
-    const bills=new Map(rec.bills.map(b=>[b.key,b]));
+    const bills=new Map(rec.bills.flatMap(b=>[[plainKey(b.key),b],[b.key,b]]));
     for(const [qid,list] of Object.entries(byQ)){
       if(!qs.has(qid)){problems.push(`${pid}: unknown question ${qid}`);continue;}
       for(const [side,key] of list){
         if(![0,1].includes(side)){problems.push(`${pid} ${qid}: side must be 0 or 1`);continue;}
-        const b=bills.get(key);if(!b){problems.push(`${pid} ${qid}: no bill ${key} in their records`);continue;}
+        const b=bills.get(key)||bills.get(plainKey(key));if(!b){problems.push(`${pid} ${qid}: no bill ${key} in their records`);continue;}
         const items=billActions(b,side);if(items.length)((out[pid]||={})[qid]||=[]).push(...items);
       }
       out[pid]?.[qid]?.sort((a,b)=>String(b[2]).localeCompare(String(a[2])));
@@ -78,9 +81,9 @@ export function buildStateActs(tags,{questions,records}){
 // {person, name, built, bills: [{k key, s state, i identifier, y year, t title, r role, d date, u link, v: [[date, yes|no,
 // motion]], q: [[question, side]]}]}.
 export function publicRecord(rec,tags){
-  const byBill={};for(const [q,list] of Object.entries(tags||{}))for(const [side,key] of list)(byBill[key]||=[]).push([q,side]);
+  const byBill={};for(const [q,list] of Object.entries(tags||{}))for(const [side,key] of list)(byBill[plainKey(key)]||=[]).push([q,side]);
   const bills=(rec.bills||[]).map(b=>{const v=(b.votes||[]).map(x=>[x.date||null,VOTE[String(x.option||'').toLowerCase()],String(x.motion||'').replace(/\s*R[CV]\s*#\s*\d+\s*$/,'')]).filter((x,i,a)=>x[1]&&decidesBill(x[2])&&a.findIndex(y=>y.join('|')===x.join('|'))===i);
-    return {k:b.key,s:b.state,i:b.identifier,y:b.year,t:b.title,r:b.role||null,d:b.date||null,u:b.url||null,...(v.length?{v}:{}),...(byBill[b.key]?{q:byBill[b.key]}:{})};});
+    return {k:b.key,s:b.state,i:b.identifier,y:b.year,t:b.title,r:b.role||null,d:b.date||null,u:b.url||null,...(v.length?{v}:{}),...(byBill[plainKey(b.key)]?{q:byBill[plainKey(b.key)]}:{})};});
   bills.sort((a,b)=>String(b.d||'').localeCompare(String(a.d||'')));
   return {person:rec.person,name:rec.name,built:rec.built,bills};
 }
