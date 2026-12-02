@@ -56,7 +56,10 @@ test('Maryland witness lists: organizations for (FAV) and against (UNF); people 
 
 test('which side a group is on: worker groups and business groups by name; police, agencies and others are neither',()=>{
   for(const n of ['Iowa Federation of Labor, AFL-CIO','Iowa State Education Association','AFSCME Iowa Council 61','Teamsters Local 238','Iowa Professional Fire Fighters','United Professionals/UE'])assert.equal(groupSide(n),'worker',n);
-  for(const n of ['Iowa Association of Business and Industry','Greater Des Moines Partnership Chamber','National Federation of Independent Business','Iowa Credit Union League','Iowa Bankers Association','Iowa Farm Bureau Federation','MidAmerican Energy Company','Cigna Corporate Services, LLC','Federation of Iowa Insurers','Union Pacific Railroad'])assert.equal(groupSide(n),'business',n);
+  // the broad business federations only (approved Dec. 2, 2026), as in Congress
+  for(const n of ['Iowa Association of Business and Industry (ABI)','Iowa City Area Chamber of Commerce','National Federation of Independent Business (NFIB /IA)','Iowa Business Council','Iowa Retail Federation','Maryland Retailers Alliance','Cedar Rapids Metro Economic Alliance','Iowa Association of Manufacturers'])assert.equal(groupSide(n),'business',n);
+  // single industries and companies are neither
+  for(const n of ['Iowa Credit Union League','Iowa Bankers Association','Iowa Farm Bureau Federation','MidAmerican Energy Company','Cigna Corporate Services, LLC','Federation of Iowa Insurers','Union Pacific Railroad','Iowa Hospital Association','Pharmaceutical Research and Manufacturers of America','Home Builders Association of Iowa'])assert.equal(groupSide(n),null,n);
   for(const n of ['Iowa State Police Association','Iowa State Sheriffs and Deputies Association','Iowa Dept. of Natural Resources','Iowa Chapter of Sierra Club','American Civil Liberties Union of Iowa (ACLU-IA)','Iowa Farmers Union','Exceptional Persons, Inc.','Lutheran Services in IA, Inc.',''])assert.equal(groupSide(n),null,n);
 });
 
