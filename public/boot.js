@@ -42,7 +42,7 @@ try {
   const news=fetch('/news.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Nonprofits' own tax returns (scripts/build-990.mjs), for following dark money.
   const nonprofits=fetch('/nonprofits.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
-  // Who lobbied on each scored People First bill (scripts/build-lobbied-bills.mjs), for Lobbied Bills.
+  // Who lobbied on each scored Working Families First bill (scripts/build-lobbied-bills.mjs), for Lobbied Bills.
   const lobbied=fetch('/lobbied-bills.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const response=await fetch('/research.json',{cache:'no-cache'});
   if(!response.ok)throw new Error('Research file unavailable');

@@ -1,4 +1,4 @@
-// Each person's grades from the reviewed research (the six scores, and the retired Promises delivered, Ethics and People First), the
+// Each person's grades from the reviewed research (the six scores, and the retired Promises delivered, Ethics and Working Families First), the
 // committee lists, the committee sectors and the roll calls' party totals. The page and the monthly recalculation (scripts/scores-monthly.mjs) both
 // use this, so they always agree. Your match is not here: it depends on each visitor's own choices.
 import {billKey,billKeyFromText,promiseScore,tradeChecks,ethicsScore,pvpScore,pvpActions,billScore,ownTrades,corporationCompromised,workersOverProfit} from './grades.js';
@@ -17,7 +17,7 @@ const BUSINESS_KINDS=new Set(['corporate','trade','cooperative']),NOT_BUSINESS_S
 // tallies: each saved roll call's party totals (public/vote-party.json "votes"), for the business-funder votes part.
 export function makeScorer(data,committees={committees:{},people:{}},sectors={},tallies=null){
   const votes=data.votes.concat(data.hvotes);
-  // People First: every bill on file (research.json "bills") with its score, and the scored ones (marks), which each
+  // Working Families First: every bill on file (research.json "bills") with its score, and the scored ones (marks), which each
   // person's votes and sponsorships count on.
   const bills=(data.bills||[]).map(b=>Object.assign({},b,billScore(b)));
   // Each scored bill under its own key and every version's (the same bill in other Congresses, or its Senate companion).
@@ -83,7 +83,7 @@ export function makeScorer(data,committees={committees:{},people:{}},sectors={},
       // The grade: 75% these actions on scored bills + 25% (100 − the Corporation Compromised Index), once both exist.
       return workersOverProfit(pvpScore(actionsOf(s)),cci(s));
     },
-    // The six scores (public/six-scores.js) that need no refreshed records. Big Money Independence, and Plays by the Rules's trading indexes,
+    // The six scores (public/six-scores.js) that need no refreshed records. Big Money Independence, and Ethics Record's trading indexes,
     // also use the official reports read by the refresh, so the page adds those (ctx.trades, ctx.snapshot …).
     // ctx: {attendance, getItDone, conflicts, trades, promises, lobbying, today}.
     six(s,ctx={}){
@@ -120,6 +120,6 @@ export function gradedPeople(data,{senate=[],house=[]}={}){
 // checked against (default: today). lobbying: public/lobbied-bills.json, who lobbied each scored bill (Lobbied Bills).
 export const sixContext=({attendance=null,getItDone=null,across=null,conflicts=null,ratings=null,questions=null,promises=null,lobbying=null,truth=null,today=null}={})=>({attendance:attendance||null,getItDone:getItDone||null,across:across||null,conflicts:conflicts||null,ratings:ratings?.people||null,questions:questions||null,promises:promises?.people||null,lobbying:lobbying||null,truth:truth?.people||null,today:today||new Date().toISOString().slice(0,10)});
 // The grades the monthly change log records: those that come from the site's own files alone, so they're the same on
-// every page that shows them. Big Money Independence, and Plays by the Rules once a profile has read the refresh's trade records, also use
+// every page that shows them. Big Money Independence, and Ethics Record once a profile has read the refresh's trade records, also use
 // the refresh's saved records, so the log leaves them out for now.
 export const LOGGED_GRADES=['word','showsup','peoplefirst'];

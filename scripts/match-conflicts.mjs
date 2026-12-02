@@ -1,4 +1,4 @@
-// Plays by the Rules: Conflicts of Interest. Matches the organizations on each sitting member's latest annual
+// Ethics Record: Conflicts of Interest. Matches the organizations on each sitting member's latest annual
 // disclosures (data/disclosure-items.json, from npm run disclosures:export) against what their committees handle:
 // an organization is "interested" when it lobbies Congress on an issue one of their committees handles (Senate LDA
 // filings, lda.gov), works in an industry their committees oversee (public/committee-sectors.json), or holds federal

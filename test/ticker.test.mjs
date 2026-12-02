@@ -275,9 +275,9 @@ test('Conflicts of Interest scores and README site updates from news.json become
   const items=newsItems(news,{now,people});
   const c=items.find(x=>x.kind==='conflict'&&x.id==='hickenlooper');
   assert.equal(c.href,'#hickenlooper-aboveboard');assert.equal(c.order,1,'a score with interested organizations before a clean 100');
-  assert.match(cardHTML(c,{people}),/Plays by the Rules · Nov 25.*<div>Conflicts of Interest<\/div>.*Newly scored.*76 <small>of 100<\/small>.*Ties to 2 groups with business before their committees: Liberty Media, Chipotle Mexican Grill/s,'labeled with the score it\'s part of (Dec. 2, 2026); older wording rewritten');
+  assert.match(cardHTML(c,{people}),/Ethics Record · Nov 25.*<div>Conflicts of Interest<\/div>.*Newly scored.*76 <small>of 100<\/small>.*Ties to 2 groups with business before their committees: Liberty Media, Chipotle Mexican Grill/s,'labeled with the score it\'s part of (Dec. 2, 2026); older wording rewritten');
   assert.match(cardHTML(items.find(x=>x.id==='barr'),{people}),/No ties to groups with business before their committees/);
-  assert.match(c.parts[1],/^ Plays by the Rules: Conflicts of Interest 76 of 100 — Ties to 2 groups/);
+  assert.match(c.parts[1],/^ Ethics Record: Conflicts of Interest 76 of 100 — Ties to 2 groups/);
   assert.equal(conflictWhy('1 interested organization: Acme'),'Ties to 1 group with business before their committees: Acme');
   assert.equal(conflictWhy('Ties to 3 groups with business before their committees: A, B, C'),'Ties to 3 groups with business before their committees: A, B, C','new wording kept');
   const s=items.find(x=>x.kind==='site');assert.equal(s.at,null,'a site update goes by its own date');

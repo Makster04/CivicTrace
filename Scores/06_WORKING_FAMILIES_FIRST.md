@@ -1,4 +1,6 @@
-# 6. People First
+# 6. Working Families First
+
+Called **People First** until Dec. 2, 2026. Its code key is still `peoplefirst`.
 
 **Purpose:** whether their votes and bills favor working people or business interests, and whether they side with their business funders more than the rest of their party does.
 
@@ -21,7 +23,7 @@
 **How it's calculated:**
 
 ```text
-People First            = 0.75 × Legislative Action + 0.25 × (100 − Corporation Compromised)
+Working Families First            = 0.75 × Legislative Action + 0.25 × (100 − Corporation Compromised)
                           (Legislative Action alone if Corporation Compromised is missing)
 Legislative Action      = 100% × worker-side points ÷ (worker + profit points)   each bill counts at |its score| ÷ 100
 Corporation Compromised = 0.65 × Business-Funder Voting + 0.35 × Lobbied Bills   (0 to 100, no % sign)
@@ -42,10 +44,10 @@ Corporation Compromised = 0.65 × Business-Funder Voting + 0.35 × Lobbied Bills
   - The first full read of the lobbying reports (about 40,000 for the 10 scored bills) is in progress. It waits until `public/lobbied-bills.json` is in.
   - Amendments can't be matched.
   - A PAC is matched to its company by name, not by an official ID.
-- **Basic profiles:** Corporation Compromised isn't worked out, since they have no reviewed donors. Their People First is Legislative Action alone.
+- **Basic profiles:** Corporation Compromised isn't worked out, since they have no reviewed donors. Their Working Families First is Legislative Action alone.
 - **The proposed Corporation Compromised revision** (adding employee giving) is waiting on a decision. Its employee-giving part isn't built.
 - **More scored bills:** cited positions on the National Right-to-Work Act; a business group's position on the Protect America's Workforce Act (H.R. 2550, restoring federal workers' union rights) and on the Senate's December 2025 health-care bills (S. 3385 and S. 3386), which have only the AFL-CIO's; and bills where the parties split, so the grades say more than party. The U.S. Chamber's own key-vote page loads by script, so only the letters a search turned up are read.
-- **Senators first elected in 2024** have 9 scored bills, one under the 10 a grade needs, so their People First stays provisional.
+- **Senators first elected in 2024** have 9 scored bills, one under the 10 a grade needs, so their Working Families First stays provisional.
 - **Checked Nov. 24, 2026, and left out for want of a position on one side:** the Protect America's Workforce Act (H.R. 2550; 20 House Republicans voted yes, but no business group took a position), the Senate Republicans' Health Care Freedom for Patients Act (S. 3386; only the AFL-CIO's) and the repeal of California's clean-car waiver (H.J.Res. 88; 35 House Democrats voted yes, but no union took a position).
 - **Cited statements** still to find for candidates without a voting record. For example, Charles Booker is one short of a grade.
 - **Decide** whether agency estimates and tariffs can mark a bill.

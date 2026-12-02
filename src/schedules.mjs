@@ -1,4 +1,4 @@
-// The parts of an annual financial disclosure that Plays by the Rules' Outside Income & Conflicts and Gifts & Travel
+// The parts of an annual financial disclosure that Ethics Record' Outside Income & Conflicts and Gifts & Travel
 // read, besides the assets and debts the net-worth reader already takes (src/feeds.mjs): earned income (who paid them
 // or their spouse, for what, and how much), positions held outside government, agreements (future jobs, leaves,
 // continuing payments), gifts, and travel paid by others. Read automatically from the House Clerk's PDF text (Schedules

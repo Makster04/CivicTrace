@@ -59,7 +59,7 @@ export async function getFinanceOverview(env){
       netWorth:annuals.at(-1)||null,
       trades:merged.slice(0,1500),
       tradesUnread:official.flatMap(kind=>own[kind].unread||[]),
-      // For the Rankings page's Big Money Independence and Plays by the Rules: the donor sizes, and whether older trade
+      // For the Rankings page's Big Money Independence and Ethics Record: the donor sizes, and whether older trade
       // reports are still being read (as each profile's disclosure says).
       sizes:own['donor-sizes']||null,tradesMore:official.some(kind=>Number(own[kind].more)>0),
       checkedAt:ownChecked,

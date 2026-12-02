@@ -1,5 +1,5 @@
 // The six scores on each profile (Scores/, one file a score): Ideology (a position from liberal to conservative,
-// not a grade) and five letter grades, Trustworthy, Effectiveness, Big Money Independence, Plays by the Rules and People First. Each returns
+// not a grade) and five letter grades, Trustworthy, Effectiveness, Big Money Independence, Ethics Record and Working Families First. Each returns
 // {pct or lean, parts, why, needs}: `parts` is the breakdown shown on the score card (one row per part, with its points or
 // value and how it was figured), `why` says why a score isn't graded yet, and `needs` lists what grading requires and
 // whether each is in hand. Missing data stays unknown: a score without its evidence is "Not graded", never a zero.
@@ -183,7 +183,7 @@ export const UNBOUGHT_MEANING={
     'Each gift may be small, but the group gets credit for the whole pile, and it can expect a say in return.'],
   stocks:['Points off for owning stock in individual companies, based on what it\'s worth. Mutual funds and blind trusts don\'t count.',
     'When they own part of a company, their votes on laws that affect it can help their own wallet, which may not be what\'s best for the public.'],
-  trades:['Points off for how often, and for how much, they bought or sold stocks while in office. It isn\'t proof of insider trading: a formal accusation would show under Plays by the Rules.',
+  trades:['Points off for how often, and for how much, they bought or sold stocks while in office. It isn\'t proof of insider trading: a formal accusation would show under Ethics Record.',
     'Lawmakers get inside information, like closed-door briefings, before the public. Trading in office lets them profit from it, which would be insider trading, even when no one has shown they did.'],
   bonuses:['Extra points for three things: no corporate PAC money (+5); no money from tracked lobbies like Big Pharma or Big Oil (+5); owning no individual stocks (+1).',
     'With no money ties to those interests, there\'s less pulling on their votes.'],
@@ -389,7 +389,7 @@ export function unbought(person,{sizes=null,pacRows=null,earmarks=[],snapshot=nu
   return {...base,pct,letter:letter(pct),raw,capped:raw>UNBOUGHT.ceiling,why:null};
 }
 
-// ---------- 5. Plays by the Rules ----------
+// ---------- 5. Ethics Record ----------
 //   100 − (0.35 × Outside Income & Conflicts + 0.20 × Gifts & Travel + 0.25 × Trade Conflicts
 //          + 0.20 × Stock Disclosure Dodger) − Legal Trouble, with missing indexes left out and the rest rescaled.
 // minParts: a grade needs at least two of the four parts (since Nov. 20, 2026: one part, or no trades at all, gave 100%).
@@ -449,10 +449,10 @@ export function aboveBoard(person,{trades=null,conflicts=null,asOfYear=null}={})
   return {...base,...graded(raw),raw,why:null};
 }
 
-// ---------- 6. People First ----------
+// ---------- 6. Working Families First ----------
 //   0.75 × Legislative Action + 0.25 × (100 − CCI); the CCI keeps only its behavior parts:
 //   0.65 × business-funder voting + 0.35 × donor-lobbied bills (rescaled over what's available).
-// firm: a People First grade needs this many scored actions on this many different bills. Under it, the number is shown
+// firm: a Working Families First grade needs this many scored actions on this many different bills. Under it, the number is shown
 // as provisional, with no letter, and is left out of the rankings and lists (option A, Nov. 20, 2026: with 10 bills
 // scored, everyone had 3 to 9 actions and 95% were at exactly 0% or 100%).
 export const PEOPLE_FIRST={action:0.75,cci:0.25,cciWeights:{businessVotes:0.65,lobbiedBills:0.35},minLobbied:3,firm:{actions:10,bills:5}};
@@ -477,12 +477,13 @@ export function peopleFirst(v,cci){
     needs:[['Votes and bills, each scored by who gains and which groups took sides',!!v?.n],[`At least ${F.actions} scored actions on ${F.bills} different bills`,firm],['Business funders\' positions and the bills they lobbied on',cci?.index!=null],['How they voted against their own party on those votes (counted when available)',cci?.parts?.businessVotes!=null]]};
 }
 
+// q: the question each score answers, in everyday words (Dec. 2, 2026); q2: what it's built from, in plain fact.
 export const SIX=[
-  {key:'ideology',name:'Ideology',tag:'POLITICAL POSITION',q:'Where they stand from liberal to conservative, overall and category by category.',grade:false},
-  {key:'word',name:'Trustworthy',tag:'TRUST',q:'Whether they keep the promises they make to voters, and whether what they say is true.',grade:true},
-  {key:'showsup',name:'Effectiveness',tag:'JOB PERFORMANCE',q:'Whether they show up to vote, move their bills forward and work with the other party.',grade:true},
-  {key:'unbought',name:'Big Money Independence',tag:'MONEY & INDEPENDENCE',q:'How independent their money is from special interests. It doesn\'t measure how they vote.',grade:true},
-  {key:'aboveboard',name:'Plays by the Rules',tag:'CONFLICTS & DISCLOSURE',q:'Whether their own money is tied to the power of their office, whether they follow the disclosure rules, and whether they\'re in legal trouble.',grade:true},
-  {key:'peoplefirst',name:'People First',tag:'VOTES & WORKERS',q:'Whether their votes and bills favor working people or business interests.',grade:true},
+  {key:'ideology',name:'Ideology',tag:'POLITICAL POSITION',q:'Left, right, or somewhere in between? Where do they actually stand, not just where their campaign ads say they do?',q2:'Overall and issue by issue, from how they vote, what they sponsor and what they say.',grade:false},
+  {key:'word',name:'Trustworthy',tag:'TRUST',q:'All talk, no action? Do they keep their promises, and can you trust their takes?',q2:'Every promise checked against how they voted afterward, plus their claims rated by independent fact-checkers.',grade:true},
+  {key:'showsup',name:'Effectiveness',tag:'JOB PERFORMANCE',q:'Will they actually work for you, or just collect a paycheck?',q2:'Do they show up to vote, move their bills forward and work across the aisle?',grade:true},
+  {key:'unbought',name:'Big Money Independence',tag:'MONEY & INDEPENDENCE',q:'Are they bought and paid for by special interests, or funded by everyday people like you?',q2:'Follow the money: small donors vs. PACs and bundled checks, plus the stocks they own and trade. It\'s about the money, not how they vote.',grade:true},
+  {key:'aboveboard',name:'Ethics Record',tag:'CONFLICTS & DISCLOSURE',q:'Part of the swamp? Do they play it straight, or is there a conflict of interest hiding in plain sight?',q2:'Outside income and gifts from groups with business before their committees, stock trades tied to their work, late disclosures and legal trouble. Red flags, not proof of wrongdoing.',grade:true},
+  {key:'peoplefirst',name:'Working Families First',tag:'VOTES & WORKERS',q:'Main Street or Wall Street? When it counts, whose side are they really on?',q2:'Based on how they vote and what they sponsor, not on what they say in speeches.',grade:true},
 ];
 export {HOLDINGS};
