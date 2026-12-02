@@ -78,8 +78,11 @@ export function ideology(person,issues,{ratings=null,questions=null}={}){
 //   reviewer: public/promises.json kind "implied") count the same.
 //   Truthful Statements: 100 × the average of their checked claims (public/truth.json): a fact-checker's rating (true 1,
 //   mostly true ¾, half true ½, mostly false ¼, false 0) or a claim about how they voted, checked against the roll calls (matches 1, doesn't 0), at
-//   least 5. A part without enough drops out and the other counts in full.
-export const TRUSTWORTHY={promises:0.70,truth:0.30,minClaims:5};
+//   least 5, and at least 1 of them a published fact-check (the owner's call, Dec. 2, 2026: what they say about their own
+//   votes alone can't grade them). A part without enough drops out and the other counts in full.
+export const TRUSTWORTHY={promises:0.70,truth:0.30,minClaims:5,minFactChecks:1};
+// What Truthful Statements needs, in words.
+export const TRUTH_RULE=`at least ${TRUSTWORTHY.minClaims} checked claims, at least ${TRUSTWORTHY.minFactChecks===1?'one':TRUSTWORTHY.minFactChecks} of them a published fact-check`;
 export const TRUTH_POINTS={'true':1,'mostly-true':0.75,'half-true':0.5,'mostly-false':0.25,'false':0};
 export const TRUTH_LABEL={'true':'True','mostly-true':'Mostly true','half-true':'Half true','mostly-false':'Mostly false','false':'False'};
 // One checked claim's points, or null when it can't count (an unknown rating, an unsettled record check).
@@ -88,7 +91,7 @@ export const claimPoints=c=>c?.kind==='record'?(c.matches===true?1:c.matches===f
 export function truthfulStatements(entry){
   const claims=(entry?.claims||[]).filter(c=>claimPoints(c)!=null),fact=claims.filter(c=>c.kind!=='record'),own=claims.filter(c=>c.kind==='record');
   const points=claims.reduce((t,c)=>t+claimPoints(c),0),n=claims.length;
-  return {pct:n>=TRUSTWORTHY.minClaims?round1(points/n*100):null,n,points,factChecked:fact.length,own:own.length,ownMatch:own.filter(c=>c.matches===true).length,
+  return {pct:n>=TRUSTWORTHY.minClaims&&fact.length>=TRUSTWORTHY.minFactChecks?round1(points/n*100):null,n,points,factChecked:fact.length,own:own.length,ownMatch:own.filter(c=>c.matches===true).length,
     by:Object.fromEntries(Object.keys(TRUTH_POINTS).map(k=>[k,fact.filter(c=>c.rating===k).length]))};
 }
 // promises: the person's entries in public/promises.json; today: the day "no action yet" deadlines are checked against;
@@ -102,8 +105,8 @@ export function trustworthy(person,{promises=null,today=null,truth=null}={}){
     parts:[{key:'promises',label:'Campaign Promises Kept',value:p.pct,weight:weight('promises'),note:`${p.clear} decided`},
       {key:'truth',label:'Truthful Statements',value:t.pct,weight:weight('truth'),note:`${t.n} checked claim${t.n===1?'':'s'}`},
       {key:'kept',label:'Kept',value:p.kept},{key:'partly',label:'Partially kept (½)',value:p.partly},{key:'broken',label:'Broken',value:p.broken},{key:'alleged',label:'Allegedly broken',value:p.alleged},{key:'clear',label:'Counted',value:p.clear}],
-    why:g?null:`Needs at least ${MIN_CHECKS} counted promises (${p.clear} so far) or ${TRUSTWORTHY.minClaims} checked claims (${t.n} so far)`,
-    needs:[[`At least ${MIN_CHECKS} promises the record can decide`,p.clear>=MIN_CHECKS],[`At least ${TRUSTWORTHY.minClaims} checked claims (fact-checks, or what they say about how they voted)`,t.n>=TRUSTWORTHY.minClaims]]};
+    why:g?null:`Needs at least ${MIN_CHECKS} counted promises (${p.clear} so far) or ${TRUTH_RULE} (${t.n} so far, ${t.factChecked} fact-checked)`,
+    needs:[[`At least ${MIN_CHECKS} promises the record can decide`,p.clear>=MIN_CHECKS],[`At least ${TRUSTWORTHY.minClaims} checked claims (fact-checks, or what they say about how they voted), at least ${TRUSTWORTHY.minFactChecks===1?'one':TRUSTWORTHY.minFactChecks} of them a published fact-check`,t.pct!=null]]};
 }
 // The name it had before Dec. 2, 2026.
 export const keepsTheirWord=trustworthy;
