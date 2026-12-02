@@ -3585,7 +3585,7 @@ function mountStateBills(s,host){
     const votes=B.reduce((t,b)=>t+(b.v?.length||0),0),n=Object.fromEntries(F.map(([k,,f])=>[k,B.filter(f).length]));
     const row=b=>`<div class="vote sb-row"><div class="d">${esc(fmtDate(b.d))}</div><div>
       <div class="t">${b.u?`<a href="${esc(b.u)}" target="_blank" rel="noopener">${esc(b.t)}</a>`:esc(b.t)}</div>
-      <div class="s">${esc(`${b.s} ${b.i} (${b.y})`)} · <b>${esc(ROLE[b.r]||'Listed')}</b></div>
+      <div class="s">${esc(`${b.s} ${b.i} (${b.y})`)} · <b>${esc(ROLE[b.r]||(b.v?'Voted on':'Listed'))}</b></div>
       ${(b.v||[]).map(([d,o,m])=>`<div class="s"><span class="sb-${o==='yes'?'y':'n'}">Voted ${o}</span>${m?` on ${esc(m)}`:''}${d?` · ${esc(fmtDate(d))}`:''}</div>`).join('')}
       ${(b.q||[]).map(([q,side])=>QB[q]?`<div class="s"><span class="sb-tag">Counts in Ideology: “${esc(QB[q].label||QB[q].q)}” (the bill takes the ${esc(QB[q].sides[side])} side)</span></div>`:'').join('')}
     </div></div>`;
@@ -3594,7 +3594,7 @@ function mountStateBills(s,host){
       <p class="sb-stats"><b>${n.all.toLocaleString('en-US')}</b> bills · <b>${n.sponsor.toLocaleString('en-US')}</b> sponsored · <b>${n.cosponsor.toLocaleString('en-US')}</b> cosponsored · <b>${votes.toLocaleString('en-US')}</b> votes that decided a bill · <b>${n.tagged}</b> count in Ideology</p>
       <div class="kw-filters sb-filters" role="group" aria-label="Show bills">${F.filter(([k])=>k==='all'||n[k]).map(([k,l],i)=>`<button type="button" class="kw-chip${i?'':' on'}" data-f="${k}" aria-pressed="${i?'false':'true'}">${esc(l)} ${n[k].toLocaleString('en-US')}</button>`).join('')}</div>
       <div class="sb-list"></div><div class="sb-more-row"></div>
-      <p class="small muted">Sources: Open States and LegiScan, refreshed monthly. Listed: the bills ${esc(s.short||s.name)} sponsored or cosponsored, with their votes on them; their votes on other bills aren't collected yet. Only votes that decide a bill are shown (passage, third reading, enactment, concurring with the other chamber, a veto override), not amendments or motions to table or postpone. A bill counts in Ideology once it's tagged by hand to the issue question it decides.</p>`;
+      <p class="small muted">Sources: Open States and LegiScan, refreshed monthly. ${B.some(b=>!b.r)?`Listed: the bills ${esc(s.short||s.name)} sponsored or cosponsored, and the other bills on the issue questions they voted on.`:`Listed: the bills ${esc(s.short||s.name)} sponsored or cosponsored, with their votes on them; their votes on other bills aren't collected yet.`} Only votes that decide a bill are shown (passage, third reading, enactment, concurring with the other chamber, a veto override), not amendments or motions to table or postpone. A bill counts in Ideology once it's tagged by hand to the issue question it decides.</p>`;
     const list=host.querySelector('.sb-list'),more=host.querySelector('.sb-more-row');let f='all',shown=SB_SHOW;
     const draw=()=>{const L=B.filter(F.find(x=>x[0]===f)[2]);list.innerHTML=L.slice(0,shown).map(row).join('');
       more.innerHTML=L.length>shown?`<button type="button" class="qt-more sb-more">Show ${Math.min(20,L.length-shown)} more →</button> <button type="button" class="qt-more sb-all">Show all ${L.length.toLocaleString('en-US')}</button>`:'';

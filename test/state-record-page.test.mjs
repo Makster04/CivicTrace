@@ -37,3 +37,9 @@ test('on the profile: totals, filters, 10 at a time, the votes and the Ideology 
   assert.ok(app.includes("window.RecordLive?.profile(s,host,['stateBills'])"),'no saved copy yet: the live one');
   assert.match(css,/\.sb-y \{ color: var\(--good\); \} \.sb-n \{ color: var\(--crit\); \}/);
 });
+
+test('the bills they only voted on (since Dec. 2, 2026) read "Voted on", and the note says they\'re included',()=>{
+  const app=read('../public/app.js');
+  assert.ok(app.includes("<b>${esc(ROLE[b.r]||(b.v?'Voted on':'Listed'))}</b>"));
+  assert.ok(app.includes('and the other bills on the issue questions they voted on.'));
+});

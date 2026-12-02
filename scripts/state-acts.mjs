@@ -46,6 +46,14 @@ export function billActions(bill,side){
   return out;
 }
 // Checks the tags against the questions and the exported bills; {problems, out} with out as public/question-state.json's people.
+// A person's tags: their own (people) and, since Dec. 2, 2026, each bill tagged once for everyone (bills: {bill key:
+// [[question, side]]}) that's on their record, as {question: [[side, bill key]]}, each bill once per question.
+export function personTags(own,shared,rec){
+  const out={};const add=(q,side,key)=>{const l=(out[q]||=[]);if(!l.some(x=>x[1]===key))l.push([side,key]);};
+  for(const [q,list] of Object.entries(own||{}))for(const [side,key] of list)add(q,side,key);
+  if(shared&&rec)for(const b of rec.bills||[])for(const [q,side] of shared[b.key]||[])add(q,side,b.key);
+  return out;
+}
 export function buildStateActs(tags,{questions,records}){
   const problems=[],out={},qs=new Set(questions.map(q=>q.id));
   for(const [pid,byQ] of Object.entries(tags||{})){
@@ -84,6 +92,13 @@ function main(){
     const dir=path.join(ROOT,RECORDS),only=args.filter(a=>!a.startsWith('--'));
     const ids=fs.existsSync(dir)?fs.readdirSync(dir).filter(f=>f.endsWith('.json')).map(f=>f.slice(0,-5)).filter(id=>!only.length||only.includes(id)):[];
     if(!ids.length){console.log('No exported state records yet: run npm run state:export on the computer that runs npm start, and push data/state-records/.');return;}
+    // --by-bill: each bill once, with everyone on the site who sponsored, cosponsored or voted on it, for tagging once
+    // under "bills" (since Dec. 2, 2026).
+    if(args.includes('--by-bill')){const by=new Map();
+      for(const id of ids){const r=read(`${RECORDS}/${id}.json`);for(const b of r.bills){const qs=billQuestions(b.title,tests);if(!qs.length)continue;
+        const e=by.get(b.key)||by.set(b.key,{b,qs,who:[]}).get(b.key);e.who.push(`${id} (${[b.role,...(b.votes||[]).filter(v=>decidesBill(v.motion)).map(v=>`voted ${v.option}`)].filter(Boolean).join(', ')||'listed'})`);}}
+      for(const [key,{b,qs,who}] of [...by].sort((x,y)=>y[1].who.length-x[1].who.length||x[0].localeCompare(y[0])))console.log(`${qs.join(',')} | ${key} | ${who.join('; ')} | ${String(b.title||'').slice(0,300)}`);
+      return;}
     for(const id of ids.sort()){
       const r=read(`${RECORDS}/${id}.json`),lines=[];
       for(const b of r.bills){const qs=billQuestions(b.title,tests);if(!qs.length)continue;
@@ -93,7 +108,9 @@ function main(){
     }
     return;
   }
-  const tags=readIf(TAGS)?.people||{};
+  const file=readIf(TAGS)||{},own=file.people||{},shared=file.bills||{},tags={};
+  const ids=new Set([...Object.keys(own),...(Object.keys(shared).length&&fs.existsSync(path.join(ROOT,RECORDS))?fs.readdirSync(path.join(ROOT,RECORDS)).filter(f=>f.endsWith('.json')).map(f=>f.slice(0,-5)):[])]);
+  for(const id of ids){const t=personTags(own[id],shared,readIf(`${RECORDS}/${id}.json`));if(Object.keys(t).length)tags[id]=t;}
   const {problems,out}=buildStateActs(tags,{questions:read('public/questions.json').questions,records:id=>readIf(`${RECORDS}/${id}.json`)});
   if(problems.length){console.error(problems.join('\n'));process.exit(1);}
   fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify({about:'What members-elect, and profiles who served in a state legislature, did there on the alignment questions: {person: {question: [[side, kind (s sponsored, c cosponsored, state a vote), date, bill, link, what they did]]}}. Each bill tagged by hand in data/question-state-acts.json with the side it takes; written by npm run state:acts (scripts/state-acts.mjs). Counted in public/question-scores.js like a member of Congress\'s bills and votes.',

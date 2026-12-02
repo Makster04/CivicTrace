@@ -17,11 +17,15 @@ import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import {DatabaseSync} from 'node:sqlite';
 import {unzip} from './xlsx.mjs';
+import {billQuestions,decidesBill} from './state-acts.mjs';
+import {searchTests} from './question-statements.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 export const KINDS=['state-openstates','state-legiscan'],MARKERS=new Set(['os-person','ls-person','coverage']);
 // "HB 2045", "H.B. 2045", "HB2045" -> "HB2045".
 export const billNumber=s=>String(s||'').toUpperCase().replace(/[^A-Z0-9]/g,'');
+// LegiScan pads numbers with zeros ("HB0040"); the same bill elsewhere is "HB 40". plainNumber: "HB 40" from either.
+export const plainNumber=s=>billNumber(s).replace(/^([A-Z]+)0*(\d)/,'$1 $2');
 const yearOf=r=>String(r.year||r.date||'').slice(0,4)||null;
 // A bill's key: state, number and year ("AZ-HB2045-2024").
 export const stateBillKey=b=>`${String(b.state||'').toUpperCase()}-${billNumber(b.identifier)}-${b.year||'?'}`;
@@ -60,6 +64,15 @@ export function fillFromDataset(bill,ds,personId){
     const t=String(mine.vote_text||'').toLowerCase();votes.push({date:rc.date||v.date||null,motion:String(rc.desc||v.desc||'').slice(0,200),option:VOTE_TEXT[t]||t,result:rc.passed===1?'pass':rc.passed===0?'fail':null});}
   return {...bill,title:bill.title||b.title||b.description||null,role,date:bill.date||b.status_date||b.last_action_date||null,url:bill.url||b.state_link||b.url||null,votes:bill.votes?.length?bill.votes:votes};
 }
+// One session's dataset, kept in cacheDir until LegiScan's hash for it changes.
+async function datasetBytes(d,{get,cacheDir,log}){
+  const file=path.join(cacheDir,`${d.session_id}-${d.dataset_hash}.zip`);
+  if(fs.existsSync(file))return fs.readFileSync(file);
+  try{const z=await get(`https://api.legiscan.com/?op=getDataset&id=${d.session_id}&access_key=${d.access_key}`);
+    if(z?.dataset?.zip){const bytes=Buffer.from(z.dataset.zip,'base64');fs.mkdirSync(cacheDir,{recursive:true});fs.writeFileSync(file,bytes);return bytes;}}
+  catch(e){log(`  ${d.state||''} ${d.session_name||d.session_id}: ${e.message}`);}
+  return null;
+}
 // Fills in one person's LegiScan-only bills: the state's dataset list, then each needed session's dataset.
 export async function legiscanFill(bills,{personId,get,cacheDir,log=()=>{}}){
   const need=bills.filter(b=>b.source==='LegiScan'&&!b.title);if(!need.length||!personId)return bills;
@@ -69,16 +82,49 @@ export async function legiscanFill(bills,{personId,get,cacheDir,log=()=>{}}){
     const list=(await get(`https://api.legiscan.com/?op=getDatasetList&state=${state}`))?.datasetlist||[];
     for(const name of sessions){
       const d=list.find(x=>x.session_name===name||x.session_title===name);if(!d){log(`  no LegiScan dataset for ${state} ${name}`);continue;}
-      const file=path.join(cacheDir,`${d.session_id}-${d.dataset_hash}.zip`);let bytes=null;
-      if(fs.existsSync(file))bytes=fs.readFileSync(file);
-      else{try{const z=await get(`https://api.legiscan.com/?op=getDataset&id=${d.session_id}&access_key=${d.access_key}`);
-          if(z?.dataset?.zip){bytes=Buffer.from(z.dataset.zip,'base64');fs.mkdirSync(cacheDir,{recursive:true});fs.writeFileSync(file,bytes);}}
-        catch(e){log(`  ${state} ${name}: ${e.message}`);}}
+      const bytes=await datasetBytes({...d,state},{get,cacheDir,log});
       if(!bytes)continue;
       const ds=datasetBills(bytes);for(const b of need)if(b.state===state&&b.session===name)filled.set(b.key,fillFromDataset(b,ds,personId));
     }
   }
   return bills.map(b=>filled.get(b.key)||b);
+}
+
+// ---------- Their votes on other bills (since Dec. 2, 2026) ----------
+// The bills they voted on but didn't sponsor or cosponsor, from the same datasets: in each session they served, every
+// roll call where they voted yes or no on a bill whose title names an issue question (billQuestions), counting only
+// the votes that decide the bill (decidesBill: passage, third reading, enactment, concurring, a veto override).
+// Without them a record shows only the bills they backed, never the ones they voted down.
+export function votedBills(ds,personId,{state,session,year,tests}){
+  const out=[];
+  for(const b of ds.bills.values()){
+    const title=b.title||b.description||'';if(!billQuestions(title,tests).length)continue;
+    const votes=[];
+    for(const v of b.votes||[]){const rc=ds.rolls.get(Number(v.roll_call_id)),mine=rc?.votes?.find(x=>Number(x.people_id)===Number(personId));if(!mine)continue;
+      const option=VOTE_TEXT[String(mine.vote_text||'').toLowerCase()],motion=String(rc.desc||v.desc||'').slice(0,200);
+      if(option&&decidesBill(motion))votes.push({date:rc.date||v.date||null,motion,option,result:rc.passed===1?'pass':rc.passed===0?'fail':null});}
+    if(!votes.length)continue;
+    const bill={state,session,year,identifier:plainNumber(b.bill_number||b.number),title,role:null,date:votes.map(v=>v.date).filter(Boolean).sort().at(-1)||null,url:b.state_link||b.url||null,source:'LegiScan',votes};
+    bill.key=stateBillKey(bill);out.push(bill);
+  }
+  return out;
+}
+// Adds one person's votes on other bills: the datasets of the sessions overlapping the years they served (years: [from,
+// to]) in their legislature's state. A bill already on their record keeps its entry (and gets these votes if it had none).
+export async function legiscanVotes(bills,{personId,state,years,get,cacheDir,tests,log=()=>{}}){
+  if(!personId||!state||!years?.[0])return bills;
+  const [from,to]=[Number(years[0]),Number(years[1]||new Date().getFullYear())];
+  const list=(await get(`https://api.legiscan.com/?op=getDatasetList&state=${state}`))?.datasetlist||[];
+  const out=bills.map(b=>({...b})),same=(x,b)=>x.state===b.state&&plainNumber(x.identifier)===plainNumber(b.identifier)&&Math.abs(Number(x.year)-Number(b.year))<=1;
+  let added=0;
+  for(const d of list){if(Number(d.year_end||d.year_start)<from||Number(d.year_start)>to)continue;
+    const bytes=await datasetBytes({...d,state},{get,cacheDir,log});if(!bytes)continue;
+    for(const b of votedBills(datasetBills(bytes),personId,{state,session:d.session_name||d.session_title||null,year:String(d.year_start),tests})){
+      const dup=out.find(x=>same(x,b));if(dup){if(!dup.votes?.length)dup.votes=b.votes;continue;}
+      out.push(b);added++;}
+  }
+  if(added)log(`  added ${added} bills on the issue questions they voted on`);
+  return out.sort((a,b)=>String(b.date||b.year||'').localeCompare(String(a.date||a.year||''))||a.key.localeCompare(b.key));
 }
 
 export async function exportStateRecords({db,names={},out,today=new Date().toISOString().slice(0,10),fill=null}){
@@ -89,7 +135,7 @@ export async function exportStateRecords({db,names={},out,today=new Date().toISO
     let bills=mergeBills(list);if(!bills.length)continue;
     const personId=list.find(x=>x.r?.id==='ls-person')?.r?.person??null;
     if(fill)bills=await fill(bills,{id,personId});
-    fs.writeFileSync(path.join(out,`${id}.json`),JSON.stringify({about:'The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.',
+    fs.writeFileSync(path.join(out,`${id}.json`),JSON.stringify({about:'The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.',
       person:id,name:names[id]||id,built:today,counts:{bills:bills.length,votes:bills.reduce((n,b)=>n+b.votes.length,0)},bills},null,1)+'\n');
     written.push([id,bills.length]);
   }
@@ -107,8 +153,14 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     if(!process.env.LEGISCAN_API_KEY){console.log('No LEGISCAN_API_KEY in .dev.vars: run it without --legiscan, or add the key.');process.exit(1);}
     const {requestSource}=await import('../src/sources.mjs');
     const get=url=>requestSource(url,process.env,{maxChars:40_000_000});
-    fill=(bills,{id,personId})=>{const n=bills.filter(b=>b.source==='LegiScan'&&!b.title).length;if(n)console.log(`  ${id}: filling in ${n} bills from LegiScan's datasets…`);
-      return legiscanFill(bills,{personId,get,cacheDir:path.join(root,'.local','legiscan'),log:console.log});};
+    const cacheDir=path.join(root,'.local','legiscan'),searches=read('data/question-search.json');delete searches.about;const tests=searchTests(searches);
+    // Where and when each served: the legislature's state (the most common on their bills) and stateLegYears in data/config.json.
+    const years=Object.fromEntries([...(read('data/config.json').people||[]),...(read('public/members-elect.json').members||[])].filter(p=>p.stateLegYears).map(p=>[p.id,p.stateLegYears]));
+    fill=async(bills,{id,personId})=>{const n=bills.filter(b=>b.source==='LegiScan'&&!b.title).length;if(n)console.log(`  ${id}: filling in ${n} bills from LegiScan's datasets…`);
+      bills=await legiscanFill(bills,{personId,get,cacheDir,log:console.log});
+      const st=Object.entries(bills.reduce((m,b)=>(m[b.state]=(m[b.state]||0)+1,m),{})).sort((a,b)=>b[1]-a[1])[0]?.[0];
+      if(personId&&st&&years[id])console.log(`  ${id}: their votes on other ${st} bills on the issue questions…`);
+      return legiscanVotes(bills,{personId,state:st,years:years[id],get,cacheDir,tests,log:console.log});};
   }
   const written=await exportStateRecords({db:new DatabaseSync(dbFile,{readOnly:true}),names,out,fill});
   for(const [id,n] of written)console.log(`  ${id.padEnd(16)} ${n} bills`);
