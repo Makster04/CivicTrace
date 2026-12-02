@@ -1,6 +1,6 @@
 {
  "about": "Tags for House members without a Trustworthy grade (batch 1: the ten with the most campaign-site candidates), each a sentence from their campaign website that commits them, picked by hand from the candidates the promise builder reads as promises: {person: {question: [[side, quote, date, link, where, confidence]]}}. Waiting for approval.",
- "status": "waiting for approval",
+ "status": "approved 2026-12-02: all 63 tags moved into data/question-statements.json",
  "people": {
   "larsen": {
    "abortion": [
