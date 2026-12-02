@@ -101,6 +101,88 @@
     "why": "Not counted as broken: she cosponsored the Investing in Rural Manufacturing Act (2023).",
     "date": "2026-11-24"
    }
+  },
+  "pappas": {
+   "dense-housing@2024-11-05": {
+    "status": "alleged",
+    "why": "No bill on zoning or housing supply introduced, sponsored or cosponsored, and no vote on it, in the two years after the promise, while other House members acted on it 16 times. Checked against every bill they sponsored or cosponsored, 2021–2026 (GovInfo).",
+    "date": "2026-12-02"
+   }
+  },
+  "barr": {
+   "licensing-reform@2020-09-22": {
+    "status": "alleged",
+    "why": "No bill on occupational licensing introduced, sponsored or cosponsored, and no vote on it, in the six years since, while other House members acted on it. He said it about his party’s agenda. Checked against every bill they sponsored or cosponsored, 2021–2026 (GovInfo).",
+    "date": "2026-12-02"
+   }
+  },
+  "slotkin": {
+   "charter-schools@2022-11-05": {
+    "status": "alleged",
+    "why": "No bill on charter schools introduced, sponsored or cosponsored, and no vote on it, in four years in office since, while others in her chamber acted on it. Checked against every bill they sponsored or cosponsored, 2021–2026 (GovInfo).",
+    "date": "2026-12-02"
+   }
+  },
+  "fetterman": {
+   "work-amnesty@2022-11-08": {
+    "status": "alleged",
+    "why": "No bill for a path to citizenship introduced, sponsored or cosponsored, and no vote on it, in three years in office, while other senators acted on it 14 times. The only related bill he cosponsored gives Haitians temporary protected status (2026), which isn’t a path to citizenship. Checked against every bill they sponsored or cosponsored, 2021–2026 (GovInfo).",
+    "date": "2026-12-02"
+   },
+   "congress-stock-trading@2022-11-08": {
+    "status": "kept",
+    "why": "He was an original cosponsor of the ETHICS Act (S. 1171, Apr. 17, 2023), a bill to ban members of Congress from holding or trading stocks.",
+    "date": "2026-12-02"
+   }
+  },
+  "thune": {
+   "support-israel@2025-01-08": {
+    "status": "kept",
+    "why": "He brought the Illegitimate Court Counteraction Act (H.R. 23), sanctions on the International Criminal Court, to the vote he promised on Jan. 28, 2025, and voted for it (cloture failed 54–45); and he was an original cosponsor of S. Res. 438 (Oct. 7, 2025), supporting Israel after the Oct. 7 attack.",
+    "date": "2026-12-02"
+   }
+  },
+  "bonamici": {
+   "drug-prices@2024-11-05": {
+    "status": "kept",
+    "why": "She cosponsored the Lowering Drug Costs for American Families Act (H.R. 6166, Dec. 3, 2025) and the Medicare for All Act (H.R. 3069, Apr. 29, 2025).",
+    "date": "2026-12-02"
+   }
+  },
+  "jayapal": {
+   "epstein-files@2025-11-18": {
+    "status": "kept",
+    "why": "She voted for the Epstein Files Transparency Act (H.R. 4405) the day she said it, Nov. 18, 2025; it passed 427–1 and became law the next day.",
+    "date": "2026-12-02"
+   }
+  },
+  "gallego": {
+   "epstein-files@2025-11-18": {
+    "status": "kept",
+    "why": "The Epstein Files Transparency Act (H.R. 4405) passed the Senate the next day with no recorded vote and became law on Nov. 19, 2025.",
+    "date": "2026-12-02"
+   }
+  },
+  "grassley": {
+   "union-rights@2025-06-27": {
+    "status": "kept",
+    "why": "He is an original cosponsor of the National Right-to-Work Act (S. 533, Feb. 12, 2025), which this statement restates.",
+    "date": "2026-12-02"
+   }
+  },
+  "arrington": {
+   "undocumented-healthcare@2025-05-21": {
+    "status": "not-a-promise",
+    "why": "It describes what the One Big Beautiful Bill Act would do, not something he pledged.",
+    "date": "2026-12-02"
+   }
+  },
+  "baldwin": {
+   "qualified-immunity@2024-10-06": {
+    "status": "unclear",
+    "why": "No Senate version of the Justice in Policing Act was introduced this Congress for her to join, and she didn’t join the 2024 one (S. 4991). She cosponsored a different policing bill, the Preventing Authoritarian Policing Tactics on America’s Streets Act (S. 2386, July 2025).",
+    "date": "2026-12-02"
+   }
   }
  }
 }
