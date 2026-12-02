@@ -2,12 +2,23 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "latta",
  "name": "Robert E. Latta",
- "built": "2026-11-25",
+ "built": "2026-12-02",
  "counts": {
-  "speeches": 34,
-  "sentences": 121
+  "speeches": 35,
+  "sentences": 123
  },
  "statements": [
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: TYLER'S LAW",
+   "title": "TYLER'S LAW",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6343.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of S. 921, Tyler's Law, which I introduced in the House as H.R. 2004, alongside the gentleman from California's 36th Congressional District.",
+    "I urge my colleagues to support S. 921."
+   ]
+  },
   {
    "date": "2026-11-09",
    "source": "floor",

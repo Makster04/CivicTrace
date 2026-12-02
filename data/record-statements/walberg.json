@@ -2,12 +2,46 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "walberg",
  "name": "Tim Walberg",
- "built": "2026-11-25",
+ "built": "2026-12-02",
  "counts": {
-  "speeches": 48,
-  "sentences": 258
+  "speeches": 51,
+  "sentences": 265
  },
  "statements": [
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: STATES HANDLING ACCESS TO RECIPROCITY FOR EMPLOYMENT ACT OF 2026",
+   "title": "STATES HANDLING ACCESS TO RECIPROCITY FOR EMPLOYMENT ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6349.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today in support of H.R. 2332, States Handling Access to Reciprocity for Employment Act, or the SHARE Act, introduced by Congressman Tracey Mann.",
+    "Many interstate licensing compacts require criminal background checks before professionals can practice across State lines.",
+    "However, some State licensing boards have struggled to access the criminal history information needed to complete these checks.",
+    "The SHARE Act recognizes that States are best positioned to make decisions about their own professional licensing requirements, and it doesn't take that authority away."
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: IMPROVING ACCESS TO WORKERS' COMPENSATION FOR INJURED FEDERAL WORKERS ACT OF 2025",
+   "title": "IMPROVING ACCESS TO WORKERS' COMPENSATION FOR INJURED FEDERAL WORKERS ACT OF 2025",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6351.htm",
+   "sentences": [
+    "That individual ended up taking on large amounts of debt because he or she could only get care from non-approved providers.",
+    "Mr. Speaker, I rise today in strong support of S. 3296, bipartisan legislation that improves treatment options for Federal employees who rely on the Federal Employees Compensation Act, FECA, when they are injured on the job."
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: MUHAMMAD ALI AMERICAN BOXING REVIVAL ACT OF 2026",
+   "title": "MUHAMMAD ALI AMERICAN BOXING REVIVAL ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6353.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today in support of H.R. 4624, Muhammad Ali American Boxing Revival Act."
+   ]
+  },
   {
    "date": "2026-11-17",
    "source": "floor",

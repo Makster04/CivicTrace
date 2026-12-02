@@ -2,12 +2,25 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "jwilson",
  "name": "Joe Wilson",
- "built": "2026-11-25",
+ "built": "2026-12-02",
  "counts": {
-  "speeches": 155,
-  "sentences": 509
+  "speeches": 156,
+  "sentences": 513
  },
  "statements": [
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: TEHRAN MURDERS WORLDWIDE",
+   "title": "TEHRAN MURDERS WORLDWIDE",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6367-2.htm",
+   "sentences": [
+    "Mr. Speaker, the murderous regime in Tehran is obsessed with maintaining power, killing 72,000 unarmed Iranian protesters this year, with attacks on its neighbors across the Middle East and Americans worldwide.",
+    "Sadly, this weekend, a missile attack in Kuwait killed two brave Italians as the targeting information provided by war criminal Putin was intended to kill Americans.",
+    "Former UN Ambassador Nikki Haley was reported yesterday by Susan Ferrechio of The Washington Times: ``She complimented Mr. Trump for launching Operation Epic Fury . . . and praised . . . economic pressure on Iran blocking access to the U.S. dollar. . . .'' Correctly, she cited: ``The Iranian regime will never do a deal . . . they've lied and cheated . . .'' In conclusion, God bless our troops.",
+    "Trump is reinstituting Peace Through Strength, revealing war criminal Putin lies, insulting Trump and mocking Trump, with war criminal Putin providing Iranian intelligence to murder American troops."
+   ]
+  },
   {
    "date": "2026-11-19",
    "source": "floor",

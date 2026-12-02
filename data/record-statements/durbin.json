@@ -2,12 +2,27 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "durbin",
  "name": "Richard J. Durbin",
- "built": "2026-11-25",
+ "built": "2026-12-02",
  "counts": {
-  "speeches": 365,
-  "sentences": 3644
+  "speeches": 366,
+  "sentences": 3650
  },
  "statements": [
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: POLITICAL PRISONERS",
+   "title": "POLITICAL PRISONERS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgS5855-2.htm",
+   "sentences": [
+    "Third, Eritrea, whose appalling human rights record has earned it the nickname ``the North Korea of Africa.'' What a terrible commentary.",
+    "Raif was released in 2022 after 10 years in prison, but he remains subject to a travel ban.",
+    "I will tell you, when you meet these people who were languishing in prison, it makes a difference.",
+    "I urge President Afworki: Immediately provide proof of life for the Eritrea 16 and release them and all other political prisoners in order to end the decades of cruelty and the nation's international pariah status.",
+    "I urge President Mbasogo to show the same compassion displayed in 2020 and release him again without delay on humanitarian grounds.",
+    "I urge my colleagues in the Senate on both sides of the aisle who care about human rights to do the same in the future as I leave this body."
+   ]
+  },
   {
    "date": "2026-11-19",
    "source": "floor",

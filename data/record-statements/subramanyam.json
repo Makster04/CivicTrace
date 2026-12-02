@@ -2,12 +2,36 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "subramanyam",
  "name": "Suhas Subramanyam",
- "built": "2026-11-25",
+ "built": "2026-12-02",
  "counts": {
-  "speeches": 93,
-  "sentences": 353
+  "speeches": 95,
+  "sentences": 359
  },
  "statements": [
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: CHAOS AT UNITED STATES DEPARTMENT OF AGRICULTURE",
+   "title": "CHAOS AT UNITED STATES DEPARTMENT OF AGRICULTURE",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6338.htm",
+   "sentences": [
+    "Protecting DACA Recipients Mr. Speaker, protecting DACA recipients means protecting the nurses, teachers, engineers, and neighbors our country and communities rely on.",
+    "However, right now, DACA recipients are losing their jobs and experiencing chaos not because they broke the rules, but because of bureaucratic delays under this administration.",
+    "The USCIS tells DACA recipients not to file for renewal more than 150 days before their status expires.",
+    "Mr. Speaker, I urge USCIS to clear the backlog immediately and process DACA renewals on time.",
+    "Lutnick gave that same amount to Trump's future library to keep his job because he lied to us about his relationship with Jeffrey Epstein."
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EXPANDING WHISTLEBLOWER PROTECTIONS FOR CONTRACTORS ACT OF 2026",
+   "title": "EXPANDING WHISTLEBLOWER PROTECTIONS FOR CONTRACTORS ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6341-8.htm",
+   "sentences": [
+    "Mr. Speaker, I also rise in support of S. 4631, the Expanding Whistleblower Protections for Contractors Act."
+   ]
+  },
   {
    "date": "2026-11-17",
    "source": "floor",

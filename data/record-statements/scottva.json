@@ -2,12 +2,51 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "scottva",
  "name": "Robert C. \"Bobby\" Scott",
- "built": "2026-11-25",
+ "built": "2026-12-02",
  "counts": {
-  "speeches": 43,
-  "sentences": 344
+  "speeches": 46,
+  "sentences": 356
  },
  "statements": [
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: STATES HANDLING ACCESS TO RECIPROCITY FOR EMPLOYMENT ACT OF 2026",
+   "title": "STATES HANDLING ACCESS TO RECIPROCITY FOR EMPLOYMENT ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6349.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of H.R. 2332, the States Handling Access to Reciprocity for Employment Act, or the SHARE Act.",
+    "The bill would eliminate inconsistent FBI interpretations and allow the interstate occupational licensure compacts to operate as intended by giving States access to criminal background checks.",
+    "H.R. 2332 fixes snags in the system by providing explicit authority to the FBI to ensure consistent access to CHRI for the administration of interstate occupational licensure compacts, allowing States to continue to govern background checks for occupational or professional licensing and implement any reforms to eliminate barriers for those with a criminal record seeking a license.",
+    "However, despite the intended benefits of these agreements, State licensing boards have reported issues accessing FBI criminal history records that they need to screen their applicants.",
+    "In a southern State, the FBI revoked CHRI access to a medical board after sharing CHRI with them since 2017 under the same State statute.",
+    "The SHARE Act is designed to settle the inconsistencies in access to CHRI, ensuring interstate occupational licensure compacts can operate as intended and lower the barriers to occupational licensing.",
+    "Mr. Speaker, the SHARE Act allows licensed professionals to work across State lines while allowing for necessary background checks.",
+    "In fact, many States across the country have adopted fair chance licensing legislation in recent years to lower or eliminate barriers to occupational licensing."
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: IMPROVING ACCESS TO WORKERS' COMPENSATION FOR INJURED FEDERAL WORKERS ACT OF 2025",
+   "title": "IMPROVING ACCESS TO WORKERS' COMPENSATION FOR INJURED FEDERAL WORKERS ACT OF 2025",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6351.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of S. 3296, the Improving Access to Workers' Compensation for Injured Federal Workers Act of 2025."
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: MUHAMMAD ALI AMERICAN BOXING REVIVAL ACT OF 2026",
+   "title": "MUHAMMAD ALI AMERICAN BOXING REVIVAL ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6353.htm",
+   "sentences": [
+    "We established consistent antidoping standards and expanded drug testing.",
+    "Accordingly, I will be supporting the bill.",
+    "Boxers are no worse off than under current law, and accordingly, although much additional work needs to be done, I will be supporting the legislation."
+   ]
+  },
   {
    "date": "2026-11-18",
    "source": "floor",

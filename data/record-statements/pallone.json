@@ -2,12 +2,55 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "pallone",
  "name": "Frank Pallone, Jr.",
- "built": "2026-11-25",
+ "built": "2026-12-02",
  "counts": {
-  "speeches": 99,
-  "sentences": 762
+  "speeches": 103,
+  "sentences": 769
  },
  "statements": [
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: TYLER'S LAW",
+   "title": "TYLER'S LAW",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6343.htm",
+   "sentences": [
+    "The drug test administered to him did not test for synthetic opioids like fentanyl.",
+    "Mr. Speaker, I rise in support of S. 921, Tyler's Law."
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: NATIONAL PLAN FOR EPILEPSY ACT",
+   "title": "NATIONAL PLAN FOR EPILEPSY ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6345-2.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today to speak in support of S. 494, the National Plan for Epilepsy Act."
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: WOMEN AND LUNG CANCER RESEARCH AND PREVENTIVE SERVICES ACT OF 2025",
+   "title": "WOMEN AND LUNG CANCER RESEARCH AND PREVENTIVE SERVICES ACT OF 2025",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6345.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of S. 1157, the Women and Lung Cancer Research and Preventative Services Act."
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: REAUTHORIZATION OF THE SOAR TO HEALTH AND WELLNESS TRAINING PROGRAM",
+   "title": "REAUTHORIZATION OF THE SOAR TO HEALTH AND WELLNESS TRAINING PROGRAM",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6348.htm",
+   "sentences": [
+    "This bipartisan legislation, introduced by Representative Cohen of Tennessee, would reauthorize the SOAR program, which is designed to educate healthcare providers, social workers, public health professionals, and behavioral health professionals on how to identify and respond to people who are at risk of or who have experienced trafficking.",
+    "With this important reauthorization bill, we can continue to fund this important training program as well as encourage collaboration between healthcare providers, law enforcement, and social service providers in the fight against human trafficking.",
+    "Mr. Speaker, I rise to speak in support of H.R. 1669, legislation reauthorizing the Stop, Observe, Ask, and Respond to Health and Wellness Training Program."
+   ]
+  },
   {
    "date": "2026-11-09",
    "source": "floor",

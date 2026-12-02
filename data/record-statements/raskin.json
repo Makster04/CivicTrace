@@ -2,12 +2,55 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "raskin",
  "name": "Jamie Raskin",
- "built": "2026-11-25",
+ "built": "2026-12-02",
  "counts": {
-  "speeches": 70,
-  "sentences": 912
+  "speeches": 73,
+  "sentences": 928
  },
  "statements": [
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROMOTING POLICE LEADERSHIP ACT",
+   "title": "PROMOTING POLICE LEADERSHIP ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6359.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of S. 4394, the Promoting Police Leadership Act, bipartisan legislation that directs the DOJ to develop training for command-level law enforcement officers to strengthen their leadership and management skills.",
+    "This bill focuses on command-level officers who have served as rank- and-file police officers and have been promoted for their potential as leaders.",
+    "It is modeled on the Policing Leadership Academy, a nationally recognized leadership development program at the University of Chicago Crime Lab that has been training command-level law enforcement officers from across the country since 2023.",
+    "Thus far, nearly 250 graduates, including officers from my home county in Montgomery County, Baltimore, Washington, and the U.S. Capitol Police, have come together for this opportunity.",
+    "This act builds on the success of the academy by directing DOJ to work with State, local, and Tribal law enforcement, universities, law enforcement associations, and others to develop and identify command- level training.",
+    "Nothing in this bill would tie the hands of any police department or chief.",
+    "Participation is up to each individual law enforcement agency.",
+    "Mr. Speaker, I urge everyone to support this bipartisan legislation on the floor."
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: COMPREHENSIVE HEALTH AND INTEGRITY IN LICENSING AND DOCUMENTATION ACT OF 2026",
+   "title": "COMPREHENSIVE HEALTH AND INTEGRITY IN LICENSING AND DOCUMENTATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6361.htm",
+   "sentences": [
+    "Right now, under the National Child Protection Act, qualified entities that provide services to children, the elderly, and disabled people can request background checks for their employees and their volunteers, but that same authority does not extend to private contractors or people these organizations license or certify to provide care.",
+    "This means schools can request background checks on potential teachers, but the same schools may not be able to request the same background checks for bus drivers who work for a contractor transporting the students, tutors who are privately contracted to work one-on-one with students after school, or nurses and therapists contracted to provide medical or mental health care.",
+    "The limitation also applies to childcare centers, youth sports leagues, after-school programs, foster homes, and any business or group that contracts with someone to care for these vulnerable members of our communities.",
+    "That law streamlined the process of vetting people entrusted with unsupervised access to children, youth, and other vulnerable individuals, ensuring access to nationwide background checks and making them affordable.",
+    "It will restore unified national standards and ensure employers, contractors, and other groups have the tools they need to hire and work with qualified candidates.",
+    "Mr. Speaker, I rise in support of the Comprehensive Health and Integrity in Licensing and Documentation Act, or the CHILD Act."
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: DIVERSITY JURISDICTION INFLATION ADJUSTMENT ACT",
+   "title": "DIVERSITY JURISDICTION INFLATION ADJUSTMENT ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6362.htm",
+   "sentences": [
+    "This is all rooted in the Constitution, of course, and goes back to the Judiciary Act of 1789.",
+    "Mr. Speaker, I am happy to support this bill, and I urge my colleagues to do the same."
+   ]
+  },
   {
    "date": "2026-11-17",
    "source": "floor",

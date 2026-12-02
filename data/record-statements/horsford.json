@@ -2,12 +2,22 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "horsford",
  "name": "Steven Horsford",
- "built": "2026-11-25",
+ "built": "2026-12-02",
  "counts": {
-  "speeches": 16,
-  "sentences": 56
+  "speeches": 17,
+  "sentences": 57
  },
  "statements": [
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: MUHAMMAD ALI AMERICAN BOXING REVIVAL ACT OF 2026",
+   "title": "MUHAMMAD ALI AMERICAN BOXING REVIVAL ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6353.htm",
+   "sentences": [
+    "I urge my colleagues on this committee and here today before this body to join Representative Jack, myself, and the bill's other cosponsors in advancing this bill without delay."
+   ]
+  },
   {
    "date": "2026-11-11",
    "source": "floor",

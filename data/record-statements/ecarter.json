@@ -2,12 +2,34 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "ecarter",
  "name": "Earl L. \"Buddy\" Carter",
- "built": "2026-11-25",
+ "built": "2026-12-02",
  "counts": {
-  "speeches": 42,
-  "sentences": 134
+  "speeches": 44,
+  "sentences": 138
  },
  "statements": [
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: NATIONAL PLAN FOR EPILEPSY ACT",
+   "title": "NATIONAL PLAN FOR EPILEPSY ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6345-2.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of S. 494, the National Plan for Epilepsy Act."
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: REAUTHORIZATION OF THE SOAR TO HEALTH AND WELLNESS TRAINING PROGRAM",
+   "title": "REAUTHORIZATION OF THE SOAR TO HEALTH AND WELLNESS TRAINING PROGRAM",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6348.htm",
+   "sentences": [
+    "It does not ask a provider to act as law enforcement.",
+    "Mr. Speaker, I rise in support of H.R. 1669, the SOAR to Health and Wellness Training Program.",
+    "Mr. Speaker, I urge my colleagues to support H.R. 1669 and continue this important training."
+   ]
+  },
   {
    "date": "2026-11-10",
    "source": "floor",
