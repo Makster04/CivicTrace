@@ -1,4 +1,4 @@
-// The bills of this Congress scored for People First on Nov. 21, 2026, each from groups on both sides, with their roll
+// The bills of this Congress scored for Working Families First on Nov. 21, 2026, each from groups on both sides, with their roll
 // calls and every member's position on file.
 import {withRemovedResearch} from './fixtures/with-removed.mjs';
 import test from 'node:test';
@@ -38,7 +38,7 @@ test('the added roll calls are mapped to an issue, or say why not',()=>{
   assert.deepEqual(V('h-119-2-216').codes.map(c=>c.issue+c.yea),['laborA']);
   for(const ids of Object.values(VOTES))for(const id of ids){const v=V(id);
     if(v.codes.length){assert.equal(v.excluded,null,id);for(const c of v.codes){assert.ok(ISS.has(c.issue),id);assert.ok(c.why,id);}}
-    else assert.ok(v.excluded&&!/People First \(added/.test(v.excluded),id+' says why it is not mapped');}
+    else assert.ok(v.excluded&&!/Working Families First \(added/.test(v.excluded),id+' says why it is not mapped');}
 });
 
 test('the Senate vote on S. 3385 counts for the three-year ACA extension, as a version of H.R. 1834',()=>{

@@ -22,9 +22,9 @@ export const RANK_SCORES=[
     basisNote:'Without Lawmaking or Working Across the Aisle (too few bills, or not read yet) the grade is attendance alone, so those are ranked on their own.'},
   {key:'unbought',name:'Big Money Independence',left:'Top 10 Purists',right:'Top 10 Sellouts',unit:null,disclosure:true,
     note:'How independent their campaign money and holdings are from special interests. It needs their financial disclosure read.'},
-  {key:'aboveboard',name:'Plays by the Rules',left:'Top 10 Ethical',right:'Top 10 Unethical',unit:'trades',disclosure:true,
+  {key:'aboveboard',name:'Ethics Record',left:'Top 10 Ethical',right:'Top 10 Unethical',unit:'trades',disclosure:true,
     note:'Conflicts, the disclosure rules and legal trouble. It needs their legal record reviewed and their trade reports read.'},
-  {key:'peoplefirst',name:'People First',left:'Top 10 for Working People',right:'Top 10 for the Rich',unit:'scored actions',
+  {key:'peoplefirst',name:'Working Families First',left:'Top 10 for Working People',right:'Top 10 for the Rich',unit:'scored actions',
     note:'Whether their votes and bills favor working people or business interests.'},
 ];
 export const RANK_BY=Object.fromEntries(RANK_SCORES.map(s=>[s.key,s]));

@@ -1,4 +1,6 @@
-# 5. Plays by the Rules
+# 5. Ethics Record
+
+Called **Plays by the Rules (and Above Board until Nov. 11, 2026)** until Dec. 2, 2026. Its code key is still `aboveboard`.
 
 **Purpose:** whether their own money is tied to the power of their office, whether they follow the disclosure rules, and whether they're in legal trouble. It shows overlap and rule-following, not proof of wrongdoing.
 

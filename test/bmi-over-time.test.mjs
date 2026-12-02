@@ -49,6 +49,6 @@ test('"How to read this" opens and closes, and stays open when the box is drawn 
   assert.ok(app.includes('<details class="lk-key" data-keep="key"><summary><h4>How to read this</h4></summary>'));
   assert.ok(!app.includes('<div class="lk-key">'));
   // (and "Cause groups", since Nov. 28, 2026): every details[data-keep] open before is open again
-  assert.equal(count(app,/reopenKept\((nb|el),open\)/g),3,'when its box or the score card is redrawn (Big Money Independence and Plays by the Rules)');
+  assert.equal(count(app,/reopenKept\((nb|el),open\)/g),3,'when its box or the score card is redrawn (Big Money Independence and Ethics Record)');
   assert.ok(app.includes("const reopenKept=(el,keys)=>{for(const k of keys)el.querySelector(`details[data-keep=\"${k}\"]`)?.setAttribute('open','');};"));
 });

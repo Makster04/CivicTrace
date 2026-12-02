@@ -936,7 +936,7 @@ function renderHome(){
       DATA.election&&['November 3 results',resultsLine()],
       ['Where it comes from','FEC filings, roll-call votes, state legislative records, ethics findings and court records. Every entry links to its source.'],
       ['What each profile shows',"Their record, the money their campaign raised, outside groups' spending for and against them (kept separate), and their statements checked against their actions."],
-      ['Scores','Ideology (a position, not a grade) and five grades: Trustworthy, Effectiveness, Big Money Independence, Plays by the Rules and People First. "Not graded" means required evidence is missing, never a zero.'],
+      ['Scores','Ideology (a position, not a grade) and five grades: Trustworthy, Effectiveness, Big Money Independence, Ethics Record and Working Families First. "Not graded" means required evidence is missing, never a zero.'],
       SENATE.length&&['Every senator',`<a href="#senate">The ${SENATE.length} sitting senators who didn't lose in 2026</a>, with a basic profile for each one not in these races.`],
       HOUSE.length&&['Every House member',`<a href="#house">The ${HOUSE.length} House members who didn't lose in 2026</a>, the same way.`]],'lede-pts')}</details>
     ${seatsBlock()}
@@ -1040,7 +1040,7 @@ function bindDropdowns(host,pick){
 
 // ---------- profile ----------
 // Overview, then one tab per home-card grade, then the money.
-const TABS=[['overview','Overview'],['ideology','Ideology'],['word','Trustworthy'],['showsup','Effectiveness'],['unbought','Big Money Independence'],['aboveboard','Plays by the Rules'],['peoplefirst','People First']];
+const TABS=[['overview','Overview'],['ideology','Ideology'],['word','Trustworthy'],['showsup','Effectiveness'],['unbought','Big Money Independence'],['aboveboard','Ethics Record'],['peoplefirst','Working Families First']];
 const tabsFor=s=>TABS;
 const PANES={ideology:(...a)=>paneIdeology(...a),word:(...a)=>paneWord(...a),showsup:(...a)=>paneShowsUp(...a),unbought:(...a)=>paneUnbought(...a),aboveboard:(...a)=>paneAboveBoard(...a),peoplefirst:(...a)=>panePeopleFirst(...a),overview:(...a)=>paneOverview(...a),integrity:(...a)=>paneIntegrity(...a),match:(...a)=>paneMatch(...a),promises:(...a)=>panePromises(...a),ethics:(...a)=>paneEthics(...a),pvp:(...a)=>panePvp(...a),finance:(...a)=>paneFinance(...a),legislation:(...a)=>paneLegislation(...a),sources:(...a)=>paneSources(...a)};
 // A member-elect's details (a basic profile marked "elect"): when they take office, the race they won and the report of
@@ -1148,7 +1148,7 @@ function wealthCard(st){
     {label:'Stock trades',value:trades||'Not read yet',wait:!trades,sub:t.trades?`since ${t.since}`:t.partial?'trade reports not read yet':'none reported'}]};
 }
 function profileReport(s){
-  return `<section class="profile-report" aria-label="Four measures from the public record">${s.basic?basicReport(s,true):reportCard(s,true)}<p class="profile-coverage">${s.basic?'Ideology, Effectiveness and People First come from official records alone: their votes on the coded roll calls, their attendance and their bills. Big Money Independence comes from their FEC reports and financial disclosures as the refresh reads them. Plays by the Rules also needs their legal record reviewed, and Trustworthy their statements.':'Based on reviewed records. Coverage varies; some methodology weights remain under review.'} <a href="${s.basic?'#method':'#'+s.id+'-sources'}">Sources & coverage ↗</a></p></section>`;
+  return `<section class="profile-report" aria-label="Four measures from the public record">${s.basic?basicReport(s,true):reportCard(s,true)}<p class="profile-coverage">${s.basic?'Ideology, Effectiveness and Working Families First come from official records alone: their votes on the coded roll calls, their attendance and their bills. Big Money Independence comes from their FEC reports and financial disclosures as the refresh reads them. Ethics Record also needs their legal record reviewed, and Trustworthy their statements.':'Based on reviewed records. Coverage varies; some methodology weights remain under review.'} <a href="${s.basic?'#method':'#'+s.id+'-sources'}">Sources & coverage ↗</a></p></section>`;
 }
 function evidenceStrip(s){
   return `<aside class="evidence-strip"><div><div class="page-eyebrow">FOLLOW THE EVIDENCE</div><h3>Every conclusion has a paper trail.</h3><p class="small muted">Reviewed research: ${esc(DATA.asof)} · Outside spending filed through ${esc(fmtDate(DATA.ie?.asof))} · Each source keeps its own reporting period.</p></div><div class="row"><a href="${s.basic?'#method-sources':'#'+s.id+'-sources'}">${s.basic?'Source guide':'Profile sources'} ↗</a><a href="#method">Methodology ↗</a><a href="#method-log">Score history ↗</a></div></aside>`;
@@ -1170,7 +1170,7 @@ function bindProfileActions(s,pane){
       lists:u?[{title:'Independence Bonuses',items:bonusBadges(u.bonusItems||[])},{title:'Reform Pledges',items:(u.pledgeItems||[]).map(p=>({...p,emoji:ISSUE_ICON[PLEDGE_CATEGORY[p.kind]]||null})),empty:'No pledges or bills on file'}]:null,
       funding:c?fundingParts(c,d?.sizes):null,
       trackers:inp?lookouts(inp).map(x=>({key:x.key,name:x.name,card:TRACKER[x.key].card||null,emoji:TRACKER[x.key].emoji||null,status:x.status,total:x.total,superPac:TRACKER[x.key].superPacLine?inp.superPac?.[x.key]||null:null})):null};
-    openScorecard({id:s.id,name:s.name,party:s.party,office:s.office?'President':CH[s.chamber].name,state:s.stateName||s.state||'United States',portrait:PORTRAITS[s.id]?.file?'/'+PORTRAITS[s.id].file:'',raised:c?.receipts,cash:c?.cash,...extras,period:c?.end?period(c.start,c.end):'No reviewed campaign period available',reviewedAt:s.basic?'Research not reviewed':DATA.asof,matchConfigured:true,grades:(()=>{const x=sixOf(s),tile=k=>document.querySelector(`[data-six-tile="${k}"] .hc-gv span`)?.textContent;const u=parseFloat(tile('unbought'));return [{label:'Trustworthy',value:x.word.pct,detail:x.word.why||`${x.word.score.clear} counted checks`},{label:'Effectiveness',value:x.showsup.pct,detail:x.showsup.why||x.showsup.parts[0].note},{label:'Big Money Independence',value:Number.isFinite(u)?u:null,detail:Number.isFinite(u)?'IntegrityIndex.us formula':'See the profile'},{label:'Plays by the Rules',value:x.aboveboard.pct,detail:x.aboveboard.why||''},{label:'People First',value:x.peoplefirst.pct,detail:x.peoplefirst.why||`${x.peoplefirst.v?.n||0} scored actions`}];})()});
+    openScorecard({id:s.id,name:s.name,party:s.party,office:s.office?'President':CH[s.chamber].name,state:s.stateName||s.state||'United States',portrait:PORTRAITS[s.id]?.file?'/'+PORTRAITS[s.id].file:'',raised:c?.receipts,cash:c?.cash,...extras,period:c?.end?period(c.start,c.end):'No reviewed campaign period available',reviewedAt:s.basic?'Research not reviewed':DATA.asof,matchConfigured:true,grades:(()=>{const x=sixOf(s),tile=k=>document.querySelector(`[data-six-tile="${k}"] .hc-gv span`)?.textContent;const u=parseFloat(tile('unbought'));return [{label:'Trustworthy',value:x.word.pct,detail:x.word.why||`${x.word.score.clear} counted checks`},{label:'Effectiveness',value:x.showsup.pct,detail:x.showsup.why||x.showsup.parts[0].note},{label:'Big Money Independence',value:Number.isFinite(u)?u:null,detail:Number.isFinite(u)?'IntegrityIndex.us formula':'See the profile'},{label:'Ethics Record',value:x.aboveboard.pct,detail:x.aboveboard.why||''},{label:'Working Families First',value:x.peoplefirst.pct,detail:x.peoplefirst.why||`${x.peoplefirst.v?.n||0} scored actions`}];})()});
   });
   pane.querySelectorAll('.profile-subnav [data-section]').forEach(b=>{
     if(!pane.querySelector('#'+b.dataset.section)){b.hidden=true;return;}
@@ -1180,7 +1180,7 @@ function bindProfileActions(s,pane){
 const sectionNav=items=>`<nav class="profile-subnav" aria-label="On this page">${items.map(([id,label])=>`<button type="button" data-section="${id}">${label}</button>`).join('')}</nav>`;
 function financeExplorerModel(){return {people:ALL.concat(BASIC_LIST),data:DATA,portraits:PORTRAITS,recordLive:window.RecordLive};}
 // ---------- Rankings (#rankings): the six scores' top and bottom 10 (public/rankings.js), then the money rankings ----------
-// Each person's row: the scores their profile shows. Big Money Independence and Plays by the Rules also use the official
+// Each person's row: the scores their profile shows. Big Money Independence and Ethics Record also use the official
 // disclosures the refresh has read, from the finance overview (one request for everyone), worked out as each profile's
 // Overview tiles do; until it arrives (or with the update service offline) those two wait.
 // Where someone sits now: a sitting member running for another seat is listed under the chamber they sit in.
@@ -1561,7 +1561,7 @@ function paneIdeology(s,pane){
     formula:'Overall lean = the average of the category leans, from −100 (liberal) to +100 (conservative)',breakdownTitle:'Where they stand',breakdownNote:'Their place on the scale and the measures behind it.',
     sources:['<b>Votes:</b> roll calls in Congress, and state votes for state legislators.','<b>Bills:</b> bills they sponsored and cosponsored.','<b>Statements:</b> what they told voters on their campaign websites and in campaign posts, and reviewed speeches, press releases and posts, each tagged by hand to a question with its quote, date and link: 1 point each beside a record of votes or bills on the question, 3 where there is none, at most one per question per campaign, cancelled when a later vote on the question went the other way.','<b>Each vote\'s side:</b> coded and cited on each question (which side of the question a Yea takes).','<b>Voteview:</b> DW-NOMINATE.','<b>Group scorecards:</b> each group\'s own published ratings.'],
     needs:x.needs,
-    notes:[['A position, not a grade.','Liberal and conservative are shown neutrally. Trustworthy, Effectiveness, Big Money Independence, Plays by the Rules and People First are the grades.'],['When the measures disagree,','the gap is shown, not averaged away.']],
+    notes:[['A position, not a grade.','Liberal and conservative are shown neutrally. Trustworthy, Effectiveness, Big Money Independence, Ethics Record and Working Families First are the grades.'],['When the measures disagree,','the gap is shown, not averaged away.']],
     evidenceTitle:'Evidence: positions and outside ratings',
     evidence:`<h4 class="st-sub">Lean on each category <span class="muted small">(−100 liberal to +100 conservative)</span></h4><div class="q-cats" id="q-cats"><p class="small muted">Open a category for its questions and the record behind each.</p></div>${checks}<h4 class="st-sub">Interest-group ratings</h4><p class="small muted">Published ratings, shown in opposing pairs, with the year and a link. A group that scores in percent is shown as a letter on this site's scale (A 90 and up, B 80, C 70, D 60, F below 60), with its percent beside it; a group that gives letter grades is shown with its own. The color is how highly that group rates them, green high to red low, not a judgment of the group or the person.${GROUP_RATINGS.checked?` Read ${esc(fmtDate(GROUP_RATINGS.checked))}.`:''} A group without a rating says why; groups with no current ratings of members of Congress aren't listed. A group whose scorecard is about one topic also counts on that topic's question, up to 3 points; it's listed with the question's record.</p>${ratings}
       <section class="st-match" id="i-match"><h4 class="st-sub">Your Match</h4><p class="small muted">Compare your positions on each question with ${esc(s.short||s.name)}'s record. Saved only in this browser.</p><details class="st-more st-match-b"><summary>Set your positions</summary><div class="st-more-b"><div id="m-al"></div></div></details></section>`,
@@ -1782,7 +1782,7 @@ function paneShowsUp(s,pane){
     under:lawCard+acrossCard,
     sources:['<b>Roll-call record:</b> every recorded roll call from 2018 on, from Voteview.','<b>Sponsored bills:</b> the bills they sponsored and how far each got, from Congress.gov.','<b>Cosponsors:</b> every bill and joint resolution in this Congress with its sponsor and cosponsors, from GovInfo\'s bill status files.','<b>Legislative Effectiveness Scores:</b> the Center for Effective Lawmaking (thelawmakers.org), once it allows them; cited as Volden and Wiseman.'],
     needs:x.needs,
-    notes:[['Effective isn\'t the same as good.','Passing a bill you dislike counts the same as passing one you like; People First and Trustworthy cover what the bills do.'],['A fair comparison','sets each member against the typical member of their party (Get It Done) or their chamber (Working Across the Aisle), over the same years.'],['Unknown is not zero.','Without a record, a part drops out rather than scoring zero.']],
+    notes:[['Effective isn\'t the same as good.','Passing a bill you dislike counts the same as passing one you like; Working Families First and Trustworthy cover what the bills do.'],['A fair comparison','sets each member against the typical member of their party (Get It Done) or their chamber (Working Across the Aisle), over the same years.'],['Unknown is not zero.','Without a record, a part drops out rather than scoring zero.']],
     evidenceTitle:'Evidence: votes missed and bills moved',
     evidence:`<section class="st-sec" id="legislation-lists-sec"><h4 class="st-sub">Legislative Activity</h4><div id="legislation-lists"></div></section><div id="showsup-evidence">${showingUpDetails(s,x.detail)}</div>`,
     calc:`${stF('Effectiveness = 0.30 × Attendance + 0.45 × Lawmaking + 0.25 × Working Across the Aisle')}${stF('Attendance = 100% − 5 × the percentage of votes missed')}${stF('Lawmaking = ½ × min(1, Legislative Effectiveness Score ÷ benchmark) + ½ × Get It Done   (Get It Done alone until the Center allows its scores)')}${stF('Get It Done = 100% × min(1, their bills advanced rate ÷ their party\'s typical rate)')}${stF('Working Across the Aisle = ½ × min(1, their bipartisan-bill rate ÷ typical) + ½ × min(1, their cross-party cosponsoring rate ÷ typical)')}${x.pct!=null?`<p class="small">${x.parts.filter(p=>p.weight).map(p=>`${p.weight.toFixed(2)} × ${pct1(p.value)}`).join(' + ')} = ${pct1(x.pct)}</p>`:''}`,
@@ -2004,7 +2004,7 @@ function holdingsEvidence(s,d,x){
   return `<section class="st-sec" id="u-holdings"><h4 class="st-sub">Stocks held and trades</h4>
     <p class="small">${held?.blindTrust?'Their holdings are in a qualified blind trust, so there is no stock penalty.':held?.value!=null?`Their ${nw?.year||'latest'} annual report lists ${held.count} individual stock${held.count===1?'':'s'} or option${held.count===1?'':'s'} worth ${fmtFull(Math.round(held.value))} (the middle of each range).${nw?.url?` <a href="${esc(nw.url)}" target="_blank" rel="noopener">Report ↗</a>`:''}`:esc(held?.why||'Their annual financial disclosure hasn\'t been read yet.')}</p>
     ${topStocks(stocks,nw)}${assetTable(nw)}
-    <p class="small">${tr?.count!=null?`${tr.count} trade${tr.count===1?'':'s'} in the campaign's reporting period, worth ${fmtFull(Math.round(tr.value))} in all (the middle of each range).`:esc(tr?.why||'Their stock trade reports haven\'t been read yet.')} The full list of their trades, with filing dates and conflict checks, is on the <a href="#${s.id}-aboveboard">Plays by the Rules</a> tab.</p></section>`;
+    <p class="small">${tr?.count!=null?`${tr.count} trade${tr.count===1?'':'s'} in the campaign's reporting period, worth ${fmtFull(Math.round(tr.value))} in all (the middle of each range).`:esc(tr?.why||'Their stock trade reports haven\'t been read yet.')} The full list of their trades, with filing dates and conflict checks, is on the <a href="#${s.id}-aboveboard">Ethics Record</a> tab.</p></section>`;
 }
 function pledgesEvidence(s,pl){
   return `<section class="st-sec" id="u-pledges"><h4 class="st-sub">Pledges and reform bills</h4>${stTable(['Category','Points','How'],pl.map(p=>[esc(p.label),p.points?`+${p.points}`:'0',p.via==='pledge'?'Signed the pledge':p.via==='bill'?`${p.how==='sponsored'?'Sponsored':'Cosponsored'} ${esc(p.title||p.bill||'a reform bill')}`:p.via==='broken'?'Pledge reviewed as broken: no point':'No pledge or (co)sponsored bill on file']),'',[1])}<p class="small muted">The corporate-PAC pledge has no bill, so only signing it counts. A broken pledge also counts as broken in Trustworthy.</p></section>`;
@@ -2405,7 +2405,7 @@ function paneUnbought(s,pane){
   });
 }
 
-// ----- Plays by the Rules (async: trades from the official reports) -----
+// ----- Ethics Record (async: trades from the official reports) -----
 function aboveBoardInputs(s,d){
   const reviewed=SCORER.reviewedTrades(s);
   if(reviewed.covered)return {...reviewed,known:{nearVotes:true,donors:true}};
@@ -2420,7 +2420,7 @@ function aboveBoardBreakdown(x){
     body:`<p>${p.index==null?'Not worked out yet.':`Scores <b>${ix1(p.index)}</b> of 100 (higher is worse)${p.key==='legal'?', taken off in full':''}.`}</p>${p.note?`<p class="small muted">${esc(p.note)}</p>`:''}`})));
 }
 function aboveBoardCalc(x){
-  return `${stF('Plays by the Rules = 100% − (0.35 × Outside Income & Conflicts + 0.20 × Gifts & Travel + 0.25 × Trade Conflicts + 0.20 × Stock Disclosure Dodger) − Legal Trouble')}
+  return `${stF('Ethics Record = 100% − (0.35 × Outside Income & Conflicts + 0.20 × Gifts & Travel + 0.25 × Trade Conflicts + 0.20 × Stock Disclosure Dodger) − Legal Trouble')}
     ${stF('Outside Income & Conflicts = 0.40 × outside pay, board seats and job deals from interested organizations + 0.25 × Lobbyist Overlap + 0.20 × Contracts for Donors + 0.15 × Foreign Agent')}
     ${stF('Gifts & Travel = 60 × Hill(value of gifts and paid trips from interested organizations, $10,000) + 10 per gift or trip (up to 40)')}
     ${stF('Trade Conflicts = 0.45 × share in their committees\' sectors + 0.30 × share within 30 days of a related vote + 0.25 × share in donor companies')}
@@ -2479,7 +2479,7 @@ function paneAboveBoard(s,pane){
   });
 }
 
-// ----- People First -----
+// ----- Working Families First -----
 // The scored bills their top business donors lobbied on (public/lobbied.js), with the side they took and who lobbied.
 function lobbiedHTML(s,lob){
   if(s.office)return '';
@@ -2507,13 +2507,13 @@ function panePeopleFirst(s,pane){
     evidenceTitle:'Evidence: votes, bills, groups and funding ties',
     evidence:`<div id="pf-bills">${pvpTable(s,old)}</div><section class="st-sec"><h4 class="st-sub">Corporation Compromised</h4><p class="small">${c.index==null?esc(c.why)+', so it isn\'t counted.':`${ix1(c.index)}: ${[c.parts.businessVotes!=null?`voting with business funders ${ix1(c.parts.businessVotes)} (weighted 65%)`:'',c.parts.lobbiedBills!=null?`donor-lobbied bills on the profit side ${pct1(c.parts.lobbiedBills)} (weighted 35%)`:''].filter(Boolean).join(', ')}${c.used.length<2?', the only part counted so far':''}.`}</p>${lobbiedHTML(s,c.lobbied)}</section>`,
     shown:'<div id="pf-funders"></div>',
-    calc:`${stF('People First = 0.75 × Legislative Action + 0.25 × (100 − Corporation Compromised)')}${stF('Legislative Action = 100% × worker-side points ÷ (worker-side + profit-side points)')}${stF('Corporation Compromised = 0.65 × how far above their party they vote with business funders (25 points above = 100) + 0.35 × the percentage of donor-lobbied bills where they took the profit side')}<p class="small">Without Corporation Compromised, People First is Legislative Action alone. At least ${MIN_PVP_ACTIONS} scored actions.</p>`,
+    calc:`${stF('Working Families First = 0.75 × Legislative Action + 0.25 × (100 − Corporation Compromised)')}${stF('Legislative Action = 100% × worker-side points ÷ (worker-side + profit-side points)')}${stF('Corporation Compromised = 0.65 × how far above their party they vote with business funders (25 points above = 100) + 0.35 × the percentage of donor-lobbied bills where they took the profit side')}<p class="small">Without Corporation Compromised, Working Families First is Legislative Action alone. At least ${MIN_PVP_ACTIONS} scored actions.</p>`,
     assumptions:['Each scored bill counts once, at its strength (|bill score| ÷ 100), across its versions.','Worker-side and profit-side support decide which side an action favors: a nonpartisan study of who gains, and which worker and business groups took sides.','Corporation Compromised compares their votes with business funders against their own party\'s, leaving their own vote out of the party\'s count; it needs 5 compared votes.','Donor-lobbied bills need at least 3 bills. A bill counts when a lobbying report for one of their top 20 business donors names it, or one for a coalition that lists the donor as a member does; a report doesn\'t say which side the client was on.','Outside spending is left out: candidates can\'t control it.'],
     method:'peoplefirst'});
   const f=pane.querySelector('#pf-funders');if(f&&!s.office){f.innerHTML=`${fundersBlock(s)}${moneyVotesBlock(s)}`;mountFundTL(f);}
   hoverTips(pane);bindTips(pane);
 }
-// On a profile's Overview, Big Money Independence and Plays by the Rules use the official records read by the refresh.
+// On a profile's Overview, Big Money Independence and Ethics Record use the official records read by the refresh.
 function fillProfileTiles(s){
   if(s.office){const t=document.querySelector(`[data-six-tile="unbought"][href="#${s.id}-unbought"]`);if(t)fillSixTile(t,unbought(s));return;}
   window.RecordLive.disclosure(s.id,s.chamber).then(d=>{
@@ -2643,7 +2643,7 @@ function renderSenate(){
     <div class="kicker">${info.congress?info.congress+'th Congress':'U.S. Senate'}</div><h1>The Senate</h1>
     <p class="intro">The ${SENATE.length} sitting senators who didn't lose in 2026. Those who lost the Nov. 3 general election were taken off the site; the winners' profiles show each result.</p>
     ${points([['Full profiles',`${full} senators on the 2026 ballot in the races this site covers: grades, campaign money, outside spending and statement checks.`],
-      ['Basic profiles',`The other ${SENATE.length-full}: their place in the Senate, their committees, and the records the daily refresh collects (votes, bills, statements, stock trades and campaign money). Ideology, Effectiveness and People First come from official records alone; Trustworthy, Big Money Independence and Plays by the Rules wait on reviewed research.`],
+      ['Basic profiles',`The other ${SENATE.length-full}: their place in the Senate, their committees, and the records the daily refresh collects (votes, bills, statements, stock trades and campaign money). Ideology, Effectiveness and Working Families First come from official records alone; Trustworthy, Big Money Independence and Ethics Record wait on reviewed research.`],
       ['Ideology','Voteview DW-NOMINATE, from every roll call they have cast, the same as on the full profiles.'],
       info.source&&['Source',`<a href="${esc(info.source)}" target="_blank" rel="noopener">congress-legislators</a>, checked ${fmtDate(info.checked)}.`]])}
     <div class="toolbar">
@@ -2926,7 +2926,7 @@ function renderHouse(){
     <div class="kicker">${info.congress?info.congress+'th Congress':'U.S. House'}</div><h1>The House</h1>
     <p class="intro">The ${HOUSE.length-dels} members of the House who didn't lose in 2026${dels?`, and its ${dels} non-voting delegates`:''}. Those who lost the Nov. 3 general election were taken off the site; their races show the result, and the winners are here as members-elect.</p>
     ${points([['Full profiles',`${full} members in the races this site covers: every score, campaign money, outside spending and statement checks.`],
-      ['Basic profiles',`The other ${HOUSE.length-full}: their seat, their committees, and the records the refresh collects for them (their bills, their stock trades and annual disclosures, and their campaign money). Ideology, Effectiveness and People First come from official records alone; Trustworthy, Big Money Independence and Plays by the Rules wait on reviewed research.`],
+      ['Basic profiles',`The other ${HOUSE.length-full}: their seat, their committees, and the records the refresh collects for them (their bills, their stock trades and annual disclosures, and their campaign money). Ideology, Effectiveness and Working Families First come from official records alone; Trustworthy, Big Money Independence and Ethics Record wait on reviewed research.`],
       ['Ideology','Voteview DW-NOMINATE, from every roll call they have cast, the same as on the full profiles.'],
       ['New Congress','The list follows the House as it is now. When the new Congress is sworn in on January 3, 2027, running npm run house:build swaps the departing members for the new ones.'],
       info.source&&['Source',`<a href="${esc(info.source)}" target="_blank" rel="noopener">congress-legislators</a>, checked ${fmtDate(info.checked)}.`]])}
@@ -2987,8 +2987,8 @@ function ballotLine(s){
 }
 const BASIC_GRADE={match:'No reviewed record of their votes and statements on the site\'s issues yet.',prom:'No statements checked against the record yet.',
   eth:'No cases reviewed yet. Leads from official records are on the Integrity tab.',pvp:'No scored votes or sponsorships reviewed yet.'};
-// A basic profile's tiles: Ideology, Effectiveness and People First from official records alone (their positions on the coded
-// roll calls, their attendance and bills); Trustworthy, Big Money Independence and Plays by the Rules wait on reviewed research.
+// A basic profile's tiles: Ideology, Effectiveness and Working Families First from official records alone (their positions on the coded
+// roll calls, their attendance and bills); Trustworthy, Big Money Independence and Ethics Record wait on reviewed research.
 function basicReport(s,links){return sixTiles(s,links);}
 // Campaign and outside-money totals for everyone, loaded once (/api/cards) and reused by the cards and profiles.
 let cardsData=null,cardsTime=0;
@@ -3055,7 +3055,7 @@ function paneBasicContent(s,view,pane){
     pane.innerHTML=`${head('Your match','match')}<p class="intro">No reviewed issue evidence yet. <a href="#${s.id}-legislation">Open bills and votes</a>.</p>${s.ideo?ideoBlock(s,'ideo-b'):'<p class="note">No comparable career ideology score is available.</p>'}`;
     if(s.ideo)mountIdeo('ideo-b',s);
   }else if(['promises','ethics','pvp'].includes(view)){
-    const [title,key]=({promises:['Trustworthy','prom'],ethics:['Plays by the Rules','eth'],pvp:['People First','pvp']})[view];
+    const [title,key]=({promises:['Trustworthy','prom'],ethics:['Ethics Record','eth'],pvp:['Working Families First','pvp']})[view];
     pane.innerHTML=`${head(title,key)}<section id="live-records"></section>`;
     window.RecordLive.profile(person,pane.querySelector('#live-records'),BASIC_LIVE[view],{intro:BASIC_INTRO});
   }else if(view==='sources')pane.innerHTML=`<h2>Sources & coverage</h2><p>No reviewed research yet. Official records are under Legislative Activity and Accountability.</p><a href="#method-sources">Source guide</a>`;
@@ -3310,8 +3310,8 @@ function paneOverview(s,pane){
   const pr=SCORER.promises(s),v=personPvp(s),e=personEthics(s);
   const highlights=[
     ['Trustworthy',pr.clear?`${pr.clear} promises decided: ${pr.kept} kept${pr.partly?`, ${pr.partly} partially kept`:''}${pr.broken?`, ${pr.broken} broken`:''}${pr.alleged?`, ${pr.alleged} allegedly broken`:''}. ${pr.notCounted+pr.vague+(pr.debate||0)} waiting or not scored.`:'No reviewed statement checks are available yet.','word','Read the promises and checks'],
-    ['Votes and bills',`${v.n} scored actions for People First. ${evidenceOf(s).label}.`,'ideology','Positions, votes and bills'],
-    ['Plays by the Rules',e.finding||e.open||e.closed||e.allegation?`${e.finding} findings, ${e.open} open and ${e.closed} closed investigations, and ${e.allegation} unresolved allegation${e.allegation===1?'':'s'}, in checked records.`:`No confirmed findings, investigations or allegations located in checked sources. This is not a clearance.`,'aboveboard','Conflicts, disclosures and legal records']
+    ['Votes and bills',`${v.n} scored actions for Working Families First. ${evidenceOf(s).label}.`,'ideology','Positions, votes and bills'],
+    ['Ethics Record',e.finding||e.open||e.closed||e.allegation?`${e.finding} findings, ${e.open} open and ${e.closed} closed investigations, and ${e.allegation} unresolved allegation${e.allegation===1?'':'s'}, in checked records.`:`No confirmed findings, investigations or allegations located in checked sources. This is not a clearance.`,'aboveboard','Conflicts, disclosures and legal records']
   ];
   pane.innerHTML=`<div class="overview-summary-head"><h2>Three things to know</h2><p class="intro">A quick summary. Open a finding or a grade for its evidence.</p></div><div class="overview-highlights">${highlights.map(([title,body,route,label])=>`<article class="overview-highlight"><h3>${title}</h3><p>${esc(body)}</p><a href="#${s.id}-${route}">${label} →</a></article>`).join('')}</div><div class="overview-links"><a href="#${s.id}-unbought">Campaign money and the money map</a><a href="#${s.id}-ideology">Issue positions & Your Match</a><a href="#${s.id}-showsup">Votes missed and bills moved</a>${s.basic?'':`<a href="#${s.id}-sources">Sources & coverage</a>`}<a href="#method">Methodology</a><a href="#method-log">Score history</a></div><p class="small muted overview-asof">Research snapshot: ${esc(DATA.asof)}. Financial records and source updates keep their own dates.</p>`;
 }
@@ -3351,7 +3351,7 @@ async function loadIntegrityPreview(s,pane,workers){
   const fund=preview.fundraising,fundMath=[fund.D!=null?`D ${fund.D.toFixed(2)}`:'D unavailable',fund.P!=null?`P ${fund.P.toFixed(2)}`:'P unavailable',fund.R!=null?`R ${fund.R.toFixed(2)}`:'R unavailable',fund.E!=null?`E ${fund.E.toFixed(2)}`:'E unavailable',`pledges ${pledge.points>0?'+':''}${pledge.points}`].join(' · ');
   const summary=`<div class="integrity-score"><b${toneAttrs(o.pct,'good')}>${esc(grade)}</b><span>${esc(overallWhy)}</span></div>
     <div class="integrity-components">${integrityComponentRow('Honesty',preview.honesty,formula)}${integrityComponentRow('Personal Finances',preview.personalFinances,finMath)}${integrityComponentRow('Fundraising',preview.fundraising,`${fundMath}${sizes?` · Gift buckets: ${esc(sizes.start||'')} – ${esc(sizes.end||'')}; receipts: ${campaign.receipts==null?'unavailable':fmtFull(campaign.receipts)}`:' · Same-period gift-size data unavailable'}`)}${integrityComponentRow('Showing Up',preview.showingUp,showingUpMath(preview.showingUp))}${integrityComponentRow('Conflicts of Interest',preview.conflicts,conflictsMath(preview.conflicts))}${integrityComponentRow('Legal Trouble',preview.legal,preview.legal.reviewed?`Legal Trouble index: ${preview.legal.value}; sourced review dated ${esc(preview.legal.reviewedAt)}.`:'A dated, sourced review is required; no legal input is assumed.')}</div>
-    <details class="integrity-worker"><summary><b>People First comparison</b><span>${esc(workText)}</span></summary><p class="small">Preview CCI omits direct business-PAC share. Its available implemented parts are employee giving (10%), business-funder votes (35%) and lobbied bills (20%), renormalized over available evidence. Current People First remains unchanged. <a href="#${s.id}-pvp">Open its actions and supporting research →</a></p></details>`;
+    <details class="integrity-worker"><summary><b>Working Families First comparison</b><span>${esc(workText)}</span></summary><p class="small">Preview CCI omits direct business-PAC share. Its available implemented parts are employee giving (10%), business-funder votes (35%) and lobbied bills (20%), renormalized over available evidence. Current Working Families First remains unchanged. <a href="#${s.id}-pvp">Open its actions and supporting research →</a></p></details>`;
   if(host)host.innerHTML=summary;
   const tile=app.querySelector(`[data-integrity-tile][href="#${s.id}-integrity"]`);if(tile){const pct=o.pct;tile.querySelector('.hc-gv').innerHTML=pct==null?'<span class="hc-ng">Not graded</span>':`<b class="gr-${gradeKey(pct)}">${gradeMark(pct)}</b><span>${pct1(pct)}</span>`;tile.querySelector('.hc-gd').textContent=o.why||`${o.used.length} complete components; Legal Trouble review sourced.`;}
   const fundraising=pane.querySelector('[data-integrity-fundraising-detail]');if(fundraising)fundraising.innerHTML=integrityFundraisingDetails({s,preview,sizes,typed,typedTotal,earmarkEvidence,pledge});
@@ -4132,12 +4132,12 @@ function historicalIntegrityGrades(s){
   return `<details><summary>Ethics and Promises Delivered history (${entries.length} monthly records)</summary><p class="small">Preserved published values; not recalculated or averaged into Integrity.</p><div class="tablewrap"><table><thead><tr><th>Date</th><th>Promises Delivered</th><th>Ethics</th></tr></thead><tbody>${entries.map(e=>{const v=e.scores[s.id],p=v.promises?.pct??null,eth=v.ethics?.pct??null;return `<tr><td>${fmtDate(e.date)}</td><td>${p==null?'Not graded':`${letter(p)} ${p}%`}</td><td>${eth==null?'Not graded':`${letter(eth)} ${eth}%`}</td></tr>`}).join('')}</tbody></table></div></details>`;
 }
 
-// ---------- People First tab: votes on scored bills, then who funds them and how those funders wanted them to vote ----------
+// ---------- Working Families First tab: votes on scored bills, then who funds them and how those funders wanted them to vote ----------
 const PVP_SIDE={people:'Working people',profit:'The wealthy and corporations'};
 const billUrl=k=>{const eo=/^eo-(\d+)$/.exec(k||'');if(eo)return `https://www.govinfo.gov/link/cpd/executiveorder/${eo[1]}`;const m=/^(\d+)-([a-z]+)-(\d+)$/.exec(k||'');if(!m)return null;const T={hr:'house-bill',s:'senate-bill',hjres:'house-joint-resolution',sjres:'senate-joint-resolution',hconres:'house-concurrent-resolution',sconres:'senate-concurrent-resolution',hres:'house-resolution',sres:'senate-resolution'},A={samdt:'senate-amendment',hamdt:'house-amendment'};return A[m[2]]?`https://www.congress.gov/amendment/${m[1]}th-congress/${A[m[2]]}/${m[3]}`:`https://www.congress.gov/bill/${m[1]}th-congress/${T[m[2]]}/${m[3]}`;};
 const billLabel=k=>{const eo=/^eo-(\d+)$/.exec(k||'');if(eo)return `Executive Order ${eo[1]}`;const m=/^(\d+)-([a-z]+)-(\d+)$/.exec(k||'');if(!m)return k;const L={hr:'H.R.',s:'S.',hjres:'H.J.Res.',sjres:'S.J.Res.',hconres:'H.Con.Res.',sconres:'S.Con.Res.',hres:'H.Res.',sres:'S.Res.',samdt:'S.Amdt.',hamdt:'H.Amdt.'};return `${L[m[2]]} ${m[3]} (${m[1]}th Congress)`;};
 const PVP_DID={vote:p=>`Voted ${p}`,sponsored:()=>'Sponsored',cosponsored:()=>'Cosponsored',signed:()=>'Signed into law',vetoed:()=>'Vetoed',order:()=>'Issued the order',statement:p=>`Said they ${p==='support'?'support':'oppose'} it`};
-// People First bill scores (grades.js billScore): the badge, a short reason, and the full list of bills on file.
+// Working Families First bill scores (grades.js billScore): the badge, a short reason, and the full list of bills on file.
 const POS_WORD={support:'supported',oppose:'opposed'};
 const signed=n=>n==null?'—':`${n>0?'+':n<0?'−':''}${Math.abs(n)}`;
 const srcLink=x=>x?.src?` <a href="${esc(x.src.u)}" target="_blank" rel="noopener">${esc(x.src.t)} ↗</a>`:'';
@@ -4182,7 +4182,7 @@ function coalitionsHTML(x,co){
     <p class="small muted">From each client's lobbying registration (LDA.gov): the organizations it lists as affiliated, each paying more than $5,000 a quarter toward the lobbying. A report says a client lobbied on the bill, not which side it took.</p>
     <ul class="list small">${found.map(c=>`<li><b>${c.url?`<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.client||c.name)} ↗</a>`:esc(c.client||c.name)}</b>: ${esc(c.members.slice(0,12).join(', '))}${c.members.length>12?` and ${c.members.length-12} more`:''}</li>`).join('')}</ul></details>`;
 }
-// The Corporation Compromised 🏢 on the People First tab: its parts, what each is built from, and what's missing.
+// The Corporation Compromised 🏢 on the Working Families First tab: its parts, what each is built from, and what's missing.
 const CCI_PART={pacShare:'Business PACs\' share of funds raised',employees:'Donor companies\' employees',businessVotes:'Votes with business funders',lobbiedBills:'Profit side on lobbied bills'};
 function cciBlock(s,v){
   const c=v.cci;if(!c||s.office)return '';
@@ -4201,12 +4201,12 @@ function cciBlock(s,v){
       ${ixCard({name:CCI_PART.pacShare,value:ix1(c.parts.pacShare),score:c.parts.pacShare,tone:'bad',about:`${c.share!=null?`${fmt1(c.share)}% of the money raised${m?.start?`, ${period(m.start,m.end)}`:''}`:'No campaign money on file'}. ${wt('pacShare')}.`,how:pacHow})}
       ${ixCard({name:CCI_PART.businessVotes,value:ix1(c.parts.businessVotes),score:c.parts.businessVotes,tone:'bad',about:`${c.parts.businessVotes!=null?`${bv.diff>=0?fmt1(bv.diff)+' points more':fmt1(-bv.diff)+' points less'} often than their party, on ${bv.n} votes`:'Not counted'}. ${wt('businessVotes')}.`,how:voteHow})}
       ${ixCard({name:CCI_PART.employees,value:'—',about:'Not counted yet: the top donor organizations\' employee giving comes from the daily refresh and isn\'t reviewed.',how:`Giving by employees of the companies among their top 20 donor organizations ÷ funds raised; ${C.employeeCeiling}% or more scores 100.`})}
-      ${ixCard({name:CCI_PART.lobbiedBills,value:'—',about:'Not counted yet: lobbying on each bill comes from the refresh and isn\'t reviewed.',how:`Of the People First bills a top donor organization lobbied on, the share where they took the Profit side. Needs ${C.minLobbied} such bills.`})}
+      ${ixCard({name:CCI_PART.lobbiedBills,value:'—',about:'Not counted yet: lobbying on each bill comes from the refresh and isn\'t reviewed.',how:`Of the Working Families First bills a top donor organization lobbied on, the share where they took the Profit side. Needs ${C.minLobbied} such bills.`})}
     </div>
     ${points([['Business funders','The Chamber of Commerce, NFIB, Americans for Prosperity, Club for Growth, and industries\' associations (bankers, mortgage bankers, community banks, Realtors, drug makers, hospitals, credit unions, the crypto industry\'s Fairshake).'],['Left out','Outside spending, which candidates can\'t control.']],'small')}</div>`;
 }
 function pvpTable(s,v){
-  return v.scored.length?`<div class="tablewrap"><table><thead><tr><th>Bill</th><th>${esc(s.short)}</th><th class="r">Bill score</th><th>Delivered more for</th><th class="r">Points</th><th>Why the bill scores this way</th></tr></thead><tbody>${v.scored.map(a=>{const mk=PVP_MARKS.get(a.bill)||{},u=billUrl(a.bill);return `<tr><td>${u?`<a href="${u}" target="_blank" rel="noopener">${esc(mk.title||billLabel(a.bill))}</a>`:esc(mk.title||a.bill)}<div class="small muted">${esc(billLabel(a.bill))}</div></td><td>${esc(PVP_DID[a.kind](a.pos))}${a.kind==='statement'&&a.ref?` <a href="${esc(a.ref)}" target="_blank" rel="noopener">source ↗</a>`:''}${a.via&&a.via!==a.bill?`<div class="small muted">${esc(billLabel(a.via))}</div>`:''}</td><td class="r">${billScoreBadge(mk)}</td><td><b class="${a.took==='people'?'gr-A':'gr-F'}">${PVP_SIDE[a.took]}</b></td><td class="r">${a.points}</td><td class="small">${billWhyShort(mk)}</td></tr>`}).join('')}</tbody></table></div><p class="small muted">Every bill on file, with all its evidence and who lobbied on it: <a href="#scores-pvp">People First scores</a>.</p>`
+  return v.scored.length?`<div class="tablewrap"><table><thead><tr><th>Bill</th><th>${esc(s.short)}</th><th class="r">Bill score</th><th>Delivered more for</th><th class="r">Points</th><th>Why the bill scores this way</th></tr></thead><tbody>${v.scored.map(a=>{const mk=PVP_MARKS.get(a.bill)||{},u=billUrl(a.bill);return `<tr><td>${u?`<a href="${u}" target="_blank" rel="noopener">${esc(mk.title||billLabel(a.bill))}</a>`:esc(mk.title||a.bill)}<div class="small muted">${esc(billLabel(a.bill))}</div></td><td>${esc(PVP_DID[a.kind](a.pos))}${a.kind==='statement'&&a.ref?` <a href="${esc(a.ref)}" target="_blank" rel="noopener">source ↗</a>`:''}${a.via&&a.via!==a.bill?`<div class="small muted">${esc(billLabel(a.via))}</div>`:''}</td><td class="r">${billScoreBadge(mk)}</td><td><b class="${a.took==='people'?'gr-A':'gr-F'}">${PVP_SIDE[a.took]}</b></td><td class="r">${a.points}</td><td class="small">${billWhyShort(mk)}</td></tr>`}).join('')}</tbody></table></div><p class="small muted">Every bill on file, with all its evidence and who lobbied on it: <a href="#scores-pvp">Working Families First scores</a>.</p>`
     :`<div class="note">${PVP_MARKS.size?`${esc(s.short)} has no recorded ${s.office?'signing, veto or executive order':'vote or sponsorship'} on any of the ${PVP_MARKS.size} scored bill${PVP_MARKS.size===1?'':'s'}.`:`<b>No bills are scored yet.</b>${points([['When a bill counts','Once a nonpartisan study of who gains from it is cited, or worker and business groups took opposite sides on it.'],['What will show here','Each scored vote and sponsorship, the side it took, and the evidence behind the bill.']])}`}</div>`;
 }
 function panePvp(s,pane){
@@ -4216,7 +4216,7 @@ function panePvp(s,pane){
   const math=v.pct==null?'':v.blended?`<p class="small gh-m"><b>How it was calculated:</b> the bills, ${billMath}, count three quarters; 100 minus Corporation Compromised 🏢 (${v.cci.index}) counts one quarter: 0.75 × ${v.billsPct} + 0.25 × ${100-v.cci.index} = ${fmt1(v.raw)}, rounded to <b>${pct1(v.pct)}</b>. Each ${s.office?'signing, veto or order':'vote or sponsorship'} counts its bill's strength (a +75 bill counts 0.75), and a bill counts once.</p>`
     :`<p class="small gh-m"><b>How it was calculated:</b> ${billMath.replace(/ = (\d+)%$/,' = <b>$1%</b>')}. Each ${s.office?'signing, veto or order':'vote or sponsorship'} counts its bill's strength (a +75 bill counts 0.75), and a bill counts once.${v.cci?.why?` The Corporation Compromised 🏢 isn't counted: ${esc(v.cci.why.toLowerCase())}.`:''}</p>`;
   const table=pvpTable(s,v);
-  pane.innerHTML=`${gradeHead('People First',v.pct,detail,gradeRule('pvp'),math+monthlyNote(s,'pvp',v.pct))}
+  pane.innerHTML=`${gradeHead('Working Families First',v.pct,detail,gradeRule('pvp'),math+monthlyNote(s,'pvp',v.pct))}
   <div class="chart"><h3>Who the record delivered more for</h3><div class="sub"><b>Right of 50%:</b> leans toward working people. <b>Left:</b> leans toward the wealthy and corporations. <a href="#scores-pvp">Everyone on one chart</a></div>
     ${divergingRows([{label:s.name,sub:`${v.people} points for working people · ${v.profit} for the wealthy and corporations`,value:v.pct,cls:v.pct==null?'':'gr-'+gradeKey(v.pct),note:v.pct==null?`${v.n} of ${MIN_PVP_ACTIONS} scored actions`:`${v.n} scored actions`}])}</div>
   ${cciBlock(s,v)}
@@ -4232,7 +4232,7 @@ function committeeBlock(s){
   const list=committeesOf(s), info=id=>COMMITTEES.committees[id]||{name:id};if(!list.length)return '';
   const full=[...new Set(list.map(c=>fullCommittee(c.id)))], seat=id=>list.find(c=>c.id===id);
   return `<section class="recsec" id="rec-cmte"><div class="kicker">Committee assignments</div><h3 style="margin-top:4px">Committees in the ${COMMITTEES.congress}th Congress</h3>
-  <div style="margin:0 0 8px">${points([['Source',`The <a href="${esc(COMMITTEES.source)}" target="_blank" rel="noopener">congress-legislators</a> project, checked ${fmtDate(COMMITTEES.checked)}.`],['Colored tags','The sectors each committee oversees.'],['Why it matters','A stock trade in one of these sectors counts toward Trade Conflicts, on the Plays by the Rules tab. The sector list is a draft under review.']],'small')}</div>
+  <div style="margin:0 0 8px">${points([['Source',`The <a href="${esc(COMMITTEES.source)}" target="_blank" rel="noopener">congress-legislators</a> project, checked ${fmtDate(COMMITTEES.checked)}.`],['Colored tags','The sectors each committee oversees.'],['Why it matters','A stock trade in one of these sectors counts toward Trade Conflicts, on the Ethics Record tab. The sector list is a draft under review.']],'small')}</div>
   <ul class="list small cmte">${full.map(id=>{const c=seat(id),i=info(id),sec=(COMMITTEE_SECTORS[id]||{}).sectors||[],subs=list.filter(x=>x.id!==id&&fullCommittee(x.id)===id);
     return `<li>${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.name)} ↗</a>`:esc(i.name)}${c&&c.title?` <span class="chip ghost">${esc(c.title)}</span>`:''}${c?'':' <span class="small muted">(subcommittee seat only)</span>'}${sec.map(x=>` <span class="chip warn">${esc(x)}</span>`).join('')}${subs.length?`<div class="muted">Subcommittees: ${subs.map(x=>esc(info(x.id).name)+(x.title?` (${esc(x.title)})`:'')).join('; ')}</div>`:''}</li>`;}).join('')}</ul></section>`;
 }
@@ -4461,7 +4461,7 @@ function renderBill(id){
     <a class="small" href="#legislation">← All legislation</a>
     <header class="lg-bh"><div class="page-eyebrow">${esc(b.num)}${b.congress?` · ${ordinal(b.congress).toUpperCase()} CONGRESS`:''}${b.law?` · ${esc(String(b.law).toUpperCase())}`:''}</div>
       <h1 class="lg-h1">${esc(b.title)}</h1>
-      <div class="row lg-chips"><span class="chip lg-st lg-${b.st.key}">${esc(b.st.label)}${b.status==='law'&&b.date?` · ${fmtDate(b.date)}`:''}</span>${b.area?`<span class="chip">${esc(b.area)}</span>`:''}${pfText(b.pf)?`<span class="chip">People First: ${esc(pfText(b.pf))}</span>`:''}${u?`<a class="chip" href="${u}" target="_blank" rel="noopener">Congress.gov ↗</a>`:''}</div>
+      <div class="row lg-chips"><span class="chip lg-st lg-${b.st.key}">${esc(b.st.label)}${b.status==='law'&&b.date?` · ${fmtDate(b.date)}`:''}</span>${b.area?`<span class="chip">${esc(b.area)}</span>`:''}${pfText(b.pf)?`<span class="chip">Working Families First: ${esc(pfText(b.pf))}</span>`:''}${u?`<a class="chip" href="${u}" target="_blank" rel="noopener">Congress.gov ↗</a>`:''}</div>
       ${issueChips(b)}
       ${b.summary?`<p class="lg-lede">${esc(b.summary)}${b.summarySrc?.u?` <a class="lg-src" href="${esc(b.summarySrc.u)}" target="_blank" rel="noopener" title="${esc(b.summarySrc.t||'')}">Summary source ↗</a>`:''}</p>`:''}
       ${b.note?`<p class="small muted">${esc(b.note)}</p>`:''}</header>
@@ -4475,7 +4475,7 @@ function renderBill(id){
     <div class="chart lg-sec" id="lg-sides"><h3>Who wanted what, and their money</h3><div class="sub">Groups with a documented side (their statements, key-vote letters and scorecards, linked), the money each put into the races tracked here, and how the lawmakers it helped voted on this bill. Money in a race isn't proof it changed a vote. Each name's color is the party its money mostly helps (<a href="#method-lean">how</a>).</div>${leanLegendHTML()}
       <div class="lg-sides"><div class="lg-side"><h4><i class="sw lg-sw-for"></i>Wanted it passed (${F.length})</h4>${F.length?`<ul>${F.map(groupLine).join('')}</ul>`:'<p class="small muted">No position on file.</p>'}</div>
         <div class="lg-side"><h4><i class="sw lg-sw-against"></i>Opposed it (${A.length})</h4>${A.length?`<ul>${A.map(groupLine).join('')}</ul>`:'<p class="small muted">No position on file.</p>'}</div></div></div>
-    ${gains?`<div class="chart lg-sec" id="lg-gains"><h3>Who gains</h3><div class="sub">The People First score${pfText(b.pf)?`: ${esc(pfText(b.pf))}`:''} (−100 to +100), half from a nonpartisan study of who gains, half from which worker and business groups took sides. <a href="#method-peoplefirst">How it's calculated</a></div>${gains.why?`<p class="lg-lede" style="margin:8px 0 0">${esc(gains.why)}${gains.src?.u?` <a class="lg-src" href="${esc(gains.src.u)}" target="_blank" rel="noopener" title="${esc(gains.src.t||'')}">${esc(gains.by||'Source')} ↗</a>`:''}</p>`:''}</div>`:''}
+    ${gains?`<div class="chart lg-sec" id="lg-gains"><h3>Who gains</h3><div class="sub">The Working Families First score${pfText(b.pf)?`: ${esc(pfText(b.pf))}`:''} (−100 to +100), half from a nonpartisan study of who gains, half from which worker and business groups took sides. <a href="#method-peoplefirst">How it's calculated</a></div>${gains.why?`<p class="lg-lede" style="margin:8px 0 0">${esc(gains.why)}${gains.src?.u?` <a class="lg-src" href="${esc(gains.src.u)}" target="_blank" rel="noopener" title="${esc(gains.src.t||'')}">${esc(gains.by||'Source')} ↗</a>`:''}</p>`:''}</div>`:''}
     <div class="chart lg-sec" id="lg-more"><h3>Sponsors and lobbying</h3>
       <p class="small" style="margin:6px 0 0"><b>Sponsors and cosponsors on this site:</b> ${here.length?here.join(', '):'none'}</p>
       ${b.issue?`<p class="small muted" style="margin:6px 0 0"><b>Counts in Your match</b> under "${esc(ISSBY[b.issue]?.label||b.issue)}": sponsoring or cosponsoring it counts toward "${esc(ISSBY[b.issue]?.[b.side]||b.side)}".</p>`:''}
@@ -4523,7 +4523,7 @@ function renderCompare(){
 }
 
 // ---------- methodology ----------
-// ---------- profile charts: Ethics case timeline and trading, People First donors, Money & Influence Analysis ----------
+// ---------- profile charts: Ethics case timeline and trading, Working Families First donors, Money & Influence Analysis ----------
 const CASE_COLOR={finding:'var(--s1)',open:'var(--s2)',closed:'var(--s3)',allegation:'var(--cx-other)'};
 const CASE_LABEL={finding:'Confirmed finding',open:'Open investigation',closed:'Investigation closed without a finding',allegation:'Allegation'};
 function caseRows(s){
@@ -4557,7 +4557,7 @@ function mountTradeCharts(s,rows,id){
 }
 function mountCaseTimeline(s){const el=document.getElementById('eth-tl');if(!el)return;const rows=caseRows(s).filter(r=>r.from);const f=()=>drawCaseTimeline(document.getElementById('eth-tl'),rows,CASE_COLOR);f();resizers.push(f);}
 
-// People First: the person's own diverging bar, and the tree map of their top donors.
+// Working Families First: the person's own diverging bar, and the tree map of their top donors.
 const catLabel=c=>c==='small'?'Small-dollar donors':DATA.categories[c]||SECTOR_LABEL_EXTRA[c]||c;
 function donorTreemapBlock(s){
   const p=s.pac||{},t=topDonors(p.rows,DATA.pacNames,s.camp&&!s.camp.missing?s.camp.unitemized:0);
@@ -4587,7 +4587,7 @@ function outsideSectorBlock(s){
 }
 
 // ---------- score pages: each grade ranks everyone; people who are "Not graded" stay as grey rows ----------
-const SCORE_PAGES=[['ideology','Ideology'],['word','Trustworthy'],['showsup','Effectiveness'],['unbought','Big Money Independence'],['aboveboard','Plays by the Rules'],['peoplefirst','People First'],['match','Your Match']];
+const SCORE_PAGES=[['ideology','Ideology'],['word','Trustworthy'],['showsup','Effectiveness'],['unbought','Big Money Independence'],['aboveboard','Ethics Record'],['peoplefirst','Working Families First'],['match','Your Match']];
 const gradeFill=p=>GRADE_COLOR[gradeKey(p)];
 const whoSub=s=>`${partyName(s.party)} · ${chipCh(s)} · ${seatLabel(s)}`;
 // Points lost on the Ethics grade, by kind, in the palette's fixed order.
@@ -4679,9 +4679,9 @@ function scoresPvp(host){
     ${divergingRows(rows.map(({s,v})=>({label:s.name,sub:whoSub(s),href:`#${s.id}-pvp`,value:v.pct,cls:v.pct==null?'':'gr-'+gradeKey(v.pct),note:v.pct==null?`${v.n} of ${MIN_PVP_ACTIONS} actions`:`${v.nPeople} of ${v.n} actions`,tip:v.pct==null?'':`${s.name}: ${v.people} points for working people, ${v.profit} for the wealthy and corporations`})))}
     ${tableView(['Name','Score','Bills','Corporation Compromised 🏢','Actions','People points','Profit points'],rows.map(({s,v})=>[`<a href="#${s.id}-pvp">${esc(s.name)}</a>`,v.pct==null?'Not graded':`${letter(v.pct)} ${pct1(v.pct)}`,v.billsPct==null?'—':`${v.billsPct}%`,v.cci?.index??'—',v.n,v.people,v.profit]))}</div>
     ${billsBlock(PVP_BILLS)}
-    <div class="chart"><h3>People First against ideology</h3><div class="sub">Each graded person with a DW-NOMINATE score. <b>Look for outliers:</b> someone far from others with a similar ideology.</div>
+    <div class="chart"><h3>Working Families First against ideology</h3><div class="sub">Each graded person with a DW-NOMINATE score. <b>Look for outliers:</b> someone far from others with a similar ideology.</div>
     ${pts.length?`<div class="cx-plot" id="sc-scatter"></div>${legend([['var(--dem)','Democrats'],['var(--rep)','Republicans'],['var(--muted)','Independents']])}`:'<p class="small muted">Nothing to plot until people are graded.</p>'}</div>`;
-  if(pts.length){const f=()=>drawScatter(document.getElementById('sc-scatter'),pts,{x:{min:-1,max:1,ticks:[-1,-.5,0,.5,1],left:'More liberal',right:'More conservative',label:'DW-NOMINATE'},y:{min:0,max:100,ticks:[0,25,50,75,100],label:'People First'}});f();resizers.push(f);}
+  if(pts.length){const f=()=>drawScatter(document.getElementById('sc-scatter'),pts,{x:{min:-1,max:1,ticks:[-1,-.5,0,.5,1],left:'More liberal',right:'More conservative',label:'DW-NOMINATE'},y:{min:0,max:100,ticks:[0,25,50,75,100],label:'Working Families First'}});f();resizers.push(f);}
   mountBillLobbying(host);
 }
 function scoresIdeology(host){
@@ -4697,7 +4697,7 @@ function scoresIdeology(host){
 function methodLog(){
   const migrations=(window.SCOREMIGRATIONS||[]).map(e=>`<div class="note"><b>Presentation migration · ${fmtDate(e.date)}</b><p>${esc(e.note)}</p></div>`).join('');
   const L=(window.SCORELOG||[]).slice(-3).reverse();if(!L.length)return migrations+'<p class="small muted">No monthly recalculation has been recorded yet.</p>';
-  const G={word:'Trustworthy',showsup:'Effectiveness',peoplefirst:'People First',promises:'Promises delivered (retired)',ethics:'Ethics (retired)',pvp:'People First (earlier formula)',all:'All grades'},pc=v=>v==null?'Not graded':v+'%';
+  const G={word:'Trustworthy',showsup:'Effectiveness',peoplefirst:'Working Families First',promises:'Promises delivered (retired)',ethics:'Ethics (retired)',pvp:'People First (earlier formula)',all:'All grades'},pc=v=>v==null?'Not graded':v+'%';
   return migrations+L.map(e=>`<div class="chart"><h3>${fmtDate(e.date)}</h3><div class="sub">Research reviewed ${esc(e.reviewedAt)} · ${esc(e.note||'')}${e.formula==='six'?'':' <b>Retired grades:</b> Promises delivered, Ethics and the earlier People First formula, kept as they were logged.'}</div>${e.changes.length?`<div class="tablewrap"><table><thead><tr><th>Person</th><th>Grade</th><th>From</th><th>To</th><th>Why</th></tr></thead><tbody>${e.changes.slice(0,60).map(c=>`<tr><td>${byId[c.id]?`<a href="#${c.id}">${esc(byId[c.id].name)}</a>`:esc(c.id)}</td><td>${G[c.grade]||esc(c.grade)}</td><td>${c.from===undefined?'—':pc(c.from)}</td><td>${pc(c.to)}</td><td class="small">${esc(c.why)}</td></tr>`).join('')}</tbody></table></div>${e.changes.length>60?`<p class="small muted">and ${e.changes.length-60} more in the log file.</p>`:''}`:'<p class="small muted">No grade changed.</p>'}</div>`).join('');
 }
 function integrityPreviewLog(){
@@ -4718,10 +4718,10 @@ function methodSix(){
       f('Effectiveness = 0.30 × Attendance + 0.45 × Lawmaking + 0.25 × Working Across the Aisle')+f('Attendance = 100 − 5 × % of votes missed')+f('Lawmaking = Get It Done = 100 × min(1, their bills advanced rate ÷ their party\'s typical rate), until the Center for Effective Lawmaking allows its scores')+f('Working Across the Aisle = ½ × min(1, their bills with an other-party cosponsor ÷ typical) + ½ × min(1, their cosponsorships on the other party\'s bills ÷ typical)')+'<p class="small">At least 50 votes. A part without a record drops out and the others count more; party leaders are left out of Working Across the Aisle. With Attendance alone the grade is marked "attendance only", and the Rankings page ranks those apart.</p>'],
     ['unbought','Big Money Independence',SIX_BY.unbought.q,'FEC reports (gift sizes, PAC money by type, gifts routed through groups); their financial disclosure (stocks held, trades); pledges and reform bills. <a href="https://integrityindex.us/methodology" target="_blank" rel="noopener">IntegrityIndex.us\'s published formula ↗</a>, credited to them.',
       f('Big Money Independence = 75% + Small-Donor Support − PAC Money by Type − Share from PACs − Bundled Donations − Stocks Owned − Stock Trading + Independence Bonuses + Reform Pledges, never below 0 or above 100')+`<p class="small">House: donor weights ${W.H.donor.join(' · ')} (≤$200 to $2,000+), unitemized ${W.H.unitemized}, not yet sorted ${W.H.unsorted}; PAC Money by Type per dollar: corporate ${W.H.pac.corporate}, lobbyist ${W.H.pac.lobbyist}, trade ${W.H.pac.trade}, political and ideological ${W.H.pac.political}, union and other ${W.H.pac.union}. Senate: donor weights ${W.S.donor.join(' · ')}, unitemized ${W.S.unitemized}, not yet sorted ${W.S.unsorted}; PAC Money by Type per dollar ${W.S.pac.corporate} · ${W.S.pac.lobbyist} · ${W.S.pac.trade} · ${W.S.pac.political} · ${W.S.pac.union}. Earmark Penalty ${W.earmark} per dollar (not ActBlue or WinRed). Share from PACs ${W.reliance.max} × Hill(PAC share, 20%). Stocks Owned ${W.stocks.max} × Hill(value, $400,000). Stock Trading ${W.trades.countMax} × Hill(count, 50) + ${W.trades.valueMax} × Hill(value, $8,000). Bonuses +5 no corporate PAC money, +1 pledged not to take it, +1 no individual stocks; +1 each for a pledge or cosponsored bill to ban lobbying by former members, ban congressional stock trading, overturn Citizens United. Filled in where their page gives no number: PAC penalty at most 30, donor score 0–16 (House) or 0–14 (Senate), Share from PACs midpoint 20%, stock value as the total of range midpoints. A broken pledge earns no point. No grade until their financial disclosure is read.</p>`],
-    ['aboveboard','Plays by the Rules',SIX_BY.aboveboard.q,'Financial disclosures (outside pay, board seats, job deals, gifts, paid trips, trades and filing dates); lobbying reports, federal contracts, foreign-agent filings, committees and votes; court, ethics and enforcement cases.',
-      f('Plays by the Rules = 100% − (0.35 × Outside Income & Conflicts + 0.20 × Gifts & Travel + 0.25 × Trade Conflicts + 0.20 × Stock Disclosure Dodger) − Legal Trouble')+f('Trade Conflicts = 0.45 × share in their committees\' sectors + 0.30 × share within 30 days of a related vote + 0.25 × share in donor companies')+f('Stock Disclosure Dodger = 0.70 × share of trade reports late or missing + 0.30 × share of annual reports late')+f('Legal Trouble = Σ status (20 · 15 · 5) × kind (1.5 · 1 · 0.5), halved when closed over 10 years ago')+'<p class="small">Every part is a number from 0 to 100, and higher is worse; Legal Trouble is the points its cases take off. A missing part drops out and the others are rescaled. It needs the legal review and at least one of the four parts. Trade Conflicts leaves out how often they trade, which Big Money Independence counts. It shows overlap, not proof of wrongdoing.</p>'],
-    ['peoplefirst','People First',SIX_BY.peoplefirst.q,'Their votes and bills, each scored by who gains and which worker and business groups took sides; their business funders\' positions and lobbying.',
-      f('People First = 0.75 × Legislative Action + 0.25 × (100 − Corporation Compromised)')+f('Legislative Action = 100% × worker-side points ÷ (worker-side + profit-side points)')+f('Corporation Compromised = 0.65 × voting with business funders beyond their party + 0.35 × the share of donor-lobbied bills on the profit side')+`<p class="small">Corporation Compromised is a number from 0 to 100 that keeps only how they act; Big Money Independence counts where the money comes from. A donor-lobbied bill is a scored bill they acted on that a lobbying report (LDA.gov) names for one of their top 20 business donors, or for a coalition that lists the donor as a member; it takes ${PEOPLE_FIRST.minLobbied}. A report doesn't say which side the client was on. At least ${MIN_PVP_ACTIONS} scored actions.</p>`],
+    ['aboveboard','Ethics Record',SIX_BY.aboveboard.q,'Financial disclosures (outside pay, board seats, job deals, gifts, paid trips, trades and filing dates); lobbying reports, federal contracts, foreign-agent filings, committees and votes; court, ethics and enforcement cases.',
+      f('Ethics Record = 100% − (0.35 × Outside Income & Conflicts + 0.20 × Gifts & Travel + 0.25 × Trade Conflicts + 0.20 × Stock Disclosure Dodger) − Legal Trouble')+f('Trade Conflicts = 0.45 × share in their committees\' sectors + 0.30 × share within 30 days of a related vote + 0.25 × share in donor companies')+f('Stock Disclosure Dodger = 0.70 × share of trade reports late or missing + 0.30 × share of annual reports late')+f('Legal Trouble = Σ status (20 · 15 · 5) × kind (1.5 · 1 · 0.5), halved when closed over 10 years ago')+'<p class="small">Every part is a number from 0 to 100, and higher is worse; Legal Trouble is the points its cases take off. A missing part drops out and the others are rescaled. It needs the legal review and at least one of the four parts. Trade Conflicts leaves out how often they trade, which Big Money Independence counts. It shows overlap, not proof of wrongdoing.</p>'],
+    ['peoplefirst','Working Families First',SIX_BY.peoplefirst.q,'Their votes and bills, each scored by who gains and which worker and business groups took sides; their business funders\' positions and lobbying.',
+      f('Working Families First = 0.75 × Legislative Action + 0.25 × (100 − Corporation Compromised)')+f('Legislative Action = 100% × worker-side points ÷ (worker-side + profit-side points)')+f('Corporation Compromised = 0.65 × voting with business funders beyond their party + 0.35 × the share of donor-lobbied bills on the profit side')+`<p class="small">Corporation Compromised is a number from 0 to 100 that keeps only how they act; Big Money Independence counts where the money comes from. A donor-lobbied bill is a scored bill they acted on that a lobbying report (LDA.gov) names for one of their top 20 business donors, or for a coalition that lists the donor as a member; it takes ${PEOPLE_FIRST.minLobbied}. A report doesn't say which side the client was on. At least ${MIN_PVP_ACTIONS} scored actions.</p>`],
   ];
   return rows.map(([key,name,q,uses,formula])=>`<section class="method-six" id="method-${key}"><h3>${esc(name)}</h3><p><b>Definition:</b> ${esc(q)}</p><p><b>Uses:</b> ${uses}</p>${formula}</section>`).join('');
 }
@@ -4746,7 +4746,7 @@ function renderMethod(sub){
       <li><b>Donor Loyalty 🤝 cap:</b> no single funder counts for more than all the others put together (at most half the weight), so one large funder with one position on file can't decide the number alone.</li>
       <li><b>Money pledges checked against the records:</b> 12 pledges on the Promises tabs (corporate PAC money, single-issue PAC money and stock-trading bans) now show what the FEC records, the bills' cosponsors and the votes on file say, under the reviewed verdict. Shown only.</li>
       <li><b>Blind trusts and divestment:</b> a qualified blind trust now takes its trustee's trades out of the trading indexes, and "no individual stocks" is shown on the Insider Trading Index. Managed accounts aren't excused. Two statuses are reviewed so far (Ossoff and Hinson), and no grade changed.</li>
-      <li><b>Corporation Compromised Index 🏢 in People First:</b> a quarter of the grade is now 100 minus the index, which measures business PACs' share of the money raised and votes with business funders beyond the party. Three letter grades changed (Kaptur, Gonzalez and Castor, from A); each People First tab shows the math.</li>
+      <li><b>Corporation Compromised Index 🏢 in Working Families First:</b> a quarter of the grade is now 100 minus the index, which measures business PACs' share of the money raised and votes with business funders beyond the party. Three letter grades changed (Kaptur, Gonzalez and Castor, from A); each Working Families First tab shows the math.</li>
       <li><b>No other grade formula changed.</b> Your match changes only for visitors who pick the new issue.</li>
     </ul>
     <details class="tv"><summary>Earlier changes (October 28, 2026)</summary>
@@ -4755,13 +4755,13 @@ function renderMethod(sub){
     </ul></details>
     <details class="tv"><summary>Earlier changes (October 24, 2026)</summary>
     <ul class="list">
-      <li><b>New scoring rules (Rule 1):</b> votes, sponsorships, cosponsorships and official acts count fully. Statements count half, and only where no action exists. A vote and a sponsorship on the same bill count once. Promises left unacted at the end of a term count as contradicted. Vague goals and promises with no related bill yet are left out. People First also counts sponsorships, from a list of marked bills. Ethics adds stock-trading deductions.</li>
+      <li><b>New scoring rules (Rule 1):</b> votes, sponsorships, cosponsorships and official acts count fully. Statements count half, and only where no action exists. A vote and a sponsorship on the same bill count once. Promises left unacted at the end of a term count as contradicted. Vague goals and promises with no related bill yet are left out. Working Families First also counts sponsorships, from a list of marked bills. Ethics adds stock-trading deductions.</li>
       <li><b>Score pages:</b> a Scores menu ranks everyone on each grade. "Not graded" people show as grey rows, with the data behind each grade.</li>
       <li><b>Money &amp; Influence Analysis:</b> on each Money &amp; Influence tab. It has Vote Donor Alignment, Donor Loyalty 🤝, monthly donations with vote markers, and timing flags. From the daily refresh, it adds the top 20 donor organizations and who lobbied on their bills. Outside spending is also split by sector and colored People- or Profit-aligned.</li>
-      <li><b>New charts:</b> an Ethics case timeline, trading charts, a People First diverging bar and a donor tree map.</li>
+      <li><b>New charts:</b> an Ethics case timeline, trading charts, a Working Families First diverging bar and a donor tree map.</li>
       <li><b>More official sources:</b> many now refresh automatically (listed under "What refreshes" below), each with its own free key. Every key that is set is used at once, and a record found in several sources shows once.</li>
       <li><b>Committees and IDs:</b> committee seats and each member's IDs come from congress-legislators. Senate votes now match senators by their official LIS ID, not surname and state.</li>
-      <li><b>Monthly recalculation:</b> Promises, Ethics and People First were recalculated each month after review, with a change log (below). Since November 10, 2026 it logs Trustworthy (called Keeps Their Word until December 2, 2026), Effectiveness (called Shows Up until November 29, 2026) and People First instead.</li>
+      <li><b>Monthly recalculation:</b> Promises, Ethics and People First were recalculated each month after review, with a change log (below). Since November 10, 2026 it logs Trustworthy (called Keeps Their Word until December 2, 2026), Effectiveness (called Shows Up until November 29, 2026) and Working Families First (called People First until December 2, 2026) instead.</li>
       <li><b>Press releases, Bluesky and Threads:</b> members' press releases now come from their official websites, Bluesky accounts are checked at each person's official and campaign website domains, and Threads posts that mention an issue can be collected once Meta approves access. See "What refreshes" below.</li>
     </ul></details>
     <details class="tv"><summary>Earlier changes (October 3, 2026)</summary>
@@ -4807,13 +4807,13 @@ function renderMethod(sub){
         </ul></li>
     </ul>
     <h2>Profile pages</h2>
-    <p>Each profile has four main tabs: Overview, Money & Influence, Legislative Activity and Integrity. Your Match and People First remain in Legislative Activity. Integrity combines promise evidence, personal-finance evidence, fundraising and Legal Trouble. Old Ethics and Promises links open the corresponding Integrity evidence.</p>
+    <p>Each profile has four main tabs: Overview, Money & Influence, Legislative Activity and Integrity. Your Match and Working Families First remain in Legislative Activity. Integrity combines promise evidence, personal-finance evidence, fundraising and Legal Trouble. Old Ethics and Promises links open the corresponding Integrity evidence.</p>
     <ul class="list">
       <li><b>Overview:</b> three grades, one campaign snapshot and three short findings. Full charts, records and interpretations open in the appropriate section.</li>
       <li><b>Your match:</b> the comparison with your positions, issue by issue, with every piece of evidence. Career ideology and issue-position charts provide context; the complete vote and bill lists are on Legislative Activity.</li>
       <li><b>Integrity → Personal Finances and Legal Trouble:</b> holdings, trades, Insider Trading and Stock Disclosure Dodger indices, cases, findings, the full legal deduction and source records.</li>
       <li><b>Integrity → Fundraising:</b> donor-size and PAC breakdowns, earmark coverage and pledge adjustments, with reporting dates and missing-data explanations.</li>
-      <li><b>People First:</b> a diverging bar, votes and sponsorships on bills scored by who gains, a tree map of the top 20 donors, how funders wanted the candidate to vote, and money and votes by issue. These show agreement, not that money changed a vote.</li>
+      <li><b>Working Families First:</b> a diverging bar, votes and sponsorships on bills scored by who gains, a tree map of the top 20 donors, how funders wanted the candidate to vote, and money and votes by issue. These show agreement, not that money changed a vote.</li>
       <li><b>Legislative Activity:</b> sponsored bills and cosponsored legislation, searchable by title or measure and filterable by Congress. Reviewed selections and refreshed records are labeled separately; roll calls, state records, committees and official acts follow. Counts describe loaded records, not an assumed complete career total.</li>
       <li><b>Money &amp; Influence:</b> where the campaign's money comes from, outside money for and against (also by month), campaign funds raised, cash on hand, every PAC contribution, money routed through PACs, every outside-spending group and item, the combined view, and the latest official filings.</li>
     </ul>
@@ -4861,7 +4861,7 @@ function renderMethod(sub){
           <li><b>Stock Disclosure Dodger Index 🙈:</b> trade reports filed after the ${LATE_DAYS}-day deadline or never 70%, and annual financial disclosures filed late 30%. It needs 3 required filings. A STOCK Act late-disclosure case moves here from the Legal Trouble Index once the person's trades are reviewed, so a late report never costs twice.</li>
           <li><b>Who counts:</b> spouse and dependent-child trades count and are labeled. A president's trades are listed on the Integrity tab, from OGE reports, but not scored. Other people not in Congress show "No trading data". Only reviewed trades count; new reports are listed for review first. Returns are never scored.</li>
         </ul></li>
-      <li><b>People First:</b> whether the record did more for working people or for the wealthy and corporations.
+      <li><b>Working Families First:</b> whether the record did more for working people or for the wealthy and corporations.
         <ul class="list">
           <li><b>Bill scores:</b> each bill is scored from −100 (fully corporate-backed) to +100 (fully worker-backed), from two equal parts.
             <ul class="list">
@@ -4890,7 +4890,7 @@ function renderMethod(sub){
     <p>The Scores menu has a page for each primary grade, plus ideological position. Each ranks all ${ALL.length} people. Integrity uses the latest separate monthly comparison snapshot and remains provisional. People with incomplete evidence remain visible as Not graded.</p>
     <ul class="list">
       <li><b>Your match:</b> ranked bars colored by grade, and an issue-by-issue breakdown for one person, most important issues first.</li>
-      <li><b>People First:</b> bars centered at 50%, and a chart of People First against DW-NOMINATE to spot outliers.</li>
+      <li><b>Working Families First:</b> bars centered at 50%, and a chart of Working Families First against DW-NOMINATE to spot outliers.</li>
       <li><b>Ideological position:</b> the whole chamber on the DW-NOMINATE scale, with one person highlighted.</li>
     </ul>
     <h2 id="method-nonprofits">Nonprofits' tax returns</h2>
@@ -4909,7 +4909,7 @@ function renderMethod(sub){
     </ul>
     <h2 id="method-influence">Money shown beside the grades</h2>
     <ul class="list">
-      <li><b>Where it shows:</b> on each Big Money Independence tab, under "Shown, not counted in Big Money Independence", and on the People First tab. It sits beside the grades, never inside them.</li>
+      <li><b>Where it shows:</b> on each Big Money Independence tab, under "Shown, not counted in Big Money Independence", and on the Working Families First tab. It sits beside the grades, never inside them.</li>
       <li><b>Correlation, not cause:</b> it shows who gave and how they voted. It does not prove that money caused a decision.</li>
     </ul>
     <h3>What it shows</h3>
@@ -4924,7 +4924,7 @@ function renderMethod(sub){
           <li><b>Other:</b> party, ideological and candidate-aligned groups.</li>
           <li><b>Sectors:</b> outside spenders have no industry code, so this app assigns one from the committee's name, as for PACs. Under review.</li>
         </ul></li>
-      <li><b>Top donors tree map (People First tab):</b> tile size is the amount given. Unions and small-dollar donors (one tile) are People-aligned. Corporate PACs and industry groups are Profit-aligned. Leadership, party and ideological committees are Other.</li>
+      <li><b>Top donors tree map (Working Families First tab):</b> tile size is the amount given. Unions and small-dollar donors (one tile) are People-aligned. Corporate PACs and industry groups are Profit-aligned. Leadership, party and ideological committees are Other.</li>
     </ul>
     <h2 id="method-integrity">Integrity (retired)</h2>
     <p>An earlier combined grade (Honesty, Personal Finances, Fundraising, Showing Up and Conflicts of Interest) was tried as a preview and replaced by the six scores above. It is not shown or counted anywhere; its preview comparisons stay in <code>public/integrity-preview-log.json</code>.</p>
@@ -4956,10 +4956,10 @@ function renderMethod(sub){
     </ul>
     <h2 id="method-log">Monthly recalculation and change log</h2>
     <ul class="list">
-      <li><b>What is recalculated:</b> Trustworthy, Effectiveness and People First, for every reviewed profile and every senator's and House member's basic profile, once a month after the month's review. The log uses the same code and files as the profiles, so a logged grade is the one the profile shows.</li>
+      <li><b>What is recalculated:</b> Trustworthy, Effectiveness and Working Families First, for every reviewed profile and every senator's and House member's basic profile, once a month after the month's review. The log uses the same code and files as the profiles, so a logged grade is the one the profile shows.</li>
       <li><b>Earlier entries:</b> before the six scores, the log recorded Promises delivered, Ethics and an earlier People First formula. Those entries are kept as they were and marked as retired grades.</li>
       <li><b>How:</b> <span class="mono">npm run scores:monthly</span> records every change, and why, in <span class="mono">public/score-log.json</span>.</li>
-      <li><b>Not logged:</b> Big Money Independence, and Plays by the Rules once a profile has read the refresh's trade records, since both also use the refresh's saved records; Ideology, which is a position, not a grade; and Your match, since it depends on your own choices.</li>
+      <li><b>Not logged:</b> Big Money Independence, and Ethics Record once a profile has read the refresh's trade records, since both also use the refresh's saved records; Ideology, which is a position, not a grade; and Your match, since it depends on your own choices.</li>
     </ul>
     ${methodLog()}
     <h2>Key votes marked liberal or conservative</h2>
@@ -4998,7 +4998,7 @@ function renderMethod(sub){
       <li><b>House:</b> the Cook Political Report rates 22 House races Toss-up (Sept. 25, 2026). Eight have full profiles of both nominees, four seats held by each party. The other 14 have results only (their nominees, verified from results or news reports, and the November 3 results), shown on the winners' profiles. Their nominees' records, statements, ethics and campaign money are not shown, except the winners who weren't already in the House: each has a full profile, added after the election (${CANDS.filter(c=>c.resultsOnly&&c.chamber==='H').length} of them).</li>
       <li><b>Challengers and open seats:</b> every opponent of those incumbents, and both major-party nominees in each open Senate race (plus independent Seth Bodnar in Montana). Nominees were confirmed from primary and runoff results.</li>
       <li><b>The rest of the 2026 Senate races:</b> the ${DATA.liteRaces.filter(r=>r.chamber==='S').length} other Senate races on the November 3 ballot, including Florida's special election, have results only: the nominees, each one's share of the vote, the reported turnout and the winner, shown on the winners' profiles. Sitting senators link to their Senate page profile. Winners who weren't already in the Senate have full profiles, added after the election (${CANDS.filter(c=>c.resultsOnly&&c.chamber==='S').map(c=>esc(c.name)).join(' and ')||'none yet'}); the other nominees don't have profiles yet.</li>
-      <li><b>Every other senator and House member:</b> a basic profile for each sitting senator and member of the House not in these races (see the <a href="#senate">Senate</a> and <a href="#house">House</a> pages): their place in Congress, their committees, and the records the refresh collects. Ideology, Effectiveness and People First are figured from official records alone, the same way as on the full profiles: their positions on the coded roll calls, their attendance and their bills. Trustworthy, Big Money Independence and Plays by the Rules wait on reviewed research. House members with a basic profile get a lighter set of refresh checks (their bills, their House disclosures and their campaign totals). The lists come from the congress-legislators project.</li>
+      <li><b>Every other senator and House member:</b> a basic profile for each sitting senator and member of the House not in these races (see the <a href="#senate">Senate</a> and <a href="#house">House</a> pages): their place in Congress, their committees, and the records the refresh collects. Ideology, Effectiveness and Working Families First are figured from official records alone, the same way as on the full profiles: their positions on the coded roll calls, their attendance and their bills. Trustworthy, Big Money Independence and Ethics Record wait on reviewed research. House members with a basic profile get a lighter set of refresh checks (their bills, their House disclosures and their campaign totals). The lists come from the congress-legislators project.</li>
       <li><b>Ohio and Nebraska:</b> Sen. Pete Ricketts and Sherrod Brown are profiled (Sen. Jon Husted and independent Dan Osborn lost and were taken off the site). No Democrat is on the Nebraska ballot: the nominee withdrew in July 2026 and the state party named no replacement.</li>
     </ul>
     <h2>Competitive races</h2>
@@ -5072,7 +5072,7 @@ function renderMethod(sub){
       <li><b>Groups read for everyone:</b> AIPAC, Club for Growth, EMILY's List, J Street and the Senate Conservatives Fund. For each profiled campaign, what each group's PAC forwarded is read from the PAC's own FEC reports (its disbursements to that campaign marked "earmark"), for the cycles its PAC reports cover. A group that reports a total line with each gift listed below it is counted from the total line, so nothing counts twice. The PAC's own checks stay in the PAC table.</li>
       <li><b>Left out:</b> ActBlue and WinRed, which forward gifts for any campaign that uses them, so the campaign, not a group, chose them.</li>
       <li><b>Researched by hand:</b> where the FEC reading misses a total found in the filings by a reporter, the hand-researched total is used and labeled. Sen. Booker: $707,803 through AIPAC's PAC from January to September 2025, as tallied from FEC filings by Sludge; $5,000 of it was the PAC's own check, so $702,803 counts as bundled.</li>
-      <li><b>Where it counts:</b> beside each group's own money in the funder list, a table on the Money &amp; Influence tab and a line on each bill's page on the Legislation tab. In People First's Corporation Compromised, it counts as that group's money when weighting a business group's votes; it counts in no other grade.</li>
+      <li><b>Where it counts:</b> beside each group's own money in the funder list, a table on the Money &amp; Influence tab and a line on each bill's page on the Legislation tab. In Working Families First's Corporation Compromised, it counts as that group's money when weighting a business group's votes; it counts in no other grade.</li>
       <li><b>Anyone else:</b> no row means none of these groups forwarded gifts to that campaign in the FEC's processed records as of the date shown. Other groups that bundle aren't read yet.</li>
     </ul>
     <h2>Voting ideology (liberal–conservative %)</h2>
@@ -5133,7 +5133,7 @@ function renderMethod(sub){
       <li><b>Your choices:</b> stored only in your browser. The example starting points are labeled by their content, and every choice can be changed.</li>
     </ul>
     <h2>Money and votes side by side</h2>
-    <p>For each issue, the People First tab lists the candidate's recorded actions next to groups linked to that issue.</p>
+    <p>For each issue, the Working Families First tab lists the candidate's recorded actions next to groups linked to that issue.</p>
     <ul class="list">
       <li><b>How groups are linked:</b> by their documented stance or description (for example, a gun-rights or environmental group), by their name, or by the sector this app assigned to a PAC (for example, oil and gas for climate and energy). The reason is shown.</li>
       <li><b>Amounts:</b> PAC contributions to the campaign in the itemized reports, and outside spending for or against the candidate, with dates.</li>
@@ -5260,7 +5260,7 @@ function methodTree(root){
   // Each branch's topics, in its order; a heading no branch names goes under "More".
   const per=Object.fromEntries(METHOD_TREE.map(b=>[b.key,[]])),more=[];
   for(const it of items){if(used.has(it))continue;const at=topicOf(it.title.startsWith('The grade scale')?'Grades on the home page':it.title.startsWith('Integrity (retired')?'Integrity (provisional':it.title.startsWith('Rule changes through')?'What changed in this version':it.title);
-    const blurb=it===integ?'How Integrity was worked out before November 7, 2026, when its parts became Keeps Their Word (now Trustworthy), Big Money Independence and Plays by the Rules.':null;
+    const blurb=it===integ?'How Integrity was worked out before November 7, 2026, when its parts became Keeps Their Word (now Trustworthy), Big Money Independence and Ethics Record.':null;
     const d=topic(it.title,it.nodes,{id:it.id,blurb});if(at)per[at.branch].push([at.at,d]);else more.push(d);}
   const tree=document.createElement('section');tree.className='section mt';tree.setAttribute('aria-label','Methodology topics');
   tree.innerHTML=`<div class="mt-bar"><input class="mt-q" type="search" placeholder="Find a topic (e.g. Share from PACs, Legal Trouble)" aria-label="Find a topic"><button type="button" class="mt-b" data-all="1">Open all</button><button type="button" class="mt-b" data-all="0">Close all</button></div><p class="mt-none small muted" hidden>No topic mentions that.</p><div class="mt-root"></div>`;

@@ -53,7 +53,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const people=[...research.members,...research.cands,...(research.featured||[])];
   const ids=[...new Set(research.votes.flatMap(v=>Object.keys(v.pos||{})))];
   // The basic profiles too (scripts/build-senate.mjs, scripts/build-house.mjs): their positions on these roll calls place
-  // them on each issue and count in People First, as the full profiles' do.
+  // them on each issue and count in Working Families First, as the full profiles' do.
   const config=JSON.parse(await fs.readFile(new URL('../data/config.json',import.meta.url),'utf8'));
   const basic=ch=>config.people.filter(p=>p.basic&&p.chamber===ch&&p.bioguide).map(p=>({id:p.id,bioguide:p.bioguide}));
   // Bioguide IDs from the full profiles, then the basic ones: someone listed on the saved votes may have only a basic

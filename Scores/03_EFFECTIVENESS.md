@@ -1,6 +1,6 @@
 # 3. Effectiveness
 
-**Purpose:** whether they show up to vote, move their bills forward and work with the other party. It doesn't judge whether what they passed was good: People First and Keeps Their Word cover that.
+**Purpose:** whether they show up to vote, move their bills forward and work with the other party. It doesn't judge whether what they passed was good: Working Families First and Keeps Their Word cover that.
 
 **Called Shows Up until November 29, 2026**, when it was `0.75 × Attendance + 0.25 × Get It Done`. Old `-showsup` links still open the tab, and so do new `-effectiveness` links.
 

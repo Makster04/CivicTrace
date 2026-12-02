@@ -1,14 +1,14 @@
 // The monthly recalculation, run after the month's review: recalculates the grades the profiles show from the site's
-// own files, Trustworthy, Effectiveness and People First (LOGGED_GRADES in public/scoring.js), for everyone graded: the
+// own files, Trustworthy, Effectiveness and Working Families First (LOGGED_GRADES in public/scoring.js), for everyone graded: the
 // reviewed profiles and every senator's and House member's basic profile. It uses the page's own code and files
 // (gradedPeople, sixContext and makeScorer in public/scoring.js, with research.json, senate.json, house.json,
 // attendance.json, get-it-done.json, across.json, conflicts.json, group-ratings.json, the committee files and vote-party.json), so a
 // logged grade is the one the page shows. It reruns the Money & Influence timing flags too, and adds an entry to
 // public/score-log.json saying which grade moved, by how much and why.
-// Not logged: Big Money Independence, and Plays by the Rules once a profile has read the refresh's trade records, since both also use the
+// Not logged: Big Money Independence, and Ethics Record once a profile has read the refresh's trade records, since both also use the
 // refresh's saved records; Ideology, which is a position, not a grade; and Your match, which depends on each visitor.
 // Entries marked formula "retired" logged the grades the six scores replaced (Promises delivered, Ethics and the earlier
-// People First formula). They are kept as they were, and a new entry is compared only with the last one of its formula.
+// Working Families First formula). They are kept as they were, and a new entry is compared only with the last one of its formula.
 //   npm run scores:monthly               write this month's entry (a second run on the same day replaces it)
 //   npm run scores:monthly -- --dry-run  print the changes without writing
 import fs from 'node:fs';
@@ -39,12 +39,12 @@ export function personScores(s,scorer,history,ctx={}){
     word:{pct:x.word.pct,kept:w.kept,half:w.half,broken:w.broken+(w.alleged||0),counted:w.clear,claims:x.word.truth?.n||0,truth:x.word.truth?.pct??null},
     showsup:{pct:u.pct,missed:a.complete?a.missed:null,votes:a.complete?a.votes:null,getItDone:d.complete?round1(d.value):null,across:u.across?.complete?round1(u.across.value):null},
     // Counts of actions on each side (each one is weighted by its bill's strength in the grade itself).
-    // A provisional People First (too few scored actions for a grade) logs its number, marked, so the log stays continuous.
+    // A provisional Working Families First (too few scored actions for a grade) logs its number, marked, so the log stays continuous.
     peoplefirst:{pct:pf.pct??pf.provisional?.pct??null,...(pf.provisional?{provisional:true}:{}),people:pf.v?.nPeople??0,profit:pf.v?.nProfit??0,actions:pf.v?.n??0,cci:pf.cci?.index??null},
     flags,
   };
 }
-export const NAMES={word:'Trustworthy',showsup:'Effectiveness',peoplefirst:'People First',promises:'Promises delivered (retired)',ethics:'Ethics (retired)',pvp:'People First (earlier formula)'};
+export const NAMES={word:'Trustworthy',showsup:'Effectiveness',peoplefirst:'Working Families First',promises:'Promises delivered (retired)',ethics:'Ethics (retired)',pvp:'People First (earlier formula)'};
 // The counts behind each grade, as [field, one, several], for the reason given with each change. The retired grades'
 // are kept so their entries still read.
 const PARTS={
@@ -88,7 +88,7 @@ export const sixFiles=()=>({senate:readIf('public/senate.json'),house:readIf('pu
   getItDone:readIf('public/get-it-done.json'),across:readIf('public/across.json'),truth:readIf('public/truth.json'),conflicts:readIf('public/conflicts.json'),ratings:readIf('public/group-ratings.json'),promises:readIf('public/promises.json'),lobbying:readIf('public/lobbied-bills.json')});
 // The entry before this one to compare with: the latest of the same formula, not from today.
 export const previousOf=(entries,entry)=>entries.filter(e=>e.date!==entry.date&&formulaOf(e)===formulaOf(entry)).at(-1)||null;
-export const ABOUT='Monthly recalculations, after review, of the grades the profiles show from the site\'s own files (Trustworthy, Effectiveness and People First), for the reviewed profiles and every senator\'s and House member\'s basic profile, with every change and why. Entries marked "retired" logged the grades the six scores replaced (Promises delivered, Ethics and the earlier People First formula) and are kept as they were. Written by scripts/scores-monthly.mjs; newest last.';
+export const ABOUT='Monthly recalculations, after review, of the grades the profiles show from the site\'s own files (Trustworthy, Effectiveness and Working Families First), for the reviewed profiles and every senator\'s and House member\'s basic profile, with every change and why. Entries marked "retired" logged the grades the six scores replaced (Promises delivered, Ethics and the earlier People First formula) and are kept as they were. Written by scripts/scores-monthly.mjs; newest last.';
 
 // The log file: one entry per line keeps it reviewable as a diff.
 export const logText=log=>`{"about":${JSON.stringify(log.about)},"entries":[\n${log.entries.map(e=>JSON.stringify(e)).join(',\n')}\n]}\n`;

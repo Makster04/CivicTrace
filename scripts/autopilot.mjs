@@ -38,8 +38,8 @@ export const JOBS=[
   {key:'money',when:'month',what:'campaign totals and money routed through groups (FEC)',wait:60,hours:12,steps:[['scripts/update-campaign-money.mjs'],['scripts/build-bundled.mjs']]},
   {key:'scores-monthly',when:'month',what:'the monthly grade log',steps:[['scripts/scores-monthly.mjs'],['scripts/integrity-preview-monthly.mjs']]},
   // Quarterly, after the lobbying deadlines.
-  {key:'lobbying',when:'quarter',what:'People First: bills their donors lobbied on',hours:4,steps:[['scripts/build-lobbied-bills.mjs']]},
-  {key:'bills',when:'quarter',what:'Ideology and People First: new bills on the questions',hours:4,steps:[['scripts/build-bill-index.mjs'],['scripts/build-question-record.mjs'],['scripts/build-promises.mjs']]},
+  {key:'lobbying',when:'quarter',what:'Working Families First: bills their donors lobbied on',hours:4,steps:[['scripts/build-lobbied-bills.mjs']]},
+  {key:'bills',when:'quarter',what:'Ideology and Working Families First: new bills on the questions',hours:4,steps:[['scripts/build-bill-index.mjs'],['scripts/build-question-record.mjs'],['scripts/build-promises.mjs']]},
   {key:'nonprofits',when:'quarter',what:'nonprofits\' 990 filings',hours:4,steps:[['scripts/build-990.mjs']]},
   // Yearly, and around elections and a new Congress.
   {key:'ratings',when:'year',what:'Ideology: interest-group scorecards',hours:4,steps:[['scripts/collect-ratings.mjs']]},

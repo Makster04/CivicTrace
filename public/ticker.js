@@ -133,7 +133,7 @@ export function liveItems(live,{now=Date.now(),people,days=TICKER.pageDays}={}){
 }
 // From the news build (public/news.json, scripts/build-news.mjs): grade changes, reviewed promise verdicts, the
 // trackers' PAC checks and their super PACs' spending.
-const GRADE_NAME={word:'Trustworthy',showsup:'Effectiveness',peoplefirst:'People First'};
+const GRADE_NAME={word:'Trustworthy',showsup:'Effectiveness',peoplefirst:'Working Families First'};
 const VERDICT={kept:'kept',partly:'partially kept',broken:'broken',alleged:'allegedly broken'};
 // A promise's topic in a few words (the question it's checked against, public/questions.json), so the line stays short:
 // "Cory Booker (D): drug decriminalization promise (Apr 2021), partially kept". A topic not listed reads from its id.
@@ -174,8 +174,8 @@ export function newsItems(news,{now=Date.now(),people,days=TICKER.pageDays}={}){
         g:{score:name,from:x.from,to:x.to,fromLetter:x.fromLetter||null,toLetter:x.toLetter||null,why:x.why||''}});
     }else if(x.kind==='conflict'){
       const who=nameOf(x.id,people);if(!who||!Number.isFinite(x.to))continue;const why=conflictWhy(x.why);
-      out.push({key:x.key,kind:'conflict',tag:'Plays by the Rules',date:x.date,at,order:x.to<100?1:2,href:`#${x.id}-aboveboard`,id:x.id,c:{from:x.from,to:x.to,why},
-        parts:[who,` Plays by the Rules: Conflicts of Interest${x.from==null?'':` ${x.from} →`} ${x.to} of 100 — ${why}`]});
+      out.push({key:x.key,kind:'conflict',tag:'Ethics Record',date:x.date,at,order:x.to<100?1:2,href:`#${x.id}-aboveboard`,id:x.id,c:{from:x.from,to:x.to,why},
+        parts:[who,` Ethics Record: Conflicts of Interest${x.from==null?'':` ${x.from} →`} ${x.to} of 100 — ${why}`]});
     }else if(x.kind==='site'){
       if(!x.headline)continue;
       out.push({key:x.key,kind:'site',tag:'Site update',date:x.date,at:null,order:3,href:'#method',parts:[x.headline]});
@@ -281,7 +281,7 @@ export function mountTicker(host,{research,log,ratings,people,news=null,fetchLiv
 }
 
 // ---------- The Latest updates cards (home page) ----------
-// A Conflicts of Interest card's reason in plain words (since Dec. 2, 2026: the card is labeled Plays by the Rules, the
+// A Conflicts of Interest card's reason in plain words (since Dec. 2, 2026: the card is labeled Ethics Record, the
 // score it's part of). Updates written before then said "2 interested organizations: …" or "nothing on their report…".
 export function conflictWhy(why){
   const w=String(why||'').trim(),m=/^(\d+) interested organizations?: (.*)$/s.exec(w);
@@ -296,7 +296,7 @@ export function cardItems(all,{limit=TICKER.cards}={}){
   const list=all.filter(x=>CARD_KINDS.has(x.kind));
   return [...list.filter(x=>x.pinned),...list.filter(x=>!x.pinned).sort(newestFirst)].slice(0,limit);
 }
-const CARD_NAME={call:'Race · called',warn:'Race · still counting',grade:'Grade',promise:'Promise checked',legal:'Legal',lobby:'PAC check',superpac:'Super PAC',fec:'FEC report',filing:'Net worth',conflict:'Plays by the Rules',site:'Site update'};
+const CARD_NAME={call:'Race · called',warn:'Race · still counting',grade:'Grade',promise:'Promise checked',legal:'Legal',lobby:'PAC check',superpac:'Super PAC',fec:'FEC report',filing:'Net worth',conflict:'Ethics Record',site:'Site update'};
 const chamberOf=p=>p?.office?'President':p?.chamber==='H'?'House':p?.chamber==='S'?'Senate':p?.class!=null?'Senate':p?.district!=null?'House':'';
 const initials=n=>String(n||'').split(/\s+/).filter(Boolean).map(w=>w[0]).slice(0,2).join('').toUpperCase();
 // A person: their portrait (initials without one), full name, and party · state · chamber.

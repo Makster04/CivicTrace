@@ -132,7 +132,7 @@ test('trade reports read in full count for two weeks while the daily re-read wai
   assert.equal(tradesIn({rows:[{traded:'2026-02-01',low:1001,high:15000}],covered:true,asOf:'2026-11-16'},'2025-01-01','2026-06-30').asOf,'2026-11-16');
 });
 
-test('Plays by the Rules: the four parts, rescaled over the ones available, minus Legal Trouble',()=>{
+test('Ethics Record: the four parts, rescaled over the ones available, minus Legal Trouble',()=>{
   const rows=Array.from({length:20},(_,i)=>({traded:'2025-03-01',filed:i<5?'2025-05-01':'2025-03-20',asset:'stock',amount:'$1,001 - $15,000',sector:i<10?'Energy':'Tech',flag:i<8?'near a vote':null}));
   const person={id:'p',ethicsSearched:'Searched court, ethics and DOJ records, 2026-11-01',ethics:[{status:'investigation',stage:'closed',kind:'ethics'}]};
   const a=aboveBoard(person,{trades:{rows,covered:true,overseen:['Energy'],inDonors:4}});
@@ -153,7 +153,7 @@ test('Plays by the Rules: the four parts, rescaled over the ones available, minu
   assert.ok(aboveBoard(clean,{trades:few(6)}).pct!=null,'enough trades for both trade parts');
 });
 
-test('People First: legislative action and the behavior-only Corporation Compromised',()=>{
+test('Working Families First: legislative action and the behavior-only Corporation Compromised',()=>{
   const cci=behaviorCci({businessVotes:{index:50},lobbied:{profit:3,n:14}});
   assert.equal(cci.index,40);
   const scored=Array.from({length:10},(_,i)=>({bill:`b${i%5}`,credit:`b${i%5}`}));

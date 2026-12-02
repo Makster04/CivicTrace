@@ -1,7 +1,7 @@
 // The fixes from the Nov. 19, 2026 audit: Big Money Independence's PAC part waits when the reviewed PAC lines cover
-// too little of the PAC money, and a partial search for routed gifts is a floor; People First is provisional on the
+// too little of the PAC money, and a partial search for routed gifts is a floor; Working Families First is provisional on the
 // page; the banner's link and label; a not-found page; the retired Integrity section; the empty conflicts file; the
-// removal script reaches every part of the tracker history; and People First stays out of the news.
+// removal script reaches every part of the tracker history; and Working Families First stays out of the news.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -37,17 +37,17 @@ test('routed gifts from a partial search are a floor: "at least", and "so far" o
   assert.match(app,/\$\{p\.floor\?' <small>so far<\/small>':''\}/);
 });
 
-test('People First on the page: a provisional number with no letter, on the score card and the tiles',()=>{
+test('Working Families First on the page: a provisional number with no letter, on the score card and the tiles',()=>{
   assert.ok(app.includes('if(pv)return `${head}<div class="st2-gc-pct st2-prov"><b>${num1(pv.pct)}</b><span>%</span></div><div class="st2-gc-label">Provisional, no grade yet</div>'),'the grade card: the number, no letter');
   assert.ok(app.includes("${g?`<b class=\"st2-letter gr-${g}\">${gradeMark(res.pct)}</b>`:'<b class=\"st2-letter none\">—</b>'}"));
   assert.match(app,/pv\?`<b class="hc-prov">Provisional<\/b><span>\$\{pct1\(pv\.pct\)\}<\/span>`/);
   // The rankings and the Scores lists read pct, which a provisional result doesn't have.
   assert.match(app,/peoplefirst:x\.peoplefirst\.pct\}/);
-  // A provisional People First isn't news.
+  // A provisional Working Families First isn't news.
   const now={a:{peoplefirst:{pct:100,provisional:true,actions:3}},b:{peoplefirst:{pct:80,actions:12}}};
   assert.deepEqual(gradeNews({},now,'2026-11-20').map(x=>x.id),['b']);
-  // (A People First that moved and isn't provisional is news like any grade: the file on hand can hold those. Checked
-  // Nov. 28, 2026 against the page's own scoring: none of today's People First news is a provisional score.)
+  // (A Working Families First that moved and isn't provisional is news like any grade: the file on hand can hold those. Checked
+  // Nov. 28, 2026 against the page's own scoring: none of today's Working Families First news is a provisional score.)
   assert.ok(JSON.parse(read('public/news.json')).items.filter(x=>x.kind==='grade'&&x.grade==='peoplefirst').every(x=>Number.isFinite(x.to)),'each with the number it moved to');
 });
 
@@ -97,5 +97,5 @@ test('the home page draws its cards a batch at a time, and the page stays put as
   assert.match(app,/ob\.unobserve\(more\);ob\.observe\(more\);/,'checked again after each batch');
   assert.match(css,/\.hc-batch \{ display: contents; \}/);
   assert.match(css,/\.hc-more, \.hc-more ~ \*, body > footer \{ overflow-anchor: none; \}/);
-  assert.ok(!app.includes('Three primary grades: Your Match, Integrity, and People First'));
+  assert.ok(!app.includes('Three primary grades: Your Match, Integrity, and Working Families First'));
 });

@@ -1,4 +1,4 @@
-// The parts of an annual disclosure Plays by the Rules reads besides assets and debts (src/schedules.mjs): earned
+// The parts of an annual disclosure Ethics Record reads besides assets and debts (src/schedules.mjs): earned
 // income, outside positions, agreements, gifts and paid travel, from the House Clerk's PDF text and the Senate eFD page.
 import test from 'node:test';
 import assert from 'node:assert/strict';

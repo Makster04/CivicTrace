@@ -1,7 +1,7 @@
 // The site's news, for the ticker under the top bar and the Latest updates page (public/ticker.js), written to
 // public/news.json (approved 2026-11-14):
 //   grade     a grade that moved since the last six-score log (scripts/scores-monthly.mjs, the page's own scoring), or
-//             someone newly graded or no longer graded: Trustworthy, Effectiveness and People First, for everyone graded;
+//             someone newly graded or no longer graded: Trustworthy, Effectiveness and Working Families First, for everyone graded;
 //             not a move that only reflects a change in how the grade is worked out (SCORING_CHANGES); a person's grade
 //             is listed once, with its newest change (newestPerGrade)
 //   promise   a reviewed promise verdict (data/promise-reviews.json: kept, partially kept, broken, allegedly broken),
@@ -71,7 +71,7 @@ export const ONE_DECIMAL_SINCE='2026-11-14';
 export function gradeNews(before,now,date,{wholeNumbers=false}={}){
   const out=[];
   for(const [id,x] of Object.entries(now||{}))for(const g of GRADES){
-    const a=before?.[id]?.[g],b=x?.[g];if(!b||b.provisional)continue;   // a provisional People First isn't a grade
+    const a=before?.[id]?.[g],b=x?.[g];if(!b||b.provisional)continue;   // a provisional Working Families First isn't a grade
     const from=a?a.pct??null:null,to=b.pct??null;
     if(from===to)continue;
     // Scores are worked out to one decimal (since Nov. 14, 2026): a move under one point that keeps the letter isn't news.

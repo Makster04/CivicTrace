@@ -63,7 +63,7 @@ test('a card: its number, status, link, votes, money and flags, with names escap
   const h=cardHTML({...b,pf:-100});
   assert.match(h,/H\.R\. 9 · 119th Congress/);assert.match(h,/Passed the House/);assert.match(h,/href="#legislation-119-hr-9"/);
   assert.match(h,/A &lt;b&gt; Act/);assert.match(h,/1 for · 1 against/);assert.match(h,/\$6,200 <em>its backers<\/em>/);
-  assert.match(h,/People First: -100 for the wealthy/);assert.match(h,/1 group on a side lists few donors/);
+  assert.match(h,/Working Families First: -100 for the wealthy/);assert.match(h,/1 group on a side lists few donors/);
   assert.match(gridHTML([b],{status:'law'}),/0 of 1 bills/);
   assert.deepEqual([pfText(75),pfText(-50),pfText(0),pfText(null)],['+75 for working people','-50 for the wealthy','Even',null]);
 });

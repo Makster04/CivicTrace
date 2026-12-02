@@ -3,7 +3,7 @@
 // Built on the Bills list (public/bills.js billFamilies: a bill, its versions, its saved roll calls and every group's
 // position on file). This file adds what the cards and pages show: the bill's number and status, each roll call's party
 // split (public/vote-party.json), the groups on each side with the money they put into the races tracked here (each
-// profile's funder records), whether any of them lists few donors, its People First score, and whether the lawmakers a
+// profile's funder records), whether any of them lists few donors, its Working Families First score, and whether the lawmakers a
 // group helped voted its way. Money in a race isn't proof it changed a vote; the pages say so.
 import {billFamilies} from './bills.js';
 import {ISSUE_ICON,topicCategory} from './issue-icons.js';
@@ -43,7 +43,7 @@ const issueTip=i=>i.questions.length?`Coded to the question${i.questions.length=
 // A bill's issue chips; clicking one shows the bills under that issue (app.js).
 export const issueChips=b=>(b.issues||[]).length?`<div class="lg-issues">${b.issues.map(i=>`<button type="button" class="lg-issue" data-issue="${esc(i.id)}" title="${esc(issueTip(i))}" aria-label="${esc(`Show ${i.name} bills. ${issueTip(i)}`)}"><span aria-hidden="true">${i.icon}</span> ${esc(i.name)}</button>`).join('')}</div>`:'';
 export const STATUS=[['','Any status'],['law','Became law'],['passed','Passed one chamber'],['not','Didn\'t pass']];
-export const SORTS=[['money','Most money behind it'],['newest','Newest'],['pf','People First score']];
+export const SORTS=[['money','Most money behind it'],['newest','Newest'],['pf','Working Families First score']];
 const TYPE={hr:'H.R.',s:'S.',hjres:'H.J.Res.',sjres:'S.J.Res.',hres:'H.Res.',sres:'S.Res.',hconres:'H.Con.Res.',sconres:'S.Con.Res.',samdt:'S.Amdt.',hamdt:'H.Amdt.'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 export const money=n=>!n?'$0':n>=1e6?`$${(n/1e6).toFixed(1)}M`:n>=1e4?`$${Math.round(n/1e3)}K`:`$${Math.round(n).toLocaleString('en-US')}`;
@@ -99,7 +99,7 @@ export function groupMoney(data){
 }
 export const moneyTotal=m=>m?m.for+m.against+m.routed+m.pac:0;
 
-// Every bill with what its card and page show. data: research.json; scored: the People First bills with their scores
+// Every bill with what its card and page show. data: research.json; scored: the Working Families First bills with their scores
 // (app.js PVP_BILLS); voteParty: public/vote-party.json "votes"; orgOf(key): a group's name.
 export function legislationModel(data,{scored=data?.bills||[],voteParty=null,orgOf=k=>k,billQuestions={},questions=[],categories=[]}={}){
   const gm=groupMoney(data||{});
@@ -154,7 +154,7 @@ export function cardHTML(b){
       <div class="hc-mt"><b>${f} for · ${a} against</b><span>Groups on record</span><small>${f+a?'statements, key-vote letters, scorecards':'none found yet'}</small></div>
       <div class="hc-mt"><b class="hc-two"><i class="sw lg-sw-for"></i>${money(b.moneyFor)} <em>its backers</em><br><i class="sw lg-sw-against"></i>${money(b.moneyAgainst)} <em>its opponents</em></b><span>Their money in these races</span></div>
     </div>
-    <div class="lg-flags">${pfText(b.pf)?`<span class="lg-flag">People First: ${esc(pfText(b.pf))}</span>`:''}${b.fewDonors?`<span class="lg-flag lg-dark">◐ ${b.fewDonors} group${b.fewDonors===1?'':'s'} on a side list${b.fewDonors===1?'s':''} few donors</span>`:''}</div>
+    <div class="lg-flags">${pfText(b.pf)?`<span class="lg-flag">Working Families First: ${esc(pfText(b.pf))}</span>`:''}${b.fewDonors?`<span class="lg-flag lg-dark">◐ ${b.fewDonors} group${b.fewDonors===1?'':'s'} on a side list${b.fewDonors===1?'s':''} few donors</span>`:''}</div>
     <div class="hc-ft"><span>${esc(b.status==='law'?(b.law||'Public law'):stageLine(b))}</span><span>Open →</span></div>
   </article>`;
 }

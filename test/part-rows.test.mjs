@@ -29,7 +29,7 @@ test('one row builder: the name with its meaning on hover, the value, and the de
   assert.ok(app.includes("const gradeCls=v=>v==null?'muted':`gr-${gradeKey(v)}`;"),'values in their grade step\'s color');
 });
 
-test('Keeps Their Word, Effectiveness, Plays by the Rules and People First use the rows; Ideology keeps its table',()=>{
+test('Keeps Their Word, Effectiveness, Ethics Record and Working Families First use the rows; Ideology keeps its table',()=>{
   assert.ok(app.includes("const kwGrid=partRows([vRow('kept','Kept','pos'),vRow('partly','Partially kept','warnc'),vRow('broken','Broken','neg'),vRow('alleged','Allegedly broken','neg'),"));
   assert.ok(app.includes('<div class="kw-bar" aria-hidden="true">${bar}</div>${kwGrid}`'),'the promise bar stays above the rows');
   assert.ok(app.includes('    breakdown:effGrid+'));
