@@ -13,7 +13,7 @@ const app=read('../public/app.js');
 test('the weights add to 1, and the score is called Effectiveness',()=>{
   assert.deepEqual(EFFECTIVENESS,{attendance:0.30,lawmaking:0.45,across:0.25});
   const s=SIX.find(x=>x.key==='showsup');
-  assert.deepEqual([s.name,s.q,s.q2],['Effectiveness','Will they actually work for you, or just collect a paycheck?','Do they show up to vote, move their bills forward and work across the aisle?']);
+  assert.deepEqual([s.name,s.q,s.q2],['Effectiveness','All talk, no action? Do they actually do their job, or are they too busy campaigning, fundraising and going on TV to show up?','Do they show up to vote, move their bills forward and work across the aisle?']);
 });
 
 test('counting: bills with an other-party cosponsor, and cosponsorships on the other party\'s bills',()=>{
