@@ -111,7 +111,7 @@ test('the tab, Rankings and the monthly job',()=>{
   const app=read('../public/app.js'),css=read('../public/remake.css');
   assert.ok(app.includes("formula:'Trustworthy = 70% × Campaign Promises Kept + 30% × Truthful Statements'"));
   assert.ok(app.includes("['word','Trustworthy']"),'the tab');
-  assert.ok(app.includes('<h4 class="st-sub">Implied promises</h4>')&&app.includes('<h4 class="st-sub" id="w-stated">Stated promises</h4>')&&app.includes('<h4 class="st-sub">Truthful statements</h4>'));
+  assert.ok(app.includes('<h4 class="st-sub">Implied promises</h4>')&&app.includes('<h4 class="st-sub" id="w-stated">How promises are checked</h4>')&&app.includes('<h4 class="st-sub">How statements are checked</h4>'));
   assert.ok(app.includes("An example: Susan Collins, who isn\\'t on the site."),'the approved example when someone has none');
   assert.ok(app.includes("{label:'Campaign Promises Kept',tip:TM.promises,")&&app.includes("{label:'Truthful Statements',tip:TM.truth,"));
   assert.ok(!/Mockup|tw-mock/.test(app+css),'no mockup leftovers');

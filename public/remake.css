@@ -2075,7 +2075,7 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .st2-pts.pos { color: var(--good); } .st2-pts.neg { color: var(--crit); }
 .st2-pts small { color: var(--muted); font: 500 .7rem var(--font-body); }
 .st2-chev { width: 8px; height: 8px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg) translateY(-2px); flex: none; }
-.st2-part[open] .st2-chev { transform: rotate(-135deg) translateY(-2px); }
+.st2-part[open] > summary .st2-chev { transform: rotate(-135deg) translateY(-2px); }
 .st2-part-b { padding: 0 14px 12px; color: var(--ink-2); font-size: .88rem; line-height: 1.5; }
 .st2-part-b p { margin: 0; }
 .st2-checks { list-style: none; margin: 0 0 6px; padding: 0; }
@@ -2242,3 +2242,19 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .tw-claim .kw-meta { margin: 4px 0 0; }
 .tw-cq { margin: 0; font-family: var(--font-display); font-size: 1.02rem; overflow-wrap: anywhere; }
 @media (max-width: 720px) { .tw-three { grid-template-columns: 1fr; } .tw-claim { flex-direction: column; } }
+/* Trustworthy's breakdown rows list their own promises and claims (since Dec. 2, 2026): the cards keep their own spacing
+   and size inside the row's smaller text. */
+.st2-part-b .tw-rule { margin: 0 0 10px; }
+.tw-group { margin: 16px 0 8px; font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.tw-group span { font-family: var(--font-mono); margin-left: 4px; }
+.tw-extra[hidden] { display: none; }
+.st2-part-b .kw-p, .st2-part-b .tw-claim { font-size: 1rem; color: var(--ink); }
+.st2-part-b .kw-pos { margin: 10px 18px 0; }
+.st2-part-b .kw-pos + .kw-q { margin-top: 4px; }
+.st2-part-b .kw-q { margin: 10px 18px 6px; }
+.st2-part-b .kw-from { margin: -2px 18px 6px; }
+.st2-part-b .kw-meta { margin: 0 18px 4px; }
+.st2-part-b .kw-why { margin: 6px 18px 12px; }
+.st2-part-b .kw-check { margin: 0 18px 12px; }
+.st2-part-b .tw-claim .kw-meta { margin: 4px 0 0; }
+.st2-part-b .tw-more { margin: 0 0 8px; }
