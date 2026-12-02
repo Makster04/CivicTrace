@@ -5550,9 +5550,12 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://aumuaradewagen.com/",
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "campaignSites": [
+        "https://aumuaamata.com/"
+      ]
     },
     {
       "id": "schweikert",
@@ -5922,7 +5925,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://huffmanforcongress.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -6343,7 +6346,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://aishaforcongress.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -6510,7 +6513,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://zoelofgren.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -6592,7 +6595,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://vincefong.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -6891,7 +6894,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://judychu.org/",
       "openstates": null,
       "legiscan": null
     },
@@ -7531,7 +7534,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://barraganforcongress.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -7861,9 +7864,12 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://vargasforcongress.com/",
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "campaignSites": [
+        "https://juanvargas.com/"
+      ]
     },
     {
       "id": "degette",
@@ -8333,7 +8339,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://eleanornorton.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -9957,7 +9963,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://evertonblair.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -10242,7 +10248,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://simpsonforcongress.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -10281,7 +10287,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://jonathanjacksonforcongress.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -10536,7 +10542,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://dannydavis.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -13552,7 +13558,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://robertonder.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -13593,9 +13599,12 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://markalford.com/",
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "campaignSites": [
+        "https://alfordforcongress.com/"
+      ]
     },
     {
       "id": "cleaver",
@@ -13723,9 +13732,12 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://ericburlisonforcongress.com/",
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "campaignSites": [
+        "https://ericburlison.com/"
+      ]
     },
     {
       "id": "jsmith",
@@ -14015,7 +14027,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://ryanzinke.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -14055,7 +14067,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://troydowning.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -14095,7 +14107,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://dondavis.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -14509,9 +14521,12 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://mikeflood.com/",
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "campaignSites": [
+        "https://floodforcongress.com/"
+      ]
     },
     {
       "id": "bacon",
@@ -14637,7 +14652,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://maggiegoodlander.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -14970,7 +14985,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://lamonicamciver.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -15005,7 +15020,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://analiliafornj.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -15049,7 +15064,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://bonniewatsoncoleman.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -16012,7 +16027,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://latimerforcongress.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -17217,7 +17232,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://janellebynum.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -17552,7 +17567,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://lloydsmuckerforcongress.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -17632,7 +17647,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://johnjoyceforcongress.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -18046,9 +18061,12 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://sheribiggs.com/",
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "campaignSites": [
+        "https://sheribiggsforcongress.com/"
+      ]
     },
     {
       "id": "timmons",
@@ -18332,7 +18350,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://burchettforcongress.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -18534,9 +18552,12 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://kustoffforcongress.com/",
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "campaignSites": [
+        "https://davidkustoff.com/"
+      ]
     },
     {
       "id": "cohen",
@@ -19564,9 +19585,12 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://brandongill.com/",
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "campaignSites": [
+        "https://brandongillforcongress.com/"
+      ]
     },
     {
       "id": "cloud",
@@ -19817,7 +19841,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://juliejohnsonforcongress.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -21273,7 +21297,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://tonywiedforcongress.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -21313,9 +21337,12 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://carolmillerforcongress.com/",
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "campaignSites": [
+        "https://electcarolmiller.com/"
+      ]
     },
     {
       "id": "rmoore",
