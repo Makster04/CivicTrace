@@ -149,7 +149,7 @@ export function showsUp(person,{attendance=null,getItDone=null,across=null,asOfY
 }
 
 // ---------- 4. Big Money Independence (IntegrityIndex.us's published formula) ----------
-//   75 + Donor − PAC Penalty − PAC Reliance − Bundled Gifts Penalty − Stock Penalty − Trade Penalty + Bonuses + Pledges, never below 0.
+//   75 + Small-Donor Support (called Donor until Dec. 2, 2026) − PAC Penalty − PAC Reliance − Bundled Gifts Penalty − Stock Penalty − Trade Penalty + Bonuses + Pledges, never below 0.
 // (The Bundled Gifts Penalty is the formula's Earmark Penalty, renamed Nov. 28, 2026: gifts a group collected and passed on.)
 // House and Senate weights differ. Numbers their page leaves out are filled in here and labeled on the page.
 export const UNBOUGHT={
@@ -310,7 +310,7 @@ export function unbought(person,{sizes=null,pacRows=null,earmarks=[],snapshot=nu
   if(person?.office)return {pct:null,why:'Not graded for a president: there is no 2026 campaign to compare',parts:[],needs};
   if(!(R>0)||c.missing)return {pct:null,why:'No FEC report for this cycle yet',parts:[],needs};
   const share=n=>Number.isFinite(n)?n/R:0;
-  // Donor: each gift-size band's share of receipts × its weight, when the FEC's gift sizes reconcile to what
+  // Small-Donor Support: each gift-size band's share of receipts × its weight, when the FEC's gift sizes reconcile to what
   // individuals gave; otherwise the small gifts reported only as a total at the small weight and the itemized gifts at
   // the not-yet-sorted weight, as their formula scores gifts the FEC hasn't sorted.
   const bandsOk=sizes&&Array.isArray(sizes.brackets)&&sizes.brackets.length===SIZE_BRACKETS.length&&Number.isFinite(c.indiv)&&c.indiv>0&&
@@ -370,7 +370,7 @@ export function unbought(person,{sizes=null,pacRows=null,earmarks=[],snapshot=nu
   const pledgePts=pledgeItems.reduce((t,p)=>t+p.points,0);
   const list=items=>items.map(b=>`${b.status==='yes'?'✓':b.status==='waiting'?'…':'✕'} ${b.label}${b.status==='yes'?` +${b.points}`:''} (${b.why})`).join(' · ');
   const parts=[
-    {key:'donor',label:'Donor',points:round1(donor),note:donorNote},
+    {key:'donor',label:'Small-Donor Support',points:round1(donor),note:donorNote},
     {key:'pac',label:'PAC Penalty',points:pac==null?null:-round1(pac),note:thin?thinWhy:!pacKnown?'Their PAC money isn\'t sorted by type yet':`${pacTotal?`$${Math.round(pacTotal).toLocaleString('en-US')} from PACs, by type`:'No PAC money'}`,by:pacBy},
     {key:'reliance',label:'PAC Reliance',points:-round1(reliance),note:`${(share(pacTotal)*100).toFixed(1)}% of receipts from PACs`},
     {key:'earmarks',label:'Bundled Gifts Penalty',points:-round1(earmark),floor:!earmarksComplete,note:`${earmarksComplete?'':'At least '}$${Math.round(earmarked).toLocaleString('en-US')} in gifts routed through groups${earmarksComplete?' (every group the FEC shows forwarding gifts to them)':' found so far: not every group has been searched, so the penalty can only grow'}${earmarkRaw>earmark?`; capped at ${UNBOUGHT.earmarkMax} points (it would be ${round1(earmarkRaw)})`:''}`},
