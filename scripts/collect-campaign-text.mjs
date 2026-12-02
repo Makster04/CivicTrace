@@ -11,7 +11,9 @@
 //                                               text yet goes first (toward 10 or more promises for everyone)
 //   npm run campaign:collect -- --from 2022     only the elections from this year on (default: config historyFrom)
 //                                               (the campaigns before it read earlier are kept as they were)
-// Which website: the campaign site in data/config.json ("campaignSite", and "campaignSites" for earlier addresses),
+// Which website: the campaign site in data/config.json ("campaignSite", and "campaignSites" for earlier addresses; a
+// site that turned out to be someone else's, such as another candidate with the same name, goes in "notCampaignSites"
+// and is never read for them, and what was saved from it is dropped: notTheirs),
 // and the website the person's campaign committee gave the FEC (with FEC_API_KEY in .dev.vars; its answers are kept in
 // .local/campaign-fec/ for 30 days, and when it hasn't answered, the sites found before are used, see fecLookup). Official .gov sites
 // and social media pages aren't campaign sites, so they are left out. Which elections: the years the FEC lists the
@@ -325,10 +327,13 @@ export function fecLookup(env,{wait=5000,pause=600000,tries=6,cache=FEC_CACHE,ma
       return f;
     }};
 }
+// The sites listed as not theirs (data/config.json "notCampaignSites", since Dec. 2, 2026: the FEC can list a
+// same-named candidate's site, or an address that later went to someone else), as hosts.
+export const notTheirs=p=>new Set((p?.notCampaignSites||[]).map(u=>campaignSite(u)?.host).filter(Boolean));
 // What a run writes for someone, with what was there before: the campaigns before `from` or after `to` (a run with
 // --from 2022 doesn't read them) are kept as they were (Nov. 27, 2026: before, they were dropped), and so are their sites.
-export function keepEarlier(before,{from,to,years,sites,campaigns}){
-  const older=(before?.campaigns||[]).filter(c=>c.year<from||c.year>to);
+export function keepEarlier(before,{from,to,years,sites,campaigns,not=new Set()}){
+  const older=(before?.campaigns||[]).filter(c=>(c.year<from||c.year>to)&&!not.has(campaignSite(c.site)?.host));
   return {years:[...new Set([...older.map(c=>c.year),...years])].sort((a,b)=>a-b),
     sites:[...new Set([...sites,...older.map(c=>c.site).filter(Boolean)])],
     campaigns:[...older,...campaigns].sort((a,b)=>a.year-b.year)};
@@ -362,7 +367,8 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     // The FEC didn't answer in full: the sites and years found before stand in for its answer.
     const fecBusy=!!fec?.busy;if(fecBusy)fecWait.push(p.id);
     const given=[p.campaignSite,...(p.campaignSites||[])].filter(Boolean),sites=new Map();
-    for(const u of [...given,...(fec?.websites||[]),...(fecBusy?before?.sites||[]:[])]){const s=campaignSite(u);if(s&&!sites.has(s.host))sites.set(s.host,s);}
+    const not=notTheirs(p);
+    for(const u of [...given,...(fec?.websites||[]),...(fecBusy?before?.sites||[]:[])]){const s=campaignSite(u);if(s&&!sites.has(s.host)&&!not.has(s.host))sites.set(s.host,s);}
     for(const u of given)if(!campaignSite(u))skipped.push(`${p.id}: ${u}`);
     const fecYears=fecBusy?[...new Set([...(fec?.years||[]),...(before?.years||[])])]:fec?.years;
     const years=campaignYears({fecYears,chamber:p.chamber,seat:p.seat,inOffice:p.inOffice,cycle:config.cycle,since:p.since},from,to),campaigns=[];
@@ -385,7 +391,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
       catch(e){if(e.name==='WaybackDown'){down=e;break people;}
         campaigns.push({year,electionDay:electionDay(year),site:site.root,saved:false,error:e.message,pages:[],posts:posts(year)});tally.failed++;failed.push(`${p.id} ${year}`);}
     }
-    const kept=keepEarlier(before,{from,to,years,sites:[...sites.values()].map(s=>s.root),campaigns});
+    const kept=keepEarlier(before,{from,to,years,sites:[...sites.values()].map(s=>s.root),campaigns,not});
     if(!kept.campaigns.length)continue;
     const file={about:'What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.',
       person:p.id,name:p.name,built:new Date().toISOString().slice(0,10),sites:kept.sites,years:kept.years,campaigns:kept.campaigns};
