@@ -4,10 +4,23 @@
  "name": "Jacqui Irwin",
  "built": "2026-12-02",
  "counts": {
-  "bills": 4267,
-  "votes": 4506
+  "bills": 4266,
+  "votes": 4505
  },
  "bills": [
+  {
+   "state": "CA",
+   "session": "20252026",
+   "year": "2026",
+   "identifier": "AB 2482",
+   "title": "School districts: reorganization.",
+   "role": "sponsor",
+   "date": "2026-11-30",
+   "url": "https://openstates.org/ca/bills/20252026/AB2482/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-AB2482-2026"
+  },
   {
    "state": "CA",
    "session": "20252026",
@@ -8528,26 +8541,6 @@
   },
   {
    "state": "CA",
-   "session": "20252026",
-   "year": "2026",
-   "identifier": "HR 99",
-   "title": "Relative to California Agriculture Day.",
-   "role": "cosponsor",
-   "date": "2026-04-20",
-   "url": "https://openstates.org/ca/bills/20252026/HR99/",
-   "source": "Open States",
-   "votes": [
-    {
-     "date": "2026-04-13",
-     "motion": "Be adopted. To third reading.",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-HR99-2026"
-  },
-  {
-   "state": "CA",
    "session": "2025-2026 Regular Session",
    "year": "2025",
    "identifier": "AR103",
@@ -9035,19 +9028,6 @@
     }
    ],
    "key": "CA-AB2396-2025"
-  },
-  {
-   "state": "CA",
-   "session": "2025-2026 Regular Session",
-   "year": "2025",
-   "identifier": "AB2482",
-   "title": "School districts: reorganization.",
-   "role": "sponsor",
-   "date": "2026-02-20",
-   "url": "https://legiscan.com/CA/bill/AB2482/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "CA-AB2482-2025"
   },
   {
    "state": "CA",
