@@ -35,7 +35,7 @@ test('the tab and the report card draw the badge with its halves',()=>{
   const app=read('../public/app.js'),card=read('../public/scorecard.js'),css=read('../public/remake.css');
   assert.ok(app.includes("const items=p=>p.items?`<ul class=\"st-items\">${bonusBadges(p.items).map(b=>b.parts?badge(b):line(b)).join('')}</ul>`"));
   assert.ok(app.includes("const mark=st=>st==='yes'?'✓':st==='partly'?'½':st==='waiting'?'…':'✕';"));
-  assert.ok(app.includes("lists:u?[{title:'Bonuses',items:bonusBadges(u.bonusItems||[])}"),'the report card gets the badge');
+  assert.ok(app.includes("lists:u?[{title:'Independence Bonuses',items:bonusBadges(u.bonusItems||[])}"),'the report card gets the badge');
   assert.ok(card.includes("partly:['#c98500','']")&&card.includes("it.status==='partly'?'½':'?'"));
   assert.ok(card.includes("(it.parts&&it.status==='partly'?` · ${it.parts.filter(p=>p.status==='yes').length} OF ${it.parts.length}`:'')"),'"1 OF 2"');
   assert.match(css,/\.st-items li\.partly > span:first-child \{ color: var\(--warn\); \}/);
