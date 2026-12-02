@@ -2,12 +2,22 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "nadler",
  "name": "Jerrold Nadler",
- "built": "2026-11-25",
+ "built": "2026-12-02",
  "counts": {
-  "speeches": 18,
-  "sentences": 77
+  "speeches": 19,
+  "sentences": 78
  },
  "statements": [
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: MOMENT OF SILENCE FOR ANDREA STEWART-COUSINS",
+   "title": "MOMENT OF SILENCE FOR ANDREA STEWART-COUSINS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6366-2.htm",
+   "sentences": [
+    "As leader, she united a wide spectrum of elected leaders to pass some of New York's most significant laws: reforming the criminal justice system, protecting and expanding access to reproductive healthcare, supporting tenant rights, making it easier to vote, and strengthening gun safety."
+   ]
+  },
   {
    "date": "2026-05-20",
    "source": "floor",

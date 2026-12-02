@@ -2,12 +2,25 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "ivey",
  "name": "Glenn Ivey",
- "built": "2026-11-25",
+ "built": "2026-12-02",
  "counts": {
-  "speeches": 21,
-  "sentences": 184
+  "speeches": 22,
+  "sentences": 188
  },
  "statements": [
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROTECTING CRIME VICTIMS",
+   "title": "PROTECTING CRIME VICTIMS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6339-2.htm",
+   "sentences": [
+    "I think over 1,500 people were pardoned with respect to January 6.",
+    "I will give you a couple of examples: Adriana and Andres Camberos owed victims $48,824,000 in restitution after defrauding manufacturers by obtaining discounted goods under false pretenses and reselling them to U.S. distributors at inflated prices.",
+    "We will come to that on a different day.",
+    "I have introduced a bill that is called the Pardon Accountability and Victim Protection Act, H.R. 11060."
+   ]
+  },
   {
    "date": "2026-09-01",
    "source": "floor",

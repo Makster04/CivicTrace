@@ -2,12 +2,42 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "fry",
  "name": "Russell Fry",
- "built": "2026-11-25",
+ "built": "2026-12-02",
  "counts": {
-  "speeches": 10,
-  "sentences": 98
+  "speeches": 12,
+  "sentences": 110
  },
  "statements": [
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROMOTING POLICE LEADERSHIP ACT",
+   "title": "PROMOTING POLICE LEADERSHIP ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6359.htm",
+   "sentences": [
+    "Mr. Speaker, the Promoting Police Leadership Act will help fill a gap in the training available to State, local, and Tribal law enforcement agencies.",
+    "In developing this curriculum, the Attorney General would be required to consult with State, local, and Tribal law enforcement agencies, and others, to ensure that the curriculum meets the needs that exist on the ground.",
+    "I thank Mr. Gottheimer of New Jersey for his partnership in introducing the House version of this bill, as well as many of the law enforcement organizations and associations that have advocated for the passage of this legislation before this Congress.",
+    "We have the opportunity today to meaningfully improve the training opportunities available to those command-level personnel who do so much to keep our communities safe."
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: COMPREHENSIVE HEALTH AND INTEGRITY IN LICENSING AND DOCUMENTATION ACT OF 2026",
+   "title": "COMPREHENSIVE HEALTH AND INTEGRITY IN LICENSING AND DOCUMENTATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6361.htm",
+   "sentences": [
+    "Mr. Speaker, I move to suspend the rules and pass the bill (H.R. 3100) to amend the National Child Protection Act of 1993 to ensure that businesses and organizations that work with vulnerable populations are able to request background checks for their contractors who work with those populations, as well as for individuals that the businesses or organizations license or certify to provide care for those populations, as amended.",
+    "In 1993, Congress passed the National Child Protection Act, which created a framework for child-serving businesses and organizations to obtain criminal background checks on their employees and volunteers.",
+    "In the Child Protection Improvements Act of 2018, Congress inadvertently complicated the ability of these businesses and organizations to perform background checks on contractors when they rewrote the statute.",
+    "Prior to 2018, ``providers'' were authorized to obtain background checks on those who worked for them, while the Child Protection Improvements Act changed this regime to permit background checks on ``covered individuals.'' The definition of covered individuals does not include independent contractors that a provider may employ.",
+    "For example, HopSkipDrive, which provides transportation services to students and others, employs independent contractor drivers but must rely on school districts to facilitate the background checks on their drivers rather than obtaining them directly themselves.",
+    "This bill would correct this drafting oversight to ensure that all individuals, businesses, and organizations working with vulnerable populations and children can request background checks.",
+    "For many working families, transportation can be a critical factor in ensuring that they have childcare and thereby can stay in the workforce.",
+    "Mr. Speaker, much like the gentleman from Maryland, I also urge my colleagues to support H.R. 3100."
+   ]
+  },
   {
    "date": "2026-11-09",
    "source": "floor",

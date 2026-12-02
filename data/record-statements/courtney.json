@@ -2,12 +2,37 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "courtney",
  "name": "Joe Courtney",
- "built": "2026-11-25",
+ "built": "2026-12-02",
  "counts": {
-  "speeches": 26,
-  "sentences": 179
+  "speeches": 28,
+  "sentences": 186
  },
  "statements": [
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: IMPROVING ACCESS TO WORKERS' COMPENSATION FOR INJURED FEDERAL WORKERS ACT OF 2025",
+   "title": "IMPROVING ACCESS TO WORKERS' COMPENSATION FOR INJURED FEDERAL WORKERS ACT OF 2025",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6351.htm",
+   "sentences": [
+    "This bill is endorsed by the American Association of Nurse Practitioners, the American Academy of Physician Associates, the American Federation of Government Employees, and the National Association of Letter Carriers, as well as a diverse coalition of unions representing other Federal employees, particularly those in sparsely populated parts of the country such as the Federal Wildland Fire Service Association.",
+    "Mr. Speaker, I rise in strong support of S. 3296, the Improving Access to Workers' Compensation for Injured Federal Workers Act.",
+    "Mr. Speaker, I strongly urge my colleagues to vote in favor of S. 3296."
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: MUHAMMAD ALI AMERICAN BOXING REVIVAL ACT OF 2026",
+   "title": "MUHAMMAD ALI AMERICAN BOXING REVIVAL ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6353.htm",
+   "sentences": [
+    "When the bill was debated in the House in March, I raised a number of concerns about the treatment of boxers under this new proposed structure and the absence of protections I believe boxers are owed against coercive contract provisions and antitrust issues that pervade other mixed martial fighting sports.",
+    "Mr. Speaker, I rise in opposition to the Senate amendment to H.R. 4624, the Muhammad Ali American Boxing Revival Act of 2026.",
+    "We will be watching closely on the Education and Labor Committee next Congress in terms of watching how this industry unfolds.",
+    "Again, I will certainly be there along with many of my colleagues in the new majority to make sure that the protections of the people who make this industry work, the actual boxers themselves, are going to be preserved and not degraded by a new business model that is seeking to extract profits from the injuries and risks that these boxers put themselves through."
+   ]
+  },
   {
    "date": "2026-09-14",
    "source": "floor",
