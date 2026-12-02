@@ -45,7 +45,7 @@ test('the monthly log records the grades the profiles show, for every reviewed a
 });
 test('the page scores the same way: its scorer, context and basic profiles come from public/scoring.js',async()=>{
   const app=await fs.readFile(new URL('../public/app.js',import.meta.url),'utf8'),boot=await fs.readFile(new URL('../public/boot.js',import.meta.url),'utf8');
-  assert.match(app,/const SCORER=makeScorer\(DATA,COMMITTEES,COMMITTEE_SECTORS,window\.VOTE_PARTY\);/);
+  assert.match(app,/const SCORER=makeScorer\(DATA,COMMITTEES,COMMITTEE_SECTORS,window\.VOTE_PARTY,\{statePvp:window\.STATE_PVP\}\);/);
   assert.match(app,/const SIX_CTX=sixContext\(\{attendance:window\.ATTENDANCE,getItDone:window\.GET_IT_DONE,across:window\.ACROSS,conflicts:window\.CONFLICTS,ratings:window\.GROUP_RATINGS,questions:QCTX,promises:window\.PROMISES,lobbying:window\.LOBBIED,truth:window\.TRUTH\}\);/);
   // (the Ideology lean comes from the alignment questions: each person's stances are worked out once, before scoring)
   assert.match(app,/const QCTX=\{list:QUESTIONS\.questions,categories:QUESTIONS\.categories\};/);

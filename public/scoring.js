@@ -15,7 +15,9 @@ export function executiveActions(s){
 // Business PACs for the Corporation Compromised Index: the FEC's sponsor type when matched, otherwise this app's sector.
 const BUSINESS_KINDS=new Set(['corporate','trade','cooperative']),NOT_BUSINESS_SECTOR=new Set(['lead','labor','ideo','tribal','other']);
 // tallies: each saved roll call's party totals (public/vote-party.json "votes"), for the business-funder votes part.
-export function makeScorer(data,committees={committees:{},people:{}},sectors={},tallies=null){
+// statePvp (since Dec. 2, 2026): public/state-pvp.json, the scored state bills and each state legislator's actions on them,
+// counted for someone with no actions on scored bills in Congress.
+export function makeScorer(data,committees={committees:{},people:{}},sectors={},tallies=null,{statePvp=null}={}){
   const votes=data.votes.concat(data.hvotes);
   // Working Families First: every bill on file (research.json "bills") with its score, and the scored ones (marks), which each
   // person's votes and sponsorships count on.
@@ -62,7 +64,15 @@ export function makeScorer(data,committees={committees:{},people:{}},sectors={},
   };
   // Their actions on scored bills: votes (newest first, so when two versions of a bill were voted on, the latest vote is
   // the one counted), sponsorships, cosponsorships, a president's signatures, vetoes and orders, and cited statements.
+  const stateMarks=new Map(Object.entries(statePvp?.bills||{}).filter(([,b])=>b.side).map(([k,b])=>[`state:${k}`,{id:`state:${k}`,side:b.side,weight:b.weight,score:b.score}]));
+  const stateActionsOf=s=>{const v=[],sp=[];for(const [k,kind,pos] of statePvp?.people?.[s.id]||[]){if(kind==='vote')v.push({bill:`state:${k}`,pos});else sp.push({bill:`state:${k}`,kind});}
+    return pvpActions(stateMarks,v,sp,[]);};
   const actionsOf=s=>{
+    const fed=federalActionsOf(s);
+    // Someone with nothing on scored bills in Congress: their state legislature's scored bills instead.
+    return fed.length?fed:stateActionsOf(s);
+  };
+  const federalActionsOf=s=>{
     const v=votes.filter(v=>v.pos&&s.id in v.pos).sort((x,y)=>String(y.date).localeCompare(String(x.date))).map(v=>({bill:voteBill(v),pos:v.pos[s.id],ref:v.id}));
     const spons=(s.bills||[]).map((b,i)=>({bill:billKey(b.congress,b.num),kind:'sponsored',ref:`${s.id}:bill:${i}`}))
       .concat((s.cosponsored||[]).map(b=>({bill:b.bill||billKey(b.congress,b.num),kind:'cosponsored'})))
