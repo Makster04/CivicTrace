@@ -4,8 +4,8 @@
  "name": "Jeremy Moss",
  "built": "2026-12-02",
  "counts": {
-  "bills": 2513,
-  "votes": 1497
+  "bills": 2362,
+  "votes": 1399
  },
  "bills": [
   {
@@ -40,19 +40,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SCR16-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0147",
-   "title": "A resolution to designate November 2026 as Military Family Appreciation Month.",
-   "role": "cosponsor",
-   "date": "2026-11-05",
-   "url": "https://legiscan.com/MI/bill/SR0147/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0147-2025"
   },
   {
    "state": "MI",
@@ -132,32 +119,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SB1207-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SCR0016",
-   "title": "A concurrent resolution of tribute offered as a memorial for John Pappageorge, former member of the Michigan Senate and Michigan House of Representatives.",
-   "role": "cosponsor",
-   "date": "2026-10-14",
-   "url": "https://legiscan.com/MI/bill/SCR0016/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SCR0016-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0146",
-   "title": "A resolution of tribute offered as a memorial for John Joseph Henry Schwarz, M.D., former member of the Michigan Senate.",
-   "role": "cosponsor",
-   "date": "2026-10-14",
-   "url": "https://legiscan.com/MI/bill/SR0146/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0146-2025"
   },
   {
    "state": "MI",
@@ -249,45 +210,6 @@
     }
    ],
    "key": "MI-SB433-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0141",
-   "title": "A resolution to urge the federal government to report on the abduction of Ukrainian children by the Russian Federation and assist in their return.",
-   "role": "cosponsor",
-   "date": "2026-10-01",
-   "url": "https://legiscan.com/MI/bill/SR0141/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0141-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0143",
-   "title": "A resolution to commemorate October 4-10, 2026, as Fire Prevention Week.",
-   "role": "cosponsor",
-   "date": "2026-10-01",
-   "url": "https://legiscan.com/MI/bill/SR0143/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0143-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0144",
-   "title": "A resolution to designate September 15-October 15, 2026, as Hispanic Heritage Month.",
-   "role": "cosponsor",
-   "date": "2026-10-01",
-   "url": "https://legiscan.com/MI/bill/SR0144/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0144-2025"
   },
   {
    "state": "MI",
@@ -620,19 +542,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0136",
-   "title": "A resolution to designate September 2026 as Childhood Cancer Awareness Month.",
-   "role": "cosponsor",
-   "date": "2026-09-09",
-   "url": "https://legiscan.com/MI/bill/SR0136/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0136-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "SR 136",
@@ -643,58 +552,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SR136-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0721",
-   "title": "Economic development: commercial redevelopment; commercial redevelopment act; modify. Amends secs. 9, 12a, 16 & 18 of 1978 PA 255 (MCL 207.659 et seq.).",
-   "role": "sponsor",
-   "date": "2026-07-29",
-   "url": "https://legiscan.com/MI/bill/SB0721/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-12-09",
-     "motion": "Senate Third Reading: Passed Roll Call # 328",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-12-10",
-     "motion": "Reported Favorably Without Amendment 12/9/2025",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0721-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0722",
-   "title": "Economic development: commercial redevelopment; commercial rehabilitation act; modify. Amends secs. 2, 6, 7, 14 & 16 of 2005 PA 210 (MCL 207.842 et seq.).",
-   "role": "sponsor",
-   "date": "2026-07-29",
-   "url": "https://legiscan.com/MI/bill/SB0722/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-12-09",
-     "motion": "Senate Third Reading: Passed Roll Call # 329",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-12-10",
-     "motion": "Reported Favorably Without Amendment 12/9/2025",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0722-2025"
   },
   {
    "state": "MI",
@@ -1203,45 +1060,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0135",
-   "title": "A resolution to recognize and celebrate the 250th anniversary of the founding of the United States of America.",
-   "role": "cosponsor",
-   "date": "2026-07-03",
-   "url": "https://legiscan.com/MI/bill/SR0135/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0135-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SCR0014",
-   "title": "A concurrent resolution to approve an extension of the state of energy emergency declared on April 2, 2026.",
-   "role": "cosponsor",
-   "date": "2026-07-01",
-   "url": "https://legiscan.com/MI/bill/SCR0014/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-06-24",
-     "motion": "Senate Third Reading: Roll Call: Roll Call # 153",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-07-03",
-     "motion": "Senate Third Reading: Roll Call: Roll Call # 167",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SCR0014-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "SB 1041",
@@ -1315,26 +1133,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0517",
-   "title": "Education: school districts; requirements for borrowing money and issuing bonds; modify. Amends sec. 1351a of 1976 PA 451 (MCL 380.1351a).",
-   "role": "cosponsor",
-   "date": "2026-06-24",
-   "url": "https://legiscan.com/MI/bill/SB0517/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-06-24",
-     "motion": "Senate Third Reading: Passed Roll Call # 155",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0517-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "SB 1077",
@@ -1385,89 +1183,6 @@
     }
    ],
    "key": "MI-SB517-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SCR0013",
-   "title": "A concurrent resolution of tribute offered as a memorial for R. Robert Geake, former member of the Senate and House of Representatives.",
-   "role": "cosponsor",
-   "date": "2026-06-24",
-   "url": "https://legiscan.com/MI/bill/SCR0013/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SCR0013-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0240",
-   "title": "Elections: local; term of office start date for township officers; modify. Amends secs. 362 & 370 of 1954 PA 116 (MCL 168.362 & 168.370). TIE BAR WITH: HB 4358'25, HB 4359'25, SB 0241'25",
-   "role": "sponsor",
-   "date": "2026-06-23",
-   "url": "https://legiscan.com/MI/bill/SB0240/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-05-06",
-     "motion": "Senate Third Reading: Passed Roll Call # 74",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-04-24",
-     "motion": "Reported Favorably Without Amendment 4/24/2025",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-06-16",
-     "motion": "Senate Third Reading: House Amendment(s) Concurred In Roll Call # 116",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-06-16",
-     "motion": "Senate Third Reading: House Amendment(s) Concurred In Roll Call # 117",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0240-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0241",
-   "title": "Elections: local; term of office for elected officials; modify. Amends 1909 PA 278 (MCL 78.1 - 78.28) by adding sec. 24e. TIE BAR WITH: HB 4358'25, HB 4359'25, SB 0240'25",
-   "role": "sponsor",
-   "date": "2026-06-23",
-   "url": "https://legiscan.com/MI/bill/SB0241/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-05-06",
-     "motion": "Senate Third Reading: Passed Roll Call # 75",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-04-24",
-     "motion": "Reported Favorably Without Amendment 4/24/2025",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-06-16",
-     "motion": "Senate Third Reading: House Amendment(s) Concurred In Roll Call # 118",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0241-2025"
   },
   {
    "state": "MI",
@@ -1568,19 +1283,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0134",
-   "title": "A resolution to recognize June 23-29, 2026, as Grassroots Week.",
-   "role": "cosponsor",
-   "date": "2026-06-23",
-   "url": "https://legiscan.com/MI/bill/SR0134/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0134-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "SR 134",
@@ -1591,126 +1293,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SR134-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0973",
-   "title": "Insurance: health insurers; state-based insurance exchange; provide for. Creates new act. TIE BAR WITH: SB 0977'26",
-   "role": "cosponsor",
-   "date": "2026-06-18",
-   "url": "https://legiscan.com/MI/bill/SB0973/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-06-18",
-     "motion": "Senate Third Reading: Passed Roll Call # 143",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0973-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0974",
-   "title": "Insurance: health insurers; updated references to reflect the enactment of the Michigan health insurance exchange act; provide for. Amends secs. 1261, 1262, 1262a & 1264 of 1956 PA 218 (MCL 500.1261 et seq.). TIE BAR WITH: SB 0973'26",
-   "role": "cosponsor",
-   "date": "2026-06-18",
-   "url": "https://legiscan.com/MI/bill/SB0974/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-06-18",
-     "motion": "Senate Third Reading: Passed Roll Call # 144",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0974-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0975",
-   "title": "Insurance: health benefits; certification for qualified health plan and qualified dental plan; provide for. Amends 1956 PA 218 (MCL 500.100 - 500.8302) by adding sec. 3406mm. TIE BAR WITH: SB 0973'26",
-   "role": "cosponsor",
-   "date": "2026-06-18",
-   "url": "https://legiscan.com/MI/bill/SB0975/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-06-18",
-     "motion": "Senate Third Reading: Passed Roll Call # 145",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0975-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0976",
-   "title": "Insurance: health insurers; health insurance policy; include provision related to Michigan health insurance exchange act. Amends sec. 2212a of 1956 PA 218 (MCL 500.2212a). TIE BAR WITH: SB 0973'26",
-   "role": "cosponsor",
-   "date": "2026-06-18",
-   "url": "https://legiscan.com/MI/bill/SB0976/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-06-18",
-     "motion": "Senate Third Reading: Passed Roll Call # 146",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0976-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0977",
-   "title": "Insurance: reinsurance; innovative waiver for a reinsurance program; provide for. Amends 1956 PA 218 (MCL 500.100 - 500.8302) by adding sec. 3406nn. TIE BAR WITH: SB 0973'26",
-   "role": "cosponsor",
-   "date": "2026-06-18",
-   "url": "https://legiscan.com/MI/bill/SB0977/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-06-18",
-     "motion": "Senate Third Reading: Passed Roll Call # 147",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0977-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0978",
-   "title": "Insurance: health insurers; coverage for emergency refill of prescription medication for up to a 30-day supply; repeal. Amends sec. 3406o of 1956 PA 218 (MCL 500.3406o) & repeals sec. 3406w of 1956 PA 218 (MCL 500.3406w).",
-   "role": "cosponsor",
-   "date": "2026-06-18",
-   "url": "https://legiscan.com/MI/bill/SB0978/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-06-18",
-     "motion": "Senate Third Reading: Passed Roll Call # 148",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0978-2025"
   },
   {
    "state": "MI",
@@ -2007,110 +1589,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0961",
-   "title": "Elections: voters; state voting rights act; create. Creates new act & repeals 1969 PA 161 (MCL 691.1031). TIE BAR WITH: SB 0962'26, SB 0963'26, SB 0964'26",
-   "role": "cosponsor",
-   "date": "2026-06-16",
-   "url": "https://legiscan.com/MI/bill/SB0961/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-05-27",
-     "motion": "Reported Favorably Without Amendment 5/20/2026",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-06-16",
-     "motion": "Senate Third Reading: Passed Roll Call # 121",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0961-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0962",
-   "title": "Elections: other; voting and elections database and institute act; create. Creates new act. TIE BAR WITH: SB 0961'26, SB 0963'26",
-   "role": "sponsor",
-   "date": "2026-06-16",
-   "url": "https://legiscan.com/MI/bill/SB0962/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-05-27",
-     "motion": "Reported Favorably Without Amendment 5/20/2026",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-06-16",
-     "motion": "Senate Third Reading: Passed Roll Call # 122",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0962-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0963",
-   "title": "Elections: voters; language assistance for elections act; create. Creates new act. TIE BAR WITH: SB 0961'26, SB 0962'26",
-   "role": "cosponsor",
-   "date": "2026-06-16",
-   "url": "https://legiscan.com/MI/bill/SB0963/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-05-27",
-     "motion": "Reported Favorably Without Amendment 5/20/2026",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-06-16",
-     "motion": "Senate Third Reading: Passed Roll Call # 123",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0963-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0964",
-   "title": "Elections: voting procedures; voter access and assistance provisions; provide for. Amends secs. 726, 736 & 751 of 1954 PA 116 (MCL 168.726 et seq.); adds secs. 653c, 653d, 653e, 726a & 753a & repeals sec. 579 of 1954 PA 116 (MCL 168.579). TIE BAR WITH: SB 0961'26, SB 0963'26",
-   "role": "cosponsor",
-   "date": "2026-06-16",
-   "url": "https://legiscan.com/MI/bill/SB0964/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-05-27",
-     "motion": "Reported Favorably Without Amendment 5/20/2026",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-06-16",
-     "motion": "Senate Third Reading: Passed Roll Call # 126",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0964-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "SB 961",
@@ -2191,19 +1669,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0128",
-   "title": "A resolution to recognize June 2026 as Lesbian, Gay, Bisexual, Transgender, Queer+ (LGBTQ+) Pride Month.",
-   "role": "sponsor",
-   "date": "2026-06-04",
-   "url": "https://legiscan.com/MI/bill/SR0128/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0128-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "SR 128",
@@ -2217,19 +1682,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0127",
-   "title": "A resolution to commemorate June 2026 as Gun Violence Awareness Month.",
-   "role": "cosponsor",
-   "date": "2026-06-03",
-   "url": "https://legiscan.com/MI/bill/SR0127/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0127-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "SR 127",
@@ -2240,32 +1692,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SR127-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0984",
-   "title": "State management: other; software that accurately reproduces a person's name; require state agencies to use. Amends 1984 PA 431 (MCL 18.1101 - 18.1594) by adding sec. 271.",
-   "role": "cosponsor",
-   "date": "2026-05-20",
-   "url": "https://legiscan.com/MI/bill/SB0984/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0984-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0991",
-   "title": "Trade: consumer goods and services; use of certain algorithms and protected class data to set prices; prohibit. Amends sec. 3 of 1976 PA 331 (MCL 445.903) & adds sec. 3j.",
-   "role": "cosponsor",
-   "date": "2026-05-20",
-   "url": "https://legiscan.com/MI/bill/SB0991/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0991-2025"
   },
   {
    "state": "MI",
@@ -2388,32 +1814,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0119",
-   "title": "A resolution to designate May 2026 as Pure Michigan Month.",
-   "role": "cosponsor",
-   "date": "2026-05-12",
-   "url": "https://legiscan.com/MI/bill/SR0119/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0119-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0120",
-   "title": "A resolution to commemorate May 8, 2026, as Child Care Provider Appreciation Day.",
-   "role": "cosponsor",
-   "date": "2026-05-12",
-   "url": "https://legiscan.com/MI/bill/SR0120/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0120-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "SR 119",
@@ -2440,32 +1840,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0945",
-   "title": "State management: funds; interest earned from money in the countercyclical budget and economic stabilization fund; deposit into the child care payment fund. Amends sec. 351 of 1984 PA 431 (MCL 18.1351). TIE BAR WITH: SB 0946'26",
-   "role": "cosponsor",
-   "date": "2026-05-07",
-   "url": "https://legiscan.com/MI/bill/SB0945/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0945-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0946",
-   "title": "Children: child care; child care provider funding program; create. Amends 1973 PA 116 (MCL 722.111 - 722.128) by adding sec. 13b. TIE BAR WITH: SB 0945'26",
-   "role": "cosponsor",
-   "date": "2026-05-07",
-   "url": "https://legiscan.com/MI/bill/SB0946/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0946-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "SB 945",
@@ -2489,46 +1863,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SB946-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0559",
-   "title": "State management: funds; revenue sharing trust fund; create. Amends 2000 PA 489 (MCL 12.251 - 12.262) by adding secs. 11a & 11b. TIE BAR WITH: SB 0561'25, SB 0912'26",
-   "role": "sponsor",
-   "date": "2026-04-30",
-   "url": "https://legiscan.com/MI/bill/SB0559/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-04-30",
-     "motion": "Senate Third Reading: Passed Roll Call # 83",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0559-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0561",
-   "title": "Sales tax: distribution; distribution of sales tax revenue for the revenue sharing trust fund; provide for. Amends sec. 25 of 1933 PA 167 (MCL 205.75). TIE BAR WITH: SB 0559'25, SB 0912'26",
-   "role": "cosponsor",
-   "date": "2026-04-30",
-   "url": "https://legiscan.com/MI/bill/SB0561/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-04-30",
-     "motion": "Senate Third Reading: Passed Roll Call # 84",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0561-2025"
   },
   {
    "state": "MI",
@@ -2572,45 +1906,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0116",
-   "title": "A resolution to recognize May 1, 2026, as International Workers’ Day.",
-   "role": "cosponsor",
-   "date": "2026-04-30",
-   "url": "https://legiscan.com/MI/bill/SR0116/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0116-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0117",
-   "title": "A resolution to commemorate the 75th anniversary of the Michigan Association of Retired School Personnel (MARSP).",
-   "role": "cosponsor",
-   "date": "2026-04-30",
-   "url": "https://legiscan.com/MI/bill/SR0117/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0117-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0118",
-   "title": "A resolution to commemorate April 20-26, 2026, as Black April Memorial Week.",
-   "role": "cosponsor",
-   "date": "2026-04-30",
-   "url": "https://legiscan.com/MI/bill/SR0118/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0118-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "SR 116",
@@ -2650,19 +1945,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0115",
-   "title": "A resolution to recognize April 29, 2026, as End Jew-Hatred Day.",
-   "role": "cosponsor",
-   "date": "2026-04-29",
-   "url": "https://legiscan.com/MI/bill/SR0115/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0115-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "SR 115",
@@ -2673,32 +1955,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SR115-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0922",
-   "title": "Insurance: health insurers; coverage for the treatment of infertility; require. Amends 1956 PA 218 (MCL 500.100 - 500.8302) by adding sec. 3406cc.",
-   "role": "cosponsor",
-   "date": "2026-04-23",
-   "url": "https://legiscan.com/MI/bill/SB0922/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0922-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0929",
-   "title": "Local government: other; local financial stability and choice act; repeal. Repeals 2012 PA 436 (MCL 141.1541 - 141.1575).",
-   "role": "cosponsor",
-   "date": "2026-04-23",
-   "url": "https://legiscan.com/MI/bill/SB0929/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0929-2025"
   },
   {
    "state": "MI",
@@ -2728,26 +1984,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0481",
-   "title": "Housing: public accommodations; information with human trafficking hotline; require hotels and motels to post. Amends secs. 2 & 3 of 2016 PA 62 (MCL 752.1032 & 752.1033).",
-   "role": "cosponsor",
-   "date": "2026-04-22",
-   "url": "https://legiscan.com/MI/bill/SB0481/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-04-22",
-     "motion": "Senate Third Reading: Passed Roll Call # 60",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0481-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "SB 481",
@@ -2765,32 +2001,6 @@
     }
    ],
    "key": "MI-SB481-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0112",
-   "title": "A resolution to designate April 19-26, 2026, as Infertility Awareness Week.",
-   "role": "cosponsor",
-   "date": "2026-04-22",
-   "url": "https://legiscan.com/MI/bill/SR0112/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0112-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0113",
-   "title": "A resolution to designate May 2026 as Amyotrophic Lateral Sclerosis (ALS) Month.",
-   "role": "cosponsor",
-   "date": "2026-04-22",
-   "url": "https://legiscan.com/MI/bill/SR0113/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0113-2025"
   },
   {
    "state": "MI",
@@ -2860,19 +2070,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0111",
-   "title": "A resolution to urge certain actions related to business with Taiwan.",
-   "role": "cosponsor",
-   "date": "2026-04-21",
-   "url": "https://legiscan.com/MI/bill/SR0111/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0111-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "SR 111",
@@ -2886,19 +2083,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0109",
-   "title": "A resolution to designate April 2026 as Community College Month.",
-   "role": "cosponsor",
-   "date": "2026-04-16",
-   "url": "https://legiscan.com/MI/bill/SR0109/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0109-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "SR 109",
@@ -2909,58 +2093,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SR109-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0296",
-   "title": "Health facilities: hospitals; mandatory overtime for nurses; prohibit except under certain circumstances. Amends 1978 PA 368 (MCL 333.1101 - 333.25211) by adding sec. 21526. TIE BAR WITH: SB 0297'25",
-   "role": "cosponsor",
-   "date": "2026-04-15",
-   "url": "https://legiscan.com/MI/bill/SB0296/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-03-24",
-     "motion": "Reported Favorably With Substitute S-1 3/19/2026",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-04-15",
-     "motion": "Senate Third Reading: Passed Roll Call # 52",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0296-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0297",
-   "title": "Health facilities: hospitals; mandatory overtime for nurses; prohibit except under certain circumstances. Amends sec. 20165 of 1978 PA 368 (MCL 333.20165) & adds sec. 17233. TIE BAR WITH: SB 0296'25",
-   "role": "cosponsor",
-   "date": "2026-04-15",
-   "url": "https://legiscan.com/MI/bill/SB0297/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-03-24",
-     "motion": "Reported Favorably Without Amendment 3/19/2026",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-04-15",
-     "motion": "Senate Third Reading: Passed Roll Call # 53",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0297-2025"
   },
   {
    "state": "MI",
@@ -3004,32 +2136,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0106",
-   "title": "A resolution to designate April 2026 as Autism Acceptance Month.",
-   "role": "cosponsor",
-   "date": "2026-04-15",
-   "url": "https://legiscan.com/MI/bill/SR0106/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0106-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0107",
-   "title": "A resolution to commemorate April 11-17, 2026, as Black Maternal Health Week.",
-   "role": "cosponsor",
-   "date": "2026-04-15",
-   "url": "https://legiscan.com/MI/bill/SR0107/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0107-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "SR 106",
@@ -3056,19 +2162,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0105",
-   "title": "A resolution to recognize April 13-14, 2026, as Holocaust Remembrance Day.",
-   "role": "sponsor",
-   "date": "2026-04-14",
-   "url": "https://legiscan.com/MI/bill/SR0105/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0105-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "SR 105",
@@ -3079,19 +2172,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SR105-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0890",
-   "title": "Public utilities: other; fees for certain payment transactions; limit. Amends sec. 10p of 1939 PA 3 (MCL 460.10p).",
-   "role": "cosponsor",
-   "date": "2026-03-26",
-   "url": "https://legiscan.com/MI/bill/SB0890/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0890-2025"
   },
   {
    "state": "MI",
@@ -3164,123 +2244,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SR86-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0814",
-   "title": "Public employees and officers: other; due date for public officer financial disclosure report; modify. Amends sec. 5 of 2023 PA 281 (MCL 15.705).",
-   "role": "sponsor",
-   "date": "2026-03-18",
-   "url": "https://legiscan.com/MI/bill/SB0814/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-03-12",
-     "motion": "Reported Favorably Without Amendment 3/11/2026",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-03-18",
-     "motion": "Senate Third Reading: Passed Roll Call # 42",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0814-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0815",
-   "title": "Public employees and officers: other; due date for candidate for office financial disclosure report; modify. Amends sec. 5 of 2023 PA 282 (MCL 169.305).",
-   "role": "cosponsor",
-   "date": "2026-03-18",
-   "url": "https://legiscan.com/MI/bill/SB0815/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-03-12",
-     "motion": "Reported Favorably With Substitute S-1 3/11/2026",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-03-18",
-     "motion": "Senate Third Reading: Passed Roll Call # 43",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0815-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0849",
-   "title": "Weapons: other; gun-free zones; expand to include all buildings owned or leased by this state. Amends sec. 234d of 1931 PA 328 (MCL 750.234d).",
-   "role": "cosponsor",
-   "date": "2026-03-18",
-   "url": "https://legiscan.com/MI/bill/SB0849/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0849-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0850",
-   "title": "Weapons: concealed; weapon-free zones; include all buildings owned or leased by this state. Amends sec. 5o of 1927 PA 372 (MCL 28.425o).",
-   "role": "cosponsor",
-   "date": "2026-03-18",
-   "url": "https://legiscan.com/MI/bill/SB0850/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0850-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0851",
-   "title": "Weapons: ammunition; sale, production, or possession of high-capacity magazines; prohibit. Amends 1931 PA 328 (MCL 750.1 - 750.568) by adding sec. 224g.",
-   "role": "sponsor",
-   "date": "2026-03-18",
-   "url": "https://legiscan.com/MI/bill/SB0851/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0851-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0852",
-   "title": "Weapons: other; local units of government imposing certain restrictions on firearms; allow. Amends sec. 3 of 1990 PA 319 (MCL 123.1103).",
-   "role": "cosponsor",
-   "date": "2026-03-18",
-   "url": "https://legiscan.com/MI/bill/SB0852/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0852-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0853",
-   "title": "Occupations: business licensing and registration; license to sell firearms at retail; provide for. Amends 1927 PA 372 (MCL 28.421 - 28.435) by adding sec. 12c. TIE BAR WITH: SB 0854'26",
-   "role": "cosponsor",
-   "date": "2026-03-18",
-   "url": "https://legiscan.com/MI/bill/SB0853/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0853-2025"
   },
   {
    "state": "MI",
@@ -3396,19 +2359,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0102",
-   "title": "A resolution of tribute offered as a memorial for Joel Gougeon, former member of the Michigan Senate.",
-   "role": "cosponsor",
-   "date": "2026-03-18",
-   "url": "https://legiscan.com/MI/bill/SR0102/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0102-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "SR 102",
@@ -3437,106 +2387,6 @@
    "state": "MI",
    "session": "103rd Legislature",
    "year": "2025",
-   "identifier": "SB0449",
-   "title": "Health facilities: hospitals; hospital financial assistance act; enact. Creates new act.",
-   "role": "cosponsor",
-   "date": "2026-03-11",
-   "url": "https://legiscan.com/MI/bill/SB0449/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-03-11",
-     "motion": "Senate Third Reading: Passed Roll Call # 24",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0449-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0450",
-   "title": "Health facilities: hospitals; certain hospital financial assistance policies; make subject to the hospital financial assistance act. Amends sec. 17 of 1913 PA 350 (MCL 331.167). TIE BAR WITH: SB 0449'25",
-   "role": "cosponsor",
-   "date": "2026-03-11",
-   "url": "https://legiscan.com/MI/bill/SB0450/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-03-11",
-     "motion": "Senate Third Reading: Passed Roll Call # 25",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0450-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0451",
-   "title": "Consumer credit: credit reports and reporting agencies; collection and reporting of medical debt information; regulate. Creates new act.",
-   "role": "cosponsor",
-   "date": "2026-03-11",
-   "url": "https://legiscan.com/MI/bill/SB0451/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-03-11",
-     "motion": "Senate Third Reading: Passed Roll Call # 26",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0451-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0701",
-   "title": "Consumer credit: interest rates; maximum interest rate allowed for medical debt; modify. Amends sec. 3 of 1976 PA 331 (MCL 445.903). TIE BAR WITH: SB 0702'25",
-   "role": "cosponsor",
-   "date": "2026-03-11",
-   "url": "https://legiscan.com/MI/bill/SB0701/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-03-11",
-     "motion": "Senate Third Reading: Passed Roll Call # 27",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0701-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0702",
-   "title": "Civil procedure: foreclosure; foreclosure or garnishment of wages for medical debt; prohibit. Creates new act. TIE BAR WITH: SB 0701'25",
-   "role": "cosponsor",
-   "date": "2026-03-11",
-   "url": "https://legiscan.com/MI/bill/SB0702/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-03-11",
-     "motion": "Senate Third Reading: Passed Roll Call # 28",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0702-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
    "identifier": "SCR0012",
    "title": "A concurrent resolution of tribute offered as a memorial for Bruce Patterson, former member of the Michigan Senate and Michigan House of Representatives.",
    "role": "cosponsor",
@@ -3558,26 +2408,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SB801-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0492",
-   "title": "Education: students; guidelines for unenrolling students; provide for. Amends sec. 1135 of 1976 PA 451 (MCL 380.1135).",
-   "role": "sponsor",
-   "date": "2026-03-05",
-   "url": "https://legiscan.com/MI/bill/SB0492/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-03-04",
-     "motion": "Senate Third Reading: Passed Roll Call # 18",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0492-2025"
   },
   {
    "state": "MI",
@@ -3627,32 +2457,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0801",
-   "title": "Criminal procedure: search and seizure; protections against unlawful search and seizure; provide for. Amends sec. 15d, ch. IV of 1927 PA 175 (MCL 765.15d) & adds sec. 1h to ch. IV.",
-   "role": "cosponsor",
-   "date": "2026-02-26",
-   "url": "https://legiscan.com/MI/bill/SB0801/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0801-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0805",
-   "title": "Health facilities: other; licensure of freestanding hyperbaric oxygen therapy facilities; provide for. Amends 1978 PA 368 (MCL 333.1101 - 333.25211) by adding secs. 21211, 21213, 21215, 21217, 21219, 21221, 21223, 21227 & 21231 to pt. 212. TIE BAR WITH: SB 0803'26, SB 0804'26, SB 0806'26",
-   "role": "sponsor",
-   "date": "2026-02-26",
-   "url": "https://legiscan.com/MI/bill/SB0805/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0805-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "SB 805",
@@ -3663,32 +2467,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SB805-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0794",
-   "title": "Housing: landlord and tenants; use of certain software to share pricing information and set rent rates; prohibit. Amends title & sec. 1 of 1972 PA 348 (MCL 554.601) & adds sec. 1e.",
-   "role": "cosponsor",
-   "date": "2026-02-19",
-   "url": "https://legiscan.com/MI/bill/SB0794/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0794-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0795",
-   "title": "Housing: landlord and tenants; reporting of rental payments to credit bureaus; provide for. Amends 1972 PA 348 (MCL 554.601 - 554.616) by adding sec. 1e.",
-   "role": "cosponsor",
-   "date": "2026-02-19",
-   "url": "https://legiscan.com/MI/bill/SB0795/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0795-2025"
   },
   {
    "state": "MI",
@@ -3767,32 +2545,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SB549-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0095",
-   "title": "A resolution to recognize February 11, 2026, as the United Auto Workers’ (UAW) White Shirt Day.",
-   "role": "cosponsor",
-   "date": "2026-02-11",
-   "url": "https://legiscan.com/MI/bill/SR0095/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0095-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0096",
-   "title": "A resolution to recognize February 2026 as Black History Month.",
-   "role": "cosponsor",
-   "date": "2026-02-11",
-   "url": "https://legiscan.com/MI/bill/SR0096/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0096-2025"
   },
   {
    "state": "MI",
@@ -3924,106 +2676,6 @@
    "state": "MI",
    "session": "103rd Legislature",
    "year": "2025",
-   "identifier": "SB0351",
-   "title": "Consumer protection: marketing and advertising; telephone solicitation act; create. Creates new act. TIE BAR WITH: SB 0352'25, SB 0353'25, SB 0354'25, SB 0355'25",
-   "role": "cosponsor",
-   "date": "2026-01-29",
-   "url": "https://legiscan.com/MI/bill/SB0351/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-01-29",
-     "motion": "Senate Third Reading: Passed Roll Call # 9",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0351-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0352",
-   "title": "Civil procedure: costs and fees; filing fees for attorney general in enforcing the telephone solicitation act; prohibit. Amends sec. 2529 of 1961 PA 236 (MCL 600.2529). TIE BAR WITH: SB 0351'25",
-   "role": "cosponsor",
-   "date": "2026-01-29",
-   "url": "https://legiscan.com/MI/bill/SB0352/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-01-29",
-     "motion": "Senate Third Reading: Passed Roll Call # 10",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0352-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0353",
-   "title": "Consumer protection: solicitations; unfair trade practices; revise practices relating to deceptive telephone solicitations. Amends sec. 3 of 1976 PA 331 (MCL 445.903). TIE BAR WITH: SB 0351'25",
-   "role": "sponsor",
-   "date": "2026-01-29",
-   "url": "https://legiscan.com/MI/bill/SB0353/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-01-29",
-     "motion": "Senate Third Reading: Passed Roll Call # 11",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0353-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0354",
-   "title": "Consumer protection: solicitations; provisions relating to the regulation of home solicitations and telephone solicitations; remove telephone solicitations. Amends title & secs. 1 & 3 of 1971 PA 227 (MCL 445.111 & 445.113) & repeals secs. 1a - 1e of 1971 PA 227 (MCL 445.111a - 445.111e). TIE BAR WITH: SB 0351'25",
-   "role": "cosponsor",
-   "date": "2026-01-29",
-   "url": "https://legiscan.com/MI/bill/SB0354/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-01-29",
-     "motion": "Senate Third Reading: Passed Roll Call # 12",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0354-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0355",
-   "title": "Communications: telecommunications; provisions relating to telephone solicitations: repeal. Repeals 1913 PA 206 (MCL 484.125). TIE BAR WITH: SB 0351'25",
-   "role": "cosponsor",
-   "date": "2026-01-29",
-   "url": "https://legiscan.com/MI/bill/SB0355/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-01-29",
-     "motion": "Senate Third Reading: Passed Roll Call # 13",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0355-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
    "identifier": "SR0092",
    "title": "A resolution urging the United States Congress to restore and strengthen oversight and accountability mechanisms for United States Immigration and Customs Enforcement and the United States Department of Homeland Security in light of recent events nationwide.",
    "role": "cosponsor",
@@ -4108,19 +2760,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0091",
-   "title": "A resolution to recognize January 2026 as Muslim American Heritage Month.",
-   "role": "cosponsor",
-   "date": "2026-01-28",
-   "url": "https://legiscan.com/MI/bill/SR0091/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0091-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "SR 91",
@@ -4131,51 +2770,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SR91-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0768",
-   "title": "Energy: other; utility filing a rate case earlier than 3 years after the utility’s last rate case: prohibit. Amends sec. 6a of 1939 PA 3 (MCL 460.6a).",
-   "role": "cosponsor",
-   "date": "2026-01-15",
-   "url": "https://legiscan.com/MI/bill/SB0768/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0768-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0096",
-   "title": "Construction: other; installation of temporary locking devices or systems in child care centers; allow. Amends sec. 28 of 1972 PA 230 (MCL 125.1528) & adds sec. 4i. TIE BAR WITH: SB 0097'25, SB 0098'25",
-   "role": "sponsor",
-   "date": "2025-12-23",
-   "url": "https://legiscan.com/MI/bill/SB0096/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-26",
-     "motion": "Reported Favorably Without Amendment 2/27/2025",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-03-13",
-     "motion": "Senate Third Reading: Passed Roll Call # 21",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-12-18",
-     "motion": "Senate Third Reading: Roll Call: Roll Call # 363",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0096-2025"
   },
   {
    "state": "MI",
@@ -4208,32 +2802,6 @@
     }
    ],
    "key": "MI-SB0097-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0098",
-   "title": "Construction: other; installation of temporary locking devices or systems in child care centers; allow. Amends 1973 PA 116 (MCL 722.111 - 722.128) by adding sec. 3m. TIE BAR WITH: SB 0096'25, SB 0097'25",
-   "role": "cosponsor",
-   "date": "2025-12-23",
-   "url": "https://legiscan.com/MI/bill/SB0098/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-26",
-     "motion": "Reported Favorably Without Amendment 2/27/2025",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-03-13",
-     "motion": "Senate Third Reading: Passed Roll Call # 23",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0098-2025"
   },
   {
    "state": "MI",
@@ -4352,130 +2920,6 @@
     }
    ],
    "key": "MI-SB690-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0483",
-   "title": "Health: other; palliative care advisory task force; create. Amends 1978 PA 368 (MCL 333.1101 - 333.25211) by adding sec. 2220.",
-   "role": "cosponsor",
-   "date": "2025-12-17",
-   "url": "https://legiscan.com/MI/bill/SB0483/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-12-16",
-     "motion": "Senate Third Reading: Passed Roll Call # 338",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0483-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0599",
-   "title": "Industrial Hemp: licenses; licensing and regulations for processing, brokering, and marketing industrial hemp, supplying industrial hemp seed, and engaging in wholesale of industrial hemp products; create. Creates new act & repeals 2014 PA 547 (MCL 286.841 - 286.859). TIE BAR WITH: SB 0600'25, SB 0601'25, SB 0602'25",
-   "role": "cosponsor",
-   "date": "2025-12-17",
-   "url": "https://legiscan.com/MI/bill/SB0599/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-12-02",
-     "motion": "Reported Favorably With Substitute S-2 11/13/2025",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-12-16",
-     "motion": "Senate Third Reading: Passed Roll Call # 339",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0599-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0600",
-   "title": "Marihuana: other; cross-references to industrial hemp research and development act within the medical marihuana facilities licensing act; amend. Amends title & secs. 102, 206, 502 & 505 of 2016 PA 281 (MCL 333.27102 et seq.). TIE BAR WITH: SB 0599'25",
-   "role": "cosponsor",
-   "date": "2025-12-17",
-   "url": "https://legiscan.com/MI/bill/SB0600/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-12-02",
-     "motion": "Reported Favorably Without Amendment 11/13/2025",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-12-16",
-     "motion": "Senate Third Reading: Passed Roll Call # 340",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0600-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0601",
-   "title": "Industrial Hemp: other; cross-references to industrial hemp research and development act within the industrial hemp growers act; amend. Amends secs. 103, 211, 303 & 307 of 2020 PA 220 (MCL 333.29103 et seq.). TIE BAR WITH: SB 0599'25",
-   "role": "cosponsor",
-   "date": "2025-12-17",
-   "url": "https://legiscan.com/MI/bill/SB0601/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-12-02",
-     "motion": "Reported Favorably With Substitute S-1 11/13/2025",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-12-16",
-     "motion": "Senate Third Reading: Passed Roll Call # 341",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0601-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0602",
-   "title": "Marihuana: other; references to and regulation of industrial hemp under the Michigan Regulation and Taxation of Marihuana Act; amend. Amends secs. 3 & 8 of 2018 IL 1 (MCL 333.27953 & 333.27958). TIE BAR WITH: SB 0599'25",
-   "role": "cosponsor",
-   "date": "2025-12-17",
-   "url": "https://legiscan.com/MI/bill/SB0602/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-12-02",
-     "motion": "Reported Favorably Without Amendment 11/13/2025",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-12-16",
-     "motion": "Senate Third Reading: Passed By 3/4 Vote Roll Call # 342",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0602-2025"
   },
   {
    "state": "MI",
@@ -4651,19 +3095,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SCR0010",
-   "title": "A concurrent resolution of tribute offered as a memorial for Donald Koivisto, former member of the Michigan Senate and Michigan House of Representatives.",
-   "role": "cosponsor",
-   "date": "2025-12-16",
-   "url": "https://legiscan.com/MI/bill/SCR0010/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SCR0010-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "SCR 10",
@@ -4687,58 +3118,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SB539-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0213",
-   "title": "Economic development: other; strategic advisory board; create, and provide for the development of strategic plans. Amends title of 1984 PA 270 (MCL 125.2001 - 125.2094) & adds sec. 9c. TIE BAR WITH: SB 0214'25",
-   "role": "cosponsor",
-   "date": "2025-12-10",
-   "url": "https://legiscan.com/MI/bill/SB0213/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-05-08",
-     "motion": "Reported Favorably With Substitute S-1 5/7/2025",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-12-09",
-     "motion": "Senate Third Reading: Passed Roll Call # 333",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0213-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0214",
-   "title": "Economic development: other; strategic advisory board; create, and provide for the development of strategic plans. Amends 1984 PA 270 (MCL 125.2001 - 125.2094) by adding secs. 9a & 9b. TIE BAR WITH: SB 0213'25",
-   "role": "cosponsor",
-   "date": "2025-12-10",
-   "url": "https://legiscan.com/MI/bill/SB0214/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-05-08",
-     "motion": "Reported Favorably With Substitute S-3 5/7/2025",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-12-09",
-     "motion": "Senate Third Reading: Passed Roll Call # 334",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0214-2025"
   },
   {
    "state": "MI",
@@ -4974,58 +3353,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0530",
-   "title": "Elections: petitions; petition circulator to provide or read the summary of the purpose of the petition to the petition signer; require. Amends 1954 PA 116 (MCL 168.1 - 168.992) by adding sec. 482g.",
-   "role": "sponsor",
-   "date": "2025-11-13",
-   "url": "https://legiscan.com/MI/bill/SB0530/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-09-11",
-     "motion": "Reported Favorably Without Amendment 9/10/2025",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-11-13",
-     "motion": "Senate Third Reading: Passed Roll Call # 295",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0530-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0531",
-   "title": "Elections: petitions; process for counting duplicate petition signatures; provide for, and eliminate penalties. Amends secs. 482, 590h, 685, 957 & 958 of 1954 PA 116 (MCL 168.482 et seq.) & adds secs. 482f & 547.",
-   "role": "cosponsor",
-   "date": "2025-11-13",
-   "url": "https://legiscan.com/MI/bill/SB0531/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-09-11",
-     "motion": "Reported Favorably With Substitute S-1 9/10/2025",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-11-13",
-     "motion": "Senate Third Reading: Passed Roll Call # 296",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0531-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "SB 530",
@@ -5076,19 +3403,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "MI-SCR0008-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0086",
-   "title": "A resolution to urge the United States Congress to pass legislation to require immigration officers to display visible identification, prohibit immigration officers from covering their faces, and limit immigration enforcement actions in sensitive locations.",
-   "role": "cosponsor",
-   "date": "2025-11-12",
-   "url": "https://legiscan.com/MI/bill/SR0086/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0086-2025"
   },
   {
    "state": "MI",
@@ -5237,19 +3551,6 @@
    "state": "MI",
    "session": "103rd Legislature",
    "year": "2025",
-   "identifier": "SCR0007",
-   "title": "A concurrent resolution to urge the Trump Administration and the United States Department of Agriculture (USDA) to immediately release Supplemental Nutrition Assistance Program funding.",
-   "role": "cosponsor",
-   "date": "2025-10-30",
-   "url": "https://legiscan.com/MI/bill/SCR0007/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SCR0007-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
    "identifier": "SB 423",
    "title": "Property tax: delinquent taxes; sunsets on certain delinquent tax payment reduction and foreclosure avoidance programs; eliminate. Amends sec. 78g & 78q of 1893 PA 206 (MCL 211.78g & 211.78q).",
    "role": null,
@@ -5265,19 +3566,6 @@
     }
    ],
    "key": "MI-SB423-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0084",
-   "title": "A resolution to commemorate the 50th anniversary of the sinking of the S.S. Edmund Fitzgerald.",
-   "role": "cosponsor",
-   "date": "2025-10-29",
-   "url": "https://legiscan.com/MI/bill/SR0084/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0084-2025"
   },
   {
    "state": "MI",
@@ -5329,19 +3617,6 @@
    "state": "MI",
    "session": "103rd Legislature",
    "year": "2025",
-   "identifier": "SCR0006",
-   "title": "A concurrent resolution of tribute offered as a memorial for Virgil Clark Smith, former member of the Michigan Senate and Michigan House of Representatives.",
-   "role": "cosponsor",
-   "date": "2025-10-22",
-   "url": "https://legiscan.com/MI/bill/SCR0006/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SCR0006-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
    "identifier": "SB 456",
    "title": "Law enforcement: reports; notification of the public through wireless devices of a missing senior or vulnerable adult; provide for. Amends title & sec. 5 of 2012 PA 176 (MCL 28.715).",
    "role": null,
@@ -5360,19 +3635,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0080",
-   "title": "A resolution to recognize the historic, cultural, and religious significance of the festival of Diwali.",
-   "role": "cosponsor",
-   "date": "2025-10-21",
-   "url": "https://legiscan.com/MI/bill/SR0080/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0080-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "SR 80",
@@ -5383,19 +3645,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SR80-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0607",
-   "title": "Health: screening; newborn hearing screening for congenital cytomegalovirus; require. Amends sec. 5431 of 1978 PA 368 (MCL 333.5431) & adds sec. 5433.",
-   "role": "sponsor",
-   "date": "2025-10-16",
-   "url": "https://legiscan.com/MI/bill/SB0607/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0607-2025"
   },
   {
    "state": "MI",
@@ -5442,19 +3691,6 @@
     }
    ],
    "key": "MI-HB4951-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0597",
-   "title": "Marihuana: licenses; number of marihuana retailer licenses; place limit on. Amends secs. 7, 8, 9 & 9a of 2018 IL 1 (MCL 333.27957 et seq.) & adds sec. 9b.",
-   "role": "cosponsor",
-   "date": "2025-10-02",
-   "url": "https://legiscan.com/MI/bill/SB0597/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0597-2025"
   },
   {
    "state": "MI",
@@ -5525,97 +3761,6 @@
    "state": "MI",
    "session": "103rd Legislature",
    "year": "2025",
-   "identifier": "SB0543",
-   "title": "Insurance: other; penalties for violations of the insurance code; increase. Amends secs. 150 & 2038 of 1956 PA 218 (MCL 500.150 & 500.2038).",
-   "role": "cosponsor",
-   "date": "2025-09-17",
-   "url": "https://legiscan.com/MI/bill/SB0543/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0543-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0544",
-   "title": "Insurance: other; post-claim underwriting; prohibit. Amends sec. 2026 of 1956 PA 218 (MCL 500.2026).",
-   "role": "cosponsor",
-   "date": "2025-09-17",
-   "url": "https://legiscan.com/MI/bill/SB0544/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0544-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0545",
-   "title": "Insurance: other; underwriting transparency; provide for. Amends 1956 PA 218 (MCL 500.100 - 500.8302) by adding sec. 2229.",
-   "role": "cosponsor",
-   "date": "2025-09-17",
-   "url": "https://legiscan.com/MI/bill/SB0545/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0545-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0546",
-   "title": "Insurance: other; penalties for late payment of claims; increase. Amends secs. 2006 & 3142 of 1956 PA 218 (MCL 500.2006 & 500.3142).",
-   "role": "cosponsor",
-   "date": "2025-09-17",
-   "url": "https://legiscan.com/MI/bill/SB0546/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0546-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0547",
-   "title": "Insurance: no-fault; utilization reviews; require compliance with decision on appeal. Amends sec. 3157a of 1956 PA 218 (MCL 500.3157a).",
-   "role": "cosponsor",
-   "date": "2025-09-17",
-   "url": "https://legiscan.com/MI/bill/SB0547/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0547-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0548",
-   "title": "Insurance: other; market conduct exams; require insurers to pay for. Amends 1956 PA 218 (MCL 500.100 - 500.8302) by adding ch. 4A.",
-   "role": "cosponsor",
-   "date": "2025-09-17",
-   "url": "https://legiscan.com/MI/bill/SB0548/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0548-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0549",
-   "title": "Insurance: other; data security enforcement; modify. Amends secs. 553, 561 & 563 of 1956 PA 218 (MCL 500.553 et seq.) & adds secs. 564 & 564a.",
-   "role": "cosponsor",
-   "date": "2025-09-17",
-   "url": "https://legiscan.com/MI/bill/SB0549/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0549-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
    "identifier": "SB0550",
    "title": "Insurance: automobile; manuals of rules; provide requirements for. Amends secs. 2021, 2106, 2108, 2112, 2458 & 2652 of 1956 PA 218 (MCL 500.2021 et seq.).",
    "role": "sponsor",
@@ -5637,32 +3782,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "MI-SR0070-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0539",
-   "title": "Consumer protection: other; do-not-sell list for firearms; create. Amends secs. 1 & 2 of 1927 PA 372 (MCL 28.421 & 28.422) & adds sec. 12c.",
-   "role": "cosponsor",
-   "date": "2025-09-11",
-   "url": "https://legiscan.com/MI/bill/SB0539/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0539-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0066",
-   "title": "A resolution to designate September 2025 as Suicide Prevention Month.",
-   "role": "cosponsor",
-   "date": "2025-09-10",
-   "url": "https://legiscan.com/MI/bill/SR0066/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0066-2025"
   },
   {
    "state": "MI",
@@ -5694,26 +3813,6 @@
    "state": "MI",
    "session": "103rd Legislature",
    "year": "2025",
-   "identifier": "SB0526",
-   "title": "Watercraft: other; local ordinance; modify procedure for approval of. Amends secs. 80110 & 80112 of 1994 PA 451 (MCL 324.80110 & 324.80112).",
-   "role": "sponsor",
-   "date": "2025-09-04",
-   "url": "https://legiscan.com/MI/bill/SB0526/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-09-30",
-     "motion": "Reported Favorably Without Amendment 9/22/2026",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0526-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
    "identifier": "SB 396",
    "title": "Environmental protection: air pollution; regulation of carbon sequestration; provide for. Amends secs. 502 & 1301 of 1994 PA 451 (MCL 324.502 & 324.1301); adds sec. 52509 & subch. 6 to ch. 3 of art. III. TIE BAR WITH: SB 0394'25, SB 0395'25",
    "role": null,
@@ -5729,45 +3828,6 @@
     }
    ],
    "key": "MI-SB396-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0508",
-   "title": "Law enforcement: other; immigration enforcement at certain locations; prohibit in certain circumstances. Creates new act.",
-   "role": "cosponsor",
-   "date": "2025-08-26",
-   "url": "https://legiscan.com/MI/bill/SB0508/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0508-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0509",
-   "title": "Civil rights: public records; disclosure of certain information without a warrant; prohibit. Creates new act.",
-   "role": "cosponsor",
-   "date": "2025-08-26",
-   "url": "https://legiscan.com/MI/bill/SB0509/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0509-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0510",
-   "title": "Law enforcement: other; use of certain masks or disguises by law enforcement; prohibit in certain circumstances and require certain uniforms. Amends 1931 PA 328 (MCL 750.1 - 750.568) by adding sec. 396a.",
-   "role": "sponsor",
-   "date": "2025-08-26",
-   "url": "https://legiscan.com/MI/bill/SB0510/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0510-2025"
   },
   {
    "state": "MI",
@@ -5950,19 +4010,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0058",
-   "title": "A resolution to commemorate the 250th anniversary of the United States (U.S.) Army.",
-   "role": "cosponsor",
-   "date": "2025-06-12",
-   "url": "https://legiscan.com/MI/bill/SR0058/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0058-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "SR 58",
@@ -5973,71 +4020,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SR58-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0157",
-   "title": "Cemeteries and funerals: other; pet cemetery regulation act; create. Creates new act.",
-   "role": "cosponsor",
-   "date": "2025-06-10",
-   "url": "https://legiscan.com/MI/bill/SB0157/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-05-20",
-     "motion": "Reported Favorably With Substitute S-2 5/15/2025",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-06-10",
-     "motion": "Senate Third Reading: Passed Roll Call # 160",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0157-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0229",
-   "title": "Sales tax: other; deduction or exclusion and audit of qualified delivery network sales; provide for. Amends sec. 2d of 1933 PA 167 (MCL 205.52d).",
-   "role": "sponsor",
-   "date": "2025-06-10",
-   "url": "https://legiscan.com/MI/bill/SB0229/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-05-20",
-     "motion": "Reported Favorably Without Amendment 5/15/2025",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-06-10",
-     "motion": "Senate Third Reading: Passed Roll Call # 161",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0229-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0392",
-   "title": "Environmental protection: cleanups; cleanup to residential and safe drinking water standards; require unless technically infeasible. Amends secs. 20118, 20120a, 20120b, 20120e & 20121 of 1994 PA 451 (MCL 324.20118 et seq.). TIE BAR WITH: SB 391'25, SB 385'25",
-   "role": "sponsor",
-   "date": "2025-06-10",
-   "url": "https://legiscan.com/MI/bill/SB0392/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0392-2025"
   },
   {
    "state": "MI",
@@ -6107,19 +4089,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0054",
-   "title": "A resolution to commemorate June 2025 as Gun Violence Awareness Month.",
-   "role": "cosponsor",
-   "date": "2025-06-03",
-   "url": "https://legiscan.com/MI/bill/SR0054/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0054-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "SR 54",
@@ -6130,19 +4099,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SR54-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0339",
-   "title": "Law enforcement: records; law enforcement officer separation of service record act; revise. Amends secs. 1, 2, 3 & 5 of 2017 PA 128 (MCL 28.561 et seq.); designates secs. 1 & 2 as art 1 & secs. 3 - 5 as art. 2 & adds arts. 3 & 4.",
-   "role": "sponsor",
-   "date": "2025-05-29",
-   "url": "https://legiscan.com/MI/bill/SB0339/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0339-2025"
   },
   {
    "state": "MI",
@@ -6252,79 +4208,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SCR0005",
-   "title": "A concurrent resolution of tribute offered as a memorial for Darwin Booher, former member of the Michigan Senate and Michigan House of Representatives.",
-   "role": "cosponsor",
-   "date": "2025-05-21",
-   "url": "https://legiscan.com/MI/bill/SCR0005/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SCR0005-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0137",
-   "title": "Vehicles: title; reference to electronic transfer of title or interest in vehicle; update. Amends secs. 233, 234, 239 & 240 of 1949 PA 300 (MCL 257.233 et seq.).",
-   "role": "cosponsor",
-   "date": "2025-05-20",
-   "url": "https://legiscan.com/MI/bill/SB0137/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-05-20",
-     "motion": "Senate Third Reading: Passed Roll Call # 145",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0137-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0138",
-   "title": "Vehicles: registration plates; temporary registration permits for specialty plates; provide for. Amends sec. 227 of 1949 PA 300 (MCL 257.227).",
-   "role": "sponsor",
-   "date": "2025-05-20",
-   "url": "https://legiscan.com/MI/bill/SB0138/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-05-20",
-     "motion": "Senate Third Reading: Passed Roll Call # 146",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0138-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0139",
-   "title": "Vehicles: off-road; electronic transfer of title or interest in off-road vehicle or watercraft; provide for. Amends secs. 80304 & 81105 of 1994 PA 451 (MCL 324.80304 & 324.81105).",
-   "role": "cosponsor",
-   "date": "2025-05-20",
-   "url": "https://legiscan.com/MI/bill/SB0139/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-05-20",
-     "motion": "Senate Third Reading: Passed Roll Call # 147",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0139-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "SB 137",
@@ -6407,19 +4290,6 @@
    "state": "MI",
    "session": "103rd Legislature",
    "year": "2025",
-   "identifier": "SR0049",
-   "title": "A resolution of tribute offered as a memorial for George Alvin McManus Jr., former member of the Senate.",
-   "role": "cosponsor",
-   "date": "2025-05-20",
-   "url": "https://legiscan.com/MI/bill/SR0049/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0049-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
    "identifier": "SR0050",
    "title": "A resolution to urge the President of the United States and the United States Congress to fully fund Medicaid and to reject any proposal that would strip access to those in need and shift costs onto states, health care providers, and vulnerable individuals.",
    "role": "cosponsor",
@@ -6441,70 +4311,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SR49-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0099",
-   "title": "Public employees and officers: ethics; reporting requirements and definition of gift; modify and provide standard report form. Amends secs. 3, 5, 7, 11, 13 & 15 of 2023 PA 281 (MCL 15.703 et seq.) & adds sec. 6.",
-   "role": "sponsor",
-   "date": "2025-05-15",
-   "url": "https://legiscan.com/MI/bill/SB0099/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-26",
-     "motion": "Reported Favorably Without Amendment 2/27/2025",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-04-24",
-     "motion": "Senate Third Reading: Passed Roll Call # 66",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-05-13",
-     "motion": "Senate Third Reading: Roll Call: Roll Call # 119",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0099-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0100",
-   "title": "Campaign finance: statements and reports; definition of gift; modify. Amends secs. 3, 5, 7, 11, 13 & 15 of 2023 PA 282 (MCL 169.303 et seq.) & adds sec. 6.",
-   "role": "cosponsor",
-   "date": "2025-05-15",
-   "url": "https://legiscan.com/MI/bill/SB0100/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-26",
-     "motion": "Reported Favorably Without Amendment 2/27/2025",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-04-24",
-     "motion": "Senate Third Reading: Passed Roll Call # 67",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-05-13",
-     "motion": "Senate Third Reading: Roll Call: Roll Call # 120",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0100-2025"
   },
   {
    "state": "MI",
@@ -6580,58 +4386,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0242",
-   "title": "Elections: local; term of office for elected officials; modify. Amends secs. 4, 5 & 13, ch. II & sec. 3, ch. V of 1895 PA 3 (MCL 62.4 et seq.).",
-   "role": "cosponsor",
-   "date": "2025-05-06",
-   "url": "https://legiscan.com/MI/bill/SB0242/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-05-06",
-     "motion": "Senate Third Reading: Passed Roll Call # 76",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-04-24",
-     "motion": "Reported Favorably Without Amendment 4/24/2025",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0242-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0243",
-   "title": "Elections: local; term of office for elected officials; modify. Amends 1909 PA 279 (MCL 117.1 - 117.38) by adding sec. 3c.",
-   "role": "cosponsor",
-   "date": "2025-05-06",
-   "url": "https://legiscan.com/MI/bill/SB0243/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-05-06",
-     "motion": "Senate Third Reading: Passed Roll Call # 77",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-04-24",
-     "motion": "Reported Favorably Without Amendment 4/24/2025",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0243-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "SB 242",
@@ -6674,19 +4428,6 @@
    "state": "MI",
    "session": "103rd Legislature",
    "year": "2025",
-   "identifier": "SR0041",
-   "title": "A resolution to observe May 6-12, 2025, as National Nurses Week.",
-   "role": "cosponsor",
-   "date": "2025-05-06",
-   "url": "https://legiscan.com/MI/bill/SR0041/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0041-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
    "identifier": "SR0042",
    "title": "A resolution to observe May 5-9, 2025, as Teacher Appreciation Week.",
    "role": "cosponsor",
@@ -6708,19 +4449,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SR41-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0034",
-   "title": "A resolution to recognize April 29, 2025, as End Jew-Hatred Day.",
-   "role": "cosponsor",
-   "date": "2025-04-29",
-   "url": "https://legiscan.com/MI/bill/SR0034/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0034-2025"
   },
   {
    "state": "MI",
@@ -6812,136 +4540,6 @@
    "state": "MI",
    "session": "103rd Legislature",
    "year": "2025",
-   "identifier": "SB0245",
-   "title": "Insurance: insurers; processing of a claim; modify duties. Amends secs. 2005, 2006, 2026 & 2049 of 1956 PA 218 (MCL 500.2005 et seq.) & adds sec. 2005b & ch. 30B.",
-   "role": "cosponsor",
-   "date": "2025-04-23",
-   "url": "https://legiscan.com/MI/bill/SB0245/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0245-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0248",
-   "title": "Human services: services or financial assistance; water rate affordability fund; provide for. Amends 1939 PA 280 (MCL 400.1 - 400.119b) by adding sec. 14t. TIE BAR WITH: SB 0250'25, SB 0252'25",
-   "role": "cosponsor",
-   "date": "2025-04-23",
-   "url": "https://legiscan.com/MI/bill/SB0248/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0248-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0249",
-   "title": "Human services: services or financial assistance; low-income water residential affordability program task force; create. Amends 1939 PA 280 (MCL 400.1 - 400.119b) by adding sec. 14q. TIE BAR WITH: SB 0248'25, SB 0250'25, SB 0252'25",
-   "role": "cosponsor",
-   "date": "2025-04-23",
-   "url": "https://legiscan.com/MI/bill/SB0249/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0249-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0250",
-   "title": "Human services: services or financial assistance; water rate affordability program; create. Amends 1939 PA 280 (MCL 400.1 - 400.119b) by adding secs. 14n, 14o, 14p, 14r, 14s & 14u. TIE BAR WITH: SB 0248'25, SB 0249'25, SB 0252'25",
-   "role": "cosponsor",
-   "date": "2025-04-23",
-   "url": "https://legiscan.com/MI/bill/SB0250/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0250-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0251",
-   "title": "Water supply: systems and utilities; water affordability and transparency act; create. Creates new act. TIE BAR WITH: SB 0248'25, SB 0250'25",
-   "role": "cosponsor",
-   "date": "2025-04-23",
-   "url": "https://legiscan.com/MI/bill/SB0251/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0251-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0252",
-   "title": "Water supply: systems and utilities; water shutoff protection act; enact. Creates new act. TIE BAR WITH: SB 0248'25, SB 0250'25",
-   "role": "cosponsor",
-   "date": "2025-04-23",
-   "url": "https://legiscan.com/MI/bill/SB0252/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0252-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0253",
-   "title": "Housing: landlord and tenants; right for water and sewer bill to be in tenant's name; provide for. Amends 1972 PA 348 (MCL 554.601 - 554.616) by adding sec. 1f.",
-   "role": "cosponsor",
-   "date": "2025-04-23",
-   "url": "https://legiscan.com/MI/bill/SB0253/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0253-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0254",
-   "title": "Public utilities: other; transfer of utility to tenant; provide for. Amends sec. 1 of 1939 PA 178 (MCL 123.161) & adds sec. 4a. TIE BAR WITH: SB 0253'25",
-   "role": "cosponsor",
-   "date": "2025-04-23",
-   "url": "https://legiscan.com/MI/bill/SB0254/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0254-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0255",
-   "title": "Criminal procedure: other; violation of tampering with utility shut-off procedures; decriminalize under certain circumstances. Amends title & secs. 282 & 383a of 1931 PA 328 (MCL 750.282 & 750.383a).",
-   "role": "cosponsor",
-   "date": "2025-04-23",
-   "url": "https://legiscan.com/MI/bill/SB0255/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0255-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0256",
-   "title": "Criminal procedure: sentencing guidelines; sentencing guidelines for tampering with utility shutoff to residence; amend to reflect decriminalization of certain acts. Amends secs. 16o & 16s, ch. XVII of 1927 PA 175 (MCL 777.16o & 777.16s). TIE BAR WITH: SB 0255'25",
-   "role": "cosponsor",
-   "date": "2025-04-23",
-   "url": "https://legiscan.com/MI/bill/SB0256/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SB0256-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
    "identifier": "SR0033",
    "title": "A resolution to commemorate Ronald Olson upon his retirement from his role as the Chief of Parks and Recreation at the Michigan Department of Natural Resources (DNR).",
    "role": "cosponsor",
@@ -6950,32 +4548,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "MI-SR0033-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0029",
-   "title": "A resolution to designate April 20-26, 2025, as Infertility Awareness Week.",
-   "role": "cosponsor",
-   "date": "2025-04-22",
-   "url": "https://legiscan.com/MI/bill/SR0029/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0029-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0031",
-   "title": "A resolution to designate April 2025 as Limb Loss and Limb Difference Awareness Month.",
-   "role": "cosponsor",
-   "date": "2025-04-22",
-   "url": "https://legiscan.com/MI/bill/SR0031/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0031-2025"
   },
   {
    "state": "MI",
@@ -7045,19 +4617,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0024",
-   "title": "A resolution to commemorate April 11-17, 2025, as Black Maternal Health Week.",
-   "role": "cosponsor",
-   "date": "2025-04-16",
-   "url": "https://legiscan.com/MI/bill/SR0024/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0024-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "SR 24",
@@ -7068,26 +4627,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SR24-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0051",
-   "title": "State agencies (proposed): boards and commissions; Black leadership advisory council; establish. Creates new act.",
-   "role": "cosponsor",
-   "date": "2025-03-19",
-   "url": "https://legiscan.com/MI/bill/SB0051/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-03-19",
-     "motion": "Senate Third Reading: Passed Roll Call # 41",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0051-2025"
   },
   {
    "state": "MI",
@@ -7111,19 +4650,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0015",
-   "title": "A resolution to commemorate March 2025 as Social Work Month.",
-   "role": "cosponsor",
-   "date": "2025-03-19",
-   "url": "https://legiscan.com/MI/bill/SR0015/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0015-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "SR 15",
@@ -7134,58 +4660,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SR15-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0087",
-   "title": "Liquor: liquor control commission; suspension of retailer license for dishonored payments under certain conditions; provide for. Amends 1998 PA 58 (MCL 436.1101 - 436.2303) by adding sec. 804.",
-   "role": "cosponsor",
-   "date": "2025-03-12",
-   "url": "https://legiscan.com/MI/bill/SB0087/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-03-12",
-     "motion": "Senate Third Reading: Passed Roll Call # 19",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-02-26",
-     "motion": "Reported Favorably Without Amendment 2/27/2025",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0087-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0088",
-   "title": "Liquor: other; payment of administrative fee to wholesaler for a payment dishonored by a financial institution; require. Amends sec. 903b of 1998 PA 58 (MCL 436.1903b).",
-   "role": "cosponsor",
-   "date": "2025-03-12",
-   "url": "https://legiscan.com/MI/bill/SB0088/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-03-12",
-     "motion": "Senate Third Reading: Passed Roll Call # 20",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-02-26",
-     "motion": "Reported Favorably Without Amendment 2/27/2025",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0088-2025"
   },
   {
    "state": "MI",
@@ -7264,26 +4738,6 @@
    "state": "MI",
    "session": "103rd Legislature",
    "year": "2025",
-   "identifier": "SB0101",
-   "title": "Public employees and officers: ethics; definition of gift; modify. Amends secs. 3 & 4 of 1978 PA 472 (MCL 4.413 & 4.414) & adds sec. 8a.",
-   "role": "cosponsor",
-   "date": "2025-02-26",
-   "url": "https://legiscan.com/MI/bill/SB0101/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-26",
-     "motion": "Reported Favorably Without Amendment 2/27/2025",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0101-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
    "identifier": "SR0010",
    "title": "A resolution to recognize February 2025 as Black History Month.",
    "role": "cosponsor",
@@ -7308,19 +4762,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0006",
-   "title": "A resolution condemning the attack on the United States Capitol on January 6, 2021, including the assault on the courageous members of the Capitol Police, and denouncing the use of presidential pardon power to absolve those who participated in the dangerous and anti-democratic riots.",
-   "role": "cosponsor",
-   "date": "2025-01-30",
-   "url": "https://legiscan.com/MI/bill/SR0006/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0006-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "SR 6",
@@ -7331,46 +4772,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-SR6-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0001",
-   "title": "Civil rights: public records; applicability of the freedom of information act to the legislature and governor's office; provide for. Amends sec. 2 of 1976 PA 442 (MCL 15.232). TIE BAR WITH: SB 0002'25",
-   "role": "sponsor",
-   "date": "2025-01-29",
-   "url": "https://legiscan.com/MI/bill/SB0001/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-01-29",
-     "motion": "Senate Third Reading: Passed Roll Call # 1",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0001-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SB0002",
-   "title": "Civil rights: public records; applicability of the freedom of information act to the legislature and governor's office; provide for. Amends secs. 6, 10 & 13 of 1976 PA 442 (MCL 15.236 et seq.) & adds sec. 14a. TIE BAR WITH: SB 0001'25",
-   "role": "cosponsor",
-   "date": "2025-01-29",
-   "url": "https://legiscan.com/MI/bill/SB0002/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-01-29",
-     "motion": "Senate Third Reading: Passed Roll Call # 2",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-SB0002-2025"
   },
   {
    "state": "MI",
@@ -7411,19 +4812,6 @@
     }
    ],
    "key": "MI-SB2-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "SR0003",
-   "title": "A resolution to authorize the Senate Majority Leader to commence legal action, on behalf of the Senate, to compel the House of Representatives to fulfill its constitutional duty to present to the Governor the nine remaining bills passed by both houses during the One Hundred Second Legislature.",
-   "role": "cosponsor",
-   "date": "2025-01-22",
-   "url": "https://legiscan.com/MI/bill/SR0003/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-SR0003-2025"
   },
   {
    "state": "MI",

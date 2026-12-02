@@ -4,8 +4,8 @@
  "name": "Brent Taylor",
  "built": "2026-12-02",
  "counts": {
-  "bills": 638,
-  "votes": 414
+  "bills": 554,
+  "votes": 399
  },
  "bills": [
   {
@@ -2405,19 +2405,6 @@
    "state": "TN",
    "session": "114th General Assembly",
    "year": "2025",
-   "identifier": "SB0191",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0191/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0191-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
    "identifier": "SB0202",
    "title": null,
    "role": null,
@@ -2431,227 +2418,6 @@
    "state": "TN",
    "session": "114th General Assembly",
    "year": "2025",
-   "identifier": "SB0216",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0216/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0216-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0217",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0217/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0217-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0218",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0218/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0218-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0219",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0219/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0219-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0220",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0220/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0220-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0221",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0221/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0221-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0222",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0222/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0222-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0224",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0224/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0224-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0225",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0225/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0225-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0227",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0227/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0227-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0228",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0228/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0228-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0236",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0236/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0236-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0237",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0237/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0237-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0238",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0238/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0238-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0239",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0239/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0239-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0240",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0240/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0240-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0241",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0241/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0241-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
    "identifier": "SB0245",
    "title": null,
    "role": null,
@@ -2660,45 +2426,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TN-SB0245-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0273",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0273/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0273-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0274",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0274/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0274-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0275",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0275/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0275-2025"
   },
   {
    "state": "TN",
@@ -2756,149 +2483,6 @@
    "state": "TN",
    "session": "114th General Assembly",
    "year": "2025",
-   "identifier": "SB0351",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0351/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0351-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0382",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0382/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0382-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0383",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0383/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0383-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0384",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0384/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0384-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0385",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0385/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0385-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0386",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0386/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0386-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0387",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0387/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0387-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0388",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0388/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0388-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0389",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0389/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0389-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0392",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0392/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0392-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0443",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0443/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0443-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
    "identifier": "SB0445",
    "title": null,
    "role": null,
@@ -2951,19 +2535,6 @@
    "state": "TN",
    "session": "114th General Assembly",
    "year": "2025",
-   "identifier": "SB0627",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0627/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0627-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
    "identifier": "SB0655",
    "title": null,
    "role": null,
@@ -2985,279 +2556,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TN-SB0657-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0664",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0664/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0664-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0665",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0665/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0665-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0666",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0666/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0666-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0667",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0667/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0667-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0668",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0668/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0668-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0669",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0669/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0669-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0670",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0670/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0670-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0671",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0671/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0671-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0672",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0672/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0672-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0673",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0673/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0673-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0674",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0674/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0674-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0675",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0675/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0675-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0676",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0676/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0676-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0712",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0712/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0712-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0713",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0713/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0713-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0714",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0714/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0714-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0715",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0715/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0715-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0716",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0716/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0716-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0717",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0717/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0717-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0718",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0718/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0718-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0719",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0719/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0719-2025"
   },
   {
    "state": "TN",
@@ -3297,110 +2595,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TN-SB0845-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0846",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0846/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0846-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0853",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0853/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0853-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0854",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0854/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0854-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0855",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0855/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0855-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0856",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0856/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0856-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0857",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0857/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0857-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0858",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0858/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0858-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "SB0859",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SB0859/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0859-2025"
   },
   {
    "state": "TN",
@@ -4121,19 +3315,6 @@
    "state": "TN",
    "session": "114th General Assembly",
    "year": "2025",
-   "identifier": "SJR0026",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SJR0026/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SJR0026-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
    "identifier": "SJR0033",
    "title": null,
    "role": null,
@@ -4810,19 +3991,6 @@
    "state": "TN",
    "session": "114th General Assembly",
    "year": "2025",
-   "identifier": "SR0120",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/SR0120/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SR0120-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
    "identifier": "SR0242",
    "title": null,
    "role": null,
@@ -5036,44 +4204,6 @@
     }
    ],
    "key": "TN-SB2770-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "SB0624",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 37; Title 39 and Title 40, relative to acts committed by juveniles.",
-   "role": "sponsor",
-   "date": "2024-05-29",
-   "url": "https://legiscan.com/TN/bill/SB0624/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-04-04",
-     "motion": "SENATE JUDICIARY COMMITTEE: Recommended for passage with amendment/s, refer to Senate Calendar Committee Ayes 6, Nays 1 PNV 2",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-13",
-     "motion": "FLOOR VOTE: as Amended Third Consideration",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2024-04-25",
-     "motion": "FLOOR VOTE: Motion to Concur House Amendment # 2",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2024-04-25",
-     "motion": "FLOOR VOTE: Motion to Concur House Amendment # 3",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-SB0624-2023"
   },
   {
    "state": "TN",
@@ -7868,26 +6998,6 @@
    "state": "TN",
    "session": "113th General Assembly",
    "year": "2023",
-   "identifier": "SB0626",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 4; Title 42 and Title 67, relative to aviation.",
-   "role": "sponsor",
-   "date": "2023-05-24",
-   "url": "https://legiscan.com/TN/bill/SB0626/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-04-18",
-     "motion": "FLOOR VOTE: as Amended Third Consideration",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-SB0626-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
    "identifier": "SB0813",
    "title": "AN ACT to amend Tennessee Code Annotated, Title 8, Chapter 14 and Title 8, Chapter 7, relative to compensation of certain public employees.",
    "role": "cosponsor",
@@ -8202,26 +7312,6 @@
    "state": "TN",
    "session": "113th General Assembly",
    "year": "2023",
-   "identifier": "SB0201",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 55, Chapter 8, relative to traffic safety.",
-   "role": "sponsor",
-   "date": "2023-05-18",
-   "url": "https://legiscan.com/TN/bill/SB0201/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-08",
-     "motion": "TRANSPORTATION AND SAFETY COMMITTEE: Recommended for passage with amendment/s, refer to Senate Finance, Ways, and Means Committee Ayes 8, Nays 0 PNV 0",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-SB0201-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
    "identifier": "SB0274",
    "title": "AN ACT to amend Tennessee Code Annotated, Section 10-7-504; Title 49, Chapter 6 and Title 62, Chapter 35, relative to school safety.",
    "role": "cosponsor",
@@ -8230,32 +7320,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TN-SB0274-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "SB0932",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 40, relative to bail for certain offenses.",
-   "role": "sponsor",
-   "date": "2023-05-18",
-   "url": "https://legiscan.com/TN/bill/SB0932/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-29",
-     "motion": "SENATE JUDICIARY COMMITTEE: Recommended for passage, refer to Senate Calendar Committee",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-05",
-     "motion": "FLOOR VOTE: Motion to Adopt",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-SB0932-2023"
   },
   {
    "state": "TN",
@@ -8814,26 +7878,6 @@
    "state": "TN",
    "session": "113th General Assembly",
    "year": "2023",
-   "identifier": "SB0018",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 39 and Title 40, relative to certain offenses against persons.",
-   "role": "sponsor",
-   "date": "2023-04-25",
-   "url": "https://legiscan.com/TN/bill/SB0018/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-29",
-     "motion": "SENATE JUDICIARY COMMITTEE: Recommended for passage with amendment/s, refer to Senate Calendar Committee Ayes 8, Nays 0 PNV 0",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-SB0018-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
    "identifier": "SB0628",
    "title": "AN ACT to amend Tennessee Code Annotated, Title 68 and Title 69, relative to permitting.",
    "role": "sponsor",
@@ -9213,46 +8257,6 @@
    "state": "TN",
    "session": "113th General Assembly",
    "year": "2023",
-   "identifier": "SB0146",
-   "title": "AN ACT to amend Tennessee Code Annotated, Section 9-1-107, relative to collateral on government deposits.",
-   "role": "sponsor",
-   "date": "2023-04-18",
-   "url": "https://legiscan.com/TN/bill/SB0146/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-06",
-     "motion": "FLOOR VOTE: Motion to Adopt",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-SB0146-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "SB0218",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 4; Title 29; Title 39; Title 47, Chapter 18 and Title 67, relative to fantasy sports.",
-   "role": "sponsor",
-   "date": "2023-04-18",
-   "url": "https://legiscan.com/TN/bill/SB0218/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-06",
-     "motion": "FLOOR VOTE: Motion to Adopt",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-SB0218-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
    "identifier": "SB0315",
    "title": "AN ACT to amend Tennessee Code Annotated, Title 5; Title 6; Title 7; Title 9; Title 38 and Title 49, relative to school safety.",
    "role": "cosponsor",
@@ -9308,26 +8312,6 @@
     }
    ],
    "key": "TN-SB0834-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "SB0928",
-   "title": "AN ACT to amend Tennessee Code Annotated, Section 66-6-102, relative to coordinate measurements.",
-   "role": "sponsor",
-   "date": "2023-04-18",
-   "url": "https://legiscan.com/TN/bill/SB0928/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-13",
-     "motion": "FLOOR VOTE: as Amended Third Consideration",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-SB0928-2023"
   },
   {
    "state": "TN",
@@ -9581,26 +8565,6 @@
     }
    ],
    "key": "TN-SJR0344-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "SB0429",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 5; Title 6; Title 7; Title 9 and Title 67, relative to local governments.",
-   "role": "sponsor",
-   "date": "2023-04-06",
-   "url": "https://legiscan.com/TN/bill/SB0429/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-04-06",
-     "motion": "FLOOR VOTE: as Amended Third Consideration",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-SB0429-2023"
   },
   {
    "state": "TN",
@@ -10613,19 +9577,6 @@
    "state": "TN",
    "session": "113th General Assembly",
    "year": "2023",
-   "identifier": "SB0929",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 37, Chapter 1 and Title 38, Chapter 8, relative to the questioning of juveniles.",
-   "role": "sponsor",
-   "date": "2023-01-31",
-   "url": "https://legiscan.com/TN/bill/SB0929/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0929-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
    "identifier": "SB0930",
    "title": "AN ACT to amend Tennessee Code Annotated, Title 4; Title 5; Title 6; Title 7; Title 9; Title 13; Title 65; Title 67 and Title 68, relative to utilities.",
    "role": "sponsor",
@@ -10634,52 +9585,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TN-SB0930-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "SB0931",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 39 and Title 40, relative to bail.",
-   "role": "sponsor",
-   "date": "2023-01-31",
-   "url": "https://legiscan.com/TN/bill/SB0931/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0931-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "SB0933",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 40, Chapter 33 and Title 55, Chapter 10, Part 5, relative to drag racing.",
-   "role": "sponsor",
-   "date": "2023-01-31",
-   "url": "https://legiscan.com/TN/bill/SB0933/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-04-04",
-     "motion": "SENATE JUDICIARY COMMITTEE: Recommended for passage with amendment/s, refer to Senate Calendar Committee Ayes 7, Nays 2 PNV 0",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-SB0933-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "SB0934",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 62, Chapter 5, relative to the funeral industry.",
-   "role": "sponsor",
-   "date": "2023-01-31",
-   "url": "https://legiscan.com/TN/bill/SB0934/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0934-2023"
   },
   {
    "state": "TN",
@@ -10835,32 +9740,6 @@
   },
   {
    "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "SB0772",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 49, relative to education.",
-   "role": "sponsor",
-   "date": "2023-01-30",
-   "url": "https://legiscan.com/TN/bill/SB0772/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0772-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "SB0837",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 67, Chapter 4, relative to tax credits.",
-   "role": "sponsor",
-   "date": "2023-01-30",
-   "url": "https://legiscan.com/TN/bill/SB0837/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0837-2023"
-  },
-  {
-   "state": "TN",
    "session": "113",
    "year": "2023",
    "identifier": "SB 545",
@@ -10871,39 +9750,6 @@
    "source": "Open States",
    "votes": [],
    "key": "TN-SB545-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "SB0622",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 49, relative to the achievement school district.",
-   "role": "sponsor",
-   "date": "2023-01-26",
-   "url": "https://legiscan.com/TN/bill/SB0622/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0622-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "SB0623",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 39 and Title 40, relative to probation.",
-   "role": "sponsor",
-   "date": "2023-01-26",
-   "url": "https://legiscan.com/TN/bill/SB0623/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-21",
-     "motion": "SENATE JUDICIARY COMMITTEE: Recommended for passage, refer to Senate Finance, Ways, and Means Committee",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-SB0623-2023"
   },
   {
    "state": "TN",
@@ -11013,19 +9859,6 @@
    "state": "TN",
    "session": "113th General Assembly",
    "year": "2023",
-   "identifier": "SB0545",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 4; Title 29; Title 38; Title 39; Title 47; Title 49 and Title 67, relative to sports gaming.",
-   "role": "sponsor",
-   "date": "2023-01-25",
-   "url": "https://legiscan.com/TN/bill/SB0545/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0545-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
    "identifier": "SR0002",
    "title": "A RESOLUTION to honor the memory of Lisa Marie Presley.",
    "role": "sponsor",
@@ -11054,32 +9887,6 @@
    "source": "Open States",
    "votes": [],
    "key": "TN-SB202-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "SB0307",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 32; Title 63 and Title 68, relative to anatomical gifts.",
-   "role": "sponsor",
-   "date": "2023-01-20",
-   "url": "https://legiscan.com/TN/bill/SB0307/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0307-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "SB0202",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 4; Title 8; Title 10, Chapter 7, Part 5; Title 36; Title 37; Title 38; Title 39; Title 40 and Title 41, relative to witness protection.",
-   "role": "sponsor",
-   "date": "2023-01-17",
-   "url": "https://legiscan.com/TN/bill/SB0202/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-SB0202-2023"
   }
  ]
 }

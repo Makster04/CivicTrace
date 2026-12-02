@@ -4,8 +4,8 @@
  "name": "Johnny Garrett",
  "built": "2026-12-02",
  "counts": {
-  "bills": 1594,
-  "votes": 1284
+  "bills": 1523,
+  "votes": 1239
  },
  "bills": [
   {
@@ -623,19 +623,6 @@
    "state": "TN",
    "session": "114th General Assembly",
    "year": "2025",
-   "identifier": "HB0032",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/HB0032/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HB0032-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
    "identifier": "HB0047",
    "title": null,
    "role": null,
@@ -670,19 +657,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TN-HB0114-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "HB0170",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/HB0170/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HB0170-2025"
   },
   {
    "state": "TN",
@@ -766,19 +740,6 @@
    "state": "TN",
    "session": "114th General Assembly",
    "year": "2025",
-   "identifier": "HB0645",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/HB0645/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HB0645-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
    "identifier": "HB0649",
    "title": null,
    "role": null,
@@ -826,58 +787,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TN-HB0793-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "HB0817",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/HB0817/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HB0817-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "HB0818",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/HB0818/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HB0818-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "HB0819",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/HB0819/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HB0819-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "HB0820",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/HB0820/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HB0820-2025"
   },
   {
    "state": "TN",
@@ -982,84 +891,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TN-HB0901-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "HB0906",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/HB0906/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HB0906-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "HB0907",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/HB0907/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HB0907-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "HB0908",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/HB0908/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HB0908-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "HB0909",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/HB0909/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HB0909-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "HB0910",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/HB0910/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HB0910-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "HB0911",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/HB0911/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HB0911-2025"
   },
   {
    "state": "TN",
@@ -1663,19 +1494,6 @@
    "state": "TN",
    "session": "114th General Assembly",
    "year": "2025",
-   "identifier": "HJR0033",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/HJR0033/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HJR0033-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
    "identifier": "HJR0053",
    "title": null,
    "role": null,
@@ -1710,19 +1528,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TN-HJR0075-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "HJR0082",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/HJR0082/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HJR0082-2025"
   },
   {
    "state": "TN",
@@ -2105,19 +1910,6 @@
    "state": "TN",
    "session": "114th General Assembly",
    "year": "2025",
-   "identifier": "HJR0996",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/HJR0996/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HJR0996-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
    "identifier": "HJR1043",
    "title": null,
    "role": null,
@@ -2261,19 +2053,6 @@
    "state": "TN",
    "session": "114th General Assembly",
    "year": "2025",
-   "identifier": "HR0061",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/HR0061/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HR0061-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
    "identifier": "HR0146",
    "title": null,
    "role": null,
@@ -2295,19 +2074,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TN-HR0148-2025"
-  },
-  {
-   "state": "TN",
-   "session": "114th General Assembly",
-   "year": "2025",
-   "identifier": "HR0149",
-   "title": null,
-   "role": null,
-   "date": null,
-   "url": "https://legiscan.com/TN/bill/HR0149/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HR0149-2025"
   },
   {
    "state": "TN",
@@ -3136,32 +2902,6 @@
   },
   {
    "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "HJR0131",
-   "title": "A RESOLUTION to address and establish the declared public policy of the State of Tennessee relative to the right of the citizens and those within the boundaries of this State to keep, bear, and wear arms.",
-   "role": "sponsor",
-   "date": "2024-04-22",
-   "url": "https://legiscan.com/TN/bill/HJR0131/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-06",
-     "motion": "FLOOR VOTE: REGULAR CALENDAR MOTION TO ADOPT",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-03-06",
-     "motion": "FLOOR VOTE: REGULAR CALENDAR PREVIOUS QUESTION MOTION TO ADOPT",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0131-2023"
-  },
-  {
-   "state": "TN",
    "session": "113",
    "year": "2024",
    "identifier": "HJR 131",
@@ -3443,19 +3183,6 @@
     }
    ],
    "key": "TN-SB2933-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "HB0594",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 7; Title 57 and Title 68, relative to alcohol.",
-   "role": "sponsor",
-   "date": "2024-04-17",
-   "url": "https://legiscan.com/TN/bill/HB0594/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HB0594-2023"
   },
   {
    "state": "TN",
@@ -6844,26 +6571,6 @@
    "state": "TN",
    "session": "113th General Assembly",
    "year": "2023",
-   "identifier": "HJR0984",
-   "title": "A RESOLUTION to honor the memory of Major General William Doyle Tidwell, Jr., of Nashville.",
-   "role": "sponsor",
-   "date": "2024-03-13",
-   "url": "https://legiscan.com/TN/bill/HJR0984/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2024-02-29",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0984-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
    "identifier": "HJR1006",
    "title": "A RESOLUTION to honor the memory of Representative Don Ridgeway of Paris.",
    "role": "cosponsor",
@@ -8342,19 +8049,6 @@
   },
   {
    "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "HB0976",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 7, Chapter 51, Part 2; Title 9; Title 50, Chapter 6 and Title 68, Chapter 102, relative to firefighters.",
-   "role": "sponsor",
-   "date": "2023-05-24",
-   "url": "https://legiscan.com/TN/bill/HB0976/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HB0976-2023"
-  },
-  {
-   "state": "TN",
    "session": "113",
    "year": "2023",
    "identifier": "HB 1176",
@@ -8855,26 +8549,6 @@
   },
   {
    "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "HJR0548",
-   "title": "A RESOLUTION to honor and congratulate Tyler Monroe Silkwood on becoming an Eagle Scout.",
-   "role": "sponsor",
-   "date": "2023-05-03",
-   "url": "https://legiscan.com/TN/bill/HJR0548/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-04-17",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0548-2023"
-  },
-  {
-   "state": "TN",
    "session": "113",
    "year": "2023",
    "identifier": "HJR 548",
@@ -9058,26 +8732,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TN-HB0321-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "HB0622",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 4, Chapter 1, Part 3, relative to state symbols.",
-   "role": "sponsor",
-   "date": "2023-04-25",
-   "url": "https://legiscan.com/TN/bill/HB0622/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-30",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HB0622-2023"
   },
   {
    "state": "TN",
@@ -10634,26 +10288,6 @@
   },
   {
    "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "HB0128",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 40, Chapter 2, relative to offenses against the administration of government.",
-   "role": "sponsor",
-   "date": "2023-03-23",
-   "url": "https://legiscan.com/TN/bill/HB0128/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-02-23",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HB0128-2023"
-  },
-  {
-   "state": "TN",
    "session": "113",
    "year": "2023",
    "identifier": "HB 128",
@@ -11198,26 +10832,6 @@
   },
   {
    "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "HR0021",
-   "title": "A RESOLUTION to honor and congratulate the Goodpasture Christian School baseball team on winning the TSSAA Division II, Class A state championship.",
-   "role": "sponsor",
-   "date": "2023-02-28",
-   "url": "https://legiscan.com/TN/bill/HR0021/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-02-27",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HR0021-2023"
-  },
-  {
-   "state": "TN",
    "session": "113",
    "year": "2023",
    "identifier": "HR 21",
@@ -11526,26 +11140,6 @@
    "source": "Open States",
    "votes": [],
    "key": "TN-HB1179-2023"
-  },
-  {
-   "state": "TN",
-   "session": "113th General Assembly",
-   "year": "2023",
-   "identifier": "HJR0052",
-   "title": "A RESOLUTION to recognize and congratulate the Merrol Hyde Magnet School girls' soccer team, TSSAA Division I, Class A State champions.",
-   "role": "sponsor",
-   "date": "2023-02-02",
-   "url": "https://legiscan.com/TN/bill/HJR0052/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-01-21",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0052-2023"
   },
   {
    "state": "TN",
@@ -14296,26 +13890,6 @@
   },
   {
    "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0749",
-   "title": "A RESOLUTION designating Michael Kurek as state composer laureate.",
-   "role": "sponsor",
-   "date": "2022-03-18",
-   "url": "https://legiscan.com/TN/bill/HJR0749/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2022-03-07",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0749-2021"
-  },
-  {
-   "state": "TN",
    "session": "112",
    "year": "2022",
    "identifier": "HJR 749",
@@ -15128,26 +14702,6 @@
    "state": "TN",
    "session": "112th General Assembly",
    "year": "2021",
-   "identifier": "HJR0713",
-   "title": "A RESOLUTION to honor the memory of Judge Barbara Haynes of Nashville.",
-   "role": "sponsor",
-   "date": "2022-02-08",
-   "url": "https://legiscan.com/TN/bill/HJR0713/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2022-01-26",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0713-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
    "identifier": "HJR0716",
    "title": "A RESOLUTION to honor and commend K9 Joker for his service.",
    "role": "cosponsor",
@@ -15452,26 +15006,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TN-HB2162-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0658",
-   "title": "A RESOLUTION to commend Michael Arnold for his honorable and astute service to the people of Tennessee as mayor of the City of White House.",
-   "role": "sponsor",
-   "date": "2022-01-31",
-   "url": "https://legiscan.com/TN/bill/HJR0658/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2022-01-13",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0658-2021"
   },
   {
    "state": "TN",
@@ -16441,19 +15975,6 @@
    "state": "TN",
    "session": "112th General Assembly",
    "year": "2021",
-   "identifier": "HB0676",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 26, Chapter 2, Part 3, relative to homestead exemptions.",
-   "role": "sponsor",
-   "date": "2021-05-18",
-   "url": "https://legiscan.com/TN/bill/HB0676/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HB0676-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
    "identifier": "HB0777",
    "title": "AN ACT to amend Tennessee Code Annotated, Title 49, relative to BEP funding for the 2021-2022 school year.",
    "role": "cosponsor",
@@ -16635,266 +16156,6 @@
     }
    ],
    "key": "TN-SB881-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0592",
-   "title": "A RESOLUTION to honor and recognize Mary Grace Rowell, a 2021 Top Scholar of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-14",
-   "url": "https://legiscan.com/TN/bill/HJR0592/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0592-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0593",
-   "title": "A RESOLUTION to honor and recognize Audrey Lenard, a 2021 Top Scholar of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-14",
-   "url": "https://legiscan.com/TN/bill/HJR0593/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0593-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0594",
-   "title": "A RESOLUTION to honor and recognize Kaitlin Koster, a 2021 Top Scholar of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-14",
-   "url": "https://legiscan.com/TN/bill/HJR0594/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0594-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0595",
-   "title": "A RESOLUTION to honor and recognize Ava Jones, a 2021 Top Scholar of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-14",
-   "url": "https://legiscan.com/TN/bill/HJR0595/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0595-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0596",
-   "title": "A RESOLUTION to honor and recognize Hailey Hiatt, a 2021 Top Scholar of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-14",
-   "url": "https://legiscan.com/TN/bill/HJR0596/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0596-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0597",
-   "title": "A RESOLUTION to honor and recognize Seth Hemingway, 2021 Valedictorian of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-14",
-   "url": "https://legiscan.com/TN/bill/HJR0597/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0597-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0598",
-   "title": "A RESOLUTION to honor and recognize Joshua Rodriguez, 2021 Valedictorian of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-14",
-   "url": "https://legiscan.com/TN/bill/HJR0598/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0598-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0599",
-   "title": "A RESOLUTION to honor and recognize Joseph Rodriguez, 2021 Valedictorian of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-14",
-   "url": "https://legiscan.com/TN/bill/HJR0599/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0599-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0600",
-   "title": "A RESOLUTION to honor and recognize Caela Rewa, 2021 Valedictorian of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-14",
-   "url": "https://legiscan.com/TN/bill/HJR0600/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0600-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0601",
-   "title": "A RESOLUTION to honor and recognize Drew Miller, 2021 Valedictorian of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-14",
-   "url": "https://legiscan.com/TN/bill/HJR0601/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0601-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0602",
-   "title": "A RESOLUTION to honor and recognize Joshua Lynch, 2021 Valedictorian of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-14",
-   "url": "https://legiscan.com/TN/bill/HJR0602/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0602-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0603",
-   "title": "A RESOLUTION to honor and recognize Ashvin Kodali, 2021 Valedictorian of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-14",
-   "url": "https://legiscan.com/TN/bill/HJR0603/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0603-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0604",
-   "title": "A RESOLUTION to honor and recognize Blake Butler, 2021 Valedictorian of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-14",
-   "url": "https://legiscan.com/TN/bill/HJR0604/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0604-2021"
   },
   {
    "state": "TN",
@@ -17235,226 +16496,6 @@
     }
    ],
    "key": "TN-HJR0575-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0581",
-   "title": "A RESOLUTION to honor and recognize Olivia Henderson, a 2021 Top Scholar of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-12",
-   "url": "https://legiscan.com/TN/bill/HJR0581/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0581-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0582",
-   "title": "A RESOLUTION to honor and recognize Olivia Furr, a 2021 Top Scholar of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-12",
-   "url": "https://legiscan.com/TN/bill/HJR0582/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0582-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0583",
-   "title": "A RESOLUTION to honor and recognize Ryan Fuqua, a 2021 Top Scholar of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-12",
-   "url": "https://legiscan.com/TN/bill/HJR0583/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0583-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0584",
-   "title": "A RESOLUTION to honor and recognize Opal Flanagan, a 2021 Top Scholar of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-12",
-   "url": "https://legiscan.com/TN/bill/HJR0584/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0584-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0585",
-   "title": "A RESOLUTION to honor and recognize Connor Edwards, a 2021 Top Scholar of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-12",
-   "url": "https://legiscan.com/TN/bill/HJR0585/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0585-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0586",
-   "title": "A RESOLUTION to honor and recognize Audrey Clark, a 2021 Top Scholar of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-12",
-   "url": "https://legiscan.com/TN/bill/HJR0586/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0586-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0587",
-   "title": "A RESOLUTION to honor and recognize Elizabeth Caldwell, a 2021 Top Scholar of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-12",
-   "url": "https://legiscan.com/TN/bill/HJR0587/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0587-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0588",
-   "title": "A RESOLUTION to honor and recognize Tessa Bentley, a 2021 Top Scholar of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-12",
-   "url": "https://legiscan.com/TN/bill/HJR0588/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0588-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0589",
-   "title": "A RESOLUTION to honor and recognize Lizzie Wilder, a 2021 Top Scholar of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-12",
-   "url": "https://legiscan.com/TN/bill/HJR0589/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0589-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0590",
-   "title": "A RESOLUTION to honor and recognize Megan White, a 2021 Top Scholar of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-12",
-   "url": "https://legiscan.com/TN/bill/HJR0590/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0590-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0591",
-   "title": "A RESOLUTION to honor and recognize Delisha Valacheril, a 2021 Top Scholar of Merrol Hyde Magnet School.",
-   "role": "sponsor",
-   "date": "2021-05-12",
-   "url": "https://legiscan.com/TN/bill/HJR0591/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0591-2021"
   },
   {
    "state": "TN",
@@ -17814,86 +16855,6 @@
     }
    ],
    "key": "TN-HB374-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0466",
-   "title": "A RESOLUTION to honor and recognize Eli Martin Bright, 2021 Salutatorian of White House High School.",
-   "role": "sponsor",
-   "date": "2021-05-05",
-   "url": "https://legiscan.com/TN/bill/HJR0466/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-04-22",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0466-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0467",
-   "title": "A RESOLUTION to honor and recognize Anna Lorraine Buchanan, 2021 Salutatorian of White House High School.",
-   "role": "sponsor",
-   "date": "2021-05-05",
-   "url": "https://legiscan.com/TN/bill/HJR0467/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-04-22",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0467-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0468",
-   "title": "A RESOLUTION to honor and recognize Stephanie Jolynn Ting, 2021 Salutatorian of White House High School.",
-   "role": "sponsor",
-   "date": "2021-05-05",
-   "url": "https://legiscan.com/TN/bill/HJR0468/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-04-22",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0468-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0469",
-   "title": "A RESOLUTION to honor and recognize Griffin Cole Brake, 2021 Valedictorian of White House High School.",
-   "role": "sponsor",
-   "date": "2021-05-05",
-   "url": "https://legiscan.com/TN/bill/HJR0469/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-04-22",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0469-2021"
   },
   {
    "state": "TN",
@@ -18801,26 +17762,6 @@
   },
   {
    "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0392",
-   "title": "A RESOLUTION to honor and congratulate the citizens of White House upon the fiftieth anniversary of the city's incorporation.",
-   "role": "sponsor",
-   "date": "2021-04-22",
-   "url": "https://legiscan.com/TN/bill/HJR0392/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-04-12",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0392-2021"
-  },
-  {
-   "state": "TN",
    "session": "112",
    "year": "2021",
    "identifier": "HJR 392",
@@ -18838,19 +17779,6 @@
     }
    ],
    "key": "TN-HJR392-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HB0116",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 39, Chapter 13, Part 3 and Title 55, Chapter 50, relative to lifetime disqualification from driving commercial motor vehicles after conviction for trafficking offense.",
-   "role": "sponsor",
-   "date": "2021-04-21",
-   "url": "https://legiscan.com/TN/bill/HB0116/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HB0116-2021"
   },
   {
    "state": "TN",
@@ -19176,26 +18104,6 @@
     }
    ],
    "key": "TN-HJR0065-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0368",
-   "title": "A RESOLUTION to recognize and honor Holly Murphy for her dedicated service to the City of Millersville.",
-   "role": "sponsor",
-   "date": "2021-04-16",
-   "url": "https://legiscan.com/TN/bill/HJR0368/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-04-01",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0368-2021"
   },
   {
    "state": "TN",
@@ -19945,26 +18853,6 @@
     }
    ],
    "key": "TN-HJR0212-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0217",
-   "title": "A RESOLUTION to honor Clint Edward Parnell upon a lifetime of accomplishments as an educator.",
-   "role": "sponsor",
-   "date": "2021-03-25",
-   "url": "https://legiscan.com/TN/bill/HJR0217/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-03-15",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0217-2021"
   },
   {
    "state": "TN",
@@ -21001,26 +19889,6 @@
    "state": "TN",
    "session": "112th General Assembly",
    "year": "2021",
-   "identifier": "HJR0073",
-   "title": "A RESOLUTION to recognize and honor Holly Lynn Murphy for her dedicated service to the City of Millersville.",
-   "role": "sponsor",
-   "date": "2021-03-03",
-   "url": "https://legiscan.com/TN/bill/HJR0073/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-02-10",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0073-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
    "identifier": "HJR0095",
    "title": "A RESOLUTION to honor David Leatherwood upon the occasion of his retirement.",
    "role": "cosponsor",
@@ -21089,26 +19957,6 @@
     }
    ],
    "key": "TN-HJR0040-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HJR0042",
-   "title": "A RESOLUTION to recognize Jeremiah Murray on becoming an Eagle Scout.",
-   "role": "sponsor",
-   "date": "2021-03-02",
-   "url": "https://legiscan.com/TN/bill/HJR0042/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-02-08",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0042-2021"
   },
   {
    "state": "TN",
@@ -21888,19 +20736,6 @@
     }
    ],
    "key": "TN-HR0001-2021"
-  },
-  {
-   "state": "TN",
-   "session": "112th General Assembly",
-   "year": "2021",
-   "identifier": "HB0133",
-   "title": "AN ACT to amend Tennessee Code Annotated, Title 4, Chapter 51; Title 29 and Title 39, relative to sports gaming.",
-   "role": "sponsor",
-   "date": "2021-01-12",
-   "url": "https://legiscan.com/TN/bill/HB0133/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HB0133-2021"
   },
   {
    "state": "TN",
@@ -25409,26 +24244,6 @@
    "state": "TN",
    "session": "111th General Assembly",
    "year": "2019",
-   "identifier": "HJR0689",
-   "title": "Melissa Clark Gay",
-   "role": "sponsor",
-   "date": "2020-02-03",
-   "url": "https://legiscan.com/TN/bill/HJR0689/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2020-01-15",
-     "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TN-HJR0689-2019"
-  },
-  {
-   "state": "TN",
-   "session": "111th General Assembly",
-   "year": "2019",
    "identifier": "HJR0691",
    "title": "Scott W. Gilmer",
    "role": "cosponsor",
@@ -27783,19 +26598,6 @@
    "state": "TN",
    "session": "111th General Assembly",
    "year": "2019",
-   "identifier": "HJR0426",
-   "title": "Gracie Elizabeth Gumm, Salutatorian, Merrol Hyde Magnet School",
-   "role": "sponsor",
-   "date": "2019-04-22",
-   "url": "https://legiscan.com/TN/bill/HJR0426/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HJR0426-2019"
-  },
-  {
-   "state": "TN",
-   "session": "111th General Assembly",
-   "year": "2019",
    "identifier": "HJR0427",
    "title": "Mary Katherine Brown, Salutatorian, Merrol Hyde Magnet School",
    "role": "sponsor",
@@ -27817,45 +26619,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TN-HJR0428-2019"
-  },
-  {
-   "state": "TN",
-   "session": "111th General Assembly",
-   "year": "2019",
-   "identifier": "HJR0429",
-   "title": "Caroline Glenda Riley, Top Scholar, Merrol Hyde Magnet School",
-   "role": "sponsor",
-   "date": "2019-04-22",
-   "url": "https://legiscan.com/TN/bill/HJR0429/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HJR0429-2019"
-  },
-  {
-   "state": "TN",
-   "session": "111th General Assembly",
-   "year": "2019",
-   "identifier": "HJR0430",
-   "title": "Grace Victoria Riley, Top Scholar, Merrol Hyde Magnet School",
-   "role": "sponsor",
-   "date": "2019-04-22",
-   "url": "https://legiscan.com/TN/bill/HJR0430/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HJR0430-2019"
-  },
-  {
-   "state": "TN",
-   "session": "111th General Assembly",
-   "year": "2019",
-   "identifier": "HJR0431",
-   "title": "Gabrielle Nicole Steiner, Top Scholar, Merrol Hyde Magnet School",
-   "role": "sponsor",
-   "date": "2019-04-22",
-   "url": "https://legiscan.com/TN/bill/HJR0431/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TN-HJR0431-2019"
   },
   {
    "state": "TN",

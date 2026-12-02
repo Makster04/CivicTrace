@@ -2,15 +2,52 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "stratton",
  "name": "Juliana Stratton",
- "built": "2026-12-01",
+ "built": "2026-12-02",
  "sites": [
   "https://web.archive.org/",
   "https://julianastratton.com/"
  ],
  "years": [
+  2016,
+  2018,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://julianastratton.com/",
+   "saved": true,
+   "capture": {
+    "date": "2016-04-23",
+    "url": "https://web.archive.org/web/20160423041831/http://julianastratton.com:80/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20160423041831/http://julianastratton.com:80/",
+     "original": "http://julianastratton.com:80/",
+     "date": "2016-04-23",
+     "title": "- JULIANA STRATTON: THE WRONG CHOICE",
+     "text": "Check the facts and learn more: The Facts About Juliana Stratton"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://web.archive.org/",
+   "saved": true,
+   "capture": {
+    "date": "2018-11-06",
+    "url": "https://web.archive.org/web/20181106231613/https://web.archive.org/"
+   },
+   "pages": [],
+   "unread": [
+    "the list of web.archive.org's saved pages"
+   ],
+   "posts": []
+  },
   {
    "year": 2026,
    "electionDay": "2026-11-03",

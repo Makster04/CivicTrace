@@ -4,7 +4,7 @@
  "name": "Donavan McKinney",
  "built": "2026-12-02",
  "counts": {
-  "bills": 1323,
+  "bills": 1307,
   "votes": 504
  },
  "bills": [
@@ -119,19 +119,6 @@
     }
    ],
    "key": "MI-HB5121-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "HR0365",
-   "title": "A resolution to declare October 16, 2026, as Mammography Day in the state of Michigan.",
-   "role": "cosponsor",
-   "date": "2026-09-23",
-   "url": "https://legiscan.com/MI/bill/HR0365/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-HR0365-2025"
   },
   {
    "state": "MI",
@@ -1091,19 +1078,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "HR0338",
-   "title": "A resolution to urge the Trump Administration not to use Naval Station Guantánamo Bay for the detention of migrants, to urge the federal government to lift coercive economic measures against Cuba, and to urge the Administration to abandon any plans for military action against Cuba.",
-   "role": "cosponsor",
-   "date": "2026-06-25",
-   "url": "https://legiscan.com/MI/bill/HR0338/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-HR0338-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "HR 338",
@@ -1518,19 +1492,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "HR0333",
-   "title": "A resolution to declare June 17, 2026, as Solar Energy Awareness Day in the state of Michigan.",
-   "role": "cosponsor",
-   "date": "2026-06-17",
-   "url": "https://legiscan.com/MI/bill/HR0333/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-HR0333-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "HR 333",
@@ -1574,19 +1535,6 @@
     }
    ],
    "key": "MI-HB5387-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "HR0330",
-   "title": "A resolution to declare June 2026 as Gun Violence Awareness Month in the state of Michigan.",
-   "role": "cosponsor",
-   "date": "2026-06-11",
-   "url": "https://legiscan.com/MI/bill/HR0330/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-HR0330-2025"
   },
   {
    "state": "MI",
@@ -1786,19 +1734,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "HR0329",
-   "title": "A resolution to declare June 2026 as Lesbian, Gay, Bisexual, Transgender, and Queer Pride Month in the state of Michigan.",
-   "role": "cosponsor",
-   "date": "2026-06-04",
-   "url": "https://legiscan.com/MI/bill/HR0329/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-HR0329-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "HR 329",
@@ -1885,19 +1820,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "HR0327",
-   "title": "A resolution to declare June 2026 as Dairy Month in the state of Michigan.",
-   "role": "cosponsor",
-   "date": "2026-06-03",
-   "url": "https://legiscan.com/MI/bill/HR0327/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-HR0327-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "HR 327",
@@ -1921,19 +1843,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-HB6010-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "HR0325",
-   "title": "A resolution urging President Trump, the Internal Revenue Service, and all parties to the settlement agreement creating the “Anti-Weaponization Fund” to rescind the agreement.",
-   "role": "cosponsor",
-   "date": "2026-05-21",
-   "url": "https://legiscan.com/MI/bill/HR0325/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-HR0325-2025"
   },
   {
    "state": "MI",
@@ -2107,45 +2016,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "HR0315",
-   "title": "A resolution to declare May 2026 as Asian Pacific American Heritage Month in the state of Michigan",
-   "role": "cosponsor",
-   "date": "2026-05-14",
-   "url": "https://legiscan.com/MI/bill/HR0315/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-HR0315-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "HR0316",
-   "title": "A resolution to declare May 14, 2026, as Hmong Special Guerrilla Units Veterans Remembrance Day in the state of Michigan.",
-   "role": "cosponsor",
-   "date": "2026-05-14",
-   "url": "https://legiscan.com/MI/bill/HR0316/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-HR0316-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "HR0317",
-   "title": "A resolution to declare May 15, 2026, as Arts for Mental Health Awareness Day in the state of Michigan.",
-   "role": "cosponsor",
-   "date": "2026-05-14",
-   "url": "https://legiscan.com/MI/bill/HR0317/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-HR0317-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "HR 315",
@@ -2215,32 +2085,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-HB5927-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "HR0300",
-   "title": "A resolution to declare May 4-8, 2026, as Teacher Appreciation Week in the state of Michigan.",
-   "role": "cosponsor",
-   "date": "2026-04-30",
-   "url": "https://legiscan.com/MI/bill/HR0300/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-HR0300-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "HR0302",
-   "title": "A resolution to declare May 2026 as Jewish American Heritage Month in the state of Michigan.",
-   "role": "cosponsor",
-   "date": "2026-04-30",
-   "url": "https://legiscan.com/MI/bill/HR0302/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-HR0302-2025"
   },
   {
    "state": "MI",
@@ -2504,19 +2348,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "HR0285",
-   "title": "A resolution calling on the United States Department of Justice to conduct a full investigation of any person, regardless of political affiliation, mentioned in the Epstein files.",
-   "role": "cosponsor",
-   "date": "2026-04-16",
-   "url": "https://legiscan.com/MI/bill/HR0285/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-HR0285-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "HR 285",
@@ -2652,19 +2483,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-HB5771-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "HR0273",
-   "title": "A resolution to declare April 2026 as Child Abuse Prevention Month in the state of Michigan.",
-   "role": "cosponsor",
-   "date": "2026-04-14",
-   "url": "https://legiscan.com/MI/bill/HR0273/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-HR0273-2025"
   },
   {
    "state": "MI",
@@ -3246,19 +3064,6 @@
   },
   {
    "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "HR0243",
-   "title": "A resolution to declare February 11, 2026, as White Shirt Day in the state of Michigan.",
-   "role": "cosponsor",
-   "date": "2026-02-05",
-   "url": "https://legiscan.com/MI/bill/HR0243/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-HR0243-2025"
-  },
-  {
-   "state": "MI",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "HR 243",
@@ -3570,19 +3375,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "MI-HB5393-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "HR0229",
-   "title": "A resolution to recognize the Michigan Air Guard Historical Association on the occasion of its 50th anniversary.",
-   "role": "cosponsor",
-   "date": "2025-12-17",
-   "url": "https://legiscan.com/MI/bill/HR0229/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MI-HR0229-2025"
   },
   {
    "state": "MI",

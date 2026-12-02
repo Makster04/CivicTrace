@@ -2,14 +2,98 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "tronegarriott",
  "name": "Sarah Trone Garriott",
- "built": "2026-12-01",
+ "built": "2026-12-02",
  "sites": [
   "https://sarahforiowa.com/"
  ],
  "years": [
+  2020,
+  2022,
+  2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://sarahforiowa.com/",
+   "saved": true,
+   "capture": {
+    "date": "2020-09-26",
+    "url": "https://web.archive.org/web/20200926202920/https://www.sarahforiowa.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20200926202920/https://www.sarahforiowa.com/",
+     "original": "https://www.sarahforiowa.com/",
+     "date": "2020-09-26",
+     "title": "Sarah for Iowa | Democrat for State Senate District 22",
+     "text": "JOIN THE CAMPAIGN TODAY!\nWe need your help! How will you join in the effort?\nReceive notes from the campaign trail and learn about upcoming events.\nShow support in your neighborhood, ask how you can receive a yard sign!\nRemembering the Srebrenica Massacre\nAn Evening with Tom & Christie Vilsack\nSARAH TRONE GARRIOTT for STATE SENATE"
+    },
+    {
+     "url": "https://web.archive.org/web/20201030154951/https://www.sarahforiowa.com/where-i-stand",
+     "original": "https://www.sarahforiowa.com/where-i-stand",
+     "date": "2020-10-30",
+     "title": "WHERE I STAND | Sarah for Iowa",
+     "text": "## PLATFORM\nSARAH TRONE GARRIOTT for STATE SENATE\nMy family is not the only one counting on strong public schools for our children. Strong public schools build strong communities and a strong economy.\nOur businesses depend on an educated workforce. But years of measly increases—so small they don’t even keep pace with inflation, let alone meet actual needs—has taken a toll on our classrooms.\nIowa should have the strongest schools of any state. All children, regardless of where they live, deserve access to high quality education. Our schools must be able to attract and retain quality educators and support staff.\nI will work to make these hopes a reality as a legislator who values, supports, and appropriately funds our public schools.\nThe Des Moines Metro area is a vibrant and diverse community. We have a responsibility to intentionally engage this gift of diversity, building relationships across difference so we can do great things together.\nMy career - my calling - has been devoted to bringing people together.\nAs a legislator I will continue my diversity work, striving for the day that all are safe, have access to the services and resources we need, and our civil rights are protected.\nI know what it is like to be caught between $1,800 a month for child care and student loans. Even with two incomes our family has often struggled to make ends meet.\nAccording to the United Way nearly 40% of Iowans are not making a survival wage that can cover the true cost of living. A recent article in the Des Moines Register estimates we are 12,000 units short of affordable housing in our metro area. When thousands of households are paying 40, 50, even 60 percent of their wages for housing--that doesn’t leave enough for everything else.\nToo many in our Iowa State Senate fall back on the myth that people are just not working hard enough. The real problem is that our economy is not working for the people. Not only can I relate to the economic pressures that Iowans are facing, I’m ready to do something about it.\nWater, Air, Soil\nOur future depends on our precious natural resources and we can no longer take them for granted. To maintain the quality of life in our state and to continue growing our economy we must protect our water, air, and soil.\nIowa can lead our nation with innovative approaches to managing our resources. In the State Senate, I will be a forward thinking leader who will address these significant and pressing concerns.\nAs a state we have to find a way to pay for the vital services and structural needs that make Iowa a great place to live. It’s not an argument over whether we raise or lower taxes, but rather where the money comes from and how we invest it.\nI’d rather see our tax revenues invested in our Iowa communities. We’ve already had too many years of tax giveaways to out of state corporations with nothing to show for Iowans. I’m ready to put our tax dollars to work to benefit the people who live in our state.\nState legislators should be seeking more ways to involve the public in the decision-making process, not fewer. But limiting opportunity for public comment, passing bills in the middle of the night, and setting new restrictions on voter participation are all signs that our current leadership isn’t interested in what Iowans have to say.\nThey do seem very interested in what big out-of-state money has to say.\nOur democracy works when our legislators listen to their constituents. I will bring my strong record of community engagement, clear communication, and transparency into the Senate for the benefit of the people.\nMedicaid privatization has been an expensive failure. Rural hospitals are closing. Providers are refusing patients. People are not getting the care they need. The cost of mismanagement is passed on to all of us.\nDefunding family planning programs in our state has also added to the lack of affordable and accessible care, putting public health at risk.\nAs a former hospital chaplain I understand that investing in the health and well-being of our community pays off. As a board member for a senior care facility, I know that improving quality of care also means lowering long-term costs.\nAs your state legislator, I will not be pressured to sacrifice quality care for ideology or profit. I won’t be fooled by promises of short term savings that come at the expense of lives."
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2022,
+   "electionDay": "2022-11-08",
+   "site": "https://sarahforiowa.com/",
+   "saved": true,
+   "capture": {
+    "date": "2022-11-08",
+    "url": "https://web.archive.org/web/20221108215610/https://www.sarahforiowa.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20221108215610/https://www.sarahforiowa.com/",
+     "original": "https://www.sarahforiowa.com/",
+     "date": "2022-11-08",
+     "title": "Sarah for Iowa | Democrat for State Senate District 14",
+     "text": "STATE SENATOR SARAH TRONE GARRIOTT\nSarah has always felt called to serve. This same sense of call is what inspires her to serve in Iowa Senate District 22"
+    },
+    {
+     "url": "https://web.archive.org/web/20221105085944/https://www.sarahforiowa.com/where-i-stand",
+     "original": "https://www.sarahforiowa.com/where-i-stand",
+     "date": "2022-11-05",
+     "title": "Sarah Trone Garriott | Iowa SD-14 | Issues",
+     "text": "## PLATFORM\nSTATE SENATOR SARAH TRONE GARRIOTT\nMy family is not the only one counting on strong public schools for our children. Strong public schools build strong communities and a strong economy.\nOur businesses depend on an educated workforce. But years of measly increases—so small they don’t even keep pace with inflation, let alone meet actual needs—has taken a toll on our classrooms.\nIowa should have the strongest schools of any state. All children, regardless of where they live, deserve access to high quality education. Our schools must be able to attract and retain quality educators and support staff.\nI will work to make these hopes a reality as a legislator who values, supports, and appropriately funds our public schools.\nThe Des Moines Metro area is a vibrant and diverse community. We have a responsibility to intentionally engage this gift of diversity, building relationships across difference so we can do great things together.\nMy career - my calling - has been devoted to bringing people together.\nAs a legislator I will continue my diversity work, striving for the day that all are safe, have access to the services and resources we need, and our civil rights are protected.\nI know what it is like to be caught between $1,800 a month for child care and student loans. Even with two incomes our family has often struggled to make ends meet.\nAccording to the United Way nearly 40% of Iowans are not making a survival wage that can cover the true cost of living. A recent article in the Des Moines Register estimates we are 12,000 units short of affordable housing in our metro area. When thousands of households are paying 40, 50, even 60 percent of their wages for housing--that doesn’t leave enough for everything else.\nToo many in our Iowa State Senate fall back on the myth that people are just not working hard enough. The real problem is that our economy is not working for the people. Not only can I relate to the economic pressures that Iowans are facing, I’m ready to do something about it.\nWater, Air, Soil\nOur future depends on our precious natural resources and we can no longer take them for granted. To maintain the quality of life in our state and to continue growing our economy we must protect our water, air, and soil.\nIowa can lead our nation with innovative approaches to managing our resources. In the State Senate, I will be a forward thinking leader who will address these significant and pressing concerns.\nAs a state we have to find a way to pay for the vital services and structural needs that make Iowa a great place to live. It’s not an argument over whether we raise or lower taxes, but rather where the money comes from and how we invest it.\nI’d rather see our tax revenues invested in our Iowa communities. We’ve already had too many years of tax giveaways to out of state corporations with nothing to show for Iowans. I’m ready to put our tax dollars to work to benefit the people who live in our state.\nState legislators should be seeking more ways to involve the public in the decision-making process, not fewer. But limiting opportunity for public comment, passing bills in the middle of the night, and setting new restrictions on voter participation are all signs that our current leadership isn’t interested in what Iowans have to say.\nThey do seem very interested in what big out-of-state money has to say.\nOur democracy works when our legislators listen to their constituents. I will bring my strong record of community engagement, clear communication, and transparency into the Senate for the benefit of the people.\nMedicaid privatization has been an expensive failure. Rural hospitals are closing. Providers are refusing patients. People are not getting the care they need. The cost of mismanagement is passed on to all of us.\nDefunding family planning programs in our state has also added to the lack of affordable and accessible care, putting public health at risk.\nAs a former hospital chaplain I understand that investing in the health and well-being of our community pays off. As a board member for a senior care facility, I know that improving quality of care also means lowering long-term costs.\nAs your state legislator, I will not be pressured to sacrifice quality care for ideology or profit. I won’t be fooled by promises of short term savings that come at the expense of lives."
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://sarahforiowa.com/",
+   "saved": true,
+   "capture": {
+    "date": "2024-11-05",
+    "url": "https://web.archive.org/web/20241105030351/https://www.sarahforiowa.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20241105030351/https://www.sarahforiowa.com/",
+     "original": "https://www.sarahforiowa.com/",
+     "date": "2024-11-05",
+     "title": "Sarah for Iowa | Democrat for State Senate District 14",
+     "text": "top of page\nSTATE SENATOR SARAH TRONE GARRIOTT\nbottom of page\nSarah Trone Garriott is an Iowa State Senator representing District 14."
+    },
+    {
+     "url": "https://web.archive.org/web/20241019052859/https://www.sarahforiowa.com/where-i-stand",
+     "original": "https://www.sarahforiowa.com/where-i-stand",
+     "date": "2024-10-19",
+     "title": "Sarah Trone Garriott | Iowa SD-14 | Issues",
+     "text": "top of page\n## PLATFORM\nSTATE SENATOR SARAH TRONE GARRIOTT\nLike a lot of people who live in this district, my family also counts on strong public schools for our children. The future of our state depends on our public schools.\nBut a decade of measly increases—so small they don’t even keep pace with inflation, let alone meet actual needs—has taken a toll on our classrooms. Meanwhile, out of state influences have pushed and passed an unlimited giveaway of millions in public dollars through private school vouchers. We’ve seen extreme legislators vilify our beloved educators. Book bans, defunding the Area Education Agencies, and a punitive state-wide attendance are undermining public education.\nI am a legislator who values, supports, and stands up for our public schools. I opposed private school vouchers, book bans, the destructive AEA bill, and the misguided attendance policy. I filed bills to invest in early childhood education and voted to fund mental health supports in the schools. When the State Senate President called teachers “sinister,” I ran against him and defeated him. I listen to educators, parents, students and make sure their voices are heard in the legislative process.\nThe near-total abortion ban is devastating reproductive care in our state, putting lives at risk, and threatening the quality of reproductive care for all. Iowan already ranks last among states in OBGYNs per capita. Now it will be even harder to recruit and retain physicians to practice in a state where they could be prosecuted for providing best practice care to their patients. Bills that threaten contraception and IVF make it clear that all reproductive care is on the line in Iowa.\nThis is an issue that directly impacts my life. The right to make deeply personal, private health care decisions should belong to the Iowans themselves—not politicians. In the State Senate I have been a passionate advocate to protect our rights and improve access to reproductive care.\nAs a parent, not a day goes by that I worry about the safety of my children. The number one cause of death for children in our country is firearms. School shootings are a terrifying reality as we unfortunately have experienced in our own state. The vast majority of gun deaths in Iowa are suicides and too many of us have been personally impacted. Common sense gun safety laws save lives and protect the rights of responsible firearm owners. I support policy created with public health experts and law enforcement to make our communities safer.\nThe Des Moines Metro area is a vibrant and diverse community. We have a responsibility to intentionally engage this gift of diversity, building relationships across difference so we can do great things together.\nMy career - my calling - has been devoted to bringing people together.\nAs a legislator I strive for the day that all are safe, have access to the services and resources we need, and our civil rights are protected. I demonstrate that commitment by showing up and spending time with the diverse members of our community. I work hard to educate my neighbors of all ages and backgrounds about the legislative process so they have voice in their state government. I have repeatedly stood up to and spoken out against harmful policies that create an unwelcoming and unsafe environment for our neighbors.\nI know what it is like to be caught between child care bills that costs more than our mortgage and student loans. Even with two incomes our family has often struggled to make ends meet. Not only can I relate to the economic pressures that Iowans are facing, for years I have worked with the non-profits that are on the front lines assisting our neighbors.\nToo many in our Iowa State Senate fall back on the myth that people are just not working hard enough. The real problem is that our economy is not working for the people. I am an advocate for policies that truly help our neighbors and build a stronger economy. I stand up for quality affordable child care, strong public schools, tax policies that are fair, accessible health care, and a government that listens to regular Iowans—not out of state big money interests.\nWater, Air, Soil\nOur future depends on our precious natural resources and we cannot take them for granted. To maintain the quality of life in our state we must protect our water, air, and soil.\nIowa can lead our nation with innovative approaches to managing our resources. In the State Senate, I have been a fierce advocate for public land to benefit water quality and wildlife habitat. When the majority party has attacked water quality testing and research, I have spoken out. I have supported legislation to investigate Iowa’s rising cancer rates, investments in small-scale farmers, policies that encourage renewable energy production and innovative agricultural practices.\nWe have a responsibility to Iowans to provide the vital services and infrastructure that make our state a great place to live. I want our tax policy to demonstrate a commitment to investing in the people and communities of our great state.\nWe’ve already had too many years of tax giveaways to out of state corporations with nothing to show for Iowans. The majority party has rushed through tax policies benefitting the wealthy, pushing more and more of the burden on to property taxes. That’s not fair to Iowa taxpayers. I stand for a thoughtful approach to tax policy that works with county and local leaders to create policies that encourage growth and strengthen the quality of life.\nHealth Care and Mental Health\nRural hospitals are closing. Providers are refusing patients. People are not getting the care they need. Our most vulnerable elders are at risk. People with disabilities are struggling to find care that enable fullness of life. When our neighbors need help for their mental health they have to travel hundreds of miles or wait months. These are the outcomes of the majority party’s health care policies: privatizing Medicaid, refusing to adequately fund services, restructuring and rearranging without real investment, and turning a blind eye to neglect and abuse.\nAs a former hospital chaplain, I understand that investing in health and well-being our community pays off. As a board member for a senior care facility, I know that improving quality of care also means lowering long-term costs. As your state legislator, I am committed to making real improvements in our state’s health care.\nState legislators should be seeking more ways to involve the public in the decision-making process, not fewer. But limiting opportunity for public comment, passing bills in the middle of the night, and setting new restrictions on voter participation are all signs that our current leadership isn’t interested in what Iowans have to say.\nThey do seem very interested in what big out-of-state money has to say.\nOur democracy works when our legislators listen to their constituents. I bring my strong record of community engagement, clear communication, and transparency into the Senate for the benefit of the people.\nbottom of page"
+    }
+   ],
+   "posts": []
+  },
   {
    "year": 2026,
    "electionDay": "2026-11-03",

@@ -4,8 +4,8 @@
  "name": "Wes Climer",
  "built": "2026-12-02",
  "counts": {
-  "bills": 794,
-  "votes": 301
+  "bills": 625,
+  "votes": 239
  },
  "bills": [
   {
@@ -99,58 +99,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0508",
-   "title": "Monuments",
-   "role": "cosponsor",
-   "date": "2026-06-03",
-   "url": "https://legiscan.com/SC/bill/S0508/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-04-15",
-     "motion": "Senate: To Lay On The Table Amendment Number 16",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-04-15",
-     "motion": "Senate: 3rd Reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-05-14",
-     "motion": "Senate: To Adopt The Conference Report",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0508-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0032",
-   "title": "Pregnancy Resource Act",
-   "role": "cosponsor",
-   "date": "2026-06-02",
-   "url": "https://legiscan.com/SC/bill/S0032/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-04-01",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0032-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "S 32",
@@ -168,46 +116,6 @@
     }
    ],
    "key": "SC-S32-2026"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0357",
-   "title": "Mail Theft",
-   "role": "cosponsor",
-   "date": "2026-05-26",
-   "url": "https://legiscan.com/SC/bill/S0357/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-04-24",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0357-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0439",
-   "title": "Manufacturing property tax exemption",
-   "role": "cosponsor",
-   "date": "2026-05-26",
-   "url": "https://legiscan.com/SC/bill/S0439/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-05-01",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0439-2025"
   },
   {
    "state": "SC",
@@ -363,26 +271,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0355",
-   "title": "Micro-distillery tastings",
-   "role": "cosponsor",
-   "date": "2026-05-06",
-   "url": "https://legiscan.com/SC/bill/S0355/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-05-05",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0355-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "S 427",
@@ -426,26 +314,6 @@
     }
    ],
    "key": "SC-S936-2026"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0936",
-   "title": "Nuclear Lifecycle Innovation Campus",
-   "role": "cosponsor",
-   "date": "2026-04-30",
-   "url": "https://legiscan.com/SC/bill/S0936/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-04-29",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0936-2025"
   },
   {
    "state": "SC",
@@ -499,46 +367,6 @@
     }
    ],
    "key": "SC-S872-2026"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0869",
-   "title": "Permanent License Plates",
-   "role": "sponsor",
-   "date": "2026-04-29",
-   "url": "https://legiscan.com/SC/bill/S0869/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-04-28",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0869-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0872",
-   "title": "Immigration Status on Driver's License",
-   "role": "cosponsor",
-   "date": "2026-04-29",
-   "url": "https://legiscan.com/SC/bill/S0872/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-04-28",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0872-2025"
   },
   {
    "state": "SC",
@@ -763,19 +591,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0974",
-   "title": "Lionel Smith, Ltd",
-   "role": "cosponsor",
-   "date": "2026-03-04",
-   "url": "https://legiscan.com/SC/bill/S0974/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0974-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "S 974",
@@ -786,19 +601,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S974-2026"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0964",
-   "title": "Suits and Sneakers Day",
-   "role": "cosponsor",
-   "date": "2026-02-26",
-   "url": "https://legiscan.com/SC/bill/S0964/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0964-2025"
   },
   {
    "state": "SC",
@@ -822,39 +624,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0723",
-   "title": "CSAM penalties",
-   "role": "cosponsor",
-   "date": "2026-02-25",
-   "url": "https://legiscan.com/SC/bill/S0723/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-02-24",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0723-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0954",
-   "title": "Sgt. Bruce Cook awarded the French Legion of Honor from WWII",
-   "role": "cosponsor",
-   "date": "2026-02-24",
-   "url": "https://legiscan.com/SC/bill/S0954/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0954-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "S 954",
@@ -865,32 +634,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S954-2026"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0940",
-   "title": "Product Liability",
-   "role": "cosponsor",
-   "date": "2026-02-19",
-   "url": "https://legiscan.com/SC/bill/S0940/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0940-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0941",
-   "title": "C-funds",
-   "role": "cosponsor",
-   "date": "2026-02-19",
-   "url": "https://legiscan.com/SC/bill/S0941/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0941-2025"
   },
   {
    "state": "SC",
@@ -920,19 +663,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0938",
-   "title": "Jesse Jackson sympathy",
-   "role": "cosponsor",
-   "date": "2026-02-18",
-   "url": "https://legiscan.com/SC/bill/S0938/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0938-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "S 930",
@@ -959,19 +689,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0930",
-   "title": "Calculating Medical Expenses for Damage Awards",
-   "role": "cosponsor",
-   "date": "2026-02-17",
-   "url": "https://legiscan.com/SC/bill/S0930/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0930-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "S 926",
@@ -985,32 +702,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0926",
-   "title": "Disability Advocacy Day",
-   "role": "cosponsor",
-   "date": "2026-02-12",
-   "url": "https://legiscan.com/SC/bill/S0926/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0926-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0908",
-   "title": "Michael “Mike� Carlisle",
-   "role": "cosponsor",
-   "date": "2026-02-11",
-   "url": "https://legiscan.com/SC/bill/S0908/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0908-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "S 908",
@@ -1021,50 +712,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S908-2026"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0052",
-   "title": "Driving under the influence",
-   "role": "cosponsor",
-   "date": "2026-02-05",
-   "url": "https://legiscan.com/SC/bill/S0052/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-01-15",
-     "motion": "Senate: To Set For Special Order",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-02-04",
-     "motion": "Senate: To Lay On The Table Amendment Number 45",
-     "option": "yes",
-     "result": "fail"
-    },
-    {
-     "date": "2026-02-04",
-     "motion": "Senate: To Adopt Amendment Number 45",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2026-02-04",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-06-25",
-     "motion": "Senate: To Grant Free Conference Powers",
-     "option": "yes",
-     "result": "fail"
-    }
-   ],
-   "key": "SC-S0052-2025"
   },
   {
    "state": "SC",
@@ -1101,32 +748,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0865",
-   "title": "South Carolina Military Veterans Hall of Fame",
-   "role": "cosponsor",
-   "date": "2026-02-03",
-   "url": "https://legiscan.com/SC/bill/S0865/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0865-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0878",
-   "title": "Third-Party Electric Supplier",
-   "role": "cosponsor",
-   "date": "2026-02-03",
-   "url": "https://legiscan.com/SC/bill/S0878/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0878-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "S 865",
@@ -1153,45 +774,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0846",
-   "title": "James F. Byrnes Softball",
-   "role": "cosponsor",
-   "date": "2026-01-28",
-   "url": "https://legiscan.com/SC/bill/S0846/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0846-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0847",
-   "title": "Challenger Space Shuttle and Ronald McNair Day",
-   "role": "cosponsor",
-   "date": "2026-01-28",
-   "url": "https://legiscan.com/SC/bill/S0847/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0847-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0849",
-   "title": "Alcohol delivery and curbside pickup",
-   "role": "cosponsor",
-   "date": "2026-01-28",
-   "url": "https://legiscan.com/SC/bill/S0849/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0849-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "S 847",
@@ -1202,45 +784,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S847-2026"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0842",
-   "title": "Thomas Stowe \"Tom\" Mulkin",
-   "role": "cosponsor",
-   "date": "2026-01-21",
-   "url": "https://legiscan.com/SC/bill/S0842/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0842-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0843",
-   "title": "Pamela J. Broughton, retirement",
-   "role": "cosponsor",
-   "date": "2026-01-21",
-   "url": "https://legiscan.com/SC/bill/S0843/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0843-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0844",
-   "title": "Carolina Day",
-   "role": "cosponsor",
-   "date": "2026-01-21",
-   "url": "https://legiscan.com/SC/bill/S0844/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0844-2025"
   },
   {
    "state": "SC",
@@ -1296,19 +839,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0817",
-   "title": "Aiken Scholars Academy",
-   "role": "cosponsor",
-   "date": "2026-01-20",
-   "url": "https://legiscan.com/SC/bill/S0817/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0817-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "S 817",
@@ -1319,19 +849,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S817-2026"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0755",
-   "title": "Gail Gingrey",
-   "role": "cosponsor",
-   "date": "2026-01-14",
-   "url": "https://legiscan.com/SC/bill/S0755/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0755-2025"
   },
   {
    "state": "SC",
@@ -1411,58 +928,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0686",
-   "title": "Prohibition of Discrimination in Contracts",
-   "role": "cosponsor",
-   "date": "2026-01-13",
-   "url": "https://legiscan.com/SC/bill/S0686/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0686-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0696",
-   "title": "JMSC Reform",
-   "role": "sponsor",
-   "date": "2026-01-13",
-   "url": "https://legiscan.com/SC/bill/S0696/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0696-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0710",
-   "title": "Prescriptions for Minors",
-   "role": "cosponsor",
-   "date": "2026-01-13",
-   "url": "https://legiscan.com/SC/bill/S0710/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0710-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0759",
-   "title": "York County Republicans",
-   "role": "sponsor",
-   "date": "2026-01-13",
-   "url": "https://legiscan.com/SC/bill/S0759/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0759-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "S 686",
@@ -1489,26 +954,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0051",
-   "title": "Public Service Authority RFP for V.C. Summer",
-   "role": "cosponsor",
-   "date": "2025-06-05",
-   "url": "https://legiscan.com/SC/bill/S0051/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-25",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0051-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "S 51",
@@ -1526,45 +971,6 @@
     }
    ],
    "key": "SC-S51-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0681",
-   "title": "Emily Cummings Cope Retirement",
-   "role": "cosponsor",
-   "date": "2025-05-28",
-   "url": "https://legiscan.com/SC/bill/S0681/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0681-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0684",
-   "title": "Oath of office",
-   "role": "cosponsor",
-   "date": "2025-05-28",
-   "url": "https://legiscan.com/SC/bill/S0684/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0684-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0685",
-   "title": "National Guard Day in South Carolina",
-   "role": "cosponsor",
-   "date": "2025-05-28",
-   "url": "https://legiscan.com/SC/bill/S0685/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0685-2025"
   },
   {
    "state": "SC",
@@ -1604,70 +1010,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S685-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0028",
-   "title": "AI Child Abuse",
-   "role": "cosponsor",
-   "date": "2025-05-27",
-   "url": "https://legiscan.com/SC/bill/S0028/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-13",
-     "motion": "Senate: To Lay On The Table Amendment Number 4a",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-02-13",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-02-18",
-     "motion": "Senate: 3rd Reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-05-06",
-     "motion": "Senate: To Adopt Amendment",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0028-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0074",
-   "title": "Electronic Records",
-   "role": "cosponsor",
-   "date": "2025-05-27",
-   "url": "https://legiscan.com/SC/bill/S0074/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-11",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-05-06",
-     "motion": "Senate: To Adopt Amendment",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0074-2025"
   },
   {
    "state": "SC",
@@ -1735,26 +1077,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0176",
-   "title": "Certified Public Accountants",
-   "role": "sponsor",
-   "date": "2025-05-19",
-   "url": "https://legiscan.com/SC/bill/S0176/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-03-11",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0176-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "S 176",
@@ -1772,66 +1094,6 @@
     }
    ],
    "key": "SC-S176-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0103",
-   "title": "Labeling of Synthetic Food Product",
-   "role": "sponsor",
-   "date": "2025-05-16",
-   "url": "https://legiscan.com/SC/bill/S0103/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-04",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0103-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0275",
-   "title": "EV Charging Stations",
-   "role": "cosponsor",
-   "date": "2025-05-16",
-   "url": "https://legiscan.com/SC/bill/S0275/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-26",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0275-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0307",
-   "title": "Peer-to-peer Car Sharing",
-   "role": "sponsor",
-   "date": "2025-05-16",
-   "url": "https://legiscan.com/SC/bill/S0307/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-03-27",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0307-2025"
   },
   {
    "state": "SC",
@@ -1897,69 +1159,6 @@
    "state": "SC",
    "session": "126th General Assembly",
    "year": "2025",
-   "identifier": "S0318",
-   "title": "Government Efficiency",
-   "role": "cosponsor",
-   "date": "2025-05-08",
-   "url": "https://legiscan.com/SC/bill/S0318/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-05-07",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-05-08",
-     "motion": "Senate: Rule 15",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-05-08",
-     "motion": "Senate: Cloture Motion",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-05-08",
-     "motion": "Senate: To Adopt Amendment Number 6",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2025-05-08",
-     "motion": "Senate: To Adopt Amendment Number 8",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2025-05-08",
-     "motion": "Senate: 3rd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0318-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0668",
-   "title": "Ports Authority Board",
-   "role": "cosponsor",
-   "date": "2025-05-08",
-   "url": "https://legiscan.com/SC/bill/S0668/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0668-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
    "identifier": "S 121",
    "title": "Adoption",
    "role": null,
@@ -1991,19 +1190,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0650",
-   "title": "Ivermectin Deregulation",
-   "role": "sponsor",
-   "date": "2025-05-06",
-   "url": "https://legiscan.com/SC/bill/S0650/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0650-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "S 650",
@@ -2017,19 +1203,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0633",
-   "title": "Lung Cancer Awareness Month",
-   "role": "cosponsor",
-   "date": "2025-05-01",
-   "url": "https://legiscan.com/SC/bill/S0633/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0633-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "S 633",
@@ -2040,32 +1213,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S633-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0611",
-   "title": "Diana Floyd Concurrent",
-   "role": "cosponsor",
-   "date": "2025-04-30",
-   "url": "https://legiscan.com/SC/bill/S0611/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0611-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0630",
-   "title": "Marine Corps 250th Anniversary",
-   "role": "cosponsor",
-   "date": "2025-04-30",
-   "url": "https://legiscan.com/SC/bill/S0630/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0630-2025"
   },
   {
    "state": "SC",
@@ -2092,19 +1239,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S630-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0622",
-   "title": "JMSC Retired Judges",
-   "role": "sponsor",
-   "date": "2025-04-29",
-   "url": "https://legiscan.com/SC/bill/S0622/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0622-2025"
   },
   {
    "state": "SC",
@@ -2147,58 +1281,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0567",
-   "title": "James E. Stewart Co-Op Board",
-   "role": "cosponsor",
-   "date": "2025-04-22",
-   "url": "https://legiscan.com/SC/bill/S0567/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0567-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0589",
-   "title": "SNAP Lunches",
-   "role": "sponsor",
-   "date": "2025-04-22",
-   "url": "https://legiscan.com/SC/bill/S0589/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0589-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0590",
-   "title": "Term Limits Constitutional Amendment",
-   "role": "cosponsor",
-   "date": "2025-04-22",
-   "url": "https://legiscan.com/SC/bill/S0590/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0590-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0591",
-   "title": "Mary Elizabeth Mullikin Annual Legislative Softball Game",
-   "role": "cosponsor",
-   "date": "2025-04-22",
-   "url": "https://legiscan.com/SC/bill/S0591/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0591-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "S 590",
@@ -2222,19 +1304,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S591-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0568",
-   "title": "Vicki Snelgrove Retirement",
-   "role": "cosponsor",
-   "date": "2025-04-16",
-   "url": "https://legiscan.com/SC/bill/S0568/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0568-2025"
   },
   {
    "state": "SC",
@@ -2281,45 +1350,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S533-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0537",
-   "title": "School District Grading Policies",
-   "role": "cosponsor",
-   "date": "2025-04-03",
-   "url": "https://legiscan.com/SC/bill/S0537/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0537-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0540",
-   "title": "Definition of child abuse",
-   "role": "cosponsor",
-   "date": "2025-04-03",
-   "url": "https://legiscan.com/SC/bill/S0540/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0540-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0544",
-   "title": "Kidney Disease Awareness Day",
-   "role": "cosponsor",
-   "date": "2025-04-03",
-   "url": "https://legiscan.com/SC/bill/S0544/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0544-2025"
   },
   {
    "state": "SC",
@@ -2400,32 +1430,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0533",
-   "title": "Subpoena Powers",
-   "role": "cosponsor",
-   "date": "2025-04-02",
-   "url": "https://legiscan.com/SC/bill/S0533/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0533-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0519",
-   "title": "Cigarettes for heating",
-   "role": "cosponsor",
-   "date": "2025-04-01",
-   "url": "https://legiscan.com/SC/bill/S0519/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0519-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "S 519",
@@ -2439,57 +1443,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0244",
-   "title": "Tort Reform",
-   "role": "cosponsor",
-   "date": "2025-03-27",
-   "url": "https://legiscan.com/SC/bill/S0244/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-27",
-     "motion": "Senate: To Set For Special Order",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-03-06",
-     "motion": "Senate: To Lay On The Table Amendment Number 1a",
-     "option": "yes",
-     "result": "fail"
-    },
-    {
-     "date": "2025-03-18",
-     "motion": "Senate: To Recede For 15 Minutes",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-03-26",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0244-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0511",
-   "title": "Major James Capers, Jr.",
-   "role": "cosponsor",
-   "date": "2025-03-27",
-   "url": "https://legiscan.com/SC/bill/S0511/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0511-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "S 511",
@@ -2500,19 +1453,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S511-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0503",
-   "title": "Riverbanks Botanical Garden, 30th anniversary",
-   "role": "cosponsor",
-   "date": "2025-03-26",
-   "url": "https://legiscan.com/SC/bill/S0503/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0503-2025"
   },
   {
    "state": "SC",
@@ -2542,19 +1482,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0462",
-   "title": "Sales tax exemption",
-   "role": "cosponsor",
-   "date": "2025-03-18",
-   "url": "https://legiscan.com/SC/bill/S0462/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0462-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "S 462",
@@ -2565,45 +1492,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S462-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0450",
-   "title": "Qualifications of Superintendents",
-   "role": "sponsor",
-   "date": "2025-03-13",
-   "url": "https://legiscan.com/SC/bill/S0450/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0450-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0451",
-   "title": "School Bus Interior Camera System",
-   "role": "sponsor",
-   "date": "2025-03-13",
-   "url": "https://legiscan.com/SC/bill/S0451/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0451-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0456",
-   "title": "Forestry Commission",
-   "role": "cosponsor",
-   "date": "2025-03-13",
-   "url": "https://legiscan.com/SC/bill/S0456/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0456-2025"
   },
   {
    "state": "SC",
@@ -2643,45 +1531,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S456-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0440",
-   "title": "4-H Day",
-   "role": "sponsor",
-   "date": "2025-03-11",
-   "url": "https://legiscan.com/SC/bill/S0440/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0440-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0426",
-   "title": "Circuit Public Defenders",
-   "role": "cosponsor",
-   "date": "2025-03-05",
-   "url": "https://legiscan.com/SC/bill/S0426/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0426-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0427",
-   "title": "Mistreating Horses Prohibited",
-   "role": "cosponsor",
-   "date": "2025-03-05",
-   "url": "https://legiscan.com/SC/bill/S0427/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0427-2025"
   },
   {
    "state": "SC",
@@ -2728,52 +1577,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S426-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0404",
-   "title": "Charlie Timmerman Death",
-   "role": "cosponsor",
-   "date": "2025-03-04",
-   "url": "https://legiscan.com/SC/bill/S0404/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0404-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0264",
-   "title": "Property tax exemptions",
-   "role": "cosponsor",
-   "date": "2025-02-27",
-   "url": "https://legiscan.com/SC/bill/S0264/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-26",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0264-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0394",
-   "title": "Suits and Sneakers Day",
-   "role": "cosponsor",
-   "date": "2025-02-26",
-   "url": "https://legiscan.com/SC/bill/S0394/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0394-2025"
   },
   {
    "state": "SC",
@@ -2836,19 +1639,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0370",
-   "title": "Williams Transco Southeast Supply Enhancement Project",
-   "role": "cosponsor",
-   "date": "2025-02-20",
-   "url": "https://legiscan.com/SC/bill/S0370/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0370-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "S 370",
@@ -2875,32 +1665,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0338",
-   "title": "Second Amendment Privacy Act",
-   "role": "sponsor",
-   "date": "2025-02-12",
-   "url": "https://legiscan.com/SC/bill/S0338/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0338-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0317",
-   "title": "House Boat taxes",
-   "role": "cosponsor",
-   "date": "2025-02-05",
-   "url": "https://legiscan.com/SC/bill/S0317/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0317-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "S 317",
@@ -2911,45 +1675,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S317-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0305",
-   "title": "Voter registration, party affiliation",
-   "role": "sponsor",
-   "date": "2025-02-04",
-   "url": "https://legiscan.com/SC/bill/S0305/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0305-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0306",
-   "title": "Tuition Tax Credits",
-   "role": "sponsor",
-   "date": "2025-02-04",
-   "url": "https://legiscan.com/SC/bill/S0306/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0306-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0310",
-   "title": "St. Jude Affilaite Program",
-   "role": "cosponsor",
-   "date": "2025-02-04",
-   "url": "https://legiscan.com/SC/bill/S0310/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0310-2025"
   },
   {
    "state": "SC",
@@ -2979,19 +1704,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0294",
-   "title": "Former Senator Robert Ford",
-   "role": "cosponsor",
-   "date": "2025-01-30",
-   "url": "https://legiscan.com/SC/bill/S0294/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0294-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "S 294",
@@ -3002,19 +1714,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S294-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0254",
-   "title": "Small Business Regulatory Freedom Act",
-   "role": "cosponsor",
-   "date": "2025-01-21",
-   "url": "https://legiscan.com/SC/bill/S0254/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0254-2025"
   },
   {
    "state": "SC",
@@ -3031,19 +1730,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0232",
-   "title": "Charles Marshall Death",
-   "role": "cosponsor",
-   "date": "2025-01-16",
-   "url": "https://legiscan.com/SC/bill/S0232/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0232-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "S 232",
@@ -3057,19 +1743,6 @@
   },
   {
    "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0207",
-   "title": "Retirement Income Tax Deduction",
-   "role": "cosponsor",
-   "date": "2025-01-15",
-   "url": "https://legiscan.com/SC/bill/S0207/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0207-2025"
-  },
-  {
-   "state": "SC",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "S 207",
@@ -3080,104 +1753,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S207-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0046",
-   "title": "Healthcare contracts",
-   "role": "cosponsor",
-   "date": "2025-01-14",
-   "url": "https://legiscan.com/SC/bill/S0046/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0046-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0060",
-   "title": "Local entity secured deposits",
-   "role": "cosponsor",
-   "date": "2025-01-14",
-   "url": "https://legiscan.com/SC/bill/S0060/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0060-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0109",
-   "title": "Primaries",
-   "role": "cosponsor",
-   "date": "2025-01-14",
-   "url": "https://legiscan.com/SC/bill/S0109/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0109-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0113",
-   "title": "Single Party Primary",
-   "role": "cosponsor",
-   "date": "2025-01-14",
-   "url": "https://legiscan.com/SC/bill/S0113/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0113-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0159",
-   "title": "Organized Retail Crime",
-   "role": "cosponsor",
-   "date": "2025-01-14",
-   "url": "https://legiscan.com/SC/bill/S0159/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-25",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0159-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0199",
-   "title": "Student Physical Privacy Act",
-   "role": "sponsor",
-   "date": "2025-01-14",
-   "url": "https://legiscan.com/SC/bill/S0199/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0199-2025"
-  },
-  {
-   "state": "SC",
-   "session": "126th General Assembly",
-   "year": "2025",
-   "identifier": "S0200",
-   "title": "Congressman John Spratt",
-   "role": "cosponsor",
-   "date": "2025-01-14",
-   "url": "https://legiscan.com/SC/bill/S0200/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0200-2025"
   },
   {
    "state": "SC",
@@ -3359,84 +1934,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S1368-2024"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0125",
-   "title": "Scholarship Stipend",
-   "role": "cosponsor",
-   "date": "2024-05-29",
-   "url": "https://legiscan.com/SC/bill/S0125/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-01",
-     "motion": "Senate: 3rd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0125-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0557",
-   "title": "Apprentice tax credit",
-   "role": "cosponsor",
-   "date": "2024-05-29",
-   "url": "https://legiscan.com/SC/bill/S0557/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-28",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2024-02-06",
-     "motion": "Senate: To Adopt Amendment Number Rfh-1",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0557-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0610",
-   "title": "Professional Counseling Compact",
-   "role": "cosponsor",
-   "date": "2024-05-29",
-   "url": "https://legiscan.com/SC/bill/S0610/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-04-25",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2024-05-07",
-     "motion": "Senate: Waive Printing",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2024-05-08",
-     "motion": "Senate: To Adopt Amendment Number Rfh-1",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0610-2023"
   },
   {
    "state": "SC",
@@ -3918,19 +2415,6 @@
   },
   {
    "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0990",
-   "title": "Suits and Sneakers Day",
-   "role": "cosponsor",
-   "date": "2024-01-24",
-   "url": "https://legiscan.com/SC/bill/S0990/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0990-2023"
-  },
-  {
-   "state": "SC",
    "session": "2023-2024",
    "year": "2024",
    "identifier": "S 882",
@@ -3948,39 +2432,6 @@
     }
    ],
    "key": "SC-S882-2024"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0882",
-   "title": "Prescriptions for Minors",
-   "role": "cosponsor",
-   "date": "2024-01-18",
-   "url": "https://legiscan.com/SC/bill/S0882/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2024-01-17",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0882-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0948",
-   "title": "National Coroner and Medicolegal Death Investigator Week",
-   "role": "cosponsor",
-   "date": "2024-01-16",
-   "url": "https://legiscan.com/SC/bill/S0948/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0948-2023"
   },
   {
    "state": "SC",
@@ -4062,32 +2513,6 @@
   },
   {
    "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0941",
-   "title": "Claude McMillan Retirement",
-   "role": "cosponsor",
-   "date": "2024-01-10",
-   "url": "https://legiscan.com/SC/bill/S0941/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0941-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0942",
-   "title": "Retirement",
-   "role": "cosponsor",
-   "date": "2024-01-10",
-   "url": "https://legiscan.com/SC/bill/S0942/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0942-2023"
-  },
-  {
-   "state": "SC",
    "session": "2023-2024",
    "year": "2024",
    "identifier": "S 941",
@@ -4111,19 +2536,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S942-2024"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0878",
-   "title": "Magistrate Term of Office",
-   "role": "cosponsor",
-   "date": "2024-01-09",
-   "url": "https://legiscan.com/SC/bill/S0878/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0878-2023"
   },
   {
    "state": "SC",
@@ -4212,38 +2624,6 @@
   },
   {
    "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0108",
-   "title": "Death Benefits for Law Enforcement Killed in the Line of Duty",
-   "role": "cosponsor",
-   "date": "2023-06-26",
-   "url": "https://legiscan.com/SC/bill/S0108/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-29",
-     "motion": "Senate: 3rd Reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-05-11",
-     "motion": "Senate: To Concur",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2023-06-14",
-     "motion": "Senate: To Adopt The Free Conference Report",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0108-2023"
-  },
-  {
-   "state": "SC",
    "session": "2023-2024",
    "year": "2023",
    "identifier": "S 108",
@@ -4276,32 +2656,6 @@
   },
   {
    "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0836",
-   "title": "State Wide Day of Service Pinckney",
-   "role": "cosponsor",
-   "date": "2023-06-14",
-   "url": "https://legiscan.com/SC/bill/S0836/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0836-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0837",
-   "title": "Kimpson",
-   "role": "cosponsor",
-   "date": "2023-06-14",
-   "url": "https://legiscan.com/SC/bill/S0837/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0837-2023"
-  },
-  {
-   "state": "SC",
    "session": "2023-2024",
    "year": "2023",
    "identifier": "S 836",
@@ -4325,19 +2679,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S837-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0812",
-   "title": "Clay Killian",
-   "role": "cosponsor",
-   "date": "2023-06-07",
-   "url": "https://legiscan.com/SC/bill/S0812/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0812-2023"
   },
   {
    "state": "SC",
@@ -4397,44 +2738,6 @@
     }
    ],
    "key": "SC-S0639-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0164",
-   "title": "State Health Facility Licensure Act",
-   "role": "sponsor",
-   "date": "2023-05-25",
-   "url": "https://legiscan.com/SC/bill/S0164/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-02-02",
-     "motion": "Senate: Motion To Take Up Amendment On 3rd Reading Amendment Number 4",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-02-02",
-     "motion": "Senate: To Lay On The Table Amendment Number 5",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2023-02-02",
-     "motion": "Senate: 3rd Reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-05-03",
-     "motion": "Senate: To Concur",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0164-2023"
   },
   {
    "state": "SC",
@@ -4558,19 +2861,6 @@
    "state": "SC",
    "session": "125th General Assembly",
    "year": "2023",
-   "identifier": "S0810",
-   "title": "HG Reynolds Organization Anniversary",
-   "role": "cosponsor",
-   "date": "2023-05-23",
-   "url": "https://legiscan.com/SC/bill/S0810/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0810-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
    "identifier": "S 474",
    "title": "Abortion - Fetal Heartbeat",
    "role": null,
@@ -4608,19 +2898,6 @@
   },
   {
    "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0809",
-   "title": "Robert Smalls Portrait",
-   "role": "cosponsor",
-   "date": "2023-05-11",
-   "url": "https://legiscan.com/SC/bill/S0809/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0809-2023"
-  },
-  {
-   "state": "SC",
    "session": "2023-2024",
    "year": "2023",
    "identifier": "S 809",
@@ -4654,19 +2931,6 @@
   },
   {
    "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0790",
-   "title": "Brennen Elementary School fifth grade class promotion to middle school",
-   "role": "cosponsor",
-   "date": "2023-05-09",
-   "url": "https://legiscan.com/SC/bill/S0790/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0790-2023"
-  },
-  {
-   "state": "SC",
    "session": "2023-2024",
    "year": "2023",
    "identifier": "S 790",
@@ -4680,19 +2944,6 @@
   },
   {
    "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0777",
-   "title": "Kershaw County Women in Leadership",
-   "role": "cosponsor",
-   "date": "2023-05-04",
-   "url": "https://legiscan.com/SC/bill/S0777/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0777-2023"
-  },
-  {
-   "state": "SC",
    "session": "2023-2024",
    "year": "2023",
    "identifier": "S 777",
@@ -4703,19 +2954,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S777-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0769",
-   "title": "Israel 75th Concurrent",
-   "role": "cosponsor",
-   "date": "2023-05-03",
-   "url": "https://legiscan.com/SC/bill/S0769/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0769-2023"
   },
   {
    "state": "SC",
@@ -4778,32 +3016,6 @@
   },
   {
    "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0704",
-   "title": "Cleveland School Fire Anniversary Day Naming",
-   "role": "cosponsor",
-   "date": "2023-04-18",
-   "url": "https://legiscan.com/SC/bill/S0704/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0704-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0733",
-   "title": "Reinterment of soldiers buried at Camden Battlefield",
-   "role": "cosponsor",
-   "date": "2023-04-18",
-   "url": "https://legiscan.com/SC/bill/S0733/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0733-2023"
-  },
-  {
-   "state": "SC",
    "session": "2023-2024",
    "year": "2023",
    "identifier": "S 704",
@@ -4827,19 +3039,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S733-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0717",
-   "title": "Childhood Cancer Awareness Month",
-   "role": "cosponsor",
-   "date": "2023-04-11",
-   "url": "https://legiscan.com/SC/bill/S0717/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0717-2023"
   },
   {
    "state": "SC",
@@ -4893,72 +3092,6 @@
     }
    ],
    "key": "SC-S602-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0483",
-   "title": "Consumer affairs",
-   "role": "cosponsor",
-   "date": "2023-03-29",
-   "url": "https://legiscan.com/SC/bill/S0483/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-29",
-     "motion": "Senate: 3rd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0483-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0602",
-   "title": "DDSN",
-   "role": "cosponsor",
-   "date": "2023-03-29",
-   "url": "https://legiscan.com/SC/bill/S0602/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-28",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0602-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0693",
-   "title": "Judicial Candidates",
-   "role": "cosponsor",
-   "date": "2023-03-29",
-   "url": "https://legiscan.com/SC/bill/S0693/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0693-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0658",
-   "title": "Sumter's First Presbyterian Church bicentennial",
-   "role": "cosponsor",
-   "date": "2023-03-28",
-   "url": "https://legiscan.com/SC/bill/S0658/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0658-2023"
   },
   {
    "state": "SC",
@@ -5021,39 +3154,6 @@
   },
   {
    "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0576",
-   "title": "Alien Ownership of Real Property",
-   "role": "cosponsor",
-   "date": "2023-03-23",
-   "url": "https://legiscan.com/SC/bill/S0576/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-23",
-     "motion": "Senate: 3rd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0576-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0673",
-   "title": "Nat'l Guard PALM Appointment",
-   "role": "cosponsor",
-   "date": "2023-03-23",
-   "url": "https://legiscan.com/SC/bill/S0673/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0673-2023"
-  },
-  {
-   "state": "SC",
    "session": "2023-2024",
    "year": "2023",
    "identifier": "S 673",
@@ -5067,58 +3167,6 @@
   },
   {
    "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0659",
-   "title": "Gene Whetsell Bridge Naming",
-   "role": "cosponsor",
-   "date": "2023-03-22",
-   "url": "https://legiscan.com/SC/bill/S0659/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0659-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0285",
-   "title": "Providing Academic Choice in Education (PACE)",
-   "role": "cosponsor",
-   "date": "2023-03-16",
-   "url": "https://legiscan.com/SC/bill/S0285/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-07",
-     "motion": "Senate: To Set For Special Order",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-03-15",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0285-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0645",
-   "title": "Comptroller General Removal",
-   "role": "cosponsor",
-   "date": "2023-03-16",
-   "url": "https://legiscan.com/SC/bill/S0645/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0645-2023"
-  },
-  {
-   "state": "SC",
    "session": "2023-2024",
    "year": "2023",
    "identifier": "S 645",
@@ -5129,32 +3177,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S645-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0618",
-   "title": "Pastor Eddie W. Davis 40th Anniversary",
-   "role": "cosponsor",
-   "date": "2023-03-14",
-   "url": "https://legiscan.com/SC/bill/S0618/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0618-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0627",
-   "title": "Gender Identity",
-   "role": "cosponsor",
-   "date": "2023-03-14",
-   "url": "https://legiscan.com/SC/bill/S0627/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0627-2023"
   },
   {
    "state": "SC",
@@ -5223,19 +3245,6 @@
   },
   {
    "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0611",
-   "title": "Peer-to-peer car sharing",
-   "role": "sponsor",
-   "date": "2023-03-08",
-   "url": "https://legiscan.com/SC/bill/S0611/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0611-2023"
-  },
-  {
-   "state": "SC",
    "session": "2023-2024",
    "year": "2023",
    "identifier": "S 599",
@@ -5246,19 +3255,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S599-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0599",
-   "title": "Clemson Day",
-   "role": "cosponsor",
-   "date": "2023-03-07",
-   "url": "https://legiscan.com/SC/bill/S0599/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0599-2023"
   },
   {
    "state": "SC",
@@ -5292,26 +3288,6 @@
     }
    ],
    "key": "SC-S304-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0304",
-   "title": "Enhanced Penalty for Slow Drivers in Left Lane",
-   "role": "cosponsor",
-   "date": "2023-02-28",
-   "url": "https://legiscan.com/SC/bill/S0304/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-02-23",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0304-2023"
   },
   {
    "state": "SC",
@@ -5361,58 +3337,6 @@
   },
   {
    "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0153",
-   "title": "Trafficking Fentanyl",
-   "role": "cosponsor",
-   "date": "2023-02-22",
-   "url": "https://legiscan.com/SC/bill/S0153/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-02-21",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-02-22",
-     "motion": "Senate: 3rd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0153-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0559",
-   "title": "Banking Practices",
-   "role": "cosponsor",
-   "date": "2023-02-22",
-   "url": "https://legiscan.com/SC/bill/S0559/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0559-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0563",
-   "title": "Organized Retail Crime",
-   "role": "cosponsor",
-   "date": "2023-02-22",
-   "url": "https://legiscan.com/SC/bill/S0563/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0563-2023"
-  },
-  {
-   "state": "SC",
    "session": "2023-2024",
    "year": "2023",
    "identifier": "S 559",
@@ -5436,26 +3360,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S563-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0173",
-   "title": "Clemson University",
-   "role": "sponsor",
-   "date": "2023-02-21",
-   "url": "https://legiscan.com/SC/bill/S0173/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-02-16",
-     "motion": "Senate: 2nd Reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "SC-S0173-2023"
   },
   {
    "state": "SC",
@@ -5492,32 +3396,6 @@
   },
   {
    "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0535",
-   "title": "Gene Esarove Death",
-   "role": "cosponsor",
-   "date": "2023-02-15",
-   "url": "https://legiscan.com/SC/bill/S0535/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0535-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0537",
-   "title": "Healthcare Sharing Ministries Freedom to Share Act",
-   "role": "cosponsor",
-   "date": "2023-02-15",
-   "url": "https://legiscan.com/SC/bill/S0537/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0537-2023"
-  },
-  {
-   "state": "SC",
    "session": "2023-2024",
    "year": "2023",
    "identifier": "S 535",
@@ -5528,19 +3406,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S535-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0531",
-   "title": "Carolina Day at the State House",
-   "role": "cosponsor",
-   "date": "2023-02-14",
-   "url": "https://legiscan.com/SC/bill/S0531/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0531-2023"
   },
   {
    "state": "SC",
@@ -5595,19 +3460,6 @@
   },
   {
    "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0511",
-   "title": "Barbara Campbell McLawhorn Death",
-   "role": "cosponsor",
-   "date": "2023-02-09",
-   "url": "https://legiscan.com/SC/bill/S0511/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0511-2023"
-  },
-  {
-   "state": "SC",
    "session": "2023-2024",
    "year": "2023",
    "identifier": "S 511",
@@ -5618,19 +3470,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S511-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0510",
-   "title": "Hal Peck 100th Birthday",
-   "role": "cosponsor",
-   "date": "2023-02-08",
-   "url": "https://legiscan.com/SC/bill/S0510/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0510-2023"
   },
   {
    "state": "SC",
@@ -5686,19 +3525,6 @@
   },
   {
    "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0461",
-   "title": "Post-secondary degree and industry credential data",
-   "role": "cosponsor",
-   "date": "2023-01-31",
-   "url": "https://legiscan.com/SC/bill/S0461/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0461-2023"
-  },
-  {
-   "state": "SC",
    "session": "2023-2024",
    "year": "2023",
    "identifier": "S 461",
@@ -5712,45 +3538,6 @@
   },
   {
    "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0430",
-   "title": "77th Anniversary Council of State Governments Southern Office",
-   "role": "cosponsor",
-   "date": "2023-01-25",
-   "url": "https://legiscan.com/SC/bill/S0430/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0430-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0444",
-   "title": "JMSC Reform",
-   "role": "cosponsor",
-   "date": "2023-01-25",
-   "url": "https://legiscan.com/SC/bill/S0444/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0444-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0450",
-   "title": "JMSC Reform",
-   "role": "cosponsor",
-   "date": "2023-01-25",
-   "url": "https://legiscan.com/SC/bill/S0450/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0450-2023"
-  },
-  {
-   "state": "SC",
    "session": "2023-2024",
    "year": "2023",
    "identifier": "S 430",
@@ -5761,32 +3548,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S430-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0428",
-   "title": "Longest Serving Senator",
-   "role": "cosponsor",
-   "date": "2023-01-24",
-   "url": "https://legiscan.com/SC/bill/S0428/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0428-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0439",
-   "title": "Stabilizing Braces",
-   "role": "cosponsor",
-   "date": "2023-01-24",
-   "url": "https://legiscan.com/SC/bill/S0439/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0439-2023"
   },
   {
    "state": "SC",
@@ -5842,19 +3603,6 @@
   },
   {
    "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0427",
-   "title": "Medal of Valor winners (Incident 14)",
-   "role": "sponsor",
-   "date": "2023-01-19",
-   "url": "https://legiscan.com/SC/bill/S0427/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0427-2023"
-  },
-  {
-   "state": "SC",
    "session": "2023-2024",
    "year": "2023",
    "identifier": "S 427",
@@ -5878,58 +3626,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "SC-S0403-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0409",
-   "title": "Magistrates court",
-   "role": "cosponsor",
-   "date": "2023-01-18",
-   "url": "https://legiscan.com/SC/bill/S0409/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0409-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0415",
-   "title": "Medal of Valor winner (Incident 11)",
-   "role": "cosponsor",
-   "date": "2023-01-18",
-   "url": "https://legiscan.com/SC/bill/S0415/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0415-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0416",
-   "title": "Medal of Valor winner (Incident 13)",
-   "role": "cosponsor",
-   "date": "2023-01-18",
-   "url": "https://legiscan.com/SC/bill/S0416/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0416-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0417",
-   "title": "Medal of Valor winner (Incident 12)",
-   "role": "cosponsor",
-   "date": "2023-01-18",
-   "url": "https://legiscan.com/SC/bill/S0417/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0417-2023"
   },
   {
    "state": "SC",
@@ -5982,45 +3678,6 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S417-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0395",
-   "title": "Ethics; provide chapter applies to all person elected or appointed a special purpose district",
-   "role": "sponsor",
-   "date": "2023-01-17",
-   "url": "https://legiscan.com/SC/bill/S0395/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0395-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0400",
-   "title": "Medal of Valor recipients involved in Aiken County kidnapping",
-   "role": "cosponsor",
-   "date": "2023-01-17",
-   "url": "https://legiscan.com/SC/bill/S0400/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0400-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0401",
-   "title": "Medal of Valor recipients involved in apprehension of murder suspect",
-   "role": "cosponsor",
-   "date": "2023-01-17",
-   "url": "https://legiscan.com/SC/bill/S0401/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0401-2023"
   },
   {
    "state": "SC",
@@ -6078,32 +3735,6 @@
    "state": "SC",
    "session": "125th General Assembly",
    "year": "2023",
-   "identifier": "S0150",
-   "title": "Private School Sports Participation",
-   "role": "cosponsor",
-   "date": "2023-01-10",
-   "url": "https://legiscan.com/SC/bill/S0150/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0150-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0160",
-   "title": "Admissibility of out-of-court statements made by children",
-   "role": "cosponsor",
-   "date": "2023-01-10",
-   "url": "https://legiscan.com/SC/bill/S0160/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0160-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
    "identifier": "S0161",
    "title": "Private School Students in Public School Sports",
    "role": "cosponsor",
@@ -6117,32 +3748,6 @@
    "state": "SC",
    "session": "125th General Assembly",
    "year": "2023",
-   "identifier": "S0162",
-   "title": "Water and sewer",
-   "role": "sponsor",
-   "date": "2023-01-10",
-   "url": "https://legiscan.com/SC/bill/S0162/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0162-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0163",
-   "title": "Commerce Department",
-   "role": "sponsor",
-   "date": "2023-01-10",
-   "url": "https://legiscan.com/SC/bill/S0163/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0163-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
    "identifier": "S0165",
    "title": "Board regulation of professions and occupations",
    "role": "sponsor",
@@ -6151,214 +3756,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "SC-S0165-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0166",
-   "title": "Coordinating Council for Economic Development",
-   "role": "sponsor",
-   "date": "2023-01-10",
-   "url": "https://legiscan.com/SC/bill/S0166/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0166-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0167",
-   "title": "Insurance companies and health maintenance organizations and PEBA",
-   "role": "sponsor",
-   "date": "2023-01-10",
-   "url": "https://legiscan.com/SC/bill/S0167/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0167-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0168",
-   "title": "Water and sewer",
-   "role": "sponsor",
-   "date": "2023-01-10",
-   "url": "https://legiscan.com/SC/bill/S0168/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0168-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0169",
-   "title": "Economic interest statements",
-   "role": "sponsor",
-   "date": "2023-01-10",
-   "url": "https://legiscan.com/SC/bill/S0169/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0169-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0170",
-   "title": "Law enforcement officers, retired ID issuance",
-   "role": "sponsor",
-   "date": "2023-01-10",
-   "url": "https://legiscan.com/SC/bill/S0170/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0170-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0171",
-   "title": "Judicial office",
-   "role": "sponsor",
-   "date": "2023-01-10",
-   "url": "https://legiscan.com/SC/bill/S0171/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0171-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0172",
-   "title": "General Assembly Member Term Limits",
-   "role": "sponsor",
-   "date": "2023-01-10",
-   "url": "https://legiscan.com/SC/bill/S0172/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0172-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0174",
-   "title": "Child protection and permanency",
-   "role": "sponsor",
-   "date": "2023-01-10",
-   "url": "https://legiscan.com/SC/bill/S0174/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0174-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0175",
-   "title": "Accident and health insurance",
-   "role": "sponsor",
-   "date": "2023-01-10",
-   "url": "https://legiscan.com/SC/bill/S0175/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0175-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0176",
-   "title": "Public Utilities",
-   "role": "sponsor",
-   "date": "2023-01-10",
-   "url": "https://legiscan.com/SC/bill/S0176/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0176-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0177",
-   "title": "DUI Vehicular Homicide Restitution",
-   "role": "sponsor",
-   "date": "2023-01-10",
-   "url": "https://legiscan.com/SC/bill/S0177/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0177-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0178",
-   "title": "JMSC Reform",
-   "role": "sponsor",
-   "date": "2023-01-10",
-   "url": "https://legiscan.com/SC/bill/S0178/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0178-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0179",
-   "title": "Judicial Sales",
-   "role": "sponsor",
-   "date": "2023-01-10",
-   "url": "https://legiscan.com/SC/bill/S0179/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0179-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0318",
-   "title": "Sally Cauthen Retirement",
-   "role": "cosponsor",
-   "date": "2023-01-10",
-   "url": "https://legiscan.com/SC/bill/S0318/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0318-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0328",
-   "title": "Arthur Murphy Sympathy",
-   "role": "cosponsor",
-   "date": "2023-01-10",
-   "url": "https://legiscan.com/SC/bill/S0328/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0328-2023"
-  },
-  {
-   "state": "SC",
-   "session": "125th General Assembly",
-   "year": "2023",
-   "identifier": "S0329",
-   "title": "David Aylor Sympathy",
-   "role": "cosponsor",
-   "date": "2023-01-10",
-   "url": "https://legiscan.com/SC/bill/S0329/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "SC-S0329-2023"
   },
   {
    "state": "SC",

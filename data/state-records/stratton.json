@@ -4,8 +4,8 @@
  "name": "Juliana Stratton",
  "built": "2026-12-02",
  "counts": {
-  "bills": 449,
-  "votes": 323
+  "bills": 433,
+  "votes": 308
  },
  "bills": [
   {
@@ -2384,32 +2384,6 @@
   },
   {
    "state": "IL",
-   "session": "100th General Assembly",
-   "year": "2017",
-   "identifier": "SB0035",
-   "title": "IMMIGRATION SAFE ZONES ACT",
-   "role": "cosponsor",
-   "date": "2018-11-28",
-   "url": "https://legiscan.com/IL/bill/SB0035/2017",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2018-05-30",
-     "motion": "Motion in House",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2018-05-30",
-     "motion": "Third Reading in House",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IL-SB0035-2017"
-  },
-  {
-   "state": "IL",
    "session": "100th",
    "year": "2018",
    "identifier": "SB 2546",
@@ -2591,26 +2565,6 @@
     }
    ],
    "key": "IL-HB4163-2017"
-  },
-  {
-   "state": "IL",
-   "session": "100th General Assembly",
-   "year": "2017",
-   "identifier": "SB0336",
-   "title": "CANNABIS-MEDICAL CONDITIONS",
-   "role": "cosponsor",
-   "date": "2018-08-28",
-   "url": "https://legiscan.com/IL/bill/SB0336/2017",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2018-05-31",
-     "motion": "Third Reading in House",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IL-SB0336-2017"
   },
   {
    "state": "IL",
@@ -4140,19 +4094,6 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
-   "identifier": "HR0870",
-   "title": "US CONSTITUTION-14TH AMENDMENT",
-   "role": "sponsor",
-   "date": "2018-05-17",
-   "url": "https://legiscan.com/IL/bill/HR0870/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IL-HR0870-2017"
-  },
-  {
-   "state": "IL",
-   "session": "100th General Assembly",
-   "year": "2017",
    "identifier": "HR0885",
    "title": "IDOC COMMITMENT TO PREA",
    "role": "cosponsor",
@@ -4161,19 +4102,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "IL-HR0885-2017"
-  },
-  {
-   "state": "IL",
-   "session": "100th General Assembly",
-   "year": "2017",
-   "identifier": "HR0897",
-   "title": "SCREEN DISABLED FOR ABUSE",
-   "role": "sponsor",
-   "date": "2018-05-17",
-   "url": "https://legiscan.com/IL/bill/HR0897/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IL-HR0897-2017"
   },
   {
    "state": "IL",
@@ -4986,26 +4914,6 @@
   },
   {
    "state": "IL",
-   "session": "100th General Assembly",
-   "year": "2017",
-   "identifier": "SB0402",
-   "title": "EMERGENCY TELEPHONE SYSTEM",
-   "role": "cosponsor",
-   "date": "2017-11-16",
-   "url": "https://legiscan.com/IL/bill/SB0402/2017",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2017-11-07",
-     "motion": "Third Reading in House",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IL-SB0402-2017"
-  },
-  {
-   "state": "IL",
    "session": "100th",
    "year": "2017",
    "identifier": "SB 402",
@@ -5145,32 +5053,6 @@
     }
    ],
    "key": "IL-HB3649-2017"
-  },
-  {
-   "state": "IL",
-   "session": "100th General Assembly",
-   "year": "2017",
-   "identifier": "SB0081",
-   "title": "MINIMUM WAGE-EMPLOYEE",
-   "role": "cosponsor",
-   "date": "2017-11-08",
-   "url": "https://legiscan.com/IL/bill/SB0081/2017",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2017-05-30",
-     "motion": "Motion in House",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2017-05-30",
-     "motion": "Third Reading in House",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IL-SB0081-2017"
   },
   {
    "state": "IL",
@@ -5566,26 +5448,6 @@
   },
   {
    "state": "IL",
-   "session": "100th General Assembly",
-   "year": "2017",
-   "identifier": "SB0031",
-   "title": "LAW ENFORCEMENT-IMMIGRATION",
-   "role": "cosponsor",
-   "date": "2017-08-28",
-   "url": "https://legiscan.com/IL/bill/SB0031/2017",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2017-05-29",
-     "motion": "Third Reading in House",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IL-SB0031-2017"
-  },
-  {
-   "state": "IL",
    "session": "100th",
    "year": "2017",
    "identifier": "SB 1933",
@@ -5748,26 +5610,6 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
-   "identifier": "SB0282",
-   "title": "ESTHER GOLAR DAY",
-   "role": "cosponsor",
-   "date": "2017-08-25",
-   "url": "https://legiscan.com/IL/bill/SB0282/2017",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2017-05-30",
-     "motion": "Third Reading in House",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IL-SB0282-2017"
-  },
-  {
-   "state": "IL",
-   "session": "100th General Assembly",
-   "year": "2017",
    "identifier": "SB0314",
    "title": "REGULATION-TECH",
    "role": "cosponsor",
@@ -5783,26 +5625,6 @@
     }
    ],
    "key": "IL-SB0314-2017"
-  },
-  {
-   "state": "IL",
-   "session": "100th General Assembly",
-   "year": "2017",
-   "identifier": "SB0473",
-   "title": "PROP TX-HOMESTEAD EXEMPTION",
-   "role": "cosponsor",
-   "date": "2017-08-25",
-   "url": "https://legiscan.com/IL/bill/SB0473/2017",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2017-05-25",
-     "motion": "Third Reading in House",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IL-SB0473-2017"
   },
   {
    "state": "IL",
@@ -6400,26 +6222,6 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
-   "identifier": "SB0838",
-   "title": "AWARENESS-CANCER IN VETERANS",
-   "role": "cosponsor",
-   "date": "2017-08-18",
-   "url": "https://legiscan.com/IL/bill/SB0838/2017",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2017-05-28",
-     "motion": "Third Reading in House",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IL-SB0838-2017"
-  },
-  {
-   "state": "IL",
-   "session": "100th General Assembly",
-   "year": "2017",
    "identifier": "SB0889",
    "title": "JURIES-UNLAWFUL DISCRIMINATION",
    "role": "cosponsor",
@@ -6515,46 +6317,6 @@
     }
    ],
    "key": "IL-HB2663-2017"
-  },
-  {
-   "state": "IL",
-   "session": "100th General Assembly",
-   "year": "2017",
-   "identifier": "SB0084",
-   "title": "DHS-TASK FORCE-SERVICE OPTIONS",
-   "role": "cosponsor",
-   "date": "2017-08-11",
-   "url": "https://legiscan.com/IL/bill/SB0084/2017",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2017-05-18",
-     "motion": "Third Reading in House",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IL-SB0084-2017"
-  },
-  {
-   "state": "IL",
-   "session": "100th General Assembly",
-   "year": "2017",
-   "identifier": "SB0189",
-   "title": "CRIM CD-LIMITATION-SEX OFFENSE",
-   "role": "cosponsor",
-   "date": "2017-08-11",
-   "url": "https://legiscan.com/IL/bill/SB0189/2017",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2017-05-18",
-     "motion": "Third Reading in House",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IL-SB0189-2017"
   },
   {
    "state": "IL",
@@ -6698,26 +6460,6 @@
   },
   {
    "state": "IL",
-   "session": "100th General Assembly",
-   "year": "2017",
-   "identifier": "SB0055",
-   "title": "BARACK OBAMA DAY",
-   "role": "cosponsor",
-   "date": "2017-08-04",
-   "url": "https://legiscan.com/IL/bill/SB0055/2017",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2017-05-19",
-     "motion": "Third Reading in House",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IL-SB0055-2017"
-  },
-  {
-   "state": "IL",
    "session": "100th",
    "year": "2017",
    "identifier": "SB 55",
@@ -6735,32 +6477,6 @@
     }
    ],
    "key": "IL-SB55-2017"
-  },
-  {
-   "state": "IL",
-   "session": "100th General Assembly",
-   "year": "2017",
-   "identifier": "SB0019",
-   "title": "CD CORR-NUMBER DEPT EMPLOYEES",
-   "role": "cosponsor",
-   "date": "2017-07-06",
-   "url": "https://legiscan.com/IL/bill/SB0019/2017",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2017-04-06",
-     "motion": "Motion in House",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2017-04-06",
-     "motion": "Third Reading in House",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IL-SB0019-2017"
   },
   {
    "state": "IL",
@@ -7589,19 +7305,6 @@
   },
   {
    "state": "IL",
-   "session": "100th General Assembly",
-   "year": "2017",
-   "identifier": "HR0294",
-   "title": "HONOR - CHANCE THE RAPPER",
-   "role": "sponsor",
-   "date": "2017-04-24",
-   "url": "https://legiscan.com/IL/bill/HR0294/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IL-HR0294-2017"
-  },
-  {
-   "state": "IL",
    "session": "100th",
    "year": "2017",
    "identifier": "HR 294",
@@ -7958,19 +7661,6 @@
     }
    ],
    "key": "IL-HB2909-2017"
-  },
-  {
-   "state": "IL",
-   "session": "100th General Assembly",
-   "year": "2017",
-   "identifier": "HR0113",
-   "title": "NO DON SCORE INCREASE",
-   "role": "sponsor",
-   "date": "2017-03-09",
-   "url": "https://legiscan.com/IL/bill/HR0113/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IL-HR0113-2017"
   },
   {
    "state": "IL",

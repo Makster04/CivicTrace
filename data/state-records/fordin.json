@@ -4,114 +4,10 @@
  "name": "J. D. Ford",
  "built": "2026-12-02",
  "counts": {
-  "bills": 1205,
-  "votes": 819
+  "bills": 1025,
+  "votes": 762
  },
  "bills": [
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0090",
-   "title": "Consent for pelvic, prostate, and  rectal exams.",
-   "role": "cosponsor",
-   "date": "2026-03-05",
-   "url": "https://legiscan.com/IN/bill/SB0090/2026",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-01-13",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-02-25",
-     "motion": "Senate - Senate concurred with House amendments",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0090-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0171",
-   "title": "Family and children matters.",
-   "role": "cosponsor",
-   "date": "2026-03-05",
-   "url": "https://legiscan.com/IN/bill/SB0171/2026",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-01-22",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-02-25",
-     "motion": "Senate - Senate concurred with House amendments",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0171-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0254",
-   "title": "Ivy Tech Community College.",
-   "role": "cosponsor",
-   "date": "2026-03-05",
-   "url": "https://legiscan.com/IN/bill/SB0254/2026",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-01-28",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-02-26",
-     "motion": "Senate - Senate concurred with House amendments",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0254-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0293",
-   "title": "Pharmacist licensure.",
-   "role": "cosponsor",
-   "date": "2026-03-05",
-   "url": "https://legiscan.com/IN/bill/SB0293/2026",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-01-28",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-02-25",
-     "motion": "Senate - Senate concurred with House amendments",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0293-2026"
-  },
   {
    "state": "IN",
    "session": "2026",
@@ -255,78 +151,6 @@
     }
    ],
    "key": "IN-HB1278-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0006",
-   "title": "Extension of water or wastewater mains.",
-   "role": "cosponsor",
-   "date": "2026-03-04",
-   "url": "https://legiscan.com/IN/bill/SB0006/2026",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-01-13",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-02-25",
-     "motion": "Senate - Senate concurred with House amendments",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0006-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0015",
-   "title": "Foster youth.",
-   "role": "cosponsor",
-   "date": "2026-03-04",
-   "url": "https://legiscan.com/IN/bill/SB0015/2026",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-01-20",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2026-02-25",
-     "motion": "Senate - Senate concurred with House amendments",
-     "option": "nv",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0015-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0164",
-   "title": "Study of community or urban microfarming.",
-   "role": "cosponsor",
-   "date": "2026-03-04",
-   "url": "https://legiscan.com/IN/bill/SB0164/2026",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-01-29",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0164-2026"
   },
   {
    "state": "IN",
@@ -510,19 +334,6 @@
   },
   {
    "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "HCR0024",
-   "title": "Recognizing the 70th anniversary of The Arc of Indiana and honoring its enduring leadership and advocacy for Hoosiers with intellectual and developmental disabilities.",
-   "role": "sponsor",
-   "date": "2026-02-26",
-   "url": "https://legiscan.com/IN/bill/HCR0024/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-HCR0024-2026"
-  },
-  {
-   "state": "IN",
    "session": "2026",
    "year": "2026",
    "identifier": "HCR 24",
@@ -562,19 +373,6 @@
   },
   {
    "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SCR0026",
-   "title": "Memorializing Lee Hamilton.",
-   "role": "cosponsor",
-   "date": "2026-02-26",
-   "url": "https://legiscan.com/IN/bill/SCR0026/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SCR0026-2026"
-  },
-  {
-   "state": "IN",
    "session": "2026",
    "year": "2026",
    "identifier": "SCR 26",
@@ -585,32 +383,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-SCR26-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0068",
-   "title": "Memorializing Reverend Jesse Jackson.",
-   "role": "cosponsor",
-   "date": "2026-02-26",
-   "url": "https://legiscan.com/IN/bill/SR0068/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0068-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0069",
-   "title": "Honoring Roni Embry.",
-   "role": "cosponsor",
-   "date": "2026-02-26",
-   "url": "https://legiscan.com/IN/bill/SR0069/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0069-2026"
   },
   {
    "state": "IN",
@@ -840,26 +612,6 @@
   },
   {
    "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0055",
-   "title": "Agricultural programs.",
-   "role": "cosponsor",
-   "date": "2026-02-24",
-   "url": "https://legiscan.com/IN/bill/SB0055/2026",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-01-20",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0055-2026"
-  },
-  {
-   "state": "IN",
    "session": "2026",
    "year": "2026",
    "identifier": "SB 55",
@@ -877,19 +629,6 @@
     }
    ],
    "key": "IN-SB55-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SCR0025",
-   "title": "Celebrating the legacy of Abigail Williams and Liberty German.",
-   "role": "cosponsor",
-   "date": "2026-02-24",
-   "url": "https://legiscan.com/IN/bill/SCR0025/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SCR0025-2026"
   },
   {
    "state": "IN",
@@ -919,32 +658,6 @@
   },
   {
    "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0062",
-   "title": "Honoring the 425th Personnel Service Company.",
-   "role": "sponsor",
-   "date": "2026-02-23",
-   "url": "https://legiscan.com/IN/bill/SR0062/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0062-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0063",
-   "title": "Honoring Candace Hall upon her retirement from the Indiana Senate.",
-   "role": "cosponsor",
-   "date": "2026-02-23",
-   "url": "https://legiscan.com/IN/bill/SR0063/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0063-2026"
-  },
-  {
-   "state": "IN",
    "session": "2026",
    "year": "2026",
    "identifier": "SR 62",
@@ -955,19 +668,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-SR62-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SCR0019",
-   "title": "Recognizing the National FFA Organization and the Indiana FFA Association.",
-   "role": "cosponsor",
-   "date": "2026-02-20",
-   "url": "https://legiscan.com/IN/bill/SCR0019/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SCR0019-2026"
   },
   {
    "state": "IN",
@@ -1001,32 +701,6 @@
     }
    ],
    "key": "IN-HB1042-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0056",
-   "title": "Urging the Legislative Council to assign the topic of mobile driving credentials.",
-   "role": "sponsor",
-   "date": "2026-02-19",
-   "url": "https://legiscan.com/IN/bill/SR0056/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0056-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0057",
-   "title": "Honoring Sgt. Bill Spalding upon his retirement.",
-   "role": "cosponsor",
-   "date": "2026-02-19",
-   "url": "https://legiscan.com/IN/bill/SR0057/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0057-2026"
   },
   {
    "state": "IN",
@@ -1116,32 +790,6 @@
   },
   {
    "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0033",
-   "title": "Honoring Dan Huge.",
-   "role": "cosponsor",
-   "date": "2026-02-17",
-   "url": "https://legiscan.com/IN/bill/SR0033/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0033-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0050",
-   "title": "Honoring Senator J.D. Ford upon his retirement.",
-   "role": "cosponsor",
-   "date": "2026-02-17",
-   "url": "https://legiscan.com/IN/bill/SR0050/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0050-2026"
-  },
-  {
-   "state": "IN",
    "session": "2026",
    "year": "2026",
    "identifier": "SR 33",
@@ -1168,19 +816,6 @@
   },
   {
    "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SCR0018",
-   "title": "Honoring the International Brotherhood of Electrical Workers Local 481.",
-   "role": "cosponsor",
-   "date": "2026-02-16",
-   "url": "https://legiscan.com/IN/bill/SCR0018/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SCR0018-2026"
-  },
-  {
-   "state": "IN",
    "session": "2026",
    "year": "2026",
    "identifier": "SCR 18",
@@ -1191,58 +826,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-SCR18-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0035",
-   "title": "Recognizing National Engineers Week.",
-   "role": "cosponsor",
-   "date": "2026-02-16",
-   "url": "https://legiscan.com/IN/bill/SR0035/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0035-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0047",
-   "title": "Honoring Senator Andy Zay upon his retirement from the Indiana Senate.",
-   "role": "cosponsor",
-   "date": "2026-02-16",
-   "url": "https://legiscan.com/IN/bill/SR0047/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0047-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0048",
-   "title": "Honoring flight attendants.",
-   "role": "sponsor",
-   "date": "2026-02-16",
-   "url": "https://legiscan.com/IN/bill/SR0048/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0048-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0049",
-   "title": "Honoring Senator Andrea Hunley on her retirement.",
-   "role": "cosponsor",
-   "date": "2026-02-16",
-   "url": "https://legiscan.com/IN/bill/SR0049/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0049-2026"
   },
   {
    "state": "IN",
@@ -1298,19 +881,6 @@
   },
   {
    "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "HCR0012",
-   "title": "Honoring Cindy Hoye for her longstanding service to the Indiana State Fair Commission.",
-   "role": "sponsor",
-   "date": "2026-02-13",
-   "url": "https://legiscan.com/IN/bill/HCR0012/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-HCR0012-2026"
-  },
-  {
-   "state": "IN",
    "session": "2026",
    "year": "2026",
    "identifier": "HCR 12",
@@ -1334,58 +904,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-HB1251-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0021",
-   "title": "Celebrating the 250th anniversary of the signing of the Declaration of Independence.",
-   "role": "cosponsor",
-   "date": "2026-02-12",
-   "url": "https://legiscan.com/IN/bill/SR0021/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0021-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0044",
-   "title": "Honoring Senator Eric Bassler upon his retirement from the Indiana Senate.",
-   "role": "cosponsor",
-   "date": "2026-02-12",
-   "url": "https://legiscan.com/IN/bill/SR0044/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0044-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0045",
-   "title": "Honoring Greg Gordon upon his retirement from the Indiana Senate.",
-   "role": "cosponsor",
-   "date": "2026-02-12",
-   "url": "https://legiscan.com/IN/bill/SR0045/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0045-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0046",
-   "title": "Honoring Diane Masariu Carter.",
-   "role": "cosponsor",
-   "date": "2026-02-12",
-   "url": "https://legiscan.com/IN/bill/SR0046/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0046-2026"
   },
   {
    "state": "IN",
@@ -1461,45 +979,6 @@
   },
   {
    "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0037",
-   "title": "Congratulating the IU Hoosiers football team.",
-   "role": "cosponsor",
-   "date": "2026-02-10",
-   "url": "https://legiscan.com/IN/bill/SR0037/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0037-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0041",
-   "title": "Honoring the 2026 Senate Democratic Caucus interns.",
-   "role": "cosponsor",
-   "date": "2026-02-10",
-   "url": "https://legiscan.com/IN/bill/SR0041/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0041-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0043",
-   "title": "Raise awareness of title fraud.",
-   "role": "sponsor",
-   "date": "2026-02-10",
-   "url": "https://legiscan.com/IN/bill/SR0043/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0043-2026"
-  },
-  {
-   "state": "IN",
    "session": "2026",
    "year": "2026",
    "identifier": "SR 37",
@@ -1539,32 +1018,6 @@
   },
   {
    "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0017",
-   "title": "Memorializing Richard Young.",
-   "role": "cosponsor",
-   "date": "2026-02-09",
-   "url": "https://legiscan.com/IN/bill/SR0017/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0017-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0038",
-   "title": "Honoring Senator Kyle Walker upon his retirement from the Indiana Senate.",
-   "role": "cosponsor",
-   "date": "2026-02-09",
-   "url": "https://legiscan.com/IN/bill/SR0038/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0038-2026"
-  },
-  {
-   "state": "IN",
    "session": "2026",
    "year": "2026",
    "identifier": "SR 17",
@@ -1591,19 +1044,6 @@
   },
   {
    "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "HCR0004",
-   "title": "Urging the Indiana Department of Transportation to rename the stretch of State Road 45 that is between College Avenue and Fee Lane in Bloomington the “Bob Knight Memorial Way”.",
-   "role": "sponsor",
-   "date": "2026-02-06",
-   "url": "https://legiscan.com/IN/bill/HCR0004/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-HCR0004-2026"
-  },
-  {
-   "state": "IN",
    "session": "2026",
    "year": "2026",
    "identifier": "HCR 4",
@@ -1617,19 +1057,6 @@
   },
   {
    "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SCR0017",
-   "title": "Memorializing Michael Nance.",
-   "role": "sponsor",
-   "date": "2026-02-06",
-   "url": "https://legiscan.com/IN/bill/SCR0017/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SCR0017-2026"
-  },
-  {
-   "state": "IN",
    "session": "2026",
    "year": "2026",
    "identifier": "SCR 17",
@@ -1640,19 +1067,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-SCR17-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0025",
-   "title": "Celebrating the 20th anniversary of IU Health North.",
-   "role": "sponsor",
-   "date": "2026-02-05",
-   "url": "https://legiscan.com/IN/bill/SR0025/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0025-2026"
   },
   {
    "state": "IN",
@@ -1695,45 +1109,6 @@
   },
   {
    "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0006",
-   "title": "Honoring Dr. Erica Graham.",
-   "role": "cosponsor",
-   "date": "2026-02-03",
-   "url": "https://legiscan.com/IN/bill/SR0006/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0006-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0020",
-   "title": "Urging the Indiana Senate to create a Mental Health Task Force.",
-   "role": "sponsor",
-   "date": "2026-02-03",
-   "url": "https://legiscan.com/IN/bill/SR0020/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0020-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0023",
-   "title": "Memorializing Nancy Nugent.",
-   "role": "cosponsor",
-   "date": "2026-02-03",
-   "url": "https://legiscan.com/IN/bill/SR0023/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0023-2026"
-  },
-  {
-   "state": "IN",
    "session": "2026",
    "year": "2026",
    "identifier": "SR 20",
@@ -1764,26 +1139,6 @@
     }
    ],
    "key": "IN-SB85-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0085",
-   "title": "Health care debt and costs.",
-   "role": "cosponsor",
-   "date": "2026-01-29",
-   "url": "https://legiscan.com/IN/bill/SB0085/2026",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-01-29",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0085-2026"
   },
   {
    "state": "IN",
@@ -1827,26 +1182,6 @@
   },
   {
    "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0197",
-   "title": "Garnishment.",
-   "role": "cosponsor",
-   "date": "2026-01-28",
-   "url": "https://legiscan.com/IN/bill/SB0197/2026",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-01-27",
-     "motion": "Senate - Third reading",
-     "option": "absent",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0197-2026"
-  },
-  {
-   "state": "IN",
    "session": "2026",
    "year": "2026",
    "identifier": "SB 242",
@@ -1887,19 +1222,6 @@
   },
   {
    "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0013",
-   "title": "Honoring the Professionals of the Internet Crimes Against Children Task Force.",
-   "role": "sponsor",
-   "date": "2026-01-28",
-   "url": "https://legiscan.com/IN/bill/SR0013/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0013-2026"
-  },
-  {
-   "state": "IN",
    "session": "2026",
    "year": "2026",
    "identifier": "SR 13",
@@ -1913,26 +1235,6 @@
   },
   {
    "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0242",
-   "title": "Innkeeper's tax.",
-   "role": "cosponsor",
-   "date": "2026-01-27",
-   "url": "https://legiscan.com/IN/bill/SB0242/2026",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-01-26",
-     "motion": "Senate - Third reading",
-     "option": "absent",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0242-2026"
-  },
-  {
-   "state": "IN",
    "session": "2026",
    "year": "2026",
    "identifier": "SB 51",
@@ -1943,32 +1245,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-SB51-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0010",
-   "title": "Honoring Home Repairs for Good.",
-   "role": "sponsor",
-   "date": "2026-01-27",
-   "url": "https://legiscan.com/IN/bill/SR0010/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0010-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0011",
-   "title": "Honoring Cradle Indy.",
-   "role": "sponsor",
-   "date": "2026-01-27",
-   "url": "https://legiscan.com/IN/bill/SR0011/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0011-2026"
   },
   {
    "state": "IN",
@@ -2077,32 +1353,6 @@
   },
   {
    "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0003",
-   "title": "Memorializing Alice Wong.",
-   "role": "sponsor",
-   "date": "2026-01-20",
-   "url": "https://legiscan.com/IN/bill/SR0003/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0003-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SR0004",
-   "title": "Memorializing Timothy Faulk.",
-   "role": "sponsor",
-   "date": "2026-01-20",
-   "url": "https://legiscan.com/IN/bill/SR0004/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0004-2026"
-  },
-  {
-   "state": "IN",
    "session": "2026",
    "year": "2026",
    "identifier": "SR 3",
@@ -2142,39 +1392,6 @@
   },
   {
    "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0021",
-   "title": "State sandwich.",
-   "role": "cosponsor",
-   "date": "2026-01-14",
-   "url": "https://legiscan.com/IN/bill/SB0021/2026",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-01-13",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0021-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0276",
-   "title": "Farmers' market nutrition assistance programs.",
-   "role": "sponsor",
-   "date": "2026-01-12",
-   "url": "https://legiscan.com/IN/bill/SB0276/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0276-2026"
-  },
-  {
-   "state": "IN",
    "session": "2026",
    "year": "2026",
    "identifier": "SB 276",
@@ -2185,45 +1402,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-SB276-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0208",
-   "title": "Firefighter cancer insurance.",
-   "role": "cosponsor",
-   "date": "2026-01-08",
-   "url": "https://legiscan.com/IN/bill/SB0208/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0208-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0252",
-   "title": "Criminal law matters.",
-   "role": "cosponsor",
-   "date": "2026-01-08",
-   "url": "https://legiscan.com/IN/bill/SB0252/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0252-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0263",
-   "title": "Child and dependent care tax credit.",
-   "role": "sponsor",
-   "date": "2026-01-08",
-   "url": "https://legiscan.com/IN/bill/SB0263/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0263-2026"
   },
   {
    "state": "IN",
@@ -2253,32 +1431,6 @@
   },
   {
    "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0194",
-   "title": "Redistricting standards.",
-   "role": "cosponsor",
-   "date": "2026-01-06",
-   "url": "https://legiscan.com/IN/bill/SB0194/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0194-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0198",
-   "title": "Pregnancy and childbirth matters.",
-   "role": "cosponsor",
-   "date": "2026-01-06",
-   "url": "https://legiscan.com/IN/bill/SB0198/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0198-2026"
-  },
-  {
-   "state": "IN",
    "session": "2026",
    "year": "2026",
    "identifier": "SB 198",
@@ -2302,32 +1454,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-SB79-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0152",
-   "title": "Utilities matters.",
-   "role": "sponsor",
-   "date": "2026-01-05",
-   "url": "https://legiscan.com/IN/bill/SB0152/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0152-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0154",
-   "title": "Prohibition of race based hair discrimination.",
-   "role": "sponsor",
-   "date": "2026-01-05",
-   "url": "https://legiscan.com/IN/bill/SB0154/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0154-2026"
   },
   {
    "state": "IN",
@@ -2424,32 +1550,6 @@
    "state": "IN",
    "session": "2026 Regular Session",
    "year": "2026",
-   "identifier": "SB0050",
-   "title": "Hard credit inquiries by landlords.",
-   "role": "cosponsor",
-   "date": "2025-12-08",
-   "url": "https://legiscan.com/IN/bill/SB0050/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0050-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0051",
-   "title": "Postpartum care for new mothers on Medicaid.",
-   "role": "cosponsor",
-   "date": "2025-12-08",
-   "url": "https://legiscan.com/IN/bill/SB0051/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0051-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
    "identifier": "SB0053",
    "title": "Redistricting.",
    "role": "cosponsor",
@@ -2463,19 +1563,6 @@
    "state": "IN",
    "session": "2026 Regular Session",
    "year": "2026",
-   "identifier": "SB0074",
-   "title": "Plug-in home solar units.",
-   "role": "sponsor",
-   "date": "2025-12-08",
-   "url": "https://legiscan.com/IN/bill/SB0074/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0074-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
    "identifier": "SB0075",
    "title": "Drive-through safety lanes.",
    "role": "sponsor",
@@ -2484,19 +1571,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "IN-SB0075-2026"
-  },
-  {
-   "state": "IN",
-   "session": "2026 Regular Session",
-   "year": "2026",
-   "identifier": "SB0079",
-   "title": "Data center development.",
-   "role": "sponsor",
-   "date": "2025-12-08",
-   "url": "https://legiscan.com/IN/bill/SB0079/2026",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0079-2026"
   },
   {
    "state": "IN",
@@ -2608,104 +1682,6 @@
     }
    ],
    "key": "IN-HB1689-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0331",
-   "title": "Amended registration.",
-   "role": "cosponsor",
-   "date": "2025-05-06",
-   "url": "https://legiscan.com/IN/bill/SB0331/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-18",
-     "motion": "Senate - Third reading",
-     "option": "absent",
-     "result": "pass"
-    },
-    {
-     "date": "2025-04-23",
-     "motion": "Senate - Conference Committee Report 1",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0331-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0475",
-   "title": "Physician noncompete agreements.",
-   "role": "cosponsor",
-   "date": "2025-05-06",
-   "url": "https://legiscan.com/IN/bill/SB0475/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-01-28",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-04-24",
-     "motion": "Senate - Rules Suspended. Conference Committee Report 1",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0475-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0482",
-   "title": "Absenteeism and student discipline.",
-   "role": "cosponsor",
-   "date": "2025-05-06",
-   "url": "https://legiscan.com/IN/bill/SB0482/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-04",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-04-24",
-     "motion": "Senate - Rules Suspended. Conference Committee Report 1",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0482-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0505",
-   "title": "Emergency transport to appropriate facility.",
-   "role": "cosponsor",
-   "date": "2025-05-06",
-   "url": "https://legiscan.com/IN/bill/SB0505/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-20",
-     "motion": "Senate - Third reading",
-     "option": "absent",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0505-2025"
   },
   {
    "state": "IN",
@@ -2925,110 +1901,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0142",
-   "title": "Eviction issues.",
-   "role": "cosponsor",
-   "date": "2025-05-01",
-   "url": "https://legiscan.com/IN/bill/SB0142/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-01-28",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-04-16",
-     "motion": "Senate - Senate concurred with House amendments",
-     "option": "nv",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0142-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0463",
-   "title": "Child care matters.",
-   "role": "cosponsor",
-   "date": "2025-05-01",
-   "url": "https://legiscan.com/IN/bill/SB0463/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-20",
-     "motion": "Senate - Third reading",
-     "option": "absent",
-     "result": "pass"
-    },
-    {
-     "date": "2025-04-17",
-     "motion": "Senate - Senate concurred with House amendments",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0463-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0480",
-   "title": "Prior authorization.",
-   "role": "cosponsor",
-   "date": "2025-05-01",
-   "url": "https://legiscan.com/IN/bill/SB0480/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-20",
-     "motion": "Senate - Third reading",
-     "option": "absent",
-     "result": "pass"
-    },
-    {
-     "date": "2025-04-16",
-     "motion": "Senate - Senate concurred with House amendments",
-     "option": "nv",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0480-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0516",
-   "title": "Economic development.",
-   "role": "cosponsor",
-   "date": "2025-05-01",
-   "url": "https://legiscan.com/IN/bill/SB0516/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-20",
-     "motion": "Senate - Third reading",
-     "option": "absent",
-     "result": "pass"
-    },
-    {
-     "date": "2025-04-16",
-     "motion": "Senate - Senate concurred with House amendments",
-     "option": "nv",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0516-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SB 142",
@@ -3133,26 +2005,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0420",
-   "title": "Transfer of high risk persons from county jail.",
-   "role": "cosponsor",
-   "date": "2025-04-24",
-   "url": "https://legiscan.com/IN/bill/SB0420/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-20",
-     "motion": "Senate - Third reading",
-     "option": "absent",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0420-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SB 420",
@@ -3190,32 +2042,6 @@
     }
    ],
    "key": "IN-HB1595-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0004",
-   "title": "Water matters.",
-   "role": "cosponsor",
-   "date": "2025-04-22",
-   "url": "https://legiscan.com/IN/bill/SB0004/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-04",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-04-08",
-     "motion": "Senate - Senate concurred with House amendments",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0004-2025"
   },
   {
    "state": "IN",
@@ -3262,32 +2088,6 @@
     }
    ],
    "key": "IN-SB4-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SCR0033",
-   "title": "Recognizing the ILYAC.",
-   "role": "cosponsor",
-   "date": "2025-04-21",
-   "url": "https://legiscan.com/IN/bill/SCR0033/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SCR0033-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SCR0042",
-   "title": "Honoring Dr. Thomas Morrison.",
-   "role": "cosponsor",
-   "date": "2025-04-21",
-   "url": "https://legiscan.com/IN/bill/SCR0042/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SCR0042-2025"
   },
   {
    "state": "IN",
@@ -3363,19 +2163,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0059",
-   "title": "Honoring Bronice Bradley.",
-   "role": "cosponsor",
-   "date": "2025-04-17",
-   "url": "https://legiscan.com/IN/bill/SR0059/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0059-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SR 45",
@@ -3442,78 +2229,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0209",
-   "title": "Electronic pull tabs in charity gaming.",
-   "role": "cosponsor",
-   "date": "2025-04-16",
-   "url": "https://legiscan.com/IN/bill/SB0209/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-04",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-04-03",
-     "motion": "Senate - Senate concurred with House amendments",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0209-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0478",
-   "title": "Craft hemp flower and THC products.",
-   "role": "cosponsor",
-   "date": "2025-04-16",
-   "url": "https://legiscan.com/IN/bill/SB0478/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-20",
-     "motion": "Senate - Third reading",
-     "option": "absent",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0478-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0520",
-   "title": "Perpetual care fund deposits for columbariums.",
-   "role": "cosponsor",
-   "date": "2025-04-16",
-   "url": "https://legiscan.com/IN/bill/SB0520/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-01-28",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-04-03",
-     "motion": "Senate - Senate concurred with House amendments",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0520-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SB 209",
@@ -3566,32 +2281,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0033",
-   "title": "Honoring the 2025 Senate Majority Caucus interns.",
-   "role": "cosponsor",
-   "date": "2025-04-16",
-   "url": "https://legiscan.com/IN/bill/SR0033/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0033-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0045",
-   "title": "Recognizing the 2025 Senate Democratic Caucus Interns.",
-   "role": "cosponsor",
-   "date": "2025-04-16",
-   "url": "https://legiscan.com/IN/bill/SR0045/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0045-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SR 33",
@@ -3605,19 +2294,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SCR0038",
-   "title": "Honoring Jadin O'Brien.",
-   "role": "cosponsor",
-   "date": "2025-04-15",
-   "url": "https://legiscan.com/IN/bill/SCR0038/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SCR0038-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SCR 38",
@@ -3628,19 +2304,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-SCR38-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SCR0039",
-   "title": "Congratulating the New Palestine High School football team.",
-   "role": "cosponsor",
-   "date": "2025-04-11",
-   "url": "https://legiscan.com/IN/bill/SCR0039/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SCR0039-2025"
   },
   {
    "state": "IN",
@@ -3737,32 +2400,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0176",
-   "title": "Nursing matters.",
-   "role": "cosponsor",
-   "date": "2025-04-10",
-   "url": "https://legiscan.com/IN/bill/SB0176/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-01-23",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-03-27",
-     "motion": "Senate - Senate concurred with House amendments",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0176-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SB 176",
@@ -3789,26 +2426,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0221",
-   "title": "State comptroller.",
-   "role": "cosponsor",
-   "date": "2025-04-09",
-   "url": "https://legiscan.com/IN/bill/SB0221/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-01-23",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0221-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SB 221",
@@ -3826,19 +2443,6 @@
     }
    ],
    "key": "IN-SB221-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SCR0036",
-   "title": "Honoring the Indiana Mental Health Roundtable.",
-   "role": "cosponsor",
-   "date": "2025-04-09",
-   "url": "https://legiscan.com/IN/bill/SCR0036/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SCR0036-2025"
   },
   {
    "state": "IN",
@@ -3891,19 +2495,6 @@
     }
    ],
    "key": "IN-SB143-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0056",
-   "title": "Honoring Judge Terry Crone.",
-   "role": "cosponsor",
-   "date": "2025-04-08",
-   "url": "https://legiscan.com/IN/bill/SR0056/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0056-2025"
   },
   {
    "state": "IN",
@@ -3966,19 +2557,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0054",
-   "title": "Honoring Judge Patricia Riley.",
-   "role": "cosponsor",
-   "date": "2025-04-07",
-   "url": "https://legiscan.com/IN/bill/SR0054/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0054-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SR 54",
@@ -3989,58 +2567,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-SR54-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "HCR0002",
-   "title": "Urging the Indiana Department of Transportation to rename that portion of U.S. Highway 31 from Smith Valley Road to County Line Road the \"State Trooper Aaron Smith Memorial Highway\".",
-   "role": "sponsor",
-   "date": "2025-04-04",
-   "url": "https://legiscan.com/IN/bill/HCR0002/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-HCR0002-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "HCR0005",
-   "title": "Urging the Indiana Department of Transportation to rename that portion of State Road 75 between CR 700 S and CR 800 S in Carroll County the \"Deputy Sheriff Noah C. Rainey Memorial Road\".",
-   "role": "sponsor",
-   "date": "2025-04-04",
-   "url": "https://legiscan.com/IN/bill/HCR0005/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-HCR0005-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "HCR0007",
-   "title": "Urging the Indiana Department of Transportation to rename the State Road 7 bridge over the Vernon Fork of the Muscatatuck River the \"Lance Corporal Jacky Koenig Jr. Memorial Bridge\".",
-   "role": "sponsor",
-   "date": "2025-04-04",
-   "url": "https://legiscan.com/IN/bill/HCR0007/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-HCR0007-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "HCR0008",
-   "title": "Urging the Indiana Department of Transportation to rename a portion of State Road 56 near French Lick, Indiana, the \"Chief Vern Ervin Memorial Mile\".",
-   "role": "sponsor",
-   "date": "2025-04-04",
-   "url": "https://legiscan.com/IN/bill/HCR0008/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-HCR0008-2025"
   },
   {
    "state": "IN",
@@ -4136,46 +2662,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0074",
-   "title": "Extension of lifeline law immunity.",
-   "role": "cosponsor",
-   "date": "2025-04-03",
-   "url": "https://legiscan.com/IN/bill/SB0074/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-01-28",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0074-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0426",
-   "title": "Water utilities.",
-   "role": "cosponsor",
-   "date": "2025-04-03",
-   "url": "https://legiscan.com/IN/bill/SB0426/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-11",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0426-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SB 426",
@@ -4216,26 +2702,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SJR0017",
-   "title": "State comptroller.",
-   "role": "cosponsor",
-   "date": "2025-04-03",
-   "url": "https://legiscan.com/IN/bill/SJR0017/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-01-23",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SJR0017-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SJR 17",
@@ -4253,32 +2719,6 @@
     }
    ],
    "key": "IN-SJR17-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0035",
-   "title": "Memorializing Senator Dennis Neary.",
-   "role": "cosponsor",
-   "date": "2025-04-03",
-   "url": "https://legiscan.com/IN/bill/SR0035/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0035-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0053",
-   "title": "Honoring Dr. David Marcotte.",
-   "role": "sponsor",
-   "date": "2025-04-03",
-   "url": "https://legiscan.com/IN/bill/SR0053/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0053-2025"
   },
   {
    "state": "IN",
@@ -4308,19 +2748,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SCR0025",
-   "title": "Honoring EMS providers.",
-   "role": "cosponsor",
-   "date": "2025-04-02",
-   "url": "https://legiscan.com/IN/bill/SCR0025/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SCR0025-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SCR 25",
@@ -4331,19 +2758,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-SCR25-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0052",
-   "title": "Memorializing Fred Fislar.",
-   "role": "cosponsor",
-   "date": "2025-03-31",
-   "url": "https://legiscan.com/IN/bill/SR0052/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0052-2025"
   },
   {
    "state": "IN",
@@ -4383,19 +2797,6 @@
     }
    ],
    "key": "IN-SB431-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0048",
-   "title": "Recognizing PTSD and its contribution to suicide among the military and veteran populations.",
-   "role": "cosponsor",
-   "date": "2025-03-27",
-   "url": "https://legiscan.com/IN/bill/SR0048/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0048-2025"
   },
   {
    "state": "IN",
@@ -4484,19 +2885,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0040",
-   "title": "Memorializing CSM Bobby Pruett.",
-   "role": "cosponsor",
-   "date": "2025-03-18",
-   "url": "https://legiscan.com/IN/bill/SR0040/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0040-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SR 40",
@@ -4510,19 +2898,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0042",
-   "title": "Honoring Dr. David Bowden.",
-   "role": "cosponsor",
-   "date": "2025-03-17",
-   "url": "https://legiscan.com/IN/bill/SR0042/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0042-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SR 42",
@@ -4533,19 +2908,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-SR42-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "HCR0027",
-   "title": "Recognizing March 18, 2025, as Indiana Senior Day at the Indiana Statehouse.",
-   "role": "sponsor",
-   "date": "2025-03-13",
-   "url": "https://legiscan.com/IN/bill/HCR0027/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-HCR0027-2025"
   },
   {
    "state": "IN",
@@ -4608,45 +2970,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SCR0004",
-   "title": "Honoring the National Coalition of 100 Black Women.",
-   "role": "cosponsor",
-   "date": "2025-03-13",
-   "url": "https://legiscan.com/IN/bill/SCR0004/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SCR0004-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SCR0011",
-   "title": "Urging INDOT to rename the bridge over Big Walnut Creek at North U.S. Hwy 231 as the \"James Baugh Memorial Bridge\".",
-   "role": "cosponsor",
-   "date": "2025-03-13",
-   "url": "https://legiscan.com/IN/bill/SCR0011/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SCR0011-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SCR0013",
-   "title": "Urging INDOT to rename the portion of I-65 between mile marker 137 and 138 the \"Deputy Jacob M. Pickett Memorial Mile\".",
-   "role": "sponsor",
-   "date": "2025-03-13",
-   "url": "https://legiscan.com/IN/bill/SCR0013/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SCR0013-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SCR 11",
@@ -4706,19 +3029,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0038",
-   "title": "Honoring Dr. Crystal Reynolds.",
-   "role": "cosponsor",
-   "date": "2025-03-06",
-   "url": "https://legiscan.com/IN/bill/SR0038/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0038-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SR 38",
@@ -4745,19 +3055,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SCR0015",
-   "title": "Honoring Indiana 4-H.",
-   "role": "cosponsor",
-   "date": "2025-03-04",
-   "url": "https://legiscan.com/IN/bill/SCR0015/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SCR0015-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SCR 15",
@@ -4768,19 +3065,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-SCR15-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0027",
-   "title": "Memorializing Senator Earline Rogers.",
-   "role": "cosponsor",
-   "date": "2025-03-04",
-   "url": "https://legiscan.com/IN/bill/SR0027/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0027-2025"
   },
   {
    "state": "IN",
@@ -4910,32 +3194,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0016",
-   "title": "Recognizing Hoosier Girls State.",
-   "role": "sponsor",
-   "date": "2025-03-03",
-   "url": "https://legiscan.com/IN/bill/SR0016/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0016-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0021",
-   "title": "Recognizing Hoosier Boys State.",
-   "role": "sponsor",
-   "date": "2025-03-03",
-   "url": "https://legiscan.com/IN/bill/SR0021/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0021-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SR 16",
@@ -4962,19 +3220,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "HCR0026",
-   "title": "Recognizing Tuesday, March 4, 2025, as a day to honor the work and mission of the Indiana Region of the American Red Cross.",
-   "role": "sponsor",
-   "date": "2025-02-21",
-   "url": "https://legiscan.com/IN/bill/HCR0026/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-HCR0026-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "HCR 26",
@@ -4985,32 +3230,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-HCR26-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0419",
-   "title": "Crimes against health care providers.",
-   "role": "cosponsor",
-   "date": "2025-02-21",
-   "url": "https://legiscan.com/IN/bill/SB0419/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-17",
-     "motion": "Senate - Amendment #5 (Pol) failed",
-     "option": "absent",
-     "result": "fail"
-    },
-    {
-     "date": "2025-02-20",
-     "motion": "Senate - Third reading",
-     "option": "absent",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0419-2025"
   },
   {
    "state": "IN",
@@ -5034,19 +3253,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SCR0016",
-   "title": "Recognizing the National FFA Organization and the Indiana FFA Association.",
-   "role": "cosponsor",
-   "date": "2025-02-20",
-   "url": "https://legiscan.com/IN/bill/SCR0016/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SCR0016-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SCR 16",
@@ -5057,26 +3263,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-SCR16-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0291",
-   "title": "Anatomical gift inquiries.",
-   "role": "cosponsor",
-   "date": "2025-02-19",
-   "url": "https://legiscan.com/IN/bill/SB0291/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-18",
-     "motion": "Senate - Third reading",
-     "option": "absent",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0291-2025"
   },
   {
    "state": "IN",
@@ -5106,19 +3292,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0023",
-   "title": "Honoring the West Baden Renewal Project.",
-   "role": "cosponsor",
-   "date": "2025-02-13",
-   "url": "https://legiscan.com/IN/bill/SR0023/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0023-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SR 23",
@@ -5129,46 +3302,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-SR23-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0033",
-   "title": "Consumer genetic testing providers.",
-   "role": "cosponsor",
-   "date": "2025-02-12",
-   "url": "https://legiscan.com/IN/bill/SB0033/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-11",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0033-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0252",
-   "title": "Boone County innkeeper's tax.",
-   "role": "sponsor",
-   "date": "2025-02-12",
-   "url": "https://legiscan.com/IN/bill/SB0252/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-11",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0252-2025"
   },
   {
    "state": "IN",
@@ -5189,19 +3322,6 @@
     }
    ],
    "key": "IN-SB457-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SCR0014",
-   "title": "Honoring Bella Bauer.",
-   "role": "cosponsor",
-   "date": "2025-02-11",
-   "url": "https://legiscan.com/IN/bill/SCR0014/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SCR0014-2025"
   },
   {
    "state": "IN",
@@ -5264,32 +3384,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0003",
-   "title": "Memorializing Senator Jean Breaux.",
-   "role": "cosponsor",
-   "date": "2025-02-06",
-   "url": "https://legiscan.com/IN/bill/SR0003/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0003-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0022",
-   "title": "Memorializing Asra Hussain.",
-   "role": "sponsor",
-   "date": "2025-02-06",
-   "url": "https://legiscan.com/IN/bill/SR0022/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0022-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SR 22",
@@ -5316,19 +3410,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "HCR0014",
-   "title": "Celebrating the 100th anniversary of the Children's Museum of Indianapolis.",
-   "role": "sponsor",
-   "date": "2025-02-05",
-   "url": "https://legiscan.com/IN/bill/HCR0014/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-HCR0014-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "HCR 14",
@@ -5339,26 +3420,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-HCR14-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0312",
-   "title": "Exceptions to paraphernalia statutes.",
-   "role": "cosponsor",
-   "date": "2025-02-04",
-   "url": "https://legiscan.com/IN/bill/SB0312/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-03",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0312-2025"
   },
   {
    "state": "IN",
@@ -5435,32 +3496,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0002",
-   "title": "Honoring Senator Mark Messmer.",
-   "role": "cosponsor",
-   "date": "2025-02-03",
-   "url": "https://legiscan.com/IN/bill/SR0002/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0002-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0018",
-   "title": "Honoring Bonnie McNair and Lauren Hackert.",
-   "role": "cosponsor",
-   "date": "2025-02-03",
-   "url": "https://legiscan.com/IN/bill/SR0018/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0018-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SR 18",
@@ -5484,39 +3519,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-SR2-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0111",
-   "title": "Coverage for living organ donors.",
-   "role": "cosponsor",
-   "date": "2025-01-31",
-   "url": "https://legiscan.com/IN/bill/SB0111/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-01-30",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0111-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SCR0003",
-   "title": "Honoring Dr. Michael Beresford.",
-   "role": "sponsor",
-   "date": "2025-01-31",
-   "url": "https://legiscan.com/IN/bill/SCR0003/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SCR0003-2025"
   },
   {
    "state": "IN",
@@ -5566,19 +3568,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0004",
-   "title": "Honoring Senator David Vinzant.",
-   "role": "cosponsor",
-   "date": "2025-01-27",
-   "url": "https://legiscan.com/IN/bill/SR0004/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0004-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SR 4",
@@ -5589,26 +3578,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-SR4-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0181",
-   "title": "Nurse training in trauma informed care.",
-   "role": "cosponsor",
-   "date": "2025-01-24",
-   "url": "https://legiscan.com/IN/bill/SB0181/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-01-23",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0181-2025"
   },
   {
    "state": "IN",
@@ -5649,71 +3618,6 @@
     }
    ],
    "key": "IN-SB216-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0010",
-   "title": "Honoring Todd Duncan.",
-   "role": "sponsor",
-   "date": "2025-01-23",
-   "url": "https://legiscan.com/IN/bill/SR0010/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0010-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0011",
-   "title": "Honoring Indy Gateway.",
-   "role": "sponsor",
-   "date": "2025-01-23",
-   "url": "https://legiscan.com/IN/bill/SR0011/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0011-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0012",
-   "title": "Memorializing Officer Dave Sutton.",
-   "role": "sponsor",
-   "date": "2025-01-23",
-   "url": "https://legiscan.com/IN/bill/SR0012/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0012-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0013",
-   "title": "Recognizing Tru Colors Indy.",
-   "role": "sponsor",
-   "date": "2025-01-23",
-   "url": "https://legiscan.com/IN/bill/SR0013/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0013-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0014",
-   "title": "Memorializing Rodrick Shane Lambert.",
-   "role": "sponsor",
-   "date": "2025-01-23",
-   "url": "https://legiscan.com/IN/bill/SR0014/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0014-2025"
   },
   {
    "state": "IN",
@@ -5808,58 +3712,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0005",
-   "title": "Honoring Chloe Montague-Himmell.",
-   "role": "sponsor",
-   "date": "2025-01-21",
-   "url": "https://legiscan.com/IN/bill/SR0005/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0005-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0006",
-   "title": "Recognizing Young Men, Inc.",
-   "role": "sponsor",
-   "date": "2025-01-21",
-   "url": "https://legiscan.com/IN/bill/SR0006/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0006-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0007",
-   "title": "Honoring Jeff Stant.",
-   "role": "sponsor",
-   "date": "2025-01-21",
-   "url": "https://legiscan.com/IN/bill/SR0007/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0007-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0009",
-   "title": "Memorializing Joseph Olofson.",
-   "role": "sponsor",
-   "date": "2025-01-21",
-   "url": "https://legiscan.com/IN/bill/SR0009/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0009-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SR 5",
@@ -5909,71 +3761,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-SR9-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0513",
-   "title": "State administered retirement program.",
-   "role": "cosponsor",
-   "date": "2025-01-16",
-   "url": "https://legiscan.com/IN/bill/SB0513/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0513-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0527",
-   "title": "Satellite offices for voting absentee.",
-   "role": "cosponsor",
-   "date": "2025-01-16",
-   "url": "https://legiscan.com/IN/bill/SB0527/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0527-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0531",
-   "title": "Ban on corporal punishment in schools.",
-   "role": "sponsor",
-   "date": "2025-01-16",
-   "url": "https://legiscan.com/IN/bill/SB0531/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0531-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0532",
-   "title": "Ballot tracking commission.",
-   "role": "sponsor",
-   "date": "2025-01-16",
-   "url": "https://legiscan.com/IN/bill/SB0532/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0532-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0541",
-   "title": "Community solar facilities.",
-   "role": "cosponsor",
-   "date": "2025-01-16",
-   "url": "https://legiscan.com/IN/bill/SB0541/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0541-2025"
   },
   {
    "state": "IN",
@@ -6029,32 +3816,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0500",
-   "title": "Cardiac arrest action plans.",
-   "role": "sponsor",
-   "date": "2025-01-14",
-   "url": "https://legiscan.com/IN/bill/SB0500/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0500-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0501",
-   "title": "Discussable items for teachers.",
-   "role": "sponsor",
-   "date": "2025-01-14",
-   "url": "https://legiscan.com/IN/bill/SB0501/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0501-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SB 131",
@@ -6104,117 +3865,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-SB501-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0276",
-   "title": "Medicaid for over-the-counter birth control.",
-   "role": "sponsor",
-   "date": "2025-01-13",
-   "url": "https://legiscan.com/IN/bill/SB0276/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0276-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0317",
-   "title": "Health care debt and costs.",
-   "role": "cosponsor",
-   "date": "2025-01-13",
-   "url": "https://legiscan.com/IN/bill/SB0317/2025",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-02-20",
-     "motion": "Senate - Third reading",
-     "option": "absent",
-     "result": "fail"
-    }
-   ],
-   "key": "IN-SB0317-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0350",
-   "title": "Automated external defibrillator requirements.",
-   "role": "cosponsor",
-   "date": "2025-01-13",
-   "url": "https://legiscan.com/IN/bill/SB0350/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0350-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0380",
-   "title": "Threatening leafleting.",
-   "role": "sponsor",
-   "date": "2025-01-13",
-   "url": "https://legiscan.com/IN/bill/SB0380/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0380-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0434",
-   "title": "Utility transparency and reporting.",
-   "role": "cosponsor",
-   "date": "2025-01-13",
-   "url": "https://legiscan.com/IN/bill/SB0434/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0434-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0435",
-   "title": "Prohibition on copay accumulator adjustments.",
-   "role": "cosponsor",
-   "date": "2025-01-13",
-   "url": "https://legiscan.com/IN/bill/SB0435/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0435-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0444",
-   "title": "Incarcerated women's maternal health fund.",
-   "role": "sponsor",
-   "date": "2025-01-13",
-   "url": "https://legiscan.com/IN/bill/SB0444/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0444-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0445",
-   "title": "Homeowners association matters.",
-   "role": "sponsor",
-   "date": "2025-01-13",
-   "url": "https://legiscan.com/IN/bill/SB0445/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0445-2025"
   },
   {
    "state": "IN",
@@ -6324,32 +3974,6 @@
    "state": "IN",
    "session": "2025 Regular Session",
    "year": "2025",
-   "identifier": "SB0110",
-   "title": "School based health centers.",
-   "role": "cosponsor",
-   "date": "2025-01-08",
-   "url": "https://legiscan.com/IN/bill/SB0110/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0110-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0122",
-   "title": "Nonprofit loan center loans for state employees.",
-   "role": "cosponsor",
-   "date": "2025-01-08",
-   "url": "https://legiscan.com/IN/bill/SB0122/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0122-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
    "identifier": "SB0130",
    "title": "Short term placement of endangered adults.",
    "role": "sponsor",
@@ -6363,19 +3987,6 @@
    "state": "IN",
    "session": "2025 Regular Session",
    "year": "2025",
-   "identifier": "SB0131",
-   "title": "Access to employee restrooms.",
-   "role": "sponsor",
-   "date": "2025-01-08",
-   "url": "https://legiscan.com/IN/bill/SB0131/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0131-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
    "identifier": "SB0132",
    "title": "Childhood obesity study topics.",
    "role": "sponsor",
@@ -6384,19 +3995,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "IN-SB0132-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0133",
-   "title": "Restriction on co-pay accumulators.",
-   "role": "sponsor",
-   "date": "2025-01-08",
-   "url": "https://legiscan.com/IN/bill/SB0133/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0133-2025"
   },
   {
    "state": "IN",
@@ -6426,71 +4024,6 @@
   },
   {
    "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0163",
-   "title": "Social work licensure compact.",
-   "role": "cosponsor",
-   "date": "2025-01-08",
-   "url": "https://legiscan.com/IN/bill/SB0163/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0163-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0164",
-   "title": "Licensed professional music therapists.",
-   "role": "cosponsor",
-   "date": "2025-01-08",
-   "url": "https://legiscan.com/IN/bill/SB0164/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0164-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0213",
-   "title": "K-12 education funding.",
-   "role": "sponsor",
-   "date": "2025-01-08",
-   "url": "https://legiscan.com/IN/bill/SB0213/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0213-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SB0226",
-   "title": "Utility customer assistance programs.",
-   "role": "cosponsor",
-   "date": "2025-01-08",
-   "url": "https://legiscan.com/IN/bill/SB0226/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0226-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0001",
-   "title": "Honoring Lieutenant Governor Suzanne Crouch.",
-   "role": "cosponsor",
-   "date": "2025-01-08",
-   "url": "https://legiscan.com/IN/bill/SR0001/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0001-2025"
-  },
-  {
-   "state": "IN",
    "session": "2025",
    "year": "2025",
    "identifier": "SR 1",
@@ -6501,19 +4034,6 @@
    "source": "Open States",
    "votes": [],
    "key": "IN-SR1-2025"
-  },
-  {
-   "state": "IN",
-   "session": "2025 Regular Session",
-   "year": "2025",
-   "identifier": "SR0044",
-   "title": "Honoring the 50th anniversary of IndyGo.",
-   "role": "sponsor",
-   "date": null,
-   "url": "https://legiscan.com/IN/bill/SR0044/2025",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0044-2025"
   },
   {
    "state": "IN",
@@ -6737,19 +4257,6 @@
    "state": "IN",
    "session": "2024 Regular Session",
    "year": "2024",
-   "identifier": "SR0053",
-   "title": "Urging the Indiana federal congressional delegation to support the Susan Muffley Act.",
-   "role": "cosponsor",
-   "date": "2024-03-08",
-   "url": "https://legiscan.com/IN/bill/SR0053/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0053-2024"
-  },
-  {
-   "state": "IN",
-   "session": "2024 Regular Session",
-   "year": "2024",
    "identifier": "HB 1183",
    "title": "Foreign ownership of land.",
    "role": null,
@@ -6889,58 +4396,6 @@
    "state": "IN",
    "session": "2024 Regular Session",
    "year": "2024",
-   "identifier": "SR0044",
-   "title": "Recognizing the 100th anniversary of diplomatic relations with Ireland.",
-   "role": "sponsor",
-   "date": "2024-03-04",
-   "url": "https://legiscan.com/IN/bill/SR0044/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0044-2024"
-  },
-  {
-   "state": "IN",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SR0045",
-   "title": "Recognizing the Concerned Clergy.",
-   "role": "cosponsor",
-   "date": "2024-03-04",
-   "url": "https://legiscan.com/IN/bill/SR0045/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0045-2024"
-  },
-  {
-   "state": "IN",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SR0035",
-   "title": "Celebrating the Indiana Bond Bank.",
-   "role": "sponsor",
-   "date": "2024-02-29",
-   "url": "https://legiscan.com/IN/bill/SR0035/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0035-2024"
-  },
-  {
-   "state": "IN",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "HCR0027",
-   "title": "Recognizing April as Parkinson's Awareness Month and April 11, 2024, as Parkinson's Awareness Day.",
-   "role": "sponsor",
-   "date": "2024-02-28",
-   "url": "https://legiscan.com/IN/bill/HCR0027/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-HCR0027-2024"
-  },
-  {
-   "state": "IN",
-   "session": "2024 Regular Session",
-   "year": "2024",
    "identifier": "HB 1064",
    "title": "DCS technical changes and adoption subsidies.",
    "role": null,
@@ -7046,32 +4501,6 @@
    "state": "IN",
    "session": "2024 Regular Session",
    "year": "2024",
-   "identifier": "HCR0026",
-   "title": "Honoring the members of the South Bend Fire Department for their bravery and heroic actions while responding to a house fire.",
-   "role": "sponsor",
-   "date": "2024-02-23",
-   "url": "https://legiscan.com/IN/bill/HCR0026/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-HCR0026-2024"
-  },
-  {
-   "state": "IN",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SR0022",
-   "title": "Honoring the Indiana School for the Blind and Visually Impaired.",
-   "role": "cosponsor",
-   "date": "2024-02-22",
-   "url": "https://legiscan.com/IN/bill/SR0022/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0022-2024"
-  },
-  {
-   "state": "IN",
-   "session": "2024 Regular Session",
-   "year": "2024",
    "identifier": "HB 1070",
    "title": "Mental health grants.",
    "role": null,
@@ -7100,19 +4529,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "IN-SCR0022-2024"
-  },
-  {
-   "state": "IN",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SR0023",
-   "title": "Memorializing Mark Boatwright.",
-   "role": "sponsor",
-   "date": "2024-02-20",
-   "url": "https://legiscan.com/IN/bill/SR0023/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0023-2024"
   },
   {
    "state": "IN",
@@ -7152,45 +4568,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "IN-SR0008-2024"
-  },
-  {
-   "state": "IN",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SR0009",
-   "title": "Honoring Indiana 4-H.",
-   "role": "cosponsor",
-   "date": "2024-02-13",
-   "url": "https://legiscan.com/IN/bill/SR0009/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0009-2024"
-  },
-  {
-   "state": "IN",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SR0014",
-   "title": "Commemorating the Endangered Species Act.",
-   "role": "sponsor",
-   "date": "2024-02-13",
-   "url": "https://legiscan.com/IN/bill/SR0014/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0014-2024"
-  },
-  {
-   "state": "IN",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SR0007",
-   "title": "Honoring Senator Jon Ford.",
-   "role": "cosponsor",
-   "date": "2024-02-12",
-   "url": "https://legiscan.com/IN/bill/SR0007/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0007-2024"
   },
   {
    "state": "IN",
@@ -7362,26 +4739,6 @@
    "state": "IN",
    "session": "2024 Regular Session",
    "year": "2024",
-   "identifier": "SB0142",
-   "title": "Coverage for mobile integrated healthcare services.",
-   "role": "cosponsor",
-   "date": "2024-02-02",
-   "url": "https://legiscan.com/IN/bill/SB0142/2024",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2024-02-01",
-     "motion": "Senate - Third reading",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "IN-SB0142-2024"
-  },
-  {
-   "state": "IN",
-   "session": "2024 Regular Session",
-   "year": "2024",
    "identifier": "SB0295",
    "title": "Indiana economic development corporation.",
    "role": "cosponsor",
@@ -7462,19 +4819,6 @@
    "state": "IN",
    "session": "2024 Regular Session",
    "year": "2024",
-   "identifier": "SR0004",
-   "title": "Honoring heroes in Firefighter Cancer Awareness Month.",
-   "role": "sponsor",
-   "date": "2024-01-29",
-   "url": "https://legiscan.com/IN/bill/SR0004/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0004-2024"
-  },
-  {
-   "state": "IN",
-   "session": "2024 Regular Session",
-   "year": "2024",
    "identifier": "SB 129",
    "title": "Police officer employment and training cost reimbursement.",
    "role": null,
@@ -7503,32 +4847,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "IN-SCR0002-2024"
-  },
-  {
-   "state": "IN",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SR0003",
-   "title": "Memorializing Senator Jack Sandlin.",
-   "role": "cosponsor",
-   "date": "2024-01-23",
-   "url": "https://legiscan.com/IN/bill/SR0003/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0003-2024"
-  },
-  {
-   "state": "IN",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SR0002",
-   "title": "Honoring Senator Eddie Melton upon his retirement from the Indiana Senate.",
-   "role": "sponsor",
-   "date": "2024-01-22",
-   "url": "https://legiscan.com/IN/bill/SR0002/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SR0002-2024"
   },
   {
    "state": "IN",
@@ -7575,19 +4893,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "IN-SB0271-2024"
-  },
-  {
-   "state": "IN",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "HCR0008",
-   "title": "Recognizing South Bend Police Officer Brian Meador.",
-   "role": "sponsor",
-   "date": "2024-01-11",
-   "url": "https://legiscan.com/IN/bill/HCR0008/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-HCR0008-2024"
   },
   {
    "state": "IN",
@@ -7645,19 +4950,6 @@
    "state": "IN",
    "session": "2024 Regular Session",
    "year": "2024",
-   "identifier": "SB0053",
-   "title": "Right to repair.",
-   "role": "sponsor",
-   "date": "2024-01-08",
-   "url": "https://legiscan.com/IN/bill/SB0053/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0053-2024"
-  },
-  {
-   "state": "IN",
-   "session": "2024 Regular Session",
-   "year": "2024",
    "identifier": "SB0057",
    "title": "Automated commercial motor vehicles.",
    "role": "cosponsor",
@@ -7705,19 +4997,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "IN-SB0064-2024"
-  },
-  {
-   "state": "IN",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SB0110",
-   "title": "Social work licensure compact.",
-   "role": "cosponsor",
-   "date": "2024-01-08",
-   "url": "https://legiscan.com/IN/bill/SB0110/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "IN-SB0110-2024"
   },
   {
    "state": "IN",
