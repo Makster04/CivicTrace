@@ -161,7 +161,7 @@ export function conflictNews(conflicts,scores,date){
     const x=conflictsComponent({id},conflicts);if(!x.complete)continue;
     const to=Math.round(x.value*10)/10,from=scores?.[id]??null;now[id]=to;if(from===to)continue;
     const rec=conflicts.people[id],names=[...new Set(['income','positions','agreements','gifts','travel'].flatMap(k=>(rec[k]||[]).filter(i=>i.interested).map(i=>i.name||i.source||i.org||i.sponsor)))];
-    const why=names.length?`${plural(names.length,'interested organization')}: ${names.join(', ')}`:'nothing on their report from an organization with business before their committees';
+    const why=names.length?`Ties to ${plural(names.length,'group')} with business before their committees: ${names.join(', ')}`:'No ties to groups with business before their committees';
     out.push({key:`conflict:${id}:${to}`,kind:'conflict',id,from,to,why,date:rec.reviewed?.at||date});
   }
   return {items:out,scores:now};

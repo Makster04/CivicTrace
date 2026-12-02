@@ -103,7 +103,8 @@ test('a Conflicts of Interest score is news when it\'s new or moves, with the in
   const rec=(interested)=>({report:{year:2025},reviewed:{at:'2026-11-25'},income:[{source:'Acme Denver, CO',name:'Acme',amount:null,interested}],positions:[],agreements:[],gifts:[],travel:[]});
   const first=conflictNews({people:{h:rec(true),b:rec(false)}},undefined,'2026-11-25');
   assert.deepEqual(first.items.map(x=>[x.id,x.from,x.to]),[['h',null,88],['b',null,100]]);
-  assert.match(first.items[0].why,/1 interested organization: Acme/);
+  assert.match(first.items[0].why,/^Ties to 1 group with business before their committees: Acme$/);
+  assert.equal(first.items[1].why,'No ties to groups with business before their committees');
   assert.equal(conflictNews({people:{h:rec(true)}},first.scores,'2026-11-26').items.length,0,'no news when nothing moved');
   assert.deepEqual(conflictNews({people:{h:rec(false)}},first.scores,'2026-11-26').items.map(x=>[x.from,x.to]),[[88,100]]);
 });

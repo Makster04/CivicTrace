@@ -420,7 +420,7 @@ Each card has three sections: **Dark Money Affiliated Scores** (Big Money Indepe
 | Kind | What it says | From |
 |---|---|---|
 | 🗳️ Races | a race called, or still counting (which stays on while the results are under 45 days old) | `research.json` `races` and `liteRaces` |
-| ⚖️ Conflicts of Interest (under Grades) | someone's Conflicts of Interest score newly given or moved, with the interested organizations behind it ("Hickenlooper: newly scored 76 of 100, 2 interested organizations: Liberty Media, Chipotle Mexican Grill"); one with interested organizations comes before a clean 100 | `public/news.json` (from `public/conflicts.json`) |
+| ⚖️ Plays by the Rules: Conflicts of Interest (under Grades; labeled Plays by the Rules, the score it's part of, since Dec. 2, 2026) | someone's Conflicts of Interest score newly given or moved, with the organizations behind it ("Hickenlooper · Plays by the Rules: Conflicts of Interest 76 of 100 — Ties to 2 groups with business before their committees: Liberty Media, Chipotle Mexican Grill"; a clean 100 reads "No ties to groups with business before their committees"); one with interested organizations comes before a clean 100 | `public/news.json` (from `public/conflicts.json`) |
 | 🎓 Grades | a grade that moved ("Trustworthy D → B (67% → 86%): 8 more promises checked"), someone newly graded or no longer graded: Trustworthy, Effectiveness and People First | `public/news.json` |
 | 📝 Promises | a reviewed promise verdict, by its topic in a few words and its month, never the promise's words ("Booker (D): drug decriminalization promise (Apr 2021), partially kept") | `public/news.json` |
 | 🚨 Legal | a legal case dated in the last 45 days, with its status and what it costs in Legal Trouble | `research.json` `ethics` |
