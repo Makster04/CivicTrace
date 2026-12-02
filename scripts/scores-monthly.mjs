@@ -77,14 +77,14 @@ export function compare(before,after){
 // files: the parsed senate.json, house.json, attendance.json, get-it-done.json, across.json, conflicts.json, group-ratings.json,
 // promises.json and lobbied-bills.json.
 export function buildEntry(research,committees,sectors,history,config,date,tallies=null,files={}){
-  const scorer=makeScorer(research,committees,sectors.committees||{},tallies),ctx=sixContext({...files,today:date});
+  const scorer=makeScorer(research,committees,sectors.committees||{},tallies,{statePvp:files.statePvp||null}),ctx=sixContext({...files,today:date});
   const people=gradedPeople(research,{senate:files.senate?.senators||[],house:files.house?.members||[]});
   const scores=Object.fromEntries(people.map(s=>[s.id,personScores(s,scorer,history,ctx)]));
   return {date,formula:SIX,grades:LOGGED_GRADES,reviewedAt:config.reviewedAt,research:crypto.createHash('sha256').update(JSON.stringify(research)).digest('hex').slice(0,12),
     rules:{MIN_CHECKS,MIN_PVP_ACTIONS,TRUSTWORTHY,TRUTH_POINTS,PEOPLE_FIRST,SHOWING_UP_PER_POINT,SHOWING_UP_MIN_VOTES,GET_IT_DONE_MIN_BILLS,SHOWING_UP_PARTS,EFFECTIVENESS,ACROSS_MIN,CORP_COMPROMISED,SWING,WINDOW_MONTHS,TOP_DONORS},scores};
 }
 // The files the page scores with, as buildEntry takes them (a missing one is null, as on the page).
-export const sixFiles=()=>({senate:readIf('public/senate.json'),house:readIf('public/house.json'),attendance:readIf('public/attendance.json'),
+export const sixFiles=()=>({statePvp:readIf('public/state-pvp.json'),senate:readIf('public/senate.json'),house:readIf('public/house.json'),attendance:readIf('public/attendance.json'),
   getItDone:readIf('public/get-it-done.json'),across:readIf('public/across.json'),truth:readIf('public/truth.json'),conflicts:readIf('public/conflicts.json'),ratings:readIf('public/group-ratings.json'),promises:readIf('public/promises.json'),lobbying:readIf('public/lobbied-bills.json')});
 // The entry before this one to compare with: the latest of the same formula, not from today.
 export const previousOf=(entries,entry)=>entries.filter(e=>e.date!==entry.date&&formulaOf(e)===formulaOf(entry)).at(-1)||null;
