@@ -149,7 +149,9 @@ export function showsUp(person,{attendance=null,getItDone=null,across=null,asOfY
 }
 
 // ---------- 4. Big Money Independence (IntegrityIndex.us's published formula) ----------
-//   75 + Small-Donor Support (called Donor until Dec. 2, 2026) − PAC Penalty − PAC Reliance − Bundled Gifts Penalty − Stock Penalty − Trade Penalty + Bonuses + Pledges, never below 0.
+//   75 + Small-Donor Support − PAC Money by Type − Share from PACs − Bundled Donations − Stocks Owned − Stock Trading + Independence Bonuses + Reform Pledges, never below 0.
+// (The parts' names since Dec. 2, 2026; before: Donor, PAC Penalty, PAC Reliance, Bundled Gifts Penalty, Stock Penalty,
+// Trade Penalty, Bonuses, Pledges and bills. The keys are unchanged.)
 // (The Bundled Gifts Penalty is the formula's Earmark Penalty, renamed Nov. 28, 2026: gifts a group collected and passed on.)
 // House and Senate weights differ. Numbers their page leaves out are filled in here and labeled on the page.
 export const UNBOUGHT={
@@ -181,8 +183,8 @@ export const UNBOUGHT_MEANING={
     'Each gift may be small, but the group gets credit for the whole pile, and it can expect a say in return.'],
   stocks:['Points off for owning stock in individual companies, based on what it\'s worth. Mutual funds and blind trusts don\'t count.',
     'When they own part of a company, their votes on laws that affect it can help their own wallet, which may not be what\'s best for the public.'],
-  trades:['Points off for how many times they bought or sold stocks while in office, from their required trade reports.',
-    'Members of Congress often hear about coming laws and contracts before the public does. Trading while in office gives them the chance to use that, even when no one has shown they did.'],
+  trades:['Points off for how often, and for how much, they bought or sold stocks while in office. It isn\'t proof of insider trading: a formal accusation would show under Plays by the Rules.',
+    'Lawmakers get inside information, like closed-door briefings, before the public. Trading in office lets them profit from it, which would be insider trading, even when no one has shown they did.'],
   bonuses:['Extra points for three things: no corporate PAC money (+5); no money from tracked lobbies like Big Pharma or Big Oil (+5); owning no individual stocks (+1).',
     'With no money ties to those interests, there\'s less pulling on their votes.'],
   pledges:['One extra point for each of four reforms they back by signing a pledge or (co)sponsoring a bill: no corporate PAC money, a ban on former members lobbying, a ban on stock trading in Congress, and overturning Citizens United. Broken pledges don\'t count.',
@@ -371,13 +373,13 @@ export function unbought(person,{sizes=null,pacRows=null,earmarks=[],snapshot=nu
   const list=items=>items.map(b=>`${b.status==='yes'?'✓':b.status==='waiting'?'…':'✕'} ${b.label}${b.status==='yes'?` +${b.points}`:''} (${b.why})`).join(' · ');
   const parts=[
     {key:'donor',label:'Small-Donor Support',points:round1(donor),note:donorNote},
-    {key:'pac',label:'PAC Penalty',points:pac==null?null:-round1(pac),note:thin?thinWhy:!pacKnown?'Their PAC money isn\'t sorted by type yet':`${pacTotal?`$${Math.round(pacTotal).toLocaleString('en-US')} from PACs, by type`:'No PAC money'}`,by:pacBy},
-    {key:'reliance',label:'PAC Reliance',points:-round1(reliance),note:`${(share(pacTotal)*100).toFixed(1)}% of receipts from PACs`},
-    {key:'earmarks',label:'Bundled Gifts Penalty',points:-round1(earmark),floor:!earmarksComplete,note:`${earmarksComplete?'':'At least '}$${Math.round(earmarked).toLocaleString('en-US')} in gifts routed through groups${earmarksComplete?' (every group the FEC shows forwarding gifts to them)':' found so far: not every group has been searched, so the penalty can only grow'}${earmarkRaw>earmark?`; capped at ${UNBOUGHT.earmarkMax} points (it would be ${round1(earmarkRaw)})`:''}`},
-    {key:'stocks',label:'Stock Penalty',points:stocks==null?null:-round1(stocks),note:held.blindTrust?'In a qualified blind trust: no penalty':held.value==null?held.why:`$${Math.round(held.value).toLocaleString('en-US')} in ${held.count} individual stock${held.count===1?'':'s'}`},
-    {key:'trades',label:'Trade Penalty',points:tradePts==null?null:tradePts?-round1(tradePts):0,note:traded.notRequired?'Not in Congress, so no stock trade reports are filed: none counted':traded.count==null?traded.why:`${traded.count} trade${traded.count===1?'':'s'} in this period${traded.asOf?` (their trade reports as read on ${shortDay(traded.asOf)})`:''}`},
-    {key:'bonuses',label:'Bonuses',points:bonus,note:list(bonusItems),items:bonusItems},
-    {key:'pledges',label:'Pledges and bills',points:pledgePts,note:list(pledgeItems),items:pledgeItems},
+    {key:'pac',label:'PAC Money by Type',points:pac==null?null:-round1(pac),note:thin?thinWhy:!pacKnown?'Their PAC money isn\'t sorted by type yet':`${pacTotal?`$${Math.round(pacTotal).toLocaleString('en-US')} from PACs, by type`:'No PAC money'}`,by:pacBy},
+    {key:'reliance',label:'Share from PACs',points:-round1(reliance),note:`${(share(pacTotal)*100).toFixed(1)}% of receipts from PACs`},
+    {key:'earmarks',label:'Bundled Donations',points:-round1(earmark),floor:!earmarksComplete,note:`${earmarksComplete?'':'At least '}$${Math.round(earmarked).toLocaleString('en-US')} in gifts routed through groups${earmarksComplete?' (every group the FEC shows forwarding gifts to them)':' found so far: not every group has been searched, so the penalty can only grow'}${earmarkRaw>earmark?`; capped at ${UNBOUGHT.earmarkMax} points (it would be ${round1(earmarkRaw)})`:''}`},
+    {key:'stocks',label:'Stocks Owned',points:stocks==null?null:-round1(stocks),note:held.blindTrust?'In a qualified blind trust: no penalty':held.value==null?held.why:`$${Math.round(held.value).toLocaleString('en-US')} in ${held.count} individual stock${held.count===1?'':'s'}`},
+    {key:'trades',label:'Stock Trading',points:tradePts==null?null:tradePts?-round1(tradePts):0,note:traded.notRequired?'Not in Congress, so no stock trade reports are filed: none counted':traded.count==null?traded.why:`${traded.count} trade${traded.count===1?'':'s'} in this period${traded.asOf?` (their trade reports as read on ${shortDay(traded.asOf)})`:''}`},
+    {key:'bonuses',label:'Independence Bonuses',points:bonus,note:list(bonusItems),items:bonusItems},
+    {key:'pledges',label:'Reform Pledges',points:pledgePts,note:list(pledgeItems),items:pledgeItems},
   ];
   const raw=UNBOUGHT.base+donor-(pac||0)-reliance-earmark-(stocks||0)-(tradePts||0)+bonus+pledgePts;
   const base={parts,needs,pacBy,held,traded,bonusItems,pledgeItems};

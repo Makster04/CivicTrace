@@ -73,7 +73,7 @@ function lookoutRow(items,fx,y0,fw){
 }
 /** Produce a standalone SVG containing no remote image links, scripts or foreignObject: a 1000 × 1250 card (an Instagram
  * post's 4:5) on the party's color, in boxes. Row 1: the photo; the name with state, party and chamber; the five grades
- * with bars. Row 2: Big Money Independence's Bonuses and Pledges and bills as a checklist; six money boxes (Raised, Cash
+ * with bars. Row 2: Big Money Independence's Independence Bonuses and Reform Pledges as a checklist; six money boxes (Raised, Cash
  * on hand, Spent; Net worth, Stocks held, Stock trades). Row 3, the funding overview: each source's share of what they
  * raised, the individuals' money by gift size, a donut, and Tracking Lobby Money (each tracker's PAC checks and routed
  * gifts this cycle). The research date and the reminder go in the bottom strip; without a campaign total, the evidence
