@@ -12329,6 +12329,82 @@
     "agencies": {}
    },
    "checked": "2026-12-02"
+  },
+  "American Israel Education Foundation Inc.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Budget Signs & Specialties": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "BUDGET SIGNS & SPECIALTIES LLC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "Proprietor Budget Signs & Specialties, LLC": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Humpty Dumpty Institute (Nonprofit Organization)": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Town of Little Rice": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Smartpay LLC Spouse 1099 income": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "AUL Corp Spouse 1099 income": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "DM Motor Inc.": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": {
+    "recipient": "DM MOTOR, INC",
+    "agencies": {}
+   },
+   "checked": "2026-12-02"
+  },
+  "DM Motor, Inc. Spouse 1099 income": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
+  },
+  "Alpha Warranty Services Spouse 1099 income": {
+   "lobbying": {
+    "match": null
+   },
+   "contracts": null,
+   "checked": "2026-12-02"
   }
  }
 }
