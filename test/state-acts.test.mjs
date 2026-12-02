@@ -7,7 +7,7 @@ import os from 'node:os';
 import path from 'node:path';
 import {DatabaseSync} from 'node:sqlite';
 import {mergeBills,billNumber,stateBillKey,exportStateRecords,datasetBills,fillFromDataset,legiscanFill} from '../scripts/export-state-records.mjs';
-import {billQuestions,billActions,buildStateActs} from '../scripts/state-acts.mjs';
+import {billQuestions,billActions,buildStateActs,decidesBill} from '../scripts/state-acts.mjs';
 import {searchTests} from '../scripts/question-statements.mjs';
 import {personStances,stateItems} from '../public/question-scores.js';
 
@@ -46,6 +46,16 @@ test('a bill title names a question by its search phrases; what they did gives t
     votes:[{date:'2024-03-01',option:'yes'},{date:'2024-03-05',option:'no'},{date:'2024-03-06',option:'absent'}]};
   assert.deepEqual(billActions(b,0).map(x=>[x[0],x[1],x[2]]),[[0,'s','2024-03-02'],[0,'state','2024-03-01'],[1,'state','2024-03-05']]);
   assert.match(billActions(b,0)[0][5],/Sponsored it in the Arizona legislature/);
+});
+
+test('only votes that decide the bill count, as in Congress (Dec. 2, 2026)',()=>{
+  for(const m of ['Enactment RC #343','passage','Read 3rd time RV#12','Senate Third Reading: Passed Roll Call # 4','Third Reading in House','FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION',
+    'Assembly Final Passage','House concurs in Senate amendment(s) RV#9','House: Senate Amendments Concur','Override Veto','Passage: House Vote 12',''])assert.ok(decidesBill(m),m);
+  for(const m of ['Indefinitely Postpone RC #560','Table Until Later RC #559','Ruling RC #558','Amendment fails of adoption RV#3','Amended RV#4','Recede And Concur RC #245',
+    "Accept Maj Otp-a Rpt",'Do pass as amended, but first amend','House: Committee of the Whole Amd (h.1)','Reported Favorably With Substitute S-1','Placed on suspense file','Second Reading'])assert.ok(!decidesBill(m),m);
+  const b={state:'ME',identifier:'LD 2238',year:'2023',title:'Require a waiting period for certain firearm purchases',role:'cosponsor',date:'2024-01-02',url:'u',
+    votes:[{date:'2024-02-28',motion:'Indefinitely Postpone RC #560',option:'no'},{date:'2024-04-12',motion:'Enactment RC #700',option:'yes'}]};
+  assert.deepEqual(billActions(b,0).map(x=>[x[0],x[1],x[2]]),[[0,'c','2024-01-02'],[0,'state','2024-04-12']],'a no on killing it isn\'t a vote against it');
 });
 
 test('tags are checked against the questions and the exported bills',()=>{

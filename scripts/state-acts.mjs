@@ -27,11 +27,21 @@ export function billQuestions(title,tests){
   return tests.filter(x=>x.re.some(r=>r.test(t))&&!x.not.some(r=>r.test(t))).map(x=>x.q);
 }
 const VOTE={yes:'yes',yea:'yes',aye:'yes',y:'yes',no:'no',nay:'no',n:'no'};
+// A state vote counts only when it decides the bill, as in Congress (since Dec. 2, 2026): passage, third reading,
+// enactment, concurring with the other chamber, a veto override. A "no" on a motion to table or postpone a bill is a
+// vote for it, and amendments, committee votes and other procedure say nothing clear about the bill, so they're left
+// out. A vote with no motion named is counted.
+export function decidesBill(motion){
+  const m=String(motion||'');if(!m.trim())return true;
+  if(/non-?concur|recede/i.test(m))return false;
+  if(/concur|repass|veto|final passage|enact/i.test(m))return true;
+  return /(third|3rd) (reading|time|consideration)|\bpassage\b|\bpassed?\b/i.test(m)&&!/amend|table|postpone|reconsider|recommit|refer|ruling|substitute|suspense|committee|do pass|\brpt\b|report/i.test(m);
+}
 // What one person did on one tagged bill, as stance items: [[side, kind, date, title, link, why]].
 export function billActions(bill,side){
   const out=[],st=STATES[bill.state]||bill.state,title=`${bill.state} ${bill.identifier}${bill.year?` (${bill.year})`:''}${bill.title?`: ${bill.title}`:''}`;
   if(bill.role==='sponsor'||bill.role==='cosponsor')out.push([side,bill.role==='sponsor'?'s':'c',bill.date||null,title,bill.url||null,`${bill.role==='sponsor'?'Sponsored':'Cosponsored'} it in the ${st} legislature.`]);
-  for(const v of bill.votes||[]){const o=VOTE[String(v.option||'').toLowerCase()];if(!o)continue;
+  for(const v of bill.votes||[]){const o=VOTE[String(v.option||'').toLowerCase()];if(!o||!decidesBill(v.motion))continue;
     out.push([o==='yes'?side:1-side,'state',v.date||null,title,bill.url||null,`Voted ${o} in the ${st} legislature${v.motion?` on: ${String(v.motion).slice(0,120)}`:''}.`]);}
   return out;
 }
