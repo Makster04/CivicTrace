@@ -173,7 +173,8 @@ test('where they show: the lookouts beside the score, the tracker tabs, the Trac
   assert.match(app,/<th class="r">PAC checks<\/th><th class="r">Gifts routed<\/th>/,'every tracker has the Gifts routed column');
   assert.match(app,/'<span class="muted small">Not updated yet<\/span>'/,'blank, saying so, where routed gifts aren\'t read yet');
   assert.doesNotMatch(app,/function industryCard\(/,'the old crypto and AI card is replaced by the Crypto and Tech + AI trackers');
-  assert.match(html,/<a href="#trackers" data-route="trackers">Trackers<\/a>/);
+  // (in the Explore menu until Dec. 3, 2026; now a view of the Super PACs page)
+  assert.match(html,/<a href="#superpacs" data-route="superpacs">Super PACs<\/a>/);assert.ok(app.includes("trackerViews('trackers')"));
   for(const c of ['.lk-list','.lk-took','.lk-none','.lk-waiting','.tr-tabs','.tr-panel','.tr-page-tabs'])assert.ok(css.includes(c),c);
   // AIPAC's routed gifts stay in "Bundled through groups" too.
   const s=research.members.find(p=>p.id==='lawler');

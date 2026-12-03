@@ -179,3 +179,13 @@ test('where the cards show: the top of the Super PACs page, before the cycle\'s 
   assert.equal(pkg.scripts['superpacs:midterms'],'node scripts/build-midterm-trackers.mjs');
   assert.match(read('scripts/build-corporate-pacs.mjs'),/writeMidtermTrackers\(\{years:\[Number\(cycle\)\],dir,refresh\}\)/);
 });
+
+test('the Super PACs page has four views (Dec. 3, 2026): Midterm results, Trackers, Career Totals, About',()=>{
+  const app=read('public/app.js'),html=read('public/index.html');
+  assert.ok(app.includes("[['superpacs','Midterm results'],['trackers','Trackers'],['career','Career Totals'],['trackers-about','About']]"),'the four views, in order');
+  assert.ok(app.includes("<div class=\"kicker\">Super PACs</div>${trackerViews('superpacs')}<h1>Super PACs</h1>"),'Midterm results is the Super PACs page itself');
+  for(const v of ['trackers','career','trackers-about'])assert.ok(app.includes(`trackerViews('${v}')`),v);
+  assert.ok(!html.includes('href="#trackers" data-route="trackers"'),'Trackers is no longer in the Explore menu');
+  assert.ok(app.includes("a.dataset.route==='superpacs'&&(m[1]==='trackers'||m[1]==='career'||m[1]==='tiers')"),'Super PACs stays highlighted on the other three views');
+  assert.match(app,/else if\(m\[1\]==='trackers'\)\{if\(m\[2\]==='about'\)renderTrackerAbout\(\);else renderTrackers\(m\[2\]\|\|'aipac'\);\}/,'the old links still open them');
+});
