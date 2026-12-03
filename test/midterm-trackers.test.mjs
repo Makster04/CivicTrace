@@ -168,7 +168,7 @@ test('where the cards show: the top of the Super PACs page, before the cycle\'s 
   const app=read('public/app.js'),css=read('public/remake.css'),pkg=JSON.parse(read('package.json'));
   assert.match(app,/<div id="sp-midterms"><\/div><div id="sp-body">/);
   assert.match(app,/renderMidtermTrackers\(\);/);
-  assert.ok(app.includes('role="group" aria-label="Election">${[...years].reverse().map('),'oldest on the left, 2026 on the right (the page opens on the newest)');assert.match(app,/The trackers' super PACs in the \$\{mtYear\} elections/);
+  assert.ok(app.includes('role="group" aria-label="Election">${[...years].reverse().map('),'oldest on the left, 2026 on the right (the page opens on the newest)');assert.match(app,/How the trackers' super PACs did in \$\{mtYear\}/);
   assert.match(app,/const order=orderTrackers\(list,Y,P,mtSort\);/,'in the order picked, A to Z by default');
   assert.ok(app.includes('<div class="mt-grid">${midtermCardsHTML(d,mtYear,LOBBIES)}</div>')&&app.includes('<h3 class="mt-group">Cause groups</h3>')&&app.includes('${midtermCardsHTML(d,mtYear,CAUSES)}'),'the lobbies, then the cause groups (Nov. 28, 2026)');assert.match(app,/<select id="mt-sort"/);
   assert.match(app,/from '\.\/midterm-trackers\.js'/);
@@ -180,12 +180,15 @@ test('where the cards show: the top of the Super PACs page, before the cycle\'s 
   assert.match(read('scripts/build-corporate-pacs.mjs'),/writeMidtermTrackers\(\{years:\[Number\(cycle\)\],dir,refresh\}\)/);
 });
 
-test('the Super PACs page has four views (Dec. 3, 2026): Midterm results, Trackers, Career Totals, About',()=>{
+test('the Trackers page (the menu\'s Super PACs tab until Dec. 3, 2026) has four views: About, Midterm results, Money Taken, Career Totals',()=>{
   const app=read('public/app.js'),html=read('public/index.html');
-  assert.ok(app.includes("[['superpacs','Midterm results'],['trackers','Trackers'],['career','Career Totals'],['trackers-about','About']]"),'the four views, in order');
-  assert.ok(app.includes("<div class=\"kicker\">Super PACs</div>${trackerViews('superpacs')}<h1>Super PACs</h1>"),'Midterm results is the Super PACs page itself');
+  assert.ok(app.includes("[['trackers-about','About'],['superpacs','Midterm results'],['trackers','Money Taken'],['career','Career Totals']]"),'the four views, in order');
+  assert.ok(html.includes('<a href="#trackers-about" data-route="trackers">Trackers</a>'),'the menu tab is Trackers and opens on About');
+  assert.ok(!html.includes('data-route="superpacs"'),'no separate Super PACs tab');
+  assert.ok(app.includes("<div class=\"kicker\">Trackers</div>${trackerViews('superpacs')}<h1>Super PACs</h1>"),'Midterm results keeps its Super PACs heading');
   for(const v of ['trackers','career','trackers-about'])assert.ok(app.includes(`trackerViews('${v}')`),v);
-  assert.ok(!html.includes('href="#trackers" data-route="trackers"'),'Trackers is no longer in the Explore menu');
-  assert.ok(app.includes("a.dataset.route==='superpacs'&&(m[1]==='trackers'||m[1]==='career'||m[1]==='tiers')"),'Super PACs stays highlighted on the other three views');
-  assert.match(app,/else if\(m\[1\]==='trackers'\)\{if\(m\[2\]==='about'\)renderTrackerAbout\(\);else renderTrackers\(m\[2\]\|\|'aipac'\);\}/,'the old links still open them');
+  assert.ok(app.includes("a.dataset.route==='trackers'&&(m[1]==='superpacs'||m[1]==='career'||m[1]==='tiers')"),'Trackers stays highlighted on every view');
+  assert.match(app,/else if\(m\[1\]==='superpacs'\)\{renderSuperPacs\(\);\}/,'old Super PACs links still open Midterm results');
+  assert.match(app,/else if\(m\[1\]==='trackers'\)\{if\(m\[2\]==='about'\)renderTrackerAbout\(\);else renderTrackers\(m\[2\]\|\|'aipac'\);\}/,'and the old Trackers links open their views');
 });
+
