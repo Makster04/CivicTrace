@@ -95,3 +95,18 @@ test('bmi:why names what a member\'s Big Money Independence grade waits on',asyn
   assert.deepEqual(waitsOn(p,stale,{bulkKinds:kinds,now}),['trade reports last read over 14 days ago']);
   assert.deepEqual(waitsOn({...p,holdings:{status:'blind-trust'}},{people:{}},{bulkKinds:kinds,now}),['trade reports never read']);
 });
+
+test('coverage:scores says, for each score, whether someone is graded, what was counted and why not',async()=>{
+  const {coverageRow,SCORES}=await import('../scripts/score-coverage.mjs');
+  assert.deepEqual(SCORES.map(s=>s[0]),['ideology','word','showsup','unbought','aboveboard','peoplefirst']);
+  const x={ideology:{lean:-40,categories:[{},{},{}],why:null},word:{pct:null,score:{clear:2,promises:5},truth:{n:1},why:'Needs at least 3 counted promises (2 so far)'},
+    showsup:{pct:91,detail:{attendance:{votes:1200}},why:null},aboveboard:{pct:null,parts:[{key:'outside',index:0},{key:'gifts',index:null},{key:'legal',index:null}],why:'The legal record hasn\'t been reviewed yet'},
+    peoplefirst:{pct:null,provisional:{pct:80},v:{n:4},why:'Provisional'}};
+  const r=coverageRow({qst:{a:{s:1},b:{s:0},c:{s:null}}},x);
+  assert.equal(r.ideology.graded,true);assert.equal(r.ideology.what,'2 issues with a stance, 3 categories');
+  assert.equal(r.word.graded,false);assert.equal(r.word.what,'2 decided promises of 5 promises found, 1 checked claim');assert.match(r.word.why,/3 counted promises/);
+  assert.equal(r.showsup.what,'1,200 roll calls');
+  assert.equal(r.aboveboard.what,'legal record not reviewed, 1 of 4 other parts read');
+  assert.equal(r.peoplefirst.provisional,true);assert.equal(r.peoplefirst.value,80);
+  assert.equal(r.unbought.graded,null);
+});

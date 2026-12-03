@@ -81,6 +81,7 @@
     "promises:build": "node scripts/build-promises.mjs",
     "record:collect": "node --no-warnings=ExperimentalWarning scripts/collect-record.mjs",
     "coverage": "node scripts/coverage.mjs",
+    "coverage:scores": "node scripts/score-coverage.mjs",
     "state:export": "node --env-file-if-exists=.dev.vars --no-warnings=ExperimentalWarning scripts/export-state-records.mjs",
     "state:acts": "node scripts/state-acts.mjs",
     "state:positions": "node scripts/collect-state-positions.mjs",
