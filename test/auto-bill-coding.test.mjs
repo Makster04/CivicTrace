@@ -82,3 +82,16 @@ test('the question record won\'t write from a bill index missing a Congress with
   assert.deepEqual(indexGaps(['114-hr-1','117-hr-2','119-s-3','vote:H117-9'],['117-hr.jsonl','119-s.jsonl']),[114]);
   assert.deepEqual(indexGaps(['117-hr-2'],['117-hr.jsonl']),[]);
 });
+
+test('bmi:why names what a member\'s Big Money Independence grade waits on',async()=>{
+  const {waitsOn}=await import('../scripts/bmi-coverage.mjs');
+  const now=Date.parse('2026-12-03T12:00:00Z'),p={id:'x',chamber:'H'},kinds={x:{corporate:5000}};
+  const ok={people:{x:{netWorth:{assets:[{name:'Fund'}]}}},sourceCoverage:{x:{'trades-house':{status:'ready',stale:false,last_success:'2026-12-02T00:00:00Z'}}}};
+  assert.deepEqual(waitsOn(p,ok,{bulkKinds:kinds,now}),[]);
+  assert.deepEqual(waitsOn(p,{people:{}},{bulkKinds:{},now}),['PAC money not sorted by type (FEC bulk files)','annual disclosure not read yet','trade reports never read']);
+  const old={people:{x:{netWorth:{assets:[]},tradesUnread:[{}]}},sourceCoverage:{x:{'trades-house':{status:'ready',stale:true,last_success:'2026-10-01T00:00:00Z'}}}};
+  assert.deepEqual(waitsOn(p,old,{bulkKinds:kinds,now}),['a trade report filed on paper']);
+  const stale={people:{x:{netWorth:{assets:[]}}},sourceCoverage:{x:{'trades-house':{status:'ready',stale:true,last_success:'2026-10-01T00:00:00Z'}}}};
+  assert.deepEqual(waitsOn(p,stale,{bulkKinds:kinds,now}),['trade reports last read over 14 days ago']);
+  assert.deepEqual(waitsOn({...p,holdings:{status:'blind-trust'}},{people:{}},{bulkKinds:kinds,now}),['trade reports never read']);
+});
