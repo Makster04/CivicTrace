@@ -2317,3 +2317,11 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .mt-ca { font-variant-numeric: tabular-nums; font-weight: 700; font-size: .86rem; }
 .mt-all { margin-top: 8px; border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px; background: var(--surface-2); color: var(--ink); font: inherit; font-size: .8rem; cursor: pointer; }
 @media (max-width: 520px) { .mt-opens { grid-template-columns: 1fr 1fr; } .mt-opens .mt-open:last-child { grid-column: 1 / -1; } }
+
+/* The Latest updates cards' arrows (Dec. 3, 2026): up or down from the last result, the change under it; green or red
+   for a grade or score (by what's better for the person), the neutral color for money. */
+.upd-trend { display: inline-flex; flex-direction: column; align-items: center; line-height: 1; margin-left: 8px; vertical-align: middle; font-size: .9rem; font-weight: 800; }
+.upd-trend small { font-size: .62rem; font-weight: 700; margin-top: 2px; letter-spacing: 0; }
+.upd-trend.good { color: var(--good); } .upd-trend.bad { color: var(--crit); } .upd-trend.money { color: var(--accent); } .upd-trend.same { color: var(--muted); }
+.upd-tot { font-size: .78rem; color: var(--ink-2); margin-top: 2px; }
+.upd-new { display: inline-block; vertical-align: middle; margin-left: 8px; font-size: .64rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); border: 1px solid currentColor; border-radius: 4px; padding: 0 4px; }
