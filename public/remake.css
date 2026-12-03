@@ -2265,3 +2265,29 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .sb-y { color: var(--good); } .sb-n { color: var(--crit); }
 .sb-tag { display: inline-block; margin-top: 4px; padding: 2px 10px; border: 1px solid var(--line-2); border-radius: 999px; font-size: .8rem; color: var(--ink-2); background: var(--surface); }
 .sb-more-row { margin: 6px 0 10px; }
+
+/* Who's graded (#graded): a tile per score, the reasons people aren't graded yet, and a table of who. */
+.cv-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; margin: 0 0 22px; }
+.cv-tile { display: flex; flex-direction: column; gap: 6px; text-align: left; border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); border-radius: 12px; padding: 12px 14px; font: inherit; cursor: pointer; }
+.cv-tile:hover, .cv-tile:focus-visible { border-color: var(--ink-2); }
+.cv-tile[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.cv-name { font-weight: 700; color: var(--ink); font-size: .88rem; }
+.cv-num { font-size: .82rem; color: var(--muted); } .cv-num b { font-size: 1.35rem; color: var(--ink); font-variant-numeric: tabular-nums; }
+.cv-track { height: 6px; border-radius: 4px; background: var(--surface-2); overflow: hidden; } .cv-track i { display: block; height: 100%; background: var(--accent); border-radius: 4px; }
+.cv-sub { font-size: .76rem; color: var(--muted); }
+.cv-h { font-family: var(--font-display); font-size: 1.1rem; margin: 0 0 10px; }
+.cv-reasons { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+.cv-reason { border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); border-radius: 10px; padding: 7px 12px; font: inherit; font-size: .82rem; text-align: left; cursor: pointer; max-width: 100%; }
+.cv-reason b { color: var(--ink); margin-right: 4px; font-variant-numeric: tabular-nums; }
+.cv-reason[aria-pressed="true"] { border-color: var(--accent); color: var(--ink); background: var(--accent-soft); }
+.cv-q { flex: 1; min-width: 180px; } .cv-q input { width: 100%; box-sizing: border-box; }
+.cv-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.cv-table { width: 100%; border-collapse: collapse; font-size: .86rem; }
+.cv-table th, .cv-table td { text-align: left; padding: 9px 12px; border-top: 1px solid var(--line); vertical-align: top; }
+.cv-table thead th { border-top: 0; font-size: .74rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 700; }
+.cv-table tbody th a { color: var(--ink); font-weight: 700; text-decoration: none; } .cv-table tbody th a:hover { text-decoration: underline; }
+.cv-meta { display: block; font-size: .76rem; color: var(--muted); font-weight: 400; }
+.cv-table td { color: var(--ink-2); } .cv-val { white-space: nowrap; } .cv-why { color: var(--muted); }
+.cv-none { color: var(--muted); } .cv-prov { color: var(--muted); font-size: .8rem; }
+@media (max-width: 700px) { .cv-table thead { display: none; } .cv-table tr { display: grid; grid-template-columns: 1fr auto; padding: 8px 4px; border-top: 1px solid var(--line); } .cv-table th, .cv-table td { border: 0; padding: 3px 10px; } .cv-table td:nth-child(3), .cv-table td:nth-child(4) { grid-column: 1 / -1; } .cv-table tbody tr:first-child { border-top: 0; } }
+.cv-table tbody th { background: transparent; text-transform: none; letter-spacing: 0; font-size: .9rem; font-weight: 400; }

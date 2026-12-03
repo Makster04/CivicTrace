@@ -1,5 +1,6 @@
 import {mountRankings,mountStocks,officialData} from './explore-finance.js';
 import {rankingsHTML} from './rankings.js';
+import {coverageRow,coverageHTML} from './coverage.js';
 import {mountConsistency} from './consistency.js';
 import {moneyMapBlock,bundledBox} from './money-map.js';
 import {mountLegislation} from './legislation.js';
@@ -551,11 +552,12 @@ function route(){
   document.body.dataset.view=current?(TAB_ALIAS[m[2]]?.[0]||m[2]||'overview'):'';
   document.title=current?`${current.name} · Public Ledger`:'Public Ledger · Follow the record';
   document.querySelectorAll('.nav-more[open]').forEach(el=>el.open=false);
-  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('active',a.dataset.route===m[1]||(a.dataset.route==='trackers'&&(m[1]==='superpacs'||m[1]==='career'||m[1]==='tiers'))||(a.dataset.route==='latest'&&m[1]==='latest')||(a.dataset.route==='home'&&!!byId[m[1]])||(a.dataset.route==='senate'&&BASIC[m[1]]?.chamber==='S')||(a.dataset.route==='house'&&BASIC[m[1]]?.chamber==='H')));
+  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('active',a.dataset.route===m[1]||(a.dataset.route==='trackers'&&(m[1]==='superpacs'||m[1]==='career'||m[1]==='tiers'))||(a.dataset.route==='rankings'&&m[1]==='graded')||(a.dataset.route==='latest'&&m[1]==='latest')||(a.dataset.route==='home'&&!!byId[m[1]])||(a.dataset.route==='senate'&&BASIC[m[1]]?.chamber==='S')||(a.dataset.route==='house'&&BASIC[m[1]]?.chamber==='H')));
   if(!h||m[1]==='home'){homeCh=m[2]==='senate'?'S':m[2]==='house'?'H':m[2]==='candidates'?'C':homeCh;renderHome();}
   else if(m[1]==='updates'){window.RecordLive.dashboard(app);}
   else if(m[1]==='websites'){window.RecordLive.sites(app);}
   else if(m[1]==='rankings'){renderRankings();}
+  else if(m[1]==='graded'){renderGraded();}
   else if(m[1]==='stocks'){mountStocks(app,financeExplorerModel());}
   // The Races page was taken down on Nov. 19, 2026, the midterms over: its old links open the home page.
   else if(m[1]==='races'){location.replace('#home');}
@@ -1209,15 +1211,36 @@ function rankRows(fin,cards=null){
       basis:{showsup:x.showsup.basis},
       scores:{ideology:x.ideology.lean,word:x.word.pct,showsup:x.showsup.pct,unbought:u?.pct??null,aboveboard:ab?.pct??null,peoplefirst:x.peoplefirst.pct},
       n:{ideology:(x.ideology.categories||[]).reduce((t,c)=>t+(c.n||0),0),word:x.word.score?.clear||0,showsup:x.showsup.detail?.attendance?.votes||0,
-        aboveboard:ab?.checked?.rows?.length||0,peoplefirst:x.peoplefirst.v?.n||0}};
+        aboveboard:ab?.checked?.rows?.length||0,peoplefirst:x.peoplefirst.v?.n||0},
+      cover:coverageRow(x,{unbought:u,aboveboard:ab})};
   });
 }
 let rankState={key:'ideology',state:'',who:'',open:{}};
+// The Rankings page's two views (since Dec. 3, 2026, approved from the mockup): Rankings, and Who's graded (#graded:
+// public/coverage.js), worked out from the same rows, so it's as current as the grades.
+const rankViews=v=>`<nav class="seg tr-page-tabs tr-views" aria-label="Rankings">${[['rankings','Rankings'],['graded','Who\'s graded']].map(([k,l])=>`<a href="#${k}"${k===v?' class="active" aria-current="page"':''}>${l}</a>`).join('')}</nav>`;
+let coverState={key:'word',show:'not',state:'',who:'',q:'',reason:'',all:false};
+function renderGraded(){
+  app.innerHTML=`<section class="rk cv" id="cv"></section>`;
+  const host=$('#cv'),hash=location.hash,states=[...new Map(ALL.concat(BASIC_LIST).filter(s=>s.state&&s.state!=='US').map(s=>[s.state,s.stateName||s.state])).entries()].sort((a,b)=>a[1].localeCompare(b[1]));
+  let loading=true,rows=rankRows(null);
+  const draw=focus=>{host.innerHTML=coverageHTML(rows,{...coverState,views:rankViews('graded')},{states,loading});if(focus)host.querySelector(focus)?.focus();};
+  host.addEventListener('click',e=>{
+    const t=e.target.closest('[data-cover]');if(t){coverState={...coverState,key:t.dataset.cover,reason:'',all:false};draw(`[data-cover="${t.dataset.cover}"]`);return;}
+    const r=e.target.closest('[data-reason]');if(r){coverState={...coverState,reason:coverState.reason===r.dataset.reason?'':r.dataset.reason,show:'not',all:false};draw();return;}
+    if(e.target.closest('[data-call]')){coverState={...coverState,all:true};draw();}
+  });
+  host.addEventListener('change',e=>{const f=e.target.closest('select[data-cfilter]');if(f){coverState={...coverState,[f.dataset.cfilter]:f.value,all:false};draw();}});
+  host.addEventListener('input',e=>{const f=e.target.closest('input[data-cfilter]');if(f){coverState={...coverState,q:f.value,all:false};draw('input[data-cfilter="q"]');const i=host.querySelector('input[data-cfilter="q"]');if(i)i.setSelectionRange(i.value.length,i.value.length);}});
+  draw();
+  let fin=null,cards=null;
+  Promise.all([officialData(financeExplorerModel()).catch(()=>null),loadCards()]).then(([j,c])=>{fin=j;cards=c;}).catch(()=>{}).finally(()=>{if(!host.isConnected||location.hash!==hash)return;loading=false;rows=rankRows(fin,cards);draw();});
+}
 function renderRankings(){
   app.innerHTML=`<section class="rk" id="rk-scores"></section><div id="rk-money"></div>`;
   const host=$('#rk-scores'),hash=location.hash,states=[...new Map(ALL.concat(BASIC_LIST).filter(s=>s.state&&s.state!=='US').map(s=>[s.state,s.stateName||s.state])).entries()].sort((a,b)=>a[1].localeCompare(b[1]));
   let fin=null,loading=true,rows=rankRows(null);
-  const draw=()=>{host.innerHTML=rankingsHTML(rows,rankState,{portraits:PORTRAITS,states,loading});};
+  const draw=()=>{host.innerHTML=rankingsHTML(rows,rankState,{portraits:PORTRAITS,states,loading,views:rankViews('rankings')});};
   host.addEventListener('click',e=>{
     const t=e.target.closest('[data-key]');if(t){rankState={...rankState,key:t.dataset.key,open:{}};draw();host.querySelector(`[data-key="${t.dataset.key}"]`)?.focus();return;}
     const o=e.target.closest('[data-open]');if(o){const w=o.dataset.open,open={...rankState.open};if(w==='both'){const all=open.left&&open.right;open.left=open.right=!all;}else open[w]=!open[w];rankState={...rankState,open};draw();}
