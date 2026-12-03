@@ -1010,5 +1010,436 @@
    ]
   }
  },
- "bills": {}
+ "bills": {
+  "TX-SB8-2021": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "TX-HB1280-2021": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "TX-HB16-2019": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "TX-SB14-2023": [
+   [
+    "minors-transition-care",
+    1
+   ]
+  ],
+  "TX-SB15-2023": [
+   [
+    "gender-identity-protections",
+    1
+   ]
+  ],
+  "TX-HB25-2021": [
+   [
+    "gender-identity-protections",
+    1
+   ]
+  ],
+  "TX-HB900-2023": [
+   [
+    "remove-library-books",
+    0
+   ]
+  ],
+  "TX-SB2-2025": [
+   [
+    "school-vouchers",
+    0
+   ]
+  ],
+  "TX-HB2102-2023": [
+   [
+    "charter-schools",
+    0
+   ]
+  ],
+  "TX-HB1900-2021": [
+   [
+    "police-funding-shift",
+    1
+   ]
+  ],
+  "TX-HB1925-2021": [
+   [
+    "homeless-encampments",
+    1
+   ]
+  ],
+  "TX-HB9-2021": [
+   [
+    "border-security",
+    0
+   ]
+  ],
+  "TX-HB3782-2023": [
+   [
+    "border-security",
+    0
+   ]
+  ],
+  "TX-HB6-2023": [
+   [
+    "border-wall",
+    0
+   ]
+  ],
+  "TX-SB784-2023": [
+   [
+    "climate-regulations",
+    1
+   ]
+  ],
+  "TX-HB544-2023": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "TX-SB728-2023": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "TX-HB12-2023": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "TX-HB744-2019": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "TX-HB290-2021": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "TX-HB1599-2023": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "TX-HB1614-2023": [
+   [
+    "universal-preschool",
+    0
+   ]
+  ],
+  "TX-HB15-2023": [
+   [
+    "mental-health-funding",
+    0
+   ]
+  ],
+  "TX-HB441-2021": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "TX-HB1535-2021": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "TX-HB4-2023": [
+   [
+    "data-privacy",
+    0
+   ]
+  ],
+  "IA-HF442-2023": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "IA-HF2130-2024": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "IA-HF283-2025": [
+   [
+    "minimum-wage",
+    0
+   ]
+  ],
+  "IA-HF2378-2026": [
+   [
+    "minimum-wage",
+    0
+   ]
+  ],
+  "IA-HF188-2021": [
+   [
+    "equal-pay",
+    0
+   ]
+  ],
+  "IA-SF139-2021": [
+   [
+    "equal-pay",
+    0
+   ]
+  ],
+  "IA-HF690-2023": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "IA-SF2005-2022": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "IA-SF137-2021": [
+   [
+    "paid-leave",
+    0
+   ]
+  ],
+  "IA-SF95-2023": [
+   [
+    "paid-leave",
+    0
+   ]
+  ],
+  "IA-HF179-2021": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "IA-SF141-2021": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "IA-HF672-2025": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "IA-HJR5-2021": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "IA-HF594-2019": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "IA-SF496-2023": [
+   [
+    "remove-library-books",
+    0
+   ]
+  ],
+  "IA-SF615-2025": [
+   [
+    "medicaid-work",
+    0
+   ],
+   [
+    "welfare-restrictions",
+    0
+   ]
+  ],
+  "TX-HB1686-2023": [
+   [
+    "minors-transition-care",
+    1
+   ]
+  ],
+  "TX-HB1752-2023": [
+   [
+    "minors-transition-care",
+    1
+   ]
+  ],
+  "TX-HB41-2023": [
+   [
+    "minors-transition-care",
+    1
+   ]
+  ],
+  "TX-HB122-2023": [
+   [
+    "minors-transition-care",
+    1
+   ]
+  ],
+  "TX-HB23-2023": [
+   [
+    "gender-identity-protections",
+    1
+   ]
+  ],
+  "TX-HB84-2021": [
+   [
+    "gender-identity-protections",
+    1
+   ]
+  ],
+  "TX-HB274-2021": [
+   [
+    "gender-identity-protections",
+    1
+   ]
+  ],
+  "TX-SB602-2023": [
+   [
+    "border-security",
+    0
+   ]
+  ],
+  "TX-SB1484-2023": [
+   [
+    "border-security",
+    0
+   ]
+  ],
+  "TX-HB7-2023": [
+   [
+    "border-security",
+    0
+   ]
+  ],
+  "TX-SB1403-2023": [
+   [
+    "border-wall",
+    0
+   ]
+  ],
+  "TX-HB82-2023": [
+   [
+    "border-wall",
+    0
+   ]
+  ],
+  "TX-HB2622-2021": [
+   [
+    "gun-purchase-limits",
+    1
+   ]
+  ],
+  "TX-HB3-2025": [
+   [
+    "school-vouchers",
+    0
+   ]
+  ],
+  "TX-HB1805-2023": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "TX-HB1365-2019": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "TX-HB63-2019": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "IA-HF2293-2024": [
+   [
+    "minimum-wage",
+    0
+   ]
+  ],
+  "IA-HF2297-2024": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "IA-HF694-2023": [
+   [
+    "drug-prices",
+    0
+   ]
+  ],
+  "IA-HF658-2025": [
+   [
+    "drug-prices",
+    0
+   ]
+  ],
+  "IA-HJR9-2023": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "IA-HF691-2023": [
+   [
+    "contraception",
+    0
+   ]
+  ],
+  "IA-HF2108-2024": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "IA-HF2264-2026": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "IA-HF304-2023": [
+   [
+    "ev-support",
+    0
+   ]
+  ],
+  "IA-HF2468-2024": [
+   [
+    "universal-preschool",
+    0
+   ]
+  ],
+  "IA-HF692-2023": [
+   [
+    "mental-health-funding",
+    0
+   ]
+  ]
+ }
 }
