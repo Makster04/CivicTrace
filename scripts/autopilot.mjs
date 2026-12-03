@@ -143,18 +143,26 @@ export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(
 
 // The live site: with AUTO_PUSH=true the changed data and public files go up once a day by themselves; otherwise a
 // reminder says how many are waiting. Only on the main branch, and a pull that conflicts is undone and reported.
+// A pull or push that failed because GitHub couldn't be reached (no internet, or the name didn't resolve), not because of
+// a conflict (since Dec. 3, 2026): the commit stays here and goes up on the next try.
+export const offline=err=>/Could not resolve host|unable to access|Failed to connect|Connection (?:timed out|refused|reset)|Network is unreachable|Operation timed out|Temporary failure in name resolution|Could not read from remote/i.test(String(err||''));
 export async function liveSite(root,{auto=process.env.AUTO_PUSH==='true',notify,today=new Date().toISOString().slice(0,10)}={}){
   const st=await git(root,['status','--porcelain','--','data','public']);if(st.error)return null;
   const files=st.out.split('\n').filter(Boolean);
-  if(!files.length){clearReminder(root,'live-site');return 0;}
+  // Commits made here that never went up (an earlier try couldn't reach GitHub): pushed now too, even with nothing new.
+  const ahead=auto?Number((await git(root,['rev-list','--count','@{u}..HEAD'])).out)||0:0;
+  if(!files.length&&!ahead){clearReminder(root,'live-site');return 0;}
   if(!auto){remind(root,'live-site',`${files.length} data file${files.length===1?'':'s'} changed here aren't on the live site yet. In Terminal: git add data public && git commit -m "Data update" && git pull --no-rebase --no-edit --autostash && git push (or set AUTO_PUSH=true in .dev.vars to do this daily)`,{notify});return files.length;}
   const br=await git(root,['rev-parse','--abbrev-ref','HEAD']);
   if(br.out!=='main'){remind(root,'live-site',`Automatic pushes only happen on the main branch; this copy is on ${br.out}.`,{notify});return files.length;}
-  await git(root,['add','--','data','public']);
-  const c=await git(root,['commit','-m',`Automatic data update ${today}`]);if(c.error&&!/nothing to commit/.test(c.out+c.err)){remind(root,'live-site',`Automatic commit failed: ${lastLine(c.err||c.out)}`,{notify});return files.length;}
+  const n=files.length||ahead,waiting=`Automatic push waiting: GitHub couldn't be reached`;
+  if(files.length){await git(root,['add','--','data','public']);
+    const c=await git(root,['commit','-m',`Automatic data update ${today}`]);if(c.error&&!/nothing to commit/.test(c.out+c.err)){remind(root,'live-site',`Automatic commit failed: ${lastLine(c.err||c.out)}`,{notify});return n;}}
   const p=await git(root,['pull','--no-rebase','--no-edit','--autostash']);
-  if(p.error){await git(root,['merge','--abort']);remind(root,'live-site',`Automatic push stopped: pulling GitHub's changes conflicted (${lastLine(p.err||p.out)}). Resolve it by hand, or ask Claude.`,{notify});return files.length;}
+  if(p.error&&offline(p.err||p.out)){remind(root,'live-site',`${waiting} (${lastLine(p.err||p.out)}). The data is committed here and goes up on the next try; nothing to do.`,{notify});return n;}
+  if(p.error){await git(root,['merge','--abort']);remind(root,'live-site',`Automatic push stopped: pulling GitHub's changes conflicted (${lastLine(p.err||p.out)}). Resolve it by hand, or ask Claude.`,{notify});return n;}
   const u=await git(root,['push']);
-  if(u.error){remind(root,'live-site',`Automatic push failed: ${lastLine(u.err||u.out)}`,{notify});return files.length;}
-  clearReminder(root,'live-site');console.log(`Live site: pushed ${files.length} changed data file${files.length===1?'':'s'}.`);return 0;
+  if(u.error&&offline(u.err||u.out)){remind(root,'live-site',`${waiting} (${lastLine(u.err||u.out)}). The data is committed here and goes up on the next try; nothing to do.`,{notify});return n;}
+  if(u.error){remind(root,'live-site',`Automatic push failed: ${lastLine(u.err||u.out)}`,{notify});return n;}
+  clearReminder(root,'live-site');console.log(files.length?`Live site: pushed ${files.length} changed data file${files.length===1?'':'s'}.`:`Live site: pushed the data committed here earlier.`);return 0;
 }
