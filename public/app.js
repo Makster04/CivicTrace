@@ -1193,10 +1193,14 @@ function rankDisclosure(s,fin){
   const {why,asOf}=tradeCoverage(job?.last_success?{more:!!d.tradesMore}:null,job,(d.tradesUnread||[]).length);
   return {sizes:d.sizes||null,netWorth:d.netWorth||null,trades:{rows:(d.trades||[]).filter(t=>t.official),covered:!why,why,asOf}};
 }
-function rankRows(fin){
+// cards: the refresh's records for every profile (/api/cards), which hold a basic profile's campaign totals: Big Money
+// Independence needs the cycle's FEC report, so without them every basic profile read as having none (until Dec. 3,
+// 2026, the Rankings page graded 26 people while the home cards graded every member whose records were in).
+function rankRows(fin,cards=null){
   return ALL.concat(FEATURED,BASIC_LIST).map(s=>{
     const x=sixOf(s),d=fin?rankDisclosure(s,fin):null;
-    const u=fin||s.office?(s.office?unbought(s):unbought(s,{...unboughtInputs(s),sizes:d?.sizes||null,snapshot:d?.netWorth||null,trades:d?.trades||null})):null;
+    const camp=s.basic&&!s.camp?.live?refreshedCamp(s,cards?.[s.id]?.campaign):null,p=camp?{...s,camp}:s;
+    const u=fin||s.office?(s.office?unbought(s):unbought(p,{...unboughtInputs(p),sizes:d?.sizes||null,snapshot:d?.netWorth||null,trades:d?.trades||null})):null;
     const ab=SCORER.reviewedTrades(s).covered||!fin?x.aboveboard:aboveBoard(s,{trades:aboveBoardInputs(s,d),conflicts:SIX_CTX.conflicts,asOfYear:SCORER.asOfYear});
     const seat=rankSeat(s);
     return {id:s.id,name:s.name,party:s.party,state:s.state,chamber:seat==='S'||seat==='H'?seat:wonSeat(s)||s.chamber,cand:!!s.cand&&!seat&&!wonSeat(s),office:!!s.office,officeLabel:rankOffice(s),
@@ -1218,7 +1222,8 @@ function renderRankings(){
   });
   host.addEventListener('change',e=>{const f=e.target.closest('[data-filter]');if(f){rankState={...rankState,[f.dataset.filter]:f.value,open:{}};draw();}});
   draw();
-  officialData(financeExplorerModel()).then(j=>{fin=j;}).catch(()=>{}).finally(()=>{if(!host.isConnected||location.hash!==hash)return;loading=false;rows=rankRows(fin);draw();});
+  let cards=null;
+  Promise.all([officialData(financeExplorerModel()).catch(()=>null),loadCards()]).then(([j,c])=>{fin=j;cards=c;}).catch(()=>{}).finally(()=>{if(!host.isConnected||location.hash!==hash)return;loading=false;rows=rankRows(fin,cards);draw();});
   mountRankings($('#rk-money'),{...financeExplorerModel(),embedded:true});
 }
 function profileLocation(view){
