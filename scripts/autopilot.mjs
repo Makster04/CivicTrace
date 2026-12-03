@@ -31,15 +31,19 @@ export const JOBS=[
   {key:'groups-lean',when:'month',what:'which way each group leans',steps:[['scripts/build-group-lean.mjs']]},
   {key:'superpac-races',when:'month',what:'super PAC spending for and against each candidate',hours:4,steps:[['scripts/build-super-pac-races.mjs']]},
   {key:'outside',when:'month',what:'outside spending on the profiles',hours:4,steps:[['scripts/build-outside-spending.mjs']]},
-  {key:'statements-export',when:'month',what:'press releases and posts, for tagging',steps:[['scripts/export-statements.mjs']]},
+  // and since Dec. 3, 2026 the statements the rules make sure are tagged with no one reviewing (npm run statements:auto).
+  {key:'statements-export',when:'month',what:'press releases and posts, and the campaign promises tagged automatically',steps:[['scripts/export-statements.mjs'],['scripts/auto-statements.mjs'],['scripts/question-statements.mjs'],['scripts/build-promises.mjs']]},
   // Fact-checks of what they said, for Trustworthy's Truthful Statements (since Dec. 2, 2026).
   {key:'truth',when:'month',what:'Trustworthy: fact-checked claims, and vote claims decided automatically',steps:[['scripts/export-truth.mjs'],['scripts/find-record-claims.mjs'],['scripts/check-vote-claims.mjs'],['scripts/auto-vote-claims.mjs'],['scripts/build-truth.mjs']]},
-  {key:'state-export',when:'month',what:'state legislature records, for tagging and the profiles',steps:[['scripts/export-state-records.mjs','--legiscan'],['scripts/state-acts.mjs']]},
+  {key:'state-export',when:'month',what:'state legislature records, for tagging and the profiles',steps:[['scripts/export-state-records.mjs','--legiscan'],['scripts/auto-bill-coding.mjs'],['scripts/state-acts.mjs']]},
   {key:'money',when:'month',what:'campaign totals and money routed through groups (FEC)',wait:60,hours:12,steps:[['scripts/update-campaign-money.mjs'],['scripts/build-bundled.mjs']]},
+  // Blind trusts and stock holdings the annual reports make sure (since Dec. 3, 2026), from the reports the refresh read.
+  {key:'holdings',when:'month',what:'Ethics: blind trusts and stock holdings set from the annual reports',steps:[['scripts/review-holdings.mjs','--auto']]},
   {key:'scores-monthly',when:'month',what:'the monthly grade log',steps:[['scripts/scores-monthly.mjs'],['scripts/integrity-preview-monthly.mjs']]},
   // Quarterly, after the lobbying deadlines.
   {key:'lobbying',when:'quarter',what:'Working Families First: bills their donors lobbied on',hours:4,steps:[['scripts/build-lobbied-bills.mjs']]},
-  {key:'bills',when:'quarter',what:'Ideology and Working Families First: new bills on the questions',hours:4,steps:[['scripts/build-bill-index.mjs'],['scripts/build-question-record.mjs'],['scripts/build-promises.mjs']]},
+  // Since Dec. 3, 2026 a bill introduced again under the name of one already coded gets its side with no one reviewing.
+  {key:'bills',when:'quarter',what:'Ideology and Working Families First: new bills on the questions, reintroduced ones coded automatically',hours:4,steps:[['scripts/build-bill-index.mjs'],['scripts/auto-bill-coding.mjs'],['scripts/build-question-record.mjs'],['scripts/build-promises.mjs']]},
   {key:'nonprofits',when:'quarter',what:'nonprofits\' 990 filings',hours:4,steps:[['scripts/build-990.mjs']]},
   // Yearly, and around elections and a new Congress.
   {key:'ratings',when:'year',what:'Ideology: interest-group scorecards',hours:4,steps:[['scripts/collect-ratings.mjs']]},

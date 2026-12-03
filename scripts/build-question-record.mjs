@@ -68,6 +68,12 @@ export function billItems(bill,side,opt={}){
   return out.map(([id,kind,date])=>({id,kind,date,side}));
 }
 
+// The Congresses whose bills are coded but which have no file in the bill index (.local/bills/<congress>-<type>.jsonl).
+export function indexGaps(ids,files){
+  const have=new Set([...files].map(f=>Number(String(f).split('-')[0])).filter(Boolean));
+  return [...new Set([...ids].map(id=>Number(String(id).split('-')[0])).filter(c=>c&&!have.has(c)))].sort((a,b)=>a-b);
+}
+
 async function main(){
   const read=f=>JSON.parse(fs.readFileSync(path.join(ROOT,f),'utf8'));
   const coded=read('data/question-bills.json'),Q=read('public/questions.json');
@@ -80,6 +86,10 @@ async function main(){
         if(!line)continue;const id=line.slice(7,line.indexOf('"',7));if(want.has(id)&&!bills.has(id))bills.set(id,JSON.parse(line));
       }}
   const missing=[...want].filter(id=>!bills.has(id));if(missing.length)console.log(`Not in the bill index: ${missing.join(', ')}`);
+  // A Congress with coded bills but no bill index files here: writing now would drop every action on its bills from the
+  // records (as on Dec. 2, 2026, when a rebuild with only part of the index cut the issue evidence by more than half).
+  const gaps=indexGaps(want,fs.existsSync(path.join(ROOT,'.local','bills'))?fs.readdirSync(path.join(ROOT,'.local','bills')):[]);
+  if(gaps.length&&!process.argv.includes('--partial')){console.error(`The bill index here has no files for the ${gaps.join(', ')} Congress${gaps.length===1?'':'es'}, where bills are coded: run npm run bills:index first (or pass --partial to write anyway). Nothing written.`);process.exitCode=1;return;}
   // Voteview: each needed Congress and chamber once.
   const need=new Set();for(const b of bills.values()){need.add(`H${b.c}`);need.add(`S${b.c}`);for(const v of b.votes||[])need.add(`${v.ch}${v.c}`);}
   for(const k of voteKeys)need.add(k);

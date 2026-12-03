@@ -30,6 +30,7 @@ Called **Plays by the Rules (and Above Board until Nov. 11, 2026)** until Dec. 2
 
 - **Trade Conflicts (0–100):** 0.45 × the share of trades in their committees' sectors + 0.30 × the share within 30 days of a related vote + 0.25 × the share in donors' companies. Needs 5 trades: with none, or fewer, it isn't counted (no trades isn't a clean score; since Nov. 20, 2026).
 - **Stock Disclosure Dodger (0–100):** 0.70 × the share of trade reports filed more than 45 days late or never + 0.30 × the share of annual reports filed late.
+- **Blind trusts:** trades made inside a qualified blind trust aren't theirs to answer for and aren't counted. Since Dec. 3, 2026 the status is set automatically from the latest annual report for someone with no reviewed status (`npm run review:holdings -- --auto`, monthly on autopilot). A blind trust counts when the report names a qualified blind trust and lists no individual stocks outside it. "No individual stocks" is set when the report was read in full with none listed, no managed account and nothing unplaced, and no stock trade of theirs that year or later. A reviewed status the report disagrees with waits for a person.
 - **Legal Trouble:** the points all cases take off, up to 100. Each case = status × kind × age:
   - **Status:** confirmed finding 20, open investigation 15, unresolved allegation 15, closed without a finding (acquitted, dismissed, declined or dropped) 5. Context (a reported tie with no accusation of breaking a rule) is shown, not scored.
   - **Kind:** criminal × 1.5, ethics or civil × 1, technical × 0.5.

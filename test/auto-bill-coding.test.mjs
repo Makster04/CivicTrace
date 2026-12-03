@@ -1,0 +1,84 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {actName,noteName,namedSides,mixedNames,codeFederal,codeStates} from '../scripts/auto-bill-coding.mjs';
+import {autoHoldings} from '../scripts/review-holdings.mjs';
+
+test('bills, automatically: an act\'s own name, without its year',()=>{
+  assert.equal(actName('Women’s Health Protection Act of 2023'),'womens health protection act');
+  assert.equal(actName("The Women's Health Protection Act of 2021"),'womens health protection act');
+  assert.equal(actName('Protecting Our Kids Act'),'protecting our kids act');
+  // not a name: an act's description, too short, or not an act
+  assert.equal(actName('To amend title 38, United States Code, to improve care'),null);
+  assert.equal(actName('A bill to amend the Internal Revenue Code of 1986'),null);
+  assert.equal(actName('AN ACT relating to public schools'),null);
+  assert.equal(actName('Election Act'),null);
+  assert.equal(actName('Providing for congressional disapproval of a rule'),null);
+  assert.equal(noteName('Protect Children\'s Innocence Act: makes it a federal crime to provide care.'),'protect childrens innocence act');
+  assert.equal(noteName('Clear Skies Act (2025): bans weather modification.'),'clear skies act');
+  assert.equal(noteName('Lowers the minimum age to buy a handgun from a dealer to 18.'),null);
+});
+
+test('bills, automatically: the same bill introduced again gets the side its name was coded with; a name coded both ways waits',()=>{
+  const coded={about:'',
+    abortion:{'117-hr-3755':[1,'Women\'s Health Protection Act: makes abortion legal nationwide.'],'117-hr-1':[0,'Life Act: bans abortion.'],'118-hr-2':[1,'Life Act: something else.']},
+    'voter-id':{'119-s-1383':[0,'SAVE America Act: requires photo ID to vote (passed the House on this bill number).']}};
+  const index=[
+    {id:'117-hr-3755',title:'Women’s Health Protection Act of 2021',party:'D',area:'Health'},
+    {id:'118-hr-12',title:'Women’s Health Protection Act of 2023',party:'D',area:'Health'},
+    {id:'118-hr-50',title:'Life Act',party:'R',area:'Health'},
+    // the number S. 1383 carried another bill: its own title doesn't take the SAVE America Act's side
+    {id:'119-s-1383',title:'Veterans Accessibility Advisory Committee Act of 2025',party:'R',area:'Government'},
+    {id:'118-hr-7342',title:'Veterans Accessibility Advisory Committee Act',party:'D',area:'Veterans'},
+    {id:'119-hr-9000',title:'SAVE America Act',party:'R',area:'Government'}];
+  const titles=new Map(index.map(b=>[b.id,b.title]));
+  const sides=namedSides(coded,k=>titles.get(k));
+  assert.equal(sides.abortion.get('womens health protection act').side,1);
+  assert.ok(!sides.abortion.has('life act'),'coded both ways');
+  const add=codeFederal(coded,index,k=>titles.get(k));
+  assert.deepEqual(Object.keys(add.abortion),['118-hr-12']);assert.equal(add.abortion['118-hr-12'][0],1);
+  assert.match(add.abortion['118-hr-12'][1],/the same bill as 117-hr-3755/);
+  assert.deepEqual(Object.keys(add['voter-id']),['119-hr-9000']);
+  // a name bills of both parties, or of different policy areas, go by: left to a person
+  const mixed=[...index,{id:'119-hr-9001',title:'SAVE America Act',party:'D',area:'Government'}];
+  assert.ok(mixedNames(mixed).has('save america act'));
+  assert.equal(codeFederal(coded,mixed,k=>titles.get(k))['voter-id'],undefined);
+});
+
+test('bills, automatically: a state bill with the name of one tagged in the same state',()=>{
+  const acts={people:{a:{'climate-regulations':[[0,'CA-AB1395-2021']]}},bills:{'CA-SB100-2018':[['climate-regulations',0]]}};
+  const records=[{bills:[
+    {key:'CA-SB100-2018',state:'CA',title:'California Renewables Portfolio Standard Program: emissions of greenhouse gases.'},
+    {key:'CA-AB1395-2021',state:'CA',title:'The California Climate Crisis Act'},
+    {key:'CA-AB1279-2022',state:'CA',title:'The California Climate Crisis Act'},
+    {key:'NV-AB1-2022',state:'NV',title:'California Climate Crisis Act'}]}];
+  assert.deepEqual(codeStates(acts,records),{'CA-AB1279-2022':[['climate-regulations',0]]});
+});
+
+test('holdings, automatically: only a report that makes it sure, for someone with no reviewed status',()=>{
+  const lead=x=>({status:'no-stocks',year:2025,url:'https://example.gov/r.pdf',n:12,stocks:0,stockNames:[],blindTrusts:[],managed:0,funds:10,private:2,other:0,...x});
+  const row=x=>({result:'lead',lead:lead(x),report:{unreadable:false}});
+  assert.equal(autoHoldings(row()).status,'no-stocks');assert.equal(autoHoldings(row()).since,'2025');assert.equal(autoHoldings(row()).auto,true);
+  assert.equal(autoHoldings(row({status:'blind-trust',blindTrusts:['Qualified Blind Trust']})).status,'blind-trust');
+  // anything it can't place, a managed account, a stock trade that year or after, or a reviewed status: waits
+  assert.equal(autoHoldings(row({other:1})),null);
+  assert.equal(autoHoldings(row({managed:1})),null);
+  assert.equal(autoHoldings(row(),[{asset:'stock',traded:'2025-06-01'}]),null);
+  assert.equal(autoHoldings(row({status:'blind-trust',blindTrusts:['QBT'],stocks:3})),null);
+  assert.equal(autoHoldings({...row(),result:'differs'}),null);
+  assert.equal(autoHoldings(row({url:null})),null);
+});
+
+test('the autopilot runs the automatic rules where their inputs are ready',async()=>{
+  const {JOBS}=await import('../scripts/autopilot.mjs');
+  const steps=k=>{const j=JOBS.find(x=>x.key===k);return (typeof j.steps==='function'?j.steps(new Date()):j.steps).map(s=>s[0]);};
+  assert.deepEqual(steps('bills'),['scripts/build-bill-index.mjs','scripts/auto-bill-coding.mjs','scripts/build-question-record.mjs','scripts/build-promises.mjs']);
+  assert.deepEqual(steps('state-export'),['scripts/export-state-records.mjs','scripts/auto-bill-coding.mjs','scripts/state-acts.mjs']);
+  assert.deepEqual(steps('statements-export'),['scripts/export-statements.mjs','scripts/auto-statements.mjs','scripts/question-statements.mjs','scripts/build-promises.mjs']);
+  assert.deepEqual(JOBS.find(x=>x.key==='holdings').steps,[['scripts/review-holdings.mjs','--auto']]);
+});
+
+test('the question record won\'t write from a bill index missing a Congress with coded bills',async()=>{
+  const {indexGaps}=await import('../scripts/build-question-record.mjs');
+  assert.deepEqual(indexGaps(['114-hr-1','117-hr-2','119-s-3','vote:H117-9'],['117-hr.jsonl','119-s.jsonl']),[114]);
+  assert.deepEqual(indexGaps(['117-hr-2'],['117-hr.jsonl']),[]);
+});
