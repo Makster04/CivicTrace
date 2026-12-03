@@ -17,9 +17,10 @@ import {decidesBill,plainKey} from './state-acts.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
 // Worker groups: labor federations, unions and teachers' associations. Police and sheriffs' associations are left out:
 // their positions are mostly on criminal-justice bills, not on pay and working conditions. So are groups with "union" in
-// the name that aren't labor unions (civil liberties unions, farmers unions, credit unions, the Union Pacific Railroad).
+// the name that aren't labor unions (civil liberties unions, farmers unions, the Union of Concerned Scientists, credit
+// unions, the Union Pacific Railroad).
 const WORKER=/AFL-?CIO|Federation of Labor|Labor Federation|Labor Council|Building (and|&) Construction Trades|\bunions?\b|Teamsters|\bSEIU\b|AFSCME|\bUFCW\b|United Auto Workers|\bUAW\b|\bUE\b|Communications Workers|Steelworkers|\bIBEW\b|Electrical Workers|Carpenters|Laborers|Plumbers|Pipefitters|Operating Engineers|Ironworkers|Machinists|Fire ?Fighters|Education Association|Federation of Teachers|Nurses United|Working Families|Workers United|Jobs with Justice/i;
-const NOT_WORKER=/police|sheriff|peace officers?|deputies|troopers|civil liberties|farmers union/i;
+const NOT_WORKER=/police|sheriff|peace officers?|deputies|troopers|civil liberties|farmers union|concerned scientists/i;
 // Business groups (since Dec. 2, 2026, approved): the broad business federations only, as in Congress (the Chamber of
 // Commerce, NFIB, the manufacturers' association): chambers of commerce, state business and industry associations,
 // business councils and roundtables, NFIB, manufacturers' and retailers' associations, restaurant associations,
