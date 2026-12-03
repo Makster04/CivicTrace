@@ -1,6 +1,6 @@
 {
  "about": "State bills tagged to the alignment questions once by bill, for approval (batch state-6: Tennessee, South Carolina, Georgia and Michigan landmark bills). {bill key: {tags: [[question, the side passing the bill takes]], what, title, people: who on the site acted on it}}. Once approved, each goes under bills in data/question-state-acts.json and counts for everyone who sponsored or voted on it (npm run state:acts). Picked by hand from their records; Tennessee's generic titles checked on the legislature's site; held to the same standard for both parties.",
- "status": "waiting for approval",
+ "status": "approved 2026-12-03: 85 tags on 85 bills moved under bills in data/question-state-acts.json",
  "bills": {
   "TN-HB2263-2019": {
    "tags": [
