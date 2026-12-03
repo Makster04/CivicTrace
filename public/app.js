@@ -9,6 +9,7 @@ import {compassOf,compassSvg,compassWord,signedLean} from './compass.js';
 import {KV_MIN,leanOfVote,whyNotMarked,sideTaken,keyVoteRows,keyVoteScore,positionByCategory,poolIdeo} from './lean.js';
 import {MIN_CHECKS,MIN_PVP_ACTIONS,ETHICS_COST,CASE_KIND,CASE_AGE,INDEX_COST,LATE_DAYS,WEIGHT,ACTION_TYPES,letter,gradeMark,gradeKey,markKey,GRADE_COLOR,GRADE_SCALE,pct1,ix1,num1,billKey,matchScore,promiseScore,promiseStatus,PROMISE_WEIGHT,moneyRatio,GAINS_STEPS,ACCESS_STEPS,BILL_GROUPS,BILL_STATUS,HOLDINGS,CORP_COMPROMISED,INSIDER,DODGER} from './grades.js';
 import {makeScorer,voteBill,markBasic,sixContext} from './scoring.js';
+import {applyLegalCheck} from './legal-checks.js';
 import {money,hoverTips,tableView,legend,rankBars,stackRows,divergingRows,leanRows,categoryBars,drawScatter,drawDelay,drawTradeTimeline,drawCaseTimeline,drawTreemap,sectorSpendBars,drawNetWorthYears,drawStocksTrades,drawTradeStrip,drawScoreCycles,pieSVG,squarify} from './charts.js';
 import {makeOrgs,SMALL_DOLLAR_ABOUT,EMPLOYER_ABOUT} from './orgs.js';
 import {billFamilies,groupInfo,issueEvidence} from './bills.js';
@@ -103,7 +104,8 @@ function basicShape(x){
     funderPos:x.funderPos||[],assoc:x.assoc||{},notVoted:x.notVoted||{},stateLeg:x.stateLeg||[],cycleLabel:x.cycleLabel||'2025–26',cycleNote:x.cycleNote||'two-year period (2025–26)',
     cmteName:x.cmteName||'Their campaign committee'});
 }
-const BASIC=Object.fromEntries([...SENATE,...HOUSE,...ELECT].filter(x=>!byId[x.id]).map(x=>[x.id,basicShape(Object.assign(markBasic(x),{evidence:basicEvidence(x)}))]));
+// (with their legal record when it was checked automatically and nothing found: public/legal-checks.js)
+const BASIC=Object.fromEntries([...SENATE,...HOUSE,...ELECT].filter(x=>!byId[x.id]).map(x=>[x.id,applyLegalCheck(basicShape(Object.assign(markBasic(x),{evidence:basicEvidence(x)})),window.LEGAL_CHECKS)]));
 // A basic profile's campaign in the full profiles' shape, from the refresh's campaign totals for them (the FEC's committee
 // totals, its "campaign" record); null when they're not usable.
 function refreshedCamp(s,k){
@@ -1190,13 +1192,17 @@ const rankOffice=s=>{const seat=rankSeat(s);return seat==='P'?'President':seat==
 function rankDisclosure(s,fin){
   const d=fin?.people?.[s.id];if(!d)return null;
   const kind=s.chamber==='S'?'trades-senate':'trades-house',job=fin.sourceCoverage?.[s.id]?.[kind];
-  const {why,asOf}=tradeCoverage(job?.last_success?{more:!!d.tradesMore}:null,job,(d.tradesUnread||[]).length);
-  return {sizes:d.sizes||null,netWorth:d.netWorth||null,trades:{rows:(d.trades||[]).filter(t=>t.official),covered:!why,why,asOf}};
+  const {why,asOf,readable,readWhy,paperFiled}=tradeCoverage(job?.last_success?{more:!!d.tradesMore}:null,job,d.tradesUnread||[]);
+  return {sizes:d.sizes||null,netWorth:d.netWorth||null,trades:{rows:(d.trades||[]).filter(t=>t.official),covered:!why,why,asOf,readable,readWhy,paperFiled}};
 }
-function rankRows(fin){
+// cards: the refresh's records for every profile (/api/cards), which hold a basic profile's campaign totals: Big Money
+// Independence needs the cycle's FEC report, so without them every basic profile read as having none (until Dec. 3,
+// 2026, the Rankings page graded 26 people while the home cards graded every member whose records were in).
+function rankRows(fin,cards=null){
   return ALL.concat(FEATURED,BASIC_LIST).map(s=>{
     const x=sixOf(s),d=fin?rankDisclosure(s,fin):null;
-    const u=fin||s.office?(s.office?unbought(s):unbought(s,{...unboughtInputs(s),sizes:d?.sizes||null,snapshot:d?.netWorth||null,trades:d?.trades||null})):null;
+    const camp=s.basic&&!s.camp?.live?refreshedCamp(s,cards?.[s.id]?.campaign):null,p=camp?{...s,camp}:s;
+    const u=fin||s.office?(s.office?unbought(s):unbought(p,{...unboughtInputs(p),sizes:d?.sizes||null,snapshot:d?.netWorth||null,trades:d?.trades||null})):null;
     const ab=SCORER.reviewedTrades(s).covered||!fin?x.aboveboard:aboveBoard(s,{trades:aboveBoardInputs(s,d),conflicts:SIX_CTX.conflicts,asOfYear:SCORER.asOfYear});
     const seat=rankSeat(s);
     return {id:s.id,name:s.name,party:s.party,state:s.state,chamber:seat==='S'||seat==='H'?seat:wonSeat(s)||s.chamber,cand:!!s.cand&&!seat&&!wonSeat(s),office:!!s.office,officeLabel:rankOffice(s),
@@ -1218,7 +1224,8 @@ function renderRankings(){
   });
   host.addEventListener('change',e=>{const f=e.target.closest('[data-filter]');if(f){rankState={...rankState,[f.dataset.filter]:f.value,open:{}};draw();}});
   draw();
-  officialData(financeExplorerModel()).then(j=>{fin=j;}).catch(()=>{}).finally(()=>{if(!host.isConnected||location.hash!==hash)return;loading=false;rows=rankRows(fin);draw();});
+  let cards=null;
+  Promise.all([officialData(financeExplorerModel()).catch(()=>null),loadCards()]).then(([j,c])=>{fin=j;cards=c;}).catch(()=>{}).finally(()=>{if(!host.isConnected||location.hash!==hash)return;loading=false;rows=rankRows(fin,cards);draw();});
   mountRankings($('#rk-money'),{...financeExplorerModel(),embedded:true});
 }
 function profileLocation(view){
@@ -1910,7 +1917,7 @@ function unboughtCalc(s,x){
     <li>All earmarked gifts are penalized equally, whichever group routed them: AIPAC, J Street, Club for Growth, EMILY's List and every other group the FEC shows forwarding gifts to the campaign.</li>
     <li>Money a joint fundraising committee passed on is credited to the people who gave it, by the size of each person's share. Committees' shares stay at the joint fundraising weight.</li>
     <li>A pledge reviewed as broken earns no point. A bill on the same reform that they sponsored or cosponsored still can.</li>
-    <li>Missing records stay unknown, and the score waits. The stock terms are never dropped to make a score possible.</li></ul>
+    <li>Missing records stay unknown, and the score waits. The one exception is a report filed on paper, a scanned image that can't be read automatically: since Dec. 3, 2026, a paper trade report this cycle is left out of Stock Trading, and a paper annual report leaves Stocks Owned out, and the score says so.</li></ul>
   ${mine?`<h4>This person's score</h4>${mine}`:''}
   <h4>Where the data comes from</h4>
   <p class="lead">Fundraising: the FEC (gift sizes, PAC contributions, earmarked gifts, joint fundraising). Stocks held: members' annual financial disclosures (House Clerk, Senate eFD). Trades: their periodic transaction reports. Pledges: the pledge lists and Congress.gov cosponsors. Formula: <a href="https://integrityindex.us/methodology" target="_blank" rel="noopener">IntegrityIndex.us's published method ↗</a>, with House and Senate weights.</p>
@@ -2360,7 +2367,7 @@ function paneUnbought(s,pane){
     res:x,
     sources:['<b>FEC reports:</b> gifts by size, PAC money by type, and gifts routed through groups.','<b>Financial disclosures:</b> the stocks they hold and the trades they report.','<b>Reform Pledges:</b> pledges they signed and reform bills they sponsored or cosponsored.'],
     needs:x?.needs||[['The cycle\'s FEC report',!!(s.camp&&!s.camp.missing)],[inCongressNow(s)?'Their financial disclosure read (holdings and trades)':'Their candidate financial report read (holdings)',false]],
-    notes:[['Unknown is not none.','Missing records stay unknown; the stock terms are never dropped to make a grade possible.'],earmarksSearched(s)?['Earmarks:','every committee the FEC shows forwarding gifts to their campaign.']:['Earmarks are partial.',DATA.bundled?.names?'Not every FEC record of who forwarded gifts to their campaign could be read yet, so the penalty may be too small.':'Gifts routed through 5 groups are collected so far, so the penalty may be too small.'],['Formula:','<a href="https://integrityindex.us/methodology" target="_blank" rel="noopener">IntegrityIndex.us\'s published formula ↗</a>, with House and Senate weights.']],
+    notes:[['Unknown is not none.','Missing records stay unknown, except reports filed on paper: they are left out, and noted (since Dec. 3, 2026).'],earmarksSearched(s)?['Earmarks:','every committee the FEC shows forwarding gifts to their campaign.']:['Earmarks are partial.',DATA.bundled?.names?'Not every FEC record of who forwarded gifts to their campaign could be read yet, so the penalty may be too small.':'Gifts routed through 5 groups are collected so far, so the penalty may be too small.'],['Formula:','<a href="https://integrityindex.us/methodology" target="_blank" rel="noopener">IntegrityIndex.us\'s published formula ↗</a>, with House and Senate weights.']],
     evidenceTitle:'Evidence: where the money comes from',
     evidence:`${s.office?'':moneyMapBlock(s,{...mm,v2:true,withBundled:false,under:'<div id="u-states-slot"></div>'})}${s.office?'':'<div id="u-trackers"></div>'}<div id="u-fec"></div>${s.office?'':wealthTimelineHTML(s,undefined,null)}${holdingsEvidence(s,d,x)}${pledgesEvidence(s,inputs.pledges)}`,
     shown:`<div id="u-finance"></div><div id="u-connections"></div>`,

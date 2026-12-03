@@ -335,6 +335,323 @@
     "\\b(?:condition|cut off|end|halt|stop) .{0,30}(?:military )?(?:aid|weapons|arms) to israel\\b",
     "\\barms embargo\\b"
    ]
+  },
+  "war-with-iran": {
+   "0": [],
+   "1": [
+    "\\b(?:end|ending) (?:this |the )?(?:costly |reckless |illegal |unauthorized |endless |unconstitutional )?(?:war (?:in|with|on|against) iran|iran war)\\b",
+    "\\b(?:reckless|unauthorized|illegal|unconstitutional|endless|costly) (?:war|military escalation) (?:in|with|on|against) iran\\b",
+    "\\bno (?:new )?war with iran\\b",
+    "\\bnot (?:needlessly )?go to war with iran\\b",
+    "\\bending military escalation with iran\\b"
+   ]
+  },
+  "work-amnesty": {
+   "0": [
+    "\\b(?:earned |a |real |an earned )?pathways? to (?:citizenship|legal status) for (?:the )?(?:millions of |\\d+ million |hardworking |long-term )*(?:undocumented|immigrant)",
+    "\\bfarm workforce modernization act\\b",
+    "\\bpathways? to legal status\\b"
+   ],
+   "1": [
+    "\\b(?:never support|oppose[sd]?|opposes|opposed to|against|no) (?:any )?(?:kind of |form of )?(?:executive |mass |blanket )?amnesty\\b"
+   ]
+  },
+  "deport-serious-crime": {
+   "0": [
+    "\\bdeport(?:s|ed|ing)? (?:violent |dangerous |the )?(?:criminals\\b|criminal (?:aliens|illegal (?:aliens|immigrants)|immigrants|migrants|noncitizens|non-citizens)\\b)",
+    "\\b(?:remove|removing|expel|expelling) (?:violent |dangerous )?criminal (?:aliens|illegal (?:aliens|immigrants)|immigrants|migrants)\\b",
+    "\\bfocus on (?:deporting )?(?:violent |dangerous |truly )?criminal (?:illegal immigrants|aliens|immigrants)\\b"
+   ],
+   "1": []
+  },
+  "war-powers": {
+   "0": [
+    "\\b(?:support|cosponsor|vote (?:aye|yes) on|introduc\\w*|pass|passing) (?:the |a |senator \\w+['’]s |sen\\. \\w+['’]s )?war powers resolution",
+    "\\brequir\\w* (?:a vote of congress|congressional (?:approval|authorization)|congress['’]s? (?:approval|authorization)) (?:before|for)\\b",
+    "\\brequire a vote of congress before\\b"
+   ],
+   "1": [
+    "\\breject the war powers resolution\\b"
+   ]
+  },
+  "ukraine-aid": {
+   "0": [
+    "\\bstand(?:s|ing)? (?:with|behind) (?:the (?:brave )?(?:people of ukraine|ukrainian people)|ukraine)\\b",
+    "\\bsupport(?:ing)? ukraine(?:['’]s)? (?:fight|defense|against|in its)",
+    "\\b(?:military |security |continued )?(?:aid|assistance) (?:to|for) ukraine\\b",
+    "\\bsupport for ukraine against\\b",
+    "\\bhelp to ensure that ukraine can defend itself\\b"
+   ],
+   "1": []
+  },
+  "school-vouchers": {
+   "0": [
+    "\\b(?:strong )?(?:supporter|champion|advocate) (?:of|for) school choice\\b",
+    "\\bsupports? school choice\\b",
+    "\\beducational choice for children act\\b",
+    "\\bsupport school choice vouchers\\b"
+   ],
+   "1": [
+    "\\boppos\\w* (?:private[- ]school )?voucher(?=[^.;]*\\b(?:schools?|education|classrooms?|students?|teachers?)\\b)",
+    "\\bvoucher (?:schemes?|programs?|plans?) that (?:drain|strip|funnel|divert|take)",
+    "\\bdivert\\w* (?:public |federal |taxpayer )?(?:dollars|funds|money) (?:in)?to (?:private schools|voucher)",
+    "\\bprivatize public education\\b"
+   ]
+  },
+  "ev-support": {
+   "0": [
+    "\\b(?:electric[- ]vehicle |ev )?charging (?:stations|infrastructure|network)\\b",
+    "\\bclean vehicle tax credits?\\b",
+    "\\bincentives? for (?:buying )?electric (?:vehicles|cars)\\b"
+   ],
+   "1": [
+    "\\b(?:end|ending|eliminate|eliminating|repeal|repealing) (?:the |all |these )?(?:subsidies|tax credits?|tax breaks) (?:on|for) (?:electric vehicles|evs)\\b"
+   ]
+  },
+  "body-cameras": {
+   "0": [
+    "\\brequir\\w* (?:all )?(?:police |officers |agents |law enforcement )?(?:to wear )?body(?:[- ]worn)? cameras\\b",
+    "\\bbody cameras need to come on\\b",
+    "\\bmandat\\w* body(?:[- ]worn)? cameras\\b"
+   ],
+   "1": []
+  },
+  "foreign-aid": {
+   "0": [
+    "\\brestor\\w* (?:funding (?:for|to) )?(?:usaid|foreign aid)\\b",
+    "\\bre-?invest\\w* in (?:foreign aid|usaid)\\b"
+   ],
+   "1": [
+    "\\b(?:defund|abolish|eliminate|dismantle) (?:npr, pbs,? and )?usaid\\b",
+    "\\bcut(?:ting)? foreign aid\\b",
+    "\\bend(?:ing)? foreign aid\\b"
+   ]
+  },
+  "noncitizen-voting": {
+   "0": [],
+   "1": [
+    "\\bnon-?citizens (?:should )?never vote\\b",
+    "\\b(?:u\\.s\\. |american )?(?:elections|voting) (?:are|is) for (?:u\\.s\\. |american )?citizens(?: only)?\\b",
+    "\\bonly (?:u\\.s\\. |american )?citizens (?:should|can|may) vote\\b",
+    "\\b(?:stop|prevent|keep|ban|prohibit)\\w* (?:illegal (?:aliens|immigrants)|non-?citizens) from voting\\b",
+    "\\bban non-?citizen voting\\b"
+   ]
+  },
+  "investor-home-buying": {
+   "0": [
+    "\\b(?:hedge funds|private equity(?: firms)?|corporate landlords|institutional investors|corporate investors|wall street investors|large corporations|billionaire and corporate investors)\\b[^.;]{0,50}\\bbuying up\\b",
+    "\\bban (?:large |big )?(?:corporations|investors|hedge funds|wall street)\\b[^.;]{0,30}\\bfrom buying\\b",
+    "\\blimit on the largest institutional investors\\b"
+   ],
+   "1": []
+  },
+  "retirement-age": {
+   "0": [],
+   "1": [
+    "\\b(?:without|not|never|oppose[sd]?|opposes|opposing|against|no) (?:any )?(?:raising|raise|increas\\w*|hik\\w*|chang\\w*(?: to)?) (?:in |to )?the (?:full )?retirement age\\b"
+   ]
+  },
+  "block-mega-mergers": {
+   "0": [
+    "\\b(?:block|blocking|unwind|unwinding|oppos\\w*|stop|stopping) (?:these |the |this |anticompetitive |anti-competitive |corporate |mega[- ]?|hospital |grocery |major )*mergers?\\b",
+    "\\bstrong(?:er)? antitrust enforcement\\b"
+   ],
+   "1": []
+  },
+  "epstein-files": {
+   "0": [
+    "\\brelease (?:of )?(?:all (?:of )?)?the (?:full |entire |complete )?epstein files\\b",
+    "\\bpass the (?:house )?epstein (?:bill|files transparency act)\\b",
+    "\\bepstein files transparency act\\b"
+   ],
+   "1": []
+  },
+  "undocumented-healthcare": {
+   "0": [],
+   "1": [
+    "\\b(?:taxpayer[- ]funded|free) (?:health ?care|healthcare|medical care|medicaid|benefits|social services) (?:for|to) (?:illegal (?:immigrants|aliens)|illegals)\\b"
+   ]
+  },
+  "fracking": {
+   "0": [
+    "\\b(?:stop|fight|oppose\\w*|against) (?:the )?(?:socialist |radical |democrats?['’]? |green new deal |liberal )?(?:attempts?|efforts?|plans?|push) to ban fracking\\b",
+    "\\bprotect(?:ing)? fracking\\b",
+    "\\bfracking (?:and shale gas )?(?:has|have) revolutionized\\b"
+   ],
+   "1": [
+    "\\b(?:fight to |work to |support(?:s|ing)? (?:a )?)ban(?:ning)? fracking\\b",
+    "\\bsupport(?:s|ing)? a ban on fracking\\b",
+    "\\brestrict(?:ing)? (?:drilling and )?fracking\\b"
+   ]
+  },
+  "ai-regulation": {
+   "0": [
+    "\\bregulat\\w* (?:the )?(?:artificial intelligence|ai)\\b",
+    "\\b(?:guardrails|safeguards|rules) (?:on|for) (?:artificial intelligence|ai)\\b"
+   ],
+   "1": []
+  },
+  "whistleblowers": {
+   "0": [
+    "\\b(?:strong(?:er)? |establish |expand\\w* |protect\\w* )?whistleblower protections\\b",
+    "\\bprotect(?:ing)? whistleblowers\\b"
+   ],
+   "1": []
+  },
+  "group-donations": {
+   "0": [],
+   "1": [
+    "\\boverturn(?:ing)? (?:the )?citizens united\\b",
+    "\\bban corporate pacs\\b",
+    "\\bdemocracy for all\\b"
+   ]
+  },
+  "nuclear-energy": {
+   "0": [
+    "\\b(?:support|expand\\w*|invest\\w* in|advanc\\w*|strengthen\\w*|champion\\w*|harness\\w*|lead\\w*) (?:our |domestic |american |u\\.s\\. |safe |clean |the next generation of |the )*(?:advanced )?nuclear (?:energy|power|technolog\\w*|reactors?)\\b",
+    "\\bnuclear (?:energy|power) (?:provides|is) (?:reliable|clean|safe)"
+   ],
+   "1": []
+  },
+  "paris-agreement": {
+   "0": [],
+   "1": [
+    "\\b(?:rejoin|re-?enter|re-?join|recommit\\w* to|remain in|stay in) the paris (?:climate )?(?:agreement|accords?)\\b"
+   ]
+  },
+  "automatic-registration": {
+   "0": [
+    "\\bautomatic voter registration\\b",
+    "\\bautomatically regist\\w* to vote\\b"
+   ],
+   "1": []
+  },
+  "usmca": {
+   "0": [
+    "\\b(?:support\\w*|extend\\w*|continue|renew\\w*) (?:the )?usmca\\b"
+   ],
+   "1": [
+    "\\b(?:withdraw\\w*|exit\\w*|leave|terminat\\w*) (?:from )?(?:the )?usmca\\b"
+   ]
+  },
+  "offshore-drilling": {
+   "0": [
+    "\\bopen(?:ing)? (?:up )?(?:the )?(?:outer continental shelf|offshore (?:areas|waters|leasing))",
+    "\\bexpand\\w* offshore (?:drilling|oil)"
+   ],
+   "1": [
+    "\\bno (?:to )?new offshore drilling\\b",
+    "\\b(?:ban|banning|oppose|opposing|stop) (?:new |expanded |any )?offshore drilling\\b"
+   ]
+  },
+  "chips-industry": {
+   "0": [
+    "\\binvest\\w* in (?:domestic )?(?:production of |manufacturing of )?(?:goods like )?semiconductors\\b",
+    "\\b(?:support\\w*|build on|expand\\w*|fund\\w*) (?:the )?(?:bipartisan )?chips (?:and science )?act\\b"
+   ],
+   "1": []
+  },
+  "court-reform": {
+   "0": [
+    "\\bterm limits for (?:supreme court )?justices\\b",
+    "\\bexpand the supreme court\\b",
+    "\\bsupreme court (?:reform|term limits)\\b"
+   ],
+   "1": [
+    "\\b(?:oppose\\w*|against|reject\\w*) (?:any )?(?:efforts? to |attempts? to |plans? to )?(?:pack|packing|expand\\w*) the (?:supreme )?court\\b"
+   ]
+  },
+  "mail-ballots": {
+   "0": [
+    "\\buniversal vote[- ]by[- ]mail\\b",
+    "\\bvote[- ]by[- ]mail is the gold standard\\b",
+    "\\b(?:expand\\w*|protect\\w*|support\\w*) vote[- ]by[- ]mail\\b"
+   ],
+   "1": [
+    "\\b(?:end|ban|stop|eliminate)\\w* (?:universal |mass )?(?:mail-in voting|mail-in ballots|vote[- ]by[- ]mail|mass mail(?:ed|-in)? ballots)\\b"
+   ]
+  },
+  "stay-in-nato": {
+   "0": [
+    "\\b(?:strengthen\\w*|support\\w*|stand with|commitment to|reaffirm\\w*) (?:our )?(?:support for )?(?:our )?nato\\b",
+    "\\b(?:remain|stay) in nato\\b"
+   ],
+   "1": []
+  },
+  "abolish-education-dept": {
+   "0": [
+    "\\b(?:i(?:['’]ll| will)? |will )(?:work to |vote to |fight to )?(?:abolish|eliminate|shut down|dismantle|close) (?:the )?(?:u\\.s\\. |federal )?department of education\\b"
+   ],
+   "1": [
+    "\\b(?:protect|save|defend|fully fund)\\w* (?:the )?(?:u\\.s\\. )?department of education\\b"
+   ]
+  },
+  "ev-mandate": {
+   "0": [],
+   "1": [
+    "\\b(?:end|repeal|stop|oppose|against|no)\\w* (?:the |biden['’]s |california['’]s |any )?(?:ev|electric vehicle|electric car) mandates?\\b"
+   ]
+  },
+  "justice-ethics": {
+   "0": [
+    "\\b(?:binding |enforceable )?(?:code of conduct|ethics code|ethics rules) (?:for|on) (?:the )?(?:supreme court|justices)\\b",
+    "\\bsupreme court ethics\\b"
+   ],
+   "1": []
+  },
+  "private-prisons": {
+   "0": [],
+   "1": [
+    "\\b(?:end|ban|abolish|eliminate|phase out)\\w* (?:the use of |federal contracts with |our reliance on )?(?:for-profit|private) (?:prisons?|detention)\\b"
+   ]
+  },
+  "data-privacy": {
+   "0": [
+    "\\b(?:comprehensive|federal|national|strong(?:er)?) (?:consumer |data |online )?privacy (?:law|legislation|standard|protections)\\b",
+    "\\bprotect\\w* (?:americans['’]? |consumers['’]? |people['’]s |your )?(?:personal |online )?data\\b"
+   ],
+   "1": []
+  },
+  "right-to-repair": {
+   "0": [
+    "\\bright[- ]to[- ]repair\\b"
+   ],
+   "1": []
+  },
+  "public-pensions": {
+   "0": [
+    "\\bsocial security fairness act\\b",
+    "\\brepeal\\w* (?:the )?(?:windfall elimination provision|wep|government pension offset|gpo)\\b"
+   ],
+   "1": []
+  },
+  "fuel-efficiency": {
+   "0": [
+    "\\b(?:strong(?:er)?|strict(?:er)?|tough(?:er)?|higher|raise|raising) (?:fuel[- ]economy|fuel[- ]efficiency|cafe|mileage) standards\\b"
+   ],
+   "1": []
+  },
+  "end-filibuster": {
+   "0": [
+    "\\b(?:end|eliminate|abolish|reform|get rid of|nuke)\\w* the filibuster\\b"
+   ],
+   "1": [
+    "\\b(?:protect|preserve|keep|save|defend)\\w* the filibuster\\b"
+   ]
+  },
+  "qualified-immunity": {
+   "0": [],
+   "1": [
+    "\\b(?:end|ending|abolish\\w*|eliminat\\w*|reform\\w*) (?:of )?qualified immunity\\b",
+    "\\bending total immunity\\b"
+   ]
+  },
+  "military-equipment-police": {
+   "0": [],
+   "1": [
+    "\\bdemilitariz\\w* (?:of )?(?:our )?(?:police|law enforcement)\\b",
+    "\\b(?:end|ban|limit|stop)\\w* (?:the )?(?:transfer|sale|use) of military(?:-grade)? (?:equipment|weapons) (?:to|by) (?:local )?police\\b"
+   ]
   }
  }
 }

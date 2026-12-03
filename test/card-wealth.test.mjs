@@ -58,3 +58,12 @@ test('a report that couldn\'t be read is never a $0 net worth, on the card or as
   const app=(await import('node:fs')).readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
   assert.match(app,/:nw\?\.unreadable\?na\('Can\\'t read','Net worth'/);
 });
+
+test('the Rankings page grades Big Money Independence from the same campaign totals the home cards use',async()=>{
+  const app=(await import('node:fs')).readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
+  const rank=app.slice(app.indexOf('function rankRows('),app.indexOf('function profileLocation('));
+  assert.match(rank,/refreshedCamp\(s,cards\?\.\[s\.id\]\?\.campaign\)/,'a basic profile takes its campaign totals from the refresh');
+  assert.match(rank,/unbought\(p,\{\.\.\.unboughtInputs\(p\)/);
+  assert.match(rank,/loadCards\(\)/,'the page loads the refresh\'s records');
+  assert.match(rank,/rows=rankRows\(fin,cards\)/);
+});

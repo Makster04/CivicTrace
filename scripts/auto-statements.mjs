@@ -11,7 +11,8 @@
 //                   to …) earlier in its clause
 //   trusted cues    a question's cues are used only while they agree with every statement a person tagged on it, at
 //                   least three of them, checked each run (statements added by this script don't count toward that)
-//   their words     not inside a quotation that opened earlier in the paragraph (an opponent's words quoted on their page)
+//   their words     not inside a quotation that opened earlier in the paragraph (an opponent's words quoted on their page),
+//                   nor inside an aside set off by dashes ("—House Democrats routinely introduce an amendment to…—")
 //   once            at most one statement per question per campaign, as for the ones a person tags
 // Everything else waits for a person. What's added is listed in a batch file (data/statement-batches/<date>-auto-
 // approval.json) and in data/auto-statements.json, so it can be told apart and undone.
@@ -39,10 +40,12 @@ export function compileCues(file){
   const out={};for(const [q,s] of Object.entries(file?.cues||{}))out[q]={0:(s['0']||[]).map(r=>new RegExp(r,'i')),1:(s['1']||[]).map(r=>new RegExp(r,'i'))};
   return out;
 }
+// A cue inside an aside set off by dashes: context, not what they commit to (since Dec. 3, 2026).
+export const inAside=(t,i)=>(t.slice(0,i).match(/—|–|--/g)||[]).length%2===1&&/—|–|--/.test(t.slice(i));
 // The side a sentence takes on a question by its wording: 0, 1, or null (neither, both, or a cue turned around).
 export function sideOf(text,q,cues){
   const c=cues[q];if(!c)return null;const t=String(text||''),hit=[];
-  for(const side of [0,1])for(const re of c[side]){const m=re.exec(t);if(m){hit.push({side,flipped:FLIP.test(before(t,m.index))});break;}}
+  for(const side of [0,1])for(const re of c[side]){const m=re.exec(t);if(m){hit.push({side,flipped:FLIP.test(before(t,m.index))||inAside(t,m.index)});break;}}
   if(hit.length!==1||hit[0].flipped)return null;
   return hit[0].side;
 }
