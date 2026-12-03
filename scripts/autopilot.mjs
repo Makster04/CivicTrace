@@ -33,7 +33,7 @@ export const JOBS=[
   {key:'outside',when:'month',what:'outside spending on the profiles',hours:4,steps:[['scripts/build-outside-spending.mjs']]},
   {key:'statements-export',when:'month',what:'press releases and posts, for tagging',steps:[['scripts/export-statements.mjs']]},
   // Fact-checks of what they said, for Trustworthy's Truthful Statements (since Dec. 2, 2026).
-  {key:'truth',when:'month',what:'Trustworthy: fact-checked claims',steps:[['scripts/export-truth.mjs'],['scripts/build-truth.mjs']]},
+  {key:'truth',when:'month',what:'Trustworthy: fact-checked claims, and vote claims decided automatically',steps:[['scripts/export-truth.mjs'],['scripts/find-record-claims.mjs'],['scripts/check-vote-claims.mjs'],['scripts/auto-vote-claims.mjs'],['scripts/build-truth.mjs']]},
   {key:'state-export',when:'month',what:'state legislature records, for tagging and the profiles',steps:[['scripts/export-state-records.mjs','--legiscan'],['scripts/state-acts.mjs']]},
   {key:'money',when:'month',what:'campaign totals and money routed through groups (FEC)',wait:60,hours:12,steps:[['scripts/update-campaign-money.mjs'],['scripts/build-bundled.mjs']]},
   {key:'scores-monthly',when:'month',what:'the monthly grade log',steps:[['scripts/scores-monthly.mjs'],['scripts/integrity-preview-monthly.mjs']]},
