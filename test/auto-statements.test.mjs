@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {compileCues,sideOf,checkCues,trusted,autoTags,inQuote,SOURCES,MIN_AGREE} from '../scripts/auto-statements.mjs';
+import {compileCues,sideOf,checkCues,trusted,autoTags,inQuote,inAside,SOURCES,MIN_AGREE} from '../scripts/auto-statements.mjs';
 
 const cues=compileCues(JSON.parse(fs.readFileSync(new URL('../data/question-side-cues.json',import.meta.url),'utf8')));
 
@@ -52,4 +52,18 @@ test('statements, automatically: someone else\'s words quoted on their page, and
   assert.equal(sideOf('Barry supports the right to choose how they pay for health care.','abortion',cues),null);
   assert.equal(sideOf('She will help reduce the debt for current students.','cut-spending-debt',cues),null);
   assert.equal(sideOf('Josh will work to exempt our products from reciprocal tariffs.','tariffs',cues),null);
+});
+
+test('statements, automatically: a cue inside an aside set off by dashes, or a voucher with no school in sight, takes no side',()=>{
+  const t='While this is hardly a new idea—House Democrats routinely introduce an amendment to overturn Citizens United to no avail—simplifying the message helps.';
+  assert.equal(inAside(t,t.indexOf('overturn')),true);
+  assert.equal(inAside('I will fight to overturn Citizens United — and win.',18),false);
+  assert.equal(inAside('– Ending the war with Iran',3),false,'a dash that starts a bullet opens no aside');
+  const cues=compileCues(JSON.parse(fs.readFileSync(new URL('../data/question-side-cues.json',import.meta.url),'utf8')));
+  assert.equal(sideOf(t,'group-donations',cues),null);
+  assert.equal(sideOf('I will fight to overturn Citizens United.','group-donations',cues),1);
+  assert.equal(sideOf('I oppose voucher schemes and support cost of living adjustments for our seniors.','school-vouchers',cues),null);
+  assert.equal(sideOf('I oppose voucher schemes that drain money from our classrooms.','school-vouchers',cues),1);
+  assert.equal(sideOf('I stand with the people of Ukraine.','ukraine-aid',cues),0);
+  assert.equal(sideOf('Mike opposes amnesty of any kind.','work-amnesty',cues),1);
 });
