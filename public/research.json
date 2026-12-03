@@ -22823,6 +22823,16 @@
             "u": "https://ethics.house.gov/"
           }
         ]
+      },
+      "holdings": {
+        "status": "no-stocks",
+        "since": "2025",
+        "src": {
+          "t": "2025 annual financial disclosure report",
+          "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10082762.pdf"
+        },
+        "note": "Set automatically: their 2025 annual report lists 5 assets and no individual stocks or options among them.",
+        "auto": true
       }
     },
     {
@@ -70636,6 +70646,16 @@
             "u": "https://campaignlegal.org/sites/default/files/2026-09/9.11.26%20Letter%20from%20CLC%20to%20Senate%20Ethics%20Committee.pdf"
           }
         ]
+      },
+      "holdings": {
+        "status": "no-stocks",
+        "since": "2025",
+        "src": {
+          "t": "2025 annual financial disclosure report",
+          "u": "https://efdsearch.senate.gov/search/view/annual/3ad0667f-a89d-4a71-89d9-fef79ecf6c85/"
+        },
+        "note": "Set automatically: their 2025 annual report lists 4 assets and no individual stocks or options among them.",
+        "auto": true
       }
     },
     {
@@ -112841,6 +112861,16 @@
             "u": "https://www.bangordailynews.com/2023/08/30/politics/gop-lawmaker-ethics-complaint-maine-democrat-troy-jackson-residency-allegations-n6hjn1me0n/"
           }
         ]
+      },
+      "holdings": {
+        "status": "no-stocks",
+        "since": "2025",
+        "src": {
+          "t": "2025 annual financial disclosure report",
+          "u": "https://efdsearch.senate.gov/search/view/annual/da9df3ca-15dc-49a9-8058-f0bb42764a26/"
+        },
+        "note": "Set automatically: their 2025 annual report lists 7 assets and no individual stocks or options among them.",
+        "auto": true
       }
     },
     {
@@ -120354,6 +120384,16 @@
             "u": "https://campaignlegal.org/sites/default/files/2026-09/9.11.26%20Letter%20from%20CLC%20to%20House%20Ethics%20Committee.pdf"
           }
         ]
+      },
+      "holdings": {
+        "status": "no-stocks",
+        "since": "2026",
+        "src": {
+          "t": "2026 annual financial disclosure report",
+          "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026/10077149.pdf"
+        },
+        "note": "Set automatically: their 2026 annual report lists 6 assets and no individual stocks or options among them.",
+        "auto": true
       }
     },
     {
@@ -124291,6 +124331,16 @@
             "u": "https://www.factdc.org/post/fact-urges-independent-ethics-commission-to-investigate-manny-rutinel-for-potential-ethics-violation"
           }
         ]
+      },
+      "holdings": {
+        "status": "no-stocks",
+        "since": "2026",
+        "src": {
+          "t": "2026 annual financial disclosure report",
+          "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026/10077663.pdf"
+        },
+        "note": "Set automatically: their 2026 annual report lists 6 assets and no individual stocks or options among them.",
+        "auto": true
       }
     },
     {
@@ -139168,6 +139218,16 @@
             "u": "https://campaignlegal.org/sites/default/files/2026-09/9.11.26%20Letter%20from%20CLC%20to%20House%20Ethics%20Committee.pdf"
           }
         ]
+      },
+      "holdings": {
+        "status": "no-stocks",
+        "since": "2026",
+        "src": {
+          "t": "2026 annual financial disclosure report",
+          "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026/10076677.pdf"
+        },
+        "note": "Set automatically: their 2026 annual report lists 12 assets and no individual stocks or options among them.",
+        "auto": true
       }
     },
     {
@@ -158216,6 +158276,16 @@
             "u": "https://campaignlegal.org/sites/default/files/2026-09/9.11.26%20Letter%20from%20CLC%20to%20House%20Ethics%20Committee.pdf"
           }
         ]
+      },
+      "holdings": {
+        "status": "no-stocks",
+        "since": "2026",
+        "src": {
+          "t": "2026 annual financial disclosure report",
+          "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026/10076143.pdf"
+        },
+        "note": "Set automatically: their 2026 annual report lists 2 assets and no individual stocks or options among them.",
+        "auto": true
       }
     },
     {
