@@ -34,10 +34,13 @@ const VOTE={yes:'yes',yea:'yes',aye:'yes',y:'yes',no:'no',nay:'no',n:'no'};
 // enactment, concurring with the other chamber, a veto override. A "no" on a motion to table or postpone a bill is a
 // vote for it, and amendments, committee votes and other procedure say nothing clear about the bill, so they're left
 // out. A vote with no motion named is counted.
+// Iowa's journals ask "Shall the bill pass?" and, for a bill changed on the way, "Shall the bill as amended pass?" (since
+// Dec. 3, 2026): passage, though the wording names an amendment.
 export function decidesBill(motion){
   const m=String(motion||'');if(!m.trim())return true;
   if(/non-?concur|recede/i.test(m))return false;
   if(/concur|repass|veto|final passage|enact/i.test(m))return true;
+  if(/\bshall the (?:bill|joint resolution|resolution)\b[^?]{0,80}\bpass\b/i.test(m)&&!/amendment\b(?! to)|\btable|postpone|reconsider|recommit|refer/i.test(m.replace(/as amended(?: by the (?:house|senate))?/ig,'')))return true;
   return /(third|3rd) (reading|time|consideration)|\bpassage\b|\bpassed?\b/i.test(m)&&!/amend|table|postpone|reconsider|recommit|refer|ruling|substitute|suspense|committee|do pass|\brpt\b|report/i.test(m);
 }
 // What one person did on one tagged bill, as stance items: [[side, kind, date, title, link, why]].
