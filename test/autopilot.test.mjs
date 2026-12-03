@@ -93,6 +93,18 @@ test('the live site: a reminder of what\'s waiting, or with AUTO_PUSH=true a com
   assert.equal(await liveSite(root,{auto:true,notify:false,today:'2026-12-01'}),0,'pushed');
   assert.equal(g(remote,'log','-1','--format=%s','main'),'Automatic data update 2026-12-01');
   assert.ok(!JSON.parse(fs.readFileSync(path.join(root,REMINDERS),'utf8'))['live-site'],'and the reminder is cleared');
+  // A commit made here whose push never happened goes up on the next try, even with nothing new changed (Dec. 3, 2026)
+  fs.writeFileSync(path.join(root,'data','a.json'),'{"x":2}');g(root,'add','.');g(root,'commit','-q','-m','committed, not pushed');
+  assert.equal(await liveSite(root,{auto:true,notify:false,today:'2026-12-03'}),0,'pushed the earlier commit');
+  assert.equal(g(remote,'log','-1','--format=%s','main'),'committed, not pushed');
+});
+
+test('a pull or push that couldn\'t reach GitHub is told apart from a conflict',async()=>{
+  const {offline}=await import('../scripts/autopilot.mjs');
+  assert.ok(offline("fatal: unable to access 'https://github.com/x/y.git/': Could not resolve host: github.com"));
+  assert.ok(offline('ssh: connect to host github.com port 22: Network is unreachable'));
+  assert.ok(!offline('CONFLICT (content): Merge conflict in public/news.json'));
+  assert.ok(!offline('Automatic merge failed; fix conflicts and then commit the result.'));
 });
 
 test('a job whose script is already running by hand waits until that run ends, and says so once a day',async()=>{
