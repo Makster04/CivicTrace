@@ -24,7 +24,7 @@
    - **Reintroduced bills (since Dec. 3, 2026):** a bill introduced again under the name of one already coded for a question gets the same side with no one reviewing (`npm run bills:auto`), in Congress and within a state. The name must be an act's own name, coded one way only, and in Congress every bill with that name must have sponsors of one party and one policy area.
    - **Stance** = (points for one side − points for the other) ÷ all points. It needs at least 3 points.
 2. **Category lean** = the average of its questions' leans.
-3. **Overall lean** = the average of the categories. It needs at least 3 categories.
+3. **Overall lean** = the average of the categories. To be placed (since Dec. 3, 2026, the owner's call), it needs stances on at least 15 questions, spread over at least 5 categories with 2 or more in each. With fewer, a lean from at least 3 categories (the old minimum) shows as provisional: the number, marked, not placed on the scale and not ranked. One answer per category was too thin to place someone.
 4. **Two independent checks,** shown beside the lean but not averaged in:
    - The ratings lean: a conservative group's score counts as 2 × score − 100, a liberal group's as the reverse.
    - DW-NOMINATE × 100.

@@ -55,7 +55,7 @@ Campaign Promises Kept = 100% × (Kept + ½ × Partially kept) ÷ (Kept + Partia
 Truthful Statements = 100% × (True + ¾ × Mostly true + ½ × Half true + ¼ × Mostly false + vote claims that match the roll calls) ÷ checked claims
 ```
 
-- **A part without enough drops out** and the other counts in full. Campaign Promises Kept needs 3 decided promises. Truthful Statements needs 5 checked claims, at least 1 of them a published fact-check (since Dec. 2, 2026), so what they say about their own votes can't grade them alone.
+- **A part without enough drops out** and the other counts in full. For a grade (since Dec. 3, 2026, the owner's call), Campaign Promises Kept needs 10 decided promises, and Truthful Statements needs 10 checked claims, at least 3 of them from published fact-checkers, so what they say about their own votes can't grade them alone. With fewer, from the old minimums (3 decided promises; 5 checked claims with 1 fact-check), the number shows as **provisional**: marked, with no letter, and not ranked, as Working Families First's. With 3 promises, one verdict moved the grade by 33 points; with 10, by 10.
 - **Kept:** they voted for, sponsored or cosponsored it, on at least 2 bills, and nothing afterward went against it.
 - **Partially kept (½):** they backed a version that goes only partway.
 - **Broken:** they voted against it, on at least 2 bills (or backed it, then voted against it on 2 later bills).

@@ -12,9 +12,9 @@ import {leanLabel} from './six-scores.js';
 export const RANK={size:10,cut:70};
 export const RANK_SCORES=[
   {key:'ideology',name:'Ideology',left:'Top 10 Liberal',right:'Top 10 Conservative',position:true,unit:'questions',
-    note:'A position from −100 (most liberal) to +100 (most conservative), not a grade.'},
+    note:'A position from −100 (most liberal) to +100 (most conservative), not a grade. It needs stances on 15 questions across 5 categories, 2 or more in each.'},
   {key:'word',name:'Trustworthy',left:'Top 10 Most Trustworthy',right:'Top 10 Least Trustworthy',unit:'promises',
-    note:'Whether they keep their promises (70%) and whether what they say is true (30%). It needs 3 decided promises or 5 checked claims. Called Keeps Their Word until Dec. 2, 2026.'},
+    note:'Whether they keep their promises (70%) and whether what they say is true (30%). It needs 10 decided promises, or 10 checked claims with 3 from published fact-checkers. Called Keeps Their Word until Dec. 2, 2026.'},
   {key:'showsup',name:'Effectiveness',left:'Top 10 Most Effective',right:'Top 10 Least Effective',unit:'votes',
     note:'Roll-call attendance since 2018, how far the bills they sponsor get, and how much they work with the other party (called Shows Up until Nov. 29, 2026). Delegates aren\'t graded.',
     // Graded two ways (public/six-scores.js showsUp basis), so ranked apart (from the Nov. 18, 2026 audit).

@@ -30,7 +30,8 @@ test('Trustworthy (Keeps Their Word before Dec. 2, 2026) and Effectiveness (Show
   const st=a=>({assessment:a});
   // 4 kept, 2 partially kept (one a compromise), 1 broken: 100 × (4 + 0.5 + 0.5) ÷ 7 = 71.
   const w=keepsTheirWord({statements:[st('consistent'),st('consistent'),st('consistent'),st('consistent'),st('partial'),st('compromise'),st('contradiction'),{assessment:'consistent',debate:true}]});
-  assert.deepEqual([w.pct,w.letter],[71.4,'C']);
+  // 7 decided: provisional since Dec. 3, 2026 (a grade needs 10)
+  assert.deepEqual([w.pct,w.letter,w.provisional.pct],[null,undefined,71.4]);
   assert.deepEqual(w.parts.find(p=>p.key==='partly'),{key:'partly',label:'Partially kept (½)',value:2});
   assert.deepEqual(w.parts.map(p=>p.key),['promises','truth','kept','partly','broken','alleged','clear'],'the two parts, then the four verdicts and the count');
   assert.deepEqual([w.parts[0].value,w.parts[0].weight,w.parts[1].value,w.parts[1].weight],[71.4,1,null,0],'no checked claims: promises count in full');
