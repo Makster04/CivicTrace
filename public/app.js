@@ -549,7 +549,7 @@ function route(){
   document.body.dataset.view=current?(TAB_ALIAS[m[2]]?.[0]||m[2]||'overview'):'';
   document.title=current?`${current.name} · Public Ledger`:'Public Ledger · Follow the record';
   document.querySelectorAll('.nav-more[open]').forEach(el=>el.open=false);
-  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('active',a.dataset.route===m[1]||(a.dataset.route==='superpacs'&&(m[1]==='trackers'||m[1]==='career'||m[1]==='tiers'))||(a.dataset.route==='latest'&&m[1]==='latest')||(a.dataset.route==='home'&&!!byId[m[1]])||(a.dataset.route==='senate'&&BASIC[m[1]]?.chamber==='S')||(a.dataset.route==='house'&&BASIC[m[1]]?.chamber==='H')));
+  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('active',a.dataset.route===m[1]||(a.dataset.route==='trackers'&&(m[1]==='superpacs'||m[1]==='career'||m[1]==='tiers'))||(a.dataset.route==='latest'&&m[1]==='latest')||(a.dataset.route==='home'&&!!byId[m[1]])||(a.dataset.route==='senate'&&BASIC[m[1]]?.chamber==='S')||(a.dataset.route==='house'&&BASIC[m[1]]?.chamber==='H')));
   if(!h||m[1]==='home'){homeCh=m[2]==='senate'?'S':m[2]==='house'?'H':m[2]==='candidates'?'C':homeCh;renderHome();}
   else if(m[1]==='updates'){window.RecordLive.dashboard(app);}
   else if(m[1]==='websites'){window.RecordLive.sites(app);}
@@ -2320,7 +2320,7 @@ function trackersHTML(s,d,inp,sp){
     return `<button type="button" role="tab" data-tracker="${t.key}" aria-selected="${t.key===trackerTab}" class="${t.key===trackerTab?'active':''}"><span class="lk-mark ${cause?'lk-cause-mark':`lk-${x.status}`}" aria-hidden="true">${mark}</span>${esc(t.name)}</button>`;};
   const tabs=TRACKERS.map((t,i)=>(t.cause&&!TRACKERS[i-1]?.cause?'<span class="tr-group-label">Cause groups</span>':'')+tab(t,i)).join('');
   return `<section class="st-sec" id="u-trackers"><h4 class="st-sub">Trackers <span class="muted small">· shown, not counted</span></h4>
-    <p class="small">Money from ${LOBBY_COUNT} lobbies${CAUSES.length?` and ${CAUSE_COUNT} cause groups`:''}, ${esc(inp.label)}. <a href="#trackers">See everyone under Super PACs › Trackers</a>.</p>
+    <p class="small">Money from ${LOBBY_COUNT} lobbies${CAUSES.length?` and ${CAUSE_COUNT} cause groups`:''}, ${esc(inp.label)}. <a href="#trackers">See everyone under Trackers › Money Taken</a>.</p>
     <div class="seg tr-tabs" role="tablist" aria-label="Trackers">${tabs}</div>
     ${TRACKERS.map((t,i)=>trackerPanel(s,d,inp,L[i],t,sp)).join('')}</section>`;
 }
@@ -2676,9 +2676,10 @@ function renderSenate(){
   draw();
 }
 // ---------- Career Totals: each sitting member's career money from one tracker, ranked in dollar clubs (public/career.js) ----------
-// The Super PACs page's four views (since Dec. 3, 2026; the Trackers page and its Career Totals and About views moved
-// under Super PACs, their links unchanged): Midterm results (#superpacs), Trackers, Career Totals, About.
-const trackerViews=v=>`<nav class="seg tr-page-tabs tr-views" aria-label="Super PACs">${[['superpacs','Midterm results'],['trackers','Trackers'],['career','Career Totals'],['trackers-about','About']].map(([k,l])=>`<a href="#${k}"${k===v?' class="active" aria-current="page"':''}>${l}</a>`).join('')}</nav>`;
+// The Trackers page's four views (since Dec. 3, 2026; the top menu's Super PACs tab became Trackers, and every old link
+// still works): About (#trackers-about, where the menu opens), Midterm results (#superpacs), Money Taken (#trackers-<key>),
+// Career Totals (#career).
+const trackerViews=v=>`<nav class="seg tr-page-tabs tr-views" aria-label="Trackers">${[['trackers-about','About'],['superpacs','Midterm results'],['trackers','Money Taken'],['career','Career Totals']].map(([k,l])=>`<a href="#${k}"${k===v?' class="active" aria-current="page"':''}>${l}</a>`).join('')}</nav>`;
 let tierCh='H',tierParty='',tierStatus='';const tierOpen=new Set();
 // No Status menu since Nov. 19, 2026: the members who lost in 2026 were taken off the site (data/removed.json).
 const TIER_STATUS=[['','All','Every sitting member']];
@@ -2700,7 +2701,7 @@ const tierWho=m=>byId[m.id]||BASIC[m.id]||m;
 const CLUB_SHOWN={club:24,half:24,six:24,under:12,none:9};
 const cycleSpan=c=>`${c-1}–${String(c).slice(2)}`;
 function renderCareer(key){
-  const h=window.TRACKER_HISTORY,head=`<section class="section" id="career"><div class="kicker">Super PACs</div>${trackerViews('career')}`;
+  const h=window.TRACKER_HISTORY,head=`<section class="section" id="career"><div class="kicker">Trackers</div>${trackerViews('career')}`;
   if(!h?.trackers||!h.cycles){app.innerHTML=`${head}<h1>Career Totals</h1><div class="note">The career totals (npm run corporate:pacs) aren't on file yet, so the ranking can't be drawn.</div></section>`;return;}
   const t=TRACKER[key]||TRACKERS.find(x=>careerDone(x.key))||TRACKERS[0],rs=routedStatus(h);
   const pick=`<div class="hdd tr-pick" data-k="t"><button type="button" class="hdd-b" aria-haspopup="listbox" aria-expanded="false"><span aria-hidden="true">${t.emoji}</span> ${esc(t.name)} <span class="hdd-car" aria-hidden="true">▾</span></button>
@@ -2723,7 +2724,7 @@ function renderCareer(key){
     $('#ti-ctl').innerHTML=`<div class="seg ti-ch" role="group" aria-label="Chamber">${[['H','House'],['S','Senate']].map(([c,l])=>`<button type="button" data-ch="${c}" class="${c===tierCh?'active':''}" aria-pressed="${c===tierCh}">${l} <span class="seg-n">${careerOf(t.key,c).read}</span></button>`).join('')}</div>
       ${ddMenus([['p','Party',tierParty,[['','All parties'],['D','Democrats'],['R','Republicans'],['I','Independents']].map(([k,l])=>[k,l,'',cnt(k,tierStatus)])]])}`;
     const aip=t.key==='aipac';
-    $('#ti-note').innerHTML=`Career totals: every dollar each ${CH}'s campaigns have taken from ${esc(t.name)} over their whole career, ranked. ${aip?`Checks from the pro-Israel PACs (AIPAC's, NORPAC, JACPAC, the RJC's and the others on its list) in every race they've run since ${h.cycles[0]-1}, under every candidate ID they've had; the named donors' own checks to the same campaigns (Miriam and Sheldon Adelson, and the 20 people who gave AIPAC's super PAC $1 million or more); and the gifts AIPAC collected from donors and passed on since its PAC began giving in 2022 (NORPAC's, JACPAC's and the RJC's this cycle only). J Street isn't counted.`:`The checks from its PACs in every race they've run since ${h.cycles[0]-1} (the first year in the FEC's bulk files), under every candidate ID they've had, so a senator's House races count too.`} From the FEC's bulk files${h.through?`, through ${esc(fmtDate(h.through))}`:''}. Super PAC spending isn't counted, since the campaign never takes it (it's on each profile under "Spent to help them win"). Ranks are among the ${T.read} ${CHS}; the Party and Status filters only narrow who's shown. Money taken isn't proof that a vote was bought.`;
+    $('#ti-note').innerHTML=`Every dollar each ${CH}'s campaigns have taken from ${esc(t.name)}, across their whole career, ranked. ${aip?`That's the pro-Israel PACs' checks since ${h.cycles[0]-1} (AIPAC's, NORPAC, JACPAC, the RJC's and the rest of its list), under every candidate ID they've used, plus checks from the Adelsons and AIPAC's 20 biggest super PAC donors and the gifts AIPAC bundled since 2022. Not J Street.`:`The FEC's files go back to ${h.cycles[0]-1}, and every candidate ID they've used counts, so a senator's House races count too.`} Super PAC money isn't counted, since campaigns never touch it. FEC data${h.through?` through ${esc(fmtDate(h.through))}`:''}; filters narrow the list, and ranks stay among all ${T.read} ${CHS}. <b>Taking money isn't proof a vote was bought.</b>`;
     const short=n=>n>=1e6?`$${(n/1e6).toFixed(2)}M`:n>=1e3?`$${Math.round(n/1e3)}K`:`$${Math.round(n)}`;
     const row=(r,k)=>{const s=tierWho(r.m),years=r.first?(r.first===r.last?cycleSpan(r.first):`${r.first-1}–${r.last}`):'';
       const how=r.total>0?(aip?`PACs ${short(r.pac)}${r.routed>0?` + gifts passed on ${short(r.routed)}`:''}${r.donors>0?` + named donors ${short(r.donors)}`:''}`:`${years} · ${r.pacs} of its PAC${r.pacs===1?'':'s'}`):'';
@@ -2763,7 +2764,7 @@ function trackerAboutCounts(){
 function renderTrackerAbout(){
   const counts=trackerAboutCounts(),h=window.TRACKER_HISTORY;
   const meta={read:Object.values(counts)[0]?.read||0,through:window.CORP_PACS?.through?fmtDate(window.CORP_PACS.through):'',careerFrom:h?.cycles?.length?`${h.cycles[0]-1}–${String(h.cycles[0]).slice(2)}`:''};
-  app.innerHTML=`<section class="section" id="trackers-about"><div class="kicker">Super PACs</div>${trackerViews('trackers-about')}<h1>What each tracker follows</h1>${trackerAboutHTML(TRACKERS,counts,aboutSel,meta)}</section>`;
+  app.innerHTML=`<section class="section" id="trackers-about"><div class="kicker">Trackers</div>${trackerViews('trackers-about')}<h1>Who we're tracking</h1>${trackerAboutHTML(TRACKERS,counts,aboutSel,meta)}</section>`;
   const host=$('#trackers-about');
   host.addEventListener('click',e=>{
     const b=e.target.closest('[data-ab]');if(!b)return;
@@ -2782,8 +2783,8 @@ function renderTrackers(key){
   const took=rows.filter(r=>r.x.status==='took').sort((a,b)=>b.x.total-a.x.total||a.s.name.localeCompare(b.s.name)),none=rows.filter(r=>r.x.status==='none'),waiting=rows.filter(r=>r.x.status==='waiting');
   const sum=took.reduce((n,r)=>n+r.x.total,0),routedRead=t.routed.length>0;
   const who=s=>`<a href="#${esc(s.id)}-unbought">${esc(s.name)}</a> <span class="chip ${esc(s.party)}">${esc(s.party)} · ${esc(s.chamber==='H'?s.district||s.state:s.state)}</span>${s.pac?.window?`<div class="small muted">PAC lines read: ${esc(s.pac.window)}</div>`:''}`;
-  app.innerHTML=`<section class="section"><div class="kicker">Super PACs</div>${trackerViews('trackers')}<h1>Trackers</h1>
-    <p class="intro">How much each profiled campaign took from ${LOBBY_COUNT} lobbies${CAUSES.length?` and ${CAUSE_COUNT} cause groups (shown apart, and not part of the No lobby money bonus)`:''} this cycle: checks from the lobby's PACs, and gifts the lobby collected from donors and passed on. Super PAC spending, which no campaign takes, is on each person's Big Money Independence tab. Shown only; no grade uses it.</p>
+  app.innerHTML=`<section class="section"><div class="kicker">Trackers</div>${trackerViews('trackers')}<h1>Who took the money</h1>
+    <p class="intro">What each campaign took this cycle from ${LOBBY_COUNT} lobbies${CAUSES.length?` and ${CAUSE_COUNT} cause groups`:''}: PAC checks, plus donor gifts the lobby bundled and passed on. Super PAC spending is on each profile instead. Shown, never graded.</p>
     <nav class="seg tr-tabs tr-page-tabs" aria-label="Trackers">${TRACKERS.map((x,i)=>(x.cause&&!TRACKERS[i-1]?.cause?'<span class="tr-group-label">Cause groups</span>':'')+`<a href="#trackers-${x.key}" class="${x.key===t.key?'active':''}"${x.key===t.key?' aria-current="page"':''}>${esc(x.name)}</a>`).join('')}</nav>
     <p class="small" style="margin:12px 0 4px">${esc(t.about)}</p>
     <p class="tr-sum"><b class="num">${took.length}</b> of ${rows.length} profiled campaigns took money from ${esc(t.name)} this cycle, <b class="num">${fmtFull(sum)}</b> in all.</p>
@@ -2847,13 +2848,13 @@ async function renderMidtermTrackers(){
   if(!years.includes(mtYear))mtYear=years[0];
   const Y=d.years[mtYear],prev=prevElection(d,mtYear);
   el.innerHTML=`<section class="mt-sec" aria-labelledby="mt-h">
-    <div class="mt-head"><div><h2 id="mt-h">The trackers' super PACs in the ${mtYear} elections</h2><p class="small muted">One card a tracker: what its super PACs spent, and how many of the candidates they backed won. The lobbies first, then the cause groups.</p></div>
+    <div class="mt-head"><div><h2 id="mt-h">How the trackers' super PACs did in ${mtYear}</h2><p class="small muted">What each spent, and how many of its candidates won.</p></div>
       <div class="mt-ctl">${years.length>1?`<div class="seg mt-years" role="group" aria-label="Election">${[...years].reverse().map(y=>`<button type="button" data-y="${y}" class="${y===mtYear?'active':''}" aria-pressed="${y===mtYear}">${y}</button>`).join('')}</div>`:''}
         <label class="small muted mt-sort">Sort <select id="mt-sort" aria-label="Sort the trackers">${SORTS.map(([k,l])=>`<option value="${k}" ${mtSort===k?'selected':''}>${l}</option>`).join('')}</select></label></div></div>
     <div class="mt-legend" aria-hidden="true"><span><i class="mt-sw won"></i>Candidate won</span><span><i class="mt-sw lost"></i>Candidate lost</span></div>
     <div class="mt-grid">${midtermCardsHTML(d,mtYear,LOBBIES)}</div>
     ${CAUSES.length?`<h3 class="mt-group">Cause groups</h3><p class="small muted">Union, environmental and peace groups' own super PACs, on the same scale as the lobbies' above.</p><div class="mt-grid">${midtermCardsHTML(d,mtYear,CAUSES)}</div>`:''}
-    <p class="small muted mt-note"><b>Its own super PACs:</b> the ones the tracker runs, as listed under Trackers. <b>Super PACs it funds:</b> for the five lobbies that run none, the super PACs their companies, those companies' PACs and their trade groups gave to; the lobby's share of each one's spending is what it gave ÷ everything that super PAC raised, and the candidates counted are those backed by a super PAC it gave ${shortMoney(FUNDED_CUTOFF)} or more. People who work for its companies give on their own too; that's shown, not counted. Money given through nonprofits that don't name their donors can't be traced, so these are floors. Spending for and against House and Senate candidates in ${mtYear-1}–${mtYear}, primaries and generals together, from the FEC's files${Y.through?` (through ${fmtDate(Y.through)})`:''}. A candidate counts once, however much was spent; someone backed in a primary who lost it counts as lost. A share from fewer than ${MIN_CANDIDATES} candidates isn't shown. Who won: ${Y.results==='fec'?'the FEC\'s official results':Y.results==='legislators'?'who took office the following January, from congress-legislators (the FEC hasn\'t published official results yet)':'the site\'s race calls (the FEC publishes official results a year or more after the election)'}.${prev?` House and Senate races only, presidential years included. The arrow compares with the ${prev} elections.`:''}</p>
+    <p class="small muted mt-note"><b>Own super PACs:</b> run by the tracker itself. <b>Super PACs it funds:</b> for the five lobbies with none of their own, the super PACs their companies and trade groups gave to, counted by the lobby's share of each one's money; its win rate uses only those it gave ${shortMoney(FUNDED_CUTOFF)} or more. Employees' own gifts are shown, not counted. Money hidden behind nonprofits can't be traced, so these are floors. House and Senate races, primaries included${Y.through?`, through ${fmtDate(Y.through)}`:''}; each candidate counts once, and a primary loss is a loss. Winners from ${Y.results==='fec'?'the FEC\'s official results':Y.results==='legislators'?'who took office the next January':'the site\'s race calls'}.${prev?` Arrow compares with ${prev}.`:''}</p>
   </section>`;
   el.querySelectorAll('.mt-years button').forEach(b=>b.addEventListener('click',()=>{mtYear=Number(b.dataset.y);renderMidtermTrackers();}));
   el.querySelector('#mt-sort')?.addEventListener('change',e=>{mtSort=e.target.value;renderMidtermTrackers().then(()=>el.querySelector('#mt-sort')?.focus());});
@@ -2865,8 +2866,8 @@ let spQ='',spSort='total';
 const PROFILE_BY_FEC=(()=>{const m=new Map();for(const s of [...ALL,...BASIC_LIST])if(s.fecCand&&!m.has(s.fecCand))m.set(s.fecCand,s.id);return m;})();
 const officeOfCand=id=>({H:'House',S:'Senate',P:'President'})[String(id||'')[0]]||'';
 async function renderSuperPacs(){
-  app.innerHTML=`<section class="section"><div class="kicker">Super PACs</div>${trackerViews('superpacs')}<h1>Super PACs</h1>
-    <p class="intro">Every super PAC that has reported spending for or against a federal candidate this cycle, from the FEC's own totals of independent expenditures.</p><div id="sp-midterms"></div><div id="sp-body"><p class="small muted">Loading…</p></div></section>`;
+  app.innerHTML=`<section class="section"><div class="kicker">Trackers</div>${trackerViews('superpacs')}<h1>Super PACs</h1>
+    <p class="intro">Every super PAC spending for or against a federal candidate this cycle, straight from the FEC.</p><div id="sp-midterms"></div><div id="sp-body"><p class="small muted">Loading…</p></div></section>`;
   renderMidtermTrackers();
   let d=null;try{const r=await fetch('/api/superpacs',{cache:'no-store'});d=r.ok?await r.json():null;}catch{}
   if(location.hash.slice(1).split('-')[0]!=='superpacs')return;
@@ -2874,10 +2875,10 @@ async function renderSuperPacs(){
   if(!d){body.innerHTML='<div class="note">The update service is offline, so the super PAC records can\'t be loaded right now.</div>';return;}
   if(!d.superPacs){body.innerHTML='<div class="note"><b>Waiting for the FEC refresh.</b> The "Super PACs" check reads this cycle\'s spending; it shows on the API updates page while it runs.</div>';return;}
   const cy=Number(d.cycle)||2026;
-  body.innerHTML=`${points([['This cycle',`${cy-1}–${cy}: ${d.count.toLocaleString('en-US')} super PACs spent <b class="num">${fmtFull(d.total)}</b>, <b class="num">${fmtFull(d.for)}</b> supporting candidates and <b class="num">${fmtFull(d.against)}</b> opposing them.`],
-      ['What counts','Independent expenditures: ads, mail and canvassing for or against a candidate, paid by the super PAC itself, never given to a campaign. Super PACs here are the FEC\'s committee types for independent expenditure-only and hybrid PACs.'],
-      ['Who funds them','For the 50 biggest, their largest gifts this cycle: companies, unions and other groups by name; people who gave are added up without names, as everywhere on this site.'],
-      d.others?.count&&['Other outside spenders',`${d.others.count.toLocaleString('en-US')} more committees (parties, ordinary PACs, groups filing on their own) spent ${fmtFull(d.others.total)}. They aren't super PACs, so they aren't listed here.`],
+  body.innerHTML=`${points([['This cycle',`${d.count.toLocaleString('en-US')} super PACs spent <b class="num">${fmtFull(d.total)}</b>: <b class="num">${fmtFull(d.for)}</b> for candidates, <b class="num">${fmtFull(d.against)}</b> against.`],
+      ['What counts','Ads, mail and canvassing a super PAC pays for itself. None of it goes to a campaign.'],
+      ['Who funds them','The largest donors to the 50 biggest. Companies and groups are named; people are added up, never named.'],
+      d.others?.count&&['Other spenders',`${d.others.count.toLocaleString('en-US')} more committees (parties, regular PACs) spent ${fmtFull(d.others.total)}. Not super PACs, so not listed.`],
       ['Source',`The FEC, checked ${fmtDate(String(d.checkedAt||'').slice(0,10))}. <a href="https://www.fec.gov/data/independent-expenditures/?cycle=${cy}" target="_blank" rel="noopener">FEC independent expenditures ↗</a>`]].filter(Boolean))}
     <div class="toolbar">
       <div class="search"><input id="sp-q" type="search" placeholder="Search by super PAC or candidate" aria-label="Search super PACs" value="${esc(spQ)}"></div>
