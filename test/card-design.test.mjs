@@ -26,7 +26,8 @@ test('each tab gives its formula on one line',()=>{
 test('the grade card: a grade, provisional, not graded yet, or Ideology\'s place on the scale',()=>{
   assert.ok(app.includes('<div class="st2-meter" role="img" aria-label="${pct1(res.pct)} of 100%"><i class="gr-bg-${g}"'));
   assert.ok(app.includes('<b>Not graded yet</b>')&&app.includes('<b>Not placed yet</b>'));
-  assert.ok(app.includes('res:{position,badge:x.lean==null?\'Not placed yet\':`${signed(x.lean)} · ${x.label}`,lean:x.lean,label:x.label,why:x.why}'));
+  assert.ok(app.includes('res:{position,badge:x.lean!=null?`${signed(x.lean)} · ${x.label}`:pv?`Provisional: ${signed(pv.lean)}`:\'Not placed yet\',lean:x.lean,label:x.label,why:x.why,provisional:pv}'));
+  assert.ok(app.includes('<div class="st2-gc-label">Provisional, not placed yet</div>'),'a provisional Ideology shows its number, not placed');
   assert.ok(app.includes('<div class="st2-lean" role="img"'));
   for(const g of ['A','B','C','D','F'])assert.ok(css.includes(`gr-bg-${g}`),g);
 });

@@ -55,13 +55,24 @@ export const dwLean=ideo=>Number.isFinite(ideo?.dim1)?Math.round(100*ideo.dim1):
 // public/question-scores.js personStances), the lean comes from the questions: each question's lean (its stance, with
 // the conservative side as plus), each category's lean (the average of its questions'), and the overall lean (the
 // average of the categories', at least IDEOLOGY_MIN_CATEGORIES). "issues" then lists the categories.
+// Placed (since Dec. 3, 2026, the owner's call): stances on at least IDEOLOGY_FIRM.questions questions, spread over at
+// least IDEOLOGY_FIRM.categories categories with at least IDEOLOGY_FIRM.perCategory in each. Short of that, a lean from
+// at least IDEOLOGY_MIN_CATEGORIES categories is shown as provisional (provisional.lean), not placed and not ranked.
+export const IDEOLOGY_FIRM={questions:15,categories:5,perCategory:2};
+export const IDEOLOGY_RULE=`stances on at least ${IDEOLOGY_FIRM.questions} questions across at least ${IDEOLOGY_FIRM.categories} categories, ${IDEOLOGY_FIRM.perCategory} or more in each`;
+export function ideologyFirm(categories){
+  const questions=(categories||[]).reduce((t,c)=>t+(c.lean!=null?c.n||0:0),0),deep=(categories||[]).filter(c=>c.lean!=null&&(c.n||0)>=IDEOLOGY_FIRM.perCategory).length;
+  return {questions,deep,firm:questions>=IDEOLOGY_FIRM.questions&&deep>=IDEOLOGY_FIRM.categories};
+}
 export function ideology(person,issues,{ratings=null,questions=null}={}){
   if(questions){
     const L=ideologyLeans(person?.qst||{},questions.list,questions.categories),r=ratingsLean(ratings),dw=dwLean(person?.ideo);
-    const cats=L.categories.map(c=>({...c,cross:false,basis:c.n?'record':'none'}));
-    return {lean:L.lean,label:leanLabel(L.lean),issues:cats,categories:cats,scored:L.scored,ratings:r,dw,formula:QFORMULA,
-      why:L.lean==null?`Needs a lean in at least ${IDEOLOGY_MIN_CATEGORIES} categories of questions (${L.scored} so far)`:null,
-      needs:[['Their record by question',L.scored>=IDEOLOGY_MIN_CATEGORIES],['DW-NOMINATE (Voteview)',dw!=null],['Group scorecards',r.rows.length>0]]};
+    const cats=L.categories.map(c=>({...c,cross:false,basis:c.n?'record':'none'})),F=ideologyFirm(L.categories);
+    const lean=F.firm?L.lean:null,prov=!F.firm&&L.lean!=null?{lean:L.lean,label:leanLabel(L.lean),questions:F.questions,categories:F.deep}:null;
+    const sofar=`${F.questions} question${F.questions===1?'':'s'} so far, ${F.deep} categor${F.deep===1?'y':'ies'} with ${IDEOLOGY_FIRM.perCategory} or more`;
+    return {lean,label:leanLabel(lean),issues:cats,categories:cats,scored:L.scored,questions:F.questions,deep:F.deep,provisional:prov,ratings:r,dw,formula:QFORMULA,
+      why:lean!=null?null:prov?`Provisional: based on only ${sofar}; placing them needs ${IDEOLOGY_RULE}`:`Needs ${IDEOLOGY_RULE} (${sofar})`,
+      needs:[[`Their record by question: ${IDEOLOGY_RULE}`,F.firm],['DW-NOMINATE (Voteview)',dw!=null],['Group scorecards',r.rows.length>0]]};
   }
   const leans=issueLeans(person,issues),scored=leans.filter(x=>x.lean!=null);
   const overall=scored.length>=IDEOLOGY.minIssues?Math.round(scored.reduce((t,x)=>t+x.lean,0)/scored.length):null;
@@ -80,9 +91,14 @@ export function ideology(person,issues,{ratings=null,questions=null}={}){
 //   mostly true ¾, half true ½, mostly false ¼, false 0) or a claim about how they voted, checked against the roll calls (matches 1, doesn't 0), at
 //   least 5, and at least 1 of them a published fact-check (the owner's call, Dec. 2, 2026: what they say about their own
 //   votes alone can't grade them). A part without enough drops out and the other counts in full.
-export const TRUSTWORTHY={promises:0.70,truth:0.30,minClaims:5,minFactChecks:1};
-// What Truthful Statements needs, in words.
-export const TRUTH_RULE=`at least ${TRUSTWORTHY.minClaims} checked claims, at least ${TRUSTWORTHY.minFactChecks===1?'one':TRUSTWORTHY.minFactChecks} of them a published fact-check`;
+// For a grade (since Dec. 3, 2026, the owner's call): a part counts with at least firm.promises decided promises, or
+// firm.claims checked claims with firm.factChecks of them from published fact-checkers. Short of that, the part's number
+// from the earlier minimums (3 decided promises; minClaims checked claims, minFactChecks of them a fact-check) is
+// provisional: shown, with no letter, and not ranked (as Working Families First's).
+export const TRUSTWORTHY={promises:0.70,truth:0.30,minClaims:5,minFactChecks:1,firm:{promises:10,claims:10,factChecks:3}};
+// What each part needs for a grade, in words.
+export const TRUTH_RULE=`at least ${TRUSTWORTHY.firm.claims} checked claims, at least ${TRUSTWORTHY.firm.factChecks} of them from published fact-checkers`;
+export const PROMISE_RULE=`at least ${TRUSTWORTHY.firm.promises} decided promises`;
 export const TRUTH_POINTS={'true':1,'mostly-true':0.75,'half-true':0.5,'mostly-false':0.25,'false':0};
 export const TRUTH_LABEL={'true':'True','mostly-true':'Mostly true','half-true':'Half true','mostly-false':'Mostly false','false':'False'};
 // One checked claim's points, or null when it can't count (an unknown rating, an unsettled record check).
@@ -91,22 +107,28 @@ export const claimPoints=c=>c?.kind==='record'?(c.matches===true?1:c.matches===f
 export function truthfulStatements(entry){
   const claims=(entry?.claims||[]).filter(c=>claimPoints(c)!=null),fact=claims.filter(c=>c.kind!=='record'),own=claims.filter(c=>c.kind==='record');
   const points=claims.reduce((t,c)=>t+claimPoints(c),0),n=claims.length;
-  return {pct:n>=TRUSTWORTHY.minClaims&&fact.length>=TRUSTWORTHY.minFactChecks?round1(points/n*100):null,n,points,factChecked:fact.length,own:own.length,ownMatch:own.filter(c=>c.matches===true).length,
+  const pct=n>=TRUSTWORTHY.minClaims&&fact.length>=TRUSTWORTHY.minFactChecks?round1(points/n*100):null;
+  return {pct,firm:pct!=null&&n>=TRUSTWORTHY.firm.claims&&fact.length>=TRUSTWORTHY.firm.factChecks,n,points,factChecked:fact.length,own:own.length,ownMatch:own.filter(c=>c.matches===true).length,
     by:Object.fromEntries(Object.keys(TRUTH_POINTS).map(k=>[k,fact.filter(c=>c.rating===k).length]))};
 }
 // promises: the person's entries in public/promises.json; today: the day "no action yet" deadlines are checked against;
 // truth: their entry in public/truth.json.
 export function trustworthy(person,{promises=null,today=null,truth=null}={}){
   const p=promiseScore(person?.statements,person?.promiseTrackers,promises??person?.promises??[],today),t=truthfulStatements(truth);
-  const on=[['promises',p.pct],['truth',t.pct]].filter(([,v])=>v!=null),w=on.reduce((s,[k])=>s+TRUSTWORTHY[k],0);
-  const g=graded(on.length?on.reduce((s,[k,v])=>s+TRUSTWORTHY[k]*v,0)/w:null);
-  const weight=k=>p.pct==null&&t.pct==null?TRUSTWORTHY[k]:on.some(([x])=>x===k)?TRUSTWORTHY[k]/w:0;
-  return {...g,pct:g?.pct??null,score:p,truth:t,weights:{promises:weight('promises'),truth:weight('truth')},
-    parts:[{key:'promises',label:'Campaign Promises Kept',value:p.pct,weight:weight('promises'),note:`${p.clear} decided`},
-      {key:'truth',label:'Truthful Statements',value:t.pct,weight:weight('truth'),note:`${t.n} checked claim${t.n===1?'':'s'}`},
+  p.firm=p.pct!=null&&p.clear>=TRUSTWORTHY.firm.promises;
+  // the grade from the parts with enough for one; else, provisional, from the parts with the earlier minimums
+  const firmOn=[['promises',p.firm?p.pct:null],['truth',t.firm?t.pct:null]].filter(([,v])=>v!=null),provOn=[['promises',p.pct],['truth',t.pct]].filter(([,v])=>v!=null);
+  const mix=on=>{const w=on.reduce((s,[k])=>s+TRUSTWORTHY[k],0);return on.length?on.reduce((s,[k,v])=>s+TRUSTWORTHY[k]*v,0)/w:null;};
+  const g=graded(mix(firmOn)),prov=!g&&provOn.length?{pct:round1(mix(provOn)),promises:p.clear,claims:t.n,factChecked:t.factChecked}:null;
+  const on=g?firmOn:provOn,w=on.reduce((s,[k])=>s+TRUSTWORTHY[k],0);
+  const weight=k=>!on.length?TRUSTWORTHY[k]:on.some(([x])=>x===k)?TRUSTWORTHY[k]/w:0;
+  const sofar=`${p.clear} decided promise${p.clear===1?'':'s'}, ${t.n} checked claim${t.n===1?'':'s'}, ${t.factChecked} from fact-checkers`;
+  return {...g,pct:g?.pct??null,provisional:prov,score:p,truth:t,weights:{promises:weight('promises'),truth:weight('truth')},
+    parts:[{key:'promises',label:'Campaign Promises Kept',value:p.pct,firm:p.firm,weight:weight('promises'),note:`${p.clear} decided`},
+      {key:'truth',label:'Truthful Statements',value:t.pct,firm:t.firm,weight:weight('truth'),note:`${t.n} checked claim${t.n===1?'':'s'}`},
       {key:'kept',label:'Kept',value:p.kept},{key:'partly',label:'Partially kept (½)',value:p.partly},{key:'broken',label:'Broken',value:p.broken},{key:'alleged',label:'Allegedly broken',value:p.alleged},{key:'clear',label:'Counted',value:p.clear}],
-    why:g?null:`Needs at least ${MIN_CHECKS} counted promises (${p.clear} so far) or ${TRUTH_RULE} (${t.n} so far, ${t.factChecked} fact-checked)`,
-    needs:[[`At least ${MIN_CHECKS} promises the record can decide`,p.clear>=MIN_CHECKS],[`At least ${TRUSTWORTHY.minClaims} checked claims (fact-checks, or what they say about how they voted), at least ${TRUSTWORTHY.minFactChecks===1?'one':TRUSTWORTHY.minFactChecks} of them a published fact-check`,t.pct!=null]]};
+    why:g?null:prov?`Provisional: based on only ${sofar}; a grade needs ${PROMISE_RULE}, or ${TRUTH_RULE}`:`Needs ${PROMISE_RULE} (${p.clear} so far), or ${TRUTH_RULE} (${t.n} so far, ${t.factChecked} fact-checked)`,
+    needs:[[`${PROMISE_RULE[0].toUpperCase()}${PROMISE_RULE.slice(1)} (the record can decide them)`,p.firm],[`At least ${TRUSTWORTHY.firm.claims} checked claims (fact-checks, or what they say about how they voted), at least ${TRUSTWORTHY.firm.factChecks} of them from published fact-checkers`,t.firm]]};
 }
 // The name it had before Dec. 2, 2026.
 export const keepsTheirWord=trustworthy;

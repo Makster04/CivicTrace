@@ -104,17 +104,22 @@ test('coverage:scores and the Who\'s graded view say, for each score, whether so
   const {coverageOf,SCORES}=await import('../scripts/score-coverage.mjs');
   const {coverageRow,coverageHTML,reasonOf}=await import('../public/coverage.js');
   assert.deepEqual(SCORES.map(s=>s[0]),['ideology','word','showsup','unbought','aboveboard','peoplefirst']);
-  const x={ideology:{lean:-40,categories:[{n:1},{n:1},{n:0}],why:null},word:{pct:null,score:{clear:2,promises:5},truth:{n:1},why:'Needs at least 3 counted promises (2 so far)'},
+  const x={ideology:{lean:-40,categories:[{n:2,lean:-50},{n:1,lean:-30},{n:0,lean:null}],why:null},word:{pct:null,score:{clear:2,promises:5},truth:{n:1},why:'Needs at least 3 counted promises (2 so far)'},
     showsup:{pct:91,detail:{attendance:{votes:1200}},why:null},aboveboard:{pct:null,parts:[{key:'outside',index:0},{key:'gifts',index:null},{key:'legal',index:null}],why:'The legal record hasn\'t been reviewed yet'},
     peoplefirst:{pct:null,provisional:{pct:80},v:{n:4},why:'Provisional'},unbought:{pct:null,why:'No FEC report for this cycle yet',needs:[['The cycle\'s FEC report',false],['Their financial disclosure read (holdings and trades)',true]]}};
   const r=coverageOf(x);
-  assert.equal(r.ideology.graded,true);assert.equal(r.ideology.what,'2 questions with a stance, in 3 categories');
-  assert.equal(r.word.graded,false);assert.equal(r.word.what,'2 decided of 5 promises found, 1 checked claim');assert.equal(r.word.gap,'Needs 1 more decided promise, or 4 more checked claims');
+  assert.equal(r.ideology.graded,true);assert.equal(r.ideology.what,'3 questions with a stance, 1 category with 2 or more');
+  assert.equal(r.word.graded,false);assert.equal(r.word.what,'2 decided of 5 promises found, 1 checked claim');assert.equal(r.word.gap,'Needs 8 more decided promises, or 9 more checked claims (3 more from fact-checkers)');
   assert.equal(reasonOf(r.word),'1 or 2 decided promises');
   assert.equal(r.showsup.what,'1,200 roll calls');
   assert.equal(r.aboveboard.what,'legal record not reviewed, 1 of 4 other parts read');
   assert.equal(r.peoplefirst.provisional,true);assert.equal(r.peoplefirst.value,80);
   assert.equal(r.unbought.graded,null,'the script leaves Big Money Independence to bmi:why');
+  const pv=coverageOf({...x,word:{...x.word,score:{clear:4,promises:6},provisional:{pct:75},why:'Provisional: based on only 4 decided promises'},ideology:{lean:null,provisional:{lean:-30},categories:[],questions:6,deep:2,why:'Provisional'}});
+  assert.deepEqual([pv.word.graded,pv.word.provisional,pv.word.value,reasonOf(pv.word)],[false,true,75,'Provisional: fewer than 10 decided promises']);
+  assert.deepEqual([pv.ideology.graded,pv.ideology.provisional,pv.ideology.value,pv.ideology.what],[false,true,-30,'6 questions with a stance, 2 categories with 2 or more']);
+  assert.deepEqual([reasonOf(pv.ideology),pv.ideology.gap],['Provisional: short of 15 questions across 5 categories','Provisional: needs 9 more questions and 3 more categories with 2 or more']);
+  assert.match(coverageHTML([{id:'p',name:'P',cover:pv}],{key:'ideology'}),/−30 provisional/);
   // the page: with the refresh's records, Big Money Independence counts too
   const page=coverageRow(x);assert.equal(page.unbought.graded,false);assert.match(page.unbought.what,/waiting on the cycle's FEC report/);
   const rows=[{id:'a',name:'Ann A',party:'D',state:'CA',chamber:'H',cover:page},{id:'b',name:'Bob B',party:'R',state:'TX',chamber:'S',cover:{...page,word:{graded:true,value:90,what:'5 decided',why:null}}}];
