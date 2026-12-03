@@ -75,9 +75,9 @@ function boxHTML(which,score,side,{open=false,portraits,loading=false,cut=RANK.c
 }
 // The page: tabs, the score's note with how many are graded, the filters, and the two boxes. state: {key, state, who,
 // open: {left, right}}; states: [[code, name]]; loading: true while the refresh's disclosures are still being read.
-export function rankingsHTML(rows,state={},{portraits={},states=[],loading=false}={}){
+export function rankingsHTML(rows,state={},{portraits={},states=[],loading=false,views=''}={}){
   const score=RANK_BY[state.key]||RANK_SCORES[0],sides=rankSides(rows,score,state),wait=loading&&score.disclosure;
-  return `<div class="page-eyebrow">RANKINGS</div><h1>Rankings</h1><p class="rk-lede">Who ranks highest and lowest on each score.</p>
+  return `<div class="page-eyebrow">RANKINGS</div>${views}<h1>Rankings</h1><p class="rk-lede">Who ranks highest and lowest on each score.</p>
     <div class="rk-tabs" role="tablist" aria-label="Score">${RANK_SCORES.map(s=>`<button type="button" class="rk-tab" role="tab" data-key="${s.key}" aria-selected="${s.key===score.key}">${esc(s.name)}</button>`).join('')}</div>
     <div class="rk-bar"><p>${esc(score.note)} ${wait?'Reading the disclosures…':`${sides.pool.toLocaleString('en-US')} ${sides.pool===1?'person':'people'} graded${score.position?' or placed':''}.`} Ties go to whoever has more evidence.</p>
       <label><span class="sr-only">State</span><select class="rk-sel" data-filter="state"><option value="">All states</option>${states.map(([c,n])=>`<option value="${esc(c)}"${c===state.state?' selected':''}>${esc(n)}</option>`).join('')}</select></label>

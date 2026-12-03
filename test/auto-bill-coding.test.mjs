@@ -100,17 +100,27 @@ test('bmi:why names what a member\'s Big Money Independence grade waits on',asyn
   assert.deepEqual(waitsOn({...p,pac:0},ok,{bulkKinds:{},now}),[],'no PAC money at all: nothing to sort');
 });
 
-test('coverage:scores says, for each score, whether someone is graded, what was counted and why not',async()=>{
-  const {coverageRow,SCORES}=await import('../scripts/score-coverage.mjs');
+test('coverage:scores and the Who\'s graded view say, for each score, whether someone is graded, what was counted and why not',async()=>{
+  const {coverageOf,SCORES}=await import('../scripts/score-coverage.mjs');
+  const {coverageRow,coverageHTML,reasonOf}=await import('../public/coverage.js');
   assert.deepEqual(SCORES.map(s=>s[0]),['ideology','word','showsup','unbought','aboveboard','peoplefirst']);
-  const x={ideology:{lean:-40,categories:[{},{},{}],why:null},word:{pct:null,score:{clear:2,promises:5},truth:{n:1},why:'Needs at least 3 counted promises (2 so far)'},
+  const x={ideology:{lean:-40,categories:[{n:1},{n:1},{n:0}],why:null},word:{pct:null,score:{clear:2,promises:5},truth:{n:1},why:'Needs at least 3 counted promises (2 so far)'},
     showsup:{pct:91,detail:{attendance:{votes:1200}},why:null},aboveboard:{pct:null,parts:[{key:'outside',index:0},{key:'gifts',index:null},{key:'legal',index:null}],why:'The legal record hasn\'t been reviewed yet'},
-    peoplefirst:{pct:null,provisional:{pct:80},v:{n:4},why:'Provisional'}};
-  const r=coverageRow({qst:{a:{s:1},b:{s:0},c:{s:null}}},x);
-  assert.equal(r.ideology.graded,true);assert.equal(r.ideology.what,'2 issues with a stance, 3 categories');
-  assert.equal(r.word.graded,false);assert.equal(r.word.what,'2 decided promises of 5 promises found, 1 checked claim');assert.match(r.word.why,/3 counted promises/);
+    peoplefirst:{pct:null,provisional:{pct:80},v:{n:4},why:'Provisional'},unbought:{pct:null,why:'No FEC report for this cycle yet',needs:[['The cycle\'s FEC report',false],['Their financial disclosure read (holdings and trades)',true]]}};
+  const r=coverageOf(x);
+  assert.equal(r.ideology.graded,true);assert.equal(r.ideology.what,'2 questions with a stance, in 3 categories');
+  assert.equal(r.word.graded,false);assert.equal(r.word.what,'2 decided of 5 promises found, 1 checked claim');assert.equal(r.word.gap,'Needs 1 more decided promise, or 4 more checked claims');
+  assert.equal(reasonOf(r.word),'1 or 2 decided promises');
   assert.equal(r.showsup.what,'1,200 roll calls');
   assert.equal(r.aboveboard.what,'legal record not reviewed, 1 of 4 other parts read');
   assert.equal(r.peoplefirst.provisional,true);assert.equal(r.peoplefirst.value,80);
-  assert.equal(r.unbought.graded,null);
+  assert.equal(r.unbought.graded,null,'the script leaves Big Money Independence to bmi:why');
+  // the page: with the refresh's records, Big Money Independence counts too
+  const page=coverageRow(x);assert.equal(page.unbought.graded,false);assert.match(page.unbought.what,/waiting on the cycle's FEC report/);
+  const rows=[{id:'a',name:'Ann A',party:'D',state:'CA',chamber:'H',cover:page},{id:'b',name:'Bob B',party:'R',state:'TX',chamber:'S',cover:{...page,word:{graded:true,value:90,what:'5 decided',why:null}}}];
+  const html=coverageHTML(rows,{key:'word',show:'not'});
+  assert.match(html,/<b>1<\/b> of 2 graded/);assert.match(html,/Trustworthy: why 1 person isn't graded yet/);
+  assert.match(html,/href="#a"/);assert.doesNotMatch(html,/href="#b"/,'only those not graded yet, by default');
+  assert.match(coverageHTML(rows,{key:'word',show:'graded'}),/href="#b"/);
+  assert.match(coverageHTML(rows,{key:'unbought'},{loading:true}),/Reading their disclosures/);
 });
