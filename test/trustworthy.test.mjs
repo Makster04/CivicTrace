@@ -116,6 +116,6 @@ test('the tab, Rankings and the monthly job',()=>{
   assert.ok(app.includes("{label:'Campaign Promises Kept',tip:TM.promises,")&&app.includes("{label:'Truthful Statements',tip:TM.truth,"));
   assert.ok(!/Mockup|tw-mock/.test(app+css),'no mockup leftovers');
   assert.deepEqual([RANK_BY.word.name,RANK_BY.word.left,RANK_BY.word.right],['Trustworthy','Top 10 Most Trustworthy','Top 10 Least Trustworthy']);
-  const job=JOBS.find(j=>j.key==='truth');assert.deepEqual(job.steps.map(s=>s[0]),['scripts/export-truth.mjs','scripts/build-truth.mjs']);
+  const job=JOBS.find(j=>j.key==='truth');assert.deepEqual(job.steps.map(s=>s[0]),['scripts/export-truth.mjs','scripts/find-record-claims.mjs','scripts/check-vote-claims.mjs','scripts/auto-vote-claims.mjs','scripts/build-truth.mjs'],'since Dec. 3, 2026 the vote claims are found, looked up and decided automatically too');
   assert.ok(fs.existsSync(new URL('../public/truth.json',import.meta.url)));
 });

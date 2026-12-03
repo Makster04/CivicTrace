@@ -131,7 +131,8 @@ test('public/promises.json: every promise has a known status, a reason, a dated 
   const P=read('public/promises.json'),Q=new Set(read('public/questions.json').questions.map(q=>q.id));
   const R=read('public/research.json'),ids=new Set([...R.members,...R.cands,...(R.featured||[])].map(p=>p.id));
   // Since Nov. 26, 2026 every sitting senator and House member too: in short here, in full in public/promises/<id>.json.
-  const seats=new Set([...read('public/senate.json').senators,...read('public/house.json').members].map(p=>p.id));
+  // and every member-elect (their campaign promises wait, not tested, until they take office).
+  const seats=new Set([...read('public/senate.json').senators,...read('public/house.json').members,...(read('public/members-elect.json').members||[])].map(p=>p.id));
   assert.equal(P.graceMonths,GRACE_MONTHS);
   for(const [id,short] of Object.entries(P.people)){
     assert.ok(ids.has(id)||seats.has(id),`${id} has a profile or a seat`);
