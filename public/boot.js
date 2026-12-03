@@ -45,6 +45,8 @@ try {
   const nonprofits=fetch('/nonprofits.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Who lobbied on each scored Working Families First bill (scripts/build-lobbied-bills.mjs), for Lobbied Bills.
   const lobbied=fetch('/lobbied-bills.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  // Whose legal record was checked automatically with no case found (scripts/legal-check.mjs, since Dec. 3, 2026).
+  const legalChecks=fetch('/legal-checks.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const response=await fetch('/research.json',{cache:'no-cache'});
   if(!response.ok)throw new Error('Research file unavailable');
   window.DATA=await response.json();
@@ -68,6 +70,7 @@ try {
   window.SUPER_PAC_RACES=await superPacRaces;
   window.NEWS=await news;
   window.NONPROFITS=await nonprofits;
+  window.LEGAL_CHECKS=await legalChecks;
   window.LOBBIED=await lobbied;
   window.QUESTIONS=(await questions)||{questions:[],categories:[]};
   window.QSTANCES=(await questionStances)||{people:{},coded:{}};

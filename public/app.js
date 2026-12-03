@@ -9,6 +9,7 @@ import {compassOf,compassSvg,compassWord,signedLean} from './compass.js';
 import {KV_MIN,leanOfVote,whyNotMarked,sideTaken,keyVoteRows,keyVoteScore,positionByCategory,poolIdeo} from './lean.js';
 import {MIN_CHECKS,MIN_PVP_ACTIONS,ETHICS_COST,CASE_KIND,CASE_AGE,INDEX_COST,LATE_DAYS,WEIGHT,ACTION_TYPES,letter,gradeMark,gradeKey,markKey,GRADE_COLOR,GRADE_SCALE,pct1,ix1,num1,billKey,matchScore,promiseScore,promiseStatus,PROMISE_WEIGHT,moneyRatio,GAINS_STEPS,ACCESS_STEPS,BILL_GROUPS,BILL_STATUS,HOLDINGS,CORP_COMPROMISED,INSIDER,DODGER} from './grades.js';
 import {makeScorer,voteBill,markBasic,sixContext} from './scoring.js';
+import {applyLegalCheck} from './legal-checks.js';
 import {money,hoverTips,tableView,legend,rankBars,stackRows,divergingRows,leanRows,categoryBars,drawScatter,drawDelay,drawTradeTimeline,drawCaseTimeline,drawTreemap,sectorSpendBars,drawNetWorthYears,drawStocksTrades,drawTradeStrip,drawScoreCycles,pieSVG,squarify} from './charts.js';
 import {makeOrgs,SMALL_DOLLAR_ABOUT,EMPLOYER_ABOUT} from './orgs.js';
 import {billFamilies,groupInfo,issueEvidence} from './bills.js';
@@ -103,7 +104,8 @@ function basicShape(x){
     funderPos:x.funderPos||[],assoc:x.assoc||{},notVoted:x.notVoted||{},stateLeg:x.stateLeg||[],cycleLabel:x.cycleLabel||'2025–26',cycleNote:x.cycleNote||'two-year period (2025–26)',
     cmteName:x.cmteName||'Their campaign committee'});
 }
-const BASIC=Object.fromEntries([...SENATE,...HOUSE,...ELECT].filter(x=>!byId[x.id]).map(x=>[x.id,basicShape(Object.assign(markBasic(x),{evidence:basicEvidence(x)}))]));
+// (with their legal record when it was checked automatically and nothing found: public/legal-checks.js)
+const BASIC=Object.fromEntries([...SENATE,...HOUSE,...ELECT].filter(x=>!byId[x.id]).map(x=>[x.id,applyLegalCheck(basicShape(Object.assign(markBasic(x),{evidence:basicEvidence(x)})),window.LEGAL_CHECKS)]));
 // A basic profile's campaign in the full profiles' shape, from the refresh's campaign totals for them (the FEC's committee
 // totals, its "campaign" record); null when they're not usable.
 function refreshedCamp(s,k){

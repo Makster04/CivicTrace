@@ -1,6 +1,7 @@
 // Each person's grades from the reviewed research (the six scores, and the retired Promises delivered, Ethics and Working Families First), the
 // committee lists, the committee sectors and the roll calls' party totals. The page and the monthly recalculation (scripts/scores-monthly.mjs) both
 // use this, so they always agree. Your match is not here: it depends on each visitor's own choices.
+import {applyLegalCheck} from './legal-checks.js';
 import {billKey,billKeyFromText,promiseScore,tradeChecks,ethicsScore,pvpScore,pvpActions,billScore,ownTrades,corporationCompromised,workersOverProfit} from './grades.js';
 import {tradesInDonors,businessLoyalty,BUSINESS_FUNDERS} from './influence.js';
 import {topBusinessDonors,lobbiedBills} from './lobbied.js';
@@ -117,10 +118,11 @@ export function makeScorer(data,committees={committees:{},people:{}},sectors={},
 // the Voteview scale, which only Ideology uses.
 export const markBasic=x=>Object.assign(x,{basic:true,statements:[],ethics:[],bills:[]});
 // Everyone the site grades, each once: the reviewed profiles, the featured ones (the president), then a basic profile for
-// each senator and House member without a reviewed one. senate: senate.json "senators"; house: house.json "members".
-export function gradedPeople(data,{senate=[],house=[]}={}){
+// each senator and House member without a reviewed one. senate: senate.json "senators"; house: house.json "members";
+// legal: public/legal-checks.json, the legal records checked automatically (public/legal-checks.js).
+export function gradedPeople(data,{senate=[],house=[],legal=null}={}){
   const reviewed=[...(data.members||[]),...(data.cands||[]),...(data.featured||[])],have=new Set(reviewed.map(s=>s.id));
-  const basic=[...senate.map(x=>({...x,chamber:'S'})),...house.map(x=>({...x,chamber:'H'}))].filter(x=>!have.has(x.id)&&have.add(x.id)).map(markBasic);
+  const basic=[...senate.map(x=>({...x,chamber:'S'})),...house.map(x=>({...x,chamber:'H'}))].filter(x=>!have.has(x.id)&&have.add(x.id)).map(markBasic).map(x=>applyLegalCheck(x,legal));
   return [...reviewed,...basic];
 }
 // What the six scores read besides the profile, from the files the page loads (public/boot.js): attendance.json,

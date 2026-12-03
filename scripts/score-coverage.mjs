@@ -9,6 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import {makeScorer,gradedPeople,sixContext,markBasic} from '../public/scoring.js';
+import {applyLegalCheck} from '../public/legal-checks.js';
 import {personStances} from '../public/question-scores.js';
 import {sixFiles} from './scores-monthly.mjs';
 
@@ -38,8 +39,9 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const scorer=makeScorer(research,read('public/committees.json'),read('public/committee-sectors.json').committees||{},readIf('public/vote-party.json')?.votes||null,{statePvp:files.statePvp||null});
   const Q=read('public/questions.json'),ctx=sixContext({...files,today,questions:{list:Q.questions,categories:Q.categories}});
   const elect=(readIf('public/members-elect.json')?.members||[]).map(x=>({...x,chamber:x.chamber||'H'}));
-  const people=gradedPeople(research,{senate:files.senate?.senators||[],house:files.house?.members||[]});
-  const have=new Set(people.map(p=>p.id));for(const e of elect)if(!have.has(e.id)){have.add(e.id);people.push(markBasic(e));}
+  const legal=readIf('public/legal-checks.json');
+  const people=gradedPeople(research,{senate:files.senate?.senators||[],house:files.house?.members||[],legal});
+  const have=new Set(people.map(p=>p.id));for(const e of elect)if(!have.has(e.id)){have.add(e.id);people.push(applyLegalCheck(markBasic(e),legal));}
   const QS=readIf('public/question-stances.json')||{people:{}},ratings=readIf('public/group-ratings.json')?.people||{};
   const said=readIf('public/question-statements.json')?.people||{},state=readIf('public/question-state.json')?.people||{};
   const reviewed=new Set([...(research.members||[]),...(research.cands||[]),...(research.featured||[])].map(p=>p.id)),electIds=new Set(elect.map(p=>p.id));

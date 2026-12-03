@@ -19,7 +19,7 @@ import {execFile} from 'node:child_process';
 import {congressOn} from './build-across.mjs';
 
 export const STATE='.local/autopilot.json',REMINDERS='.local/reminders.json';
-const FEC=new Set(['corporate-pacs','superpac-races','outside','money','campaign-sites']);
+const FEC=new Set(['corporate-pacs','superpac-races','outside','money','campaign-sites','legal']);
 export const JOBS=[
   // Monthly, in this order.
   {key:'attendance',when:'month',what:'Effectiveness: missed votes',steps:[['scripts/build-attendance.mjs']]},
@@ -38,6 +38,8 @@ export const JOBS=[
   {key:'truth',when:'days:7',what:'Trustworthy: fact-checked claims, and vote claims decided automatically',steps:[['scripts/export-truth.mjs'],['scripts/find-record-claims.mjs'],['scripts/check-vote-claims.mjs'],['scripts/auto-vote-claims.mjs'],['scripts/build-truth.mjs']]},
   {key:'state-export',when:'month',what:'state legislature records, for tagging and the profiles',steps:[['scripts/export-state-records.mjs','--legiscan'],['scripts/auto-bill-coding.mjs'],['scripts/state-acts.mjs']]},
   {key:'money',when:'month',what:'campaign totals and money routed through groups (FEC)',wait:60,hours:12,steps:[['scripts/update-campaign-money.mjs'],['scripts/build-bundled.mjs']]},
+  // The legal record checked automatically (since Dec. 3, 2026), an hour after the FEC money job: no case in the ethics committees' or the FEC's records.
+  {key:'legal',when:'month',what:'Ethics: legal records checked automatically (ethics committees, FEC enforcement)',hours:2,wait:60,steps:[['scripts/legal-check.mjs']]},
   // Blind trusts and stock holdings the annual reports make sure (since Dec. 3, 2026), from the reports the refresh read.
   {key:'holdings',when:'month',what:'Ethics: blind trusts and stock holdings set from the annual reports',steps:[['scripts/review-holdings.mjs','--auto']]},
   {key:'scores-monthly',when:'month',what:'the monthly grade log, and who has each grade yet',steps:[['scripts/scores-monthly.mjs'],['scripts/integrity-preview-monthly.mjs'],['scripts/score-coverage.mjs']]},

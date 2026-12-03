@@ -72,6 +72,7 @@
     "statements:find": "node scripts/question-statements.mjs --find",
     "statements:record": "node scripts/question-statements.mjs && node scripts/build-promises.mjs",
     "statements:auto": "node scripts/auto-statements.mjs",
+    "legal:check": "node --env-file-if-exists=.dev.vars scripts/legal-check.mjs",
     "statements:accept": "node scripts/accept-statements.mjs",
     "truth:export": "node scripts/export-truth.mjs",
     "truth:build": "node scripts/build-truth.mjs",
