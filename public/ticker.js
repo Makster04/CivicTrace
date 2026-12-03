@@ -149,7 +149,9 @@ export const PROMISE_TOPIC={'affordable-care-act':'Affordable Care Act','pre-exi
   'end-dei-hiring':'DEI hiring','local-police-ice':'local police and ICE','deport-serious-crime':'deportation','crypto-regulation':'crypto regulation',
   'military-vs-cartels':'cartels'};
 export const promiseTopic=id=>PROMISE_TOPIC[id]||String(id||'').replace(/-/g,' ');
-const spName=n=>/^UNITED DEMOCRACY PROJECT/i.test(n||'')?'United Democracy Project':titleCase(n);
+// Super PACs the FEC files under initials or a tag, by the names people know them by.
+const SP_SHORT=[[/^UNITED DEMOCRACY PROJECT/i,'United Democracy Project'],[/^ELECT CHICAGO WOMEN/i,'Elect Chicago Women'],[/^AFFORDABLE CHICAGO NOW/i,'Affordable Chicago Now'],[/^RJC VICTORY FUND/i,'RJC Victory Fund'],[/^DMFI PAC\b/i,'DMFI PAC']];
+const spName=n=>SP_SHORT.find(([r])=>r.test(n||''))?.[1]||titleCase(n);
 // A PAC's name, short: the name in its parentheses when that's a PAC's ("GE Aerospace PAC"), else without the filler.
 export const pacShort=n=>{const m=/\(([^)]*\bpac\b[^)]*)\)/i.exec(n||'');if(m)return titleCase(m[1]);
   return titleCase(String(n||'').replace(/\([^)]*\)/g,'')).replace(/^The /,'').replace(/Political Action Committee/i,'PAC').replace(/\b(Company|Employees?|LLC|Inc|Corporation)\b\.?/g,'').replace(/\s+/g,' ').trim();};

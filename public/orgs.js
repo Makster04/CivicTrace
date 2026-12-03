@@ -34,7 +34,7 @@ export const GROUP_ABOUT={
   cffe:'Hybrid PAC that backs Democrats on child care, health care and paid family leave, funded in part by labor unions including SEIU and the NEA.',
   emily:'Group that backs Democratic women candidates who support abortion rights; Women Vote! is its super PAC.',
   acu:'Trade association of U.S. credit unions, formed in 2024 when CUNA and NAFCU merged.',
-  aipac:'Pro-Israel lobbying group; its PAC started giving directly to candidates in 2022, and United Democracy Project is its super PAC.',
+  aipac:'Pro-Israel lobbying group; its PAC started giving directly to candidates in 2022, and United Democracy Project is its super PAC, which also funded Elect Chicago Women and Affordable Chicago Now in 2026.',
   aha:'Trade association of U.S. hospitals and health systems.',
   ama:'The largest U.S. association of physicians.',
   aba:'Trade association of U.S. banks, mostly larger ones.',

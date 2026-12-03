@@ -27,8 +27,8 @@
 //    against, forWon, forLost, againstWon, againstLost, supported: {n, won, open}, pacs: [{id, name, for, against,
 //    supported}], and for a funded one: gave, employees, funded (super PACs given FUNDED_CUTOFF or more), each pac's
 //    gave and share (% of its money)}}}}}
-// No lobby ran its own super PAC before 2021 (United Democracy Project), so for 2018 and 2020 the lobbies have only the
-// five funded cards; the cause groups' own super PACs spent in every election. Run by npm run corporate:pacs for the current cycle, or on its own:
+// Before 2021 the only lobby super PACs were the Pro-Israel Lobby's RJC Victory Fund and DMFI PAC (counted since Dec. 3,
+// 2026); United Democracy Project began in 2021. The cause groups' own super PACs spent in every election. Run by npm run corporate:pacs for the current cycle, or on its own:
 //   npm run superpacs:midterms                every election in ELECTIONS (files kept in .local/fec-bulk/)
 //   npm run superpacs:midterms -- 2026        one election, the others kept from the last file
 //   npm run superpacs:midterms -- --refresh   downloads the files again now

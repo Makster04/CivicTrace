@@ -208,3 +208,11 @@ test('the super PAC line (AIPAC, Big Tech + AI and Crypto): their own super PACs
   assert.match(app,/const h=helpOf\(s,t\),o=inp\.superPac\?\.\[x\.key\]/,'the second column: the race file, else the line read for the profile');
   assert.ok(css.includes('.lk-sp'));
 });
+
+test('the Pro-Israel Lobby\'s super PACs (approved Dec. 3, 2026): UDP, DMFI PAC, the RJC Victory Fund, and the two UDP funded',()=>{
+  const t=TRACKER.aipac;
+  for(const [id,name] of [['C00799031',"UNITED DEMOCRACY PROJECT ('UDP')"],['C00710848','DMFI PAC'],['C00528554','RJC Victory Fund'],['C00936724','ELECT CHICAGO WOMEN AKA ECW'],['C00935049','AFFORDABLE CHICAGO NOW! (ACN)']])
+    assert.ok(isOwnSuperPac(t,{id,name}),name);
+  // not J Street's, and not those whose money doesn't trace to a pro-Israel group
+  for(const [id,name] of [['C00815753','J Street Action Fund'],['C00935809','CHICAGO PROGRESSIVE PARTNERSHIP'],['C00963736','OUR HERITAGE MATTERS']])assert.ok(!isOwnSuperPac(t,{id,name}),name);
+});

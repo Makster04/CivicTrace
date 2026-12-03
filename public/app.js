@@ -2184,7 +2184,7 @@ const raceIds=s=>[s.fecCand,...(window.TRACKER_HISTORY?.linked?.[s.id]||[]),...(
 const helpOf=(s,t)=>t.superPacs.length?helpToWin(t,window.SUPER_PAC_RACES,raceIds(s)):null;
 const raceName=l=>{const id=PROFILE_BY_FEC.get(l.cand),p=id&&(byId[id]||BASIC[id]);return p?.name||fecName(l.name);};
 // One line per opponent and election, largest first.
-const spName=(id,name)=>{const n=String(name||'');return SUPER_PACS.find(p=>p.id===id||p.name.toLowerCase()===n.toLowerCase())?.name||(/^UNITED DEMOCRACY PROJECT/i.test(n)?'United Democracy Project':titleCase(n));};
+const spName=(id,name)=>{const n=String(name||'');return SUPER_PAC_NAMES[id]||SUPER_PACS.find(p=>p.id===id||p.name.toLowerCase()===n.toLowerCase())?.name||(/^UNITED DEMOCRACY PROJECT/i.test(n)?'United Democracy Project':titleCase(n));};
 const helpRivals=list=>{const m=new Map();for(const l of list){const k=`${l.person}|${l.ele}`,o=m.get(k)||{name:raceName(l),ele:l.ele,party:l.party,amount:0};o.amount+=l.amount;m.set(k,o);}return [...m.values()].sort((a,b)=>b.amount-a.amount);};
 function lookoutsBox(s,inp){
   const thisCycle=inp.cycles.length===1&&Number(inp.cycles[0])===Number(curCycle(s));

@@ -142,14 +142,20 @@ test('the file the page reads: every House and Senate election from 2018 to 2026
   const d=JSON.parse(read('public/midterm-trackers.json'));
   assert.deepEqual(ELECTIONS,[2026,2024,2022,2020,2018],'presidential years included (approved 2026-11-26)');
   assert.deepEqual(Object.keys(d.years).sort(),['2018','2020','2022','2024','2026']);
-  // No lobby had its own super PAC in 2018 or 2020 (the five funded others); the cause groups' own did (Nov. 28, 2026).
-  for(const y of ['2018','2020'])assert.ok(Object.entries(d.years[y].trackers).every(([k,t])=>t.kind===(['union','environment','peace'].includes(k)?'own':'funded')),`${y}: the lobbies funded, the cause groups their own`);
+  // In 2018 and 2020 the only lobby with its own super PACs was the Pro-Israel Lobby (the RJC Victory Fund, and DMFI PAC
+  // from 2020; counted since Dec. 3, 2026); the five others funded; the cause groups' own did (Nov. 28, 2026).
+  for(const y of ['2018','2020'])assert.ok(Object.entries(d.years[y].trackers).every(([k,t])=>t.kind===(['union','environment','peace','aipac'].includes(k)?'own':'funded')),`${y}: the lobbies funded, the cause groups and the Pro-Israel Lobby their own`);
+  assert.deepEqual(d.years['2020'].trackers.aipac.pacs.map(p=>p.id).sort(),['C00528554','C00710848'],'2020: DMFI PAC and the RJC Victory Fund');
+  assert.deepEqual(d.years['2026'].trackers.aipac.pacs.map(p=>p.id).sort(),['C00528554','C00710848','C00799031','C00935049','C00936724'],'2026: all five of its super PACs spent');
   for(const k of ['union','environment','peace'])for(const y of ['2018','2020','2022','2024','2026'])assert.equal(d.years[y].trackers[k]?.kind,'own',`${y} ${k}`);
   const env=d.years['2026'].trackers.environment;assert.ok(env.for+env.against>60e6&&env.pacs[0].name==='LCV Victory Fund','the LCV Victory Fund spent most');
   assert.equal(d.years['2022'].results,'fec');assert.equal(d.years['2020'].results,'fec');
   assert.ok(['fec','legislators'].includes(d.years['2024'].results),'2024: the FEC\'s results, or who took office in January 2025');
   for(const k of ['aipac','crypto'])assert.equal(d.years['2024'].trackers[k]?.kind,'own',`2024 ${k}: United Democracy Project and Fairshake spent`);
-  const u=d.years['2022'].trackers.aipac;assert.deepEqual(u.supported,{n:9,won:7,open:0});assert.ok(Math.abs(u.for+u.against-26.1e6)<0.2e6,`UDP 2022: ${u.for+u.against}`);
+  // 2022: UDP's $26.1M (9 backed, 7 won), with DMFI PAC's and the RJC Victory Fund's spending since Dec. 3, 2026.
+  const u=d.years['2022'].trackers.aipac,udp=u.pacs.find(p=>p.id==='C00799031');
+  assert.deepEqual(udp.supported,{n:9,won:7,open:0});assert.ok(Math.abs(udp.for+udp.against-26.1e6)<0.2e6,`UDP 2022: ${udp.for+udp.against}`);
+  assert.deepEqual(u.supported,{n:22,won:12,open:0});assert.ok(Math.abs(u.for+u.against-36.2e6)<0.3e6,`all of them, 2022: ${u.for+u.against}`);
   for(const k of ['aipac','crypto','tech'])assert.equal(d.years['2026'].trackers[k]?.kind,'own',`2026 ${k}`);
   for(const k of ['pharma','insurers','oil','defense','wallstreet'])assert.equal(d.years['2026'].trackers[k]?.kind,'funded',`2026 ${k}: the super PACs its companies gave to`);
   assert.ok(d.years['2026'].trackers.oil.gave>40e6,'Big Oil\'s companies and trade groups gave tens of millions');
