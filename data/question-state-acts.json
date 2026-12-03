@@ -2052,6 +2052,486 @@
     "foreign-farmland",
     0
    ]
+  ],
+  "CA-SB54-2017": [
+   [
+    "local-police-ice",
+    1
+   ]
+  ],
+  "CA-SB100-2017": [
+   [
+    "climate-regulations",
+    0
+   ]
+  ],
+  "CA-AB1279-2021": [
+   [
+    "climate-regulations",
+    0
+   ]
+  ],
+  "CA-SB1020-2021": [
+   [
+    "climate-regulations",
+    0
+   ]
+  ],
+  "CA-SB253-2023": [
+   [
+    "climate-regulations",
+    0
+   ]
+  ],
+  "CA-SB1137-2021": [
+   [
+    "climate-regulations",
+    0
+   ]
+  ],
+  "CA-SB1383-2015": [
+   [
+    "climate-regulations",
+    0
+   ]
+  ],
+  "CA-AB1482-2019": [
+   [
+    "rent-control",
+    0
+   ]
+  ],
+  "CA-SB9-2021": [
+   [
+    "dense-housing",
+    0
+   ]
+  ],
+  "CA-SB10-2021": [
+   [
+    "dense-housing",
+    0
+   ]
+  ],
+  "CA-SB35-2017": [
+   [
+    "dense-housing",
+    0
+   ]
+  ],
+  "CA-SB423-2023": [
+   [
+    "dense-housing",
+    0
+   ]
+  ],
+  "CA-AB2011-2021": [
+   [
+    "dense-housing",
+    0
+   ]
+  ],
+  "CA-SB4-2023": [
+   [
+    "dense-housing",
+    0
+   ]
+  ],
+  "CA-SB50-2019": [
+   [
+    "dense-housing",
+    0
+   ]
+  ],
+  "CA-SB827-2017": [
+   [
+    "dense-housing",
+    0
+   ]
+  ],
+  "CA-SB6-2021": [
+   [
+    "dense-housing",
+    0
+   ]
+  ],
+  "CA-AB2097-2021": [
+   [
+    "dense-housing",
+    0
+   ]
+  ],
+  "CA-SCA10-2021": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "CA-AB2223-2021": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "CA-SB1142-2021": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "CA-SB107-2021": [
+   [
+    "minors-transition-care",
+    0
+   ]
+  ],
+  "CA-AB1955-2023": [
+   [
+    "gender-identity-protections",
+    0
+   ]
+  ],
+  "CA-SB3-2015": [
+   [
+    "minimum-wage",
+    0
+   ]
+  ],
+  "CA-AB1228-2023": [
+   [
+    "minimum-wage",
+    0
+   ]
+  ],
+  "CA-AB257-2021": [
+   [
+    "minimum-wage",
+    0
+   ]
+  ],
+  "CA-SB61-2019": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "CA-SB1100-2017": [
+   [
+    "gun-age-21",
+    0
+   ]
+  ],
+  "CA-AB2183-2021": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "CA-AB1-2023": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "CA-SB1047-2023": [
+   [
+    "ai-regulation",
+    0
+   ]
+  ],
+  "CA-AB2655-2023": [
+   [
+    "deepfake-ads",
+    0
+   ]
+  ],
+  "CA-SB27-2019": [
+   [
+    "candidate-tax-returns",
+    0
+   ]
+  ],
+  "CA-AB1400-2021": [
+   [
+    "single-payer",
+    0
+   ]
+  ],
+  "CA-SB562-2017": [
+   [
+    "single-payer",
+    0
+   ]
+  ],
+  "IL-HB2462-2017": [
+   [
+    "equal-pay",
+    0
+   ]
+  ],
+  "IL-HB4163-2017": [
+   [
+    "equal-pay",
+    0
+   ]
+  ],
+  "IL-HB3619-2015": [
+   [
+    "equal-pay",
+    0
+   ]
+  ],
+  "IL-HB1-2013": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "IL-HB218-2015": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "IL-HB3299-2015": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "IL-HB1438-2019": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "IL-SB337-2017": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "IL-SB1657-2017": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "IL-SB1883-2015": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "IL-SB1171-2013": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "IL-HB203-2011": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "IL-HB2354-2017": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "IL-SB10-2013": [
+   [
+    "same-sex-marriage",
+    0
+   ]
+  ],
+  "IL-HB40-2017": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "IL-SB31-2017": [
+   [
+    "local-police-ice",
+    1
+   ]
+  ],
+  "IL-SB81-2017": [
+   [
+    "minimum-wage",
+    0
+   ]
+  ],
+  "IL-SB68-2013": [
+   [
+    "minimum-wage",
+    0
+   ]
+  ],
+  "IL-SB1933-2017": [
+   [
+    "automatic-registration",
+    0
+   ]
+  ],
+  "IL-SB250-2015": [
+   [
+    "automatic-registration",
+    0
+   ]
+  ],
+  "IL-SB1905-2017": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "IL-HB4743-2017": [
+   [
+    "equal-pay",
+    0
+   ]
+  ],
+  "CA-AB1666-2021": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "CA-SB487-2023": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "CA-AB1930-2025": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "CA-AB12-2019": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "CA-SB1200-2017": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "CA-AB2870-2021": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "CA-AB950-2015": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "CA-AB1263-2025": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "CA-AB1673-2015": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "CA-AB1135-2015": [
+   [
+    "assault-weapons",
+    0
+   ]
+  ],
+  "CA-SB880-2015": [
+   [
+    "assault-weapons",
+    0
+   ]
+  ],
+  "CA-AB123-2021": [
+   [
+    "paid-leave",
+    0
+   ]
+  ],
+  "CA-AB575-2023": [
+   [
+    "paid-leave",
+    0
+   ]
+  ],
+  "CA-SB590-2025": [
+   [
+    "paid-leave",
+    0
+   ]
+  ],
+  "CA-AB83-2017": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "CA-AB874-2015": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "CA-AB1577-2021": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "CA-SB583-2021": [
+   [
+    "automatic-registration",
+    0
+   ]
+  ],
+  "CA-AJR11-2019": [
+   [
+    "dreamers-citizenship",
+    0
+   ]
+  ],
+  "CA-SB179-2017": [
+   [
+    "gender-identity-protections",
+    0
+   ]
+  ],
+  "CA-SB1174-2023": [
+   [
+    "voter-id",
+    1
+   ]
+  ],
+  "CA-AB1793-2017": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "CA-AB1706-2021": [
+   [
+    "marijuana",
+    0
+   ]
   ]
  }
 }
