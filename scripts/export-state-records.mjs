@@ -70,7 +70,8 @@ async function datasetBytes(d,{get,cacheDir,log}){
   const file=path.join(cacheDir,`${d.session_id}-${d.dataset_hash}.zip`);
   if(fs.existsSync(file))return fs.readFileSync(file);
   try{const z=await get(`https://api.legiscan.com/?op=getDataset&id=${d.session_id}&access_key=${d.access_key}`);
-    if(z?.dataset?.zip){const bytes=Buffer.from(z.dataset.zip,'base64');fs.mkdirSync(cacheDir,{recursive:true});fs.writeFileSync(file,bytes);return bytes;}}
+    if(z?.dataset?.zip){const bytes=Buffer.from(z.dataset.zip,'base64');fs.mkdirSync(cacheDir,{recursive:true});fs.writeFileSync(file,bytes);return bytes;}
+    log(`  ${d.state||''} ${d.session_name||d.session_id}: LegiScan sent no dataset (${String(z?.alert?.message||z?.status||'no answer').slice(0,120)})`);}
   catch(e){log(`  ${d.state||''} ${d.session_name||d.session_id}: ${e.message}`);}
   return null;
 }
@@ -120,7 +121,12 @@ export async function legiscanVotes(bills,{personId,state,years,get,cacheDir,tes
   let added=0;
   for(const d of list){if(Number(d.year_end||d.year_start)<from||Number(d.year_start)>to)continue;
     const bytes=await datasetBytes({...d,state},{get,cacheDir,log});if(!bytes)continue;
-    for(const b of votedBills(datasetBills(bytes),personId,{state,session:d.session_name||d.session_title||null,year:String(d.year_start),tests})){
+    // How much of this session's roll calls include them (since Dec. 3, 2026): none at all usually means LegiScan lists
+    // them under another person ID in that session, or the dataset has no roll calls.
+    const ds=datasetBills(bytes),voted=votedBills(ds,personId,{state,session:d.session_name||d.session_title||null,year:String(d.year_start),tests});
+    const theirs=[...ds.rolls.values()].filter(rc=>rc.votes?.some(x=>Number(x.people_id)===Number(personId))).length;
+    log(`  ${state} ${d.session_name||d.session_title||d.year_start}: ${ds.rolls.size} roll calls, they voted in ${theirs}; ${voted.length} bills on the issue questions${ds.rolls.size&&!theirs?' (none: check their LegiScan ID for this session)':''}`);
+    for(const b of voted){
       const dup=out.find(x=>same(x,b));if(dup){if(!dup.votes?.length)dup.votes=b.votes;continue;}
       out.push(b);added++;}
   }
@@ -128,11 +134,12 @@ export async function legiscanVotes(bills,{personId,state,years,get,cacheDir,tes
   return out.sort((a,b)=>String(b.date||b.year||'').localeCompare(String(a.date||a.year||''))||a.key.localeCompare(b.key));
 }
 
-export async function exportStateRecords({db,names={},out,today=new Date().toISOString().slice(0,10),fill=null}){
+export async function exportStateRecords({db,names={},out,today=new Date().toISOString().slice(0,10),fill=null,only=null}){
   const rows=db.prepare(`SELECT j.kind,j.subject,r.payload FROM jobs j JOIN records r ON r.run_id=j.published_run WHERE j.kind IN (${KINDS.map(()=>'?').join(',')})`).all(...KINDS);
   const by=new Map();for(const x of rows){let r;try{r=JSON.parse(x.payload);}catch{continue;}(by.get(x.subject)||by.set(x.subject,[]).get(x.subject)).push({kind:x.kind,r});}
   fs.mkdirSync(out,{recursive:true});const written=[];
   for(const [id,list] of [...by].sort()){
+    if(only&&!only.includes(id))continue;
     let bills=mergeBills(list);if(!bills.length)continue;
     const personId=list.find(x=>x.r?.id==='ls-person')?.r?.person??null;
     if(fill)bills=await fill(bills,{id,personId});
@@ -162,9 +169,12 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
       bills=await legiscanFill(bills,{personId,get,cacheDir,log:console.log});
       const st=Object.entries(bills.reduce((m,b)=>(m[b.state]=(m[b.state]||0)+1,m),{})).sort((a,b)=>b[1]-a[1])[0]?.[0];
       if(personId&&st&&years[id])console.log(`  ${id}: their votes on other ${st} bills on the issue questions…`);
+      else if(st&&years[id])console.log(`  ${id}: no LegiScan person ID on file, so their votes on other bills can't be read`);
       return legiscanVotes(bills,{personId,state:st,years:years[id],get,cacheDir,tests,log:console.log});};
   }
-  const written=await exportStateRecords({db:new DatabaseSync(dbFile,{readOnly:true}),names,out,fill});
+  // --only turek,jamesia: just these people (the others' files are left as they are).
+  const only=arg('--only',null)?.split(',').map(x=>x.trim()).filter(Boolean)||null;
+  const written=await exportStateRecords({db:new DatabaseSync(dbFile,{readOnly:true}),names,out,fill,only});
   for(const [id,n] of written)console.log(`  ${id.padEnd(16)} ${n} bills`);
   console.log(`Wrote data/state-records/ (${written.length} people). Commit and push it so the bills can be matched to the questions.`);
 }

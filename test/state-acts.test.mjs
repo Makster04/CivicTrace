@@ -33,6 +33,8 @@ test('the export reads the published records of both feeds into one file a perso
   db.prepare("INSERT INTO records (run_id,id,payload) VALUES (?,?,?)").run('r2','b',JSON.stringify(ls1));
   db.prepare("INSERT INTO records (run_id,id,payload) VALUES (?,?,?)").run('r2','c',JSON.stringify(ls2));
   const out=path.join(dir,'out'),written=await exportStateRecords({db,names:{shah:'Amish Shah'},out,today:'2026-11-26'});
+  // --only: just the people named
+  assert.deepEqual(await exportStateRecords({db,names:{},out:path.join(dir,'only'),today:'2026-11-26',only:['nobody']}),[]);
   assert.deepEqual(written,[['shah',2]]);
   const f=JSON.parse(fs.readFileSync(path.join(out,'shah.json'),'utf8'));
   assert.equal(f.name,'Amish Shah');assert.deepEqual(f.counts,{bills:2,votes:1});
@@ -125,6 +127,11 @@ test('their votes on other bills on the issue questions: deciding votes only, bi
   assert.equal(out.length,2,'HB 40 kept once, SB 1 added');
   assert.equal(out.find(b=>billNumber(b.identifier)==='HB40').role,'sponsor');assert.deepEqual(out.find(b=>billNumber(b.identifier)==='HB40').votes.map(x=>x.option),['yes'],'and gets its vote');
   assert.equal(out.find(b=>b.identifier==='SB 1').votes[0].option,'no');
+  // each session says how many of its roll calls include them, so a session with none stands out (Dec. 3, 2026)
+  const said=[];await legiscanVotes([listed],{personId:77,state:'IL',years:[2019,2022],get,cacheDir:fs.mkdtempSync(path.join(os.tmpdir(),'lv-')),tests,log:m=>said.push(m)});
+  assert.ok(said.some(m=>/IL 101st General Assembly: \d+ roll calls, they voted in [1-9]\d*; 2 bills on the issue questions$/.test(m)),said.join('\n'));
+  const none=[];await legiscanVotes([listed],{personId:999,state:'IL',years:[2019,2022],get,cacheDir:fs.mkdtempSync(path.join(os.tmpdir(),'lv-')),tests,log:m=>none.push(m)});
+  assert.ok(none.some(m=>/they voted in 0; 0 bills on the issue questions \(none: check their LegiScan ID for this session\)/.test(m)),none.join('\n'));
 });
 
 test('a bill tagged once counts for everyone whose record has it (Dec. 2, 2026)',async()=>{
