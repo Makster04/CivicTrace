@@ -90,10 +90,14 @@ test('bmi:why names what a member\'s Big Money Independence grade waits on',asyn
   assert.deepEqual(waitsOn(p,ok,{bulkKinds:kinds,now}),[]);
   assert.deepEqual(waitsOn(p,{people:{}},{bulkKinds:{},now}),['PAC money not sorted by type (FEC bulk files)','annual disclosure not read yet','trade reports never read']);
   const old={people:{x:{netWorth:{assets:[]},tradesUnread:[{}]}},sourceCoverage:{x:{'trades-house':{status:'ready',stale:true,last_success:'2026-10-01T00:00:00Z'}}}};
-  assert.deepEqual(waitsOn(p,old,{bulkKinds:kinds,now}),['a trade report filed on paper']);
+  // a trade report filed on paper no longer holds the grade back (Dec. 3, 2026): what does here is the out-of-date read
+  assert.deepEqual(waitsOn(p,old,{bulkKinds:kinds,now}),['trade reports last read over 14 days ago']);
+  const paper={people:{x:{netWorth:{unreadable:true},tradesUnread:[{filed:'2025-05-01'}]}},sourceCoverage:{x:{'trades-house':{status:'ready',stale:false,last_success:'2026-12-02T00:00:00Z'}}}};
+  assert.deepEqual(waitsOn(p,paper,{bulkKinds:kinds,now}),[],'paper trade and annual reports are noted, not waited on');
   const stale={people:{x:{netWorth:{assets:[]}}},sourceCoverage:{x:{'trades-house':{status:'ready',stale:true,last_success:'2026-10-01T00:00:00Z'}}}};
   assert.deepEqual(waitsOn(p,stale,{bulkKinds:kinds,now}),['trade reports last read over 14 days ago']);
   assert.deepEqual(waitsOn({...p,holdings:{status:'blind-trust'}},{people:{}},{bulkKinds:kinds,now}),['trade reports never read']);
+  assert.deepEqual(waitsOn({...p,pac:0},ok,{bulkKinds:{},now}),[],'no PAC money at all: nothing to sort');
 });
 
 test('coverage:scores says, for each score, whether someone is graded, what was counted and why not',async()=>{

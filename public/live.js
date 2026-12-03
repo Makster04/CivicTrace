@@ -250,12 +250,12 @@ export const RecordLive={
   async disclosure(id,chamber){
     let p,st;try{[p,st]=await Promise.all([profileData(id),status()]);}catch{return null;}
     const kind=chamber==='S'?'trades-senate':'trades-house',sec=p?.sections?.[kind]||null,job=st?.jobs?.find(j=>j.subject===id&&j.kind===kind)||null;
-    const {why,asOf}=tradeCoverage(sec,job,(p?.merged?.tradesUnread||[]).length);
+    const {why,asOf,readable,readWhy,paperFiled}=tradeCoverage(sec,job,p?.merged?.tradesUnread||[]);
     const official=(p?.merged?.trades||[]).filter(t=>t.official);
     const part=k=>p?.sections?.[k]||null;
     return {netWorth:p?.sections?.['net-worth-house']||p?.sections?.['net-worth-senate']||null,sizes:p?.sections?.['donor-sizes']||null,
       money:{history:part('campaign-history'),pacs:part('pac-history'),efile:part('pac-efile'),states:part('donor-states'),jfc:part('joint-fundraising'),industry:part('industry-gifts')},
-      trades:{rows:official,covered:!why,why,asOf,checkedAt:sec?.checkedAt||null}};
+      trades:{rows:official,covered:!why,why,asOf,readable,readWhy,paperFiled,checkedAt:sec?.checkedAt||null}};
   },
   async netWorthStatus(id){const s=await status();return s.jobs.find(j=>j.subject===id&&/^net-worth-/.test(j.kind))||null;},
   async standalone(host,id){

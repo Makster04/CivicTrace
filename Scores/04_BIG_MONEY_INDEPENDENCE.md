@@ -51,6 +51,8 @@ Each part adds or takes off percentage points, so the score is a percentage to o
 
 **Needs:** this cycle's FEC report, PAC money sorted by type (the reviewed PAC lines must cover at least 80% of the cycle's PAC money, or the FEC's bulk files give the whole cycle's money by type, with a total within 80–120% of the campaign's; otherwise the PAC part waits, since Nov. 20, 2026, rather than spread a few reports' mix over the whole cycle), and their disclosure read: holdings and trades for a member of Congress, their candidate financial report for anyone else. A president isn't graded.
 
+**Reports filed on paper (since Dec. 3, 2026):** a scanned report the refresh can't read no longer holds the grade back. A stock trade report filed on paper this cycle is left out and noted under Stock Trading (one filed before the cycle began can't hold its trades, so it isn't mentioned). An annual report filed on paper leaves Stocks Owned out, noted, and the "Holds no individual stocks" bonus isn't given. Until then, a paper report held back 182 members' grades (trade reports) and 37 members' (annual reports), some on both. The Ethics Record's trade parts still wait for every report.
+
 **Shown at most 100%:** IntegrityIndex.us's final score has no upper cap, but a grade here is a percentage, so a House member with every bonus and pledge (up to 107 since the No lobby money bonus) shows 100%.
 
 ## THINGS STILL NOT ADDED, UPDATED, OR CALCULATED YET

@@ -117,13 +117,14 @@ test('No lobby money (Nov. 26, 2026): +5 for nothing from any tracked lobby, apa
   assert.ok(!p.bonusItems.some(x=>/pledge/i.test(x.label)));assert.equal(p.parts.find(x=>x.key==='pledges').points,1);
 });
 
+const cov=r=>({covered:r.covered,why:r.why,asOf:r.asOf});
 test('trade reports read in full count for two weeks while the daily re-read waits its turn, runs or fails (Nov. 19, 2026)',()=>{
   const now=Date.parse('2026-11-19T12:00:00Z'),sec={rows:[]};
-  assert.deepEqual(tradeCoverage(sec,{status:'ready',stale:false},0,now),{covered:true,why:null,asOf:null},'current');
-  assert.deepEqual(tradeCoverage(sec,{status:'pending',stale:true,last_success:'2026-11-16T08:00:00Z'},0,now),{covered:true,why:null,asOf:'2026-11-16'},'three days old, waiting to be read again');
+  assert.deepEqual(cov(tradeCoverage(sec,{status:'ready',stale:false},0,now)),{covered:true,why:null,asOf:null},'current');
+  assert.deepEqual(cov(tradeCoverage(sec,{status:'pending',stale:true,last_success:'2026-11-16T08:00:00Z'},0,now)),{covered:true,why:null,asOf:'2026-11-16'},'three days old, waiting to be read again');
   assert.equal(tradeCoverage(sec,{status:'error',stale:true,last_success:'2026-11-10T08:00:00Z',error:'eFD refused'},0,now).asOf,'2026-11-10','a failed re-read keeps the last full read');
   assert.equal(TRADES_FRESH_DAYS,14);
-  assert.deepEqual(tradeCoverage(sec,{status:'pending',stale:true,last_success:'2026-11-01T08:00:00Z'},0,now),{covered:false,why:'Their trade reports were last read in full on Nov. 1, 2026, over 14 days ago; they\'re waiting to be read again',asOf:null});
+  assert.deepEqual(cov(tradeCoverage(sec,{status:'pending',stale:true,last_success:'2026-11-01T08:00:00Z'},0,now)),{covered:false,why:'Their trade reports were last read in full on Nov. 1, 2026, over 14 days ago; they\'re waiting to be read again',asOf:null});
   assert.match(tradeCoverage(sec,{status:'error',stale:true,last_success:'2026-11-01T08:00:00Z',error:'eFD refused'},0,now).why,/eFD refused/);
   assert.match(tradeCoverage(null,null,0,now).why,/haven't been read yet/);
   assert.match(tradeCoverage({more:true},{status:'ready',stale:false},0,now).why,/older trade reports/,'a read that isn\'t complete never counts');
@@ -207,4 +208,38 @@ test('each score asks its question in everyday words, with what it\'s built from
   assert.match(by.unbought.q,/^Are they bought and paid for by special interests/);
   assert.match(by.aboveboard.q,/^Part of the swamp\?/);assert.match(by.aboveboard.q2,/Red flags, not proof of wrongdoing\.$/);
   assert.match(by.peoplefirst.q,/^Main Street or Wall Street\?/);
+});
+
+test('Big Money Independence counts the trade reports it can read; one filed on paper this cycle is noted, an older one ignored',()=>{
+  const now=Date.parse('2026-12-03T12:00:00Z'),job={status:'ready',stale:false};
+  const paper=tradeCoverage({},job,[{filed:'2025-06-02'},{filed:'2019-03-01'}],now);
+  // the Ethics Record's trade parts still wait for every report; Big Money Independence needs only the readable ones
+  assert.equal(paper.covered,false);assert.match(paper.why,/2 trade reports were filed on paper/);
+  assert.equal(paper.readable,true);assert.deepEqual(paper.paperFiled,['2025-06-02','2019-03-01']);
+  const t=tradesIn({...trades,covered:false,why:paper.why,readable:true,paperFiled:paper.paperFiled},'2025-01-01','2026-10-14');
+  assert.equal(t.count,10);assert.equal(t.paper,1,'the 2019 report can\'t hold this cycle\'s trades');
+  const u=unbought(member,{sizes,pacRows:[{kind:'corporate',amount:300_000},{kind:'labor',amount:100_000}],snapshot,pledges:[],
+    trades:{...trades,covered:false,why:paper.why,readable:true,paperFiled:paper.paperFiled}});
+  assert.ok(Number.isFinite(u.pct));
+  assert.match(u.parts.find(p=>p.key==='trades').note,/10 trades in this period; 1 trade report was filed on paper this cycle and wasn't read/);
+  // only old paper reports: nothing to note
+  assert.equal(tradesIn({...trades,covered:false,readable:true,paperFiled:['2019-03-01']},'2025-01-01','2026-10-14').paper,0);
+  // a paper report while the rest aren't read (or are out of date) still waits, for the reason that holds it back
+  const stale=tradeCoverage({},{status:'ready',stale:true,last_success:'2026-10-01T00:00:00Z'},[{filed:'2025-06-02'}],now);
+  assert.equal(stale.readable,false);assert.match(stale.readWhy,/over 14 days ago/);
+  assert.equal(tradesIn({rows:[],covered:false,why:stale.why,readable:false,readWhy:stale.readWhy},'2025-01-01').count,null);
+  assert.match(tradesIn({rows:[],covered:false,why:stale.why,readable:false,readWhy:stale.readWhy},'2025-01-01').why,/over 14 days ago/);
+});
+
+test('Big Money Independence leaves Stocks Owned out when the annual report was filed on paper, and says so',()=>{
+  const paperReport={year:2025,url:'https://disclosures-clerk.house.gov/p.pdf',unreadable:true};
+  assert.match(stockHoldings(paperReport).why,/filed on paper/);
+  const u=unbought(member,{sizes,pacRows:[{kind:'corporate',amount:300_000},{kind:'labor',amount:100_000}],snapshot:paperReport,trades,pledges:[]});
+  const full=unbought(member,{sizes,pacRows:[{kind:'corporate',amount:300_000},{kind:'labor',amount:100_000}],snapshot,trades,pledges:[]});
+  assert.ok(Number.isFinite(u.pct));
+  const st=u.parts.find(p=>p.key==='stocks');assert.equal(st.points,null);assert.match(st.note,/^Left out: their latest annual report was filed on paper/);
+  assert.equal(u.bonusItems.find(b=>b.label==='Holds no individual stocks').status,'waiting','the no-stocks bonus isn\'t given');
+  assert.equal(Math.round((u.raw-full.raw)*10)/10,7.5,'only the Stocks Owned penalty is left out');
+  // not read at all is still waited for
+  assert.equal(unbought(member,{sizes,pacRows:[{kind:'corporate',amount:300_000}],snapshot:null,trades,pledges:[]}).pct,null);
 });

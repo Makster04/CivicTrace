@@ -238,7 +238,10 @@ export function unboughtPledges(person,billIndex=[]){
 // report (funds, bonds, property and cash left out). null with the reason when the report can't be read for this.
 export function stockHoldings(snapshot,holdings){
   if(holdings?.status==='blind-trust')return {value:0,blindTrust:true,count:0,why:null};
-  if(!snapshot||snapshot.unreadable||!Array.isArray(snapshot.assets))return {value:null,why:'Their latest annual financial disclosure hasn\'t been read yet'};
+  // A report filed on paper (a scanned image the refresh can't read): Big Money Independence leaves Stocks Owned out and
+  // says so (since Dec. 3, 2026; until then the grade waited for it).
+  if(snapshot?.unreadable)return {value:null,unreadable:true,year:snapshot.year||null,url:snapshot.url||null,why:'Their latest annual report was filed on paper and can\'t be read automatically'};
+  if(!snapshot||!Array.isArray(snapshot.assets))return {value:null,why:'Their latest annual financial disclosure hasn\'t been read yet'};
   const stocks=snapshot.assets.filter(a=>assetKind(a)==='stock');
   const values=stocks.map(a=>/over|or more/i.test(String(a.value||''))?null:amountMid(a.value));
   if(values.some(v=>v==null))return {value:null,count:stocks.length,why:'A stock on their annual report has an open-ended or unreadable value'};
@@ -252,10 +255,19 @@ export function stockHoldings(snapshot,holdings){
 // local server stopped overnight, put most members' Trade Penalty back to waiting.) Reports are due 45 days after a
 // trade, so a read under two weeks old misses little.
 export const TRADES_FRESH_DAYS=14;
+// unread: the reports filed on paper, a list ({filed}) or how many. readable and readWhy: whether everything but those is
+// read, which is what Big Money Independence needs (since Dec. 3, 2026: it counts the readable reports and notes the
+// paper ones filed this cycle; paperFiled: their filing days); covered and why: whether all of them are, as the Ethics
+// Record's trade parts still need.
 export function tradeCoverage(sec,job,unread=0,now=Date.now()){
+  const list=Array.isArray(unread)?unread:null,paper=list?list.length:Number(unread)||0,paperFiled=list?list.map(u=>u?.filed||null):Array(paper).fill(null);
+  const read=readCoverage(sec,job,now),out={...read,readable:read.covered,readWhy:read.why,paper,paperFiled};
+  if(paper&&sec&&!sec.more)return {...out,covered:false,why:`${paper} trade report${paper===1?' was':'s were'} filed on paper and can't be read automatically`,asOf:null};
+  return out;
+}
+function readCoverage(sec,job,now){
   if(!sec)return {covered:false,why:'Their stock trade reports haven\'t been read yet',asOf:null};
   if(sec.more)return {covered:false,why:'Their older trade reports are still being read',asOf:null};
-  if(unread)return {covered:false,why:`${unread} trade report${unread===1?' was':'s were'} filed on paper and can't be read automatically`,asOf:null};
   if(job&&job.status==='ready'&&!job.stale)return {covered:true,why:null,asOf:null};
   const last=Date.parse(job?.last_success||'');
   if(Number.isFinite(last)&&now-last<=TRADES_FRESH_DAYS*864e5)return {covered:true,why:null,asOf:new Date(last).toISOString().slice(0,10)};
@@ -265,11 +277,14 @@ const MONTHS=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','
 const shortDay=d=>{const [y,m,dd]=String(d).split('-').map(Number);return `${MONTHS[m-1]} ${dd}, ${y}`;};
 // Their trades over the campaign's reporting period, from the official trade reports read so far.
 // trades: {rows, covered, why, asOf}; a trade's value is the midpoint of its disclosed range.
+// trades: {rows, covered, why, readable, readWhy, paperFiled} (tradeCoverage). paper: the reports filed on paper since
+// the period began (one filed before it can't hold its trades; a report with no filing day counts), noted, not waited on.
 export function tradesIn(trades,start,end){
-  if(!trades?.covered)return {count:null,value:null,why:trades?.why||'Their stock trade reports haven\'t been read yet'};
+  if(!trades?.covered&&!trades?.readable)return {count:null,value:null,why:trades?.readWhy||trades?.why||'Their stock trade reports haven\'t been read yet'};
+  const paper=trades.covered?0:(trades.paperFiled||[]).filter(f=>!f||!start||String(f)>=start).length;
   const rows=(trades.rows||[]).filter(t=>isDay(t.traded)&&(!start||t.traded>=start)&&(!end||t.traded<=end));
   const mid=t=>Number.isFinite(t.low)?(t.low+(Number.isFinite(t.high)?t.high:t.low))/2:amountMid(t.amount);
-  return {count:rows.length,value:rows.reduce((n,t)=>n+(mid(t)||0),0),rows,why:null,asOf:trades.asOf||null};
+  return {count:rows.length,value:rows.reduce((n,t)=>n+(mid(t)||0),0),rows,why:null,asOf:trades.asOf||null,paper};
 }
 // sizes: the FEC's gift sizes for the cycle (public/donor-sizes.js); pacRows: [{kind, amount}] from the itemized PAC lines
 // with their FEC types; earmarks: [{group, amount}] gifts routed through conduit groups; snapshot: the latest annual
@@ -350,7 +365,7 @@ export function unbought(person,{sizes=null,pacRows=null,earmarks=[],snapshot=nu
   const earmarkRaw=earmarked*UNBOUGHT.earmark,earmark=Math.min(UNBOUGHT.earmarkMax,earmarkRaw);
   // The disclosure: holdings and trades. Without them the grade waits; the stock terms are never dropped.
   const held=stockHoldings(snapshot,person?.holdings),traded=inCongress?tradesIn(trades,c.start,c.end):{count:0,value:0,rows:[],notRequired:true,why:null};
-  const disclosed=held.value!=null&&traded.count!=null;
+  const disclosed=(held.value!=null||!!held.unreadable)&&traded.count!=null;
   needs[1][1]=disclosed;
   const stocks=held.value==null?null:held.blindTrust?0:UNBOUGHT.stocks.max*(hill(held.value,UNBOUGHT.stocks.midpoint)||0);
   const tradePts=traded.count==null?null:UNBOUGHT.trades.countMax*(hill(traded.count,UNBOUGHT.trades.countMidpoint)||0)+UNBOUGHT.trades.valueMax*(hill(traded.value,UNBOUGHT.trades.valueMidpoint)||0);
@@ -365,7 +380,7 @@ export function unbought(person,{sizes=null,pacRows=null,earmarks=[],snapshot=nu
     {label:'No lobby money',group:'money',max:UNBOUGHT.bonus.noLobby,status:!lobby||lobby.status==='waiting'?'waiting':lobby.status==='took'?'no':'yes',
       why:!lobby||lobby.status==='waiting'?'not every lobby tracker read yet':lobby.status==='took'?`$${Math.round(lobby.total).toLocaleString('en-US')} from ${lobby.took.map(x=>`the ${x.name}`).join(', ')} this cycle`:'none from any tracked lobby this cycle'},
     {label:'Holds no individual stocks',max:UNBOUGHT.bonus.noStocks,status:held.value==null?'waiting':!held.blindTrust&&held.count===0?'yes':'no',
-      why:held.value==null?'their annual disclosure isn\'t read yet':held.blindTrust?'holdings are in a blind trust':held.count===0?'none on their latest report':`${held.count} on their latest report`}];
+      why:held.unreadable?'their latest annual report can\'t be read automatically (filed on paper)':held.value==null?'their annual disclosure isn\'t read yet':held.blindTrust?'holdings are in a blind trust':held.count===0?'none on their latest report':`${held.count} on their latest report`}];
   for(const b of bonusItems)b.points=b.status==='yes'?b.max:0;
   const bonus=bonusItems.reduce((t,b)=>t+b.points,0);
   const pledgeItems=pl.map(p=>({...p,status:p.points?'yes':'no',why:p.via==='pledge'?'signed the pledge':p.via==='bill'?`${p.how||'cosponsored'} ${p.title||p.bill}`:p.via==='broken'?'pledge reviewed as broken, and no bill':'no pledge or (co)sponsored bill on file'}));
@@ -376,15 +391,15 @@ export function unbought(person,{sizes=null,pacRows=null,earmarks=[],snapshot=nu
     {key:'pac',label:'PAC Money by Type',points:pac==null?null:-round1(pac),note:thin?thinWhy:!pacKnown?'Their PAC money isn\'t sorted by type yet':`${pacTotal?`$${Math.round(pacTotal).toLocaleString('en-US')} from PACs, by type`:'No PAC money'}`,by:pacBy},
     {key:'reliance',label:'Share from PACs',points:-round1(reliance),note:`${(share(pacTotal)*100).toFixed(1)}% of receipts from PACs`},
     {key:'earmarks',label:'Bundled Donations',points:-round1(earmark),floor:!earmarksComplete,note:`${earmarksComplete?'':'At least '}$${Math.round(earmarked).toLocaleString('en-US')} in gifts routed through groups${earmarksComplete?' (every group the FEC shows forwarding gifts to them)':' found so far: not every group has been searched, so the penalty can only grow'}${earmarkRaw>earmark?`; capped at ${UNBOUGHT.earmarkMax} points (it would be ${round1(earmarkRaw)})`:''}`},
-    {key:'stocks',label:'Stocks Owned',points:stocks==null?null:-round1(stocks),note:held.blindTrust?'In a qualified blind trust: no penalty':held.value==null?held.why:`$${Math.round(held.value).toLocaleString('en-US')} in ${held.count} individual stock${held.count===1?'':'s'}`},
-    {key:'trades',label:'Stock Trading',points:tradePts==null?null:tradePts?-round1(tradePts):0,note:traded.notRequired?'Not in Congress, so no stock trade reports are filed: none counted':traded.count==null?traded.why:`${traded.count} trade${traded.count===1?'':'s'} in this period${traded.asOf?` (their trade reports as read on ${shortDay(traded.asOf)})`:''}`},
+    {key:'stocks',label:'Stocks Owned',points:stocks==null?null:-round1(stocks),note:held.blindTrust?'In a qualified blind trust: no penalty':held.unreadable?`Left out: ${held.why.replace(/^Their/,'their')}`:held.value==null?held.why:`$${Math.round(held.value).toLocaleString('en-US')} in ${held.count} individual stock${held.count===1?'':'s'}`},
+    {key:'trades',label:'Stock Trading',points:tradePts==null?null:tradePts?-round1(tradePts):0,note:traded.notRequired?'Not in Congress, so no stock trade reports are filed: none counted':traded.count==null?traded.why:`${traded.count} trade${traded.count===1?'':'s'} in this period${traded.asOf?` (their trade reports as read on ${shortDay(traded.asOf)})`:''}${traded.paper?`; ${traded.paper} trade report${traded.paper===1?' was':'s were'} filed on paper this cycle and ${traded.paper===1?'wasn\'t':'weren\'t'} read, so any trades on ${traded.paper===1?'it':'them'} aren't counted`:''}`},
     {key:'bonuses',label:'Independence Bonuses',points:bonus,note:list(bonusItems),items:bonusItems},
     {key:'pledges',label:'Reform Pledges',points:pledgePts,note:list(pledgeItems),items:pledgeItems},
   ];
   const raw=UNBOUGHT.base+donor-(pac||0)-reliance-earmark-(stocks||0)-(tradePts||0)+bonus+pledgePts;
   const base={parts,needs,pacBy,held,traded,bonusItems,pledgeItems};
   if(!pacKnown)return {...base,pct:null,raw:null,why:thinWhy||'Their PAC money hasn\'t been sorted by type yet'};
-  if(!disclosed)return {...base,pct:null,raw:null,why:held.value==null?held.why:traded.why};
+  if(!disclosed)return {...base,pct:null,raw:null,why:held.value==null&&!held.unreadable?held.why:traded.why};
   const pct=Math.min(UNBOUGHT.ceiling,Math.max(0,round1(raw)));
   return {...base,pct,letter:letter(pct),raw,capped:raw>UNBOUGHT.ceiling,why:null};
 }
