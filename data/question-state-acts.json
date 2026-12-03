@@ -2958,6 +2958,366 @@
     "marijuana",
     0
    ]
+  ],
+  "MN-SF2849-2017": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "MN-HF809-2017": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "MN-HF812-2017": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "MN-SF2379-2019": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "MN-SF3279-2018": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "MN-HF3100-2019": [
+   [
+    "drug-prices",
+    0
+   ]
+  ],
+  "MN-SF14-2019": [
+   [
+    "drug-prices",
+    0
+   ]
+  ],
+  "MN-SF17-2020": [
+   [
+    "drug-prices",
+    0
+   ]
+  ],
+  "MN-SF1518-2019": [
+   [
+    "drug-prices",
+    0
+   ]
+  ],
+  "MN-SF1189-2019": [
+   [
+    "automatic-registration",
+    0
+   ]
+  ],
+  "MD-HB1479-2026": [
+   [
+    "minimum-wage",
+    0
+   ]
+  ],
+  "MD-HB1205-2026": [
+   [
+    "minimum-wage",
+    0
+   ]
+  ],
+  "MD-HB549-2023": [
+   [
+    "minimum-wage",
+    0
+   ]
+  ],
+  "MD-HB141-2026": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "MD-HB106-2026": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "MD-SB6-2026": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "MD-HB1108-2026": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "MD-HB388-2026": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "MD-HB444-2026": [
+   [
+    "local-police-ice",
+    1
+   ]
+  ],
+  "MD-HB1222-2025": [
+   [
+    "local-police-ice",
+    1
+   ]
+  ],
+  "MD-HB930-2025": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "MD-SB848-2025": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "MD-HB1397-2024": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "MD-SB975-2024": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "MD-SB532-2026": [
+   [
+    "contraception",
+    0
+   ]
+  ],
+  "MD-HB1076-2026": [
+   [
+    "contraception",
+    0
+   ]
+  ],
+  "MD-HB1171-2024": [
+   [
+    "contraception",
+    0
+   ]
+  ],
+  "MD-SB944-2024": [
+   [
+    "contraception",
+    0
+   ]
+  ],
+  "MD-SB527-2024": [
+   [
+    "contraception",
+    0
+   ]
+  ],
+  "PA-HB670-2026": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "PA-HB1285-2025": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "PA-HB2005-2026": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "PA-HB1801-2025": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "PA-HB23-2025": [
+   [
+    "minimum-wage",
+    0
+   ]
+  ],
+  "PA-HB2312-2026": [
+   [
+    "minimum-wage",
+    0
+   ]
+  ],
+  "PA-HB1200-2025": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "PA-HB2254-2025": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "PA-HB2808-2026": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "PA-HB200-2026": [
+   [
+    "paid-leave",
+    0
+   ]
+  ],
+  "PA-HB1140-2025": [
+   [
+    "contraception",
+    0
+   ]
+  ],
+  "NC-H470-2021": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "NC-S808-2019": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "NC-H576-2021": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "NC-H929-2021": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "NC-S359-2019": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "NC-H370-2019": [
+   [
+    "local-police-ice",
+    0
+   ]
+  ],
+  "UT-HB461-2012": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "UT-HB12-2010": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "UT-HB462-2010": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "UT-HB98-2012": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "UT-HB184-2010": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "UT-SB51-2012": [
+   [
+    "gender-identity-protections",
+    0
+   ]
+  ],
+  "UT-HJR12-2010": [
+   [
+    "climate-regulations",
+    1
+   ]
+  ],
+  "UT-HJR19-2011": [
+   [
+    "climate-regulations",
+    1
+   ]
+  ],
+  "NY-A9220-2026": [
+   [
+    "rent-control",
+    0
+   ]
+  ],
+  "NY-A7729-2026": [
+   [
+    "rent-control",
+    0
+   ]
+  ],
+  "NY-A8768-2026": [
+   [
+    "rent-control",
+    0
+   ]
+  ],
+  "NY-A6423-2025": [
+   [
+    "rent-control",
+    0
+   ]
+  ],
+  "NY-A4877-2026": [
+   [
+    "rent-control",
+    0
+   ]
+  ],
+  "NY-A8084-2026": [
+   [
+    "rent-control",
+    0
+   ]
   ]
  }
 }
