@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "hickenlooper",
  "name": "John W. Hickenlooper",
- "built": "2026-12-01",
+ "built": "2026-12-02",
  "sites": [
   "https://hickenlooper.com/"
  ],
@@ -214,30 +214,6 @@
     }
    ],
    "posts": [
-    {
-     "date": "2026-10-13",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3mxryfxagfc2a",
-     "text": "Ukrainians have shown extraordinary courage in the face of Russian aggression. \n\nTrump’s response? A diesel deal with Putin and threatening the temporary protected status of 100,000 Ukrainians we welcomed to safety here in the United States.\n\n(1/2)"
-    },
-    {
-     "date": "2026-10-13",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3mxs7bhwjls2a",
-     "text": "Every day Trump’s illegal war in Iran drags on: billions more of your tax dollars burned, servicemembers in harm’s way, and prices rising on everything from diesel to groceries.\n\nThis war needs to end. Full stop."
-    },
-    {
-     "date": "2026-10-14",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3mxu2zjlhx22q",
-     "text": "American families can’t afford Trump’s economy. It’s never ending, higher prices on everything from gas to groceries to health care. \n\nEnd the war. End the tariffs. End the corruption. Get back to lowering costs for working people. www.nytimes.com/live/2026/10..."
-    },
-    {
-     "date": "2026-10-14",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3mxui2sw6fk2q",
-     "text": "While President Trump is focused on ballrooms, bombs, and billionaires, here’s what we’re doing to make life more affordable for Coloradans:"
-    },
     {
      "date": "2026-10-16",
      "source": "bluesky",
