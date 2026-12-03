@@ -36,8 +36,13 @@ export const TRACKERS=[
   // the Republican Jewish Coalition's (approved), and those named for supporting Israel. Not J Street's (approved
   // 2026-11-14: it often backs candidates AIPAC works against), and not those that don't say so (checked 2026-11-14:
   // the Maryland Association for Concerned Citizens PAC, Mid Manhattan PAC, NATPAC 1947).
+  // Its super PACs (approved 2026-12-03): AIPAC's United Democracy Project; DMFI PAC and the RJC Victory Fund, the
+  // independent spending of two groups already in it (Democratic Majority for Israel, the Republican Jewish Coalition);
+  // and the super PACs United Democracy Project funded in 2026, Elect Chicago Women ($3.5M of its $11.3M) and Affordable
+  // Chicago Now ($1.2M of its $4.5M), from the FEC's committee-to-committee records. Not Chicago Progressive Partnership
+  // (none of its money traces to a pro-Israel group) or Our Heritage Matters (no report of who funds it yet).
   {key:'aipac',icon:'🇮🇱🎁',emoji:'🇮🇱',name:'Pro-Israel Lobby',card:'Pro-Israel',long:'Pro-Israel Lobby (AIPAC and other pro-Israel PACs)',
-    about:'AIPAC and the PACs that say they exist to support Israel or the U.S.–Israel relationship (NORPAC, JACPAC, To Protect Our Heritage PAC, U.S. Israel PAC, CityPAC, DMFI PAC, the Republican Jewish Coalition\'s PAC and others named for Israel): their PACs\' checks, the gifts AIPAC, NORPAC, JACPAC and the RJC collect from donors and pass on to campaigns, the named donors\' own checks (Miriam and Sheldon Adelson, and the 20 people who gave AIPAC\'s super PAC $1 million or more), and that super PAC, United Democracy Project. J Street isn\'t included.',
+    about:'AIPAC and the PACs that say they exist to support Israel or the U.S.–Israel relationship (NORPAC, JACPAC, To Protect Our Heritage PAC, U.S. Israel PAC, CityPAC, DMFI PAC, the Republican Jewish Coalition\'s PAC and others named for Israel): their PACs\' checks, the gifts AIPAC, NORPAC, JACPAC and the RJC collect from donors and pass on to campaigns, the named donors\' own checks (Miriam and Sheldon Adelson, and the 20 people who gave AIPAC\'s super PAC $1 million or more), and the super PACs: United Democracy Project, DMFI PAC, the RJC Victory Fund, and Elect Chicago Women and Affordable Chicago Now, which United Democracy Project helped fund. J Street isn\'t included.',
     // (by ID where the committee is on file; U.S. Israel PAC, CityPAC and the PACs named for Israel by their FEC names)
     pacIds:['C00797670','C00247403','C00139659','C00135541','C00710848','C00345132'],
     patterns:['^AMERICAN ISRAEL PUBLIC AFFAIRS','^AIPAC\\b','^NORPAC\\b','^JOINT ACTION COMMITTEE FOR POLITICAL AFFAIRS','\\bJACPAC\\b','^TO PROTECT OUR HERITAGE','^U\\.? ?S\\.? ISRAEL PAC|\\bUSI PAC\\b','^CITYPAC\\b','^DMFI PAC|DEMOCRATIC MAJORITY FOR ISRAEL','REPUBLICAN JEWISH COALITION','FRIENDS OF ISRAEL','^AMERICAN PRO-ISRAEL PAC','^PRO-ISRAEL AMERICA','DEFENDERS OF ISRAEL','U\\.?S\\.? ISRAEL FRIENDSHIP','CHRISTIANS FOR ISRAEL','DEMOCRATS FOR ISRAEL'].map(P),
@@ -71,7 +76,8 @@ export const TRACKERS=[
       {key:'plevy',name:'Paul Levy',search:'LEVY, PAUL',last:'LEVY',first:['PAUL'],states:[],employers:['JLL']},
       {key:'trubin',name:'Tony Rubin',search:'RUBIN, TONY',last:'RUBIN',first:['TONY','ANTHONY'],states:['CA'],cities:['LOS ANGELES'],occupations:['INVESTOR']}],
     pacsLabel:'the pro-Israel PACs',routedLabel:'AIPAC, NORPAC, JACPAC and the RJC',
-    superPacs:['United Democracy Project'],superPacLine:true,industries:[],
+    superPacs:['United Democracy Project','DMFI PAC','RJC Victory Fund','Elect Chicago Women','Affordable Chicago Now'],
+    superPacIds:['C00799031','C00710848','C00528554','C00936724','C00935049'],superPacLine:true,industries:[],
     companies:[],groups:['AIPAC PAC','NORPAC','JACPAC','To Protect Our Heritage PAC','U.S. Israel PAC (USI PAC)','CityPAC','DMFI PAC','Republican Jewish Coalition PAC']},
   {key:'pharma',icon:'💊🎁',emoji:'💊',name:'Big Pharma',long:'Big Pharma (drugmakers)',
     about:'Drugmakers and their trade groups. Medical device makers, distributors, hospitals and drugstore chains aren\'t included. The health insurers and the pharmacy benefit managers they own are their own tracker (split off Nov. 18, 2026), since they often lobby against drugmakers on drug prices.',
