@@ -52,7 +52,10 @@ test('a bill title names a question by its search phrases; what they did gives t
 
 test('only votes that decide the bill count, as in Congress (Dec. 2, 2026)',()=>{
   for(const m of ['Enactment RC #343','passage','Read 3rd time RV#12','Senate Third Reading: Passed Roll Call # 4','Third Reading in House','FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION',
-    'Assembly Final Passage','House concurs in Senate amendment(s) RV#9','House: Senate Amendments Concur','Override Veto','Passage: House Vote 12',''])assert.ok(decidesBill(m),m);
+    'Assembly Final Passage','House concurs in Senate amendment(s) RV#9','House: Senate Amendments Concur','Override Veto','Passage: House Vote 12','',
+    // Iowa's journal wording (Dec. 3, 2026)
+    'Shall the bill pass?','Shall the bill as amended pass?','House: Shall the bill, as amended by the Senate, pass?','Shall the joint resolution pass?'])assert.ok(decidesBill(m),m);
+  for(const m of ['Shall amendment H-1234 be adopted?','Shall the bill be referred to committee?','Shall the motion to reconsider the vote by which the bill passed prevail?'])assert.ok(!decidesBill(m),m);
   for(const m of ['Indefinitely Postpone RC #560','Table Until Later RC #559','Ruling RC #558','Amendment fails of adoption RV#3','Amended RV#4','Recede And Concur RC #245',
     "Accept Maj Otp-a Rpt",'Do pass as amended, but first amend','House: Committee of the Whole Amd (h.1)','Reported Favorably With Substitute S-1','Placed on suspense file','Second Reading'])assert.ok(!decidesBill(m),m);
   const b={state:'ME',identifier:'LD 2238',year:'2023',title:'Require a waiting period for certain firearm purchases',role:'cosponsor',date:'2024-01-02',url:'u',

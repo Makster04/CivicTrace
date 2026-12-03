@@ -97,14 +97,19 @@ export async function legiscanFill(bills,{personId,get,cacheDir,log=()=>{}}){
 // roll call where they voted yes or no on a bill whose title names an issue question (billQuestions), counting only
 // the votes that decide the bill (decidesBill: passage, third reading, enactment, concurring, a veto override).
 // Without them a record shows only the bills they backed, never the ones they voted down.
-export function votedBills(ds,personId,{state,session,year,tests}){
+// stats (optional) gets how many bills on the questions they voted on at all, and the wording of the motions left out as
+// not deciding the bill, so a session where few votes count can be checked (since Dec. 3, 2026).
+export function votedBills(ds,personId,{state,session,year,tests,stats=null}){
   const out=[];
   for(const b of ds.bills.values()){
-    const title=b.title||b.description||'';if(!billQuestions(title,tests).length)continue;
-    const votes=[];
+    // LegiScan's short title, or its full description, whichever names the topic
+    const title=b.title||b.description||'';if(!billQuestions(`${b.title||''} ${b.description||''}`,tests).length)continue;
+    const votes=[];let any=false;
     for(const v of b.votes||[]){const rc=ds.rolls.get(Number(v.roll_call_id)),mine=rc?.votes?.find(x=>Number(x.people_id)===Number(personId));if(!mine)continue;
-      const option=VOTE_TEXT[String(mine.vote_text||'').toLowerCase()],motion=String(rc.desc||v.desc||'').slice(0,200);
-      if(option&&decidesBill(motion))votes.push({date:rc.date||v.date||null,motion,option,result:rc.passed===1?'pass':rc.passed===0?'fail':null});}
+      const option=VOTE_TEXT[String(mine.vote_text||'').toLowerCase()],motion=String(rc.desc||v.desc||'').slice(0,200);any=true;
+      if(option&&decidesBill(motion))votes.push({date:rc.date||v.date||null,motion,option,result:rc.passed===1?'pass':rc.passed===0?'fail':null});
+      else if(option&&stats){const k=motion.replace(/\d+/g,'#').slice(0,70);stats.left.set(k,(stats.left.get(k)||0)+1);}}
+    if(any&&stats)stats.topic++;
     if(!votes.length)continue;
     const bill={state,session,year,identifier:plainNumber(b.bill_number||b.number),title,role:null,date:votes.map(v=>v.date).filter(Boolean).sort().at(-1)||null,url:b.state_link||b.url||null,source:'LegiScan',votes};
     bill.key=stateBillKey(bill);out.push(bill);
@@ -123,9 +128,12 @@ export async function legiscanVotes(bills,{personId,state,years,get,cacheDir,tes
     const bytes=await datasetBytes({...d,state},{get,cacheDir,log});if(!bytes)continue;
     // How much of this session's roll calls include them (since Dec. 3, 2026): none at all usually means LegiScan lists
     // them under another person ID in that session, or the dataset has no roll calls.
-    const ds=datasetBills(bytes),voted=votedBills(ds,personId,{state,session:d.session_name||d.session_title||null,year:String(d.year_start),tests});
+    const stats={topic:0,left:new Map()};
+    const ds=datasetBills(bytes),voted=votedBills(ds,personId,{state,session:d.session_name||d.session_title||null,year:String(d.year_start),tests,stats});
     const theirs=[...ds.rolls.values()].filter(rc=>rc.votes?.some(x=>Number(x.people_id)===Number(personId))).length;
     log(`  ${state} ${d.session_name||d.session_title||d.year_start}: ${ds.rolls.size} roll calls, they voted in ${theirs}; ${voted.length} bills on the issue questions${ds.rolls.size&&!theirs?' (none: check their LegiScan ID for this session)':''}`);
+    // Most of their votes on those bills left out as not deciding the bill: the wording, so a missed form can be added.
+    if(stats.topic>voted.length*2&&stats.left.size)log(`    they voted on ${stats.topic} bills on the questions; votes left out, by wording: ${[...stats.left].sort((a,b)=>b[1]-a[1]).slice(0,4).map(([k,n])=>`"${k}" ${n}`).join(', ')}`);
     for(const b of voted){
       const dup=out.find(x=>same(x,b));if(dup){if(!dup.votes?.length)dup.votes=b.votes;continue;}
       out.push(b);added++;}
