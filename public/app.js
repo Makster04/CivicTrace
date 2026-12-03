@@ -2837,6 +2837,26 @@ function renderTrackers(key){
 // public/midterm-trackers.json (npm run superpacs:midterms).
 let mtYear=null,mtSort='az',mtCache=null;
 const loadMidterms=()=>mtCache||(mtCache=fetch('/midterm-trackers.json').then(r=>r.ok?r.json():null).catch(()=>null).then(d=>{if(!d)mtCache=null;return d;}));
+// The card's three lists, each behind its own button, side by side (since Dec. 3, 2026, approved from the mockup): the
+// candidates its super PACs backed and those they opposed, with a check by each who won, and its super PACs.
+// x.backed / x.opposed: [[name, profile, party, seat, dollars, elections, won]] (scripts/build-midterm-trackers.mjs).
+const MT_SHOW=8;
+function mtSeat(seat){const m=/^([HS])-([A-Z]{2})(?:-(\d+))?$/.exec(seat||'');return !m?'':m[1]==='S'?`${m[2]} Senate`:`${m[2]}-${m[3]==='00'?'AL':String(Number(m[3]))}`;}
+function mtCands(list,kind,funded){
+  const won=list.filter(c=>c[6]===1).length,open=list.filter(c=>c[6]==null).length,done=list.length-open;
+  const stage=s=>!s?'':s.length>1?'Primary and general':s==='P'?'Primary':'General';
+  const mark=c=>c[6]===1?'<span class="mt-res won" title="Won" aria-label="Won">✓</span>':c[6]==null?'<span class="mt-res open" title="Not called yet" aria-label="Not called yet">…</span>':'<span class="mt-res lost" title="Lost" aria-label="Lost"></span>';
+  const row=(c,i)=>`<li class="mt-cand${i>=MT_SHOW?' mt-extra':''}"${i>=MT_SHOW?' hidden':''}>${mark(c)}<span class="mt-cn">${c[1]?`<a href="#${esc(c[1])}">${esc(c[0])}</a>`:esc(c[0])}<small>${esc([c[2],mtSeat(c[3]),stage(c[5])].filter(Boolean).join(' · '))}</small></span><span class="mt-ca ${kind==='backed'?'mt-for':'mt-against'}">${kind==='backed'?'+':'−'}${shortMoney(c[4])}</span></li>`;
+  return `<p class="mt-psum"><b>${won} of ${done}</b> ${kind==='backed'?(funded?'those super PACs':'they')+' backed won':(funded?'those super PACs':'they')+' opposed won anyway'}${open?`, ${open} not called yet`:''}. <span class="muted">${funded?'Its share of the spending, l':'L'}argest first; ✓ won.</span></p>
+    <ol class="mt-cands">${list.map(row).join('')}</ol>${list.length>MT_SHOW?`<button type="button" class="mt-all" data-all>Show all ${list.length}</button>`:''}`;
+}
+function mtOpens(x,pacs,funded){
+  const b=x.backed,o=x.opposed,n=(x.pacs||[]).length,none='<p class="small muted">The list of candidates comes with the next full read of the FEC\'s files (npm run superpacs:midterms).</p>';
+  const btn=(k,label,count,ico)=>`<button type="button" class="mt-open" data-panel="${k}" aria-expanded="false"><span class="mt-oi ${k}" aria-hidden="true">${ico}</span>${label}${count!=null?` <b>${count}</b>`:''}<span class="mt-chev" aria-hidden="true"></span></button>`;
+  const panel=(k,list,empty)=>`<div class="mt-panel" data-panel="${k}" hidden>${!list?none:list.length?mtCands(list,k,funded):`<p class="small muted">${empty}</p>`}</div>`;
+  return `<div class="mt-opens" role="group" aria-label="Open a list">${btn('backed','Backed',b?.length??null,'✓')}${btn('opposed','Opposed',o?.length??null,'✕')}${btn('pacs',funded?'Super PACs funded':'Super PACs',n,'$')}</div>
+    ${panel('backed',b,'They backed no candidate.')}${panel('opposed',o,'They opposed no candidate.')}<div class="mt-panel mt-more" data-panel="pacs" hidden>${pacs}</div>`;
+}
 function midtermCardsHTML(d,year,list=TRACKERS){
   const y=Number(year),Y=d.years[y]?.trackers||{},prev=prevElection(d,y),P=prev?d.years[prev]?.trackers||{}:null;
   const most=Math.max(1,...Object.values(Y).flatMap(x=>[x.for||0,x.against||0]));
@@ -2872,7 +2892,7 @@ function midtermCardsHTML(d,year,list=TRACKERS){
           <div class="mt-line"><span class="mt-amt"><span class="mt-against">−${shortMoney(x.against)}</span> opposing</span>${bar('Opposing',x.against,x.againstWon,x.againstLost)}</div></div>
         ${funded&&x.employees>0?`<p class="mt-emp">People who work for its companies gave ${shortMoney(x.employees)} more on their own, not counted.</p>`:''}</div>
       <div class="mt-r">${right}${vs?.text?`<div class="mt-cmp">${vs.text}</div>`:''}</div></div>
-      <details class="mt-more"><summary><span class="kw-open"></span></summary>${list}</details></article>`;}).join('');
+      ${mtOpens(x,list,funded)}</article>`;}).join('');
 }
 async function renderMidtermTrackers(){
   const el=$('#sp-midterms');if(!el)return;
@@ -2891,6 +2911,14 @@ async function renderMidtermTrackers(){
     <p class="small muted mt-note"><b>Own super PACs:</b> run by the tracker itself. <b>Super PACs it funds:</b> for the five lobbies with none of their own, the super PACs their companies and trade groups gave to, counted by the lobby's share of each one's money; its win rate uses only those it gave ${shortMoney(FUNDED_CUTOFF)} or more. Employees' own gifts are shown, not counted. Money hidden behind nonprofits can't be traced, so these are floors. House and Senate races, primaries included${Y.through?`, through ${fmtDate(Y.through)}`:''}; each candidate counts once, and a primary loss is a loss. Winners from ${Y.results==='fec'?'the FEC\'s official results':Y.results==='legislators'?'who took office the next January':'the site\'s race calls'}.${prev?` Arrow compares with ${prev}.`:''}</p>
   </section>`;
   el.querySelectorAll('.mt-years button').forEach(b=>b.addEventListener('click',()=>{mtYear=Number(b.dataset.y);renderMidtermTrackers();}));
+  // One list open at a time on a card; the same button closes it.
+  el.querySelectorAll('.mt-card').forEach(card=>card.addEventListener('click',e=>{
+    const b=e.target.closest('.mt-open');
+    if(b){const k=b.dataset.panel,open=b.getAttribute('aria-expanded')!=='true';
+      card.querySelectorAll('.mt-open').forEach(x=>x.setAttribute('aria-expanded',String(open&&x===b)));
+      card.querySelectorAll('.mt-panel').forEach(p=>{p.hidden=!(open&&p.dataset.panel===k);});return;}
+    const all=e.target.closest('[data-all]');if(all){all.closest('.mt-panel').querySelectorAll('.mt-extra').forEach(li=>{li.hidden=false;});all.remove();}
+  }));
   el.querySelector('#mt-sort')?.addEventListener('change',e=>{mtSort=e.target.value;renderMidtermTrackers().then(()=>el.querySelector('#mt-sort')?.focus());});
   bindTips(el);
 }

@@ -55,6 +55,13 @@ test('a tracker\'s midterm: spending by side and result, each backed candidate o
   assert.deepEqual([t.for,t.forWon,t.forLost,t.against,t.againstWon,t.againstLost],[515,175,300,80,0,80]);
   assert.deepEqual(t.supported,{n:3,won:1,open:1},'Ann won, Bob lost, Dee\'s race is open; Ed\'s money was refunded');
   assert.deepEqual(t.pacs.map(p=>[p.id,p.for,p.against]),[[UDP,515,80]]);
+  // the lists behind the card's Backed and Opposed buttons (since Dec. 3, 2026): as many backed as the card counts
+  assert.deepEqual(t.backed,[['Bob Beta',null,null,'H-OH-09',300,null,0],['Ann Alpha',null,null,'H-OH-11',175,null,1],['Dee Delta',null,null,'H-OH-03',40,null,null]]);
+  assert.equal(t.backed.length,t.supported.n);
+  assert.deepEqual(t.opposed,[['Cy Gamma',null,null,'H-OH-11',80,null,0]]);
+  // a profile on the site by FEC ID, with its name; the party and primary or general from the record
+  const named=midtermTrackers([r({cand_pty_aff:'DEMOCRATIC PARTY',ele_type:'P'}),r({tran_id:'t2',ele_type:'G'})],{won:new Set(['H1']),people:new Map([['H1','ann']]),names:new Map([['ann','Ann B. Alpha']])}).trackers.aipac;
+  assert.deepEqual(named.backed,[['Ann B. Alpha','ann','D','H-OH-11',200,'PG',1]]);
 });
 
 test('the winners of an earlier election before the FEC\'s results are out: a House or Senate term starting the January 3 after it',()=>{
@@ -128,6 +135,8 @@ test('the five lobbies without their own super PACs: gifts matched by company, P
   assert.deepEqual([out.for,out.against,out.forWon,out.forLost,out.againstWon,out.againstLost],[245,500,45,200,500,0],'10% of SLF\'s, 5% of the other\'s');
   assert.deepEqual(out.supported,{n:1,won:0,open:0},'only the super PAC it gave $100,000 or more counts for candidates');
   assert.deepEqual(out.pacs.map(p=>[p.id,p.gave,p.share]),[['C1',100000,10],['C2',50,5]]);
+  // its lists: the candidates of the super PAC it gave $100,000 or more, at its 10% share
+  assert.deepEqual(out.backed,[['D C',null,null,'S-OH',200,null,0]]);assert.deepEqual(out.opposed,[['B A',null,null,'S-GA',500,null,1]]);
 });
 
 test('the donor files are read as they download: the first file in a zip, past its local header',async()=>{
@@ -172,7 +181,11 @@ test('where the cards show: the top of the Super PACs page, before the cycle\'s 
   assert.match(app,/const order=orderTrackers\(list,Y,P,mtSort\);/,'in the order picked, A to Z by default');
   assert.ok(app.includes('<div class="mt-grid">${midtermCardsHTML(d,mtYear,LOBBIES)}</div>')&&app.includes('<h3 class="mt-group">Cause groups</h3>')&&app.includes('${midtermCardsHTML(d,mtYear,CAUSES)}'),'the lobbies, then the cause groups (Nov. 28, 2026)');assert.match(app,/<select id="mt-sort"/);
   assert.match(app,/from '\.\/midterm-trackers\.js'/);
-  assert.match(app,/<details class="mt-more"><summary><span class="kw-open"><\/span><\/summary>\$\{list\}<\/details>/,'Open at the bottom of each card lists its super PACs');
+  // three buttons side by side (Dec. 3, 2026): Backed, Opposed, Super PACs, one list open at a time, a check by each who won
+  assert.match(app,/\$\{mtOpens\(x,list,funded\)\}<\/article>/);
+  assert.ok(app.includes("${btn('backed','Backed',b?.length??null,'✓')}${btn('opposed','Opposed',o?.length??null,'✕')}${btn('pacs',funded?'Super PACs funded':'Super PACs',n,'$')}"));
+  assert.ok(app.includes('<span class="mt-res won" title="Won" aria-label="Won">✓</span>'));
+  assert.match(app,/card\.querySelectorAll\('\.mt-panel'\)\.forEach\(p=>\{p\.hidden=!\(open&&p\.dataset\.panel===k\);\}\)/,'one list at a time');
   assert.match(app,/'Super PACs it funds':'Its own super PACs'/);assert.match(app,/<h4>Super PACs it funded<\/h4>/);assert.match(app,/People who work for its companies gave/);
   assert.match(app,/<span class="mt-trend" style="--mt-trend:\$\{trendColor\(vs\.delta\)\}"/,'the arrow takes its color from the size of the change');
   assert.match(css,/\.mt-sec \{ --mt-won: #9085e9; --mt-lost: #c98500;/);
@@ -192,3 +205,13 @@ test('the Trackers page (the menu\'s Super PACs tab until Dec. 3, 2026) has four
   assert.match(app,/else if\(m\[1\]==='trackers'\)\{if\(m\[2\]==='about'\)renderTrackerAbout\(\);else renderTrackers\(m\[2\]\|\|'aipac'\);\}/,'and the old Trackers links open their views');
 });
 
+
+test('the file\'s candidate lists match its cards: as many backed as each card counts, most money first',async()=>{
+  const d=JSON.parse((await import('node:fs')).readFileSync(new URL('../public/midterm-trackers.json',import.meta.url),'utf8'));
+  for(const [y,Y] of Object.entries(d.years))for(const [k,x] of Object.entries(Y.trackers)){
+    if(!x.backed)continue;
+    assert.equal(x.backed.length,x.supported.n,`${y} ${k}`);
+    assert.equal(x.backed.filter(c=>c[6]===1).length,x.supported.won,`${y} ${k}: the checks`);
+    for(const L of [x.backed,x.opposed])assert.ok(L.every((c,i)=>i===0||L[i-1][4]>=c[4]),`${y} ${k}: most money first`);
+  }
+});
