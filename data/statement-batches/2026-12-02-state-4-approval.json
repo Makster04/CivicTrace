@@ -1,6 +1,6 @@
 {
  "about": "State legislature bills tagged to the alignment questions, for approval (batch state-4: the bills on the topics of the state-race campaign promises in batch campaign-state-1, so those promises can be checked against what they did): {person: {question: [[the side passing the bill takes, bill key from data/state-records/<id>.json, the bill, what they did]]}}. Each bill's text was read on the legislature's own site. Once approved, the side and key go in data/question-state-acts.json and npm run state:acts writes public/question-state.json.",
- "status": "waiting for approval",
+ "status": "approved 2026-12-03: 8 tags moved into data/question-state-acts.json",
  "people": {
   "turek": {
    "minimum-wage": [
