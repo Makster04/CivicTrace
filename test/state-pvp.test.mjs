@@ -60,7 +60,7 @@ test('which side a group is on: worker groups and business groups by name; polic
   for(const n of ['Iowa Association of Business and Industry (ABI)','Iowa City Area Chamber of Commerce','National Federation of Independent Business (NFIB /IA)','Iowa Business Council','Iowa Retail Federation','Maryland Retailers Alliance','Cedar Rapids Metro Economic Alliance','Iowa Association of Manufacturers'])assert.equal(groupSide(n),'business',n);
   // single industries and companies are neither
   for(const n of ['Iowa Credit Union League','Iowa Bankers Association','Iowa Farm Bureau Federation','MidAmerican Energy Company','Cigna Corporate Services, LLC','Federation of Iowa Insurers','Union Pacific Railroad','Iowa Hospital Association','Pharmaceutical Research and Manufacturers of America','Home Builders Association of Iowa'])assert.equal(groupSide(n),null,n);
-  for(const n of ['Iowa State Police Association','Iowa State Sheriffs and Deputies Association','Iowa Dept. of Natural Resources','Iowa Chapter of Sierra Club','American Civil Liberties Union of Iowa (ACLU-IA)','Iowa Farmers Union','Exceptional Persons, Inc.','Lutheran Services in IA, Inc.',''])assert.equal(groupSide(n),null,n);
+  for(const n of ['Iowa State Police Association','Iowa State Sheriffs and Deputies Association','Iowa Dept. of Natural Resources','Iowa Chapter of Sierra Club','American Civil Liberties Union of Iowa (ACLU-IA)','Union of Concerned Scientists','Iowa Farmers Union','Exceptional Persons, Inc.','Lutheran Services in IA, Inc.',''])assert.equal(groupSide(n),null,n);
 });
 
 test('a state bill is scored only when both a worker group and a business group took a side',()=>{

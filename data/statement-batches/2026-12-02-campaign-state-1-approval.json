@@ -1,6 +1,6 @@
 {
  "about": "Promises from state-race campaign websites (collected Dec. 2, 2026), for approval: each a sentence that commits them, checked against their state legislature record afterward: {person: {question: [[side, quote, date, link, where, confidence]]}}. Statements of values without a commitment were left out (9 of the 16 candidates the promise builder found).",
- "status": "waiting for approval",
+ "status": "approved 2026-12-03: 7 tags moved into data/question-statements.json",
  "people": {
   "talarico": {
    "minimum-wage": [
