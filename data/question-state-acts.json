@@ -2532,6 +2532,432 @@
     "marijuana",
     0
    ]
+  ],
+  "OK-HB1168-2026": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "OK-HB1225-2026": [
+   [
+    "gender-identity-protections",
+    1
+   ]
+  ],
+  "OK-SB796-2026": [
+   [
+    "end-dei-hiring",
+    0
+   ]
+  ],
+  "OK-HB3704-2026": [
+   [
+    "school-vouchers",
+    0
+   ]
+  ],
+  "OK-HB3372-2026": [
+   [
+    "charter-schools",
+    0
+   ]
+  ],
+  "OK-SB674-2026": [
+   [
+    "charter-schools",
+    0
+   ]
+  ],
+  "OK-HB1940-2026": [
+   [
+    "charter-schools",
+    0
+   ]
+  ],
+  "OK-SB1086-2026": [
+   [
+    "noncitizen-voting",
+    1
+   ]
+  ],
+  "OK-HB4125-2026": [
+   [
+    "gun-purchase-limits",
+    1
+   ]
+  ],
+  "AZ-SB1164-2022": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "AZ-HB2811-2022": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "AZ-SB1457-2021": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "AZ-SCR1009-2021": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "AZ-HB2677-2024": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "AZ-HB2694-2020": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "AZ-HB2642-2024": [
+   [
+    "contraception",
+    0
+   ]
+  ],
+  "AZ-HB2742-2023": [
+   [
+    "contraception",
+    0
+   ]
+  ],
+  "AZ-HB2678-2024": [
+   [
+    "contraception",
+    0
+   ]
+  ],
+  "AZ-HB2720-2023": [
+   [
+    "contraception",
+    0
+   ]
+  ],
+  "AZ-SB1165-2022": [
+   [
+    "gender-identity-protections",
+    1
+   ]
+  ],
+  "AZ-SB1001-2023": [
+   [
+    "gender-identity-protections",
+    1
+   ]
+  ],
+  "AZ-HB2227-2022": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "AZ-HB2628-2021": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "AZ-HB2312-2022": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "AZ-HB2313-2022": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "AZ-HB2338-2023": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "AZ-HB2727-2020": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "AZ-HB2608-2021": [
+   [
+    "medicaid-work",
+    1
+   ]
+  ],
+  "AZ-HB2014-2023": [
+   [
+    "school-vouchers",
+    0
+   ]
+  ],
+  "AZ-HB2001-2022": [
+   [
+    "union-rights",
+    1
+   ]
+  ],
+  "IN-HB1217-2022": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "IN-HB1577-2021": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "IN-HB1211-2019": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "IN-SB276-2025": [
+   [
+    "contraception",
+    0
+   ]
+  ],
+  "IN-SB252-2023": [
+   [
+    "contraception",
+    0
+   ]
+  ],
+  "IN-HB1568-2023": [
+   [
+    "contraception",
+    0
+   ]
+  ],
+  "IN-SB480-2023": [
+   [
+    "minors-transition-care",
+    1
+   ]
+  ],
+  "IN-SB28-2020": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "IN-HB1140-2022": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "IN-SB51-2026": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "IN-SB142-2020": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "IN-SB192-2020": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "IN-SB194-2023": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "IN-SB178-2022": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "IN-SB405-2025": [
+   [
+    "union-rights",
+    1
+   ]
+  ],
+  "IN-SB70-2023": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "IN-SB175-2022": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "IN-SB103-2020": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "IN-SB133-2025": [
+   [
+    "local-police-ice",
+    1
+   ]
+  ],
+  "IN-SB133-2026": [
+   [
+    "local-police-ice",
+    1
+   ]
+  ],
+  "IN-SB12-2026": [
+   [
+    "ranked-choice",
+    1
+   ]
+  ],
+  "NV-AB456-2019": [
+   [
+    "minimum-wage",
+    0
+   ]
+  ],
+  "NV-AJR10-2019": [
+   [
+    "minimum-wage",
+    0
+   ]
+  ],
+  "NV-AJR10A-2021": [
+   [
+    "minimum-wage",
+    0
+   ]
+  ],
+  "NV-SJR6-2017": [
+   [
+    "minimum-wage",
+    0
+   ]
+  ],
+  "NV-SB135-2019": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "NV-SB111-2019": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "NV-SB153-2019": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "NV-SB294-2021": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "NV-AB189-2021": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "NV-AB358-2021": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "NV-AB216-2021": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "NV-AB256-2021": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "NV-SB143-2019": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "NV-SB179-2019": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "NV-AB249-2017": [
+   [
+    "contraception",
+    0
+   ]
+  ],
+  "NV-SB233-2017": [
+   [
+    "contraception",
+    0
+   ]
+  ],
+  "NV-SB97-2019": [
+   [
+    "gender-identity-protections",
+    0
+   ]
+  ],
+  "NV-AB510-2019": [
+   [
+    "automatic-registration",
+    0
+   ]
+  ],
+  "NV-AB321-2021": [
+   [
+    "mail-ballots",
+    0
+   ]
+  ],
+  "NV-SB430-2019": [
+   [
+    "marijuana",
+    0
+   ]
   ]
  }
 }
