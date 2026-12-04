@@ -797,7 +797,7 @@
    "checked": "2026-12-04",
    "cases": [
     {
-     "title": "Matter Under Review 6412: BLUMENTHAL FOR SENATE",
+     "title": "Matter Under Review 6412: BLUMENTHAL FOR SENATE (Blumenthal, Richard)",
      "type": "FEC enforcement",
      "date": "2011-06-28",
      "decided": 2011,
@@ -863,7 +863,7 @@
    "checked": "2026-12-04",
    "cases": [
     {
-     "title": "Matter Under Review 7192: CITIZENS FOR BOYLE",
+     "title": "Matter Under Review 7192: CITIZENS FOR BOYLE (Boyle, Brendan F.)",
      "type": "FEC enforcement",
      "date": "2017-07-27",
      "decided": 2017,
@@ -1223,39 +1223,6 @@
    "checked": "2026-12-04",
    "cases": [
     {
-     "title": "Matter Under Review 5560: CASE FOR CONGRESS",
-     "type": "FEC enforcement",
-     "date": "2005-12-01",
-     "decided": 2005,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5560/"
-      }
-     ]
-    },
-    {
-     "title": "Alternative dispute resolution 218: Case for Congress (2)",
-     "type": "FEC enforcement",
-     "date": "2005-03-14",
-     "decided": 2005,
-     "kind": "technical",
-     "auto": true,
-     "status": "finding",
-     "outcome": "Settlement Agreement; $1,500 civil penalty",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/218/"
-      }
-     ]
-    },
-    {
      "title": "Alternative dispute resolution 217: Case for Congress",
      "type": "FEC enforcement",
      "date": "2005-03-14",
@@ -1328,28 +1295,7 @@
     }
    ]
   },
-  "casten": {
-   "checked": "2026-12-04",
-   "cases": [
-    {
-     "title": "Matter Under Review 7960: Casten for Congress",
-     "type": "FEC enforcement",
-     "date": "2022-11-02",
-     "decided": 2022,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7960/"
-      }
-     ]
-    }
-   ]
-  },
+  "casten": "2026-12-04",
   "castro": {
    "checked": "2026-12-04",
    "cases": [
@@ -1367,23 +1313,6 @@
       {
        "t": "FEC case file",
        "u": "https://www.fec.gov/legal/matter-under-review/7635/"
-      }
-     ]
-    },
-    {
-     "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Castro for Congress)",
-     "type": "FEC enforcement",
-     "date": "2016-03-15",
-     "decided": 2016,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
       }
      ]
     }
@@ -1472,23 +1401,6 @@
       {
        "t": "House Ethics Committee report: officially-connected travel to Azerbaijan in 2013",
        "u": "https://ethics.house.gov/committee-reports/matter-allegations-related-officially-connected-travel-azerbaijan-2013/"
-      }
-     ]
-    },
-    {
-     "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Clarke for Congress)",
-     "type": "FEC enforcement",
-     "date": "2016-03-15",
-     "decided": 2016,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
       }
      ]
     }
@@ -1664,23 +1576,6 @@
        "u": "https://www.fec.gov/legal/matter-under-review/7594/"
       }
      ]
-    },
-    {
-     "title": "Matter Under Review 3061 (Congressman Murphy Campaign Committee)",
-     "type": "FEC enforcement",
-     "date": "1990-09-20",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/3061/"
-      }
-     ],
-     "decided": 1990,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed: the FEC's archived record lists no outcome; counted as closed without a finding"
     }
    ]
   },
@@ -1972,35 +1867,14 @@
     }
    ]
   },
-  "courtney": {
-   "checked": "2026-12-04",
-   "cases": [
-    {
-     "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Courtney for Congress)",
-     "type": "FEC enforcement",
-     "date": "2016-03-15",
-     "decided": 2016,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
-      }
-     ]
-    }
-   ]
-  },
+  "courtney": "2026-12-04",
   "cowan": "2026-12-04",
   "craig": "2026-12-04",
   "cramer": {
    "checked": "2026-12-04",
    "cases": [
     {
-     "title": "Matter Under Review 7421: CRAMER FOR SENATE",
+     "title": "Matter Under Review 7421: CRAMER FOR SENATE (Cramer, Kevin)",
      "type": "FEC enforcement",
      "date": "2019-06-20",
      "decided": 2019,
@@ -2588,22 +2462,6 @@
      "status": "investigation",
      "stage": "closed",
      "outcome": "Closed without a finding: No Action (the FEC's archived record)"
-    },
-    {
-     "title": "Matter Under Review 3340 (Davis, Don - acting as treasurer)",
-     "type": "FEC enforcement",
-     "date": "1991-11-20",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/3340/"
-      }
-     ],
-     "decided": 1991,
-     "status": "finding",
-     "outcome": "Civil Penalty; Conciliation Agreement (the FEC's archived record)"
     }
    ]
   },
@@ -2860,23 +2718,6 @@
        "u": "https://www.fec.gov/legal/matter-under-review/7317/"
       }
      ]
-    },
-    {
-     "title": "Matter Under Review 527 (Johnson, D F)",
-     "type": "FEC enforcement",
-     "date": "1979-09-25",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/527/"
-      }
-     ],
-     "decided": 1979,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed: the FEC's archived record shows Civil Penalty; Conciliation Agreement in a case with other respondents, without saying with whom; counted as closed without a finding"
     }
    ]
   },
@@ -2936,23 +2777,6 @@
        "u": "https://www.fec.gov/legal/matter-under-review/5811/"
       }
      ]
-    },
-    {
-     "title": "Matter Under Review 4612 (Teresa Doggett for Congress)",
-     "type": "FEC enforcement",
-     "date": "1997-12-15",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/4612/"
-      }
-     ],
-     "decided": 1997,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Action (the FEC's archived record)"
     }
    ]
   },
@@ -3220,23 +3044,6 @@
        "u": "https://ethics.house.gov/committee-reports/in-the-matter-of-allegations-relating-to-representative-chuck-edwards/"
       }
      ]
-    },
-    {
-     "title": "Matter Under Review 641 (Edwards, C S)",
-     "type": "FEC enforcement",
-     "date": "1979-04-26",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/641/"
-      }
-     ],
-     "decided": 1979,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed: the FEC's archived record shows Civil Penalty; Conciliation Agreement in a case with other respondents, without saying with whom; counted as closed without a finding"
     }
    ]
   },
@@ -3440,7 +3247,7 @@
    "checked": "2026-12-04",
    "cases": [
     {
-     "title": "Matter Under Review 7731: Fischbach for Congress",
+     "title": "Matter Under Review 7731: Fischbach for Congress (Fischbach, Michelle)",
      "type": "FEC enforcement",
      "date": "2022-04-13",
      "decided": 2022,
@@ -3680,28 +3487,7 @@
     }
    ]
   },
-  "franklin": {
-   "checked": "2026-12-04",
-   "cases": [
-    {
-     "title": "Matter Under Review 7824: Letlow for Congress (Franklin, Scott)",
-     "type": "FEC enforcement",
-     "date": "2022-06-22",
-     "decided": 2022,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7824/"
-      }
-     ]
-    }
-   ]
-  },
+  "franklin": "2026-12-04",
   "friedman": "2026-12-04",
   "frost": {
    "checked": "2026-12-04",
@@ -3793,23 +3579,6 @@
      ]
     },
     {
-     "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Gallego for Arizona)",
-     "type": "FEC enforcement",
-     "date": "2016-03-15",
-     "decided": 2016,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
-      }
-     ]
-    },
-    {
      "title": "Alternative dispute resolution 754: Gallego for Arizona",
      "type": "FEC enforcement",
      "date": "2015-08-06",
@@ -3894,28 +3663,7 @@
   "garrett": "2026-12-04",
   "gilbert": "2026-12-04",
   "gill": "2026-12-04",
-  "gillen": {
-   "checked": "2026-12-04",
-   "cases": [
-    {
-     "title": "Matter Under Review 8230: Our American Future Foundation (Gillen for NY)",
-     "type": "FEC enforcement",
-     "date": "2025-04-25",
-     "decided": 2025,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: Dismissed-Other",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8230/"
-      }
-     ]
-    }
-   ]
-  },
+  "gillen": "2026-12-04",
   "gillibrand": {
    "checked": "2026-12-04",
    "cases": [
@@ -4169,56 +3917,6 @@
       {
        "t": "House Ethics Committee report: 111-320",
        "u": "https://ethics.house.gov/committee-reports/matter-representative-sam-graves/"
-      }
-     ]
-    },
-    {
-     "title": "Matter Under Review 7594: ENBRIDGE, INC. (GARRET GRAVES FOR CONGRESS)",
-     "type": "FEC enforcement",
-     "date": "2020-07-02",
-     "decided": 2020,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7594/"
-      }
-     ]
-    },
-    {
-     "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Jim Graves for Congress)",
-     "type": "FEC enforcement",
-     "date": "2016-03-15",
-     "decided": 2016,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
-      }
-     ]
-    },
-    {
-     "title": "Alternative dispute resolution 1039: GARRET GRAVES FOR CONGRESS",
-     "type": "FEC enforcement",
-     "date": "2021-11-10",
-     "decided": 2021,
-     "kind": "technical",
-     "auto": true,
-     "status": "finding",
-     "outcome": "Settlement Agreement; $2,700 civil penalty",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/1039/"
       }
      ]
     }
@@ -4986,23 +4684,6 @@
        "u": "https://www.fec.gov/legal/matter-under-review/7432/"
       }
      ]
-    },
-    {
-     "title": "Matter Under Review 544 (James, K. J. (Treasurer))",
-     "type": "FEC enforcement",
-     "date": "1978-09-25",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/544/"
-      }
-     ],
-     "decided": 1978,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed: the FEC's archived record shows Conciliation Agreement in a case with other respondents, without saying with whom; counted as closed without a finding"
     }
    ]
   },
@@ -5076,27 +4757,7 @@
   },
   "jgarcia": "2026-12-04",
   "jjackson": "2026-12-04",
-  "jjohnson": {
-   "checked": "2026-12-04",
-   "cases": [
-    {
-     "title": "Matter Under Review 7970: Washington State Democratic Central Committee (Johnson, Julie)",
-     "type": "FEC enforcement",
-     "date": "2022-06-15",
-     "decided": 2022,
-     "kind": "technical",
-     "auto": true,
-     "status": "finding",
-     "outcome": "Conciliation: Pre Probable Cause; $14,000 civil penalty",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7970/"
-      }
-     ]
-    }
-   ]
-  },
+  "jjohnson": "2026-12-04",
   "jjoyce": {
    "checked": "2026-12-04",
    "cases": [
@@ -5187,22 +4848,6 @@
       {
        "t": "FEC case file",
        "u": "https://www.fec.gov/legal/matter-under-review/7497/"
-      }
-     ]
-    },
-    {
-     "title": "Matter Under Review 7434: GARY JOHNSON VICTORY FUND",
-     "type": "FEC enforcement",
-     "date": "2018-11-19",
-     "decided": 2018,
-     "kind": "technical",
-     "auto": true,
-     "status": "finding",
-     "outcome": "Conciliation: Pre Probable Cause; Reason to Believe Finding; $17,250 civil penalty",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7434/"
       }
      ]
     },
@@ -5479,57 +5124,6 @@
      "outcome": "Closed: the FEC's archived record shows Civil Penalty; Conciliation Agreement in a case with other respondents, without saying with whom; counted as closed without a finding"
     },
     {
-     "title": "Matter Under Review 1637 (The Cmte. to Re-Elect Senator Kennedy)",
-     "type": "FEC enforcement",
-     "date": "1985-11-20",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/1637/"
-      }
-     ],
-     "decided": 1985,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed: the FEC's archived record shows Civil Penalty; Conciliation Agreement in a case with other respondents, without saying with whom; counted as closed without a finding"
-    },
-    {
-     "title": "Matter Under Review 1486 (Committee To Re-Elect Senator Kennedy)",
-     "type": "FEC enforcement",
-     "date": "1983-11-03",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/1486/"
-      }
-     ],
-     "decided": 1983,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed: the FEC's archived record shows Conciliation Agreement in a case with other respondents, without saying with whom; counted as closed without a finding"
-    },
-    {
-     "title": "Matter Under Review 1468 (Committee To Re-Elect Senator Kennedy)",
-     "type": "FEC enforcement",
-     "date": "1982-10-25",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/1468/"
-      }
-     ],
-     "decided": 1982,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed: the FEC's archived record lists no outcome; counted as closed without a finding"
-    },
-    {
      "title": "Alternative dispute resolution 609: John Kennedy for U.S. Senate, Inc.",
      "type": "FEC enforcement",
      "date": "2012-06-01",
@@ -5547,44 +5141,7 @@
     }
    ]
   },
-  "khanna": {
-   "checked": "2026-12-04",
-   "cases": [
-    {
-     "title": "Matter Under Review 7062: RO FOR CONGRESS, INC.",
-     "type": "FEC enforcement",
-     "date": "2021-10-22",
-     "decided": 2021,
-     "kind": "technical",
-     "auto": true,
-     "status": "finding",
-     "outcome": "Conciliation: Pre Probable Cause; $16,000 civil penalty",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7062/"
-      }
-     ]
-    },
-    {
-     "title": "Matter Under Review 6998: RO FOR CONGRESS, INC.",
-     "type": "FEC enforcement",
-     "date": "2016-08-24",
-     "decided": 2016,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6998/"
-      }
-     ]
-    }
-   ]
-  },
+  "khanna": "2026-12-04",
   "killin": "2026-12-04",
   "kim": "2026-12-04",
   "king": {
@@ -5722,23 +5279,6 @@
    "checked": "2026-12-04",
    "cases": [
     {
-     "title": "Matter Under Review 7594: ENBRIDGE, INC. (Lyle Larson for Congress)",
-     "type": "FEC enforcement",
-     "date": "2020-07-02",
-     "decided": 2020,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7594/"
-      }
-     ]
-    },
-    {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Larson for Congress)",
      "type": "FEC enforcement",
      "date": "2016-03-15",
@@ -5771,40 +5311,6 @@
        "u": "https://www.fec.gov/legal/matter-under-review/6411/"
       }
      ]
-    },
-    {
-     "title": "Matter Under Review 6070: LYLE LARSON FOR CONGRESS",
-     "type": "FEC enforcement",
-     "date": "2009-05-28",
-     "decided": 2009,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: Dismissed-Low Rated",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6070/"
-      }
-     ]
-    },
-    {
-     "title": "Matter Under Review 4639 (ANDY LARSON FOR CONGRESS CMTE)",
-     "type": "FEC enforcement",
-     "date": "1997-12-15",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/4639/"
-      }
-     ],
-     "decided": 1997,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Action (the FEC's archived record)"
     }
    ]
   },
@@ -5907,7 +5413,7 @@
    "checked": "2026-12-04",
    "cases": [
     {
-     "title": "Matter Under Review 7251: LOUDERMILK FOR CONGRESS",
+     "title": "Matter Under Review 7251: LOUDERMILK FOR CONGRESS (Loudermilk, Barry)",
      "type": "FEC enforcement",
      "date": "2018-04-10",
      "decided": 2018,
@@ -6002,23 +5508,6 @@
       {
        "t": "Office of Congressional Ethics referral",
        "u": "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-ben-ray-luj-n"
-      }
-     ]
-    },
-    {
-     "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (People for Ben)",
-     "type": "FEC enforcement",
-     "date": "2016-03-15",
-     "decided": 2016,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
       }
      ]
     }
@@ -6555,40 +6044,6 @@
      ]
     },
     {
-     "title": "Matter Under Review 3271 (McConnell Senate Committee '90)",
-     "type": "FEC enforcement",
-     "date": "1992-06-02",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/3271/"
-      }
-     ],
-     "decided": 1992,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed: the FEC's archived record lists no outcome; counted as closed without a finding"
-    },
-    {
-     "title": "Matter Under Review 3135 (McConnell Senate Committee '90)",
-     "type": "FEC enforcement",
-     "date": "1991-08-20",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/3135/"
-      }
-     ],
-     "decided": 1991,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed: the FEC's archived record lists no outcome; counted as closed without a finding"
-    },
-    {
      "title": "Alternative dispute resolution 784: McConnell Senate Committee '14",
      "type": "FEC enforcement",
      "date": "2016-03-23",
@@ -6808,23 +6263,6 @@
        "u": "https://www.fec.gov/legal/matter-under-review/8192/"
       }
      ]
-    },
-    {
-     "title": "Matter Under Review 3441 (Menendez, Robert; Treasurer)",
-     "type": "FEC enforcement",
-     "date": "1992-06-02",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/3441/"
-      }
-     ],
-     "decided": 1992,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed: the FEC's archived record lists no outcome; counted as closed without a finding"
     }
    ]
   },
@@ -7052,62 +6490,7 @@
     }
    ]
   },
-  "mkennedy": {
-   "checked": "2026-12-04",
-   "cases": [
-    {
-     "title": "Matter Under Review 1637 (The Cmte. to Re-Elect Senator Kennedy)",
-     "type": "FEC enforcement",
-     "date": "1985-11-20",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/1637/"
-      }
-     ],
-     "decided": 1985,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed: the FEC's archived record shows Civil Penalty; Conciliation Agreement in a case with other respondents, without saying with whom; counted as closed without a finding"
-    },
-    {
-     "title": "Matter Under Review 1486 (Committee To Re-Elect Senator Kennedy)",
-     "type": "FEC enforcement",
-     "date": "1983-11-03",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/1486/"
-      }
-     ],
-     "decided": 1983,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed: the FEC's archived record shows Conciliation Agreement in a case with other respondents, without saying with whom; counted as closed without a finding"
-    },
-    {
-     "title": "Matter Under Review 1468 (Committee To Re-Elect Senator Kennedy)",
-     "type": "FEC enforcement",
-     "date": "1982-10-25",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/1468/"
-      }
-     ],
-     "decided": 1982,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed: the FEC's archived record lists no outcome; counted as closed without a finding"
-    }
-   ]
-  },
+  "mkennedy": "2026-12-04",
   "mmiller": {
    "checked": "2026-12-04",
    "cases": [
@@ -7124,23 +6507,6 @@
       {
        "t": "House Ethics Committee statement (2021-09-28)",
        "u": "https://ethics.house.gov/press-releases/statement-chairman-and-ranking-member-committee-ethics-regarding-representative-mary/"
-      }
-     ]
-    },
-    {
-     "title": "Matter Under Review 6059: SEAN PARNELL FOR CONGRESS (Miller, Mary Elder)",
-     "type": "FEC enforcement",
-     "date": "2009-01-16",
-     "decided": 2009,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6059/"
       }
      ]
     }
@@ -7190,74 +6556,6 @@
      ]
     },
     {
-     "title": "Matter Under Review 5284: MORAN FOR CONGRESS",
-     "type": "FEC enforcement",
-     "date": "2003-02-13",
-     "decided": 2003,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: Dismissed-Low Rated",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5284/"
-      }
-     ]
-    },
-    {
-     "title": "Matter Under Review 5141: MORAN FOR CONGRESS",
-     "type": "FEC enforcement",
-     "date": "2001-07-17",
-     "decided": 2001,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5141/"
-      }
-     ]
-    },
-    {
-     "title": "Matter Under Review 4124 (Moran for Congress Committee)",
-     "type": "FEC enforcement",
-     "date": "1995-10-17",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/4124/"
-      }
-     ],
-     "decided": 1995,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: Complaint; No Action (the FEC's archived record)"
-    },
-    {
-     "title": "Matter Under Review 3592 (Moran for Congress '94)",
-     "type": "FEC enforcement",
-     "date": "1994-03-03",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/3592/"
-      }
-     ],
-     "decided": 1994,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: Dismissal (the FEC's archived record)"
-    },
-    {
      "title": "Alternative dispute resolution 602: Moran for Kansas",
      "type": "FEC enforcement",
      "date": "2012-05-08",
@@ -7270,22 +6568,6 @@
       {
        "t": "FEC case file",
        "u": "https://www.fec.gov/legal/alternative-dispute-resolution/602/"
-      }
-     ]
-    },
-    {
-     "title": "Alternative dispute resolution 021: Moran for Congress",
-     "type": "FEC enforcement",
-     "date": "2001-08-24",
-     "decided": 2001,
-     "kind": "technical",
-     "auto": true,
-     "status": "finding",
-     "outcome": "Settlement Agreement",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/021/"
       }
      ]
     }
@@ -7716,7 +6998,7 @@
      ]
     },
     {
-     "title": "Alternative dispute resolution 1069: Nehls for Congress",
+     "title": "Alternative dispute resolution 1069: Nehls for Congress (Nehls, Troy)",
      "type": "FEC enforcement",
      "date": "2022-08-12",
      "decided": 2022,
@@ -7733,28 +7015,7 @@
     }
    ]
   },
-  "nehlstx": {
-   "checked": "2026-12-04",
-   "cases": [
-    {
-     "title": "Alternative dispute resolution 1069: Nehls for Congress (Nehls, Trever)",
-     "type": "FEC enforcement",
-     "date": "2022-08-12",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/1069/"
-      }
-     ],
-     "decided": 2022,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: the Commission closed the file with no disposition against them"
-    }
-   ]
-  },
+  "nehlstx": "2026-12-04",
   "newhouse": "2026-12-04",
   "nmoran": "2026-12-04",
   "norcross": "2026-12-04",
@@ -8307,40 +7568,6 @@
        "u": "https://www.fec.gov/legal/matter-under-review/7666/"
       }
      ]
-    },
-    {
-     "title": "Matter Under Review 7079: AMI BERA FOR CONGRESS (Scott Peters for Congress)",
-     "type": "FEC enforcement",
-     "date": "2017-05-11",
-     "decided": 2017,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7079/"
-      }
-     ]
-    },
-    {
-     "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Peters for Michigan)",
-     "type": "FEC enforcement",
-     "date": "2016-03-15",
-     "decided": 2016,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
-      }
-     ]
     }
    ]
   },
@@ -8363,22 +7590,6 @@
       {
        "t": "FEC case file",
        "u": "https://www.fec.gov/legal/matter-under-review/6916/"
-      }
-     ]
-    },
-    {
-     "title": "Matter Under Review 6394: PINGREE FOR CONGRESS",
-     "type": "FEC enforcement",
-     "date": "2015-07-09",
-     "decided": 2015,
-     "kind": "technical",
-     "auto": true,
-     "status": "finding",
-     "outcome": "Conciliation: Probable Cause; $9,750 civil penalty",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6394/"
       }
      ]
     },
@@ -8477,45 +7688,7 @@
    ]
   },
   "reschenthaler": "2026-12-04",
-  "rgarcia": {
-   "checked": "2026-12-04",
-   "cases": [
-    {
-     "title": "Matter Under Review 2639 (Garcia, Robert)",
-     "type": "FEC enforcement",
-     "date": "1993-12-09",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/2639/"
-      }
-     ],
-     "decided": 1993,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: no further action (the FEC's archived record)"
-    },
-    {
-     "title": "Matter Under Review 1473 (Committee To Re-Elect Congressman Robert Garcia)",
-     "type": "FEC enforcement",
-     "date": "1982-10-13",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/1473/"
-      }
-     ],
-     "decided": 1982,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed: the FEC's archived record lists no outcome; counted as closed without a finding"
-    }
-   ]
-  },
+  "rgarcia": "2026-12-04",
   "riley": {
    "checked": "2026-12-04",
    "cases": [
@@ -8699,28 +7872,7 @@
   "rmoore": "2026-12-04",
   "rogersfl": "2026-12-04",
   "rose": "2026-12-04",
-  "rosen": {
-   "checked": "2026-12-04",
-   "cases": [
-    {
-     "title": "Matter Under Review 7358: ROSEN FOR NEVADA",
-     "type": "FEC enforcement",
-     "date": "2021-08-31",
-     "decided": 2021,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: Dismissed-Other",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7358/"
-      }
-     ]
-    }
-   ]
-  },
+  "rosen": "2026-12-04",
   "ross": "2026-12-04",
   "rounds": "2026-12-04",
   "rouzer": "2026-12-04",
@@ -8914,23 +8066,6 @@
       {
        "t": "Office of Congressional Ethics referral",
        "u": "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-john-rutherford"
-      }
-     ]
-    },
-    {
-     "title": "Matter Under Review 4877: UTRECHT, LYN; SHACHOY, LAURA RYAN; KLEINFELD, ERIC; CLINTON/GORE '92 COMMITTEE; RUTHERFORD, J. L. \"SKIP\", TREAS (C/G 92 CMTE); CLINTON/GORE '92 GENERAL ELECTION COMPLIANCE FUND; RUTHERFORD, J.L. \"SKIP\", TREAS (C/G '92 GEN. ELEC) (Rutherford, J. \"Skip\" L.)",
-     "type": "FEC enforcement",
-     "date": "1999-06-29",
-     "decided": 1999,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: Dismissed-Other",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4877/"
       }
      ]
     }
@@ -9632,22 +8767,6 @@
      ]
     },
     {
-     "title": "Matter Under Review 6706: SCHIFF FOR SENATE (Schiff for Senate (Peter David Schiff))",
-     "type": "FEC enforcement",
-     "date": "2013-05-06",
-     "decided": 2013,
-     "kind": "technical",
-     "auto": true,
-     "status": "finding",
-     "outcome": "Conciliation: Pre Probable Cause; $2,500 civil penalty",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6706/"
-      }
-     ]
-    },
-    {
      "title": "Matter Under Review 5121: NEW DEMOCRAT NETWORK (Schiff for Congress)",
      "type": "FEC enforcement",
      "date": "2003-11-18",
@@ -9661,22 +8780,6 @@
       {
        "t": "FEC case file",
        "u": "https://www.fec.gov/legal/matter-under-review/5121/"
-      }
-     ]
-    },
-    {
-     "title": "Alternative dispute resolution 545: Schiff for Senate",
-     "type": "FEC enforcement",
-     "date": "2011-01-20",
-     "decided": 2011,
-     "kind": "technical",
-     "auto": true,
-     "status": "finding",
-     "outcome": "Settlement Agreement",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/545/"
       }
      ]
     }
@@ -9705,28 +8808,7 @@
     }
    ]
   },
-  "schneider": {
-   "checked": "2026-12-04",
-   "cases": [
-    {
-     "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Schneider for Congress)",
-     "type": "FEC enforcement",
-     "date": "2016-03-15",
-     "decided": 2016,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
-      }
-     ]
-    }
-   ]
-  },
+  "schneider": "2026-12-04",
   "scholten": {
    "checked": "2026-12-04",
    "cases": [
@@ -9923,57 +9005,6 @@
    "checked": "2026-12-04",
    "cases": [
     {
-     "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Scott for Congress)",
-     "type": "FEC enforcement",
-     "date": "2016-03-15",
-     "decided": 2016,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
-      }
-     ]
-    },
-    {
-     "title": "Matter Under Review 6182: DAVID SCOTT FOR CONGRESS, ETAL",
-     "type": "FEC enforcement",
-     "date": "2009-09-08",
-     "decided": 2009,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6182/"
-      }
-     ]
-    },
-    {
-     "title": "Matter Under Review 5966: NEW HAMPSHIRE REPUBLICAN STATE COMMITTEE (Scott, Robert)",
-     "type": "FEC enforcement",
-     "date": "2008-09-25",
-     "decided": 2008,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: Dismissed-Other",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5966/"
-      }
-     ]
-    },
-    {
      "title": "Matter Under Review 4158 (Senator Bobby Scott for Congress)",
      "type": "FEC enforcement",
      "date": "1995-10-17",
@@ -9989,40 +9020,6 @@
      "status": "investigation",
      "stage": "closed",
      "outcome": "Closed without a finding: Complaint; No Action (the FEC's archived record)"
-    },
-    {
-     "title": "Matter Under Review 3553 (Scott for Congress)",
-     "type": "FEC enforcement",
-     "date": "1993-12-09",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/3553/"
-      }
-     ],
-     "decided": 1993,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Action (the FEC's archived record)"
-    },
-    {
-     "title": "Matter Under Review 3082 (Scott for Congress)",
-     "type": "FEC enforcement",
-     "date": "1990-12-19",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/3082/"
-      }
-     ],
-     "decided": 1990,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed: the FEC's archived record lists no outcome; counted as closed without a finding"
     },
     {
      "title": "Alternative dispute resolution 384: Bobby Scott for Congress",
@@ -10223,23 +9220,6 @@
   "sherman": {
    "checked": "2026-12-04",
    "cases": [
-    {
-     "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Sherman For Congress)",
-     "type": "FEC enforcement",
-     "date": "2016-03-15",
-     "decided": 2016,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
-      }
-     ]
-    },
     {
      "title": "Matter Under Review 4846: SHERMAN FOR CONGRESS (BRAD)",
      "type": "FEC enforcement",
@@ -10913,57 +9893,6 @@
    "checked": "2026-12-04",
    "cases": [
     {
-     "title": "Matter Under Review 7514: NEXSTAR BROADCASTING, INC. (DBA WJET) (Mike Kelly for Congress)",
-     "type": "FEC enforcement",
-     "date": "2020-06-25",
-     "decided": 2020,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7514/"
-      }
-     ]
-    },
-    {
-     "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Robin Kelly for Congress)",
-     "type": "FEC enforcement",
-     "date": "2016-03-15",
-     "decided": 2016,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
-      }
-     ]
-    },
-    {
-     "title": "Matter Under Review 6405: FRIENDS OF JOHN MCCAIN INC, ET AL (Kelly for Congress (AZ))",
-     "type": "FEC enforcement",
-     "date": "2015-02-10",
-     "decided": 2015,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: No Reason to Believe",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6405/"
-      }
-     ]
-    },
-    {
      "title": "Alternative dispute resolution 886: Kelly for Congress",
      "type": "FEC enforcement",
      "date": "2019-03-07",
@@ -10981,62 +9910,7 @@
     }
    ]
   },
-  "tkennedy": {
-   "checked": "2026-12-04",
-   "cases": [
-    {
-     "title": "Matter Under Review 1637 (The Cmte. to Re-Elect Senator Kennedy)",
-     "type": "FEC enforcement",
-     "date": "1985-11-20",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/1637/"
-      }
-     ],
-     "decided": 1985,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed: the FEC's archived record shows Civil Penalty; Conciliation Agreement in a case with other respondents, without saying with whom; counted as closed without a finding"
-    },
-    {
-     "title": "Matter Under Review 1486 (Committee To Re-Elect Senator Kennedy)",
-     "type": "FEC enforcement",
-     "date": "1983-11-03",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/1486/"
-      }
-     ],
-     "decided": 1983,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed: the FEC's archived record shows Conciliation Agreement in a case with other respondents, without saying with whom; counted as closed without a finding"
-    },
-    {
-     "title": "Matter Under Review 1468 (Committee To Re-Elect Senator Kennedy)",
-     "type": "FEC enforcement",
-     "date": "1982-10-25",
-     "kind": "technical",
-     "auto": true,
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/data/legal/matter-under-review/1468/"
-      }
-     ],
-     "decided": 1982,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed: the FEC's archived record lists no outcome; counted as closed without a finding"
-    }
-   ]
-  },
+  "tkennedy": "2026-12-04",
   "tlaib": {
    "checked": "2026-12-04",
    "cases": [
@@ -11302,23 +10176,6 @@
   "vargas": {
    "checked": "2026-12-04",
    "cases": [
-    {
-     "title": "Matter Under Review 8230: Our American Future Foundation (Vargas for Congress)",
-     "type": "FEC enforcement",
-     "date": "2025-04-25",
-     "decided": 2025,
-     "kind": "technical",
-     "auto": true,
-     "status": "investigation",
-     "stage": "closed",
-     "outcome": "Closed without a finding: Dismissed-Other",
-     "sources": [
-      {
-       "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8230/"
-      }
-     ]
-    },
     {
      "title": "Matter Under Review 6865: JOSE SUSUMO AZANO MATSURA (Vargas for Congress (Juan-CA))",
      "type": "FEC enforcement",
@@ -12092,7 +10949,7 @@
      ]
     },
     {
-     "title": "Matter Under Review 7293: ZINKE FOR CONGRESS",
+     "title": "Matter Under Review 7293: ZINKE FOR CONGRESS (Zinke, Ryan K.)",
      "type": "FEC enforcement",
      "date": "2019-06-25",
      "decided": 2019,
