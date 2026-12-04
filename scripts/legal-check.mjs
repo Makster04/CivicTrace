@@ -1,7 +1,9 @@
 // The Ethics Record's legal record, checked automatically (since Dec. 3, 2026, the owner's call): for everyone graded
 // without a reviewed one (each senator, House member and member-elect without a full profile), the official records
 // are searched for their name, and when none of them names them the legal record counts as reviewed, with no case
-// ("Reviewed automatically, no case found"). Anything found waits for a person, listed in data/legal-review-queue.json.
+// ("Reviewed automatically, no case found"). An FEC case found is decided by its recorded outcome, from the search
+// result or the case's own page (since Dec. 4, 2026); an ethics committee record waits to be read and decided
+// individually (data/legal-review-queue.json; the decisions in data/legal-reviews.json).
 // The records searched, all free and public:
 //   House Ethics Committee   its statements and reports (ethics.house.gov), every page, each one's text
 //   Office of Congressional  its referrals and reports to the House Ethics Committee, every Congress since the 111th
@@ -57,7 +59,9 @@ export function namesOf(p){
   const lastWords=new Set(lc(last).split(/[\s-]+/));
   const given=norm(p.name).replace(/["“”(][^"“”)]*["“”)]/g,' ').split(/[\s,]+/).map(t=>t.replace(/\.$/,'')).filter(t=>t&&!SUFFIX.test(t)&&!lastWords.has(lc(t)));
   const nick=(String(p.name||'').match(/["“(]([^"”)]+)["”)]/)||[])[1];
-  return {last,given:[...given,...(nick?[norm(nick)]:[])].map(lc)};
+  // their middle initial: congress-legislators' middle name (p.middle), else an initial after their first name
+  const mid=lc(p.middle||'')[0]||given.slice(1).map(t=>lc(t)).find(t=>t.length===1)||null;
+  return {last,given:[...given,...(nick?[norm(nick)]:[])].map(lc),...(mid?{mid}:{})};
 }
 // Whether a word in front of their last name is one of their given names, or a form of one.
 export function givenMatch(word,given){
@@ -99,12 +103,17 @@ export function names(text,p,ns=namesOf(p),{loose=false}={}){
     const inv=/([A-Z][A-Za-z'-]+),\s+(?:[A-Z][A-Za-z.'-]*\s+){0,2}$/.exec(head);
     if(inv&&!NOT_GIVEN.test(inv[1])&&!TITLE.test(inv[1]))continue;
     // a first name decides; an initial counts only when no first name is given ("Adams, A. Bruce" isn't Alma S. Adams)
-    const decide=ws=>{const full=ws.filter(w=>w.replace(/\.$/,'').length>1);return (full.length?full:ws).some(w=>givenMatch(w,ns.given));};
+    // (words in reading order; a first name followed by a different middle initial than theirs is someone else: "Jordan,
+    // James M." isn't Jim Jordan, James Daniel Jordan; since Dec. 4, 2026)
+    const bare=w=>w.replace(/\.$/,'');
+    const decide=ws=>{const full=ws.filter(w=>bare(w).length>1);
+      if(ns.mid&&full.length){const i=ws.findIndex(w=>bare(w).length>1&&givenMatch(w,ns.given)),nx=i>=0?ws[i+1]:null;if(nx&&bare(nx).length===1&&lc(bare(nx))!==ns.mid)return false;}
+      return (full.length?full:ws).some(w=>givenMatch(w,ns.given));};
     const comma=/^,\s*((?:[A-Z][A-Za-z.'-]*\s*){1,3})/.exec(t.slice(m.index+m[0].length));
     if(comma){const ws=comma[1].trim().split(/\s+/).filter(w=>!NOT_GIVEN.test(w.replace(/\.$/,'')));if(ws.length){if(decide(ws))return true;continue;}}
     const isName=w=>/^[A-Z][A-Za-z.'-]*$/.test(w)&&!NOT_GIVEN.test(w.replace(/\.$/,''))&&!TITLE.test(w);
     // "Rep. Mike Collins", "Jason Smith for Congress", "Nicholas J. Begich": the word (or two) in front
-    if(isName(prev)){if(decide([prev,prev2].filter(isName)))return true;continue;}
+    if(isName(prev)){if(decide([prev2,prev].filter(isName)))return true;continue;}
     // with no first name of theirs in front: their last name could be someone else's first ("Representative James E.
     // Clyburn", "Jack Graham for U.S. Senate", "Kim Klacik for Congress"); a name-like word right after it is that
     // person's last name (since Dec. 4, 2026)
@@ -148,6 +157,60 @@ export function fecDecision(x){
     kind:'technical',auto:true,...(finding?{status:'finding'}:{status:'investigation',stage:'closed'}),
     outcome:finding?`${what}${pen?`; $${pen.toLocaleString('en-US')} civil penalty`:''}`:`Closed without a finding: ${what}`,sources:[{t:'FEC case file',u:x.url}]};
 }
+// The rest is decided from the case's own page on fec.gov (since Dec. 4, 2026, the owner's call: no FEC case waits for
+// a person). The page has what the search result lacks: for an archived case (the 1970s to the 1990s) the outcome of
+// the whole case, in its subjects under "enforcement" ("No Action", "Conciliation Agreement"); for a newer one every
+// disposition with the respondent it applies to, whether the file was closed, and each settlement or conciliation
+// agreement, titled with whom it was made.
+//   their own disposition, or an agreement made with them (or the case's only respondent): as above
+//   an archived conciliation agreement or civil penalty, every respondent theirs (them, their committee, its treasurer):
+//     a confirmed finding; with other respondents the record doesn't say with whom, so closed without a finding
+//   archived "No Action", "no further action", dismissed or no jurisdiction, or no outcome listed: closed without a finding
+//   a closed file (on the page, or a close date in the search result) with no disposition against them: closed without
+//     a finding
+//   a file not closed: an unresolved allegation (15 points, × ½ technical) until its outcome is recorded
+// Returns the case for the profile, or null when the page can't be read.
+const FEC_FIND_A=/Conciliation|Civil Penalty|^payment$|Probable cause|^Reason to believe$|Knowing and willful/i;
+const cellsOf=row=>[...row.matchAll(/<td([^>]*)>([\s\S]*?)<\/td>/g)].map(m=>({span:/rowspan/i.test(m[1]),text:text(m[2]),link:text((/<a[^>]*>([\s\S]*?)<\/a>/.exec(m[2])||[])[1]||'')}));
+const rowsOf=(h,id)=>{const sec=new RegExp(`<section id="${id}"[\\s\\S]*?<\\/section>`).exec(h)?.[0]||'';return [...sec.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)].map(m=>cellsOf(m[1])).filter(r=>r.length);};
+export function fecPage(html){
+  const h=String(html||'');if(!/<h1[^>]*>\s*(?:MUR|ADR|AF)\b/i.test(h)&&!/legal-mur/.test(h))return null;
+  const archived=/Archived case/i.test(h);
+  // the archived outcome: every subject under "enforcement", in order
+  let outcome=[];const at=/<p>\s*enforcement\s*(<ul class="legal-mur__subject-list">)/.exec(h);
+  if(at){let depth=0;for(const tok of h.slice(at.index+at[0].length-at[1].length).match(/<\/?ul[^>]*>|<[^>]+>|[^<]+/g)||[]){
+    if(/^<ul/i.test(tok))depth++;else if(/^<\/ul/i.test(tok)){if(--depth===0)break;}else if(!/^</.test(tok)&&tok.trim())outcome.push(tok.trim());}}
+  // respondents: the archived participants table, else the summary's list
+  let respondents=[];
+  if(archived){let rel='';for(const r of rowsOf(h,'participants')){if(r.length>1&&r[0].span){rel=r[0].text;r.shift();}if(/^Respondent/i.test(rel))respondents.push(r[0].text);}}
+  else{const m=/RESPONDENTS?:\s*<\/strong>([\s\S]*?)<\/p>/.exec(h);respondents=m?text(m[1]).split(/\s*;\s*/).filter(Boolean):[];}
+  // dispositions, each with its respondent (a disposition's first row has it, its penalty and the respondent)
+  const dispositions=[];let cur=null;
+  for(const r of rowsOf(h,'disposition')){if(r[0].span||r.length>=3){cur={disposition:r[0].text,penalty:Number(String(r[1]?.text||'').replace(/[$,]/g,''))||null};dispositions.push({...cur,respondent:r[2]?.text||''});}
+    else if(cur)dispositions.push({...cur,respondent:r[0].text});}
+  // agreements: the documents filed under settlement or conciliation agreements, by title
+  const agreements=[];let type='';
+  for(const r of rowsOf(h,'documents')){const t=r.find(c=>c.span);if(t)type=t.text;const link=r.find(c=>c.link)?.link;if(link&&/Settlement Agreement|Conciliation/i.test(type))agreements.push(link);}
+  const closed=archived||/CLOS(?:E|ING) DATE:\s*<\/strong>\s*\d|CLOS(?:E|ING) DATE:[\s\S]{0,80}?\d{1,2}\/\d{1,2}\/\d{4}|\b(?:c|)lose the file\b/i.test(h);
+  return {archived,closed,outcome,respondents,dispositions:dispositions.filter(d=>d.disposition&&d.respondent),agreements};
+}
+export function fecPageDecision(x,page,isThem){
+  if(!page)return null;
+  const year=Number(String(x.date||'').slice(0,4))||null,base={title:`${x.title.replace(/:\s*$/,'')}${x.respondent&&!x.title.toUpperCase().includes(String(x.respondent).toUpperCase())?` (${x.respondent})`:''}`,
+    type:'FEC enforcement',date:x.date||null,kind:'technical',auto:true,sources:[{t:'FEC case file',u:x.url}]};
+  const finding=outcome=>({...base,decided:year,status:'finding',outcome}),closed=outcome=>({...base,decided:year,status:'investigation',stage:'closed',outcome});
+  if(page.archived){const o=page.outcome,what=o.join('; ');
+    if(o.some(t=>FEC_FIND_A.test(t))){const rs=page.respondents.filter(r=>!/;\s*Trs\b|\bTreasurer\b/i.test(r));
+      return rs.length&&rs.every(isThem)?finding(`${what} (the FEC's archived record)`):closed(`Closed: the FEC's archived record shows ${what} in a case with other respondents, without saying with whom; counted as closed without a finding`);}
+    return closed(o.length?`Closed without a finding: ${what} (the FEC's archived record)`:'Closed: the FEC\'s archived record lists no outcome; counted as closed without a finding');}
+  const mine=page.dispositions.filter(d=>isThem(d.respondent)),pen=Math.max(0,...mine.map(d=>d.penalty||0)),what=[...new Set(mine.map(d=>d.disposition))].join('; ');
+  if(mine.some(d=>FEC_FINDING.test(d.disposition)))return finding(`${what}${pen?`; $${pen.toLocaleString('en-US')} civil penalty`:''}`);
+  const deal=page.agreements.find(a=>a.split(/\s+and\s+|,\s*|\s*\/\s*/).some(isThem)||isThem(a));
+  if(deal||(page.agreements.length&&page.respondents.length===1&&isThem(page.respondents[0])))return finding(`Settlement or conciliation agreement${deal?`: ${deal}`:''}`);
+  if(page.closed||x.closed)return closed(mine.length?`Closed without a finding: ${what}`:'Closed without a finding: the Commission closed the file with no disposition against them');
+  return {...base,status:'allegation',outcome:'Open: no outcome recorded yet'};
+}
+
 // A person's reviews (data/legal-reviews.json): {cases: [their cases, as a full profile's], records: [the URLs read: each
 // a case above, or not about them]}, each record read and decided individually. A reviewed record doesn't wait again.
 
@@ -236,9 +299,24 @@ export function fecCases(res){
     const hits=res?.[kind]||[];if((res?.[`total_${kind}`]||0)>hits.length)complete=false;
     for(const h of hits)out.push({kind:label,no:h.no||h.case_serial,title:`${label} ${h.no||h.case_serial}: ${h.name||''}`.trim(),url:h.url?`https://www.fec.gov${h.url}`:`https://www.fec.gov/data/legal/${path}/${h.no}/`,
       date:String(h.close_date||h.open_date||h.final_determination_date||'').slice(0,10)||null,respondents:[...(h.respondents||[]),...(h.non_monetary_terms_respondents||[]),h.name].filter(Boolean),
-      status:h.case_status||null,dispositions:(h.dispositions||[]).map(d=>({respondent:d.respondent||null,disposition:d.disposition||null,penalty:d.penalty??null}))});
+      status:h.case_status||null,closed:!!(h.close_date||h.final_determination_date),dispositions:(h.dispositions||[]).map(d=>({respondent:d.respondent||null,disposition:d.disposition||null,penalty:d.penalty??null}))});
   }
   return {cases:out,complete:!!res&&complete};
+}
+// The first year a case by committee name alone can be theirs: their first committee's cycle in the FEC's files, unless
+// that's the files' first (2000), which says only that it's older; then two years before they first took office
+// (served: {H, S} start dates; Steny Hoyer's 1980s cases are his). Taking office earlier than their first committee
+// moves it back too. null: no bound.
+const CM_FROM=2000;
+export function campaignSince(firstCm,served={}){
+  const took=[served?.H,served?.S].filter(Boolean).map(d=>Number(String(d).slice(0,4))-2).filter(Number.isFinite);
+  return firstCm&&firstCm>CM_FROM?Math.min(firstCm,...took):took.length?Math.min(...took):null;
+}
+// A case's page, read (fecPage) and kept: a closed case's for good, an open one's for a week.
+async function fecPageOf(h){
+  const u=String(h.url).replace('https://www.fec.gov/legal/','https://www.fec.gov/data/legal/'),k=`fec-pages/${hash(u)}.json`,c=cached(k);
+  if(c&&(c.page?.closed||Date.now()-c.at<7*864e5))return c.page;
+  const html=await get(u,{wait:700});const page=html?fecPage(html):null;if(page)keep(k,{at:Date.now(),url:u,page});return page;
 }
 // One search for their last name (shared by everyone with it), each kind of case paged to 600 hits.
 async function fec(p,ns,key){
@@ -266,9 +344,11 @@ export const cmteKey=n=>String(n||'').toUpperCase().replace(/&/g,' AND ').replac
 // record only from when they took office (Rep. Rob Menendez isn't the senator the Senate committee wrote to in 2018).
 // A record whose title names someone else of their last name ("Representative Mike Kelly") isn't about them, even where
 // its text says only "Representative Kelly".
+// Whether a respondent's name is one of their own campaign committees.
+export function ownCommittee(cmtes=[]){const own=[...new Set(cmtes.map(cmteKey))].filter(k=>k.length>=8);
+  return r=>{const k=cmteKey(r);return own.some(c=>k===c||k.startsWith(`${c} `)||k.includes(` ${c} `)||k.endsWith(` ${c}`));};}
 export function found(p,{items={},fecRes=null,cmtes=[],looseFec=false,since=null,served=null}={}){
-  const ns=namesOf(p),out=[],own=[...new Set(cmtes.map(cmteKey))].filter(k=>k.length>=8);
-  const ownCmte=r=>{const k=cmteKey(r);return own.some(c=>k===c||k.startsWith(`${c} `)||k.includes(` ${c} `)||k.endsWith(` ${c}`));};
+  const ns=namesOf(p),out=[],ownCmte=ownCommittee(cmtes);
   // (each record's text without the panel's sentences, worked out once)
   for(const [source,list] of Object.entries(items)){
     const ch=source==='senate-ethics'?'S':'H',from=served?served[ch]:undefined;
@@ -282,7 +362,7 @@ export function found(p,{items={},fecRes=null,cmtes=[],looseFec=false,since=null
   if(fecRes)for(const c of fecCases(fecRes).cases){
     const early=since&&c.date&&Number(c.date.slice(0,4))<since-1;
     const r=c.respondents.find(r=>names(r,p,ns,{loose:looseFec})||(!early&&ownCmte(r)));if(!r)continue;
-    out.push({source:'fec',title:c.title,url:c.url,date:c.date,kind:c.kind,no:c.no,respondent:r,status:c.status,dispositions:c.dispositions.filter(d=>!d.respondent||d.respondent===r||names(d.respondent,p,ns)||ownCmte(d.respondent)).map(d=>[d.disposition,d.penalty]).slice(0,6)});
+    out.push({source:'fec',title:c.title,url:c.url,date:c.date,kind:c.kind,no:c.no,respondent:r,status:c.status,closed:c.closed,dispositions:c.dispositions.filter(d=>!d.respondent||d.respondent===r||names(d.respondent,p,ns)||ownCmte(d.respondent)).map(d=>[d.disposition,d.penalty]).slice(0,6)});
   }
   return out;
 }
@@ -302,30 +382,38 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   }
   // their own campaign committees, so an FEC respondent with no first name ("Collins for Senator") is told apart
   const bulk=process.env.FEC_BULK_DIR||path.join(ROOT,'.local','fec-bulk');fs.mkdirSync(bulk,{recursive:true});
-  const cm=key?await campaignCommittees(bulk,{to:Number(readIf('data/config.json')?.cycle)||2026}):{byCand:new Map(),complete:false};
-  const legislators=new Map(),terms=new Map();
+  const cm=key?await campaignCommittees(bulk,{from:CM_FROM,to:Number(readIf('data/config.json')?.cycle)||2026}):{byCand:new Map(),complete:false};
+  const legislators=new Map(),terms=new Map(),middles=new Map();
   for(const f of ['legislators-current.json','legislators-historical.json']){
     try{const file=path.join(bulk,f);if(!fs.existsSync(file))await download(file,`https://raw.githubusercontent.com/unitedstates/congress-legislators/gh-pages/${f}`,false);
-      for(const l of JSON.parse(fs.readFileSync(file,'utf8')))if(l.id?.bioguide){legislators.set(l.id.bioguide,l.id.fec||[]);
+      for(const l of JSON.parse(fs.readFileSync(file,'utf8')))if(l.id?.bioguide){legislators.set(l.id.bioguide,l.id.fec||[]);if(l.name?.middle)middles.set(l.id.bioguide,l.name.middle);
         const first=t=>(l.terms||[]).filter(x=>x.type===t).map(x=>x.start).sort()[0]||null;terms.set(l.id.bioguide,{H:first('rep'),S:first('sen')});}}catch{}}
   if(key&&!cm.complete)console.log('  Not every committee file could be read: FEC respondents with no first name count for everyone with the last name this run.');
   const prev=readIf(OUT)||{people:{}},queue=readIf(QUEUE)||{people:{}};
   const reviews=readIf(REVIEWS)?.people||{};
   const out={...prev.people},q={...queue.people};let none=0,waits=0,fecFail=0,withCases=0;
-  for(const [i,p] of people.entries()){
+  for(let [i,p] of people.entries()){
+    if(middles.get(p.bioguide))p={...p,middle:middles.get(p.bioguide)};
     const ns=namesOf(p);let fecRes=null,fecOk=false;
     if(key){try{fecRes=await fec(p,ns,key);fecOk=fecCases(fecRes).complete;}catch(e){fecFail++;}}
     const ids=fecIdsOf(p,legislators),cmtes=ids.flatMap(id=>[...(cm.byCand.get(id)||[])]),firsts=ids.map(id=>cm.first?.get(id)).filter(Boolean);
     // when they took office in each chamber (congress-legislators, else the site's own "since"); a member-elect, never
     const t=terms.get(p.bioguide)||{},served={H:t.H||(p.chamber==='H'&&p.since)||null,S:t.S||(p.chamber==='S'&&p.since)||null};
-    const hits=found(p,{items,fecRes,cmtes,looseFec:!cm.complete,since:firsts.length?Math.min(...firsts):null,served:terms.size||p.since?served:null});
+    const since=campaignSince(firsts.length?Math.min(...firsts):null,served);
+    const hits=found(p,{items,fecRes,cmtes,looseFec:!cm.complete,since,served:terms.size||p.since?served:null});
     // what's settled: the records a person reviewed, and the FEC cases decided by their outcome; the rest waits
-    const rev=reviews[p.id]||{},seen=new Set(rev.records||[]),auto=[],wait=[];
-    for(const h of hits){if(seen.has(h.url))continue;const d=h.source==='fec'?fecDecision(h):null;if(d)auto.push(d);else wait.push(h);}
+    // (an FEC case's link with or without /data/: the search gives either)
+    const urlKey=u=>String(u||'').replace('://www.fec.gov/data/legal/','://www.fec.gov/legal/');
+    const rev=reviews[p.id]||{},seen=new Set((rev.records||[]).map(urlKey)),auto=[],wait=[];
+    const ownCmte=ownCommittee(cmtes);
+    for(const h of hits){if(seen.has(urlKey(h.url)))continue;let d=h.source==='fec'?fecDecision(h):null;
+      // not decided by the search result: the case's own page decides it
+      if(!d&&h.source==='fec'){const isThem=r=>cmteKey(r)===cmteKey(h.respondent)||names(r,p,ns)||ownCmte(r);d=fecPageDecision(h,await fecPageOf(h).catch(()=>null),isThem);}
+      if(d)auto.push(d);else wait.push(h);}
     const cases=[...(rev.cases||[]),...auto];
     if(wait.length){delete out[p.id];q[p.id]={name:p.name,checked:today,found:wait,...(cases.length?{decided:cases.length}:{})};waits++;}
     // cleared: records naming them that were read and weren't about them (no case), so the page doesn't say none names them
-    const cleared=cases.length?0:hits.filter(h=>seen.has(h.url)).length;
+    const cleared=cases.length?0:hits.filter(h=>seen.has(urlKey(h.url))).length;
     if(!wait.length&&!failed.length&&fecOk){out[p.id]=cases.length?{checked:today,cases}:cleared?{checked:today,cases:[],cleared}:today;delete q[p.id];if(cases.length)withCases++;else none++;}
     if(dry&&hits.length)console.log(`  ${p.id}: ${hits.map(h=>`${h.source}: ${h.title.slice(0,90)}`).join(' | ')}`);
     if((i+1)%50===0)console.log(`  ${i+1} of ${people.length}…`);
