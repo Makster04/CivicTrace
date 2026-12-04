@@ -363,12 +363,17 @@ export const cmteFull=n=>String(n||'').toUpperCase().replace(/&/g,' AND ').repla
 const cmteName=c=>typeof c==='string'?c:c?.name;
 // (a name of 6 or 7 letters only exactly, "Schumer '98"; a longer one also inside a respondent's name)
 const cmteFits=(k,c)=>c.length>=6&&(k===c||c.length>=8&&(k.startsWith(`${c} `)||k.includes(` ${c} `)||k.endsWith(` ${c}`)));
-export function ownCommittee(cmtes=[]){const own=[...new Set(cmtes.map(c=>cmteKey(cmteName(c))))];
-  return r=>{const k=cmteKey(r);return own.some(c=>cmteFits(k,c));};}
+// ns: their names; a committee name of theirs counts inside a respondent's name, or with its cycle taken out, only with one
+// of them in it ("Lofgren for Congress", "Ro for Congress"), not one with none ("Congress 2000", which would match every
+// "… for Congress"); its exact full name always counts ("MAD 4 PA PAC" is Madeleine Dean's).
+const NAME_WORDS=ns=>ns?new Set([...norm(ns.last).toUpperCase().split(/[\s-]+/),...ns.given.filter(g=>g.length>=2).map(g=>norm(g).toUpperCase())]):null;
+const withName=(key,words)=>!words||key.split(' ').some(w=>words.has(w));
+export function ownCommittee(cmtes=[],ns=null){const words=NAME_WORDS(ns),own=[...new Set(cmtes.map(c=>cmteKey(cmteName(c))))].filter(k=>withName(k,words)),full=new Set(cmtes.map(c=>cmteFull(cmteName(c))).filter(f=>f.length>=6));
+  return r=>{const k=cmteKey(r);return full.has(cmteFull(r))||own.some(c=>cmteFits(k,c));};}
 // The committee of theirs the respondent's name is ({key, first}: its first cycle, 0 when not known), or null.
-export function committeeOf(cmtes=[]){
-  const own=cmtes.map(c=>({key:cmteKey(cmteName(c)),full:cmteFull(cmteName(c)),first:typeof c==='object'?Number(c.first)||0:0}));
-  return r=>{const f=cmteFull(r),exact=own.filter(c=>c.full.length>=6&&c.full!==c.key&&c.full===f);
+export function committeeOf(cmtes=[],ns=null){
+  const words=NAME_WORDS(ns),all=cmtes.map(c=>({key:cmteKey(cmteName(c)),full:cmteFull(cmteName(c)),first:typeof c==='object'?Number(c.first)||0:0})),own=all.filter(c=>withName(c.key,words));
+  return r=>{const f=cmteFull(r),exact=all.filter(c=>c.full.length>=6&&(c.full!==c.key||!withName(c.key,words))&&c.full===f);
     // the full name, cycle kept, first ("=" marks its key in the committee files' index)
     if(exact.length){const e=exact.reduce((a,b)=>b.first<a.first?b:a);return {...e,key:`=${e.full}`};}
     const k=cmteKey(r),m=own.filter(({key:c})=>cmteFits(k,c));return m.length?m.reduce((a,b)=>b.first<a.first?b:a):null;};
@@ -406,7 +411,7 @@ const reElectOk=(r,year,served)=>{const m=/\bre-?\s?elect\s+(senator|sen\.|congr
 // that name began in 2023), and a match by their name alone in someone else's case is marked person, for the page to show
 // whether they're only named as that committee's treasurer.
 export function found(p,{items={},fecRes=null,cmtes=[],looseFec=false,since=null,served=null,born=null,cmIndex=null,ids=[]}={}){
-  const ns=namesOf(p),out=[],ownCmte=ownCommittee(cmtes),cmteOf=committeeOf(cmtes);
+  const ns=namesOf(p),out=[],ownCmte=ownCommittee(cmtes,ns),cmteOf=committeeOf(cmtes,ns);
   // another candidate's committee by that name in the files around the case's year (one first listed in 2000, the files'
   // first cycle, may be older)
   const shared=(key,year)=>!cmIndex||[...(cmIndex.get(key)||new Map())].some(([id,sp])=>!ids.includes(id)&&(!year||!sp||typeof sp!=='object'||(year>=(sp.first>CM_FROM?sp.first-2:-Infinity)&&year<=sp.last+2)));
@@ -474,7 +479,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     // (an FEC case's link with or without /data/: the search gives either)
     const urlKey=u=>String(u||'').replace('://www.fec.gov/data/legal/','://www.fec.gov/legal/');
     const rev=reviews[p.id]||{},seen=new Set((rev.records||[]).map(urlKey)),auto=[],wait=[];
-    const ownCmte=ownCommittee(cmtes);
+    const ownCmte=ownCommittee(cmtes,ns);
     for(const h of hits){if(seen.has(urlKey(h.url)))continue;let d=h.source==='fec'?fecDecision(h):null;
       // not decided by the search result: the case's own page decides it
       if(!d&&h.source==='fec'){const isThem=r=>cmteKey(r)===cmteKey(h.respondent)||names(r,p,ns)||ownCmte(r);d=fecPageDecision(h,await fecPageOf(h).catch(()=>null),isThem);}

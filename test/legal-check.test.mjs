@@ -292,6 +292,11 @@ test('legal check: FEC cases of namesakes: too young, not yet in office, another
   const idx2=new Map([['SANDERS FOR CONGRESS',sp(['H8VT01016',2000,2000],['H0PA19111',2000,2002])],['=SANDERS FOR CONGRESS 2000',sp(['H8VT01016',2000,2000])],['=SANDERS FOR CONGRESS',sp(['H0PA19111',2000,2002])]]);
   assert.equal(cmteFull('Sanders for Congress 2000'),'SANDERS FOR CONGRESS 2000');
   assert.deepEqual(nos(P('Bernard Sanders','Sanders'),res(['4291',['AFL-CIO','Sanders for Congress 2000'],'2000-03-01'],['4400',['Sanders for Congress'],'2001-03-01']),{cmtes:[{name:'SANDERS FOR CONGRESS 2000',first:2000}],cmIndex:idx2,ids:['H8VT01016']}),['4291']);
+  // a committee name of theirs with none of their names in it doesn't count ("Congress 2000" is one of Zoe Lofgren's)
+  assert.deepEqual(nos(P('Zoe Lofgren','Lofgren'),res(['4728',['Roskam For Congress Committee','Lofgren, Carl A.'],'1999-08-02'],['5000',['Lofgren for Congress'],'2004-01-01']),{cmtes:[{name:'LOFGREN FOR CONGRESS',first:2000},{name:'CONGRESS 2000',first:2000}]}),['5000']);
+  assert.deepEqual(nos(P('Madeleine Dean','Dean'),res(['7720',['MAD 4 PA PAC'],'2021-01-01'],['4728',['Roskam for Congress'],'2021-01-01']),{cmtes:[{name:'MAD 4 PA PAC',first:2020}]}),['7720'],'its exact name counts');
+  assert.deepEqual(nos(P('Ro Khanna','Khanna'),res(['7062',['RO FOR CONGRESS, INC.'],'2021-01-01'])),[]);
+  assert.deepEqual(nos(P('Ro Khanna','Khanna'),res(['7062',['RO FOR CONGRESS, INC.'],'2021-01-01']),{cmtes:[{name:'RO FOR CONGRESS INC',first:2012}]}),['7062']);
   assert.equal(cmteKey("McConnell Senate Committee '90"),cmteKey('MCCONNELL SENATE COMMITTEE'));assert.equal(cmteKey('Case for Congress (2)'),'CASE FOR CONGRESS');
   assert.equal(names('Case, Edward',P('Ed Case','Case')),true);
   assert.deepEqual(nos(P('Sean Casten','Casten'),res(['7960',['Casten for Congress','Casten, Tom'],'2022-01-01']),{cmtes:['CASTEN FOR CONGRESS'],cmIndex,ids:['H8IL06139']}),['7960']);
