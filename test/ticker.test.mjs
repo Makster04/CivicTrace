@@ -169,7 +169,7 @@ test('the cards: races still counting first, then newest first as on the page, a
   const portraits={booker:{file:'portraits/booker.webp'}};
   const html=k=>cardHTML(all.find(x=>x.kind===k),{people,portraits});
   assert.match(html('warn'),/Race · still counting · Nov \d+.*Alaska Senate.*%<\/b>/s);
-  assert.match(html('grade'),/<b class="gr-D">D<\/b> <span class="upd-arrow">→<\/span> <b class="gr-B">B<\/b> <small>85%<\/small>/);
+  assert.match(html('grade'),/<span class="upd-was gr-D">D<\/span> <span class="upd-arrow">→<\/span> <b class="gr-B">B<\/b> <small>85%<\/small>/,'the grade before, not bold; the new one bold');
   assert.match(html('promise'),/<img src="\/portraits\/booker.webp".*Partly kept.*Drug decriminalization promise \(Apr 2021\)/s);
   assert.match(html('superpac'),/United Democracy Project.*upd-against">against<\/span> <b>Abdul El-Sayed<\/b>.*\$73.8K|United Democracy Project.*against.*\$74K/s);
   assert.match(html('lobby'),/Boeing PAC.*Paul Tonko.*and 1 more.*\$1K <small>each<\/small>.*Big Defense tracker/s);
