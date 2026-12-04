@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {names,namesOf,givenMatch,found,fecCases,houseEthicsList,conductList,withoutPanel,cmteKey,fecDecision,otherNamed,fecPage,fecPageDecision,campaignSince} from '../scripts/legal-check.mjs';
+import {names,namesOf,givenMatch,found,fecCases,houseEthicsList,conductList,withoutPanel,cmteKey,fecDecision,otherNamed,fecPage,fecPageDecision,campaignSince,anotherNamed} from '../scripts/legal-check.mjs';
 import {applyLegalCheck,legalCheckOf} from '../public/legal-checks.js';
 import {aboveBoard} from '../public/six-scores.js';
 import {gradedPeople} from '../public/scoring.js';
@@ -250,4 +250,40 @@ test('legal check: a different middle initial is someone else; a committee\'s fi
   assert.equal(campaignSince(2000,{H:'1981-05-19'}),1979);
   assert.equal(campaignSince(2000,{}),null);
   assert.equal(campaignSince(2024,{}),2024);
+});
+
+test('legal check: FEC cases of namesakes: too young, not yet in office, another first name, a committee not yet theirs, a treasurer (Dec. 4, 2026)',()=>{
+  const res=(...murs)=>({murs:murs.map(([no,respondents,date])=>({no,name:'',respondents,close_date:`${date}T00:00:00`,dispositions:[]})),adrs:[],admin_fines:[],total_murs:murs.length,total_adrs:0,total_admin_fines:0});
+  const nos=(p,fecRes,o={})=>found(p,{fecRes,...o}).map(h=>h.no);
+  // before they turned 25: Rep. Don Davis (born 1971) wasn't the 1991 "Don Davis for Congress"
+  const davis={name:'Donald G. Davis',short:'Davis',middle:'Gene'};
+  assert.deepEqual(nos(davis,res(['3340',['Davis, Don - acting as treasurer','Don Davis for Congress'],'1991-11-20'],['9000',['Don Davis for Congress'],'2023-05-01']),{born:1971,cmtes:['DON DAVIS FOR CONGRESS']}),['9000']);
+  // a re-election committee for a senator: someone's who was one by then
+  const kennedy=P('John Kennedy','Kennedy');
+  assert.deepEqual(nos(kennedy,res(['1486',['Committee To Re-Elect Senator Kennedy'],'1983-06-01']),{served:{H:null,S:'2017-01-03'},looseFec:true}),[]);
+  assert.deepEqual(nos(P('Edward M. Kennedy','Kennedy'),res(['1486',['Committee To Re-Elect Senator Kennedy'],'1983-06-01']),{served:{H:null,S:'1962-11-07'},looseFec:true}),['1486']);
+  // another first name in the respondent, or another person of their last name in the case
+  assert.equal(anotherNamed('GARRET GRAVES FOR CONGRESS',namesOf(P('Sam Graves','Graves'))),true);
+  assert.equal(anotherNamed('Moran, James',namesOf(P('Jerry Moran','Moran'))),true);
+  assert.equal(anotherNamed('Friends of Dave Joyce',namesOf(P('David P. Joyce','Joyce'))),false);
+  // any one of their names is them, a nickname in quotes too; "FKA" isn't a first name
+  assert.equal(anotherNamed('Cruz, Rafael Edward "Ted"',namesOf(P('Ted Cruz','Cruz'))),false);assert.equal(names('Cruz, Rafael Edward "Ted"',P('Ted Cruz','Cruz')),true);
+  assert.equal(anotherNamed('Maxwell Alejandro Frost for Congress',namesOf(P('Maxwell Frost','Frost'))),false);
+  assert.equal(anotherNamed('Smith, David Adrian',namesOf(P('Adrian Smith','Smith'))),false);
+  assert.equal(anotherNamed('William A. Bennett (FKA Scalise for Congress)',namesOf(P('Steve Scalise','Scalise'))),false);
+  assert.equal(anotherNamed('Committee To Re-Elect Senator Kennedy',namesOf(P('John Kennedy','Kennedy'))),false);
+  assert.equal(anotherNamed('DEMOCRATIC NATIONAL COMMITTEE, ETAL (Jim Graves for Congress)',namesOf(P('Sam Graves','Graves'))),true);
+  assert.equal(anotherNamed('Teresa Doggett for Congress',namesOf(P('Lloyd Doggett','Doggett'))),true);
+  assert.deepEqual(nos(P('Sam Graves','Graves'),res(['1039',['GARRET GRAVES FOR CONGRESS'],'2021-12-01']),{cmtes:['GRAVES FOR CONGRESS']}),[]);
+  assert.deepEqual(nos(P('Jerry Moran','Moran'),res(['5010',['Moran for Congress','Moran, James'],'2001-03-01'],['602',['Moran for Kansas'],'2012-01-01']),{cmtes:['MORAN FOR CONGRESS','MORAN FOR KANSAS']}),['602']);
+  assert.deepEqual(nos(P('Adam B. Schiff','Schiff'),res(['6706',['Schiff for Senate (Peter David Schiff)'],'2013-01-01'])),[]);
+  // a committee by that name only from when it's theirs (Adam Schiff's "Schiff for Senate" began in the 2024 cycle)
+  const schiff=[{name:'SCHIFF FOR CONGRESS',first:2000},{name:'SCHIFF FOR SENATE',first:2024}];
+  assert.deepEqual(nos(P('Adam B. Schiff','Schiff'),res(['545',['Schiff for Senate'],'2011-02-01'],['8200',['Schiff for Senate'],'2024-09-01'],['5000',['Schiff for Congress'],'2003-01-01']),{cmtes:schiff}),['8200','5000']);
+  // their name alone in someone else's case: marked, for the page to show they're only its treasurer
+  const [jj]=found(P('Julie Johnson','Johnson'),{fecRes:res(['7970',['Washington State Democratic Central Committee','Johnson, Julie'],'2022-06-01'])});
+  assert.equal(jj.person,true);
+  const pg=fecPage(CURRENT({respondents:['Washington State Democratic Central Committee','Johnson, Julie'],votes:'b. Find reason to believe that the Washington State Democratic Central Committee and Julie Johnson in her official capacity as treasurer violated 52 U.S.C. § 30104(b)(2).',docs:[['Conciliation and Settlement Agreements','Kelly for Congress and Fred H. Page, Treasurer']]}));
+  assert.ok(pg.treasurers.includes('Julie Johnson'));assert.ok(pg.treasurers.includes('Fred H. Page'));
+  assert.ok(pg.treasurers.some(t=>names(t,P('Julie Johnson','Johnson'))));
 });
