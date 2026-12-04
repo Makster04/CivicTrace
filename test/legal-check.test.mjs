@@ -84,3 +84,21 @@ test('legal check: someone else\'s first name, a committee with no first name, o
   assert.equal(found(P('Adrian Smith','Smith'),{fecRes:res,looseFec:true}).length,1,'without the committee files: every namesake waits, as before');
   assert.equal(cmteKey('Friends of Jason Smith, Inc.'),'FRIENDS OF JASON SMITH');
 });
+
+test('legal check: a shared initial isn\'t a match when the first name differs, nor their last name as a given name (Dec. 4, 2026)',()=>{
+  assert.equal(names('Adams, A. Bruce',P('Alma S. Adams','Adams')),false);
+  assert.equal(names('Harris, Amanda A.',P('Andy Harris','Harris')),false);
+  assert.equal(names('Priest, W. Allen',P('Rick W. Allen','Allen')),false);
+  assert.equal(names('Smith, Frances A.; treasurer',P('Adrian Smith','Smith')),false);
+  assert.equal(names('Allen, Rick W.',P('Rick W. Allen','Allen')),true);
+  assert.equal(names('Representative Nicholas J. Begich',P('Nicholas J. Begich III','Begich')),true);
+  assert.equal(names('Rep. A. Bruce Adams',P('Alma S. Adams','Adams')),false);
+  assert.equal(names('Ossoff, Thomas Jonathan',P('Jon Ossoff','Ossoff')),true);
+  assert.equal(names('Susan M. Collins',P('Susan M. Collins','Collins')),true);
+});
+
+test('legal check: a case by committee name alone, from before their first campaign, is another candidate\'s',()=>{
+  const res={murs:[{no:'1662',name:'',respondents:['Beatty for Congress Committee'],close_date:'1989-07-20T00:00:00'},{no:'8000',name:'',respondents:['Beatty for Congress'],close_date:'2016-05-01T00:00:00'}],adrs:[],admin_fines:[],total_murs:2,total_adrs:0,total_admin_fines:0};
+  const hits=found(P('Joyce Beatty','Beatty'),{fecRes:res,cmtes:['BEATTY FOR CONGRESS'],since:2012});
+  assert.deepEqual(hits.map(h=>h.no),['8000']);
+});
