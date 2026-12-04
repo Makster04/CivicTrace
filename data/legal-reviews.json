@@ -1710,6 +1710,19 @@
     "https://ethics.house.gov/press-releases/statement-chairman-and-ranking-member-committee-ethics-regarding-allegations-relatin-1/",
     "https://ethics.house.gov/committee-reports/matter-representative-gwen-moore/"
    ]
+  },
+  "jordan": {
+   "name": "Jim Jordan",
+   "reviewed": "2026-12-04",
+   "cases": [],
+   "records": [
+    "https://www.fec.gov/legal/matter-under-review/4831/",
+    "https://www.fec.gov/legal/matter-under-review/4994/",
+    "https://www.fec.gov/legal/matter-under-review/5197/",
+    "https://www.fec.gov/legal/matter-under-review/5274/",
+    "https://www.fec.gov/data/legal/matter-under-review/641/"
+   ],
+   "note": "Five FEC cases name \"Jordan, James M.\" (1998 to 2004) or \"Jordan, J M\" (1979): the Democratic strategist James M. Jordan and an earlier namesake, not Rep. Jim Jordan (James Daniel Jordan, who first ran for Congress in 2006)."
   }
  }
 }

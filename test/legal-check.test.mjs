@@ -3,14 +3,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {names,namesOf,givenMatch,found,fecCases,houseEthicsList,conductList,withoutPanel,cmteKey,fecDecision,otherNamed} from '../scripts/legal-check.mjs';
+import {names,namesOf,givenMatch,found,fecCases,houseEthicsList,conductList,withoutPanel,cmteKey,fecDecision,otherNamed,fecPage,fecPageDecision,campaignSince} from '../scripts/legal-check.mjs';
 import {applyLegalCheck,legalCheckOf} from '../public/legal-checks.js';
 import {aboveBoard} from '../public/six-scores.js';
 import {gradedPeople} from '../public/scoring.js';
 
 const P=(name,short,id='x')=>({id,name,short});
 test('legal check: a record names someone by last name with their first name, a form of it, or a title, never a namesake',()=>{
-  assert.deepEqual(namesOf(P('Nicholas J. Begich III','Begich')),{last:'Begich',given:['nicholas','j']});
+  assert.deepEqual(namesOf(P('Nicholas J. Begich III','Begich')),{last:'Begich',given:['nicholas','j'],mid:'j'});
   assert.ok(givenMatch('Nick',['nicholas','j']));assert.ok(givenMatch('Bill',['william']));assert.ok(!givenMatch('Mike',['susan','m']),'a middle initial isn\'t a first name');
   const yes=[['Regarding Representative Mike Collins',P('Mike Collins','Collins')],['Regarding Representative Nick Begich',P('Nicholas J. Begich III','Begich')],
     ['OCE Report Regarding Rep. Sheila Cherfilus-McCormick',P('Sheila Cherfilus-McCormick','Cherfilus-McCormick')],['Representative Hill said',P('J. French Hill','Hill')],
@@ -173,4 +173,81 @@ test('legal check: a working group, a panel in its own sentence, and a member wh
   assert.equal(names(withoutPanel('The working group will consist of Representative Nathaniel Moran and Representative Sylvia Garcia.'),P('Nathaniel Moran','Moran')),false);
   assert.equal(names(withoutPanel('The other two members are Representative Phil English and Representative Robert C. Bobby Scott.'),P('Robert C. "Bobby" Scott','Scott')),false);
   assert.equal(names(withoutPanel('Representative Michael T. McCaul, at his request, did not participate in consideration of or voting on this matter.'),P('Michael T. McCaul','McCaul')),false);
+});
+
+// fec.gov case pages, cut down to the parts read (their real markup: an archived case's subject tree and participants
+// table; a newer case's summary, disposition table and documents table).
+const ARCHIVED=(outcome,respondents)=>`<h1 class="heading__title">MUR #4730</h1><div>Archived case</div><p><strong>SUBJECT:</strong></p><div><p>
+Media<ul class="legal-mur__subject-list"><li class="legal-mur__subject-list-item"><p>newspapers<ul class="legal-mur__subject-list"></ul></p></li></ul></p>
+<p>
+enforcement
+<ul class="legal-mur__subject-list">${outcome.map(o=>`<li class="legal-mur__subject-list-item"><p>
+${o}
+<ul class="legal-mur__subject-list">
+</ul>
+</p></li>`).join('')}</ul>
+</p></div>
+<section id="participants" class="content__section"><table><thead><tr><th>Relationship</th><th>Name</th></tr></thead><tbody>
+<tr class="row-color-normal"><td rowspan="${respondents.length}">Respondent</td><td>${respondents[0]}</td></tr>${respondents.slice(1).map(r=>`<tr><td>${r}</td></tr>`).join('')}
+<tr class="row-color-contrast"><td rowspan="1">Complainant</td><td>O'Brien, Patrick J.</td></tr></tbody></table></section>`;
+const CURRENT=({respondents,votes,rows=[],docs=[]})=>`<h1 class="heading__title">MUR 7780</h1><div class="legal-mur__property"><p><strong>
+RESPONDENTS:
+</strong>
+${respondents.join('; ')}
+</p></div><div class="legal-mur__property"><p><strong>DISPOSITION:</strong> ${votes}</p></div>
+<section id="disposition" class="content__section"><table><thead><tr><th>Disposition</th><th>Penalty</th><th>Respondent</th><th>Citation</th></tr></thead><tbody>
+${rows.map(([d,pen,rs])=>`<tr class="row-color-normal"><td rowspan="${rs.length}">${d}</td><td rowspan="${rs.length}"> ${pen||''} </td><td> ${rs[0]}</td><td>52 U.S.C. §30104</td></tr>${rs.slice(1).map(r=>`<tr><td>${r}</td><td>11 CFR 104.3</td></tr>`).join('')}`).join('')}
+</tbody></table></section>
+<section id="documents" class="content__section"><table><thead><tr><th>Type</th><th>Date</th><th>Document</th></tr></thead><tbody>
+${docs.map(([type,title])=>`<tr class="row-color-normal"><td rowspan="1">${type}</td><td>09/27/2022</td><td><a href="/files/legal/murs/7491/7491_31.pdf">${title}</a>  4 MB</td></tr>`).join('')}
+</tbody></table></section>`;
+
+test('legal check: an FEC case its search result doesn\'t decide is decided from its page on fec.gov (Dec. 4, 2026)',async()=>{
+  const {legalTrouble}=await import('../public/grades.js');
+  const x=o=>({source:'fec',title:'Matter Under Review 4730:',url:'https://www.fec.gov/legal/matter-under-review/4730/',date:'1998-10-29',respondent:'Tammy Baldwin for Congress',dispositions:[],...o});
+  const mine=r=>/Baldwin/.test(r);
+  // archived: the whole case's outcome
+  const a=fecPage(ARCHIVED(['No Action'],['Capital Times, The','Ketterer, George L.; Trs','Tammy Baldwin for Congress','Wineke for Congress']));
+  assert.deepEqual([a.archived,a.closed,a.outcome],[true,true,['No Action']]);assert.deepEqual(a.respondents,['Capital Times, The','Ketterer, George L.; Trs','Tammy Baldwin for Congress','Wineke for Congress']);
+  const no=fecPageDecision(x(),a,mine);assert.deepEqual([no.status,no.stage,no.kind,no.decided],['investigation','closed','technical',1998]);assert.match(no.outcome,/No Action \(the FEC's archived record\)/);
+  // a conciliation agreement: theirs when every respondent is theirs (a treasurer aside); otherwise the record doesn't say with whom
+  const own=fecPageDecision(x(),fecPage(ARCHIVED(['Civil Penalty','Conciliation Agreement'],['Tammy Baldwin for Congress','Myren, Kevin C.;Trs'])),mine);
+  assert.equal(own.status,'finding');
+  const shared=fecPageDecision(x(),fecPage(ARCHIVED(['Conciliation Agreement'],['Tammy Baldwin for Congress','Wineke for Congress'])),mine);
+  assert.deepEqual([shared.status,shared.stage],['investigation','closed']);assert.match(shared.outcome,/without saying with whom/);
+  const none=fecPageDecision(x(),fecPage(ARCHIVED([],['Tammy Baldwin for Congress'])),mine);
+  assert.match(none.outcome,/lists no outcome; counted as closed without a finding/);
+  // newer: dispositions only for others and the file closed: closed without a finding for them
+  const tillis=r=>/Tillis/.test(r),y=o=>x({title:'Matter Under Review 7780: THOM TILLIS COMMITTEE',date:'2022-04-28',respondent:'Thom Tillis Committee',...o});
+  const p1=fecPage(CURRENT({respondents:['Thom Tillis Committee','Crotts, Zachary S.','North Carolina Republican Party'],votes:'1. Dismiss the allegation that the North Carolina Republican Party violated 52 U.S.C. § 30104(b)(4). 5. Close the file.',rows:[['Dismissed-Other','',['Crotts, Zachary S.','North Carolina Republican Party']]]}));
+  assert.deepEqual(p1.dispositions.map(d=>d.respondent),['Crotts, Zachary S.','North Carolina Republican Party']);assert.equal(p1.closed,true);
+  const c1=fecPageDecision(y(),p1,tillis);assert.deepEqual([c1.status,c1.stage],['investigation','closed']);assert.match(c1.outcome,/no disposition against them/);
+  // their own row, and an agreement titled with their committee
+  const p2=fecPage(CURRENT({respondents:['Thom Tillis Committee'],votes:'Close the file.',rows:[['Conciliation: Pre Probable Cause','$9,500.00',['Thom Tillis Committee']]]}));
+  const f2=fecPageDecision(y(),p2,tillis);assert.equal(f2.status,'finding');assert.match(f2.outcome,/\$9,500 civil penalty/);
+  const p3=fecPage(CURRENT({respondents:['Thom Tillis Committee','American Ethane Company, LLC'],votes:'Close the file.',docs:[['Conciliation and Settlement Agreements','Thom Tillis Committee and Collin McMichael, Treasurer']]}));
+  assert.equal(fecPageDecision(y(),p3,tillis).status,'finding');
+  const p4=fecPage(CURRENT({respondents:['Thom Tillis Committee','American Ethane Company, LLC'],votes:'Close the file.',docs:[['Conciliation and Settlement Agreements','American Ethane Co., LLC and John Houghtaling']]}));
+  assert.equal(fecPageDecision(y(),p4,tillis).stage,'closed','the agreement is with someone else');
+  // not closed: an unresolved allegation, 7.5 points (15 × ½ technical), until its outcome is recorded; a close date in
+  // the search result closes it
+  const p5=fecPage(CURRENT({respondents:['Thom Tillis Committee'],votes:'Find reason to believe that the Thom Tillis Committee violated 52 U.S.C. § 30104(b).'}));
+  const open=fecPageDecision(y(),p5,tillis);assert.equal(open.status,'allegation');
+  assert.deepEqual(legalTrouble([open],{asOfYear:2026}).rows.map(r=>r.points),[7.5]);
+  assert.equal(fecPageDecision(y({closed:true}),p5,tillis).stage,'closed');
+  assert.equal(fecPageDecision(y(),fecPage('<html>Page not found</html>'),tillis),null,'a page that can\'t be read: it waits for the next run');
+});
+
+test('legal check: a different middle initial is someone else; a committee\'s first year in the files isn\'t its first year (Dec. 4, 2026)',()=>{
+  assert.equal(names('Jordan, James M.',{name:'Jim Jordan',middle:'Daniel'}),false);
+  assert.equal(names('James M. Jordan for Congress',{name:'Jim Jordan',middle:'Daniel'}),false);
+  assert.equal(names('Jordan, James D.',{name:'Jim Jordan',middle:'Daniel'}),true);
+  assert.equal(names('Hoyer, Steny H.',P('Steny H. Hoyer','Hoyer')),true);
+  assert.equal(names('Davis, Donald S.',{name:'Don Davis',middle:'Gene'}),false);
+  assert.equal(names('Hill, J. French',P('J. French Hill','Hill')),true,'an initial before the name they go by isn\'t a middle initial');
+  // the committee files start in 2000: a first committee there says only that it's older, so the year they took office decides
+  assert.equal(campaignSince(2012,{H:'2013-01-03'}),2011);
+  assert.equal(campaignSince(2000,{H:'1981-05-19'}),1979);
+  assert.equal(campaignSince(2000,{}),null);
+  assert.equal(campaignSince(2024,{}),2024);
 });
