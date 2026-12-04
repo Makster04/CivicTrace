@@ -46,7 +46,7 @@ const NICK={bill:['william'],billy:['william'],will:['william'],bob:['robert'],b
   chuck:['charles'],chip:['charles'],ted:['edward','theodore'],ned:['edward'],tony:['anthony'],hank:['henry'],jack:['john'],peggy:['margaret'],
   maggie:['margaret'],betsy:['elizabeth'],liz:['elizabeth'],beth:['elizabeth'],sandy:['sandra','alexander'],sasha:['alexandra'],buddy:['earl'],
   chris:['christopher','christine'],kate:['katherine','kathryn'],katie:['katherine','kathryn'],jim:['james'],jimmy:['james'],
-  andy:['andrew'],tom:['thomas'],tim:['timothy'],dan:['daniel'],dave:['david'],don:['donald'],ron:['ronald'],ronny:['ronald'],steve:['steven','stephen'],
+  andy:['andrew'],ed:['edward','edwin'],tom:['thomas'],tim:['timothy'],dan:['daniel'],dave:['david'],don:['donald'],ron:['ronald'],ronny:['ronald'],steve:['steven','stephen'],
   pat:['patrick','patricia'],joe:['joseph'],larry:['lawrence'],harry:['harold','henry'],hal:['harold','henry'],jerry:['gerald','jerome'],
   lou:['louis'],mike:['michael'],matt:['matthew'],nick:['nicholas'],greg:['gregory'],ben:['benjamin'],sam:['samuel'],vicky:['victoria'],
   debbie:['deborah'],deb:['deborah'],sue:['susan'],jen:['jennifer'],jenny:['jennifer'],becca:['rebecca'],abby:['abigail'],ali:['alison','alexandra']};
@@ -220,15 +220,17 @@ export function fecPageDecision(x,page,isThem){
 // ---------- Their own campaign committees ----------
 // Every principal campaign committee's name by candidate ID, from the FEC's committee files for each cycle since 2000
 // (cmYY.zip, kept in dir; the current cycle's read again weekly): byCand, candidate ID → Map(committee name → the first
-// cycle it's in the files under them); first, their first cycle. complete: every file was read.
+// cycle it's in the files under them); first, their first cycle; byName, a committee name (cmteKey) → every candidate ID
+// it was a committee of, to tell a name only they used from one others used too. complete: every file was read.
 export async function campaignCommittees(dir,{from=2000,to=2026,log=console.log}={}){
-  const byCand=new Map(),first=new Map();let complete=true;
+  const byCand=new Map(),first=new Map(),byName=new Map();let complete=true;
   for(let y=from;y<=to;y+=2){const yy=String(y).slice(2),file=path.join(dir,`cm${yy}.zip`);
     try{if(y===to||!fs.existsSync(file))await download(file,`https://www.fec.gov/files/bulk-downloads/${y}/cm${yy}.zip`,false);
       const txt=[...unzip(fs.readFileSync(file)).values()].find(Boolean)?.toString('utf8')||'';
-      for(const line of txt.split('\n')){const v=line.split('|'),cand=(v[14]||'').trim(),name=(v[1]||'').trim();if(cand&&name){const m=byCand.get(cand)||byCand.set(cand,new Map()).get(cand);if(!m.has(name)||y<m.get(name))m.set(name,y);if(!first.has(cand)||y<first.get(cand))first.set(cand,y);}}}
+      for(const line of txt.split('\n')){const v=line.split('|'),cand=(v[14]||'').trim(),name=(v[1]||'').trim();if(cand&&name){const m=byCand.get(cand)||byCand.set(cand,new Map()).get(cand);if(!m.has(name)||y<m.get(name))m.set(name,y);if(!first.has(cand)||y<first.get(cand))first.set(cand,y);
+        const k=cmteKey(name);(byName.get(k)||byName.set(k,new Set()).get(k)).add(cand);}}}
     catch(e){complete=false;log(`  committees ${y}: couldn't be read (${e.message})`);}}
-  return {byCand,first,complete};
+  return {byCand,first,byName,complete};
 }
 // A person's FEC candidate IDs: the site's, and every one congress-legislators lists for them (by bioguide ID).
 export function fecIdsOf(p,legislators=new Map()){return [...new Set([p.fecCand,...(legislators.get(p.bioguide)||[])].filter(Boolean))];}
@@ -342,7 +344,8 @@ async function fec(p,ns,key){
 // cmtes: their own campaign committees' names (the FEC's committee files, by their candidate IDs), for an FEC respondent
 // with no first name ("Collins for Senator"). Since Dec. 4, 2026 an FEC respondent counts only with their first name (or
 // "Last, First") or as one of their own committees: a committee with no first name had matched every namesake.
-export const cmteKey=n=>String(n||'').toUpperCase().replace(/&/g,' AND ').replace(/[^A-Z0-9 ]+/g,' ').replace(/\b(?:INC|THE|COMMITTEE|CMTE)\b/g,' ').replace(/\s+/g,' ').trim();
+// (a cycle in the name doesn't make it another committee: "McConnell Senate Committee '90" is "McConnell Senate Committee")
+export const cmteKey=n=>String(n||'').toUpperCase().replace(/&/g,' AND ').replace(/[^A-Z0-9 ]+/g,' ').replace(/\b(?:INC|THE|COMMITTEE|CMTE|\d{1,2}|(?:19|20)\d{2})\b/g,' ').replace(/\s+/g,' ').trim();
 // since: the first cycle one of their committees is in the FEC's files; a case before it, by committee name alone, is
 // another candidate's ("Beatty for Congress Committee" in 1989 isn't Joyce Beatty's, who first ran in 2012).
 // served: when they first took office in each chamber ({H: '2009-01-06', S: …}, congress-legislators' terms): the House
@@ -354,10 +357,10 @@ export const cmteKey=n=>String(n||'').toUpperCase().replace(/&/g,' AND ').replac
 const cmteName=c=>typeof c==='string'?c:c?.name;
 export function ownCommittee(cmtes=[]){const own=[...new Set(cmtes.map(c=>cmteKey(cmteName(c))))].filter(k=>k.length>=8);
   return r=>{const k=cmteKey(r);return own.some(c=>k===c||k.startsWith(`${c} `)||k.includes(` ${c} `)||k.endsWith(` ${c}`));};}
-// The first cycle the respondent's name is one of their committees' (0: not known), or null when it isn't one.
-export function committeeFirst(cmtes=[]){
-  const own=cmtes.map(c=>({k:cmteKey(cmteName(c)),first:typeof c==='object'?Number(c.first)||0:0})).filter(c=>c.k.length>=8);
-  return r=>{const k=cmteKey(r),m=own.filter(({k:c})=>k===c||k.startsWith(`${c} `)||k.includes(` ${c} `)||k.endsWith(` ${c}`));return m.length?Math.min(...m.map(x=>x.first)):null;};
+// The committee of theirs the respondent's name is ({key, first}: its first cycle, 0 when not known), or null.
+export function committeeOf(cmtes=[]){
+  const own=cmtes.map(c=>({key:cmteKey(cmteName(c)),first:typeof c==='object'?Number(c.first)||0:0})).filter(c=>c.key.length>=8);
+  return r=>{const k=cmteKey(r),m=own.filter(({key:c})=>k===c||k.startsWith(`${c} `)||k.includes(` ${c} `)||k.endsWith(` ${c}`));return m.length?m.reduce((a,b)=>b.first<a.first?b:a):null;};
 }
 // Whether a text names someone else of their last name: first names in front, none of them theirs ("Garret Graves for
 // Congress", "Peter David Schiff"), or after a comma ("Moran, James" for Jerry Moran). Any one of theirs is them:
@@ -380,14 +383,19 @@ const TREASURER=/;\s*Trs\b|\btreasurer\b/i;
 // that office by then: Ted Kennedy's, not John Kennedy's (a senator since 2017).
 const reElectOk=(r,year,served)=>{const m=/\bre-?\s?elect\s+(senator|sen\.|congressman|congresswoman|representative|rep\.)/i.exec(r);
   if(!m||!served||!year)return true;const from=served[/^sen/i.test(m[1])?'S':'H'];return !!from&&Number(String(from).slice(0,4))<=year;};
+// cmIndex: the committee files' names (campaignCommittees' byName) and ids, their candidate IDs: a committee name another
+// candidate used too ("Moran for Congress" was Jerry Moran's and Jim Moran's) counts only in a case that names them too;
+// one only they used counts as it is, whoever else of their last name the case names (its treasurer: Tom Casten for
+// Sean Casten). Without cmIndex, a committee-name match doesn't count in a case naming another person of their last name.
 // born: the year they were born; an FEC case from before they turned 25, old enough for the House, isn't theirs (Rep. Don
 // Davis was 20 when "Don Davis for Congress" settled in 1991). Since Dec. 4, 2026 too: a respondent naming someone else of
 // their last name isn't them, a committee-name match doesn't count in a case naming another person of their last name or
 // from before that committee was theirs (Peter Schiff's 2010 "Schiff for Senate" isn't Adam Schiff's, whose committee by
 // that name began in 2023), and a match by their name alone in someone else's case is marked person, for the page to show
 // whether they're only named as that committee's treasurer.
-export function found(p,{items={},fecRes=null,cmtes=[],looseFec=false,since=null,served=null,born=null}={}){
-  const ns=namesOf(p),out=[],ownCmte=ownCommittee(cmtes),cmteFirst=committeeFirst(cmtes);
+export function found(p,{items={},fecRes=null,cmtes=[],looseFec=false,since=null,served=null,born=null,cmIndex=null,ids=[]}={}){
+  const ns=namesOf(p),out=[],ownCmte=ownCommittee(cmtes),cmteOf=committeeOf(cmtes);
+  const shared=key=>!cmIndex||[...(cmIndex.get(key)||[])].some(id=>!ids.includes(id));
   // (each record's text without the panel's sentences, worked out once)
   for(const [source,list] of Object.entries(items)){
     const ch=source==='senate-ethics'?'S':'H',from=served?served[ch]:undefined;
@@ -401,8 +409,10 @@ export function found(p,{items={},fecRes=null,cmtes=[],looseFec=false,since=null
   if(fecRes)for(const c of fecCases(fecRes).cases){
     const year=Number(String(c.date||'').slice(0,4))||null;
     if(born&&year&&year<born+25)continue;
-    const early=since&&year&&year<since-1,another=c.respondents.some(x=>!TREASURER.test(x)&&anotherNamed(x,ns));
-    const byCmte=r=>{if(early||another)return false;const f=cmteFirst(r);return f!=null&&!(f>CM_FROM&&year&&year<f-2);};
+    const early=since&&year&&year<since-1;
+    const named=()=>c.respondents.some(x=>!anotherNamed(x,ns)&&names(x,p,ns)),another=()=>c.respondents.some(x=>!TREASURER.test(x)&&anotherNamed(x,ns));
+    const byCmte=r=>{if(early)return false;const m=cmteOf(r);if(!m||(m.first>CM_FROM&&year&&year<m.first-2))return false;
+      return !shared(m.key)||(cmIndex?named():!another());};
     const r=c.respondents.find(r=>reElectOk(r,year,served)&&!anotherNamed(r,ns)&&(names(r,p,ns,{loose:looseFec})||byCmte(r)));if(!r)continue;
     const person=/^[^,]+,\s*[A-Z]/.test(r)&&!c.respondents.some(x=>ownCmte(x));
     out.push({source:'fec',title:c.title,url:c.url,date:c.date,kind:c.kind,no:c.no,respondent:r,status:c.status,closed:c.closed,...(person?{person:true}:{}),dispositions:c.dispositions.filter(d=>!d.respondent||d.respondent===r||names(d.respondent,p,ns)||ownCmte(d.respondent)).map(d=>[d.disposition,d.penalty]).slice(0,6)});
@@ -443,7 +453,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     // when they took office in each chamber (congress-legislators, else the site's own "since"); a member-elect, never
     const t=terms.get(p.bioguide)||{},served={H:t.H||(p.chamber==='H'&&p.since)||null,S:t.S||(p.chamber==='S'&&p.since)||null};
     const since=campaignSince(firsts.length?Math.min(...firsts):null,served);
-    const all=found(p,{items,fecRes,cmtes,looseFec:!cm.complete,since,served:terms.size||p.since?served:null,born:births.get(p.bioguide)||null});
+    const all=found(p,{items,fecRes,cmtes,looseFec:!cm.complete,since,served:terms.size||p.since?served:null,born:births.get(p.bioguide)||null,cmIndex:cm.complete?cm.byName:null,ids});
     // named by their name alone in someone else's case: not theirs when the page names them only as its treasurer
     const hits=[];for(const h of all){if(h.person){const pg=await fecPageOf(h).catch(()=>null);if(pg?.treasurers?.some(t=>names(t,p,ns)))continue;}hits.push(h);}
     // what's settled: the records a person reviewed, and the FEC cases decided by their outcome; the rest waits
