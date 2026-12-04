@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {names,namesOf,givenMatch,found,fecCases,houseEthicsList,conductList} from '../scripts/legal-check.mjs';
+import {names,namesOf,givenMatch,found,fecCases,houseEthicsList,conductList,withoutPanel,cmteKey} from '../scripts/legal-check.mjs';
 import {applyLegalCheck,legalCheckOf} from '../public/legal-checks.js';
 import {aboveBoard} from '../public/six-scores.js';
 import {gradedPeople} from '../public/scoring.js';
@@ -57,4 +57,30 @@ test('legal check: runs monthly on autopilot, an hour after the FEC money job',a
   const i=JOBS.findIndex(j=>j.key==='legal');assert.equal(JOBS[i-1].key,'money');assert.equal(JOBS[i].wait,60);
   assert.deepEqual(JOBS[i].steps,[['scripts/legal-check.mjs']]);
   const pkg=JSON.parse(fs.readFileSync(new URL('../package.json',import.meta.url),'utf8'));assert.match(pkg.scripts['legal:check'],/legal-check\.mjs/);
+});
+
+test('legal check: someone else\'s first name, a committee with no first name, or a seat on the investigating panel isn\'t them (Dec. 4, 2026)',()=>{
+  // their last name as another person's first name
+  assert.equal(names('Regarding Representative James E. Clyburn',P('John James','James')),false);
+  assert.equal(names('Regarding Representative James E. Clyburn',P('James E. Clyburn','Clyburn')),true);
+  assert.equal(names('JACK GRAHAM FOR U.S. SENATE',P('Brian Jack','Jack')),false);
+  assert.equal(names('Kim Klacik for Congress',P('Young Kim','Kim')),false);
+  assert.equal(names('Senator Collins Public Letter of Admonition',P('Susan M. Collins','Collins')),true,'a title\'s words after the name');
+  assert.equal(names('Representative Hill said',P('J. French Hill','Hill')),true);
+  // the investigating panel's members, named in the statement about someone else
+  const body='The Committee voted to establish an investigative subcommittee. Representative Suzanne Bonamici will serve as the Ranking Member of the subcommittee. Representative Blake Farenthold is under review.';
+  assert.equal(names(withoutPanel(body),P('Suzanne Bonamici','Bonamici')),false);
+  assert.equal(names(withoutPanel(body),P('Blake Farenthold','Farenthold')),true);
+  const two='The two members of the Investigative Subcommittee are the Honorable Andrew R. Garbarino and the Honorable Troy A. Carter. The Committee will review Rep. Jane Doe.';
+  assert.equal(names(withoutPanel(two),P('John R. Carter','Carter')),false,'an initial\'s period doesn\'t end the sentence');
+  assert.equal(names(withoutPanel(two),P('Jane Doe','Doe')),true);
+  // an FEC respondent: their first name, or one of their own committees; a committee with no first name alone isn't them
+  const res={murs:[{no:'1',name:'COLLINS FOR SENATOR',respondents:['Collins for Senator'],dispositions:[{respondent:'Collins for Senator',disposition:'Dismissed',penalty:null}],case_status:'Closed'},
+    {no:'2',name:'SMITH FOR CONGRESS',respondents:['Smith for Congress']}],adrs:[],admin_fines:[],total_murs:2,total_adrs:0,total_admin_fines:0};
+  assert.deepEqual(found(P('Susan M. Collins','Collins'),{fecRes:res}).length,0,'no committee names: not counted');
+  const c=found(P('Susan M. Collins','Collins'),{fecRes:res,cmtes:['COLLINS FOR SENATOR']});
+  assert.deepEqual(c.map(x=>[x.no,x.respondent,x.dispositions]),[['1','Collins for Senator',[['Dismissed',null]]]]);
+  assert.equal(found(P('Adrian Smith','Smith'),{fecRes:res,cmtes:['ADRIAN SMITH FOR CONGRESS']}).length,0,'another Smith\'s committee');
+  assert.equal(found(P('Adrian Smith','Smith'),{fecRes:res,looseFec:true}).length,1,'without the committee files: every namesake waits, as before');
+  assert.equal(cmteKey('Friends of Jason Smith, Inc.'),'FRIENDS OF JASON SMITH');
 });
