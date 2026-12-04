@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {names,namesOf,givenMatch,found,fecCases,houseEthicsList,conductList,withoutPanel,cmteKey,fecDecision,otherNamed,fecPage,fecPageDecision,campaignSince,anotherNamed} from '../scripts/legal-check.mjs';
+import {names,namesOf,givenMatch,found,fecCases,houseEthicsList,conductList,withoutPanel,cmteKey,fecDecision,otherNamed,fecPage,fecPageDecision,campaignSince,anotherNamed,cmteFull} from '../scripts/legal-check.mjs';
 import {applyLegalCheck,legalCheckOf} from '../public/legal-checks.js';
 import {aboveBoard} from '../public/six-scores.js';
 import {gradedPeople} from '../public/scoring.js';
@@ -278,9 +278,20 @@ test('legal check: FEC cases of namesakes: too young, not yet in office, another
   assert.deepEqual(nos(P('Jerry Moran','Moran'),res(['5010',['Moran for Congress','Moran, James'],'2001-03-01'],['602',['Moran for Kansas'],'2012-01-01']),{cmtes:['MORAN FOR CONGRESS','MORAN FOR KANSAS']}),['602']);
   // with the committee files: a name another candidate used too counts only in a case naming them; a name only they used
   // counts whoever else of their last name it names (the committee's treasurer)
-  const cmIndex=new Map([['MORAN FOR CONGRESS',new Set(['H6KS01096','H0VA08040'])],['MORAN FOR KANSAS',new Set(['H6KS01096'])],['CASTEN FOR CONGRESS',new Set(['H8IL06139'])]]);
+  const sp=(...xs)=>new Map(xs.map(([id,first,last])=>[id,{first,last}]));
+  const cmIndex=new Map([['MORAN FOR CONGRESS',sp(['H6KS01096',2000,2010],['H0VA08040',2000,2014])],['MORAN FOR KANSAS',sp(['H6KS01096',2010,2026])],['CASTEN FOR CONGRESS',sp(['H8IL06139',2018,2026])],
+    ['MARKEY FOR CONGRESS',sp(['H6MA07101',2000,2012],['H8CO04114',2008,2010])],['SCHUMER',sp(['S8NY00082',2000,2004])]]);
   const moran={cmtes:['MORAN FOR CONGRESS','MORAN FOR KANSAS'],cmIndex,ids:['H6KS01096']};
   assert.deepEqual(nos(P('Jerry Moran','Moran'),res(['5010',['Moran for Congress','Moran, James'],'2001-03-01'],['5141',['Moran for Congress'],'2001-05-01'],['5200',['Moran for Congress','Moran, Jerry'],'2002-05-01'],['602',['Moran for Kansas','Moran, Bob'],'2012-01-01']),moran),['5200','602']);
+  // another candidate's committee by the name counts only around when it was in the files: Betsy Markey's (2008 to 2010)
+  // doesn't make Ed Markey's 2001 case anyone else's, but does his 2009 one; a short name counts exactly ("Schumer '98")
+  const markey={cmtes:[{name:'MARKEY FOR CONGRESS',first:2000}],cmIndex,ids:['H6MA07101']};
+  assert.deepEqual(nos(P('Edward J. Markey','Markey'),res(['038',['Markey for Congress Committee'],'2001-05-01'],['6100',['Markey for Congress'],'2009-05-01']),markey),['038']);
+  assert.deepEqual(nos(P('Charles E. Schumer','Schumer'),res(['5238',["Schumer '98"],'2003-05-01']),{cmtes:[{name:"SCHUMER '98",first:2000}],cmIndex,ids:['S8NY00082']}),['5238']);
+  // the full name, cycle kept, decides first: "Sanders for Congress 2000" was Bernie Sanders's alone
+  const idx2=new Map([['SANDERS FOR CONGRESS',sp(['H8VT01016',2000,2000],['H0PA19111',2000,2002])],['=SANDERS FOR CONGRESS 2000',sp(['H8VT01016',2000,2000])],['=SANDERS FOR CONGRESS',sp(['H0PA19111',2000,2002])]]);
+  assert.equal(cmteFull('Sanders for Congress 2000'),'SANDERS FOR CONGRESS 2000');
+  assert.deepEqual(nos(P('Bernard Sanders','Sanders'),res(['4291',['AFL-CIO','Sanders for Congress 2000'],'2000-03-01'],['4400',['Sanders for Congress'],'2001-03-01']),{cmtes:[{name:'SANDERS FOR CONGRESS 2000',first:2000}],cmIndex:idx2,ids:['H8VT01016']}),['4291']);
   assert.equal(cmteKey("McConnell Senate Committee '90"),cmteKey('MCCONNELL SENATE COMMITTEE'));assert.equal(cmteKey('Case for Congress (2)'),'CASE FOR CONGRESS');
   assert.equal(names('Case, Edward',P('Ed Case','Case')),true);
   assert.deepEqual(nos(P('Sean Casten','Casten'),res(['7960',['Casten for Congress','Casten, Tom'],'2022-01-01']),{cmtes:['CASTEN FOR CONGRESS'],cmIndex,ids:['H8IL06139']}),['7960']);
