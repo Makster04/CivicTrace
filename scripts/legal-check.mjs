@@ -10,7 +10,8 @@
 //     Conduct                (conduct.house.gov, the Office of Congressional Ethics until 2025)
 //   Senate Ethics Committee  its letters to members and press releases (ethics.senate.gov)
 //   FEC enforcement          cases naming them or their campaign as a respondent: Matters Under Review, alternative
-//                            dispute resolutions and administrative fines (the FEC's legal search; needs FEC_API_KEY)
+//                            dispute resolutions and administrative fines (the FEC's legal search; needs FEC_API_KEY,
+//                            or FEC_API_KEY=header in a cloud session whose network secrets send it as X-Api-Key)
 // A name counts as found when the record names someone with their last name and either their first name (or a form of
 // it: Nick for Nicholas, Bill for William) or no first name at all; a different first name is someone else. A search
 // that can't finish (a site down, an FEC search with more cases than it returns) finds nothing for no one: those people
@@ -333,7 +334,8 @@ async function fecPageOf(h){
 async function fec(p,ns,key){
   const k=`fec/${hash(lc(ns.last))}.json`,c=cached(k);
   if(c&&Date.now()-c.at<25*864e5)return c.res;
-  const url=from=>`https://api.open.fec.gov/v1/legal/search/?api_key=${encodeURIComponent(key)}&case_respondents=${encodeURIComponent(ns.last)}&hits_returned=200&from_hit=${from}`;
+  // (FEC_API_KEY=header: the key isn't in the address; a cloud session's network adds it as the X-Api-Key header)
+  const url=from=>`https://api.open.fec.gov/v1/legal/search/?${key==='header'?'':`api_key=${encodeURIComponent(key)}&`}case_respondents=${encodeURIComponent(ns.last)}&hits_returned=200&from_hit=${from}`;
   const res=await get(url(0),{json:true,wait:3700,tries:6});
   for(let from=200;from<600;from+=200){
     if(!['murs','adrs','admin_fines'].some(t=>(res[`total_${t}`]||0)>from))break;
@@ -442,7 +444,7 @@ export function found(p,{items={},fecRes=null,cmtes=[],looseFec=false,since=null
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const args=process.argv.slice(2),dry=args.includes('--dry-run'),only=(args[args.indexOf('--only')+1]||'').split(',').filter(Boolean),onlyOn=args.includes('--only');
   const key=process.env.FEC_API_KEY||'';
-  if(!key&&!dry){console.log('The FEC search needs FEC_API_KEY (in .dev.vars, as for the other FEC jobs). Nothing written.');process.exit(1);}
+  if(!key&&!dry){console.log('The FEC search needs FEC_API_KEY (in .dev.vars, as for the other FEC jobs; FEC_API_KEY=header where the network adds it). Nothing written.');process.exit(1);}
   const research=read('public/research.json'),reviewed=new Set([...(research.members||[]),...(research.cands||[]),...(research.featured||[])].filter(p=>p.ethicsSearched).map(p=>p.id));
   const people=[...read('public/senate.json').senators.map(x=>({...x,chamber:'S'})),...read('public/house.json').members.map(x=>({...x,chamber:'H'})),...(readIf('public/members-elect.json')?.members||[])]
     .filter((p,i,a)=>!reviewed.has(p.id)&&a.findIndex(q=>q.id===p.id)===i&&(!onlyOn||only.includes(p.id)));
