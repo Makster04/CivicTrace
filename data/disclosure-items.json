@@ -1,6 +1,6 @@
 {
  "about": "Every sitting member's (and each full profile's) latest annual financial disclosures as the refresh read them (src/schedules.mjs): earned income, positions held outside government, agreements, gifts and paid travel, from the newest two reports read. Written by npm run disclosures:export; matched by scripts/match-conflicts.mjs.",
- "built": "2026-12-03",
+ "built": "2026-12-04",
  "people": {
   "ossoff": {
    "name": "Jon Ossoff",
@@ -26926,17 +26926,16 @@
    "reports": [
     {
      "year": 2025,
-     "filed": "2026-07-14",
-     "type": "O",
-     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078334.pdf",
+     "filed": "2026-12-01",
+     "type": "A",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10082731.pdf",
      "income": [
       {
-       "source": "Commonwealth of Massachusetts",
-       "type": "Pension",
+       "source": "Focus Partners IRA - Spouse RMD",
        "amounts": [
-        116073.84
+        null
        ],
-       "text": "Commonwealth of Massachusetts Pension RMD $116,073.84"
+       "text": "Focus Partners IRA - Spouse RMD N/A"
       },
       {
        "source": "US Airways",
@@ -26947,18 +26946,19 @@
        "text": "US Airways Retirement Plan Spouse RMD N/A"
       },
       {
+       "source": "Commonwealth of Massachusetts",
+       "type": "Pension",
+       "amounts": [
+        116073.84
+       ],
+       "text": "Commonwealth of Massachusetts Pension RMD $116,073.84"
+      },
+      {
        "source": "Focus Partners IRA - Self RMD",
        "amounts": [
         293310
        ],
        "text": "Focus Partners IRA - Self RMD $293,310.00"
-      },
-      {
-       "source": "Focus Partners IRA - Spouse RMD",
-       "amounts": [
-        null
-       ],
-       "text": "Focus Partners IRA - Spouse RMD N/A"
       }
      ],
      "positions": [
@@ -26980,9 +26980,9 @@
     },
     {
      "year": 2024,
-     "filed": "2025-05-15",
-     "type": "O",
-     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10066140.pdf",
+     "filed": "2026-12-01",
+     "type": "A",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10081500.pdf",
      "income": [
       {
        "source": "Commonwealth of Massachusetts retirement plan",
