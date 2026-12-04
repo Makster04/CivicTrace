@@ -27,7 +27,7 @@ import {unzip} from './xlsx.mjs';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=f=>JSON.parse(fs.readFileSync(path.join(ROOT,f),'utf8')),readIf=f=>{try{return read(f);}catch{return null;}};
-export const OUT='public/legal-checks.json',QUEUE='data/legal-review-queue.json',CACHE='.local/legal';
+export const OUT='public/legal-checks.json',QUEUE='data/legal-review-queue.json',CACHE='.local/legal',REVIEWS='data/legal-reviews.json';
 const UA='public-ledger-research';
 export const SOURCES=[
   {key:'house-ethics',t:'House Ethics Committee statements and reports',u:'https://ethics.house.gov/press-releases/'},
@@ -80,21 +80,31 @@ const NOT_GIVEN=/^(?:of|for|the|and|friends|committee|congress|senate|campaign|v
 // name of its own (loose: an FEC respondent, "Collins for Senate"). "Smith, Jason" counts by the names after the comma.
 // A different first name is someone else, and so is a committee's chair or ranking member signing ("Chairman Guest").
 const SIGNER=/^(?:chairman|chairwoman|chair|vice|ranking|member)$/i;
-const TITLE=/^(?:rep|representative|congressman|congresswoman|senator|sen|delegate|commissioner|mr|mrs|ms|dr|hon|honorable)\.?$/i;
+// (Mr., Ms. and Dr. are left out since Dec. 4, 2026: the committees' statements call members Representative or Senator,
+// and Mr. or Ms. is their staff, "Mr. Kim")
+const TITLE=/^(?:rep|representative|congressman|congresswoman|senator|sen|delegate|commissioner|hon|honorable)\.?$/i;
 const caps=t=>{const L=t.replace(/[^A-Za-z]/g,'');return L.length>3&&L.replace(/[^A-Z]/g,'').length/L.length>0.6;};
 const titleCase=t=>t.toLowerCase().replace(/\b([a-z])/g,c=>c.toUpperCase());
 export function names(text,p,ns=namesOf(p),{loose=false}={}){
   let t=norm(text);if(!ns.last)return false;if(caps(t))t=titleCase(t);
-  const re=new RegExp(`(^|[^A-Za-z'-])${esc(ns.last).replace(/[\s-]+/g,'[\\s-]+')}(?![A-Za-z'])`,'g');
+  const re=new RegExp(`(^|[^A-Za-z'-])${esc(ns.last).replace(/[\s-]+/g,'[\\s-]+')}(?![A-Za-z'-])`,'g');
   const word=w=>(w||'').replace(/[,.;:]$/,'');
   let m;while((m=re.exec(t))){
     const before=t.slice(0,m.index+m[1].length).trim().split(/\s+/).filter(Boolean),prev=word(before.pop()),prev2=word(before.pop()),prev3=word(before.pop());
     if([prev,prev2,prev3].some(w=>SIGNER.test(w))&&!TITLE.test(prev2)&&!TITLE.test(prev))continue;
+    const head=t.slice(0,m.index+m[1].length);
+    // the committee's chair or ranking member by title, "the Ranking Member, Representative Linda T. Sanchez" (Dec. 4, 2026)
+    if(/\b(?:Chair(?:man|woman)?|Ranking (?:Republican |Minority )?Member|Vice Chair(?:man|woman)?),?\s+(?:the\s+)?(?:(?:Representative|Rep\.|Senator|Sen\.)\s+)?(?:[A-Z][A-Za-z.'-]*\s+){0,2}$/.test(head))continue;
+    // their last name in another name's given-name place, "Priest, W. Allen" (since Dec. 4, 2026)
+    const inv=/([A-Z][A-Za-z'-]+),\s+(?:[A-Z][A-Za-z.'-]*\s+){0,2}$/.exec(head);
+    if(inv&&!NOT_GIVEN.test(inv[1])&&!TITLE.test(inv[1]))continue;
+    // a first name decides; an initial counts only when no first name is given ("Adams, A. Bruce" isn't Alma S. Adams)
+    const decide=ws=>{const full=ws.filter(w=>w.replace(/\.$/,'').length>1);return (full.length?full:ws).some(w=>givenMatch(w,ns.given));};
     const comma=/^,\s*((?:[A-Z][A-Za-z.'-]*\s*){1,3})/.exec(t.slice(m.index+m[0].length));
-    if(comma){const ws=comma[1].trim().split(/\s+/).filter(w=>!NOT_GIVEN.test(w.replace(/\.$/,'')));if(ws.length){if(ws.some(w=>givenMatch(w,ns.given)))return true;continue;}}
+    if(comma){const ws=comma[1].trim().split(/\s+/).filter(w=>!NOT_GIVEN.test(w.replace(/\.$/,'')));if(ws.length){if(decide(ws))return true;continue;}}
     const isName=w=>/^[A-Z][A-Za-z.'-]*$/.test(w)&&!NOT_GIVEN.test(w.replace(/\.$/,''))&&!TITLE.test(w);
     // "Rep. Mike Collins", "Jason Smith for Congress", "Nicholas J. Begich": the word (or two) in front
-    if(isName(prev)){if([prev,prev2].filter(isName).some(w=>givenMatch(w,ns.given)))return true;continue;}
+    if(isName(prev)){if(decide([prev,prev2].filter(isName)))return true;continue;}
     // with no first name of theirs in front: their last name could be someone else's first ("Representative James E.
     // Clyburn", "Jack Graham for U.S. Senate", "Kim Klacik for Congress"); a name-like word right after it is that
     // person's last name (since Dec. 4, 2026)
@@ -108,22 +118,50 @@ export function names(text,p,ns=namesOf(p),{loose=false}={}){
 const TITLE_WORDS=/^(?:public|letter|letters|statement|statements|report|reports|regarding|admonition|investigation|investigations|referral|review|committee|ethics|inquiry|resolution|press|release|notice|office|act|announces|announcement|matter|case|complaint|says|said)$/i;
 // Sentences that only name the members of an investigative subcommittee ("Representative X will serve as its chair"),
 // not the person investigated, who the statement's title names (since Dec. 4, 2026).
-const PANEL_ROLE=/\b(?:serve|serves|serving|chair|chairman|chairwoman|ranking|members?|appointed|composed)\b/i;
+const PANEL_ROLE=/\b(?:consist|consists|serve|serves|served|serving|chair|chairman|chairwoman|ranking|members?|appointed|composed)\b/i;
 // (sentences end at a period or semicolon, but not an initial's or a title's: "Andrew R. Garbarino", "Rep.", "U.S.")
 export const sentences=text=>String(text||'').replace(/\b([A-Z]|Rep|Reps|Sen|Mr|Mrs|Ms|Dr|Jr|Sr|St|Hon|No|U\.S)\.(?=\s)/g,'$1\u0007').split(/(?<=[.;])\s+/).map(x=>x.replace(/\u0007/g,'.'));
-export const withoutPanel=text=>sentences(text).filter(x=>!(/\bsubcommittee\b/i.test(x)&&PANEL_ROLE.test(x))).join(' ');
+// Whether a text gives their last name with a different first name in front ("Representative Mike Kelly" for Mark Kelly).
+export function otherNamed(text,ns){
+  const t=norm(text),re=new RegExp(`(^|[^A-Za-z'-])${esc(ns.last).replace(/[\s-]+/g,'[\\s-]+')}(?![A-Za-z'-])`,'g');let m;
+  while((m=re.exec(t))){const prev=(t.slice(0,m.index+m[1].length).trim().split(/\s+/).pop()||'').replace(/[,.;:]$/,'');
+    if(/^[A-Z][A-Za-z'-]+$/.test(prev)&&!NOT_GIVEN.test(prev)&&!TITLE.test(prev)&&!givenMatch(prev,ns.given))return true;}
+  return false;
+}
+// (and a panel listed in a sentence of its own, "The other two members are…", and a member who stepped aside, "did not
+// participate in consideration of … as Gregory Hill is Chief of Staff to Representative McCaul")
+const PANEL_ALSO=/\b(?:the other (?:two |three |four )?members (?:are|were|will be)|did not participate in (?:the )?(?:consideration|deliberation)|recused (?:himself|herself|themselves))\b/i;
+export const withoutPanel=text=>sentences(text).filter(x=>!(/\b(?:subcommittee|ISC|working group|task force)\b/i.test(x)&&PANEL_ROLE.test(x))&&!PANEL_ALSO.test(x)).join(' ');
+
+// ---------- What's decided without a person ----------
+// An FEC case naming them or their campaign, by its recorded outcome (since Dec. 4, 2026, the owner's call, as the full
+// profiles' reviews score them): a conciliation agreement, settlement or Reason to Believe finding is a confirmed
+// technical finding; dismissed, no reason to believe or no action taken, closed without a finding. Anything else (no
+// outcome listed, still open) waits for a person. Returns the case for the profile, or null.
+const FEC_FINDING=/Conciliation|Settlement Agreement|Reason to Believe Finding|Civil Penalty/i,FEC_CLOSED=/Dismiss|No Reason to Believe|Take No|Stale|Low Rated/i;
+export function fecDecision(x){
+  const ds=(x.dispositions||[]).filter(d=>d&&d[0]&&!/^Received from/i.test(d[0]));if(!ds.length)return null;
+  const finding=ds.some(d=>FEC_FINDING.test(d[0])),closed=!finding&&ds.every(d=>FEC_CLOSED.test(d[0]));if(!finding&&!closed)return null;
+  const pen=Math.max(0,...(x.dispositions||[]).map(d=>Number(d[1])||0)),what=[...new Set(ds.map(d=>d[0]))].join('; ');
+  const year=Number(String(x.date||'').slice(0,4))||null;
+  return {title:`${x.title.replace(/:\s*$/,'')}${x.respondent&&!x.title.toUpperCase().includes(String(x.respondent).toUpperCase())?` (${x.respondent})`:''}`,type:'FEC enforcement',date:x.date||null,decided:year,
+    kind:'technical',auto:true,...(finding?{status:'finding'}:{status:'investigation',stage:'closed'}),
+    outcome:finding?`${what}${pen?`; $${pen.toLocaleString('en-US')} civil penalty`:''}`:`Closed without a finding: ${what}`,sources:[{t:'FEC case file',u:x.url}]};
+}
+// A person's reviews (data/legal-reviews.json): {cases: [their cases, as a full profile's], records: [the URLs read: each
+// a case above, or not about them]}, each record read and decided individually. A reviewed record doesn't wait again.
 
 // ---------- Their own campaign committees ----------
 // Every principal campaign committee's name by candidate ID, from the FEC's committee files for each cycle since 2000
 // (cmYY.zip, kept in dir; the current cycle's read again weekly). complete: every file was read.
 export async function campaignCommittees(dir,{from=2000,to=2026,log=console.log}={}){
-  const byCand=new Map();let complete=true;
+  const byCand=new Map(),first=new Map();let complete=true;
   for(let y=from;y<=to;y+=2){const yy=String(y).slice(2),file=path.join(dir,`cm${yy}.zip`);
     try{if(y===to||!fs.existsSync(file))await download(file,`https://www.fec.gov/files/bulk-downloads/${y}/cm${yy}.zip`,false);
       const txt=[...unzip(fs.readFileSync(file)).values()].find(Boolean)?.toString('utf8')||'';
-      for(const line of txt.split('\n')){const v=line.split('|'),cand=(v[14]||'').trim();if(cand&&v[1])(byCand.get(cand)||byCand.set(cand,new Set()).get(cand)).add(v[1].trim());}}
+      for(const line of txt.split('\n')){const v=line.split('|'),cand=(v[14]||'').trim();if(cand&&v[1]){(byCand.get(cand)||byCand.set(cand,new Set()).get(cand)).add(v[1].trim());if(!first.has(cand)||y<first.get(cand))first.set(cand,y);}}}
     catch(e){complete=false;log(`  committees ${y}: couldn't be read (${e.message})`);}}
-  return {byCand,complete};
+  return {byCand,first,complete};
 }
 // A person's FEC candidate IDs: the site's, and every one congress-legislators lists for them (by bioguide ID).
 export function fecIdsOf(p,legislators=new Map()){return [...new Set([p.fecCand,...(legislators.get(p.bioguide)||[])].filter(Boolean))];}
@@ -154,7 +192,7 @@ export function houseEthicsList(html,base='https://ethics.house.gov'){
   while((m=re.exec(html)))out.push({title:text(m[2]),url:new URL(m[1],base).href,date:iso(m[3])});
   return out;
 }
-async function houseEthics(){
+export async function houseEthics(){
   const items=[];
   for(const list of ['https://ethics.house.gov/press-releases/','https://ethics.house.gov/category/committee-reports/']){
     for(let n=1;n<400;n++){
@@ -173,7 +211,7 @@ export function conductList(html,base='https://conduct.house.gov'){
   while((m=re.exec(html))){const t=text(m[2]);if(t)out.push({title:t,url:new URL(m[1],base).href,date:null});}
   return out;
 }
-async function conduct(){
+export async function conduct(){
   const pages=['https://conduct.house.gov/reports/investigations',...Array.from({length:8},(_,i)=>`https://conduct.house.gov/reports/${111+i}th-congress-investigations`)];
   const items=[];for(const u of pages){const h=await get(u);if(h)items.push(...conductList(h));}
   // the link's own words name them too ("occ-referral-regarding-rep-lance-gooden"), written as a name would be
@@ -181,7 +219,7 @@ async function conduct(){
   const seen=new Set();return items.filter(x=>!seen.has(x.url)&&seen.add(x.url)).map(x=>({...x,text:slug(x.url)}));
 }
 // The Senate Ethics Committee: every post (letters to members, press releases), with its text.
-async function senateEthics(){
+export async function senateEthics(){
   const items=[];
   for(let n=1;n<50;n++){
     const page=await get(`https://www.ethics.senate.gov/wp-json/wp/v2/posts?per_page=100&page=${n}&_fields=date,link,title,content`,{json:true}).catch(e=>{if(n>1&&/HTTP 400/.test(e.message))return null;throw e;});
@@ -221,14 +259,29 @@ async function fec(p,ns,key){
 // with no first name ("Collins for Senator"). Since Dec. 4, 2026 an FEC respondent counts only with their first name (or
 // "Last, First") or as one of their own committees: a committee with no first name had matched every namesake.
 export const cmteKey=n=>String(n||'').toUpperCase().replace(/&/g,' AND ').replace(/[^A-Z0-9 ]+/g,' ').replace(/\b(?:INC|THE|COMMITTEE|CMTE)\b/g,' ').replace(/\s+/g,' ').trim();
-export function found(p,{items={},fecRes=null,cmtes=[],looseFec=false}={}){
+// since: the first cycle one of their committees is in the FEC's files; a case before it, by committee name alone, is
+// another candidate's ("Beatty for Congress Committee" in 1989 isn't Joyce Beatty's, who first ran in 2012).
+// served: when they first took office in each chamber ({H: '2009-01-06', S: …}, congress-legislators' terms): the House
+// committees' records count only for someone who served in the House, the Senate committee's for a senator, and a dated
+// record only from when they took office (Rep. Rob Menendez isn't the senator the Senate committee wrote to in 2018).
+// A record whose title names someone else of their last name ("Representative Mike Kelly") isn't about them, even where
+// its text says only "Representative Kelly".
+export function found(p,{items={},fecRes=null,cmtes=[],looseFec=false,since=null,served=null}={}){
   const ns=namesOf(p),out=[],own=[...new Set(cmtes.map(cmteKey))].filter(k=>k.length>=8);
   const ownCmte=r=>{const k=cmteKey(r);return own.some(c=>k===c||k.startsWith(`${c} `)||k.includes(` ${c} `)||k.endsWith(` ${c}`));};
   // (each record's text without the panel's sentences, worked out once)
-  for(const [source,list] of Object.entries(items))for(const it of list||[]){if(it.plain==null)it.plain=withoutPanel(it.text);
-    if(names(it.title,p,ns)||names(it.plain,p,ns))out.push({source,title:it.title,url:it.url,date:it.date||null});}
+  for(const [source,list] of Object.entries(items)){
+    const ch=source==='senate-ethics'?'S':'H',from=served?served[ch]:undefined;
+    if(served&&!from)continue;
+    for(const it of list||[]){
+      if(from&&it.date&&String(it.date)<from)continue;
+      if(it.plain==null)it.plain=withoutPanel(it.text);
+      const inTitle=names(it.title,p,ns);
+      if(!inTitle&&otherNamed(it.title,ns))continue;
+      if(inTitle||names(it.plain,p,ns))out.push({source,title:it.title,url:it.url,date:it.date||null});}}
   if(fecRes)for(const c of fecCases(fecRes).cases){
-    const r=c.respondents.find(r=>names(r,p,ns,{loose:looseFec})||ownCmte(r));if(!r)continue;
+    const early=since&&c.date&&Number(c.date.slice(0,4))<since-1;
+    const r=c.respondents.find(r=>names(r,p,ns,{loose:looseFec})||(!early&&ownCmte(r)));if(!r)continue;
     out.push({source:'fec',title:c.title,url:c.url,date:c.date,kind:c.kind,no:c.no,respondent:r,status:c.status,dispositions:c.dispositions.filter(d=>!d.respondent||d.respondent===r||names(d.respondent,p,ns)||ownCmte(d.respondent)).map(d=>[d.disposition,d.penalty]).slice(0,6)});
   }
   return out;
@@ -250,28 +303,38 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   // their own campaign committees, so an FEC respondent with no first name ("Collins for Senator") is told apart
   const bulk=process.env.FEC_BULK_DIR||path.join(ROOT,'.local','fec-bulk');fs.mkdirSync(bulk,{recursive:true});
   const cm=key?await campaignCommittees(bulk,{to:Number(readIf('data/config.json')?.cycle)||2026}):{byCand:new Map(),complete:false};
-  const legislators=new Map();
+  const legislators=new Map(),terms=new Map();
   for(const f of ['legislators-current.json','legislators-historical.json']){
     try{const file=path.join(bulk,f);if(!fs.existsSync(file))await download(file,`https://raw.githubusercontent.com/unitedstates/congress-legislators/gh-pages/${f}`,false);
-      for(const l of JSON.parse(fs.readFileSync(file,'utf8')))if(l.id?.bioguide)legislators.set(l.id.bioguide,l.id.fec||[]);}catch{}}
+      for(const l of JSON.parse(fs.readFileSync(file,'utf8')))if(l.id?.bioguide){legislators.set(l.id.bioguide,l.id.fec||[]);
+        const first=t=>(l.terms||[]).filter(x=>x.type===t).map(x=>x.start).sort()[0]||null;terms.set(l.id.bioguide,{H:first('rep'),S:first('sen')});}}catch{}}
   if(key&&!cm.complete)console.log('  Not every committee file could be read: FEC respondents with no first name count for everyone with the last name this run.');
   const prev=readIf(OUT)||{people:{}},queue=readIf(QUEUE)||{people:{}};
-  const out={...prev.people},q={...queue.people};let none=0,waits=0,fecFail=0;
+  const reviews=readIf(REVIEWS)?.people||{};
+  const out={...prev.people},q={...queue.people};let none=0,waits=0,fecFail=0,withCases=0;
   for(const [i,p] of people.entries()){
     const ns=namesOf(p);let fecRes=null,fecOk=false;
     if(key){try{fecRes=await fec(p,ns,key);fecOk=fecCases(fecRes).complete;}catch(e){fecFail++;}}
-    const cmtes=fecIdsOf(p,legislators).flatMap(id=>[...(cm.byCand.get(id)||[])]);
-    const hits=found(p,{items,fecRes,cmtes,looseFec:!cm.complete});
-    if(hits.length){delete out[p.id];q[p.id]={name:p.name,checked:today,found:hits};waits++;}
-    else if(!failed.length&&fecOk){out[p.id]=today;delete q[p.id];none++;}
+    const ids=fecIdsOf(p,legislators),cmtes=ids.flatMap(id=>[...(cm.byCand.get(id)||[])]),firsts=ids.map(id=>cm.first?.get(id)).filter(Boolean);
+    // when they took office in each chamber (congress-legislators, else the site's own "since"); a member-elect, never
+    const t=terms.get(p.bioguide)||{},served={H:t.H||(p.chamber==='H'&&p.since)||null,S:t.S||(p.chamber==='S'&&p.since)||null};
+    const hits=found(p,{items,fecRes,cmtes,looseFec:!cm.complete,since:firsts.length?Math.min(...firsts):null,served:terms.size||p.since?served:null});
+    // what's settled: the records a person reviewed, and the FEC cases decided by their outcome; the rest waits
+    const rev=reviews[p.id]||{},seen=new Set(rev.records||[]),auto=[],wait=[];
+    for(const h of hits){if(seen.has(h.url))continue;const d=h.source==='fec'?fecDecision(h):null;if(d)auto.push(d);else wait.push(h);}
+    const cases=[...(rev.cases||[]),...auto];
+    if(wait.length){delete out[p.id];q[p.id]={name:p.name,checked:today,found:wait,...(cases.length?{decided:cases.length}:{})};waits++;}
+    // cleared: records naming them that were read and weren't about them (no case), so the page doesn't say none names them
+    const cleared=cases.length?0:hits.filter(h=>seen.has(h.url)).length;
+    if(!wait.length&&!failed.length&&fecOk){out[p.id]=cases.length?{checked:today,cases}:cleared?{checked:today,cases:[],cleared}:today;delete q[p.id];if(cases.length)withCases++;else none++;}
     if(dry&&hits.length)console.log(`  ${p.id}: ${hits.map(h=>`${h.source}: ${h.title.slice(0,90)}`).join(' | ')}`);
     if((i+1)%50===0)console.log(`  ${i+1} of ${people.length}…`);
   }
-  console.log(`${people.length} people: ${none} reviewed automatically with no case found, ${waits} with a record naming them (waiting for a person)${fecFail?`, ${fecFail} whose FEC search failed (next run)`:''}.`);
+  console.log(`${people.length} people: ${none} reviewed with no case found, ${withCases} reviewed with their cases decided (FEC outcomes and records read in data/legal-reviews.json), ${waits} with a record naming them that waits to be read${fecFail?`, ${fecFail} whose FEC search failed (next run)`:''}.`);
   if(dry){console.log('Dry run: nothing written.');process.exit(0);}
-  fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify({about:`Senators, House members and members-elect whose legal record was checked automatically and found no case, with the day (scripts/legal-check.mjs, since Dec. 3, 2026). Searched: ${SEARCHED}. Court records and news coverage aren't searched.`,
+  fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify({about:`Senators, House members and members-elect whose legal record was checked automatically (scripts/legal-check.mjs, since Dec. 3, 2026): the day, when no case was found, or {checked, cases} with their cases, FEC cases decided by their recorded outcome and records read and decided individually (data/legal-reviews.json); {checked, cases: [], cleared} when the records naming them were read and weren't about them. Searched: ${SEARCHED}. Court records and news coverage aren't searched.`,
     built:today,searched:SEARCHED,sources:SOURCES.map(({t,u})=>({t,u})),people:Object.fromEntries(Object.entries(out).sort())},null,1)+'\n');
-  fs.writeFileSync(path.join(ROOT,QUEUE),JSON.stringify({about:'Records that name someone whose legal record is checked automatically (scripts/legal-check.mjs): each waits for a person to review it, as for a full profile. A name match can be someone else with the same name.',
+  fs.writeFileSync(path.join(ROOT,QUEUE),JSON.stringify({about:'Records that name someone whose legal record is checked automatically (scripts/legal-check.mjs): each waits to be read and decided individually (data/legal-reviews.json), as for a full profile. A name match can be someone else with the same name.',
     built:today,people:Object.fromEntries(Object.entries(q).sort())},null,1)+'\n');
   console.log(`Wrote ${OUT} and ${QUEUE}.`);
 }
