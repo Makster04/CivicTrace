@@ -276,6 +276,14 @@ test('legal check: FEC cases of namesakes: too young, not yet in office, another
   assert.equal(anotherNamed('Teresa Doggett for Congress',namesOf(P('Lloyd Doggett','Doggett'))),true);
   assert.deepEqual(nos(P('Sam Graves','Graves'),res(['1039',['GARRET GRAVES FOR CONGRESS'],'2021-12-01']),{cmtes:['GRAVES FOR CONGRESS']}),[]);
   assert.deepEqual(nos(P('Jerry Moran','Moran'),res(['5010',['Moran for Congress','Moran, James'],'2001-03-01'],['602',['Moran for Kansas'],'2012-01-01']),{cmtes:['MORAN FOR CONGRESS','MORAN FOR KANSAS']}),['602']);
+  // with the committee files: a name another candidate used too counts only in a case naming them; a name only they used
+  // counts whoever else of their last name it names (the committee's treasurer)
+  const cmIndex=new Map([['MORAN FOR CONGRESS',new Set(['H6KS01096','H0VA08040'])],['MORAN FOR KANSAS',new Set(['H6KS01096'])],['CASTEN FOR CONGRESS',new Set(['H8IL06139'])]]);
+  const moran={cmtes:['MORAN FOR CONGRESS','MORAN FOR KANSAS'],cmIndex,ids:['H6KS01096']};
+  assert.deepEqual(nos(P('Jerry Moran','Moran'),res(['5010',['Moran for Congress','Moran, James'],'2001-03-01'],['5141',['Moran for Congress'],'2001-05-01'],['5200',['Moran for Congress','Moran, Jerry'],'2002-05-01'],['602',['Moran for Kansas','Moran, Bob'],'2012-01-01']),moran),['5200','602']);
+  assert.equal(cmteKey("McConnell Senate Committee '90"),cmteKey('MCCONNELL SENATE COMMITTEE'));assert.equal(cmteKey('Case for Congress (2)'),'CASE FOR CONGRESS');
+  assert.equal(names('Case, Edward',P('Ed Case','Case')),true);
+  assert.deepEqual(nos(P('Sean Casten','Casten'),res(['7960',['Casten for Congress','Casten, Tom'],'2022-01-01']),{cmtes:['CASTEN FOR CONGRESS'],cmIndex,ids:['H8IL06139']}),['7960']);
   assert.deepEqual(nos(P('Adam B. Schiff','Schiff'),res(['6706',['Schiff for Senate (Peter David Schiff)'],'2013-01-01'])),[]);
   // a committee by that name only from when it's theirs (Adam Schiff's "Schiff for Senate" began in the 2024 cycle)
   const schiff=[{name:'SCHIFF FOR CONGRESS',first:2000},{name:'SCHIFF FOR SENATE',first:2024}];
