@@ -1315,6 +1315,8 @@ input, select { accent-color: var(--accent); }
 .upd-card:hover, .upd-card:focus-visible { border-color: var(--ink-2); }
 .upd-card b:not([class*="gr-"]) { color: var(--ink); }
 .upd-big b[class*="gr-"] { font-weight: 800; }
+/* the grade or score before the change, on the left of the arrow: not bold */
+.upd-big .upd-was { font-weight: 400; }
 .upd-k { font-family: var(--font-mono); font-size: .66rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .upd-t { font-family: var(--font-display); font-weight: 700; color: var(--ink); font-size: .98rem; line-height: 1.2; }
 .upd-p { display: flex; align-items: center; gap: 9px; }
