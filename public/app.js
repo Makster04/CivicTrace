@@ -2449,10 +2449,60 @@ function aboveBoardInputs(s,d){
   const rows=t.rows.map(r=>({...r,company:r.asset,asset:r.assetType||'stock'}));
   return {rows,covered:t.covered,why:t.why,overseen:overseenSectors(s),inDonors:new Set(tradesInDonors(rows,donors).map(x=>x.trade)).size,known:{nearVotes:false,donors:true}};
 }
-function aboveBoardBreakdown(x){
-  const M=PART_MEANING.aboveboard;
+// The Ethics Record's breakdown (examples in each row, as in Trustworthy, since Dec. 4, 2026): each part's row opens to its
+// own rows, each with what it counts, a card for each example (the first TW_SHOW, then "Show all N").
+const abMoney=n=>Number.isFinite(n)&&n>0?fmtFull(n):null;
+const abSrc=src=>src?.u?` · <a href="${esc(src.u)}" target="_blank" rel="noopener">${esc(src.t||'source')} ↗</a>`:'';
+// an organization on their report (income, a position, an agreement, a gift or a trip)
+function abOrgCard(it,kind){
+  const who=it.source||it.org||it.sponsor||it.from||it.text||'Not named';
+  const what=[kind,it.type,it.paidTo&&it.paidTo!=='Self'?`paid to ${String(it.paidTo).toLowerCase()}`:null,it.dates||it.year].filter(Boolean).join(' · ');
+  const amt=abMoney(it.amount??it.value);
+  return `<div class="tw-claim ab-ex"><span class="kw-pill kw-${it.interested?'b':'k'}">${it.interested?'✕ Business before them':'✓ No business before them'}</span><div><p class="tw-cq">${esc(who)}${amt?` <span class="ab-amt">${esc(amt)}</span>`:''}</p>
+    <p class="kw-meta">${esc(what)}${abSrc(it.src)}</p>${it.why?`<p class="kw-meta">${esc(it.why)}</p>`:''}</div></div>`;
+}
+// a trade from their reports
+function abTradeCard(t,why){
+  const name=t.company||t.ticker||t.asset||'A trade';
+  return `<div class="tw-claim ab-ex"><span class="kw-pill kw-b">${esc(why)}</span><div><p class="tw-cq">${esc(name)}${t.ticker&&t.company?` <span class="ab-amt">${esc(t.ticker)}</span>`:''}</p>
+    <p class="kw-meta">${esc([t.type,t.amount,t.traded?`traded ${fmtDate(t.traded)}`:null,t.filed?`reported ${fmtDate(t.filed)}`:null,t.days!=null&&t.late?`${t.days} days later`:null].filter(Boolean).join(' · '))}</p>${t.sector?`<p class="kw-meta">${esc(t.sector)}</p>`:''}</div></div>`;
+}
+// a legal case, with what it takes off
+function abCaseCard(e,r){
+  return `<div class="tw-claim ab-ex ab-case"><div class="ab-case-h">${ethTag(e,r)}</div><div><p class="tw-cq">${esc(e.title)}</p>
+    <p class="kw-meta">${esc([e.type,e.date?fmtDate(e.date):null].filter(Boolean).join(' · '))}${(e.sources||[]).slice(0,1).map(x=>abSrc(x)).join('')}</p>${e.outcome?`<p class="kw-meta"><b>Outcome:</b> ${esc(e.outcome)}</p>`:''}</div></div>`;
+}
+const abList=(cards,none)=>cards.length?twList(cards):`<p class="small muted tw-none">${esc(none)}</p>`;
+const abRow=(label,n,[one,many],rule,cards,none,cls='neg')=>({label,value:`${n} <small>${n===1?one:many}</small>`,cls:n?cls:'muted',body:`<p class="small tw-rule">${rule}</p>${abList(cards,none)}`});
+function aboveBoardBreakdown(x,s){
+  const M=PART_MEANING.aboveboard,rec=SIX_CTX.conflicts?.people?.[s?.id]||null,who=esc(s?.short||s?.name||'them');
+  const orgs=rec?[...(rec.income||[]).map(i=>[i,'Income']),...(rec.positions||[]).map(i=>[i,'Position']),...(rec.agreements||[]).map(i=>[i,'Agreement'])]:[];
+  const gifts=rec?[...(rec.gifts||[]).map(i=>[i,'Gift']),...(rec.travel||[]).map(i=>[i,'Paid trip'])]:[];
+  const rows=x.checked?.rows||[],ethics=s?.ethics||[],legalRows=x.legal?.rows||[];
+  const notMatched=label=>({label,value:'<span class="muted">not matched yet</span>',cls:'muted',body:'<p class="small muted tw-rule">Not matched against their records yet, so it drops out of the part.</p>'});
+  const sub={
+    outside:()=>rec?partRows([
+      abRow('From interested organizations',orgs.filter(([i])=>i.interested).length,['organization','organizations'],'Pay from an organization with business before their committees counts by its amount; a board seat, or pay with no amount given, 20 points each (up to 40); a job deal, 40.',orgs.filter(([i])=>i.interested).map(([i,k])=>abOrgCard(i,k)),`None on ${who}'s report has business before their committees.`),
+      abRow('No business before their committees',orgs.filter(([i])=>!i.interested).length,['organization','organizations'],'Listed on the report, with no lobbying of their committees and no contracts from an agency they oversee: these don\'t count.',orgs.filter(([i])=>!i.interested).map(([i,k])=>abOrgCard(i,k)),'None.','muted'),
+      notMatched('Lobbyist Overlap'),notMatched('Contracts for Donors'),notMatched('Foreign Agent')]):'',
+    gifts:()=>rec?partRows([
+      abRow('From interested organizations',gifts.filter(([i])=>i.interested).length,['gift or trip','gifts or trips'],'Each one from an organization with business before their committees: 10 points (up to 40), plus their value (60 × Hill(value, $10,000)).',gifts.filter(([i])=>i.interested).map(([i,k])=>abOrgCard(i,k)),`None of ${who}'s gifts or paid trips came from an organization with business before their committees.`),
+      abRow('From others',gifts.filter(([i])=>!i.interested).length,['gift or trip','gifts or trips'],'On the report, from organizations with no business before their committees: these don\'t count.',gifts.filter(([i])=>!i.interested).map(([i,k])=>abOrgCard(i,k)),'None.','muted')]):'',
+    tradeConflicts:()=>rows.length?partRows([
+      abRow('In their committees\' sectors',rows.filter(r=>r.conflict).length,['trade','trades'],'The share of their stock trades in an industry their committees oversee: 45% of the part.',rows.filter(r=>r.conflict).map(r=>abTradeCard(r,'Committee sector')),'None.'),
+      abRow('Within 30 days of a related vote',rows.filter(r=>r.flag||r.nearVote).length,['trade','trades'],'The share made within 30 days of a vote on their industry: 30% of the part.',rows.filter(r=>r.flag||r.nearVote).map(r=>abTradeCard(r,'Near a vote')),'None.'),
+      abRow('In donor companies',rows.filter(r=>r.inDonor).length,['trade','trades'],'The share in companies whose PACs or employees gave to them: 25% of the part.',rows.filter(r=>r.inDonor).map(r=>abTradeCard(r,'Donor company')),'None.')]):'',
+    dodger:()=>rows.length||(s?.annualDisclosures||[]).length?partRows([
+      abRow('Trade reports late or missing',rows.filter(r=>r.late).length,['trade','trades'],`Due within ${LATE_DAYS} days of the trade: 70% of the part.`,rows.filter(r=>r.late).map(r=>abTradeCard(r,r.missing?'Never reported':`${r.days} days to report`)),'None: every trade was reported on time.'),
+      abRow('Annual reports late',(s?.annualDisclosures||[]).filter(a=>!a.filed||(a.due&&a.filed>a.due)).length,['report','reports'],'30% of the part.',(s?.annualDisclosures||[]).filter(a=>!a.filed||(a.due&&a.filed>a.due)).map(a=>`<div class="tw-claim ab-ex"><span class="kw-pill kw-b">Late</span><div><p class="tw-cq">${esc(String(a.year||''))} annual report</p><p class="kw-meta">${esc([a.due?`due ${fmtDate(a.due)}`:null,a.filed?`filed ${fmtDate(a.filed)}`:'not filed'].filter(Boolean).join(' · '))}</p></div></div>`),'None.')]):'',
+    legal:()=>{const by=st=>legalRows.filter(r=>r.status===st).map(r=>abCaseCard(ethics[r.i],r));
+      return legalRows.length?partRows([
+        abRow('Confirmed findings',by('finding').length,['case','cases'],'20 points each: a fine, settlement, reprimand or conviction. Criminal × 1.5, technical × ½, halved over 10 years old.',by('finding'),'None.'),
+        abRow('Open investigations',by('open').length,['case','cases'],'15 points each, in full until it\'s decided.',by('open'),'None.'),
+        abRow('Unresolved allegations',by('allegation').length,['case','cases'],'15 points each: a complaint no official body has decided yet.',by('allegation'),'None.'),
+        abRow('Closed without a finding',by('closed').length,['case','cases'],'5 points each: dismissed, no reason to believe, acquitted or no further action. Technical × ½, halved over 10 years old.',by('closed'),'None.','muted')]):'';}};
   return partRows(x.parts.map(p=>({label:p.label,tip:M[p.key],value:p.points==null?'waiting':ptsText(p.points),cls:p.points==null?'muted':p.points<0?'neg':'',
-    body:`<p>${p.index==null?'Not worked out yet.':`Scores <b>${ix1(p.index)}</b> of 100 (higher is worse)${p.key==='legal'?', taken off in full':''}.`}</p>${p.note?`<p class="small muted">${esc(p.note)}</p>`:''}`})));
+    body:`<p>${p.index==null?'Not worked out yet.':`Scores <b>${ix1(p.index)}</b> of 100 (higher is worse)${p.key==='legal'?', taken off in full':''}.`}</p>${p.note?`<p class="small muted">${esc(p.note)}</p>`:''}${sub[p.key]?.()||''}`})));
 }
 function aboveBoardCalc(x){
   return `${stF('Ethics Record = 100% − (0.35 × Outside Income & Conflicts + 0.20 × Gifts & Travel + 0.25 × Trade Conflicts + 0.20 × Stock Disclosure Dodger) − Legal Trouble')}
@@ -2488,7 +2538,7 @@ function reportPartsHTML(s,d){
 }
 function paneAboveBoard(s,pane){
   const draw=(x)=>stFrame(s,'aboveboard',{
-    res:x,breakdown:aboveBoardBreakdown(x),chip:'100 pt start',formula:'100 − (0.35 × Outside Income & Conflicts + 0.20 × Gifts & Travel + 0.25 × Trade Conflicts + 0.20 × Disclosure Dodger) − Legal Trouble',breakdownNote:'Each part takes points off 100%; a part whose records aren\'t read yet drops out.',
+    res:x,breakdown:aboveBoardBreakdown(x,s),chip:'100 pt start',formula:'100 − (0.35 × Outside Income & Conflicts + 0.20 × Gifts & Travel + 0.25 × Trade Conflicts + 0.20 × Disclosure Dodger) − Legal Trouble',breakdownNote:'Each part takes points off 100%; a part whose records aren\'t read yet drops out.',
     sources:['<b>Financial disclosures:</b> outside pay, board seats, job deals, gifts, paid trips, trades and their filing dates.','<b>Connections:</b> lobbying reports, federal contracts, foreign-agent filings, their committees and their votes.','<b>Legal records:</b> court, ethics and enforcement cases.'],
     needs:x.needs,
     notes:[['Interested organization:','one that lobbies their committees, works in a sector their committees oversee, or holds contracts from an agency they oversee.'],['It shows overlap, not proof.','A confirmed case counts through Legal Trouble.'],['Unknown is not none.','Missing disclosures stay unknown, never a clean record.']],
@@ -2498,7 +2548,10 @@ function paneAboveBoard(s,pane){
     assumptions:['Only an organization with business before them counts: it lobbies their committees, works in a sector their committees oversee, or holds contracts from an agency they oversee.','Trades read automatically from the official reports count; a stock whose company isn\'t matched to an industry is left out of the committee part, and the near-vote part waits for review.','Trade Conflicts needs at least 5 trades; verified reports with no trades score 0. The single-stock activity part is left out because Big Money Independence counts how much they trade.','A trade report is late after 45 days. Missing filing dates are not assumed on time.','Legal Trouble counts each case once at its current status; an unresolved allegation counts like an open investigation, and context items cost nothing.','Legal records alone aren\'t enough for a grade: at least one of the four percentages is needed.'],
     method:'aboveboard'});
   const start=aboveBoard(s,{trades:aboveBoardInputs(s,null),conflicts:SIX_CTX.conflicts,asOfYear:SCORER.asOfYear});
-  pane.innerHTML=draw(start);
+  // "Show all N" / "Show fewer" in a breakdown row's list
+  const bindMore=root=>root.querySelectorAll('.tw-more').forEach(b=>{if(b.dataset.bound)return;b.dataset.bound='1';b.addEventListener('click',()=>{const open=b.dataset.open!=='1';
+    b.parentElement.querySelectorAll(':scope > .tw-extra').forEach(e=>{e.hidden=!open;});b.dataset.open=open?'1':'0';b.textContent=open?'Show fewer':`Show all ${b.dataset.n} →`;});});
+  pane.innerHTML=draw(start);bindMore(pane);
   const fill=x=>{
     const coi=pane.querySelector('#ab-conflicts');if(coi)coi.innerHTML=`<section class="st-sec"><h4 class="st-sub">Outside income, gifts and travel</h4>${conflictsDetails(s,x.conflicts)}<div id="ab-report">${s.office||!s.bioguide?'':reportPartsHTML(s,undefined)}</div></section>`;
   };
@@ -2510,7 +2563,7 @@ function paneAboveBoard(s,pane){
     const rp=pane.querySelector('#ab-report');if(rp)rp.innerHTML=reportPartsHTML(s,d);
     if(!d)return;
     const x=aboveBoard(s,{trades:aboveBoardInputs(s,d),conflicts:SIX_CTX.conflicts,asOfYear:SCORER.asOfYear});
-    const top=pane.querySelector('.st2-top');if(top){const open=openKept(top),tmp=document.createElement('div');tmp.innerHTML=draw(x);const nb=tmp.querySelector('.st2-top');reopenKept(nb,open);top.replaceWith(nb);}
+    const top=pane.querySelector('.st2-top');if(top){const open=openKept(top),tmp=document.createElement('div');tmp.innerHTML=draw(x);const nb=tmp.querySelector('.st2-top');reopenKept(nb,open);top.replaceWith(nb);bindMore(nb);}
   });
 }
 
