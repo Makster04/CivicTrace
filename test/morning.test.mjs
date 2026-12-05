@@ -18,7 +18,7 @@ function repo(){
   sh(root,'config','user.name','t');sh(root,'config','user.email','t@t.invalid');sh(root,'checkout','-q','-b','main');
   fs.mkdirSync(path.join(root,'data'));fs.mkdirSync(path.join(root,'public'));
   fs.writeFileSync(path.join(root,'.gitignore'),'.local\n');
-  fs.writeFileSync(path.join(root,'.dev.vars.example'),'FEC_API_KEY=\nCONGRESS_API_KEY=\nPORT=8787\n');
+  fs.writeFileSync(path.join(root,'.dev.vars.example'),'FEC_API_KEY=\nCONGRESS_API_KEY=\nBARGO_API_KEY=\nPORT=8787\n');
   fs.writeFileSync(path.join(root,'data/attendance.json'),'{"n":1}\n');
   fs.writeFileSync(path.join(root,'public/big.json'),big(2000));
   fs.writeFileSync(path.join(root,'public/promises.json'),'{"built":"2026-12-03","n":1}\n');
@@ -61,7 +61,7 @@ test('the compare link is built from the remote',()=>{
 test('a normal morning: good jobs are committed one by one, a failed or shrinking job is put back, a date-only rebuild is dropped, and the branch goes up',async()=>{
   const {root,origin}=repo();
   const R=await morning(root,{run:fake(),test:async()=>GREEN,sources:false,today:'2026-12-06',log:quiet});
-  assert.equal(R.status,'ok');assert.equal(R.pushed,true);
+  assert.equal(R.status,'ok');assert.equal(R.pushed,true);assert.ok(!R.keys.missing.includes('BARGO_API_KEY'),'optional keys are not reported');
   const att=R.jobs.find(j=>j.key==='attendance');assert.equal(att.result,'changed');assert.equal(att.files,1);
   assert.deepEqual(R.failed.map(f=>f.key),['get-it-done']);assert.match(R.failed[0].why,/ENOTFOUND api\.congress\.gov/);
   assert.deepEqual(R.shrank.map(s=>s.key),['corporate-pacs']);
@@ -76,6 +76,7 @@ test('a normal morning: good jobs are committed one by one, a failed or shrinkin
   assert.equal(sh(origin,'rev-parse','--verify','data/morning-2026-12-06').length,40,'the branch is on the remote');
   assert.equal(sh(root,'rev-parse','main'),sh(origin,'rev-parse','main'),'main itself is untouched');
   const text=renderReport(R);
+  assert.match(text,/2 updates failed or were held back/);
   assert.match(text,/pushed to data\/morning-2026-12-06/);assert.match(text,/Create pull request → Merge pull request → Confirm merge/);
   assert.match(text,/compare\/main\.\.\.data\/morning-2026-12-06\?expand=1/);assert.match(text,/get-it-done/);assert.match(text,/much smaller/);
   assert.equal(fs.existsSync(path.join(root,'.local/morning-report.md')),true);

@@ -37,7 +37,8 @@ export function parseTests(out){
 }
 export const maskBuilt=s=>String(s).replace(/"built":"\d{4}-\d{2}-\d{2}"/g,'"built":"-"');
 export const shrunk=(before,after,{min,ratio}=SHRINK)=>before>=min&&after<before*ratio;
-const KEYS=text=>[...String(text).matchAll(/^([A-Z][A-Z0-9_]{3,})=/gm)].map(m=>m[1]).filter(k=>!['LOCAL_AUTORUN','LOCAL_STEPS','PORT'].includes(k));
+// The keys the due jobs lean on; the optional cross-check keys in .dev.vars.example are not reported.
+const KEYS=text=>[...String(text).matchAll(/^([A-Z][A-Z0-9_]{3,})=/gm)].map(m=>m[1]).filter(k=>['FEC_API_KEY','CONGRESS_API_KEY','GOVINFO_API_KEY','OPENSTATES_API_KEY','LEGISCAN_API_KEY','GOOGLE_API_KEY','COURTLISTENER_API_TOKEN','SEC_USER_AGENT'].includes(k));
 
 export async function npmTest(cwd){
   const r=await exec('npm',['test','--silent'],cwd,30*60_000);
@@ -169,9 +170,10 @@ const lines=(k,a)=>`${n(k)} ${a}${k===1?'':'s'}`;
 // The plain-English report: what happened, then what the owner needs to do.
 export function renderReport(R){
   const out=[];
-  const head={ok:'',nothing:`Morning update ${R.today}: nothing new today, and the tests pass.`,red:`Morning update ${R.today}: the data changed but the tests fail, so nothing was pushed.`,
+  const trouble=R.failed.length+R.shrank.length,tr=`${trouble} update${trouble===1?'':'s'} failed or ${trouble===1?'was':'were'} held back`;
+  const head={ok:'',nothing:trouble?`Morning update ${R.today}: nothing was kept, ${tr} (details below). The tests pass.`:`Morning update ${R.today}: nothing new today, and the tests pass.`,red:`Morning update ${R.today}: the data changed but the tests fail, so nothing was pushed.`,
     stopped:`Morning update ${R.today}: stopped before updating anything.`,unpushed:`Morning update ${R.today}: ready, but not pushed.`}[R.status]||`Morning update ${R.today}: ${R.commits||0} update${R.commits===1?'':'s'} pushed, tests pass.`;
-  out.push(`**${R.pushed?`Morning update ${R.today}: ${lines(R.commits,'commit')} pushed to ${R.branch}, all ${n(R.final?.tests||0)} tests pass.`:head}**`);
+  out.push(`**${R.pushed?`Morning update ${R.today}: ${lines(R.commits,'commit')} pushed to ${R.branch}, all ${n(R.final?.tests||0)} tests pass${trouble?`; ${tr}`:''}.`:head}**`);
   for(const x of R.notes)out.push(x[0].toUpperCase()+x.slice(1)+(/[.!?]$/.test(x)?'':'.'));
   if(R.baseline?.ran&&R.status!=='stopped')out.push(`Before updating: ${n(R.baseline.pass)} of ${n(R.baseline.tests)} tests passed.`);
   const changedJobs=R.jobs.filter(j=>j.result==='changed');
