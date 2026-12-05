@@ -21,6 +21,14 @@ Called **Plays by the Rules (and Above Board until Nov. 11, 2026)** until Dec. 2
 - **Stock Disclosure Dodger:** Points off for filing their stock trade and annual reports late or not at all. *Why: Late reports keep trades hidden until it's too late to ask about them.*
 - **Legal Trouble:** Points off for cases against them: findings, open investigations and allegations, with old closed cases counting less. *Why: Lawmakers should follow the laws they write.*
 
+**Examples in each part (since Dec. 4, 2026, the owner's call, as Trustworthy lists its promises and claims):** opening a part in the Score breakdown shows its own rows, and opening a row shows a card for each example, the first 3 and then "Show all N". A row with none says so.
+- **Outside Income & Conflicts:** *From interested organizations* (each with its amount, who was paid, the report link, and why it has business before their committees) and *No business before their committees* (listed on the report, not counted), then Lobbyist Overlap, Contracts for Donors and Foreign Agent, which read "not matched yet" until they are.
+- **Gifts & Travel:** *From interested organizations* (each gift or paid trip, with dates and the report link) and *From others* (not counted).
+- **Trade Conflicts:** the trades *in their committees' sectors*, *within 30 days of a related vote* and *in donor companies*, each with its date, amount and how late it was reported.
+- **Stock Disclosure Dodger:** the trade reports *late or missing* (how many days they took) and the annual reports filed late.
+- **Legal Trouble:** *Confirmed findings*, *Open investigations*, *Unresolved allegations* and *Closed without a finding*, each case with the points it takes off and how (status × kind × age), its date, source and outcome.
+A part waiting on its records (trades come from the update service) shows its note and no rows.
+
 **How it's calculated** (the grade is a percentage to one decimal; each part is a number from 0 to 100 with one decimal and no % sign, and higher is worse):
 
 ```text

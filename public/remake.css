@@ -2328,3 +2328,9 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .upd-trend.good { color: var(--good); } .upd-trend.bad { color: var(--crit); } .upd-trend.money { color: var(--accent); } .upd-trend.same { color: var(--muted); }
 .upd-tot { font-size: .78rem; color: var(--ink-2); margin-top: 2px; }
 .upd-new { display: inline-block; vertical-align: middle; margin-left: 8px; font-size: .64rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); border: 1px solid currentColor; border-radius: 4px; padding: 0 4px; }
+
+/* Ethics Record breakdown: each part's rows open to example cards, as in Trustworthy (since Dec. 4, 2026) */
+.st2-part-b .ab-ex .kw-pill { white-space: nowrap; }
+.ab-amt { font-family: var(--font-mono); font-size: .82rem; color: var(--muted); margin-left: 6px; }
+.ab-case { flex-direction: column; gap: 6px; }
+.ab-case-h { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
