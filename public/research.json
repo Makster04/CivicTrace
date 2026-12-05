@@ -88317,7 +88317,7 @@
           "status": "done",
           "pac": 23013.05,
           "pacN": 12,
-          "routed": 29627,
+          "routed": 29677,
           "routedN": 83,
           "for": 0,
           "against": 0,
@@ -90805,6 +90805,21 @@
           "n": 0
         },
         {
+          "key": "cfg",
+          "org": "Club for Growth",
+          "status": "done",
+          "pac": 0,
+          "pacN": 0,
+          "routed": 4832,
+          "routedN": 3,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [],
+          "agree": 0,
+          "n": 0
+        },
+        {
           "key": "nrlc",
           "org": "National Right to Life Committee",
           "status": "done",
@@ -90825,21 +90840,6 @@
           "status": "done",
           "pac": 1000,
           "pacN": 1,
-          "for": 0,
-          "against": 0,
-          "spenders": [],
-          "compared": [],
-          "agree": 0,
-          "n": 0
-        },
-        {
-          "key": "cfg",
-          "org": "Club for Growth",
-          "status": "done",
-          "pac": 0,
-          "pacN": 0,
-          "routed": 407,
-          "routedN": 6,
           "for": 0,
           "against": 0,
           "spenders": [],
@@ -93154,8 +93154,8 @@
           "status": "done",
           "pac": 0,
           "pacN": 0,
-          "routed": 13599,
-          "routedN": 84,
+          "routed": 13657,
+          "routedN": 85,
           "for": 0,
           "against": 0,
           "spenders": [],
@@ -97042,8 +97042,8 @@
           "status": "done",
           "pac": 0,
           "pacN": 0,
-          "routed": 8785,
-          "routedN": 12,
+          "routed": 8835,
+          "routedN": 13,
           "for": 0,
           "against": 0,
           "spenders": [],
@@ -110656,8 +110656,8 @@
           "status": "done",
           "pac": 1256.15,
           "pacN": 2,
-          "routed": 25740,
-          "routedN": 97,
+          "routed": 31318.6,
+          "routedN": 111,
           "for": 4636.24,
           "against": 0,
           "spenders": [
@@ -133064,6 +133064,21 @@
           "n": 0
         },
         {
+          "key": "jstreet",
+          "org": "J Street",
+          "status": "done",
+          "pac": 2293.41,
+          "pacN": 2,
+          "routed": 147726.99,
+          "routedN": 330,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [],
+          "agree": 0,
+          "n": 0
+        },
+        {
           "key": "nrdc",
           "org": "Natural Resources Defense Council",
           "status": "done",
@@ -133074,6 +133089,21 @@
           "spenders": [
             "NRDC Action Votes"
           ],
+          "compared": [],
+          "agree": 0,
+          "n": 0
+        },
+        {
+          "key": "emily",
+          "org": "EMILY's List",
+          "status": "done",
+          "pac": 10618,
+          "pacN": 6,
+          "routed": 35890.75,
+          "routedN": 10,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
           "compared": [],
           "agree": 0,
           "n": 0
@@ -133104,19 +133134,6 @@
           "spenders": [
             "Retired Americans Action"
           ],
-          "compared": [],
-          "agree": 0,
-          "n": 0
-        },
-        {
-          "key": "emily",
-          "org": "EMILY's List",
-          "status": "done",
-          "pac": 10618,
-          "pacN": 6,
-          "for": 0,
-          "against": 0,
-          "spenders": [],
           "compared": [],
           "agree": 0,
           "n": 0
@@ -133155,19 +133172,6 @@
           "status": "done",
           "pac": 3152.66,
           "pacN": 3,
-          "for": 0,
-          "against": 0,
-          "spenders": [],
-          "compared": [],
-          "agree": 0,
-          "n": 0
-        },
-        {
-          "key": "jstreet",
-          "org": "J Street",
-          "status": "done",
-          "pac": 2293.41,
-          "pacN": 2,
           "for": 0,
           "against": 0,
           "spenders": [],
@@ -139128,6 +139132,21 @@
           "n": 0
         },
         {
+          "key": "jstreet",
+          "org": "J Street",
+          "status": "done",
+          "pac": 0,
+          "pacN": 0,
+          "routed": 110645.04,
+          "routedN": 206,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [],
+          "agree": 0,
+          "n": 0
+        },
+        {
           "key": "nar",
           "org": "National Association of Realtors",
           "status": "done",
@@ -142285,6 +142304,8 @@
           "status": "done",
           "pac": 10000,
           "pacN": 2,
+          "routed": 624,
+          "routedN": 6,
           "for": 122415.62,
           "against": 0,
           "spenders": [
@@ -145773,6 +145794,21 @@
       "assoc": {},
       "funderPos": [
         {
+          "key": "jstreet",
+          "org": "J Street",
+          "status": "done",
+          "pac": 0,
+          "pacN": 0,
+          "routed": 78004.83,
+          "routedN": 128,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [],
+          "agree": 0,
+          "n": 0
+        },
+        {
           "key": "seiu",
           "org": "SEIU (Service Employees International Union)",
           "status": "done",
@@ -148256,6 +148292,21 @@
           "spenders": [
             "SEIU COPE (Service Employees International Union Committee On Political Education)"
           ],
+          "compared": [],
+          "agree": 0,
+          "n": 0
+        },
+        {
+          "key": "jstreet",
+          "org": "J Street",
+          "status": "done",
+          "pac": 0,
+          "pacN": 0,
+          "routed": 106126.32,
+          "routedN": 237,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
           "compared": [],
           "agree": 0,
           "n": 0
@@ -150958,6 +151009,21 @@
           "n": 0
         },
         {
+          "key": "jstreet",
+          "org": "J Street",
+          "status": "done",
+          "pac": 0,
+          "pacN": 0,
+          "routed": 118256.04,
+          "routedN": 235,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [],
+          "agree": 0,
+          "n": 0
+        },
+        {
           "key": "nar",
           "org": "National Association of Realtors",
           "status": "done",
@@ -150968,6 +151034,21 @@
           "spenders": [
             "National Association Of Realtors Political Action Committee"
           ],
+          "compared": [],
+          "agree": 0,
+          "n": 0
+        },
+        {
+          "key": "emily",
+          "org": "EMILY's List",
+          "status": "done",
+          "pac": 10000,
+          "pacN": 2,
+          "routed": 12612.56,
+          "routedN": 7,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
           "compared": [],
           "agree": 0,
           "n": 0
@@ -150990,19 +151071,6 @@
         {
           "key": "afscme",
           "org": "AFSCME (American Federation of State, County and Municipal Employees)",
-          "status": "done",
-          "pac": 10000,
-          "pacN": 2,
-          "for": 0,
-          "against": 0,
-          "spenders": [],
-          "compared": [],
-          "agree": 0,
-          "n": 0
-        },
-        {
-          "key": "emily",
-          "org": "EMILY's List",
           "status": "done",
           "pac": 10000,
           "pacN": 2,
@@ -152829,6 +152897,21 @@
           "spenders": [
             "EDF Action Votes"
           ],
+          "compared": [],
+          "agree": 0,
+          "n": 0
+        },
+        {
+          "key": "jstreet",
+          "org": "J Street",
+          "status": "done",
+          "pac": 0,
+          "pacN": 0,
+          "routed": 72763.83,
+          "routedN": 133,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
           "compared": [],
           "agree": 0,
           "n": 0
@@ -155130,11 +155213,13 @@
           "n": 0
         },
         {
-          "key": "seiu",
-          "org": "SEIU (Service Employees International Union)",
+          "key": "emily",
+          "org": "EMILY's List",
           "status": "done",
           "pac": 10000,
-          "pacN": 3,
+          "pacN": 2,
+          "routed": 3869.34,
+          "routedN": 1,
           "for": 0,
           "against": 0,
           "spenders": [],
@@ -155143,11 +155228,11 @@
           "n": 0
         },
         {
-          "key": "emily",
-          "org": "EMILY's List",
+          "key": "seiu",
+          "org": "SEIU (Service Employees International Union)",
           "status": "done",
           "pac": 10000,
-          "pacN": 2,
+          "pacN": 3,
           "for": 0,
           "against": 0,
           "spenders": [],
@@ -158175,6 +158260,21 @@
           "n": 0
         },
         {
+          "key": "jstreet",
+          "org": "J Street",
+          "status": "done",
+          "pac": 3500,
+          "pacN": 1,
+          "routed": 157955.49,
+          "routedN": 352,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [],
+          "agree": 0,
+          "n": 0
+        },
+        {
           "key": "seiu",
           "org": "SEIU (Service Employees International Union)",
           "status": "done",
@@ -158225,6 +158325,8 @@
           "status": "done",
           "pac": 10000,
           "pacN": 2,
+          "routed": 1065,
+          "routedN": 9,
           "for": 0,
           "against": 0,
           "spenders": [],
@@ -158305,19 +158407,6 @@
           "status": "done",
           "pac": 4550,
           "pacN": 2,
-          "for": 0,
-          "against": 0,
-          "spenders": [],
-          "compared": [],
-          "agree": 0,
-          "n": 0
-        },
-        {
-          "key": "jstreet",
-          "org": "J Street",
-          "status": "done",
-          "pac": 3500,
-          "pacN": 1,
           "for": 0,
           "against": 0,
           "spenders": [],

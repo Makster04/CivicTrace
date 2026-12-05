@@ -119,10 +119,10 @@ export function clearReminder(root,key){const file=path.join(root,REMINDERS),all
 // One run: every job that's due, in order. run(step, hours) is runStep unless a test gives its own.
 // Is a script already running on this computer (pgrep, on a Mac or Linux)?
 export const scriptRunning=script=>new Promise(done=>execFile('pgrep',['-f',path.basename(script)],(error,stdout)=>done(!error&&String(stdout).trim().split('\n').some(p=>Number(p)!==process.pid))));
-export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(root,step,hours),running=scriptRunning,sleep=ms=>new Promise(z=>setTimeout(z,ms)),log=console.log,notify}={}){
+export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(root,step,hours),running=scriptRunning,sleep=ms=>new Promise(z=>setTimeout(z,ms)),log=console.log,notify,only}={}){
   const file=path.join(root,STATE);let state=readJSON(file,null);
   if(!state){state=seed(now());writeJSON(file,state);log('Autopilot: on. Monthly, quarterly and yearly upkeep will run here when each is due.');return [];}
-  const jobs=dueJobs(state,now()),ran=[];let fecJustRan=false;
+  const jobs=dueJobs(state,now()).filter(j=>!only||j.key===only),ran=[];let fecJustRan=false;
   for(const job of jobs){
     const steps=typeof job.steps==='function'?job.steps(now()):job.steps,busy=[];for(const [script] of steps)if(await running(script))busy.push(path.basename(script));
     // Started by hand and still running: checked again each hour, so it starts within the hour after that run ends; said once a day.
