@@ -1,0 +1,16 @@
+{
+  "name": "public-ledger",
+  "owner": {"name": "Public Ledger"},
+  "plugins": [
+    {
+      "name": "morning-update",
+      "source": "./plugins/morning-update",
+      "description": "Each morning: refresh the Public Ledger data that is due, check it (tests and a rebuild comparison), and report in plain English."
+    },
+    {
+      "name": "stock-trade-watch",
+      "source": "./plugins/stock-trade-watch",
+      "description": "Each morning: find new congressional stock trades through the Disclosed connector, match them to members, and queue them for review with the official filing link."
+    }
+  ]
+}
