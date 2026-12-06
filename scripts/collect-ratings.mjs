@@ -664,7 +664,8 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     }catch(e){out.groups[r.key]={...(out.groups[r.key]||{}),org:r.org,lean:r.lean,issue:r.issue,url:r.url,why:e.message,tried:checked};console.log(`not read: ${e.message}`);}
     await sleep(2000);
   }
-  for(const [k,g] of Object.entries(probedGroups()))if(!READERS.some(r=>r.key===k))out.groups[k]=g;
+  // A group read through a browser by a Claude session (scripts/ratings-import.mjs) keeps what it was given.
+  for(const [k,g] of Object.entries(probedGroups()))if(!READERS.some(r=>r.key===k)&&!out.groups[k]?.source)out.groups[k]=g;
   // A group no longer listed (taken off the list) is dropped, with its ratings.
   const listed=new Set([...READERS.map(r=>r.key),...Object.keys(PROBED)]);
   for(const k of Object.keys(out.groups))if(!listed.has(k))delete out.groups[k];
