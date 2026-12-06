@@ -4,6 +4,11 @@
   "at": "2026-11-28",
   "auto": true
  },
+ "barr|116-hr-1|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-05",
+  "auto": true
+ },
  "barr|119-hr-6644|support": {
   "decision": "consistent",
   "at": "2026-11-28",
@@ -17,6 +22,11 @@
  "brown|115-s-2155|support": {
   "decision": "contradiction",
   "at": "2026-11-28",
+  "auto": true
+ },
+ "castor|116-hr-1|support": {
+  "decision": "consistent",
+  "at": "2026-12-05",
   "auto": true
  },
  "castor|117-s-2938|support": {
@@ -44,6 +54,16 @@
   "at": "2026-11-28",
   "auto": true
  },
+ "kaptur|116-hr-2157|support": {
+  "decision": "consistent",
+  "at": "2026-12-05",
+  "auto": true
+ },
+ "kaptur|116-hr-925|oppose": {
+  "decision": "contradiction",
+  "at": "2026-12-05",
+  "auto": true
+ },
  "kaptur|117-hr-5376|support": {
   "decision": "consistent",
   "at": "2026-11-28",
@@ -57,6 +77,11 @@
  "kaptur|118-hjres-27|oppose": {
   "decision": "consistent",
   "at": "2026-11-28",
+  "auto": true
+ },
+ "pappas|116-hr-925|support": {
+  "decision": "consistent",
+  "at": "2026-12-05",
   "auto": true
  },
  "pappas|117-hr-1917|support": {

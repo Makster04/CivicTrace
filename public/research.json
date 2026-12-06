@@ -11048,6 +11048,62 @@
             "reviewed": "2026-11-28",
             "auto": true
           }
+        },
+        {
+          "topic": "America’s Conservation Enhancement Act (H.R. 925)",
+          "said": {
+            "text": "\"Because of the grievous harm the GROW Act imposes on workers, retirees, the PBGC, and the entire multiemployer plan system, I strongly oppose its inclusion in the HEROES Act. ____________________\"",
+            "date": "2020-06-04",
+            "src": {
+              "t": "Congressional Record, June 4, 2020: Opposing the Grow Act'S Inclusion in the Heroes Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2020-06-04/CREC-2020-06-04-pt1-PgE519"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to concur in the senate amendments with an amendment of H.R. 925, America’s Conservation Enhancement Act (Oct 1, 2020).",
+            "date": "2020-10-01",
+            "src": {
+              "t": "House roll call 214, 2020",
+              "u": "https://clerk.house.gov/Votes/2020214"
+            }
+          },
+          "assessment": "contradiction",
+          "note": "Voted Yea (motion to concur in the senate amendments with an amendment, Oct 1, 2020), the opposite of the statement.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-05",
+            "auto": true
+          }
+        },
+        {
+          "topic": "(H.R. 2157)",
+          "said": {
+            "text": "\"Madam Chair, I rise in strong support of H.R. 2157, the Supplemental Appropriations Act for 2019.\"",
+            "date": "2019-05-10",
+            "src": {
+              "t": "Congressional Record, May 10, 2019: Supplemental Appropriations Act, 2019",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-05-10/CREC-2019-05-10-pt1-PgH3687-4"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and concur in the senate amendment of H.R. 2157 (Jun 3, 2019). Also voted Yea on agreeing to the amendment (May 10, 2019); voted Nay on motion to recommit with instructions (May 10, 2019); voted Yea on passage (May 10, 2019).",
+            "date": "2019-06-03",
+            "src": {
+              "t": "House roll call 232, 2019",
+              "u": "https://clerk.house.gov/Votes/2019232"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and concur in the senate amendment, Jun 3, 2019), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-05",
+            "auto": true
+          }
         }
       ],
       "ethics": [
@@ -30373,6 +30429,34 @@
             "source": "floor",
             "link": "named",
             "reviewed": "2026-11-28",
+            "auto": true
+          }
+        },
+        {
+          "topic": "For the People Act (H.R. 1)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in support of the For the People Act, H.R. 1, and the rule.\"",
+            "date": "2019-03-06",
+            "src": {
+              "t": "Congressional Record, March 6, 2019: Providing for Consideration of H.R. 1, for the People Act of 2019, and Providing for Consideration o",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-03-06/CREC-2019-03-06-pt1-PgH2379-5"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 1, For the People Act (Mar 8, 2019). Also voted Yea on agreeing to the amendment (Mar 8, 2019); voted Yea on agreeing to the amendment (Mar 8, 2019); voted Nay on motion to recommit with instructions (Mar 8, 2019).",
+            "date": "2019-03-08",
+            "src": {
+              "t": "House roll call 118, 2019",
+              "u": "https://clerk.house.gov/Votes/2019118"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Mar 8, 2019), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-05",
             "auto": true
           }
         }
@@ -70905,6 +70989,34 @@
             "reviewed": "2026-11-28",
             "auto": true
           }
+        },
+        {
+          "topic": "America’s Conservation Enhancement Act (H.R. 925)",
+          "said": {
+            "text": "\"Madam Speaker, I rise in support of the HEROES Act today because our frontline workers, first responders, and community members are rising to the occasion, and so must Congress.\"",
+            "date": "2020-05-15",
+            "src": {
+              "t": "Congressional Record, May 15, 2020: Providing for Consideration of H. Res. 965, Authorizing Remote Voting by Proxy and Providing for Off",
+              "u": "https://www.govinfo.gov/app/details/CREC-2020-05-15/CREC-2020-05-15-pt1-PgH2007-7"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to concur in the senate amendments with an amendment of H.R. 925, America’s Conservation Enhancement Act (Oct 1, 2020).",
+            "date": "2020-10-01",
+            "src": {
+              "t": "House roll call 214, 2020",
+              "u": "https://clerk.house.gov/Votes/2020214"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to concur in the senate amendments with an amendment, Oct 1, 2020), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-05",
+            "auto": true
+          }
         }
       ],
       "ethicsSearched": "Searched for House Ethics Committee and Office of Congressional Ethics matters, STOCK Act or financial-disclosure issues, FEC or campaign-finance complaints, and criminal or civil cases involving Chris Pappas, and checked his Wikipedia profile. No documented ethics findings, complaints or cases turned up. A separate search for bar discipline or Executive Council-era matters was not run. Rechecked Nov. 14, 2026 against the House Ethics Committee's press releases and the Office of Congressional Conduct's investigations.",
@@ -79591,6 +79703,34 @@
             "source": "floor",
             "link": "named",
             "reviewed": "2026-11-28",
+            "auto": true
+          }
+        },
+        {
+          "topic": "For the People Act (H.R. 1)",
+          "said": {
+            "text": "\"Mr. Chairman, I rise today in strong opposition to H.R. 1.\"",
+            "date": "2019-03-06",
+            "src": {
+              "t": "Congressional Record, March 6, 2019: For the People Act of 2019",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-03-06/CREC-2019-03-06-pt1-PgH2390-3"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 1, For the People Act (Mar 8, 2019). Also voted Nay on agreeing to the amendment (Mar 8, 2019); voted Nay on agreeing to the amendment (Mar 8, 2019); voted Yea on motion to recommit with instructions (Mar 8, 2019).",
+            "date": "2019-03-08",
+            "src": {
+              "t": "House roll call 118, 2019",
+              "u": "https://clerk.house.gov/Votes/2019118"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Mar 8, 2019), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-05",
             "auto": true
           }
         }
