@@ -50,17 +50,20 @@ test('the phone map: everything the wide map shows, stacked, inside its own widt
 });
 
 test('Ossoff: the example map',()=>{
-  const s=people.find(p=>p.id==='ossoff'),m=moneyMap(s,opts(s));
-  assert.deepEqual(m.ins.map(n=>[n.label,short$(n.a),share(n.a,m.receipts)]),[['Small donors','$55.3M','48%'],['Larger donors','$46.9M','40%'],['Joint fundraising','$11.6M','10%'],['PACs','$1.1M','<1%'],['Party committees','$11K','<1%'],['Other receipts','$954K','<1%']]);
-  assert.deepEqual(m.outs.map(n=>[n.label,short$(n.a)]),[['Spent so far','$105.8M'],['Cash on hand','$15.1M']]);
-  assert.deepEqual(m.side.map(n=>[n.label,short$(n.a)]),[['Outside groups for them','$14.5M'],['Outside groups against them','$14.5M']]);
+  // The amounts are read from his FEC totals (public/research.json), which the monthly money update rewrites, so the
+  // test pins the kinds, their order and that each box shows the FEC figure, not a number that goes stale each refresh.
+  const s=people.find(p=>p.id==='ossoff'),m=moneyMap(s,opts(s)),c=s.camp;
+  assert.deepEqual(m.ins.map(n=>[n.label,short$(n.a),share(n.a,m.receipts)]),[['Small donors',c.unitemized],['Larger donors',c.itemized],['Joint fundraising',c.transfers],['PACs',c.pac],['Party committees',c.party],['Other receipts',c.other]].map(([l,a])=>[l,short$(a),share(a,c.receipts)]));
+  assert.ok(m.ins.every(n=>n.a>0)&&m.receipts>100e6,'a Senate race this size');
+  assert.deepEqual(m.outs.map(n=>[n.label,short$(n.a)]),[['Spent so far',short$(c.disbursements)],['Cash on hand',short$(c.cash)]]);
+  assert.deepEqual(m.side.map(n=>n.label),['Outside groups for them','Outside groups against them']);
   // J Street first (the largest); any other group the FEC shows forwarding gifts to the campaign is listed by its name.
   assert.deepEqual([m.bundled[0].who,m.bundled[0].routed],['J Street',309639.01]);
   for(const b of m.bundled){assert.ok(b.routed>0);assert.ok(!/^fec:/.test(b.who),`${b.who} is named`);}
   assert.ok(m.pacKinds.length&&m.pacKinds.every(x=>x.k!=='lead'),'leadership PACs are kept out of the kinds');
   assert.equal(m.pacLead,s.pac.byCat.find(([k])=>k==='lead')[1],'without FEC types, the research\'s own leadership kind');
   const html=moneyMapBlock(s,opts(s));
-  assert.match(html,/id="f-map"/);assert.match(html,/\$115,904,486/);assert.match(html,/Bundled through groups/);assert.match(html,/Not on the map yet/);
+  assert.match(html,/id="f-map"/);assert.ok(html.includes('$'+Math.round(c.receipts).toLocaleString('en-US')),'the total raised, to the dollar, is on the page');assert.match(html,/Bundled through groups/);assert.match(html,/Not on the map yet/);
 });
 
 test('circle area and line width are to scale; tiny amounts get the smallest size',()=>{

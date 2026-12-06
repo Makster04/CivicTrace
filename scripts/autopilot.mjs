@@ -34,6 +34,8 @@ export const JOBS=[
   // and since Dec. 3, 2026 the statements the rules make sure are tagged with no one reviewing (npm run statements:auto).
   // Weekly since Dec. 3, 2026 (the owner's call), as is the truth job: new promises and fact-checks count within days.
   {key:'statements-export',when:'days:7',what:'press releases and posts, and the campaign promises tagged automatically',steps:[['scripts/export-statements.mjs'],['scripts/auto-statements.mjs'],['scripts/question-statements.mjs'],['scripts/build-promises.mjs']]},
+  // Claude reads the new speeches, releases and posts for pledges (since Dec. 6, 2026): they wait in data/promise-extractions-queue.json for a person's approval (npm run promises:extract -- --approve). Needs ANTHROPIC_API_KEY in .dev.vars.
+  {key:'promise-finder',when:'days:7',what:'Trustworthy: pledges Claude finds in new speeches and press releases, queued for review',steps:[['scripts/find-promises-ai.mjs']]},
   // Fact-checks of what they said, for Trustworthy's Truthful Statements (since Dec. 2, 2026).
   {key:'truth',when:'days:7',what:'Trustworthy: fact-checked claims, and vote claims decided automatically',steps:[['scripts/export-truth.mjs'],['scripts/find-record-claims.mjs'],['scripts/check-vote-claims.mjs'],['scripts/auto-vote-claims.mjs'],['scripts/build-truth.mjs']]},
   {key:'state-export',when:'month',what:'state legislature records, for tagging and the profiles',steps:[['scripts/export-state-records.mjs','--legiscan'],['scripts/auto-bill-coding.mjs'],['scripts/state-acts.mjs']]},
@@ -119,10 +121,10 @@ export function clearReminder(root,key){const file=path.join(root,REMINDERS),all
 // One run: every job that's due, in order. run(step, hours) is runStep unless a test gives its own.
 // Is a script already running on this computer (pgrep, on a Mac or Linux)?
 export const scriptRunning=script=>new Promise(done=>execFile('pgrep',['-f',path.basename(script)],(error,stdout)=>done(!error&&String(stdout).trim().split('\n').some(p=>Number(p)!==process.pid))));
-export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(root,step,hours),running=scriptRunning,sleep=ms=>new Promise(z=>setTimeout(z,ms)),log=console.log,notify}={}){
+export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(root,step,hours),running=scriptRunning,sleep=ms=>new Promise(z=>setTimeout(z,ms)),log=console.log,notify,only}={}){
   const file=path.join(root,STATE);let state=readJSON(file,null);
   if(!state){state=seed(now());writeJSON(file,state);log('Autopilot: on. Monthly, quarterly and yearly upkeep will run here when each is due.');return [];}
-  const jobs=dueJobs(state,now()),ran=[];let fecJustRan=false;
+  const jobs=dueJobs(state,now()).filter(j=>!only||j.key===only),ran=[];let fecJustRan=false;
   for(const job of jobs){
     const steps=typeof job.steps==='function'?job.steps(now()):job.steps,busy=[];for(const [script] of steps)if(await running(script))busy.push(path.basename(script));
     // Started by hand and still running: checked again each hour, so it starts within the hour after that run ends; said once a day.
