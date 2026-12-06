@@ -1,9 +1,15 @@
-// The promise finder on autopilot (since Dec. 6, 2026): Claude reads the statements the weekly job collected (floor
+// The promise finder on autopilot (since Dec. 6, 2026). Two ways to have Claude read the new statements:
+//   with no API key (the owner's plan): the weekly job only counts what is waiting and leaves a note ("ready for a Claude
+//   batch", shown in the morning report); the owner asks Claude in a session to run a batch (plugins/promise-finder):
+//     npm run promises:ai -- --batch 5   print the next 5 people's unread statements for Claude to read, and remember them
+//     npm run promises:ai -- --finish    check what Claude saved (.local/promise-extractions.json), queue it, mark the batch read
+//   with ANTHROPIC_API_KEY in .dev.vars: the weekly job calls the API itself, below.
+// Claude reads the statements the weekly job collected (floor
 // speeches in the person's own words, press releases, posts; data/collected-statements) that it hasn't read yet and
 // picks out specific pledges. Every quote then goes through the same checks as the plugin (scripts/promise-extractions.mjs:
 // word for word on the saved page, at that link, the person's own words, one per question per campaign) and waits in
 // data/promise-extractions-queue.json. Nothing counts until a person runs npm run promises:extract -- --approve.
-//   npm run promises:ai                    read up to 25 people's new statements (needs ANTHROPIC_API_KEY in .dev.vars)
+//   npm run promises:ai                    with a key: read up to 25 people's new statements (needs ANTHROPIC_API_KEY in .dev.vars)
 //   npm run promises:ai -- --dry-run       count what is waiting to be read and estimate the cost; no key, no calls, nothing saved
 //   npm run promises:ai -- --people 5      read at most 5 people this run (default 25)
 //   npm run promises:ai -- --only abiggs   only that person
@@ -19,6 +25,7 @@ import {queueExtractions} from './promise-extractions.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 export const STATE='data/promise-finder-state.json',MODEL=process.env.PROMISE_FINDER_MODEL||'claude-sonnet-5-5';
+export const BATCH='.local/promise-batch.json',READY='.local/promise-finder-ready.json';
 export const MAX_CHARS=60_000,DEFAULT_PEOPLE=25;
 const readIf=f=>{try{return JSON.parse(fs.readFileSync(path.join(root,f),'utf8'));}catch{return null;}};
 export const docKey=d=>`${d.url}|${String(d.date).slice(0,10)}`;
@@ -30,6 +37,8 @@ export function pendingDocs(id,state,{campaign=false}={}){
     .filter(d=>d.url&&/^\d{4}-\d{2}-\d{2}/.test(String(d.date||''))&&d.text);
   const seen=new Set();return all.filter(d=>{const k=docKey(d);if(done.has(k)||seen.has(k))return false;seen.add(k);return true;});
 }
+// How many people and documents wait for a read (for the morning report).
+export function waiting(){const st=readIf(STATE);const t=config.people.map(p=>pendingDocs(p.id,st).length).filter(Boolean);return {people:t.length,documents:t.reduce((a,b)=>a+b,0)};}
 // Documents in batches of at most MAX_CHARS (a long one is cut to fit; its quote check still runs on the saved page).
 export function batches(docs,max=MAX_CHARS){
   const out=[];let cur=[],n=0;
@@ -82,7 +91,30 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const est=c=>`about ${Math.round(c/4/1000)}k input tokens`;
   console.log(`${todo.length} people have unread statements (${todo.reduce((n,x)=>n+x.docs.length,0)} documents, ${est(chars)}). This run reads ${thisRun.length} people: ${est(runChars)}.`);
   if(dry)process.exit(0);
-  if(!process.env.ANTHROPIC_API_KEY){console.log('Not checked: ANTHROPIC_API_KEY is not set in .dev.vars, so no statements were read.');process.exit(1);}
+  if(flag('--batch')){
+    const n=Number(val('--batch'))||5,pick=todo.slice(0,n);
+    if(!pick.length){console.log('Nothing new to read.');process.exit(0);}
+    fs.mkdirSync(path.join(root,'.local'),{recursive:true});
+    fs.writeFileSync(path.join(root,BATCH),JSON.stringify({made:new Date().toISOString(),people:Object.fromEntries(pick.map(x=>[x.id,x.docs.map(docKey)]))},null,1));
+    console.log(`Questions (id | label | side 0 | side 1):\n${questions.map(q=>`${q.id} | ${q.label} | ${q.sides[0]} | ${q.sides[1]}`).join('\n')}\n`);
+    for(const x of pick){console.log(`##### PERSON ${x.id}`);for(const d of x.docs)console.log(`=== ${d.where} | ${String(d.date).slice(0,10)} | ${d.url}\n${d.text.length>MAX_CHARS?d.text.slice(0,MAX_CHARS):d.text}\n`);}
+    process.exit(0);
+  }
+  if(flag('--finish')){
+    const b=readIf(BATCH),input=readIf('.local/promise-extractions.json');
+    if(!b?.people){console.log('Not checked: no batch is waiting (run npm run promises:ai -- --batch 5 first).');process.exit(1);}
+    if(!input||!Array.isArray(input.extractions)){console.log('Not checked: .local/promise-extractions.json is missing or has no "extractions" list. The batch stays unread.');process.exit(1);}
+    const r=queueExtractions(input.extractions);
+    for(const [id,keys] of Object.entries(b.people)){const st=(state.people[id]||={done:[]});st.done=[...new Set([...(st.done||[]),...keys])];}
+    fs.writeFileSync(path.join(root,STATE),JSON.stringify(state,null,1));fs.rmSync(path.join(root,BATCH),{force:true});
+    console.log(r.report);console.log(`\nRead ${Object.keys(b.people).length} people. ${input.extractions.length} pledges proposed, ${r.queue.length} kept and queued for review, ${r.left.length} left out.`);
+    process.exit(0);
+  }
+  if(!process.env.ANTHROPIC_API_KEY){
+    // No key (the owner's plan): not a failure. Leave a note for the morning report and wait for a Claude batch.
+    fs.mkdirSync(path.join(root,'.local'),{recursive:true});
+    fs.writeFileSync(path.join(root,READY),JSON.stringify({at:new Date().toISOString(),people:todo.length,documents:todo.reduce((n,x)=>n+x.docs.length,0)}));
+    console.log(`Ready for a Claude batch: ${todo.length} people have unread statements (${todo.reduce((n,x)=>n+x.docs.length,0)} documents). No API key is set, so nothing was read.`);process.exit(0);}
   if(!thisRun.length){console.log('Nothing new to read.');process.exit(0);}
   const all=[];let failed=0,unreadable=0,docsRead=0;
   for(const {id,docs} of thisRun){
