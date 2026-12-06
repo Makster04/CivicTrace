@@ -6,15 +6,18 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import {JOBS,periodStart,isDue,seed,dueJobs,runDue,remind,errorLine,STATE,REMINDERS} from '../scripts/autopilot.mjs';
+import {JOBS,periodStart,isDue,seed,dueJobs,runDue,remind,errorLine,STATE,REMINDERS,TIMES} from '../scripts/autopilot.mjs';
+import {summarize} from '../scripts/job-times.mjs';
 
 const d=s=>new Date(s+'T12:00:00');
 const job=key=>JOBS.find(j=>j.key===key);
 const tmp=()=>fs.mkdtempSync(path.join(os.tmpdir(),'autopilot-'));
 
 test('when each kind of job is due',()=>{
-  assert.ok(isDue(job('attendance'),{at:d('2026-11-03').toISOString()},d('2026-12-01')),'a new month');
-  assert.ok(!isDue(job('attendance'),{at:d('2026-12-01').toISOString()},d('2026-12-20')),'once a month');
+  assert.ok(isDue(job('groups-lean'),{at:d('2026-11-03').toISOString()},d('2026-12-01')),'a new month');
+  assert.ok(!isDue(job('groups-lean'),{at:d('2026-12-01').toISOString()},d('2026-12-20')),'once a month');
+  assert.ok(isDue(job('attendance'),{at:d('2026-12-01').toISOString()},d('2026-12-09')),'every 7 days (Dec. 6, 2026)');
+  assert.ok(!isDue(job('attendance'),{at:d('2026-12-01').toISOString()},d('2026-12-05')));
   assert.deepEqual(periodStart('quarter',d('2027-01-20')).toDateString(),new Date(2026,9,21).toDateString(),'before Jan. 21 the October window still holds');
   assert.ok(isDue(job('lobbying'),{at:d('2026-11-29').toISOString()},d('2027-01-21')),'after the January lobbying deadline');
   assert.ok(!isDue(job('lobbying'),{at:d('2026-11-29').toISOString()},d('2027-01-20')));
@@ -24,13 +27,13 @@ test('when each kind of job is due',()=>{
   assert.ok(!isDue(job('pac-lines'),{at:d('2026-12-15').toISOString()},d('2027-12-20')),'not in an odd year');
   assert.ok(isDue(job('ratings'),{at:d('2026-11-29').toISOString()},d('2027-01-02')),'each January');
   assert.ok(isDue(job('senate-reports'),{at:d('2026-11-26').toISOString()},d('2026-11-29')),'every 3 days');
-  assert.ok(!isDue(job('attendance'),{at:d('2026-11-01').toISOString(),failedAt:new Date(d('2026-12-01')-3600e3).toISOString()},d('2026-12-01')),'a failed job waits a day');
+  assert.ok(!isDue(job('attendance'),{at:d('2026-11-01').toISOString(),failedAt:new Date(d('2026-12-01')-3600e3).toISOString()},d('2026-12-01')),'a failed job waits 6 hours');
 });
 
 test('the first start runs nothing: everything counts as just done until its next date',()=>{
   const now=d('2026-11-29'),st=seed(now);
   assert.deepEqual(dueJobs(st,now),[]);
-  assert.deepEqual(dueJobs(st,d('2026-12-01')).map(j=>j.key).slice(0,4),['attendance','get-it-done','across','corporate-pacs'],'in the README\'s order');
+  assert.deepEqual(dueJobs(st,d('2026-12-01')).map(j=>j.key).slice(0,4),['corporate-pacs','groups-lean','superpac-races','outside'],'in the list\'s order');
   assert.ok(dueJobs(st,d('2026-12-15')).some(j=>j.key==='pac-lines'));
   assert.ok(dueJobs(st,d('2027-01-03')).some(j=>j.key==='new-congress'));
 });
@@ -129,4 +132,31 @@ test('a crash is reported by its error and its cause, not by the lines Node prin
 
 test('the FEC money job has time to wait out the key\'s hourly limit',()=>{
   assert.equal(JOBS.find(j=>j.key==='money').hours,12);
+});
+
+test('score-critical jobs run every few days and ahead of the long monthly FEC jobs (Dec. 6, 2026)',()=>{
+  for(const k of ['attendance','get-it-done','across','bills','truth','statements-export'])assert.match(job(k).when,/^days:[1-7]$/,`${k} is weekly or faster`);
+  const order=JOBS.map(j=>j.key),i=k=>order.indexOf(k);
+  for(const k of ['bills','across','truth','senate-reports'])assert.ok(i(k)<i('corporate-pacs'),`${k} comes before the FEC chain`);
+  const now=d('2026-12-20'),st=seed(d('2026-12-01'));
+  assert.deepEqual(dueJobs(st,now).map(j=>j.key).slice(0,3),['attendance','get-it-done','across'],'weekly ones due first');
+  const steps=job('bills').steps(d('2026-12-20'));
+  assert.deepEqual(steps[0],['scripts/build-bill-index.mjs','--from','119','--to','119'],'only the current Congress is read again each week');
+});
+
+test('a failed job is tried again after 6 hours, not a day',()=>{
+  const j=job('attendance'),failedAt=d('2026-12-10');
+  assert.ok(!isDue(j,{at:d('2026-11-01').toISOString(),failedAt:failedAt.toISOString()},new Date(failedAt.getTime()+5*3600e3)));
+  assert.ok(isDue(j,{at:d('2026-11-01').toISOString(),failedAt:failedAt.toISOString()},new Date(failedAt.getTime()+7*3600e3)));
+});
+
+test('each step\'s time is logged and summarized',async()=>{
+  const root=tmp();let clock=d('2026-11-29');
+  const opts={now:()=>clock,sleep:async()=>{},log:()=>{},notify:false,running:async()=>false,run:async()=>{clock=new Date(clock.getTime()+60e3);return {out:'ok'};}};
+  await runDue(root,opts);clock=d('2026-12-01');await runDue(root,opts);
+  const lines=fs.readFileSync(path.join(root,TIMES),'utf8').trim().split('\n').map(l=>JSON.parse(l));
+  const a=lines.find(l=>l.job==='groups-lean');
+  assert.ok(a&&a.ok&&a.steps[0][1]===60000);
+  const by=summarize(lines.map(l=>JSON.stringify(l)));
+  assert.equal(by['groups-lean'].runs,1);assert.equal(by['groups-lean'].max,60000);
 });

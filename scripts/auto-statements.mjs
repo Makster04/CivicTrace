@@ -20,6 +20,7 @@
 //   npm run statements:auto -- --dry-run    only print what would be added
 //   npm run statements:auto -- --check      only print how each question's cues agree with the tagged statements
 import fs from 'node:fs';
+import crypto from 'node:crypto';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import {promiseWords} from './build-promises.mjs';
@@ -80,6 +81,12 @@ export function autoTags({docs,names,mine,cues,use,searches}){
   return add;
 }
 
+// Incremental (since Dec. 6, 2026): a person is read again only when something that decides their tags changed: their
+// campaign text, collected statements or tagged statements, or the shared rules (cues trusted, question searches). A
+// weekly run then reads the few people with new text instead of everyone (227 s with nothing new, before).
+export const fingerprint=(...parts)=>crypto.createHash('sha1').update(parts.map(x=>typeof x==='string'?x:JSON.stringify(x??null)).join('\u0001')).digest('hex');
+export const rulesPrint=(cues,use,searches)=>fingerprint(Object.fromEntries(Object.entries(cues).map(([q,c])=>[q,[c[0].map(String),c[1].map(String)]])),[...use].sort(),searches,FLIP.source,JUNK.source);
+
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const coded=readIf('data/question-statements.json')||{},cues=compileCues(readIf('data/question-side-cues.json')),log=readIf('data/auto-statements.json')||{about:'',tags:[]};
   const skip=new Set(log.tags||[]),check=checkCues(coded,cues,{skip}),use=trusted(check);
@@ -93,8 +100,13 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const people=new Map([...S,...H,...E,...(R.members||[]),...(R.cands||[]),...(R.featured||[])].map(p=>[p.id,p]));
   const docsOf=id=>{const f=d=>readIf(`data/${d}/${id}.json`);return [...campaignDocs(f('campaign-text')),...collectedDocs(f('collected-statements'))].filter(d=>SOURCES.test(d.where||''));};
   const ids=new Set(['campaign-text','collected-statements'].flatMap(d=>{try{return fs.readdirSync(path.join(root,'data',d)).filter(f=>f.endsWith('.json')).map(f=>f.slice(0,-5));}catch{return [];}}));
-  const today=new Date().toISOString().slice(0,10),batch={};let n=0;
+  const today=new Date().toISOString().slice(0,10),batch={};let n=0,skipped=0;
+  const SEEN='.local/auto-statements-seen.json',rules=rulesPrint(cues,use,searches),all=process.argv.includes('--all');
+  const seen0=readIf(SEEN),seen=seen0&&seen0.rules===rules&&!all?seen0.people||{}:{},nextSeen={};
+  const bytes=(d,id)=>{try{return fs.readFileSync(path.join(root,'data',d,`${id}.json`),'utf8');}catch{return '';}};
   for(const id of [...ids].sort()){const p=people.get(id);if(!p)continue;
+    const fp=fingerprint(bytes('campaign-text',id),bytes('collected-statements',id),coded[id]||{},p.short,p.name);
+    nextSeen[id]=fp;if(seen[id]===fp){skipped++;continue;}
     const names=[p.short,String(p.name||'').split(/\s+/)[0]].filter((x,i,a)=>x&&a.indexOf(x)===i);
     const add=autoTags({docs:docsOf(id),names,mine:coded[id]||{},cues,use,searches});
     for(const [q,list] of Object.entries(add))for(const t of list){((batch[id]||={})[q]||=[]).push(t);n++;console.log(`  ${id} · ${q} ${t[0]} · ${t[4]||""} · ${t[1].slice(0,160)}`);}
@@ -106,5 +118,8 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     let f=`data/statement-batches/${today}-auto-approval.json`;for(let i=2;fs.existsSync(path.join(root,f));i++)f=`data/statement-batches/${today}-auto-${i}-approval.json`;
     fs.writeFileSync(path.join(root,f),JSON.stringify({about:'Statements tagged with no one reviewing, by npm run statements:auto (scripts/auto-statements.mjs): {person: {question: [[side, quote, date, link, where]]}}.',status:`added automatically ${today}: ${n} tags moved into data/question-statements.json`,people:batch},null,1)+'\n');
   }
+  // Remembered only after a real run, and a person who just got tags is read once more next time (their tags now count).
+  if(!process.argv.includes('--dry-run')){for(const id of Object.keys(batch))delete nextSeen[id];fs.mkdirSync(path.join(root,'.local'),{recursive:true});fs.writeFileSync(path.join(root,SEEN),JSON.stringify({rules,people:nextSeen}));}
+  console.log(`Read ${Object.keys(nextSeen).length-skipped} people, skipped ${skipped} with nothing new.`);
   console.log(`Tagged automatically: ${n} statement${n===1?'':'s'}${process.argv.includes('--dry-run')?' (dry run, nothing written)':n?' added (now npm run statements:record)':''}; cues trusted for ${use.size} of ${Object.keys(cues).length} questions.`);
 }
