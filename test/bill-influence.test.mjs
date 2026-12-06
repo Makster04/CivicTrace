@@ -59,3 +59,10 @@ test('the page shows "not read yet" for a bill with no entry, and links every cl
   assert.match(h,/href="https:\/\/govrelations\.ai\/clients\/visa-1"/);assert.match(h,/never named/);assert.match(h,/don't show that money changed a vote/);
   assert.doesNotMatch(h,/JANE DOE|Jane Doe/);assert.match(h,/NRSC/);
 });
+test('a bill with counts but no client list, and a Congress Gov Relations has no record of, are said plainly',()=>{
+  const r=build({bills:[{bill:'118-hr-815',lobbying:{reports:118,clients:69,firms:60,url:'https://govrelations.ai/bills/118/hr-815',top:[]}},
+    {bill:'117-hr-8404',lobbyingNote:'Gov Relations returned nothing for the 117th Congress, so this isn\'t a finding that no one lobbied.',sponsor:S},{bill:'117-hr-3684'}]},{bills:{}},{people});
+  assert.deepEqual(r.added,['118-hr-815','117-hr-8404']);assert.equal(r.left.length,1);   // nothing readable: left out, not saved as "none"
+  assert.match(billInfluenceHTML(r.out.bills['118-hr-815']),/doesn't list its clients/);
+  const h=billInfluenceHTML(r.out.bills['117-hr-8404']);assert.match(h,/not read yet/);assert.match(h,/returned nothing for the 117th/);assert.doesNotMatch(h,/no one lobbied\.<\/p>.*<table/);
+});
