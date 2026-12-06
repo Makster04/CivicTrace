@@ -78,6 +78,8 @@
     "legal:check": "node --env-file-if-exists=.dev.vars scripts/legal-check.mjs",
     "promises:ai": "node --env-file-if-exists=.dev.vars --no-warnings=ExperimentalWarning scripts/find-promises-ai.mjs",
     "promises:extract": "node scripts/promise-extractions.mjs",
+    "claims:check": "node --no-warnings=ExperimentalWarning scripts/claim-check.mjs",
+    "review:desk": "node --no-warnings=ExperimentalWarning scripts/review-desk.mjs",
     "statements:accept": "node scripts/accept-statements.mjs",
     "truth:export": "node scripts/export-truth.mjs",
     "truth:build": "node scripts/build-truth.mjs",
