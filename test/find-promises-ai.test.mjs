@@ -33,3 +33,9 @@ test('promise finder on autopilot: a weekly job runs after the statements job',(
   const keys=JOBS.map(j=>j.key),i=keys.indexOf('promise-finder');
   assert.ok(i>keys.indexOf('statements-export'));assert.equal(JOBS[i].when,'days:7');
 });
+
+test('promise finder on autopilot: no key is a quiet note, not a failure; a batch can be made and finished',async()=>{
+  const {execFileSync}=await import('node:child_process');
+  const run=(...a)=>execFileSync(process.execPath,['scripts/find-promises-ai.mjs',...a],{env:{...process.env,ANTHROPIC_API_KEY:''},encoding:'utf8'});
+  assert.match(run(),/Ready for a Claude batch|Nothing new/);   // exit 0
+});

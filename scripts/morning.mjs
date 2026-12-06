@@ -18,6 +18,7 @@ import path from 'node:path';
 import {execFile} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {runDue,dueJobs,JOBS,STATE,remind,clearReminder,runStep} from './autopilot.mjs';
+import {waiting} from './find-promises-ai.mjs';
 
 export const SHARED=['.local','.build','node_modules','.dev.vars','efd-downloads'];
 export const DERIVED=[['scripts/build-funders.mjs'],['scripts/build-promises.mjs'],['scripts/score-coverage.mjs']];
@@ -38,7 +39,7 @@ export function parseTests(out){
 export const maskBuilt=s=>String(s).replace(/"built":"\d{4}-\d{2}-\d{2}"/g,'"built":"-"');
 export const shrunk=(before,after,{min,ratio}=SHRINK)=>before>=min&&after<before*ratio;
 // The keys the due jobs lean on; the optional cross-check keys in .dev.vars.example are not reported.
-const KEYS=text=>[...String(text).matchAll(/^([A-Z][A-Z0-9_]{3,})=/gm)].map(m=>m[1]).filter(k=>['FEC_API_KEY','CONGRESS_API_KEY','GOVINFO_API_KEY','OPENSTATES_API_KEY','LEGISCAN_API_KEY','GOOGLE_API_KEY','COURTLISTENER_API_TOKEN','SEC_USER_AGENT','ANTHROPIC_API_KEY'].includes(k));
+const KEYS=text=>[...String(text).matchAll(/^([A-Z][A-Z0-9_]{3,})=/gm)].map(m=>m[1]).filter(k=>['FEC_API_KEY','CONGRESS_API_KEY','GOVINFO_API_KEY','OPENSTATES_API_KEY','LEGISCAN_API_KEY','GOOGLE_API_KEY','COURTLISTENER_API_TOKEN','SEC_USER_AGENT'].includes(k));
 
 export async function npmTest(cwd){
   const r=await exec('npm',['test','--silent'],cwd,30*60_000);
@@ -118,6 +119,7 @@ export async function morning(root,{from,push=true,sources=true,branch,today=new
   const state=(()=>{try{return JSON.parse(fs.readFileSync(path.join(root,STATE),'utf8'));}catch{return null;}})();
   const keys=state?dueJobs(state,now()).map(j=>j.key):[];
   if(!state)R.notes.push('Autopilot has never run on this computer, so it just switched on and nothing was due (start npm start once).');
+  if(!process.env.ANTHROPIC_API_KEY){const w=waiting();if(w.documents)R.notes.push(`${w.documents} saved statements from ${w.people} people are ready for a Claude batch (the promise finder). In a Claude session say: "Run the promise finder on the next 5 people."`);}
   const plan=[...keys.map(k=>({key:k,what:JOBS.find(j=>j.key===k).what,job:true})),{key:'news',what:'Latest updates cards rebuilt',steps:[NEWS]}];
   for(const item of plan){
     const t0=now();log(`Morning: ${item.key}…`);let failure=null;

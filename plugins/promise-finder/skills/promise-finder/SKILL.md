@@ -22,6 +22,16 @@ You read what a person said and pick out the pledges a voter could later check. 
 6. Run `npm run promises:extract`. It writes `data/promise-extractions-queue.json` and `.local/promise-extractions-report.md`.
 7. Pass on the report in plain English: how many were queued, which were left out and why, and 2 or 3 real examples with quote, source link and date. Then say what the owner needs to do: look at the queue, run `npm run promises:extract -- --approve` (or with person ids), then `npm run statements:record`, then commit and push the files it wrote.
 
+## Run it on the unread statements (a batch)
+
+The weekly job counts the speeches, press releases and posts nobody has read yet (`data/collected-statements`) and leaves a "ready for a Claude batch" note in the morning report. When the owner says "Run the promise finder on the next 5 people" (or another number):
+
+1. Merge origin/main first. Run `npm run promises:ai -- --dry-run` and say how many people and documents wait.
+2. Run `npm run promises:ai -- --batch 5`. It prints the questions and each person's unread statements with their link and date, and remembers the batch in `.local/promise-batch.json`. Read it all.
+3. Pick pledges by the rules below, exactly as for one person. Save `.local/promise-extractions.json` (same format as above, each item's `url` copied from the `===` line of the document the quote is in).
+4. Run `npm run promises:ai -- --finish`. It checks every quote, queues what passes, and marks the batch read. If it says "Not checked", say so; the batch stays unread.
+5. Report as in step 7 above. A person with no pledges in their statements still counts as read: say "read, nothing qualified", never "no promises exist".
+
 ## Rules
 
 - Every quote needs a link and date from a saved page. Never invent or paraphrase a quote. If the script leaves one out, report it as left out, do not retry with edited wording to force it through.
@@ -33,4 +43,4 @@ You read what a person said and pick out the pledges a voter could later check. 
 
 ## Scheduling
 
-This skill is run by hand. The weekly autopilot job `promise-finder` (`npm run promises:ai`) does the same for new speeches, press releases and posts on the owner's Mac, with the same checks and the same queue.
+Run it by hand. The weekly autopilot job `promise-finder` only counts what is unread and leaves a note for the morning report; with `ANTHROPIC_API_KEY` in `.dev.vars` it would read them itself with the same checks and queue.

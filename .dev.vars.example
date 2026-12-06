@@ -59,8 +59,8 @@ REGULATIONS_API_KEY=
 # https://open.gsa.gov/api/entity-api
 SAM_API_KEY=
 
-# Optional: the promise finder (npm run promises:ai, weekly on autopilot): Claude reads new speeches and press releases for pledges.
-# Create a key at https://console.anthropic.com/ and keep it here only; nothing is committed. Dry run first: npm run promises:ai -- --dry-run
+# Optional, and not needed: the promise finder (npm run promises:ai) can call the Anthropic API itself every week. Without a key it only
+# counts unread statements and leaves a note in the morning report for Claude to read them in a session. Never commit a key.
 ANTHROPIC_API_KEY=
 
 # Optional: statement–action consistency classification via the OpenAI Responses API.
