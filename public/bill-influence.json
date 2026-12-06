@@ -532,6 +532,1066 @@
     "individualsDropped": 2
    },
    "notRead": []
+  },
+  "119-hr-7148": {
+   "pulled": "2026-12-06",
+   "lobbying": {
+    "reports": 715,
+    "clients": 476,
+    "firms": 264,
+    "url": "https://govrelations.ai/bills/119/hr-7148",
+    "xcheck": null,
+    "top": [
+     {
+      "name": "American Medical Association",
+      "url": "https://govrelations.ai/clients/american-medical-association-56969",
+      "reports": 8,
+      "through": [
+       "in-house",
+       "Todd Strategy Group"
+      ]
+     },
+     {
+      "name": "Tenable",
+      "url": "https://govrelations.ai/clients/tenable-56101",
+      "reports": 8,
+      "through": [
+       "in-house",
+       "Metanoic Strategies",
+       "Alpine Group Partners, LLC."
+      ]
+     },
+     {
+      "name": "American Fed of Government Employees Afl-Cio",
+      "url": "https://govrelations.ai/clients/american-fed-of-government-employees-afl-cio-158846",
+      "reports": 6,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Vitas Healthcare",
+      "url": "https://govrelations.ai/clients/vitas-healthcare-51838",
+      "reports": 6,
+      "through": [
+       "The Nickles Group, LLC",
+       "in-house"
+      ]
+     },
+     {
+      "name": "Lockheed Martin Corporation",
+      "url": "https://govrelations.ai/clients/lockheed-martin-corporation-60210",
+      "reports": 5,
+      "through": [
+       "Michael Best Strategies LLC",
+       "in-house",
+       "Holly Strategies Incorporated"
+      ]
+     },
+     {
+      "name": "Professional Aviation Safety Specialists",
+      "url": "https://govrelations.ai/clients/professional-aviation-safety-specialists-140467",
+      "reports": 5,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Am General, LLC",
+      "url": "https://govrelations.ai/clients/am-general-llc-53913",
+      "reports": 4,
+      "through": [
+       "C. Baker Consulting, Inc.",
+       "in-house"
+      ]
+     },
+     {
+      "name": "American Public Transportation Association",
+      "url": "https://govrelations.ai/clients/american-public-transportation-association-103638",
+      "reports": 4,
+      "through": [
+       "Arentfox Schiff LLP",
+       "in-house"
+      ]
+     },
+     {
+      "name": "Edison Electric Institute",
+      "url": "https://govrelations.ai/clients/edison-electric-institute-63293",
+      "reports": 4,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Pharmaceutical Research and Manufacturers of America",
+      "url": "https://govrelations.ai/clients/pharmaceutical-research-and-manufacturers-of-america-44641",
+      "reports": 4,
+      "through": [
+       "Marshall & Popp, LLC",
+       "in-house"
+      ]
+     }
+    ]
+   },
+   "sponsor": {
+    "name": "Tom Cole",
+    "bioguide": "C001053",
+    "party": "Republican",
+    "state": "OK",
+    "person": "cole",
+    "fec": "https://www.fec.gov/data/candidate/H2OK04055/",
+    "cycles": [
+     2016,
+     2018,
+     2020,
+     2022,
+     2024,
+     2026
+    ],
+    "donors": 4585,
+    "raised": 17914055,
+    "smallPct": 1.3,
+    "top": [
+     {
+      "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 15,
+      "entityId": null
+     },
+     {
+      "name": "HONEYWELL INTERNATIONAL POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 32,
+      "entityId": null
+     },
+     {
+      "name": "THE BOEING COMPANY POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 46,
+      "entityId": null
+     },
+     {
+      "name": "BAE SYSTEMS INC. POLITICAL ACTION COMMITTEE (BAE SYSTEMS USA PAC)",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 41,
+      "entityId": null
+     },
+     {
+      "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 26,
+      "entityId": null
+     },
+     {
+      "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 50,
+      "entityId": null
+     }
+    ],
+    "individualsDropped": 0
+   },
+   "notRead": []
+  },
+  "119-hr-5371": {
+   "pulled": "2026-12-06",
+   "lobbying": {
+    "reports": 990,
+    "clients": 440,
+    "firms": 272,
+    "url": "https://govrelations.ai/bills/119/hr-5371",
+    "xcheck": null,
+    "top": [
+     {
+      "name": "Indiana University Health INC",
+      "url": "https://govrelations.ai/clients/indiana-university-health-inc-113332",
+      "reports": 11,
+      "through": [
+       "Deborah Hohlt",
+       "in-house"
+      ]
+     },
+     {
+      "name": "Metrohealth System",
+      "url": "https://govrelations.ai/clients/metrohealth-system-72976",
+      "reports": 11,
+      "through": [
+       "Alston & Bird LLP",
+       "in-house"
+      ]
+     },
+     {
+      "name": "American Hospital Association",
+      "url": "https://govrelations.ai/clients/american-hospital-association-55824",
+      "reports": 9,
+      "through": [
+       "The Smith-Free Group, LLC",
+       "O'Neill, Athy & Casey, P.C.",
+       "The Nickles Group, LLC",
+       "in-house"
+      ]
+     },
+     {
+      "name": "Friends Committee on National Legislation",
+      "url": "https://govrelations.ai/clients/friends-committee-on-national-legislation-121093",
+      "reports": 9,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "American Public Transportation Association",
+      "url": "https://govrelations.ai/clients/american-public-transportation-association-103638",
+      "reports": 7,
+      "through": [
+       "Arentfox Schiff LLP",
+       "in-house"
+      ]
+     },
+     {
+      "name": "Dow Chemical Company Dba Dow",
+      "url": "https://govrelations.ai/clients/dow-chemical-company-dba-dow-117187",
+      "reports": 7,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Fragrance Creators Association",
+      "url": "https://govrelations.ai/clients/fragrance-creators-association-63892",
+      "reports": 7,
+      "through": [
+       "Arentfox Schiff LLP",
+       "in-house"
+      ]
+     },
+     {
+      "name": "Anheuser-Busch Companies, LLC",
+      "url": "https://govrelations.ai/clients/anheuser-busch-companies-llc-55263",
+      "reports": 6,
+      "through": [
+       "Langley Consulting, LLC",
+       "Schertz Strategies, LLC"
+      ]
+     },
+     {
+      "name": "Job Creators Network",
+      "url": "https://govrelations.ai/clients/job-creators-network-55813",
+      "reports": 6,
+      "through": [
+       "Harned Strategies LLC"
+      ]
+     },
+     {
+      "name": "National Association of Home Builders",
+      "url": "https://govrelations.ai/clients/national-association-of-home-builders-56632",
+      "reports": 6,
+      "through": [
+       "in-house"
+      ]
+     }
+    ]
+   },
+   "sponsor": {
+    "name": "Tom Cole",
+    "bioguide": "C001053",
+    "party": "Republican",
+    "state": "OK",
+    "person": "cole",
+    "fec": "https://www.fec.gov/data/candidate/H2OK04055/",
+    "cycles": [
+     2016,
+     2018,
+     2020,
+     2022,
+     2024,
+     2026
+    ],
+    "donors": 4585,
+    "raised": 17914055,
+    "smallPct": 1.3,
+    "top": [
+     {
+      "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 15,
+      "entityId": null
+     },
+     {
+      "name": "HONEYWELL INTERNATIONAL POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 32,
+      "entityId": null
+     },
+     {
+      "name": "THE BOEING COMPANY POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 46,
+      "entityId": null
+     },
+     {
+      "name": "BAE SYSTEMS INC. POLITICAL ACTION COMMITTEE (BAE SYSTEMS USA PAC)",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 41,
+      "entityId": null
+     },
+     {
+      "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 26,
+      "entityId": null
+     },
+     {
+      "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 50,
+      "entityId": null
+     }
+    ],
+    "individualsDropped": 0
+   },
+   "notRead": []
+  },
+  "119-hr-1968": {
+   "pulled": "2026-12-06",
+   "lobbying": {
+    "reports": 1505,
+    "clients": 813,
+    "firms": 381,
+    "url": "https://govrelations.ai/bills/119/hr-1968",
+    "xcheck": null,
+    "top": [
+     {
+      "name": "American Medical Association",
+      "url": "https://govrelations.ai/clients/american-medical-association-56969",
+      "reports": 13,
+      "through": [
+       "in-house",
+       "Avenue Solutions"
+      ]
+     },
+     {
+      "name": "Emergent Biosolutions",
+      "url": "https://govrelations.ai/clients/emergent-biosolutions-52949",
+      "reports": 13,
+      "through": [
+       "Alpine Group Partners, LLC.",
+       "in-house",
+       "The Nickles Group, LLC",
+       "CGCN Group, LLC"
+      ]
+     },
+     {
+      "name": "Croplife America",
+      "url": "https://govrelations.ai/clients/croplife-america-67032",
+      "reports": 11,
+      "through": [
+       "in-house",
+       "Cornerstone Government Affairs, Inc."
+      ]
+     },
+     {
+      "name": "American Association of Nurse Practitioners",
+      "url": "https://govrelations.ai/clients/american-association-of-nurse-practitioners-197209",
+      "reports": 9,
+      "through": [
+       "Wheat Shroyer Government Relations LLC",
+       "in-house"
+      ]
+     },
+     {
+      "name": "Entergy Services LLC",
+      "url": "https://govrelations.ai/clients/entergy-services-llc-63832",
+      "reports": 9,
+      "through": [
+       "Owen Evans Ingols",
+       "in-house"
+      ]
+     },
+     {
+      "name": "Open Space Institute",
+      "url": "https://govrelations.ai/clients/open-space-institute-72568",
+      "reports": 9,
+      "through": [
+       "in-house",
+       "Conservation Pathways, LLC"
+      ]
+     },
+     {
+      "name": "Starkey Laboratories, Inc.",
+      "url": "https://govrelations.ai/clients/starkey-laboratories-inc-57537",
+      "reports": 9,
+      "through": [
+       "Covington & Burling LLP",
+       "Duddington Global Strategies LLC"
+      ]
+     },
+     {
+      "name": "American Public Transportation Association",
+      "url": "https://govrelations.ai/clients/american-public-transportation-association-103638",
+      "reports": 8,
+      "through": [
+       "Arentfox Schiff LLP",
+       "in-house"
+      ]
+     },
+     {
+      "name": "National Committee to Preserve Social Security and Medicare",
+      "url": "https://govrelations.ai/clients/national-committee-to-preserve-social-security-and-medicare-134297",
+      "reports": 8,
+      "through": [
+       "Maria Freese",
+       "in-house"
+      ]
+     },
+     {
+      "name": "General Dynamics",
+      "url": "https://govrelations.ai/clients/general-dynamics-54921",
+      "reports": 7,
+      "through": [
+       "C. Baker Consulting, Inc.",
+       "Meltsner Strategies, LLC",
+       "in-house",
+       "Fifestrategies, LLC",
+       "Ct Group Fka CTF Global LLC"
+      ]
+     }
+    ]
+   },
+   "sponsor": {
+    "name": "Tom Cole",
+    "bioguide": "C001053",
+    "party": "Republican",
+    "state": "OK",
+    "person": "cole",
+    "fec": "https://www.fec.gov/data/candidate/H2OK04055/",
+    "cycles": [
+     2016,
+     2018,
+     2020,
+     2022,
+     2024,
+     2026
+    ],
+    "donors": 4585,
+    "raised": 17914055,
+    "smallPct": 1.3,
+    "top": [
+     {
+      "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 15,
+      "entityId": null
+     },
+     {
+      "name": "HONEYWELL INTERNATIONAL POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 32,
+      "entityId": null
+     },
+     {
+      "name": "THE BOEING COMPANY POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 46,
+      "entityId": null
+     },
+     {
+      "name": "BAE SYSTEMS INC. POLITICAL ACTION COMMITTEE (BAE SYSTEMS USA PAC)",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 41,
+      "entityId": null
+     },
+     {
+      "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 26,
+      "entityId": null
+     },
+     {
+      "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 50,
+      "entityId": null
+     }
+    ],
+    "individualsDropped": 0
+   },
+   "notRead": []
+  },
+  "119-hr-4": {
+   "pulled": "2026-12-06",
+   "lobbying": {
+    "reports": 218,
+    "clients": 88,
+    "firms": 74,
+    "url": "https://govrelations.ai/bills/119/hr-4",
+    "xcheck": null,
+    "top": [
+     {
+      "name": "American Fed of Government Employees Afl-Cio",
+      "url": "https://govrelations.ai/clients/american-fed-of-government-employees-afl-cio-158846",
+      "reports": 13,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Apts Action, Inc.",
+      "url": "https://govrelations.ai/clients/apts-action-inc-148559",
+      "reports": 9,
+      "through": [
+       "in-house",
+       "Van Scoyoc Associates",
+       "Penn Hill Group"
+      ]
+     },
+     {
+      "name": "American Library Association",
+      "url": "https://govrelations.ai/clients/american-library-association-63900",
+      "reports": 8,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Job Creators Network",
+      "url": "https://govrelations.ai/clients/job-creators-network-55813",
+      "reports": 8,
+      "through": [
+       "Harned Strategies LLC"
+      ]
+     },
+     {
+      "name": "Ocean Conservancy",
+      "url": "https://govrelations.ai/clients/ocean-conservancy-74146",
+      "reports": 7,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Human Rights Campaign",
+      "url": "https://govrelations.ai/clients/human-rights-campaign-56709",
+      "reports": 6,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Navigators Global on Behalf of National Public Radio",
+      "url": "https://govrelations.ai/clients/navigators-global-on-behalf-of-national-public-radio-60441",
+      "reports": 6,
+      "through": [
+       "Venable LLP"
+      ]
+     },
+     {
+      "name": "University of Michigan",
+      "url": "https://govrelations.ai/clients/university-of-michigan-60896",
+      "reports": 6,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Wildlife Conservation Society",
+      "url": "https://govrelations.ai/clients/wildlife-conservation-society-175713",
+      "reports": 6,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "U.S. Global Leadership Campaign",
+      "url": "https://govrelations.ai/clients/u-s-global-leadership-campaign-55995",
+      "reports": 5,
+      "through": [
+       "Holland & Knight LLP",
+       "in-house"
+      ]
+     }
+    ]
+   },
+   "sponsor": {
+    "name": "Steve Scalise",
+    "bioguide": "S001176",
+    "party": "Republican",
+    "state": "LA",
+    "person": "scalise",
+    "fec": "https://www.fec.gov/data/candidate/H0LA01087/",
+    "cycles": [
+     2016,
+     2018,
+     2020,
+     2022,
+     2024,
+     2026
+    ],
+    "donors": 49254,
+    "raised": 99965885,
+    "smallPct": 54.6,
+    "top": [
+     {
+      "name": "WINRED",
+      "type": "PAC or committee",
+      "total": 408286,
+      "gifts": 15101,
+      "entityId": null
+     },
+     {
+      "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+      "type": "PAC or committee",
+      "total": 70000,
+      "gifts": 19,
+      "entityId": null
+     },
+     {
+      "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 12,
+      "entityId": null
+     },
+     {
+      "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 21,
+      "entityId": null
+     },
+     {
+      "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 15,
+      "entityId": null
+     },
+     {
+      "name": "PRICEWATERHOUSECOOPERS POLITICAL ACTION COMMITTEE I",
+      "type": "PAC or committee",
+      "total": 60000,
+      "gifts": 15,
+      "entityId": null
+     }
+    ],
+    "individualsDropped": 0
+   },
+   "notRead": []
+  },
+  "119-sjres-18": {
+   "pulled": "2026-12-06",
+   "lobbying": {
+    "reports": 71,
+    "clients": 20,
+    "firms": 20,
+    "url": "https://govrelations.ai/bills/119/sjres-18",
+    "xcheck": null,
+    "top": [
+     {
+      "name": "Chamber of Commerce of the U.S.A.",
+      "url": "https://govrelations.ai/clients/chamber-of-commerce-of-the-u-s-a-146969",
+      "reports": 8,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "New York Bankers Association",
+      "url": "https://govrelations.ai/clients/new-york-bankers-association-134668",
+      "reports": 8,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Bank Policy Institute",
+      "url": "https://govrelations.ai/clients/bank-policy-institute-57215",
+      "reports": 7,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "California and Nevada Credit Union Leagues",
+      "url": "https://govrelations.ai/clients/california-and-nevada-credit-union-leagues-110901",
+      "reports": 7,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Consumer Bankers Association",
+      "url": "https://govrelations.ai/clients/consumer-bankers-association-72972",
+      "reports": 7,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Gowest Credit Union Association",
+      "url": "https://govrelations.ai/clients/gowest-credit-union-association-64406",
+      "reports": 7,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Independent Community Bankers of America",
+      "url": "https://govrelations.ai/clients/independent-community-bankers-of-america-65879",
+      "reports": 4,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Amazon.com Services LLC",
+      "url": "https://govrelations.ai/clients/amazon-com-services-llc-50892",
+      "reports": 3,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "American Bankers Association",
+      "url": "https://govrelations.ai/clients/american-bankers-association-55822",
+      "reports": 3,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Americans for Tax Reform",
+      "url": "https://govrelations.ai/clients/americans-for-tax-reform-103702",
+      "reports": 3,
+      "through": [
+       "in-house"
+      ]
+     }
+    ]
+   },
+   "sponsor": {
+    "name": "Tim Scott",
+    "bioguide": "S001184",
+    "party": "Republican",
+    "state": "SC",
+    "person": "tscott",
+    "fec": "https://www.fec.gov/data/candidate/S4SC00240/",
+    "cycles": [
+     2016,
+     2018,
+     2020,
+     2022,
+     2024,
+     2026
+    ],
+    "donors": 60933,
+    "raised": 85712491,
+    "smallPct": 32.8,
+    "top": [
+     {
+      "name": "THE CAPITAL GROUP COMPANIES INC POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 32500,
+      "gifts": 9,
+      "entityId": null
+     },
+     {
+      "name": "PRICEWATERHOUSECOOPERS POLITICAL ACTION COMMITTEE I",
+      "type": "PAC or committee",
+      "total": 30000,
+      "gifts": 13,
+      "entityId": null
+     }
+    ],
+    "individualsDropped": 4
+   },
+   "notRead": []
+  },
+  "119-sjres-28": {
+   "pulled": "2026-12-06",
+   "lobbying": {
+    "reports": 17,
+    "clients": 6,
+    "firms": 6,
+    "url": "https://govrelations.ai/bills/119/sjres-28",
+    "xcheck": null,
+    "top": [
+     {
+      "name": "Chamber of Commerce of the U.S.A.",
+      "url": "https://govrelations.ai/clients/chamber-of-commerce-of-the-u-s-a-146969",
+      "reports": 8,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Americans for Tax Reform",
+      "url": "https://govrelations.ai/clients/americans-for-tax-reform-103702",
+      "reports": 3,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Americans for Financial Reform",
+      "url": "https://govrelations.ai/clients/americans-for-financial-reform-56905",
+      "reports": 2,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Financial Technology Association",
+      "url": "https://govrelations.ai/clients/financial-technology-association-61499",
+      "reports": 2,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Crypto Council for Innovation",
+      "url": "https://govrelations.ai/clients/crypto-council-for-innovation-52259",
+      "reports": 1,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Small Business & Entrepreneurship Council (Sbe Council)",
+      "url": "https://govrelations.ai/clients/small-business-entrepreneurship-council-sbe-council-144095",
+      "reports": 1,
+      "through": [
+       "in-house"
+      ]
+     }
+    ]
+   },
+   "sponsor": {
+    "name": "Pete Ricketts",
+    "bioguide": "R000618",
+    "party": "Republican",
+    "state": "NE",
+    "person": "ricketts",
+    "fec": "https://www.fec.gov/data/candidate/S6NE00129/",
+    "cycles": [
+     2024,
+     2026
+    ],
+    "donors": 2324,
+    "raised": 21467398,
+    "smallPct": 0.6,
+    "top": [
+     {
+      "name": "NRSC",
+      "type": "PAC or committee",
+      "total": 62000,
+      "gifts": 1,
+      "entityId": null
+     },
+     {
+      "name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+      "type": "PAC or committee",
+      "total": 27600,
+      "gifts": 4,
+      "entityId": null
+     },
+     {
+      "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+      "type": "PAC or committee",
+      "total": 25000,
+      "gifts": 7,
+      "entityId": null
+     },
+     {
+      "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+      "type": "PAC or committee",
+      "total": 25000,
+      "gifts": 6,
+      "entityId": null
+     },
+     {
+      "name": "CATERPILLAR INC. POLITICAL ACTION COMMITTEE (CATPAC)",
+      "type": "PAC or committee",
+      "total": 20000,
+      "gifts": 4,
+      "entityId": null
+     }
+    ],
+    "individualsDropped": 1
+   },
+   "notRead": []
+  },
+  "119-s-5": {
+   "pulled": "2026-12-06",
+   "lobbying": {
+    "reports": 48,
+    "clients": 26,
+    "firms": 26,
+    "url": "https://govrelations.ai/bills/119/s-5",
+    "xcheck": null,
+    "top": [
+     {
+      "name": "Network",
+      "url": "https://govrelations.ai/clients/network-162233",
+      "reports": 8,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Ywca USA",
+      "url": "https://govrelations.ai/clients/ywca-usa-57912",
+      "reports": 7,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "American Conservation Coalition Action",
+      "url": "https://govrelations.ai/clients/american-conservation-coalition-action-54059",
+      "reports": 5,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Federation for American Immigration Reform",
+      "url": "https://govrelations.ai/clients/federation-for-american-immigration-reform-119581",
+      "reports": 3,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Numbersusa Action, Inc.",
+      "url": "https://govrelations.ai/clients/numbersusa-action-inc-63395",
+      "reports": 3,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Service Employees International Union Ctw-Clc",
+      "url": "https://govrelations.ai/clients/service-employees-international-union-ctw-clc-143096",
+      "reports": 2,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Act for America",
+      "url": "https://govrelations.ai/clients/act-for-america-190908",
+      "reports": 1,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "American Civil Liberties Union",
+      "url": "https://govrelations.ai/clients/american-civil-liberties-union-55736",
+      "reports": 1,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Casa, Inc.",
+      "url": "https://govrelations.ai/clients/casa-inc-56507",
+      "reports": 1,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Geo Group",
+      "url": "https://govrelations.ai/clients/geo-group-63121",
+      "reports": 1,
+      "through": [
+       "in-house"
+      ]
+     }
+    ]
+   },
+   "sponsor": {
+    "name": "Katie Boyd Britt",
+    "bioguide": "B001319",
+    "party": "Republican",
+    "state": "AL",
+    "person": "britt",
+    "fec": "https://www.fec.gov/data/candidate/S2AL00145/",
+    "cycles": [
+     2022,
+     2024,
+     2026
+    ],
+    "donors": 7394,
+    "raised": 18338176,
+    "smallPct": 4.7,
+    "top": [
+     {
+      "name": "NRSC",
+      "type": "PAC or committee",
+      "total": 51200,
+      "gifts": 2,
+      "entityId": null
+     },
+     {
+      "name": "ELECT - THE PAC OF THE ALABAMA FARMERS FEDERATION",
+      "type": "PAC or committee",
+      "total": 35000,
+      "gifts": 5,
+      "entityId": null
+     },
+     {
+      "name": "DEFEND AMERICA PAC",
+      "type": "PAC or committee",
+      "total": 25000,
+      "gifts": 5,
+      "entityId": null
+     },
+     {
+      "name": "DRUMMOND COMPANY, INC. POLITICAL ACTION COMMITTEE (DPAC)",
+      "type": "PAC or committee",
+      "total": 25000,
+      "gifts": 6,
+      "entityId": null
+     },
+     {
+      "name": "BLUE CROSS BLUE SHIELD OF ALABAMA PAC",
+      "type": "PAC or committee",
+      "total": 25000,
+      "gifts": 5,
+      "entityId": null
+     },
+     {
+      "name": "CUBIC CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 20000,
+      "gifts": 4,
+      "entityId": null
+     }
+    ],
+    "individualsDropped": 0
+   },
+   "notRead": []
   }
  },
  "built": "2026-12-06"
