@@ -22,6 +22,8 @@ import {fileURLToPath,pathToFileURL} from 'node:url';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 const readIf=f=>{try{return JSON.parse(fs.readFileSync(path.join(root,f),'utf8'));}catch{return null;}};
+// One sentence, the same everywhere it's kept (data/record-claims.json, the claim checker's queue): who, where, what.
+export const sentenceKey=(pid,x)=>`${pid}|${x.url}|${String(x.text??x.claim).trim()}`;
 const YES=/\bvot(?:ed|es|ing) (?:for|yes on|yea on|in favor of|to (?:pass|approve|cap|lower|raise|expand|extend|fund|protect|create|strengthen|reauthorize|invest|deliver))\b|\bcast (?:my|his|her|their|a) (?:vote|ballot) for\b/i;
 const NO=/\bvot(?:ed|es|ing) (?:against|no on|nay on|to oppose)\b|\bcast (?:my|his|her|their|a) (?:vote|ballot) against\b/i;
 const MORE=/\b(?:first|only|always|every|each|both|twice|never|didn'?t|did not|wouldn'?t|would|will|if|unless|almost|nearly|most|bipartisan|unanimous(?:ly)?|again|also opposed|but|and against|or against|and for|or for)\b/i;
@@ -57,6 +59,12 @@ export function decideClaim(item){
   if(!named.length&&!linked)return {decision:null,why:'It doesn\'t name one bill by number or by a well-known name.'};
   const [,t,n]=linked?String(linked).split('-'):['',...named[0].split('-')];
   const isBill=v=>linked?v.bill===linked:String(v.bill).endsWith(`-${t}-${n}`);
+  return recordCheck(item,dir,isBill,t,n);
+}
+// The record's side of a claim, once the way they said they voted (dir) and the bill are known: their final votes on
+// it before they said it, in one Congress, all one way. The claim checker (scripts/claim-check.mjs) uses the same rules
+// for the bills Claude links. {decision: 'match'|'mismatch'|null, why, record?}
+export function recordCheck(item,dir,isBill,t,n){
   const finals=(item.votes||[]).filter(v=>v.final&&(v.cast==='Yea'||v.cast==='Nay')&&isBill(v)&&(!item.date||String(v.date)<=item.date));
   const congresses=new Set(finals.map(v=>v.congress));
   if(!finals.length)return {decision:null,why:'No final vote of theirs on that bill before they said it.'};
@@ -90,6 +98,9 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   for(const [p,list] of Object.entries(claims.people||{}))for(const x of list)decided.add(`${p}|${x.url}|${String(x.claim).trim()}`);
   for(const f of fs.readdirSync(path.join(root,'data','statement-batches')).filter(f=>/-votes-.*-approval\.json$/.test(f)))
     for(const x of readIf(`data/statement-batches/${f}`)?.held||[])held.add(`${x.person}|${x.url}|${String(x.claim).trim()}`);
+  // the claim checker's (scripts/claim-check.mjs): queued for a person, or turned down by one
+  const cq=readIf('data/claim-check-queue.json');for(const x of cq?.items||[])held.add(`${x.person}|${x.url}|${String(x.claim).trim()}`);
+  for(const [k,v] of Object.entries(cq?.read||{}))if(v.rejected)held.add(k);
   const today=new Date().toISOString().slice(0,10),{add,wait}=autoClaims(checks,{decided,held,today});
   const n=Object.values(add).flat().length,m=Object.values(add).flat().filter(x=>!x.matches).length;
   for(const [p,list] of Object.entries(add))for(const x of list)console.log(`  ${p}: ${x.matches?'matches':'DOESN\'T MATCH'} · ${x.claim.slice(0,110)}`);

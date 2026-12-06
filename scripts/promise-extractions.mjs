@@ -29,6 +29,8 @@ const readIf=f=>{try{return JSON.parse(fs.readFileSync(path.join(root,f),'utf8')
 // places the refresh saves what they said.
 export const docsOf=id=>[...campaignDocs(readIf(`data/campaign-text/${id}.json`)),...collectedDocs(readIf(`data/collected-statements/${id}.json`))].filter(d=>d.url&&/^\d{4}-\d{2}-\d{2}/.test(String(d.date||'')));
 
+// One pledge, the same however it was found: who, which question, the page and the quote.
+export const extractionKey=x=>`${x.person}|${x.question}|${x.url}|${String(x.quote||'').trim()}`;
 // Is the quote in the document, word for word? Pieces joined by "..." must all be there, in order.
 export function quoteIn(text,quote){
   const pieces=plain(quote).split(/\s*(?:\.\.\.|…)\s*/).map(x=>x.replace(/^[\s,.;:-]+|[\s,;:-]+$/g,'')).filter(Boolean);
@@ -61,7 +63,7 @@ export function checkExtractions(list,{people,questions,docsOf:docs=docsOf,coded
   }
   return {queue,left};
 }
-const peopleSet=()=>{const R=readIf('public/research.json');return new Set([...R.members,...(R.cands||[]),...(R.featured||[]),...(readIf('public/senate.json')?.senators||[]),...(readIf('public/house.json')?.members||[]),...(readIf('public/members-elect.json')?.members||[])].map(p=>p.id));};
+export const peopleSet=()=>{const R=readIf('public/research.json');return new Set([...R.members,...(R.cands||[]),...(R.featured||[]),...(readIf('public/senate.json')?.senators||[]),...(readIf('public/house.json')?.members||[]),...(readIf('public/members-elect.json')?.members||[])].map(p=>p.id));};
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const args=process.argv.slice(2),flag=f=>args.includes(f),pos=args.filter(a=>!a.startsWith('--'));
@@ -95,13 +97,17 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
 // Check extractions and add what passes to the queue (and the report), unless dry. Returns {queue,left,report}.
 export function queueExtractions(extractions,{dry=false}={}){
   const Q=readIf('public/questions.json').questions,queued=readIf(QUEUE)?.items||[];
-  const {queue,left}=checkExtractions(extractions,{people:peopleSet(),questions:new Set(Q.map(q=>q.id)),coded:readIf(CODED)||{},queued});
+  // turned down before in the review desk (npm run review:desk): left out, so a re-run doesn't queue them again
+  const prev=readIf(QUEUE)||{},no=new Set(prev.rejected||[]),fresh=[],gone=[];
+  for(const e of extractions||[])(no.has(extractionKey(e))?gone:fresh).push(e);
+  const r=checkExtractions(fresh,{people:peopleSet(),questions:new Set(Q.map(q=>q.id)),coded:readIf(CODED)||{},queued});
+  const queue=r.queue,left=[...r.left,...gone.map(e=>({person:e.person,question:e.question,quote:String(e.quote||'').slice(0,80),why:'turned down before in the review desk'}))];
   const out=[...queued,...queue],label=Object.fromEntries(Q.map(x=>[x.id,x.label]));
   const lines=[`# Promise finder report`,``,`${extractions.length} extracted; ${queue.length} word-for-word and queued (${queued.length} already waiting); ${left.length} left out.`,``,
     ...queue.map(x=>`- **${x.person}**, ${label[x.question]} (${Q.find(z=>z.id===x.question).sides[x.side]}): "${x.quote}" (${x.where}, ${x.date}) ${x.url}`),``,
     ...(left.length?[`Left out:`,...left.map(l=>`- ${l.person} ${l.question}: "${l.quote}": ${l.why}`)]:[])];
   if(!dry){
-    fs.writeFileSync(path.join(root,QUEUE),JSON.stringify({about:'Pledges Claude read out of saved campaign text, checked word for word, waiting for a person to approve them (npm run promises:extract -- --approve). Nothing here counts on the site yet. From scripts/promise-extractions.mjs.',built:new Date().toISOString().slice(0,10),items:out},null,1));
+    fs.writeFileSync(path.join(root,QUEUE),JSON.stringify({about:'Pledges Claude read out of saved campaign text, checked word for word, waiting for a person to approve them (npm run promises:extract -- --approve, or one at a time in npm run review:desk). Nothing here counts on the site yet. From scripts/promise-extractions.mjs.',built:new Date().toISOString().slice(0,10),items:out,...(prev.rejected?.length?{rejected:prev.rejected}:{})},null,1));
     fs.mkdirSync(path.join(root,'.local'),{recursive:true});fs.writeFileSync(path.join(root,REPORT),lines.join('\n'));
   }
   return {queue,left,report:lines.join('\n')};
