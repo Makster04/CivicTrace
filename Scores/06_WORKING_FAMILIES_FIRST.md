@@ -61,3 +61,5 @@ Corporation Compromised = 0.65 × Business-Funder Voting + 0.35 × Lobbied Bills
 - **Cited statements** still to find for candidates without a voting record. For example, Charles Booker is one short of a grade.
 - **Decide** whether agency estimates and tariffs can mark a bill.
 - **Not found:** the Senate number of the BLAST Act.
+
+**How often new bills are read (since Dec. 6, 2026):** the upkeep re-reads the current Congress's bills, codes reintroduced ones and rebuilds the question record every 7 days (it was once a quarter). No rule or minimum changed.

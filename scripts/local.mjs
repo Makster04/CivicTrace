@@ -127,12 +127,14 @@ async function updatePromises(){
   }finally{promisesRunning=false;}
 }
 // The rest of the upkeep (scripts/autopilot.mjs, since Nov. 29, 2026): every hour, whatever monthly, quarterly or yearly
-// job is due runs, one after another; once a day the live site is pushed (AUTO_PUSH=true) or a reminder says what's
+// job is due runs, one after another; every 4 hours, and right after a job runs, the live site is pushed (AUTO_PUSH=true) or a reminder says what's
 // waiting. Reminders from earlier are printed when this starts.
-let autoRunning=false,liveDay='';
+let autoRunning=false,liveAt=0;
 async function autopilot(){
   if(autoRunning)return;autoRunning=true;
-  try{await runDue(root);const today=new Date().toISOString().slice(0,10);if(liveDay!==today){liveDay=today;await liveSite(root);}}
+  try{const ran=await runDue(root);
+    // The live site: right after a job wrote something, and otherwise every 4 hours (once a day until Dec. 6, 2026).
+    if(ran.length||Date.now()-liveAt>=4*3600_000){liveAt=Date.now();await liveSite(root);}}
   catch(e){console.error('Autopilot failed:',e.message);}
   finally{autoRunning=false;}
 }

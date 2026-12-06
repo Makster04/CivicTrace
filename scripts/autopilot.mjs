@@ -12,25 +12,22 @@
 // What a job can't do on its own becomes a reminder: printed, kept in .local/reminders.json, and on a Mac shown as a
 // notification (at most once a day each): a job that failed twice in a row, a one-time setup it needs, and, unless
 // AUTO_PUSH=true, data changed here that isn't on the live site yet. With AUTO_PUSH=true (in .dev.vars) it commits the
-// changed data and public files once a day, pulls, and pushes them itself.
+// changed data and public files every 4 hours (and right after a job runs), pulls, and pushes them itself.
 import fs from 'node:fs';
 import path from 'node:path';
 import {execFile} from 'node:child_process';
 import {congressOn} from './build-across.mjs';
 
-export const STATE='.local/autopilot.json',REMINDERS='.local/reminders.json';
+export const STATE='.local/autopilot.json',REMINDERS='.local/reminders.json',TIMES='.local/job-times.jsonl';
 const FEC=new Set(['corporate-pacs','superpac-races','outside','money','campaign-sites','legal']);
 export const JOBS=[
+  // Every few days first (score-critical, cheap), so a long monthly FEC job never holds them up; then monthly, quarterly, yearly.
   // Monthly, in this order.
-  {key:'attendance',when:'month',what:'Effectiveness: missed votes',steps:[['scripts/build-attendance.mjs']]},
-  {key:'get-it-done',when:'month',what:'Effectiveness: bills advanced',steps:[['scripts/build-get-it-done.mjs']]},
+  {key:'attendance',when:'days:7',what:'Effectiveness: missed votes',steps:[['scripts/build-attendance.mjs']]},
+  {key:'get-it-done',when:'days:7',what:'Effectiveness: bills advanced',steps:[['scripts/build-get-it-done.mjs']]},
   // This Congress's bills read again, then who worked across the aisle on them.
-  {key:'across',when:'month',what:'Effectiveness: working across the aisle',hours:2,
+  {key:'across',when:'days:7',what:'Effectiveness: working across the aisle',hours:2,
     steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/build-across.mjs','--congress',c]];}},
-  {key:'corporate-pacs',when:'month',what:'PAC checks, trackers and seating charts (FEC bulk files)',hours:10,steps:[['scripts/build-corporate-pacs.mjs']]},
-  {key:'groups-lean',when:'month',what:'which way each group leans',steps:[['scripts/build-group-lean.mjs']]},
-  {key:'superpac-races',when:'month',what:'super PAC spending for and against each candidate',hours:4,steps:[['scripts/build-super-pac-races.mjs']]},
-  {key:'outside',when:'month',what:'outside spending on the profiles',hours:4,steps:[['scripts/build-outside-spending.mjs']]},
   // and since Dec. 3, 2026 the statements the rules make sure are tagged with no one reviewing (npm run statements:auto).
   // Weekly since Dec. 3, 2026 (the owner's call), as is the truth job: new promises and fact-checks count within days.
   {key:'statements-export',when:'days:7',what:'press releases and posts, and the campaign promises tagged automatically',steps:[['scripts/export-statements.mjs'],['scripts/auto-statements.mjs'],['scripts/question-statements.mjs'],['scripts/build-promises.mjs']]},
@@ -38,6 +35,14 @@ export const JOBS=[
   {key:'promise-finder',when:'days:7',what:'Trustworthy: pledges Claude finds in new speeches and press releases, queued for review',steps:[['scripts/find-promises-ai.mjs']]},
   // Fact-checks of what they said, for Trustworthy's Truthful Statements (since Dec. 2, 2026).
   {key:'truth',when:'days:7',what:'Trustworthy: fact-checked claims, and vote claims decided automatically',steps:[['scripts/export-truth.mjs'],['scripts/find-record-claims.mjs'],['scripts/check-vote-claims.mjs'],['scripts/auto-vote-claims.mjs'],['scripts/build-truth.mjs']]},
+  // Since Dec. 3, 2026 a bill introduced again under the name of one already coded gets its side with no one reviewing.
+  {key:'bills',when:'days:7',what:'Ideology and Working Families First: new bills on the questions, reintroduced ones coded automatically',hours:4,steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/auto-bill-coding.mjs'],['scripts/build-question-record.mjs'],['scripts/build-promises.mjs']];}},
+  // The Senate's disclosure site can't be read by the refresh: a batch of 30 pages every 3 days, imported after.
+  {key:'senate-reports',when:'days:3',what:'Senate annual and trade reports',hours:3,steps:[['scripts/efd-browser.mjs','--batch','30','--import']]},
+  {key:'corporate-pacs',when:'month',what:'PAC checks, trackers and seating charts (FEC bulk files)',hours:10,steps:[['scripts/build-corporate-pacs.mjs']]},
+  {key:'groups-lean',when:'month',what:'which way each group leans',steps:[['scripts/build-group-lean.mjs']]},
+  {key:'superpac-races',when:'month',what:'super PAC spending for and against each candidate',hours:4,steps:[['scripts/build-super-pac-races.mjs']]},
+  {key:'outside',when:'month',what:'outside spending on the profiles',hours:4,steps:[['scripts/build-outside-spending.mjs']]},
   {key:'state-export',when:'month',what:'state legislature records, for tagging and the profiles',steps:[['scripts/export-state-records.mjs','--legiscan'],['scripts/auto-bill-coding.mjs'],['scripts/state-acts.mjs']]},
   {key:'money',when:'month',what:'campaign totals and money routed through groups (FEC)',wait:60,hours:12,steps:[['scripts/update-campaign-money.mjs'],['scripts/build-bundled.mjs']]},
   // The legal record checked automatically (since Dec. 3, 2026), an hour after the FEC money job: no case in the ethics committees' or the FEC's records.
@@ -47,8 +52,6 @@ export const JOBS=[
   {key:'scores-monthly',when:'month',what:'the monthly grade log, and who has each grade yet',steps:[['scripts/scores-monthly.mjs'],['scripts/integrity-preview-monthly.mjs'],['scripts/score-coverage.mjs']]},
   // Quarterly, after the lobbying deadlines.
   {key:'lobbying',when:'quarter',what:'Working Families First: bills their donors lobbied on',hours:4,steps:[['scripts/build-lobbied-bills.mjs']]},
-  // Since Dec. 3, 2026 a bill introduced again under the name of one already coded gets its side with no one reviewing.
-  {key:'bills',when:'quarter',what:'Ideology and Working Families First: new bills on the questions, reintroduced ones coded automatically',hours:4,steps:[['scripts/build-bill-index.mjs'],['scripts/auto-bill-coding.mjs'],['scripts/build-question-record.mjs'],['scripts/build-promises.mjs']]},
   {key:'nonprofits',when:'quarter',what:'nonprofits\' 990 filings',hours:4,steps:[['scripts/build-990.mjs']]},
   // Yearly, and around elections and a new Congress.
   {key:'ratings',when:'year',what:'Ideology: interest-group scorecards',hours:4,steps:[['scripts/collect-ratings.mjs']]},
@@ -57,11 +60,9 @@ export const JOBS=[
   {key:'campaign-sites',when:'election-december',day:1,what:'campaign websites from the Wayback Machine',hours:48,
     steps:now=>[['scripts/collect-campaign-text.mjs','--everyone','--from',String(now.getFullYear()-4),'--pages','8']]},
   {key:'new-congress',when:'new-congress',what:'the House and the Senate as the new Congress sits',steps:[['scripts/build-house.mjs'],['scripts/build-senate.mjs']]},
-  // The Senate's disclosure site can't be read by the refresh: a batch of 30 pages every 3 days, imported after.
-  {key:'senate-reports',when:'days:3',what:'Senate annual and trade reports',hours:3,steps:[['scripts/efd-browser.mjs','--batch','30','--import']]},
 ];
 
-const DAY=864e5;
+const DAY=864e5,RETRY=6*3600e3;
 // The start of the period a job is due in, for the date given (a Date), or null when it isn't due at all yet.
 export function periodStart(when,now,day=1){
   const y=now.getFullYear(),m=now.getMonth();
@@ -72,9 +73,9 @@ export function periodStart(when,now,day=1){
   if(when==='new-congress'){const cy=y%2===1?y:y-1,d=new Date(cy,0,3);return d<=now?d:new Date(cy-2,0,3);}
   return null;
 }
-// Is it due? state[key] = {at: last success, failedAt, failures}. A failed job waits a day before it's tried again.
+// Is it due? state[key] = {at: last success, failedAt, failures}. A failed job waits 6 hours before it's tried again (a day until Dec. 6, 2026).
 export function isDue(job,st={},now=new Date()){
-  if(st.failedAt&&now-new Date(st.failedAt)<DAY)return false;
+  if(st.failedAt&&now-new Date(st.failedAt)<RETRY)return false;
   const last=st.at?new Date(st.at):null;
   const days=/^days:(\d+)$/.exec(job.when);
   if(days)return !last||now-last>=Number(days[1])*DAY;
@@ -133,11 +134,14 @@ export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(
       continue;}
     if(job.wait&&fecJustRan){log(`Autopilot: waiting ${job.wait} minutes for the FEC's hourly allowance before ${job.key}…`);await sleep(job.wait*60_000);}
     log(`Autopilot: ${job.key} (${job.what})…`);const t0=now();let failed=null;
-    for(const step of steps){const r=await run(step,job.hours||2);if(r.error){failed=errorLine(r.err)||lastLine(r.out)||String(r.error.message).split('\n')[0];break;}}
+    const stepMs=[];
+    for(const step of steps){const t1=now(),r=await run(step,job.hours||2);stepMs.push([step[0].replace(/^scripts\//,''),now()-t1,!r.error]);if(r.error){failed=errorLine(r.err)||lastLine(r.out)||String(r.error.message).split('\n')[0];break;}}
     const st=state[job.key]||{};
+    // How long each step took, kept in .local/job-times.jsonl (npm run jobs:times prints them).
+    try{fs.mkdirSync(path.join(root,'.local'),{recursive:true});fs.appendFileSync(path.join(root,TIMES),JSON.stringify({job:job.key,at:t0.toISOString(),ms:now()-t0,ok:!failed,steps:stepMs})+'\n');}catch{}
     if(failed){
       state[job.key]={...st,failedAt:now().toISOString(),failures:(st.failures||0)+1,error:failed.slice(0,300)};
-      log(`Autopilot: ${job.key} failed (tried again tomorrow): ${failed.slice(0,200)}`);
+      log(`Autopilot: ${job.key} failed (tried again in 6 hours): ${failed.slice(0,200)}`);
       if(state[job.key].failures>=2)remind(root,`job:${job.key}`,`${job.what} (${job.key}) failed ${state[job.key].failures} times in a row: ${failed.slice(0,160)}`,{notify});
       if(job.key==='senate-reports'&&/Cannot find (package|module) 'playwright'|Executable doesn't exist|browserType\.launch/i.test(failed))
         remind(root,'setup:playwright','The Senate reports need a browser once: in Terminal, npm install --no-save playwright && npx playwright install chromium',{notify});
@@ -150,7 +154,7 @@ export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(
   return ran;
 }
 
-// The live site: with AUTO_PUSH=true the changed data and public files go up once a day by themselves; otherwise a
+// The live site: with AUTO_PUSH=true the changed data and public files go up by themselves, every 4 hours and right after a job runs; otherwise a
 // reminder says how many are waiting. Only on the main branch, and a pull that conflicts is undone and reported.
 // A pull or push that failed because GitHub couldn't be reached (no internet, or the name didn't resolve), not because of
 // a conflict (since Dec. 3, 2026): the commit stays here and goes up on the next try.

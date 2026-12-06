@@ -67,3 +67,13 @@ test('statements, automatically: a cue inside an aside set off by dashes, or a v
   assert.equal(sideOf('I stand with the people of Ukraine.','ukraine-aid',cues),0);
   assert.equal(sideOf('Mike opposes amnesty of any kind.','work-amnesty',cues),1);
 });
+
+test('incremental: a person is read again only when their text, tags or the shared rules change (Dec. 6, 2026)',async()=>{
+  const {fingerprint,rulesPrint,compileCues}=await import('../scripts/auto-statements.mjs');
+  assert.equal(fingerprint('a','b',{x:1}),fingerprint('a','b',{x:1}));
+  assert.notEqual(fingerprint('a','b',{x:1}),fingerprint('a','b2',{x:1}),'new text');
+  assert.notEqual(fingerprint('a','b',{x:1}),fingerprint('a','b',{x:2}),'new tags');
+  const cues=compileCues({cues:{q1:{0:['ban'],1:['allow']}}});
+  assert.equal(rulesPrint(cues,new Set(['q1']),{}),rulesPrint(cues,new Set(['q1']),{}));
+  assert.notEqual(rulesPrint(cues,new Set(['q1']),{}),rulesPrint(cues,new Set(),{}),'a question no longer trusted');
+});

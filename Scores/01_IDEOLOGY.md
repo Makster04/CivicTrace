@@ -48,3 +48,5 @@
   - a review of the liberal and conservative marks on the key votes;
   - whether the Republican Liberty Caucus counts as libertarian (yellow). No group is yellow yet.
 - **Video and audio** (debates, interviews) aren't read for statements. This is on hold.
+
+**How often new bills are read (since Dec. 6, 2026):** the upkeep re-reads the current Congress's bills, codes reintroduced ones and rebuilds the question record every 7 days (it was once a quarter). No rule or minimum changed.
