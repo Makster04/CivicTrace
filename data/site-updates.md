@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 6: Pages come into view as you scroll.** Sections, cards and rows below the screen now fade up into place as you scroll down, and a profile's six score tiles and the home page's Latest updates cards come in one after another. Nothing on screen when a page opens moves, and a device set to reduce motion sees everything at once, as before.
 - **Dec. 6: A claim checker matches what members say about their votes to the roll calls.** When a member says how they voted without giving the bill's number ("I voted for the tax reform that lowered taxes"), Claude names the bill and the roll calls decide whether the claim matches. A person approves each one before it counts toward Truthful Statements.
 - **Dec. 6: A review desk puts everything that waits for a person in one place.** Vote claims, pledges, stock trades, legal records and promises against the record, a few at a time with links, each decided with a one-letter answer. <!-- not news -->
 - **Dec. 6: New records reach the grades faster.** Missed votes, bills advanced, working across the aisle and the new-bills check now refresh every week instead of every month or quarter, and new data goes up to the live site within hours instead of a day. A job that fails is tried again after 6 hours, not a day.
