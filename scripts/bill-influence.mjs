@@ -14,7 +14,7 @@ import {fileURLToPath,pathToFileURL} from 'node:url';
 const root=fileURLToPath(new URL('../',import.meta.url));
 export const OUT='public/bill-influence.json',QUEUE='data/bill-influence-queue.json',INPUT='.local/bill-influence.json',REPORT='.local/bill-influence-report.md';
 export const LINK_HOSTS=['govrelations.ai','www.govrelations.ai','lda.gov','www.lda.gov'];
-export const BILL_ID=/^\d{3}-(hr|s|hjres|sjres)-\d+$/;
+export const BILL_ID=/^\d{3}-(hr|s|hjres|sjres|hconres|sconres|hres|sres)-\d+$/;
 export const TOP_CLIENTS=15,TOP_DONORS=10;
 const count=n=>Number.isInteger(n)&&n>=0?n:null;
 export function goodLink(url){
@@ -69,7 +69,7 @@ export function build(input,existing={bills:{}},{people=[],today=new Date().toIS
     for(const x of l.left)left.push({bill:b.bill,client:x.name,why:x.why});
     for(const [a,c] of l.flags)queue.push({id:`${b.bill}|${looseName(a)}|${looseName(c)}`,status:'new',bill:b.bill,kind:'possible same client',names:[a,c],found:today,
       note:'Listed apart because the filings give them separate IDs. Combining them is a person\'s call, never done by name.'});
-    bills[b.bill]={pulled:input.pulled||today,lobbying:l.lobbying,sponsor:s,notRead:[l.lobbying?null:'lobbying',s?null:'sponsor funding'].filter(Boolean)};
+    bills[b.bill]={pulled:input.pulled||today,lobbying:l.lobbying,sponsor:s,...(typeof b.lobbyingNote==='string'&&!l.lobbying?{lobbyingNote:b.lobbyingNote.slice(0,200)}:{}),notRead:[l.lobbying?null:'lobbying',s?null:'sponsor funding'].filter(Boolean)};
     added.push(b.bill);
   }
   return {checked:true,out:{...existing,built:today,bills},added,left,queue};
