@@ -12,7 +12,7 @@ const TOPIC_RULES=[
   ['immigration',/immigra|border|deport|laken riley|driver'?s licen/i],
   ['healthcare',/medicaid|medicare|health|\baca\b|medical|prescription|\bhhs\b|kennedy jr/i],
   ['education',/school|educat|universit|classroom|k-12|voucher/i],
-  ['electoral',/election|\bvot(e|er|ing)\b|redistrict|quorum|campaign|\bpacs?\b|citizens united|dark money|debates|outspent|withdraw|running for|party affiliation|party independence|candidacy|political outsider|fundrais/i],
+  ['electoral',/election|for the people act|\bvot(e|er|ing)\b|redistrict|quorum|campaign|\bpacs?\b|citizens united|dark money|debates|outspent|withdraw|running for|party affiliation|party independence|candidacy|political outsider|fundrais/i],
   // (Domestic Policy was split up on Nov. 25, 2026: its subjects went where the questions now file them, and these come
   // early, so "stock trading" isn't taken for trade, nor a gun bill for a crime one)
   ['guns',/\bguns?\b|firearm|open carry|assault weapon/i],
@@ -23,7 +23,7 @@ const TOPIC_RULES=[
   ['criminal',/police|policing|criminal|death penalty|crime|prosecut|fraud case|securities-fraud|methamphetamine|murdered|back the blue|justice department|pro bono|power 2\.0/i],
   ['foreign',/iran|ukraine|israel|gaza|china|chinese|foreign|nato/i],
   ['national-security',/defense|military|surveillance|\bnsa\b|\bwar\b|veteran|american legion/i],
-  ['environmental',/climate|pollution|environment|coal|drilling|energy|fossil|electric|heating|house bill 6|ratepayer/i],
+  ['environmental',/climate|pollution|environment|conservation|coal|drilling|energy|fossil|electric|heating|house bill 6|ratepayer/i],
   ['technology',/\bai\b|chatbot|data center|repair|internet|social media/i],
   ['housing',/housing|homeless|\brent\b|property tax|mortgage/i],
   ['transportation',/\brail|transit|highway|transport|airport/i],
