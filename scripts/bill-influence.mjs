@@ -14,7 +14,7 @@ import {fileURLToPath,pathToFileURL} from 'node:url';
 const root=fileURLToPath(new URL('../',import.meta.url));
 export const OUT='public/bill-influence.json',QUEUE='data/bill-influence-queue.json',INPUT='.local/bill-influence.json',REPORT='.local/bill-influence-report.md';
 export const LINK_HOSTS=['govrelations.ai','www.govrelations.ai','lda.gov','www.lda.gov'];
-export const BILL_ID=/^\d{3}-(hr|s|hjres|sjres)-\d+$/;
+export const BILL_ID=/^\d{3}-(hr|s|hjres|sjres|hconres|sconres|hres|sres)-\d+$/;
 export const TOP_CLIENTS=15,TOP_DONORS=10;
 const count=n=>Number.isInteger(n)&&n>=0?n:null;
 export function goodLink(url){
