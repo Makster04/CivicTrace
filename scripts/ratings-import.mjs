@@ -1,0 +1,78 @@
+// Ratings pulled by a Claude session through the built-in browser on the owner's Mac (plugins/ratings-finder), checked and
+// added to public/group-ratings.json beside the ones scripts/collect-ratings.mjs reads itself.
+//   node scripts/ratings-import.mjs .local/ratings-pulled/ntu.json [more files]
+// A pulled file: {group, year, source:'page'|'image', confirmed?, url, rows:[{name, state, chamber:'S'|'H', district?, party?,
+//   score? (0-100) | grade? (A+ to F), lifetime?, year?, url?}]}.
+// Nothing is typed in by hand: a group on the "waiting on their permission" list is refused, a page that was a bot check is
+// refused, and ratings read from a picture are kept only once the owner has checked them (confirmed:true).
+import fs from 'node:fs/promises';
+import {pathToFileURL} from 'node:url';
+import {PROBED,READERS,matchPerson,stateCode,districtOf} from './collect-ratings.mjs';
+
+const root=new URL('../',import.meta.url);
+const GRADE=/^[A-F][+-]?$/;
+// What a pulled file may say, checked row by row. Returns {rows, dropped:[{name,why}]} or throws why the file is refused.
+export function checkPulled(f){
+  const reader=READERS.find(r=>r.key===f?.group);
+  if(reader)throw new Error(`${reader.org} already has a reader that collects it`);
+  const meta=PROBED[f?.group];
+  if(!meta)throw new Error(`"${f?.group}" is not on the list of groups (PROBED in scripts/collect-ratings.mjs)`);
+  if(meta[3]==='permission')throw new Error(`${meta[0]} is waiting on their permission, so nothing is read from it`);
+  if(!/^https:\/\//.test(f.url||''))throw new Error('the file names no page link');
+  if(!f.year)throw new Error('the file names no year or Congress');
+  if(f.source==='image'&&f.confirmed!==true)throw new Error('read from a picture and not yet confirmed by the owner; check the names and scores beside the picture, then set confirmed:true');
+  if(!['page','image'].includes(f.source))throw new Error('source must be "page" or "image"');
+  if(/just a moment|verify (that )?you are (a )?human|captcha/i.test(f.pageTitle||''))throw new Error('the page was a bot check');
+  const rows=[],dropped=[];
+  for(const r of f.rows||[]){
+    const bad=why=>dropped.push({name:r?.name||'?',why});
+    const chamber=r.chamber==='S'||r.chamber==='H'?r.chamber:null,state=stateCode(r.state);
+    if(!r.name||!chamber)bad('no name or chamber');
+    else if(!state)bad('no state');
+    else if(r.year&&String(r.year)!==String(f.year))bad(`from ${r.year}, not ${f.year}`);
+    else if(r.score!=null&&!(Number.isFinite(r.score)&&r.score>=0&&r.score<=100))bad('a score outside 0-100');
+    else if(r.grade!=null&&!GRADE.test(r.grade))bad('a grade that is not A to F');
+    else if(r.score==null&&!r.grade)bad('no score or grade');
+    else rows.push({...r,chamber,state,year:f.year});
+  }
+  if(rows.length<20)throw new Error(`only ${rows.length} usable rows; a group's list has hundreds, so this was not read in full`);
+  return {rows,dropped};
+}
+// Adds a checked file to the ratings data (the same matching and tie rules as scripts/collect-ratings.mjs).
+export function addPulled(out,f,people,{today=new Date()}={}){
+  const {rows,dropped}=checkPulled(f),[org,lean,issue,,url]=PROBED[f.group];
+  const found=new Map();
+  const unmatched=[];
+  for(const r of rows){
+    // The name the group's page shows, else the one its link uses (a legal first name against the one they go by).
+    const p=matchPerson(r,people)||(r.alt&&matchPerson({...r,name:r.alt},people));
+    if(p)(found.get(p.id)||found.set(p.id,[]).get(p.id)).push(r);else unmatched.push(r.name);
+  }
+  const matched=[];
+  for(const [id,list] of found)if(new Set(list.map(r=>`${r.score??''}|${r.grade??''}`)).size===1)matched.push({id,row:list[0]});
+  const read=today.toISOString().slice(0,10);
+  out.groups[f.group]={org,lean,issue,url:f.url||url,read,rated:rows.length,matched:matched.length,year:String(f.year),source:f.source==='image'?'picture, checked by the owner':'page, read in a browser'};
+  for(const id of Object.keys(out.people))out.people[id]=out.people[id].filter(x=>x.group!==f.group);
+  for(const {id,row} of matched)(out.people[id]||=[]).push({group:f.group,org,lean,issue,...(row.score!=null?{score:row.score}:{}),...(row.grade?{grade:row.grade}:{}),...(row.lifetime!=null?{lifetime:row.lifetime}:{}),year:row.year,url:row.url||f.url,name:row.name});
+  return {rated:rows.length,matched:matched.length,dropped,unmatched};
+}
+export async function loadPeople(){
+  const research=JSON.parse(await fs.readFile(new URL('public/research.json',root),'utf8'));
+  const config=JSON.parse(await fs.readFile(new URL('data/config.json',root),'utf8'));
+  const full=[...research.members,...research.cands],have=new Set(full.map(p=>p.id));
+  return [...full,...config.people.filter(p=>p.basic&&!have.has(p.id))].map(p=>({id:p.id,name:p.name,short:p.short,state:stateCode(p.state)||stateCode(p.stateName),chamber:p.chamber,district:p.chamber==='H'?districtOf(p.district):null,bioguide:p.bioguide||null,cand:!!p.cand}));
+}
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
+  const dry=process.argv.includes('--dry-run'),files=process.argv.slice(2).filter(a=>a!=='--dry-run');if(!files.length){console.log('usage: node scripts/ratings-import.mjs .local/ratings-pulled/<group>.json …');process.exit(1);}
+  const people=await loadPeople(),file=new URL('public/group-ratings.json',root);
+  const out=JSON.parse(await fs.readFile(file,'utf8'));
+  for(const p of files){
+    try{const f=JSON.parse(await fs.readFile(p,'utf8')),r=addPulled(out,f,people);
+      console.log(`${f.group}: ${r.rated} rated, ${r.matched} of our profiles matched, ${r.dropped.length} rows left out${r.dropped.length?` (${[...new Set(r.dropped.map(d=>d.why))].join('; ')})`:''}.`);
+      if(r.unmatched.length)console.log(`  not matched to a profile (${r.unmatched.length}): ${r.unmatched.slice(0,40).join(', ')}${r.unmatched.length>40?' …':''}`);}
+    catch(e){console.log(`${p}: not added: ${e.message}`);}
+  }
+  if(dry){console.log('Dry run: nothing written.');process.exit(0);}
+  await fs.writeFile(file,JSON.stringify(out,null,1)+'\n');
+  console.log('Wrote public/group-ratings.json. Commit and push it.');
+}

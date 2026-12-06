@@ -50,3 +50,7 @@
 - **Video and audio** (debates, interviews) aren't read for statements. This is on hold.
 
 **How often new bills are read (since Dec. 6, 2026):** the upkeep re-reads the current Congress's bills, codes reintroduced ones and rebuilds the question record every 7 days (it was once a quarter). No rule or minimum changed.
+
+## Ratings read through a browser
+
+Groups that `npm run ratings:collect` can't read (no reader yet, or the site turns scripts away) can be read by the ratings-finder plugin (`plugins/ratings-finder`) in the browser on the owner's Mac and added with `npm run ratings:import`. The rules: the group's own public page only; the newest year it names; ratings kept as the group gives them, with year and link; a member the page lists without a score is left out, never counted as 0; a group on the permission list or behind a bot check is never read; a picture is read only once the owner has checked the names and scores; a file with fewer than 20 usable rows is refused. Ratings never enter a grade.
