@@ -90,14 +90,19 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   }
   const file=pos[0]||INPUT,input=readIf(file);
   if(!input||!Array.isArray(input.extractions)){console.log(`Not checked: ${file} is missing or has no "extractions" list.`);process.exit(1);}
-  const {queue,left}=checkExtractions(input.extractions,{people:peopleSet(),questions:new Set(Q.map(q=>q.id)),coded:readIf(CODED)||{},queued});
-  const out=[...queued,...queue],q=Q.length&&Object.fromEntries(Q.map(x=>[x.id,x.label]));
-  const lines=[`# Promise finder report`,``,`${input.extractions.length} extracted; ${queue.length} word-for-word and queued (${queued.length} already waiting); ${left.length} left out.`,``,
-    ...queue.map(x=>`- **${x.person}**, ${q[x.question]} (${Q.find(z=>z.id===x.question).sides[x.side]}): "${x.quote}" (${x.where}, ${x.date}) ${x.url}`),``,
+  const r=queueExtractions(input.extractions,{dry:flag('--dry-run')});console.log(r.report);
+}
+// Check extractions and add what passes to the queue (and the report), unless dry. Returns {queue,left,report}.
+export function queueExtractions(extractions,{dry=false}={}){
+  const Q=readIf('public/questions.json').questions,queued=readIf(QUEUE)?.items||[];
+  const {queue,left}=checkExtractions(extractions,{people:peopleSet(),questions:new Set(Q.map(q=>q.id)),coded:readIf(CODED)||{},queued});
+  const out=[...queued,...queue],label=Object.fromEntries(Q.map(x=>[x.id,x.label]));
+  const lines=[`# Promise finder report`,``,`${extractions.length} extracted; ${queue.length} word-for-word and queued (${queued.length} already waiting); ${left.length} left out.`,``,
+    ...queue.map(x=>`- **${x.person}**, ${label[x.question]} (${Q.find(z=>z.id===x.question).sides[x.side]}): "${x.quote}" (${x.where}, ${x.date}) ${x.url}`),``,
     ...(left.length?[`Left out:`,...left.map(l=>`- ${l.person} ${l.question}: "${l.quote}": ${l.why}`)]:[])];
-  if(!flag('--dry-run')){
+  if(!dry){
     fs.writeFileSync(path.join(root,QUEUE),JSON.stringify({about:'Pledges Claude read out of saved campaign text, checked word for word, waiting for a person to approve them (npm run promises:extract -- --approve). Nothing here counts on the site yet. From scripts/promise-extractions.mjs.',built:new Date().toISOString().slice(0,10),items:out},null,1));
     fs.mkdirSync(path.join(root,'.local'),{recursive:true});fs.writeFileSync(path.join(root,REPORT),lines.join('\n'));
   }
-  console.log(lines.join('\n'));
+  return {queue,left,report:lines.join('\n')};
 }

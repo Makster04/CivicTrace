@@ -33,4 +33,4 @@ You read what a person said and pick out the pledges a voter could later check. 
 
 ## Scheduling
 
-Do not schedule it until the owner says to.
+This skill is run by hand. The weekly autopilot job `promise-finder` (`npm run promises:ai`) does the same for new speeches, press releases and posts on the owner's Mac, with the same checks and the same queue.

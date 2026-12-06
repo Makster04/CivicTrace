@@ -38,7 +38,7 @@ export function parseTests(out){
 export const maskBuilt=s=>String(s).replace(/"built":"\d{4}-\d{2}-\d{2}"/g,'"built":"-"');
 export const shrunk=(before,after,{min,ratio}=SHRINK)=>before>=min&&after<before*ratio;
 // The keys the due jobs lean on; the optional cross-check keys in .dev.vars.example are not reported.
-const KEYS=text=>[...String(text).matchAll(/^([A-Z][A-Z0-9_]{3,})=/gm)].map(m=>m[1]).filter(k=>['FEC_API_KEY','CONGRESS_API_KEY','GOVINFO_API_KEY','OPENSTATES_API_KEY','LEGISCAN_API_KEY','GOOGLE_API_KEY','COURTLISTENER_API_TOKEN','SEC_USER_AGENT'].includes(k));
+const KEYS=text=>[...String(text).matchAll(/^([A-Z][A-Z0-9_]{3,})=/gm)].map(m=>m[1]).filter(k=>['FEC_API_KEY','CONGRESS_API_KEY','GOVINFO_API_KEY','OPENSTATES_API_KEY','LEGISCAN_API_KEY','GOOGLE_API_KEY','COURTLISTENER_API_TOKEN','SEC_USER_AGENT','ANTHROPIC_API_KEY'].includes(k));
 
 export async function npmTest(cwd){
   const r=await exec('npm',['test','--silent'],cwd,30*60_000);
