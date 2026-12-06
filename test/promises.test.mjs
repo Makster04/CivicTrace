@@ -168,3 +168,12 @@ test('a basic profile\'s promise in short keeps what the grade needs and nothing
   assert.deepEqual(compactPromise(p),{key:'tariffs@2026-02-23',qs:[['tariffs',1]],status:'no-action',date:'2026-02-23',kind:'statement',deadline:'2026-08-23'});
   assert.equal(promiseStatus(compactPromise(p),'2026-11-26'),promiseStatus(p,'2026-11-26'));
 });
+
+test('a clear majority of bills its way is kept; a closer split waits for a reviewer',()=>{
+  const ways=(n,m)=>[...Array(n).keys()].map(i=>act(`2022-0${i+1}-01`,0,`118-s-${i+10}`)).concat([...Array(m).keys()].map(i=>act(`2021-0${i+1}-15`,1,`118-s-${i+50}`)));
+  const five=judge(promise,ways(5,1),office,{today});
+  assert.deepEqual([five.status,five.rule],['kept','clear-majority'],'5 of 6 bills its way');
+  assert.equal(judge(promise,ways(4,1),office,{today}).status,'unclear','4 bills is under the 5-bill minimum');
+  assert.equal(judge(promise,ways(5,2),office,{today}).status,'unclear','5 of 7 is 71%, under 80%');
+  assert.equal(judge(promise,[...ways(8,0),act('2023-01-01',1,'119-s-80'),act('2023-02-01',1,'119-s-81')],office,{today}).rule,'reversal','a reversal is still checked first');
+});
