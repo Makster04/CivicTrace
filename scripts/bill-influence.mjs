@@ -34,7 +34,7 @@ export function lobbyingFor(l){
     const url=goodLink(c.url);
     if(!c.name||!url){left.push({name:c.name||'?',why:c.url?'its link is not a govrelations.ai or lda.gov address':'no link to the filings'});continue;}
     if(count(c.reports)==null){left.push({name:c.name,why:'no report count'});continue;}
-    clients.push({name:String(c.name),url,reports:c.reports,through:(c.through||[]).map(String).filter(Boolean)});
+    clients.push({name:String(c.name),url,reports:c.reports,through:(c.through||[]).map(String).filter(Boolean),...(c.partial?{partial:true}:{})});
   }
   clients.sort((a,b)=>b.reports-a.reports||a.name.localeCompare(b.name));
   const kept=clients.slice(0,TOP_CLIENTS),flags=[];

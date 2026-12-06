@@ -9,10 +9,10 @@ const num=n=>Number(n).toLocaleString('en-US');
 export function lobbyingHTML(l){
   if(!l)return '<p class="small muted"><b>Who lobbied on it:</b> not read yet, so this says nothing about whether anyone did.</p>';
   const stat=(label,v,sub)=>`<div class="lg-stat"><span>${esc(label)}</span><b>${esc(v)}</b><small>${esc(sub)}</small></div>`;
-  const rows=l.top.map(c=>`<tr><td><b>${esc(c.name)}</b>${(c.similar||[]).length?`<div class="bi-via">Listed apart from ${esc(c.similar.join(', '))}: separate IDs on the filings, not combined by name.</div>`:''}</td><td class="bi-n">${num(c.reports)}</td><td class="bi-via">${esc((c.through||[]).join(' · '))||'not stated'}</td><td class="bi-nw"><a href="${esc(c.url)}" target="_blank" rel="noopener">filings ↗</a></td></tr>`).join('');
+  const rows=l.top.map(c=>`<tr><td><b>${esc(c.name)}</b>${(c.similar||[]).length?`<div class="bi-via">Listed apart from ${esc(c.similar.join(', '))}: separate IDs on the filings, not combined by name.</div>`:''}</td><td class="bi-n">${num(c.reports)}</td><td class="bi-via">${esc((c.through||[]).join(' · '))||'not stated'}${c.partial?' · and others (list shortened)':''}</td><td class="bi-nw"><a href="${esc(c.url)}" target="_blank" rel="noopener">filings ↗</a></td></tr>`).join('');
   return `<div class="lg-stats">${stat('Lobbying reports naming it',num(l.reports),'Gov Relations, from lda.gov')}${stat('Clients',num(l.clients),'companies and groups')}${stat('Lobbying firms',num(l.firms),'plus in-house staff')}${l.xcheck?stat('Cross-check',num(l.xcheck.filings),`filings found by ${l.xcheck.source}, counted a different way`):''}</div>
   <div class="tablewrap"><table class="bi-t"><thead><tr><th>Client</th><th class="bi-n">Reports</th><th>Lobbying through</th><th>Source</th></tr></thead><tbody>${rows}</tbody></table></div>
-  <p class="lg-m">The ${l.top.length} clients with the most reports, of ${num(l.clients)}.${l.url?` <a href="${esc(l.url)}" target="_blank" rel="noopener">All of them at Gov Relations ↗</a>`:''}</p>
+  <p class="lg-m">${l.top.length} of ${num(l.clients)} clients: the ones with the most reports among the first batch Gov Relations returns, so some clients with more reports may not be shown.${l.url?` <a href="${esc(l.url)}" target="_blank" rel="noopener">All of them at Gov Relations ↗</a>`:''}</p>
   <div class="bi-cav">A report that names a bill doesn't say whether the client was for or against it, or that the lobbying changed anything. The two counts differ because each counts filings its own way.</div>`;
 }
 export function sponsorHTML(s){

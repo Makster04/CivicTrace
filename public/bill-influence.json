@@ -204,6 +204,334 @@
     "individualsDropped": 0
    },
    "notRead": []
+  },
+  "119-hr-1": {
+   "pulled": "2026-12-06",
+   "lobbying": {
+    "reports": 10011,
+    "clients": 3436,
+    "firms": 1537,
+    "url": "https://govrelations.ai/bills/119/hr-1",
+    "xcheck": null,
+    "top": [
+     {
+      "name": "Altria Client Services LLC",
+      "url": "https://govrelations.ai/clients/altria-client-services-llc-52601",
+      "reports": 29,
+      "through": [
+       "Forbes-Tate",
+       "Raffaniello & Associates",
+       "Crossroads Strategies, LLC",
+       "Marshall & Popp, LLC",
+       "Capitol 6 Advisors",
+       "Capitol Tax Partners, LLP",
+       "The Russell Group, Inc.",
+       "in-house"
+      ],
+      "partial": true
+     },
+     {
+      "name": "Exxon Mobil Corporation",
+      "url": "https://govrelations.ai/clients/exxon-mobil-corporation-53633",
+      "reports": 26,
+      "through": [
+       "in-house",
+       "Penn Avenue Partners",
+       "Crossroads Strategies, LLC",
+       "The Simmons & Russell Group, LLC"
+      ],
+      "partial": true
+     },
+     {
+      "name": "General Motors Company",
+      "url": "https://govrelations.ai/clients/general-motors-company-64210",
+      "reports": 26,
+      "through": [
+       "Missy Edwards Strategies, LLC",
+       "Polaris-Hutton Group, LLC",
+       "The Washington Tax & Public Policy Group",
+       "Bl Partners Group, LLC",
+       "Fierce Government Relations",
+       "in-house",
+       "Elevate Government Affairs, LLC",
+       "Sightline Advocacy, LLC"
+      ],
+      "partial": true
+     },
+     {
+      "name": "Amgen Inc.",
+      "url": "https://govrelations.ai/clients/amgen-inc-58418",
+      "reports": 22,
+      "through": [
+       "The Nickles Group, LLC",
+       "Williams and Jensen, PLLC",
+       "Marshall & Popp, LLC",
+       "Capitol Tax Partners, LLP",
+       "in-house",
+       "Todd Strategy Group"
+      ],
+      "partial": true
+     },
+     {
+      "name": "Comcast Corporation",
+      "url": "https://govrelations.ai/clients/comcast-corporation-50929",
+      "reports": 22,
+      "through": [
+       "Penn Avenue Partners",
+       "The Nickles Group, LLC",
+       "Williams and Jensen, PLLC",
+       "Smart Policy Group",
+       "DLA Piper LLP (US)",
+       "Fierce Government Relations",
+       "Axadvocacy Government Relations",
+       "in-house",
+       "Harbinger Strategies, LLC"
+      ],
+      "partial": true
+     },
+     {
+      "name": "Edison Electric Institute",
+      "url": "https://govrelations.ai/clients/edison-electric-institute-63293",
+      "reports": 21,
+      "through": [
+       "Missy Edwards Strategies, LLC",
+       "The Simmons & Russell Group, LLC",
+       "in-house",
+       "Capitol Counsel LLC",
+       "Tower 19",
+       "Alpine Group Partners, LLC."
+      ],
+      "partial": true
+     },
+     {
+      "name": "Merck & Co., Inc.",
+      "url": "https://govrelations.ai/clients/merck-co-inc-63930",
+      "reports": 21,
+      "through": [
+       "The Nickles Group, LLC",
+       "W Strategies, LLC",
+       "Williams and Jensen, PLLC",
+       "Avenue Solutions",
+       "Crossroads Strategies, LLC",
+       "in-house"
+      ],
+      "partial": true
+     },
+     {
+      "name": "Nareit",
+      "url": "https://govrelations.ai/clients/nareit-64868",
+      "reports": 19,
+      "through": [
+       "Invariant LLC",
+       "Brownstein Hyatt Farber Schreck, LLP",
+       "in-house",
+       "Thegroup DC, LLC"
+      ],
+      "partial": true
+     },
+     {
+      "name": "Fedex Corporation",
+      "url": "https://govrelations.ai/clients/fedex-corporation-55043",
+      "reports": 18,
+      "through": [
+       "The Washington Tax & Public Policy Group",
+       "Invariant LLC",
+       "in-house",
+       "Ogr",
+       "Capitol Tax Partners, LLP"
+      ],
+      "partial": true
+     },
+     {
+      "name": "Pharmaceutical Research and Manufacturers of America",
+      "url": "https://govrelations.ai/clients/pharmaceutical-research-and-manufacturers-of-america-44641",
+      "reports": 18,
+      "through": [
+       "Crossroads Strategies, LLC",
+       "Marshall & Popp, LLC",
+       "in-house",
+       "W Strategies, LLC",
+       "DLA Piper LLP (US)",
+       "Yc Consulting, LLC",
+       "Todd Strategy Group"
+      ],
+      "partial": true
+     },
+     {
+      "name": "American Hospital Association",
+      "url": "https://govrelations.ai/clients/american-hospital-association-55824",
+      "reports": 17,
+      "through": [
+       "Red+blue Strategies",
+       "The Nickles Group, LLC",
+       "The Smith-Free Group, LLC",
+       "in-house",
+       "O'Neill, Athy & Casey, P.C."
+      ],
+      "partial": true
+     },
+     {
+      "name": "Hanwha Q Cells America Inc.",
+      "url": "https://govrelations.ai/clients/hanwha-q-cells-america-inc-57436",
+      "reports": 17,
+      "through": [
+       "The Nickles Group, LLC",
+       "Alva Elliott Partners, LLC",
+       "Boundary Stone Partners"
+      ],
+      "partial": true
+     },
+     {
+      "name": "Rai Services Company",
+      "url": "https://govrelations.ai/clients/rai-services-company-54337",
+      "reports": 17,
+      "through": [
+       "Hr Strategies LLC",
+       "Hecht Latham Spencer & Associates, Inc.",
+       "in-house",
+       "CGCN Group, LLC",
+       "Onmessage Public Strategies"
+      ],
+      "partial": true
+     },
+     {
+      "name": "T-Mobile USA, Inc.",
+      "url": "https://govrelations.ai/clients/t-mobile-usa-inc-51091",
+      "reports": 17,
+      "through": [
+       "Owen Evans Ingols",
+       "Goldstein Policy Solutions LLC",
+       "in-house",
+       "Harbinger Strategies, LLC",
+       "Ryan Costello Strategies",
+       "Brownstein Hyatt Farber Schreck, LLP"
+      ],
+      "partial": true
+     },
+     {
+      "name": "The Business Roundtable, Inc.",
+      "url": "https://govrelations.ai/clients/the-business-roundtable-inc-54970",
+      "reports": 17,
+      "through": [
+       "S-3 Group",
+       "Mehlman Consulting, Inc.",
+       "Williams and Jensen, PLLC",
+       "Fierce Government Relations",
+       "in-house",
+       "CGCN Group, LLC"
+      ],
+      "partial": true
+     }
+    ]
+   },
+   "sponsor": {
+    "name": "Jodey C. Arrington",
+    "bioguide": "A000375",
+    "party": "Republican",
+    "state": "TX",
+    "person": "arrington",
+    "fec": "https://www.fec.gov/data/candidate/H6TX19099/",
+    "cycles": [
+     2016,
+     2018,
+     2020,
+     2022,
+     2024,
+     2026
+    ],
+    "donors": 3174,
+    "raised": 12548437,
+    "smallPct": 0.4,
+    "top": [
+     {
+      "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+      "type": "PAC or committee",
+      "total": 52500,
+      "gifts": 26,
+      "entityId": null
+     },
+     {
+      "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 52500,
+      "gifts": 13,
+      "entityId": null
+     },
+     {
+      "name": "NATIONAL COTTON COUNCIL OF AMERICA COMMITTEE FOR THE ADVANCEMENT OF COTTON",
+      "type": "PAC or committee",
+      "total": 50000,
+      "gifts": 22,
+      "entityId": null
+     },
+     {
+      "name": "MARATHON PETROLEUM CORPORATION EMPLOYEES POLITICAL ACTION COMMITTEE (MPAC)",
+      "type": "PAC or committee",
+      "total": 50000,
+      "gifts": 16,
+      "entityId": null
+     },
+     {
+      "name": "TEXAS FARM BUREAU AGFUND",
+      "type": "PAC or committee",
+      "total": 49270,
+      "gifts": 23,
+      "entityId": null
+     },
+     {
+      "name": "VALERO ENERGY CORPORATION POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 47500,
+      "gifts": 14,
+      "entityId": null
+     }
+    ],
+    "individualsDropped": 0
+   },
+   "notRead": []
+  },
+  "119-hr-4405": {
+   "pulled": "2026-12-06",
+   "lobbying": {
+    "reports": 3,
+    "clients": 2,
+    "firms": 2,
+    "url": "https://govrelations.ai/bills/119/hr-4405",
+    "xcheck": null,
+    "top": [
+     {
+      "name": "Demand Progress Action",
+      "url": "https://govrelations.ai/clients/demand-progress-action-52728",
+      "reports": 3,
+      "through": [
+       "in-house",
+       "Katherine Oh"
+      ]
+     }
+    ]
+   },
+   "sponsor": {
+    "name": "Ro Khanna",
+    "bioguide": "K000389",
+    "party": "Democrat",
+    "state": "CA",
+    "person": "khanna",
+    "fec": "https://www.fec.gov/data/candidate/H4CA12055/",
+    "cycles": [
+     2016,
+     2018,
+     2020,
+     2022,
+     2024,
+     2026
+    ],
+    "donors": 9605,
+    "raised": 42943345,
+    "smallPct": 2,
+    "top": [],
+    "individualsDropped": 2
+   },
+   "notRead": []
   }
  },
  "built": "2026-12-06"
