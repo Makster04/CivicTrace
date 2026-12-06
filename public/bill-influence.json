@@ -1592,6 +1592,629 @@
     "individualsDropped": 0
    },
    "notRead": []
+  },
+  "118-hr-815": {
+   "pulled": "2026-12-06",
+   "lobbying": {
+    "reports": 118,
+    "clients": 69,
+    "firms": 60,
+    "url": "https://govrelations.ai/bills/118/hr-815",
+    "xcheck": null,
+    "top": []
+   },
+   "sponsor": {
+    "name": "Cathy McMorris Rodgers",
+    "bioguide": "M001159",
+    "party": "Republican",
+    "state": "WA",
+    "person": null,
+    "fec": null,
+    "cycles": [
+     2016,
+     2018,
+     2020,
+     2022,
+     2024
+    ],
+    "donors": 7270,
+    "raised": 23605977,
+    "smallPct": 7.3,
+    "top": [
+     {
+      "name": "MICROSOFT CORPORATION STAKEHOLDERS VOLUNTARY PAC - MSVPAC",
+      "type": "PAC or committee",
+      "total": 55000,
+      "gifts": 14,
+      "entityId": null
+     },
+     {
+      "name": "EXXON MOBIL CORPORATION POLITICAL ACTION COMMITTEE (EXXONMOBIL PAC)",
+      "type": "PAC or committee",
+      "total": 52500,
+      "gifts": 18,
+      "entityId": null
+     },
+     {
+      "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+      "type": "PAC or committee",
+      "total": 50000,
+      "gifts": 13,
+      "entityId": null
+     },
+     {
+      "name": "ERNST & YOUNG POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 47000,
+      "gifts": 19,
+      "entityId": null
+     },
+     {
+      "name": "AMERICAN CABLE ASSOCIATION INC PAC (ACA PAC)",
+      "type": "PAC or committee",
+      "total": 47000,
+      "gifts": 19,
+      "entityId": null
+     },
+     {
+      "name": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION PAC",
+      "type": "PAC or committee",
+      "total": 46500,
+      "gifts": 12,
+      "entityId": null
+     }
+    ],
+    "individualsDropped": 0
+   },
+   "notRead": []
+  },
+  "118-hr-3746": {
+   "pulled": "2026-12-06",
+   "lobbying": {
+    "reports": 269,
+    "clients": 85,
+    "firms": 66,
+    "url": "https://govrelations.ai/bills/118/hr-3746",
+    "xcheck": null,
+    "top": []
+   },
+   "sponsor": {
+    "name": "Patrick T. McHenry",
+    "bioguide": "M001156",
+    "party": "Republican",
+    "state": "NC",
+    "person": null,
+    "fec": null,
+    "cycles": [
+     2016,
+     2018,
+     2020,
+     2022,
+     2024
+    ],
+    "donors": 3223,
+    "raised": 15902138,
+    "smallPct": 0.1,
+    "top": [
+     {
+      "name": "TEAM MCHENRY",
+      "type": "PAC or committee",
+      "total": 462839,
+      "gifts": 4,
+      "entityId": null
+     },
+     {
+      "name": "PRICEWATERHOUSECOOPERS POLITICAL ACTION COMMITTEE I",
+      "type": "PAC or committee",
+      "total": 55000,
+      "gifts": 16,
+      "entityId": null
+     },
+     {
+      "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+      "type": "PAC or committee",
+      "total": 55000,
+      "gifts": 14,
+      "entityId": null
+     },
+     {
+      "name": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 52000,
+      "gifts": 22,
+      "entityId": null
+     },
+     {
+      "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+      "type": "PAC or committee",
+      "total": 50000,
+      "gifts": 19,
+      "entityId": null
+     },
+     {
+      "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES PAC",
+      "type": "PAC or committee",
+      "total": 50000,
+      "gifts": 15,
+      "entityId": null
+     }
+    ],
+    "individualsDropped": 0
+   },
+   "notRead": []
+  },
+  "117-hr-8404": {
+   "pulled": "2026-12-06",
+   "lobbying": null,
+   "sponsor": {
+    "name": "Jerrold Nadler",
+    "bioguide": "N000002",
+    "party": "Democrat",
+    "state": "NY",
+    "person": "nadler",
+    "fec": "https://www.fec.gov/data/candidate/H2NY17071/",
+    "cycles": [
+     2016,
+     2018,
+     2020,
+     2022,
+     2024,
+     2026
+    ],
+    "donors": 2814,
+    "raised": 8715214,
+    "smallPct": 5.9,
+    "top": [
+     {
+      "name": "COMMUNICATIONS WORKERS OF AMERICA - WORKING VOICES",
+      "type": "PAC or committee",
+      "total": 100000,
+      "gifts": 1,
+      "entityId": null
+     },
+     {
+      "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+      "type": "PAC or committee",
+      "total": 50000,
+      "gifts": 17,
+      "entityId": null
+     },
+     {
+      "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+      "type": "PAC or committee",
+      "total": 50000,
+      "gifts": 10,
+      "entityId": null
+     },
+     {
+      "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+      "type": "PAC or committee",
+      "total": 47500,
+      "gifts": 16,
+      "entityId": null
+     },
+     {
+      "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+      "type": "PAC or committee",
+      "total": 47500,
+      "gifts": 10,
+      "entityId": null
+     },
+     {
+      "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 47000,
+      "gifts": 16,
+      "entityId": null
+     }
+    ],
+    "individualsDropped": 0
+   },
+   "lobbyingNote": "Gov Relations returned nothing for the 117th Congress, so this isn't a finding that no one lobbied.",
+   "notRead": [
+    "lobbying"
+   ]
+  },
+  "117-hr-5376": {
+   "pulled": "2026-12-06",
+   "lobbying": null,
+   "sponsor": {
+    "name": "John A. Yarmuth",
+    "bioguide": "Y000062",
+    "party": "Democrat",
+    "state": "KY",
+    "person": null,
+    "fec": null,
+    "cycles": [
+     2016,
+     2018,
+     2020,
+     2022,
+     2024,
+     2026
+    ],
+    "donors": 897,
+    "raised": 2503511,
+    "smallPct": 1.7,
+    "top": [
+     {
+      "name": "NATIONAL THOROUGHBRED RACING ASSOCIATION POLITICAL ACTION COMMITTEE/HORSE PAC",
+      "type": "PAC or committee",
+      "total": 35000,
+      "gifts": 9,
+      "entityId": null
+     },
+     {
+      "name": "BROWN-FORMAN CORPORATION NON-PARTISAN COMMITTEE FOR RESPONSIBLE GOVERNMENT",
+      "type": "PAC or committee",
+      "total": 34999,
+      "gifts": 9,
+      "entityId": null
+     },
+     {
+      "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 30000,
+      "gifts": 8,
+      "entityId": null
+     },
+     {
+      "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 30000,
+      "gifts": 6,
+      "entityId": null
+     },
+     {
+      "name": "D.R.I.V.E. - DEMOCRAT, REPUBLICAN, INDEPENDENT VOTER EDUCATION (THE PAC OF THE INTERNATIONAL BROTHERHOOD OF TEAMSTERS)",
+      "type": "PAC or committee",
+      "total": 30000,
+      "gifts": 11,
+      "entityId": null
+     },
+     {
+      "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 30000,
+      "gifts": 15,
+      "entityId": null
+     }
+    ],
+    "individualsDropped": 0
+   },
+   "lobbyingNote": "Gov Relations returned nothing for the 117th Congress, so this isn't a finding that no one lobbied.",
+   "notRead": [
+    "lobbying"
+   ]
+  },
+  "117-hr-1319": {
+   "pulled": "2026-12-06",
+   "lobbying": null,
+   "sponsor": {
+    "name": "John A. Yarmuth",
+    "bioguide": "Y000062",
+    "party": "Democrat",
+    "state": "KY",
+    "person": null,
+    "fec": null,
+    "cycles": [
+     2016,
+     2018,
+     2020,
+     2022,
+     2024,
+     2026
+    ],
+    "donors": 897,
+    "raised": 2503511,
+    "smallPct": 1.7,
+    "top": [
+     {
+      "name": "NATIONAL THOROUGHBRED RACING ASSOCIATION POLITICAL ACTION COMMITTEE/HORSE PAC",
+      "type": "PAC or committee",
+      "total": 35000,
+      "gifts": 9,
+      "entityId": null
+     },
+     {
+      "name": "BROWN-FORMAN CORPORATION NON-PARTISAN COMMITTEE FOR RESPONSIBLE GOVERNMENT",
+      "type": "PAC or committee",
+      "total": 34999,
+      "gifts": 9,
+      "entityId": null
+     },
+     {
+      "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 30000,
+      "gifts": 8,
+      "entityId": null
+     },
+     {
+      "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 30000,
+      "gifts": 6,
+      "entityId": null
+     },
+     {
+      "name": "D.R.I.V.E. - DEMOCRAT, REPUBLICAN, INDEPENDENT VOTER EDUCATION (THE PAC OF THE INTERNATIONAL BROTHERHOOD OF TEAMSTERS)",
+      "type": "PAC or committee",
+      "total": 30000,
+      "gifts": 11,
+      "entityId": null
+     },
+     {
+      "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 30000,
+      "gifts": 15,
+      "entityId": null
+     }
+    ],
+    "individualsDropped": 0
+   },
+   "lobbyingNote": "Gov Relations returned nothing for the 117th Congress, so this isn't a finding that no one lobbied.",
+   "notRead": [
+    "lobbying"
+   ]
+  },
+  "117-hr-4346": {
+   "pulled": "2026-12-06",
+   "lobbying": null,
+   "sponsor": {
+    "name": "Tim Ryan",
+    "bioguide": "R000577",
+    "party": "Democrat",
+    "state": "OH",
+    "person": null,
+    "fec": null,
+    "cycles": [
+     2016,
+     2018,
+     2020,
+     2022
+    ],
+    "donors": 1959,
+    "raised": 6047737,
+    "smallPct": 1.6,
+    "top": [
+     {
+      "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+      "type": "PAC or committee",
+      "total": 40000,
+      "gifts": 21,
+      "entityId": null
+     },
+     {
+      "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+      "type": "PAC or committee",
+      "total": 40000,
+      "gifts": 9,
+      "entityId": null
+     },
+     {
+      "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+      "type": "PAC or committee",
+      "total": 35000,
+      "gifts": 15,
+      "entityId": null
+     },
+     {
+      "name": "BAE SYSTEMS INC. POLITICAL ACTION COMMITTEE (BAE SYSTEMS USA PAC)",
+      "type": "PAC or committee",
+      "total": 35000,
+      "gifts": 17,
+      "entityId": null
+     },
+     {
+      "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 35000,
+      "gifts": 14,
+      "entityId": null
+     },
+     {
+      "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+      "type": "PAC or committee",
+      "total": 35000,
+      "gifts": 7,
+      "entityId": null
+     }
+    ],
+    "individualsDropped": 0
+   },
+   "lobbyingNote": "Gov Relations returned nothing for the 117th Congress, so this isn't a finding that no one lobbied.",
+   "notRead": [
+    "lobbying"
+   ]
+  },
+  "117-s-2938": {
+   "pulled": "2026-12-06",
+   "lobbying": null,
+   "sponsor": {
+    "name": "Marco Rubio",
+    "bioguide": "R000595",
+    "party": "Republican",
+    "state": "FL",
+    "person": null,
+    "fec": null,
+    "cycles": [
+     2016,
+     2018,
+     2020,
+     2022,
+     2024,
+     2026
+    ],
+    "donors": 65319,
+    "raised": 80081937,
+    "smallPct": 28.7,
+    "top": [
+     {
+      "name": "NRSC",
+      "type": "PAC or committee",
+      "total": 98000,
+      "gifts": 3,
+      "entityId": null
+     },
+     {
+      "name": "VOTESANE PAC",
+      "type": "PAC or committee",
+      "total": 37047,
+      "gifts": 62,
+      "entityId": null
+     },
+     {
+      "name": "U.S.-CUBA DEMOCRACY POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 25000,
+      "gifts": 5,
+      "entityId": null
+     }
+    ],
+    "individualsDropped": 3
+   },
+   "lobbyingNote": "Gov Relations returned nothing for the 117th Congress, so this isn't a finding that no one lobbied.",
+   "notRead": [
+    "lobbying"
+   ]
+  },
+  "115-s-2155": {
+   "pulled": "2026-12-06",
+   "lobbying": null,
+   "sponsor": {
+    "name": "Mike Crapo",
+    "bioguide": "C000880",
+    "party": "Republican",
+    "state": "ID",
+    "person": "crapo",
+    "fec": "https://www.fec.gov/data/candidate/S8ID00027/",
+    "cycles": [
+     2016,
+     2018,
+     2020,
+     2022,
+     2024,
+     2026
+    ],
+    "donors": 3664,
+    "raised": 16016792,
+    "smallPct": 1.2,
+    "top": [
+     {
+      "name": "LIBERTY MUTUAL INSURANCE COMPANY - PAC",
+      "type": "PAC or committee",
+      "total": 40000,
+      "gifts": 9,
+      "entityId": null
+     },
+     {
+      "name": "CENCORA, INC. PAC",
+      "type": "PAC or committee",
+      "total": 30000,
+      "gifts": 13,
+      "entityId": null
+     },
+     {
+      "name": "REPUBLICAN MAJORITY FUND",
+      "type": "PAC or committee",
+      "total": 30000,
+      "gifts": 7,
+      "entityId": null
+     },
+     {
+      "name": "HUMANA INC. POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 29000,
+      "gifts": 7,
+      "entityId": null
+     },
+     {
+      "name": "REGIONS FINANCIAL CORPORATION POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 28000,
+      "gifts": 12,
+      "entityId": null
+     }
+    ],
+    "individualsDropped": 1
+   },
+   "lobbyingNote": "Gov Relations returned nothing for the 115th Congress, so this isn't a finding that no one lobbied.",
+   "notRead": [
+    "lobbying"
+   ]
+  },
+  "115-hr-1": {
+   "pulled": "2026-12-06",
+   "lobbying": null,
+   "sponsor": {
+    "name": "Kevin Brady",
+    "bioguide": "B000755",
+    "party": "Republican",
+    "state": "TX",
+    "person": null,
+    "fec": null,
+    "cycles": [
+     2016,
+     2018,
+     2020,
+     2022,
+     2024
+    ],
+    "donors": 3104,
+    "raised": 14051605,
+    "smallPct": 0.2,
+    "top": [
+     {
+      "name": "FEDEX CORPORATION POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 35000,
+      "gifts": 13,
+      "entityId": null
+     },
+     {
+      "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 35000,
+      "gifts": 7,
+      "entityId": null
+     },
+     {
+      "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 35000,
+      "gifts": 7,
+      "entityId": null
+     },
+     {
+      "name": "VERIZON COMMUNICATIONS, INC. POLITICAL ACTION COMMITTEE (VERIZON PAC)",
+      "type": "PAC or committee",
+      "total": 34000,
+      "gifts": 13,
+      "entityId": null
+     },
+     {
+      "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
+      "type": "PAC or committee",
+      "total": 32500,
+      "gifts": 10,
+      "entityId": null
+     },
+     {
+      "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+      "type": "PAC or committee",
+      "total": 32500,
+      "gifts": 10,
+      "entityId": null
+     }
+    ],
+    "individualsDropped": 0
+   },
+   "lobbyingNote": "Gov Relations returned nothing for the 115th Congress, so this isn't a finding that no one lobbied.",
+   "notRead": [
+    "lobbying"
+   ]
   }
  },
  "built": "2026-12-06"

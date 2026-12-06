@@ -69,7 +69,7 @@ export function build(input,existing={bills:{}},{people=[],today=new Date().toIS
     for(const x of l.left)left.push({bill:b.bill,client:x.name,why:x.why});
     for(const [a,c] of l.flags)queue.push({id:`${b.bill}|${looseName(a)}|${looseName(c)}`,status:'new',bill:b.bill,kind:'possible same client',names:[a,c],found:today,
       note:'Listed apart because the filings give them separate IDs. Combining them is a person\'s call, never done by name.'});
-    bills[b.bill]={pulled:input.pulled||today,lobbying:l.lobbying,sponsor:s,notRead:[l.lobbying?null:'lobbying',s?null:'sponsor funding'].filter(Boolean)};
+    bills[b.bill]={pulled:input.pulled||today,lobbying:l.lobbying,sponsor:s,...(typeof b.lobbyingNote==='string'&&!l.lobbying?{lobbyingNote:b.lobbyingNote.slice(0,200)}:{}),notRead:[l.lobbying?null:'lobbying',s?null:'sponsor funding'].filter(Boolean)};
     added.push(b.bill);
   }
   return {checked:true,out:{...existing,built:today,bills},added,left,queue};
