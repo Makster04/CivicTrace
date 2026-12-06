@@ -22,6 +22,7 @@ import {inQuote} from './auto-statements.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 export const QUEUE='data/promise-extractions-queue.json',INPUT='.local/promise-extractions.json',REPORT='.local/promise-extractions-report.md';
+import config from '../data/config.json' with {type:'json'};
 const readIf=f=>{try{return JSON.parse(fs.readFileSync(path.join(root,f),'utf8'));}catch{return null;}};
 
 // Every saved document of one person: [{text,date,url,where}]. Campaign text and collected statements are the two
@@ -37,7 +38,9 @@ export function quoteIn(text,quote){
   return true;
 }
 // Extractions checked: {queue:[{person,question,side,quote,date,url,where}], left:[{person,question,quote,why}]}.
-export function checkExtractions(list,{people,questions,docsOf:docs=docsOf,coded={},queued=[]}){
+// The names a pledge may use for the person ("Josh will fight to…"): as auto-statements does.
+export const namesOf=(id,people=config.people)=>{const p=people.find(x=>x.id===id);return p?[p.short,String(p.name||'').split(/\s+/)[0]].filter((x,i,a)=>x&&a.indexOf(x)===i):[];};
+export function checkExtractions(list,{people,questions,docsOf:docs=docsOf,coded={},queued=[],namesOf:names=namesOf}){
   const queue=[],left=[];
   const taken=(pid,qid,camp)=>[...(coded[pid]?.[qid]||[]).map(x=>campaignOf(x[4],x[2])),...queued.concat(queue).filter(x=>x.person===pid&&x.question===qid).map(x=>campaignOf(x.where,x.date))].includes(camp);
   for(const e of list||[]){
@@ -51,7 +54,7 @@ export function checkExtractions(list,{people,questions,docsOf:docs=docsOf,coded
       const doc=docs(pid).find(d=>d.url===e.url&&quoteIn(d.text,quote));
       if(!doc)no(docs(pid).some(d=>d.url===e.url)?'the quote isn\'t word for word in the saved page':'no saved document at that link');
       else if(inQuote([doc],quote,doc.url))no('the quote sits inside someone else\'s quoted words')
-      else if(!promiseWords(quote))no('the quote doesn\'t commit them (no "I will…" or stated stance)');
+      else if(!promiseWords(quote,names(pid)))no('the quote doesn\'t commit them (no "I will…" or stated stance)');
       else if(taken(pid,qid,campaignOf(doc.where,doc.date)))no(`already tagged for the ${campaignOf(doc.where,doc.date)} campaign`);
       else queue.push({person:pid,question:qid,side:e.side,quote,date:String(doc.date).slice(0,10),url:doc.url,where:doc.where});
     }

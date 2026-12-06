@@ -33,3 +33,11 @@ test('promise finder: one pledge per question per campaign, also against what is
   const coded={ann:{'minimum-wage':[[0,'x','2024-05-05','u','Campaign website, 2024']]}};
   assert.match(checkExtractions([ex()],ctx({coded})).left[0].why,/already tagged/);
 });
+
+test('promise finder: a pledge may name the person ("Cloud will always fight to…")',()=>{
+  const d={...doc,text:'Michael Cloud will always fight to keep taxpayer dollars from funding abortion.'};
+  const c=ctx({docsOf:()=>[d],namesOf:()=>['Cloud']});
+  const e=ex({quote:d.text});
+  assert.equal(checkExtractions([e],c).queue.length,1);
+  assert.equal(checkExtractions([e],{...c,namesOf:()=>[]}).queue.length,0);
+});
