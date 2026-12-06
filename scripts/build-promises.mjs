@@ -8,7 +8,8 @@
 // What they did afterward is their record on the same questions (public/question-evidence/<bioguide>.json: each bill
 // they sponsored or cosponsored and each deciding vote, with the side it takes), dated after the promise. Earlier
 // actions are background. A bill failing doesn't count against them; only their own vote or (co)sponsorship does.
-//   kept         every action after the promise went its way, on at least 2 bills
+//   kept         every action after the promise went its way, on at least 2 bills; or a clear majority: at least 5 bills
+//                its way and at least 80% of the bills (rule clear-majority)
 //   broken       their own votes went against it: every action after the promise did (on at least 2 bills), or a reversal (after acting its
 //                way, at least 2 later bills went against it and none its way since)
 //   alleged      allegedly broken: no bill introduced, (co)sponsored or voted on in the GRACE_MONTHS they held office
@@ -37,6 +38,7 @@ import {sentences,commitmentIn} from '../src/promise-finder.mjs';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 export const GRACE_MONTHS=6;
+export const CLEAR_SHARE=0.8;
 export const STATUSES=['kept','partly','broken','alleged','unclear','no-action','not-tested'];
 const MERGED={step:'partly',compromise:'partly'};
 const REVIEWABLE=new Set([...STATUSES,...Object.keys(MERGED),'not-a-promise','promise']);
@@ -131,6 +133,9 @@ export function judge(promise,acts,office,{today,grace=GRACE_MONTHS,review=null,
     if(!yes.length)return {...base,status:'broken',rule:'all-against',why:all('against it')};
     const lastYes=yes.at(-1)[3],later=no.filter(a=>a[3]>lastYes);
     if(later.length>=2&&later.length===no.length)return {...base,status:'broken',rule:'reversal',why:`Their actions on ${plural(yes.length,'bill')} went its way until ${fmt(lastYes)}; then ${plural(later.length,'bill')} went against it and none its way since: a reversal.`};
+    // Clear majority (since Dec. 6, 2026, the owner's call): at least 5 bills its way and at least 80% of the bills, so the
+    // few the other way (usually an amendment or a bill that bundled other things) don't hold it for a reviewer.
+    if(yes.length>=5&&yes.length/counted.length>=CLEAR_SHARE)return {...base,status:'kept',rule:'clear-majority',why:`${yes.length} of ${counted.length} bills after the promise went its way (${Math.round(yes.length/counted.length*100)}%), and ${plural(no.length,'bill')} went the other way, often an amendment or a bill that bundled other things.`};
     return {...base,status:'unclear',rule:'mixed',why:`Their actions on ${plural(yes.length,'bill')} went its way and on ${no.length} against it. A reviewer decides, often because a bill mixed it with other things.`};
   }
   const won='Won in 2026; checked once they take office.';
