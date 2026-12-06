@@ -17,6 +17,9 @@ test('money map motion: amounts count up from zero in their own style and end on
   assert.equal(counterFor('$136K')(.5),'$68K');
   assert.equal(counterFor('FEC C00660464'),null);     // nothing to count
   assert.equal(counterFor('<1%'),null);
+  const pct=counterFor('31.5%');                       // the itemized-gifts key keeps its tenth of a percent
+  assert.deepEqual([pct(0),pct(.5),pct(1)],['0.0%','15.8%','31.5%']);
+  assert.equal(counterFor('People-aligned $284K')(.5),'People-aligned $142K');  // the PACs by kind key
   assert.equal(counterFor(''),null);
 });
 
@@ -44,7 +47,7 @@ test('money map motion: without IntersectionObserver or element animations nothi
 });
 
 test('money map motion: reduced motion leaves the map as drawn', () => {
-  const sec={nodeType:1,matches:s=>s==='section.mm',querySelectorAll:()=>{throw new Error('should not look');}};
+  const sec={nodeType:1,matches:s=>s.split(',').includes('section.mm'),querySelectorAll:()=>{throw new Error('should not look');}};
   const root={nodeType:1,ownerDocument:{},matches:()=>false,querySelectorAll:()=>[sec]};
   const w={innerHeight:800,IntersectionObserver:class{observe(){throw new Error('watched');}unobserve(){}disconnect(){}},MutationObserver:class{observe(){}disconnect(){}},
     Element:{prototype:{animate(){}}},matchMedia:()=>({matches:true,addEventListener(){}}),addEventListener(){},setTimeout};
