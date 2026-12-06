@@ -1,6 +1,8 @@
 {
   "name": "public-ledger",
-  "owner": {"name": "Public Ledger"},
+  "owner": {
+    "name": "Public Ledger"
+  },
   "plugins": [
     {
       "name": "morning-update",
@@ -11,6 +13,11 @@
       "name": "stock-trade-watch",
       "source": "./plugins/stock-trade-watch",
       "description": "Each morning: find new congressional stock trades through the Disclosed connector, match them to members, and queue them for review with the official filing link."
+    },
+    {
+      "name": "bill-influence",
+      "source": "./plugins/bill-influence",
+      "description": "Pull who lobbied on each bill (Gov Relations) and how its sponsor was funded (Poliscope), check them, and save them for the bill pages."
     }
   ]
 }

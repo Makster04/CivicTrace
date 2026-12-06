@@ -16,6 +16,7 @@ import {makeOrgs,SMALL_DOLLAR_ABOUT,EMPLOYER_ABOUT} from './orgs.js';
 import {billFamilies,groupInfo,issueEvidence} from './bills.js';
 import {npOf,npLine,npDetails,npChip} from './nonprofits.js';
 import BILL_QUESTIONS from './bill-questions.js';
+import {billInfluenceHTML} from './bill-influence.js';
 import {legislationModel,gridHTML,cardHTML as lgCardHTML,issueChips,filterBills,helpedVoted,pfText,money as lgMoney,ordinal,normVote,leanTag as groupLeanTag,leanLegendHTML} from './legislation-page.js';
 import {sizeParts,sizeShare} from './donor-sizes.js';
 import {pacTypeOf,pacKindTotals,pacKind} from './pac-types.js';
@@ -4623,7 +4624,7 @@ function renderBill(id){
   const where=b.status==='law'?`<b>Became law</b>: ${esc(b.law||'')}, signed ${fmtDate(b.date)}.${statusSrc}`:`<b>${b.reintroduced?'Not passed; reintroduced':'Not passed'}</b>: ${esc(b.stage||'')}${statusSrc}`;
   const here=[...new Set([...(b.work?.cosponsors||[]),...(b.cosponsors||[])].map(c=>c.person))].filter(pid=>byId[pid]).map(pid=>`<a href="#${pid}">${esc(byId[pid].short||byId[pid].name)}</a>`);
   const gains=b.work?.gains,u=billUrl(b.id),F=b.sides.for,A=b.sides.against;
-  const jump=[['lg-where','Where it stands'],['lg-votes','Votes'],['lg-sides','Who wanted what'],gains?['lg-gains','Who gains']:null,['lg-more','Sponsors & lobbying']].filter(Boolean);
+  const jump=[['lg-where','Where it stands'],['lg-votes','Votes'],['lg-sides','Who wanted what'],gains?['lg-gains','Who gains']:null,['lg-lobby','Who lobbied'],['lg-sponsor','Sponsor funding'],['lg-more','Sponsors & lobbying']].filter(Boolean);
   app.innerHTML=`<section class="lg-bill">
     <a class="small" href="#legislation">← All legislation</a>
     <header class="lg-bh"><div class="page-eyebrow">${esc(b.num)}${b.congress?` · ${ordinal(b.congress).toUpperCase()} CONGRESS`:''}${b.law?` · ${esc(String(b.law).toUpperCase())}`:''}</div>
@@ -4643,6 +4644,7 @@ function renderBill(id){
       <div class="lg-sides"><div class="lg-side"><h4><i class="sw lg-sw-for"></i>Wanted it passed (${F.length})</h4>${F.length?`<ul>${F.map(groupLine).join('')}</ul>`:'<p class="small muted">No position on file.</p>'}</div>
         <div class="lg-side"><h4><i class="sw lg-sw-against"></i>Opposed it (${A.length})</h4>${A.length?`<ul>${A.map(groupLine).join('')}</ul>`:'<p class="small muted">No position on file.</p>'}</div></div></div>
     ${gains?`<div class="chart lg-sec" id="lg-gains"><h3>Who gains</h3><div class="sub">The Working Families First score${pfText(b.pf)?`: ${esc(pfText(b.pf))}`:''} (−100 to +100), half from a nonpartisan study of who gains, half from which worker and business groups took sides. <a href="#method-peoplefirst">How it's calculated</a></div>${gains.why?`<p class="lg-lede" style="margin:8px 0 0">${esc(gains.why)}${gains.src?.u?` <a class="lg-src" href="${esc(gains.src.u)}" target="_blank" rel="noopener" title="${esc(gains.src.t||'')}">${esc(gains.by||'Source')} ↗</a>`:''}</p>`:''}</div>`:''}
+    ${billInfluenceHTML(window.BILL_INFLUENCE?.bills?.[b.id])}
     <div class="chart lg-sec" id="lg-more"><h3>Sponsors and lobbying</h3>
       <p class="small" style="margin:6px 0 0"><b>Sponsors and cosponsors on this site:</b> ${here.length?here.join(', '):'none'}</p>
       ${b.issue?`<p class="small muted" style="margin:6px 0 0"><b>Counts in Your match</b> under "${esc(ISSBY[b.issue]?.label||b.issue)}": sponsoring or cosponsoring it counts toward "${esc(ISSBY[b.issue]?.[b.side]||b.side)}".</p>`:''}

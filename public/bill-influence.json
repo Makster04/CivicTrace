@@ -1,0 +1,210 @@
+{
+ "about": "Who lobbied on each bill (lda.gov via Gov Relations) and how its sponsor was funded (FEC via Poliscope). Association, not cause. See scripts/bill-influence.mjs.",
+ "bills": {
+  "119-s-1582": {
+   "pulled": "2026-12-06",
+   "lobbying": {
+    "reports": 319,
+    "clients": 113,
+    "firms": 86,
+    "url": "https://govrelations.ai/bills/119/s-1582",
+    "xcheck": {
+     "filings": 382,
+     "source": "Poliscope"
+    },
+    "top": [
+     {
+      "name": "Visa U.S.A. Inc.",
+      "url": "https://govrelations.ai/clients/visa-u-s-a-inc-56957",
+      "reports": 18,
+      "through": [
+       "Avoq, LLC",
+       "Phronesisdc, LLC",
+       "535 Group, LLC",
+       "Crossroads Strategies, LLC",
+       "Williams and Jensen, PLLC",
+       "Mindset Advocacy, LLC",
+       "in-house"
+      ]
+     },
+     {
+      "name": "Block, Inc.",
+      "url": "https://govrelations.ai/clients/block-inc-60625",
+      "reports": 13,
+      "through": [
+       "in-house",
+       "Avoq, LLC",
+       "Crossroads Strategies, LLC"
+      ]
+     },
+     {
+      "name": "Coinbase, Inc.",
+      "url": "https://govrelations.ai/clients/coinbase-inc-51414",
+      "reports": 13,
+      "through": [
+       "Franklin Square Group, LLC",
+       "in-house"
+      ]
+     },
+     {
+      "name": "American Airlines",
+      "url": "https://govrelations.ai/clients/american-airlines-56200",
+      "reports": 12,
+      "through": [
+       "Williams and Jensen, PLLC",
+       "Elevate Government Affairs, LLC"
+      ]
+     },
+     {
+      "name": "American Council of Life Insurers",
+      "url": "https://govrelations.ai/clients/american-council-of-life-insurers-60468",
+      "reports": 9,
+      "through": [
+       "in-house",
+       "Invariant LLC"
+      ]
+     },
+     {
+      "name": "Ernst & Young LLP (Washington Council Ernst & Young)",
+      "url": "https://govrelations.ai/clients/ernst-young-llp-washington-council-ernst-young-160225",
+      "reports": 7,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Jp Morgan Chase Holdings, LLC",
+      "url": "https://govrelations.ai/clients/jp-morgan-chase-holdings-llc-57025",
+      "reports": 7,
+      "through": [
+       "Marshall & Popp, LLC",
+       "Williams and Jensen, PLLC"
+      ]
+     },
+     {
+      "name": "Payward Inc. (Formerly Known As Payward Interactive, Inc. D/b/a Kraken)",
+      "url": "https://govrelations.ai/clients/payward-inc-formerly-known-as-payward-interactive-inc-d-b-a-kraken-53527",
+      "reports": 7,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "S&P Global Inc. (F/k/a McGraw Hill Financial Inc.)",
+      "url": "https://govrelations.ai/clients/s-p-global-inc-f-k-a-mcgraw-hill-financial-inc-132071",
+      "reports": 7,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Blockchain Association",
+      "url": "https://govrelations.ai/clients/blockchain-association-50901",
+      "reports": 6,
+      "through": [
+       "in-house",
+       "Goldstein Policy Solutions LLC"
+      ]
+     },
+     {
+      "name": "Chainalysis",
+      "url": "https://govrelations.ai/clients/chainalysis-50711",
+      "reports": 6,
+      "through": [
+       "Twenty-First Century Group, Inc."
+      ]
+     },
+     {
+      "name": "Consumer Bankers Association",
+      "url": "https://govrelations.ai/clients/consumer-bankers-association-72972",
+      "reports": 6,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Federal Hall Policy Advisors, LLC on Behalf of Defi Education Fund",
+      "url": "https://govrelations.ai/clients/federal-hall-policy-advisors-llc-on-behalf-of-defi-education-fund-75640",
+      "reports": 6,
+      "through": [
+       "Goldstein Policy Solutions LLC"
+      ]
+     },
+     {
+      "name": "Gowest Credit Union Association",
+      "url": "https://govrelations.ai/clients/gowest-credit-union-association-64406",
+      "reports": 6,
+      "through": [
+       "in-house"
+      ]
+     },
+     {
+      "name": "Pathward, N.A.",
+      "url": "https://govrelations.ai/clients/pathward-n-a-203311",
+      "reports": 6,
+      "through": [
+       "in-house"
+      ]
+     }
+    ]
+   },
+   "sponsor": {
+    "name": "Bill Hagerty",
+    "bioguide": "H000601",
+    "party": "Republican",
+    "state": "TN",
+    "person": "hagerty",
+    "fec": "https://www.fec.gov/data/candidate/S0TN00169/",
+    "cycles": [
+     2020,
+     2022,
+     2024,
+     2026
+    ],
+    "donors": 10999,
+    "raised": 33337851,
+    "smallPct": 11.8,
+    "top": [
+     {
+      "name": "NRSC",
+      "type": "PAC or committee",
+      "total": 106600,
+      "gifts": 2,
+      "entityId": "980cf4b3-dedc-4774-93a8-f8ded88068fb"
+     },
+     {
+      "name": "TEAM HAGERTY VICTORY",
+      "type": "PAC or committee",
+      "total": 34455,
+      "gifts": 3,
+      "entityId": "5451e027-e976-4e09-8684-1cd68b509320"
+     },
+     {
+      "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+      "type": "PAC or committee",
+      "total": 31750,
+      "gifts": 10,
+      "entityId": "7bca094b-b081-4ed8-8f83-8a780be142e5"
+     },
+     {
+      "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+      "type": "PAC or committee",
+      "total": 25000,
+      "gifts": 8,
+      "entityId": "7c439a1e-551f-4c49-9eb9-cdf3054201c6"
+     },
+     {
+      "name": "SPACE EXPLORATION TECHNOLOGIES CORP. PAC",
+      "type": "PAC or committee",
+      "total": 25000,
+      "gifts": 5,
+      "entityId": "d3fa09af-77db-4f04-8a3d-b5e10bc847c8"
+     }
+    ],
+    "individualsDropped": 0
+   },
+   "notRead": []
+  }
+ },
+ "built": "2026-12-06"
+}

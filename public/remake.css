@@ -2334,3 +2334,8 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .ab-amt { font-family: var(--font-mono); font-size: .82rem; color: var(--muted); margin-left: 6px; }
 .ab-case { flex-direction: column; gap: 6px; }
 .ab-case-h { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+/* Bill influence blocks on a bill's page (public/bill-influence.js) */
+.bi-t{width:100%;border-collapse:collapse;font-size:.84rem}.bi-t th{text-align:left;color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;padding:6px 8px;border-bottom:1px solid var(--line)}
+.bi-t td{padding:7px 8px;border-top:1px solid var(--line);vertical-align:top}.bi-t .bi-n{text-align:right;font-variant-numeric:tabular-nums}.bi-t a{color:var(--ink-2)}
+.bi-via{color:var(--muted);font-size:.76rem}.bi-cav{border-left:3px solid #e0a63a;background:var(--surface-2);padding:8px 12px;border-radius:0 10px 10px 0;font-size:.8rem;color:var(--ink-2);line-height:1.5;margin:10px 0}
+.bi-t .bi-nw{white-space:nowrap}

@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 6: Each bill's page shows who lobbied on it and how its sponsor was funded.** For the GENIUS Act, 319 lobbying reports from 113 clients name the bill (Visa 18, Block 13, Coinbase 13), next to the $33.3M its sponsor, Sen. Bill Hagerty, raised. Each client links to its filings, and nothing here changes a grade. Other bills show "not read yet" until they're pulled.
 - **Dec. 6: New records reach the grades faster.** Missed votes, bills advanced, working across the aisle and the new-bills check now refresh every week instead of every month or quarter, and new data goes up to the live site within hours instead of a day. A job that fails is tried again after 6 hours, not a day.
 - **Dec. 6: The promise finder keeps count of unread speeches, releases and posts.** Each week it counts what hasn't been read and the morning report says when a batch is ready; a Claude session reads the batch, proposes pledges and queues the ones whose quote is word for word on the saved page. A person still approves them before any count toward a score. <!-- not news -->
 - **Dec. 5: A promise finder reads campaign text for pledges to fill out Trustworthy.** A Claude plugin reads a person's saved campaign sites, posts and speeches, picks out specific pledges and queues each with its exact quote, source link and date. A script drops any quote that is not word for word on the saved page, and nothing counts toward a score until it is approved. <!-- not news -->
