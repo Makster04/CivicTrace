@@ -109,14 +109,14 @@ test('coverage:scores and the Who\'s graded view say, for each score, whether so
     peoplefirst:{pct:null,provisional:{pct:80},v:{n:4},why:'Provisional'},unbought:{pct:null,why:'No FEC report for this cycle yet',needs:[['The cycle\'s FEC report',false],['Their financial disclosure read (holdings and trades)',true]]}};
   const r=coverageOf(x);
   assert.equal(r.ideology.graded,true);assert.equal(r.ideology.what,'3 questions with a stance, 1 category with 2 or more');
-  assert.equal(r.word.graded,false);assert.equal(r.word.what,'2 decided of 5 promises found, 1 checked claim');assert.equal(r.word.gap,'Needs 8 more decided promises, or 9 more checked claims (3 more from fact-checkers)');
+  assert.equal(r.word.graded,false);assert.equal(r.word.what,'2 decided of 5 promises found, 1 checked claim');assert.equal(r.word.gap,'Needs 5 more decided promises, or 9 more checked claims (3 more from fact-checkers)');
   assert.equal(reasonOf(r.word),'1 or 2 decided promises');
   assert.equal(r.showsup.what,'1,200 roll calls');
   assert.equal(r.aboveboard.what,'legal record not reviewed, 1 of 4 other parts read');
   assert.equal(r.peoplefirst.provisional,true);assert.equal(r.peoplefirst.value,80);
   assert.equal(r.unbought.graded,null,'the script leaves Big Money Independence to bmi:why');
   const pv=coverageOf({...x,word:{...x.word,score:{clear:4,promises:6},provisional:{pct:75},why:'Provisional: based on only 4 decided promises'},ideology:{lean:null,provisional:{lean:-30},categories:[],questions:6,deep:2,why:'Provisional'}});
-  assert.deepEqual([pv.word.graded,pv.word.provisional,pv.word.value,reasonOf(pv.word)],[false,true,75,'Provisional: fewer than 10 decided promises']);
+  assert.deepEqual([pv.word.graded,pv.word.provisional,pv.word.value,reasonOf(pv.word)],[false,true,75,'Provisional: fewer than 7 decided promises']);
   assert.deepEqual([pv.ideology.graded,pv.ideology.provisional,pv.ideology.value,pv.ideology.what],[false,true,-30,'6 questions with a stance, 2 categories with 2 or more']);
   assert.deepEqual([reasonOf(pv.ideology),pv.ideology.gap],['Provisional: short of 15 questions across 5 categories','Provisional: needs 9 more questions and 3 more categories with 2 or more']);
   assert.match(coverageHTML([{id:'p',name:'P',cover:pv}],{key:'ideology'}),/−30 provisional/);

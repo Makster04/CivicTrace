@@ -36,7 +36,7 @@ export function personScores(s,scorer,history,ctx={}){
     for(const g of s.funderPos||[]){const series={};for(const [m,v] of (h[g.key]||{}).c||[])series[m]=(series[m]||0)+v;
       flags+=timingFlags(g.org,series,(g.compared||[]).map(c=>({date:c.date,match:c.match})),through).length;}}
   return {
-    // (a provisional Trustworthy, under 10 decided promises since Dec. 3, 2026, logs its number, marked, as Working Families First's)
+    // (a provisional Trustworthy, under 7 decided promises since Dec. 6, 2026, logs its number, marked, as Working Families First's)
     word:{pct:x.word.pct??x.word.provisional?.pct??null,...(x.word.provisional?{provisional:true}:{}),kept:w.kept,half:w.half,broken:w.broken+(w.alleged||0),counted:w.clear,claims:x.word.truth?.n||0,truth:x.word.truth?.pct??null},
     showsup:{pct:u.pct,missed:a.complete?a.missed:null,votes:a.complete?a.votes:null,getItDone:d.complete?round1(d.value):null,across:u.across?.complete?round1(u.across.value):null},
     // Counts of actions on each side (each one is weighted by its bill's strength in the grade itself).
