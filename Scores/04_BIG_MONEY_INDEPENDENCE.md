@@ -28,6 +28,7 @@
 - Ads that named them near an election (FEC electioneering communications).
 - What corporations and unions spent telling their members how to vote on them (FEC communication costs).
 - Lobbyists' political gifts that name them (LDA.gov LD-203), with lobbyists added up, never named.
+- On each bill's page (since Dec. 6, 2026): who lobbied on the bill (lda.gov filings, through Gov Relations) and how its sponsor was funded (FEC records, through Poliscope), side by side. It is association only, no formula uses it, and it fills in where `npm run lobbying:bills` is refused by lda.gov. `npm run bill-influence` checks what the plugin pulls.
 - The groups behind outside spending, with a nonprofit's own tax return (IRS Form 990) where it has one, since a nonprofit doesn't name its donors.
 
 **How it's calculated:**

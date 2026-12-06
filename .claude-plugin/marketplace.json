@@ -28,6 +28,11 @@
       "name": "review-desk",
       "source": "./plugins/review-desk",
       "description": "Everything that waits for a person, a few at a time with links, decided with one-letter answers."
+    },
+    {
+      "name": "bill-influence",
+      "source": "./plugins/bill-influence",
+      "description": "Pull who lobbied on each bill (Gov Relations) and how its sponsor was funded (Poliscope), check them, and save them for the bill pages."
     }
   ]
 }
