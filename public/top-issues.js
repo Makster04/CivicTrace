@@ -3,8 +3,8 @@
 import {ISSUE_ICON} from './issue-icons.js';
 
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const SRC={floor:['floor speech','floor speeches'],press:['press release','press releases'],post:['post','posts'],site:['campaign-site page','campaign-site pages']};
-const ORDER=['floor','press','post','site'];
+const SRC={floor:['floor speech','floor speeches'],press:['press release','press releases'],newsletter:['newsletter','newsletters'],post:['post','posts'],site:['campaign-site page','campaign-site pages']};
+const ORDER=['floor','press','newsletter','post','site'];
 // "231 floor speeches and 1 campaign-site page"
 export function sourceWords(src={}){
   const parts=ORDER.filter(k=>src[k]).map(k=>`${src[k]} ${SRC[k][src[k]===1?0:1]}`);
@@ -28,7 +28,7 @@ export function topIssuesCard(id,file,catName={},opts={}){
   const r=file.people[id]||{n:0,src:{},enough:false,top:[]},since=monthYear(file.since),min=file.min,minIssue=file.minIssue,gov=!!opts.governor;
   const what=gov?'press releases and statements':'speeches, posts and pages',src=x=>gov?`${x?.press||0} press release${x?.press===1?'':'s'}`:sourceWords(x);
   const how=gov?GOVERNOR_HOW(since,min,minIssue,file):`<details class="st2-acc"><summary>How this is counted</summary><ul class="st-src">
-    <li><b>What's read:</b> their floor speeches in the Congressional Record, press releases, Bluesky and Threads posts, and their campaign website, since ${esc(since)} (this Congress). Arms-sale notices and other paperwork they only submit aren't counted.</li>
+    <li><b>What's read:</b> their floor speeches in the Congressional Record, press releases, Bluesky and Threads posts, and their campaign website, since ${esc(since)} (this Congress), plus their press releases and e-newsletters in America's Political Pulse (Westwood and Lelkes, 2024, CC BY 4.0). Arms-sale notices and other paperwork they only submit aren't counted.</li>
     <li><b>Each speech, post or page counts once</b> (the same words printed twice count once), for the issue most of its sentences are about. One spread evenly across three or more issues counts for none.</li>
     <li><b>Issues</b> are the same 17 used for Ideology (Healthcare, Immigration, Economic and so on), found from the words they use ("Medicaid", "the border", "tariffs").</li>
     <li><b>Top 3</b> are the issues with the most speeches and posts; the number beside each is how many (point to it for the kinds). A tie goes to the issue with more sentences about it.</li>

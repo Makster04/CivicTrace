@@ -78,6 +78,7 @@
     "statements:auto": "node scripts/auto-statements.mjs",
     "legal:check": "node --env-file-if-exists=.dev.vars scripts/legal-check.mjs",
     "governors": "node scripts/build-governors.mjs",
+    "pulse:congress": "node --env-file-if-exists=.dev.vars scripts/pulse-congress.mjs",
     "pulse:governors": "node --env-file-if-exists=.dev.vars scripts/pulse-governors.mjs",
     "promises:ai": "node --env-file-if-exists=.dev.vars --no-warnings=ExperimentalWarning scripts/find-promises-ai.mjs",
     "promises:extract": "node scripts/promise-extractions.mjs",
