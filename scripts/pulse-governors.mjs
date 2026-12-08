@@ -49,13 +49,13 @@ async function get(pathq,key,log){
 }
 
 async function main(){
-  const key=process.env.PULSE_KEY;
+  const key=String(process.env.PULSE_KEY||'').trim().replace(/^['"]|['"]$/g,'');
   if(!key){console.log('No PULSE_KEY. Add it to .dev.vars (PULSE_KEY=...) and run again.');process.exit(1);}
   const only=(()=>{const i=process.argv.indexOf('--state');return i>0?String(process.argv[i+1]||'').toUpperCase():null;})();
   const log={about:'What America\'s Political Pulse holds for each governor (read only; not used by any score). Written by npm run pulse:governors.',
     checked:new Date().toISOString().slice(0,10),since:SINCE,limits:{},usage:null,officials:{status:null,count:0,fields:[],error:null},governors:[]};
   const u=await get('/usage',key,log);log.usage=u.json??{status:u.status,error:u.error};
-  if(u.status===401||u.status===403){console.log(`The key was refused (HTTP ${u.status}). Check PULSE_KEY in .dev.vars.`);}
+  if(u.status===401||u.status===403){console.log(`The key was refused (HTTP ${u.status}${u.status===401?': missing, mistyped or replaced by a newer key':': account suspended'}). It ${key.startsWith('pulse_')?'starts':'does not start'} with pulse_ and is ${key.length} characters. Nothing was written.`);process.exit(1);}
   // Every governor Pulse lists (pages of 100).
   let govs=[],cursor=null;
   for(let page=0;page<3;page++){
