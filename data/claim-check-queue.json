@@ -1,6 +1,6 @@
 {
  "about": "Vote claims Claude linked to one federal bill and the record decided (scripts/claim-check.mjs), waiting for a person to approve them in the review desk (npm run review:desk); \"read\" lists the sentences already read, so none is read twice. Nothing here counts on the site until it is approved into data/record-claims.json.",
- "built": "2026-12-06",
+ "built": "2026-12-08",
  "items": [
   {
    "person": "adams",
@@ -81,6 +81,183 @@
    "why": "Their final votes match what they said.",
    "linkedBy": "claude",
    "found": "2026-12-06"
+  },
+  {
+   "person": "blackburn",
+   "claim": "In Congress, Marsha voted for the United States-Mexico-Canada Agreement, which will cut red tape and grant our farmers and small businesses easier access to markets in Canada and Mexico.",
+   "date": "2024-11-05",
+   "url": "https://web.archive.org/web/20241105193937/https://www.marshablackburn.com/issues/",
+   "where": "Campaign website, 2024: Issues : Marsha Blackburn for U.S. Senate",
+   "bill": "116-hr-5430",
+   "named": "the United States-Mexico-Canada Agreement",
+   "titles": [
+    "United States-Mexico-Canada Agreement Implementation Act",
+    "United States-Mexico-Canada Agreement Implementation Act",
+    "USMCA Supplemental Appropriations Act, 2019"
+   ],
+   "said": "Yea",
+   "record": {
+    "text": "Voted yes on passage of the bill of H.R. 5430 (116th Congress; Senate, January 16, 2020).",
+    "url": "https://voteview.com/rollcall/RS1160442",
+    "votes": [
+     {
+      "bill": "116-hr-5430",
+      "chamber": "S",
+      "roll": 442,
+      "date": "2020-01-16",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RS1160442"
+     }
+    ]
+   },
+   "matches": true,
+   "why": "Their final votes match what they said.",
+   "linkedBy": "claude",
+   "found": "2026-12-08"
+  },
+  {
+   "person": "bost",
+   "claim": "Mike voted for Tax Reform legislation, which gives an average tax cut of over $2,200 to Southern Illinois families.",
+   "date": "2026-11-03",
+   "url": "https://web.archive.org/web/20261103231541/https://bostforcongress.com/issues/",
+   "where": "Campaign website, 2026: Issues – Bost for Congress",
+   "bill": "115-hr-1",
+   "named": "Tax Reform legislation",
+   "titles": [
+    "An Act to provide for reconciliation pursuant to titles II and V of the concurrent resolution on the budget for fiscal year 2018.",
+    "Tax Cuts and Jobs Act"
+   ],
+   "said": "Yea",
+   "record": {
+    "text": "Voted yes on passage of H.R. 1 (115th Congress; House, November 16, 2017), and 2 more final votes on it the same way.",
+    "url": "https://voteview.com/rollcall/RH1150636",
+    "votes": [
+     {
+      "bill": "115-hr-1",
+      "chamber": "H",
+      "roll": 636,
+      "date": "2017-11-16",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RH1150636"
+     },
+     {
+      "bill": "115-hr-1",
+      "chamber": "H",
+      "roll": 691,
+      "date": "2017-12-19",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RH1150691"
+     },
+     {
+      "bill": "115-hr-1",
+      "chamber": "H",
+      "roll": 698,
+      "date": "2017-12-20",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RH1150698"
+     }
+    ]
+   },
+   "matches": true,
+   "why": "Their final votes match what they said.",
+   "linkedBy": "claude",
+   "found": "2026-12-08"
+  },
+  {
+   "person": "boyle",
+   "claim": "In 2015, I voted against the Iran nuclear agreement because I disagreed with the strategy of decoupling Iran’s nuclear threat from its other malign activities.",
+   "date": "2018-10-17",
+   "url": "https://web.archive.org/web/20181017172905/https://voteboyle.com/2018/08/30/philadelphia-inquirer-trump-weakens-america-by-overlooking-north-korean-human-rights-issues/",
+   "where": "Campaign website, 2018: Philadelphia Inquirer: Trump Weakens America by Overlooking North Korean Human Rights Issues – Brendan F. Boyle | U.S. Congress",
+   "bill": "114-hr-3461",
+   "named": "the Iran nuclear agreement",
+   "titles": [
+    "To approve the Joint Comprehensive Plan of Action, signed at Vienna on July 14, 2015, relating to the nuclear program of Iran."
+   ],
+   "said": "Nay",
+   "record": {
+    "text": "Voted no on passage of H.R. 3461 (114th Congress; House, September 11, 2015).",
+    "url": "https://voteview.com/rollcall/RH1140491",
+    "votes": [
+     {
+      "bill": "114-hr-3461",
+      "chamber": "H",
+      "roll": 491,
+      "date": "2015-09-11",
+      "cast": "Nay",
+      "url": "https://voteview.com/rollcall/RH1140491"
+     }
+    ]
+   },
+   "matches": true,
+   "why": "Their final votes match what they said.",
+   "linkedBy": "claude",
+   "found": "2026-12-08"
+  },
+  {
+   "person": "budd",
+   "claim": "I voted for the CARES Act, a bill that saved millions of businesses, schools, and localities from COVID-19.",
+   "date": "2020-10-31",
+   "url": "https://web.archive.org/web/20201031041834/https://tedbudd.com/2020/10/01/my-record-safely-reopening-from-covid-19/",
+   "where": "Campaign website, 2020: My Record: Safely Reopening from COVID-19 - Ted Budd",
+   "bill": "116-hr-748",
+   "named": "the CARES Act",
+   "titles": [
+    "CARES Act",
+    "Middle Class Health Benefits Tax Repeal Act of 2019",
+    "Emergency Appropriations for Coronavirus Health Response and Agency Operations"
+   ],
+   "said": "Yea",
+   "record": {
+    "text": "Voted yes on suspend the rules and pass, as amended of H.R. 748 (116th Congress; House, July 17, 2019).",
+    "url": "https://voteview.com/rollcall/RH1160492",
+    "votes": [
+     {
+      "bill": "116-hr-748",
+      "chamber": "H",
+      "roll": 492,
+      "date": "2019-07-17",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RH1160492"
+     }
+    ]
+   },
+   "matches": true,
+   "why": "Their final votes match what they said.",
+   "linkedBy": "claude",
+   "found": "2026-12-08"
+  },
+  {
+   "person": "carbajal",
+   "claim": "During my first term in Congress, I voted against the Republican repeal of the Affordable Care Act (ACA) and fought for legislation to improve and expand our health care system.",
+   "date": "2020-09-28",
+   "url": "https://web.archive.org/web/20200928172949/https://saludcarbajal.com/issues/making-health-care-more-affordable",
+   "where": "Campaign website, 2020: Issue | Issues | Salud Carbajal for Congress",
+   "bill": "115-hr-1628",
+   "named": "the Republican repeal of the Affordable Care Act",
+   "titles": [
+    "American Health Care Act of 2017",
+    "American Health Care Act of 2017"
+   ],
+   "said": "Nay",
+   "record": {
+    "text": "Voted no on passage of H.R. 1628 (115th Congress; House, May 4, 2017).",
+    "url": "https://voteview.com/rollcall/RH1150255",
+    "votes": [
+     {
+      "bill": "115-hr-1628",
+      "chamber": "H",
+      "roll": 255,
+      "date": "2017-05-04",
+      "cast": "Nay",
+      "url": "https://voteview.com/rollcall/RH1150255"
+     }
+    ]
+   },
+   "matches": true,
+   "why": "Their final votes match what they said.",
+   "linkedBy": "claude",
+   "found": "2026-12-08"
   }
  ],
  "read": {
@@ -131,6 +308,126 @@
   "benitezthompson|https://web.archive.org/web/20261103232345/https://electteresa.com/policy/|I have been fighting for quality health care for a long time: I voted to create public-option healthcare program, which covers 10,000 people through the Battle Born State Plan; made sure you can’t be charged out of pocket cost for contraception and extended the period of time you can get a prescription for contraception; voted for measures to address Nevada’s high maternal mortality rates; and voted for a package of legislation to create transparency in drug pricing.": {
    "at": "2026-12-06",
    "why": "not a claim about their own vote on one bill in Congress: state legislature votes"
+  },
+  "aharris|https://web.archive.org/web/20181023203758/https://www.andyharris.com/issues|I have also voted to ensure a more than $1 billion increase in federal funds to combat opioids nationally, and will continue to fight for more funds for education, prevention, and treatment programs.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: vague; no single bill identified"
+  },
+  "asmith|https://web.archive.org/web/20241105051908/https://joinadrian.com/issues/|Adrian voted to build the wall and give the U.S. Border Patrol the resources needed to secure the border and stop the inflow of drugs and criminals.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: can't tell which bill (border wall funding)"
+  },
+  "auchincloss|https://web.archive.org/web/20201103101559/https://www.jakeforma.com/|On the city council, Jake has voted in line with Green Newton’s priorities 100% of the time, ranging from municipal solar panels to mixed-use developments that lower our carbon footprints.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: city council vote"
+  },
+  "babin|https://web.archive.org/web/20181105164029/http://babinforcongress.com/|Reining In Burdensome Regulations: I have voted for over a dozen new laws that repeal many of Obama’s last minute, job-killing regulations.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: several bills (over a dozen laws)"
+  },
+  "balderson|https://web.archive.org/web/20181017145620/https://baldersonforcongress.com/issues/|In the legislature, Troy voted to ban abortions after a fetal heartbeat is detected.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: state legislature vote"
+  },
+  "barr|https://web.archive.org/web/20261101021839/https://barrforsenate.com/issues/law-enforcement/|- Enhancing Criminal Penalties for Criminals who Target Cops: I voted for the Thin Blue Line Act and the Protect and Serve Act — legislation to strengthen penalties for anyone who assaults or targets police officers.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: two bills in one sentence"
+  },
+  "bennet|https://bsky.app/profile/bennet.senate.gov/post/3mvluzqcr2c2x|I voted NO to advance the Clarity Act because it fails to rein in the President's rampant corruption, letting him and his family continue amassing billions from unethical crypto ventures.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: procedural motion to advance"
+  },
+  "bera|https://web.archive.org/web/20261030145724/https://www.beraforcongress.com/issues/veterans|Bera voted for a pay raise for the men and women who serve our country.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: can't tell which bill"
+  },
+  "bergman|https://web.archive.org/web/20261103191915/https://www.bergmanforcongress.com/issues|In 2026, Congressman Bergman voted to pass the Farm, Food, and National Security Act, strengthening the farm safety net, specialty crop programs, crop insurance, agricultural trade promotion, and voluntary conservation programs.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: can't confirm the 119th Congress bill number"
+  },
+  "beyer|https://www.govinfo.gov/content/pkg/CREC-2026-01-14/html/CREC-2026-01-14-pt1-PgH804.htm|While I have you here, today I voted against a funding measure that would enshrine the Trump administration's illegal destruction of the United States Agency for International Development, USAID.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: can't tell which funding measure"
+  },
+  "bice|https://web.archive.org/web/20201101000247/https://www.biceforcongress.com/issues/|In the Oklahoma State Senate, Stephanie has consistently voted to support your second amendment rights.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: state senate vote, pattern"
+  },
+  "bilirakis|https://web.archive.org/web/20201028204101/http://bilirakisforcongress.com/issues/|Gus voted for the CARES Act to ensure families and small businesses received relief when they needed it most.": {
+   "at": "2026-12-08",
+   "why": "the record can't decide it: No final vote of theirs on that bill before they said it."
+  },
+  "blackburn|https://web.archive.org/web/20241105193937/https://www.marshablackburn.com/issues/|In Congress, Marsha voted for the United States-Mexico-Canada Agreement, which will cut red tape and grant our farmers and small businesses easier access to markets in Canada and Mexico.": {
+   "at": "2026-12-08",
+   "why": "queued for review"
+  },
+  "bmoore|https://web.archive.org/web/20221104215830/https://electmoore.com/issues|I voted to restrict the Biden administration from sending checks to people who violated U.S. immigration laws and I defended the use of Title 42, which gives our Border Patrol more tools to manage our border.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: can't tell which bill"
+  },
+  "bonamici|https://web.archive.org/web/20241105130915/https://www.bonamiciforcongress.com/priorities/small-businesses/|I voted for immediate assistance and grants through pandemic relief packages, but there is more that we can and must do to support small businesses and their employees as our economy continues to recover and pandemic aid ends.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: several pandemic relief packages"
+  },
+  "booker|https://www.govinfo.gov/app/details/CREC-2019-02-13/CREC-2019-02-13-pt1-PgS1304-2|I voted against his nomination because of some very serious concerns I have with his record on everything from criminal justice to environmental justice, to defending the economic rights of Americans, the rights of immigrants, LGBTQ rights, and women's rights.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: nomination vote"
+  },
+  "boozman|https://web.archive.org/web/20221107235706/https://www.boozmanforarkansas.com/issues|That is why I have voted to prohibit taxpayer funding of abortion and to defund Planned Parenthood – the largest abortion provider in America.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: pattern of votes, unclear bill"
+  },
+  "bost|https://web.archive.org/web/20261103231541/https://bostforcongress.com/issues/|Mike voted for Tax Reform legislation, which gives an average tax cut of over $2,200 to Southern Illinois families.": {
+   "at": "2026-12-08",
+   "why": "queued for review"
+  },
+  "boyle|https://web.archive.org/web/20181017172905/https://voteboyle.com/2018/08/30/philadelphia-inquirer-trump-weakens-america-by-overlooking-north-korean-human-rights-issues/|In 2015, I voted against the Iran nuclear agreement because I disagreed with the strategy of decoupling Iran’s nuclear threat from its other malign activities.": {
+   "at": "2026-12-08",
+   "why": "queued for review"
+  },
+  "brecheen|https://web.archive.org/web/20241105051741/https://joshbrecheen.com/issues/|I voted for him in the past and I will vote for him again.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: not a claim about a bill vote"
+  },
+  "brown|https://www.govinfo.gov/app/details/CREC-2021-08-05/CREC-2021-08-05-pt1-PgS5894-3|I voted against every single trade agreement that came in front of me until 2 years ago, and that is because Rich Trumka played a major role in changing NAFTA, in changing the USMCA, the United States-Mexico- Canada Agreement, and put in language that Senator Wyden and I worked on that will put workers at the center.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: pattern of votes on several agreements"
+  },
+  "budd|https://web.archive.org/web/20201031041834/https://tedbudd.com/2020/10/01/my-record-safely-reopening-from-covid-19/|I voted for the CARES Act, a bill that saved millions of businesses, schools, and localities from COVID-19.": {
+   "at": "2026-12-08",
+   "why": "queued for review"
+  },
+  "budzinski|https://web.archive.org/web/20261103094329/https://nikkiforcongress.com/issues/improving-health-care-access/|I voted NO on the largest cut to Medicaid in history, pushed by President Trump and House Republicans.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: can't tell whether the budget resolution or the reconciliation bill"
+  },
+  "calvert|https://web.archive.org/web/20181017144945/https://www.calvertforcongress.com/issues/|I also voted to eliminate job-killing red-tape so American businesses can better compete in the global economy.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: can't tell which bill"
+  },
+  "cammack|https://web.archive.org/web/20261031013623/https://katforcongress.com/accomplishments/|- Rep. Cammack voted for the Ratepayer Protection Act to protect families from paying higher electric bills for the power data centers need.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: can't confirm the bill number"
+  },
+  "cantwell|https://web.archive.org/web/20170606141956/http://www.cantwell.com/issues/civil-liberties|That’s why Maria has repeatedly voted against extending the Patriot Act, most recently in May 2011, when she voted against extending provisions to allow the government to continue the practice of roving wiretaps and confiscation of business records and library documents.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: pattern of votes (repeatedly)"
+  },
+  "carbajal|https://web.archive.org/web/20200928172949/https://saludcarbajal.com/issues/making-health-care-more-affordable|During my first term in Congress, I voted against the Republican repeal of the Affordable Care Act (ACA) and fought for legislation to improve and expand our health care system.": {
+   "at": "2026-12-08",
+   "why": "queued for review"
+  },
+  "carl|https://web.archive.org/web/20261103084733/https://jerrycarlforcongress.com/issues/|As a fiscal conservative who believes government spending is out-of-control, Jerry has consistently voted against wasteful spending in Congress and he supported the largest deficit reduction and spending cuts ever voted on by Congress.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: pattern of votes"
+  },
+  "cassidy|https://web.archive.org/web/20201022095452/https://billcassidy.com/issues/|I voted to confirm Supreme Court Justices Neil Gorsuch and Brett Kavanaugh.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: nomination votes"
+  },
+  "castro|https://www.govinfo.gov/content/pkg/CREC-2026-04-16/html/CREC-2026-04-16-pt1-PgH2929-2.htm|I will tell them that I voted to stop the war.": {
+   "at": "2026-12-08",
+   "why": "not a claim about their own vote on one bill in Congress: can't tell which resolution"
   }
  }
 }
