@@ -1615,14 +1615,44 @@ function paneIdeology(s,pane){
 // ----- Trustworthy (called Keeps Their Word until Dec. 2, 2026; the key stays "word") -----
 // Each promise (public/promises.json, scripts/build-promises.mjs) and each reviewed check (research statements), with
 // what they did afterward and the verdict. Status: [class, icon, label].
-const PSTAT={broken:['b','✕','Broken'],alleged:['al','✕','Allegedly broken'],unclear:['u','?','Unclear · needs review'],partly:['pk','◐','Partially kept (½)'],kept:['k','✓','Kept'],'no-action':['n','○','No action yet'],'not-tested':['t','⧗','Not tested yet'],'not-counted':['t','–','Listed, not scored'],'alleged-review':['u','?','Allegedly broken · waiting for review']};
+const PSTAT={broken:['b','✕','Broken'],alleged:['al','✕','Allegedly broken'],unclear:['u','?','Unclear · needs review'],partly:['pk','◐','Partially kept (½)'],kept:['k','✓','Kept'],'no-action':['n','◷','Not yet due'],'not-tested':['t','⧗','Not tested yet'],'due':['n','◷','Not yet due'],'second-bill':['t','⧗','Waiting for a second bill'],'nothing-yet':['t','⧗','Waiting for something to vote on'],'reviewed-wait':['t','–','Reviewed, not counted'],'out':['t','⧗','Not in office'],'not-counted':['t','–','Listed, not scored'],'alleged-review':['u','?','Allegedly broken · waiting for review']};
 // The four verdicts as the tab explains them (approved 2026-11-13): [status, points, rule, example].
 const VERDICTS=[
   ['kept','1 point','They acted on it in office: they voted for, introduced or (co)sponsored bills that do what they promised (at least 2 bills: one alone isn\'t enough), and nothing they did afterward went against it.','Example: they promised Medicare for All, and in office they cosponsored the Medicare for All Act each time it was reintroduced.'],
   ['partly','½ point','They acted on part of it: they introduced, (co)sponsored or voted for a bill that goes only partway, or only part of what they said holds up.','Example: they promised a $15 minimum wage, then cosponsored a bill raising it to $12.'],
   ['alleged','0 points','They promised to act, then introduced, (co)sponsored or voted on nothing about it for GRACE, while other members of their chamber were acting on it. "Alleged" because it rests on what\'s missing from the record, not on a vote against it.','Example: they campaigned on stronger antitrust laws, but years into their term they haven\'t introduced, cosponsored or voted on an antitrust bill, while colleagues acted on the issue dozens of times.'],
   ['broken','0 points','They voted against what they promised on at least 2 bills, or backed it at first and then voted against it on 2 later bills.','Example: they promised to support capping insulin prices, then voted no when the cap came to the floor.']];
-const PORDER=['broken','alleged','alleged-review','unclear','partly','kept','no-action','not-tested','not-counted'];
+const PORDER=['broken','alleged','alleged-review','unclear','partly','kept','due','second-bill','nothing-yet','reviewed-wait','out','no-action','not-tested','not-counted'];
+// What an uncounted promise is waiting for (since Dec. 8, 2026), shown as its own group: a deadline that hasn't come
+// ("no action yet", or someone who won and hasn't taken office), a second bill, something to vote on, a reviewer's
+// decision, or a seat. Only the label changes: the grade reads the status, as before.
+const nextJan3=today=>{const t=String(today||new Date().toISOString().slice(0,10)),y=+t.slice(0,4),d=`${y}-01-03`;return t<=d?d:`${y+1}-01-03`;};
+const startsOf=(p,today)=>p.starts||(/^Won in \d{4}; checked once they take office/.test(p.why||'')?nextJan3(today):null);
+const addMonthsISO=(d,m)=>{const [y,mo,dd]=d.split('-').map(Number),x=new Date(Date.UTC(y,mo-1+m,dd));return x.toISOString().slice(0,10);};
+function waitKind(p,status,today){
+  if(status==='no-action')return 'due';
+  if(status!=='not-tested')return status;
+  if(startsOf(p,today))return 'due';
+  return {'one-bill':'second-bill','nothing-to-oppose':'nothing-yet',reviewed:'reviewed-wait','not-in-office':'out','left-office':'out'}[p.rule]||'not-tested';
+}
+// The strength of the evidence behind a verdict (since Dec. 8, 2026), after Plain Promise's evidence grades: official
+// records (votes, bills, official actions), an independent fact-check, or none yet. Only shown, never scored.
+const EVC={official:['ev-off','Official records'],independent:['ev-ind','Independent fact-check'],none:['ev-none','None yet']};
+const evLine=(k,text)=>`<p class="tw-ev"><span class="ev ${EVC[k][0]}"><i aria-hidden="true"></i>${EVC[k][1]}</span><span>${esc(text)}</span></p>`;
+function promiseEvidence(p){
+  const acts=p.acts||[],plural=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
+  if(acts.length){
+    const state=acts.filter(a=>String(a[1]).startsWith('state:')),fed=acts.filter(a=>!String(a[1]).startsWith('state:'));
+    const roll=c=>fed.filter(a=>(a[2]==='y'||a[2]==='n')&&String(a[1]).includes(`#${c}`)).length;
+    const parts=[[fed.filter(a=>a[2]==='s').length,'sponsorship'],[fed.filter(a=>a[2]==='c').length,'cosponsorship'],[roll('H'),'House vote'],[roll('S'),'Senate vote'],[state.length,'state legislature action']].filter(([n])=>n).map(([n,w])=>plural(n,w));
+    const from=[fed.some(a=>a[2]==='s'||a[2]==='c')&&'Congress.gov',roll('H')&&'the House Clerk',roll('S')&&'the Senate',state.length&&'the state legislature\'s records'].filter(Boolean);
+    const list=parts.length>1?`${parts.slice(0,-1).join(', ')} and ${parts.at(-1)}`:parts[0]||plural(acts.length,'action');
+    return evLine('official',`${p.rule==='reviewed'?'Read by a reviewer: ':''}${list}${from.length?`, from ${from.length>1?`${from.slice(0,-1).join(', ')} and ${from.at(-1)}`:from[0]}`:''}.`);}
+  if(p.rule==='reviewed')return evLine('official','A reviewer\'s reading of the public record: bills, votes and official actions.');
+  if(p.rule==='no-action')return evLine('official','No bill or vote of theirs on it in the congressional record, while other members acted on it.');
+  if(p.rule==='no-record')return evLine('official','No bill or vote on it from anyone in their chamber in the records read.');
+  return evLine('none','No bill or vote of theirs on it since the promise.');
+}
 // A reviewed check's status: consistent is kept, partial (partly supported) and changed (a changed position) partially
 // kept, contradiction (what they did went against what they said) broken.
 const CHECK_STATUS={consistent:'kept',partial:'partly',compromise:'partly',changed:'partly',contradiction:'broken',unclear:'unclear',outcome:'unclear',pending:'not-tested'};
@@ -1631,10 +1661,12 @@ const checkVerdict=x=>x.vague||x.debate?'not-counted':x.assessment==='contradict
 const PKIND={campaign:'Campaign',office:'In office',check:'Reviewed check',implied:'Implied promise'};
 const pPill=st=>{const [c,i,l]=PSTAT[st]||PSTAT['not-tested'];return `<span class="kw-pill kw-${c}">${i} ${esc(l)}</span>`;};
 const PACT={s:'Sponsored',c:'Cosponsored',y:'Voted Yes',n:'Voted No'};
+// A government site's host name (congress.gov, clerk.house.gov…), or null.
+const govHost=u=>{try{const h=new URL(u).hostname.replace(/^www\./,'');return /\.gov$/.test(h)?h:null;}catch{return null;}};
 function wordItems(s){
   const today=SIX_CTX.today,pledged=new Set((s.statements||[]).filter(x=>x.pledge?.kind==='stock-trading').map(()=>'congress-stock-trading'));
   // A promise on a reviewed pledge's question (stock trading) is left to the reviewed check, as in the grade.
-  const promises=(s.promises||[]).filter(p=>!p.qs.some(([q])=>pledged.has(q))).map(p=>({type:'promise',p,status:promiseStatus(p,today),kind:p.kind,date:p.date}));
+  const promises=(s.promises||[]).filter(p=>!p.qs.some(([q])=>pledged.has(q))).map(p=>({type:'promise',p,status:waitKind(p,promiseStatus(p,today),today),kind:p.kind,date:p.date}));
   const checks=(s.statements||[]).map(x=>({type:'check',x,status:checkVerdict(x),kind:'check',date:String(x.said?.date||'').slice(0,10)}));
   return [...promises,...checks].sort((a,b)=>PORDER.indexOf(a.status)-PORDER.indexOf(b.status)||String(b.date).localeCompare(String(a.date)));
 }
@@ -1658,13 +1690,16 @@ function promiseCard(s,it,meta,open){
   const acts=[...p.acts].sort((a,b)=>b[3].localeCompare(a[3])),shown=4,sideOf=a=>sides.get(a[0]);
   const actsHTML=acts.length?`<details class="kw-acts kw-after"><summary><h6>What ${esc(s.short)} did after the promise (${acts.length})</h6><span class="kw-open" aria-hidden="true"></span></summary>${acts.map((a,i)=>i<shown?pActRow(a,sideOf(a),meta):`<div class="kw-extra" hidden>${pActRow(a,sideOf(a),meta)}</div>`).join('')}${acts.length>shown?`<button type="button" class="qt-more kw-more" data-n="${acts.length}">Show all ${acts.length} →</button>`:''}</details>`:'';
   const before=p.beforeN?`<details class="kw-bg"><summary>Before the promise: ${p.beforeN} action${p.beforeN===1?'':'s'} (background, not counted)</summary>${p.before.map(a=>pActRow(a,sideOf(a),meta)).join('')}${p.beforeN>p.before.length?`<p class="small muted">The latest ${p.before.length} shown.</p>`:''}</details>`:'';
-  const label=PSTAT[it.status]?.[2]||it.status,why=(it.status==='alleged'||it.status==='alleged-review')&&p.status==='no-action'?`No bill or vote on it by ${fmtDate(p.deadline)}, ${GRACE_TEXT} after the promise.`:p.why;
+  const label=PSTAT[it.status]?.[2]||it.status,starts=it.status==='due'?startsOf(p,SIX_CTX.today):null;
+  const why=(it.status==='alleged'||it.status==='alleged-review')&&p.status==='no-action'?`No bill or vote on it by ${fmtDate(p.deadline)}, ${GRACE_TEXT} after the promise.`
+    :starts?`Won in ${+starts.slice(0,4)-1}. Their record is checked from the day they take office, ${fmtDate(starts)}; with no bill or vote of theirs on it by ${fmtDate(addMonthsISO(starts,window.PROMISES?.graceMonths||6))}, it would count as allegedly broken.`:p.why;
+  const pill=it.status==='due'?`<span class="kw-pill kw-n">◷ Not yet due · ${esc(starts?`starts ${fmtDate(starts)}`:fmtDate(p.deadline))}</span>`:pPill(it.status);
   return `<details class="kw-p ${PSTAT[it.status]?.[0]||'t'}" data-status="${it.status}" data-kind="${p.kind}"${open?' open':''}><summary>
-    <div class="kw-ph">${pPill(it.status)}<span class="kw-topic">${esc(cat)}${PKIND[p.kind]?` · ${esc(PKIND[p.kind])}`:''}</span></div>
+    <div class="kw-ph">${pill}<span class="kw-topic">${esc(cat)}${PKIND[p.kind]?` · ${esc(PKIND[p.kind])}`:''}</span></div>
     ${qs.length?`<p class="kw-pos">Filed as: ${qs.map(q=>`<b>${esc(q.sides[sides.get(q.id)])}</b> <span class="muted">on “${esc(q.q)}”</span>`).join('; ')}</p>`:''}
     <p class="kw-q">${issIcon(catId)}“${quote}”</p>${from}
     <p class="kw-meta">${esc(p.where)} · ${esc(fmtDate(p.date))}${p.url?` · <a href="${esc(p.url)}" target="_blank" rel="noopener">source ↗</a>`:''}</p>
-    <p class="kw-why"><b>${esc(label)}.</b> ${esc(why)}${p.reviewed?` <span class="muted small">Reviewed ${esc(fmtDate(p.reviewed))}.</span>`:''}</p></summary>
+    <p class="kw-why"><b>${esc(label)}.</b> ${esc(why)}${p.reviewed?` <span class="muted small">Reviewed ${esc(fmtDate(p.reviewed))}.</span>`:''}</p>${promiseEvidence(p)}</summary>
     <p class="kw-check"><b>Checked against</b> ${qs.map(q=>`“${esc(q.q)}” <span class="muted">(the promise takes the ${esc(q.sides[sides.get(q.id)])} side)</span>`).join('; ')}</p>
     ${actsHTML}${before}</details>`;
 }
@@ -1675,7 +1710,7 @@ function checkCard(s,it,open){
     <div class="kw-ph">${pPill(it.status)}<span class="kw-topic">${esc(x.topic||'')} · ${x.pledge?'Signed pledge':'Reviewed check'}</span></div>
     <p class="kw-q">${issIcon(topicCategory(x.topic))}“${esc(String(x.said?.text||'').replace(/^"|"$/g,''))}”</p>
     <p class="kw-meta">${esc(fmtDate(String(x.said?.date||'').slice(0,10)))}${src(x.said?.src)}</p>
-    <p class="kw-why"><b>${esc(PSTAT[it.status]?.[2]||'')}.</b> ${esc(note)}</p></summary>
+    <p class="kw-why"><b>${esc(PSTAT[it.status]?.[2]||'')}.</b> ${esc(note)}</p>${govHost(x.did?.src?.u)?evLine('official',`A reviewer's reading of ${govHost(x.did.src.u)}.`):''}</summary>
     <div class="kw-acts"><h6>What the record shows</h6><p class="small" style="margin:0">${esc(x.did?.text||'')}</p><p class="kw-meta" style="margin:6px 0 0">${esc(String(x.did?.date||''))}${src(x.did?.src)}</p>${x.record?`<p class="small muted" style="margin:6px 0 0">Context: ${esc(x.record)}${src(x.recordSrc)}</p>`:''}${x.pledge?pledgeBlock(s,x):''}</div></details>`;
 }
 const GRACE_TEXT=`${window.PROMISES?.graceMonths||6} months in office`;
@@ -1708,10 +1743,10 @@ const TRUTH_PILL={'true':['k','✓'],'mostly-true':['k','✓'],'half-true':['pk'
 function claimRow(c){
   const link=(u,t)=>u?` · <a href="${esc(u)}" target="_blank" rel="noopener">${t} ↗</a>`:'';
   if(c.kind==='record')return `<div class="tw-claim" data-k="record"><span class="kw-pill kw-${c.matches?'k':'b'}">${c.matches?'✓ Matches the record':'✕ Doesn\'t match the record'}</span><div><p class="tw-cq">“${esc(c.claim)}”</p>
-    <p class="kw-meta">${[c.where,c.date?fmtDate(c.date):null].filter(Boolean).map(esc).join(' · ')}${link(c.url,'source')}</p><p class="kw-meta">Record: ${esc(c.record?.text||'')}${c.record?.url?` <a href="${esc(c.record.url)}" target="_blank" rel="noopener">↗</a>`:''}${c.note?` · ${esc(c.note)}`:''}</p></div></div>`;
+    <p class="kw-meta">${[c.where,c.date?fmtDate(c.date):null].filter(Boolean).map(esc).join(' · ')}${link(c.url,'source')}</p><p class="kw-meta">Record: ${esc(c.record?.text||'')}${c.record?.url?` <a href="${esc(c.record.url)}" target="_blank" rel="noopener">↗</a>`:''}${c.note?` · ${esc(c.note)}`:''}</p>${evLine('official','Checked against the roll call.')}</div></div>`;
   const [cls,ic]=TRUTH_PILL[c.rating]||['t','–'],label=TRUTH_LABEL[c.rating]||c.label||'';
   return `<div class="tw-claim" data-k="factcheck"><span class="kw-pill kw-${cls}">${ic} ${esc(label)}</span><div><p class="tw-cq">“${esc(c.claim)}”</p>
-    <p class="kw-meta"><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.publisher||'Fact-checker')} ↗</a>${c.date?` · ${esc(fmtDate(c.date))}`:''}${c.label&&String(c.label).toLowerCase().replace(/[!.]+$/,'')!==label.toLowerCase()?` · rated “${esc(c.label)}”`:''}</p></div></div>`;
+    <p class="kw-meta"><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.publisher||'Fact-checker')} ↗</a>${c.date?` · ${esc(fmtDate(c.date))}`:''}${c.label&&String(c.label).toLowerCase().replace(/[!.]+$/,'')!==label.toLowerCase()?` · rated “${esc(c.label)}”`:''}</p>${evLine('independent',`Rated by ${c.publisher||'a fact-checker'}, independent of every campaign.`)}</div></div>`;
 }
 // A breakdown row's list: the first TW_SHOW items, then a "Show all N" button for the rest.
 const TW_SHOW=3;
@@ -1729,8 +1764,12 @@ function paneWord(s,pane){
   // the Works wait.
   let rated=0;for(const tr of s.promiseTrackers||[]){const c=tr.counts||{};for(const [k,v] of [['kept',c.kept],['partly',c.compromise],['broken',c.broken],['not-tested',(c.stalled||0)+(c.inTheWorks||0)]])if(v){n[k]=(n[k]||0)+v;rated+=v;}}
   const total=all.length+rated,bar=PORDER.filter(k=>n[k]).map(k=>`<i class="kw-bar-${PSTAT[k][0]}" style="flex:${n[k]}" title="${esc(PSTAT[k][2])}: ${n[k]}"></i>`).join('');
-  const WM=PART_MEANING.word,TM=PART_MEANING.trust,WAIT=['alleged-review','unclear','no-action','not-tested','not-counted'],nw=WAIT.reduce((tt,k)=>tt+(n[k]||0),0);
+  const WM=PART_MEANING.word,TM=PART_MEANING.trust,WAIT=['alleged-review','unclear','due','second-bill','nothing-yet','reviewed-wait','out','no-action','not-tested','not-counted'],nw=WAIT.reduce((tt,k)=>tt+(n[k]||0),0);
   const nP=k=>`${n[k]||0} <small>${(n[k]||0)===1?'promise':'promises'}</small>`;
+  // Possible promises not looked at yet (since Dec. 8, 2026): found in their statements, waiting for a first review, so
+  // not listed or counted. Unknown is not none: the list says it isn't complete.
+  const wr=window.PROMISES?.waitingReview?.[s.id]||0,who=esc(s.short||s.name);
+  const unread=wr?`<div class="tw-unread"><b>Not looked at yet: ${wr} more.</b> Possible promises found in ${who}'s statements are waiting for a first review. They aren't listed or counted until then, so this list isn't complete.</div>`:'';
   // Each verdict's row lists its own promises, as full cards (since Dec. 2, 2026; the long list under the breakdown is
   // gone): the first TW_SHOW, then "Show all N". The cards are drawn once the bills' titles load (qMeta).
   const pList=k=>`<div class="tw-plist" data-st="${k}"><p class="small muted">Loading the promises…</p></div>`;
@@ -1738,9 +1777,9 @@ function paneWord(s,pane){
     body:v?`<p class="tw-rule"><b>${esc(v[1])} each.</b> ${esc(v[2].replace('GRACE',`${window.PROMISES?.graceMonths||6} months or more in office`))}</p>${n[k]?pList(k):`<p class="small muted">${esc(v[3])}</p><p class="small muted tw-none">None for ${esc(s.short||s.name)}.</p>`}`:''};};
   const kwGrid=partRows([vRow('kept','Kept','pos'),vRow('partly','Partially kept','warnc'),vRow('broken','Broken','neg'),vRow('alleged','Allegedly broken','neg'),
     {label:'Not counted yet',tip:WM.waiting,value:`${nw} <small>${nw===1?'promise':'promises'}</small>`,cls:'muted',
-      body:`<p class="small muted tw-rule">Waiting on a reviewer, no action or test yet, or too vague to check. None of these count until the record settles them.</p>${WAIT.filter(k=>n[k]).map(k=>`<h6 class="tw-group">${esc(PSTAT[k][2].replace(/ · needs review/,''))} <span>${n[k]}</span></h6>${pList(k)}`).join('')||'<p class="small muted tw-none">None.</p>'}`}]);
-  const promisesBody=total?`<p class="small" style="margin:0 0 6px">${items.length?`${items.length} stated promise${items.length===1?'':'s'} and reviewed check${items.length===1?'':'s'}`:''}${implied.length?`${items.length?'; ':''}${implied.length} implied promise${implied.length===1?'':'s'}`:''}${rated?`${items.length||implied.length?'; ':''}${rated} promises rated by PolitiFact`:''}${p.clear?`; ${p.clear} decided`:''}.</p><div class="kw-bar" aria-hidden="true">${bar}</div>${kwGrid}`
-    :`<p class="small muted" style="margin:0">No promises found yet: their campaign sites, posts and statements are read for "I will…" commitments.</p>`;
+      body:`<p class="small muted tw-rule">None of these count yet. Each says what it's waiting for: a deadline that hasn't come, a second bill, something to vote on, or a reviewer.</p>${unread}${WAIT.filter(k=>n[k]).map(k=>`<h6 class="tw-group">${esc(PSTAT[k][2].replace(/ · needs review/,''))} <span>${n[k]}</span></h6>${pList(k)}`).join('')||'<p class="small muted tw-none">None.</p>'}`}]);
+  const promisesBody=total?`<p class="small" style="margin:0 0 6px">${items.length?`${items.length} stated promise${items.length===1?'':'s'} and reviewed check${items.length===1?'':'s'}`:''}${implied.length?`${items.length?'; ':''}${implied.length} implied promise${implied.length===1?'':'s'}`:''}${rated?`${items.length||implied.length?'; ':''}${rated} promises rated by PolitiFact`:''}${p.clear?`; ${p.clear} decided`:''}.</p><div class="kw-bar" aria-hidden="true">${bar}</div><p class="small muted tw-evkey">Each verdict shows the evidence behind it: <span class="ev ev-off"><i aria-hidden="true"></i>Official records</span> (votes, bills and official actions) or <span class="ev ev-none"><i aria-hidden="true"></i>None yet</span>.</p>${kwGrid}`
+    :`<p class="small muted" style="margin:0">No promises found yet: their campaign sites, posts and statements are read for "I will…" commitments.</p>${unread}`;
   const TK=Object.keys(TRUTH_POINTS),PTS=['1 point','¾ point','½ point','¼ point','0 points'];
   // Each rating's row lists its own claims, the same way.
   const claims=window.TRUTH?.people?.[s.id]?.claims||[],cList=arr=>arr.length?twList(arr.map(claimRow)):`<p class="small muted tw-none">None for ${esc(s.short||s.name)}.</p>`;
