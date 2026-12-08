@@ -7,6 +7,11 @@
 //   npm run pulse:governors                 needs PULSE_KEY in .dev.vars (free key from americaspoliticalpulse.com)
 //   npm run pulse:governors -- --state MD   one state only
 // Writes data/pulse-governors-check.json (no key in it). About 105 requests, one a second.
+//   npm run pulse:governors -- --top3       instead: each governor's Top 3 Issues from their Pulse statements (press
+//                                           releases and statements since Jan. 1, 2025, up to 500 each), by the same rules
+//                                           as Congress (scripts/top-issues.mjs). Rows dated after today are left out.
+//                                           Writes data/pulse-governors-top3.json: counts, the top 3, and up to 3 titles
+//                                           and links an issue (no text). About 250 requests, 5 minutes.
 //   npm run pulse:governors -- --federal    instead: everyone whose Top 3 Issues card says "Not enough to tell yet"
 //                                           (public/top-issues.json, enough false), matched to Pulse, with how many of
 //                                           Pulse's statements since the Top 3 start date are new to the site (not the
@@ -20,15 +25,16 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
-import {mainIssues,statementsOf,SINCE as TOP_SINCE,MIN_STATEMENTS} from './top-issues.mjs';
+import {mainIssues,statementsOf,topIssues,SINCE as TOP_SINCE,MIN_STATEMENTS} from './top-issues.mjs';
 import {namesOf,givenMatch} from './legal-check.mjs';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 export const API='https://api.americaspoliticalpulse.com/v1';
 export const OUT='data/pulse-governors-check.json';
+export const TOP3_OUT='data/pulse-governors-top3.json';
 export const FED_OUT='data/pulse-federal-check.json';
 export const SOURCES=['statements_governors','tweets_governors'];
-export const SINCE='2025-01-01';
+export const SINCE='2025-01-01',GOV_SINCE=SINCE;
 
 // The API's exact response shape isn't documented on its public pages, so these read the usual places.
 export const rowsOf=j=>Array.isArray(j)?j:Array.isArray(j?.data)?j.data:Array.isArray(j?.results)?j.results:Array.isArray(j?.items)?j.items:[];
@@ -80,6 +86,37 @@ async function get(pathq,key,log){
     return {status:res.status,json,error:res.ok?null:body.slice(0,300)};
   }
   return {status:429,json:null,error:'still rate limited after 4 tries'};
+}
+
+// A governor's Top 3 from Pulse rows, by the Congress rules: each statement once (link or words), none dated after today.
+export function governorTop3(rows,today=new Date().toISOString().slice(0,10)){
+  const st=newStatements(rows.filter(r=>{const d=dateOf(r);return d&&d>=GOV_SINCE&&d<=today;}),[])
+    .filter(x=>x.text.trim().length>=40).map(x=>({...x,source:'press',title:null}));
+  const titles=new Map(rows.map(r=>[pick(r,'url','link'),pick(r,'title')]));
+  const t=topIssues(st),examples={};
+  for(const [c] of t.top)examples[c]=st.filter(x=>mainIssues(x.text).some(m=>m[0]===c)).sort((a,b)=>String(b.date).localeCompare(String(a.date)))
+    .slice(0,3).map(x=>({date:x.date,title:titles.get(x.url)||null,url:x.url}));
+  return {read:st.length,truncated:rows.filter(r=>r.truncated).length,future:rows.filter(r=>(dateOf(r)||'')>today).length,
+    oldest:st.map(x=>x.date).sort()[0]||null,newest:st.map(x=>x.date).sort().at(-1)||null,...t,examples};
+}
+async function top3(key){
+  const log={about:'Each governor\'s Top 3 Issues from their America\'s Political Pulse statements, by the Congress rules (scripts/top-issues.mjs). Counts, titles and links only. Written by npm run pulse:governors -- --top3. Not shown on the site yet.',
+    checked:new Date().toISOString().slice(0,10),since:GOV_SINCE,min:MIN_STATEMENTS,limits:{},governors:[]};
+  const u=await get('/usage',key,log);
+  if(u.status===401||u.status===403){console.log(`The key was refused (HTTP ${u.status}). Nothing was written.`);process.exit(1);}
+  const r=await get('/officials?level=governor&limit=100',key,log);const govs=rowsOf(r.json).map(officialOf);
+  for(const g of govs){
+    const rows=[];let cursor=null;
+    for(let page=0;page<5;page++){
+      const q=new URLSearchParams({level:'governor',source:'statements_governors',state:g.state,date_from:GOV_SINCE,limit:'100'});if(cursor)q.set('cursor',cursor);
+      const x=await get(`/statements?${q}`,key,log);if(x.error)break;rows.push(...rowsOf(x.json));cursor=nextOf(x.json);if(!cursor)break;
+    }
+    const res={...g,more:!!cursor,...governorTop3(rows)};log.governors.push(res);
+    console.log(`${String(g.state).padEnd(3)}${String(g.name).padEnd(28)} ${String(res.n).padStart(3)} with an issue of ${res.read}: ${res.enough?res.top.map(([c,k])=>`${c} ${k}`).join(', '):'not enough yet'}`);
+  }
+  fs.writeFileSync(path.join(ROOT,TOP3_OUT),JSON.stringify(log,null,1)+'\n');
+  const n=log.governors.filter(g=>g.enough).length;
+  console.log(`\n${n} of ${log.governors.length} governors have a Top 3. Wrote ${TOP3_OUT}`);
 }
 
 // Everyone whose Top 3 card says not enough yet, with what the site knows about them.
@@ -150,6 +187,7 @@ async function main(){
   const key=String(process.env.PULSE_KEY||'').trim().replace(/^['"]|['"]$/g,'');
   if(!key){console.log('No PULSE_KEY. Add it to .dev.vars (PULSE_KEY=...) and run again.');process.exit(1);}
   if(process.argv.includes('--federal'))return federal(key);
+  if(process.argv.includes('--top3'))return top3(key);
   const only=(()=>{const i=process.argv.indexOf('--state');return i>0?String(process.argv[i+1]||'').toUpperCase():null;})();
   const log={about:'What America\'s Political Pulse holds for each governor (read only; not used by any score). Written by npm run pulse:governors.',
     checked:new Date().toISOString().slice(0,10),since:SINCE,limits:{},usage:null,officials:{status:null,count:0,fields:[],error:null},governors:[]};
