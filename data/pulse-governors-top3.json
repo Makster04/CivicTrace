@@ -5,9 +5,9 @@
  "min": 15,
  "limits": {
   "x-ratelimit-limit-minute": "60",
-  "x-ratelimit-remaining-minute": "14",
+  "x-ratelimit-remaining-minute": "36",
   "x-ratelimit-limit-day": "10000",
-  "x-ratelimit-remaining-day": "8174"
+  "x-ratelimit-remaining-day": "8064"
  },
  "governors": [
   {
@@ -19,57 +19,61 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 414,
+   "read": 392,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 22,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 394,
+    "n": 372,
     "top": [
      [
       "economic",
-      139
+      137
      ],
      [
       "education",
-      75
+      59
      ],
      [
       "national-security",
-      42
+      41
      ]
     ]
    },
    "boilerplate": [],
    "oldest": "2026-03-16",
    "newest": "2026-12-07",
-   "n": 392,
+   "n": 372,
    "src": {
-    "press": 392
+    "press": 372
    },
    "enough": true,
    "top": [
     [
      "economic",
-     141
+     139
     ],
     [
      "education",
-     75
+     62
     ],
     [
      "national-security",
-     45
+     43
     ]
    ],
    "bySrc": {
     "economic": {
-     "press": 141
+     "press": 139
     },
     "education": {
-     "press": 75
+     "press": 62
     },
     "national-security": {
-     "press": 45
+     "press": 43
     }
    },
    "subs": {
@@ -80,7 +84,7 @@
      ],
      [
       "Farming",
-      67
+      65
      ],
      [
       "Small business",
@@ -151,23 +155,27 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 141,
+   "read": 129,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 12,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 136,
+    "n": 125,
     "top": [
      [
       "economic",
       54
      ],
      [
-      "education",
-      22
-     ],
-     [
       "healthcare",
       20
+     ],
+     [
+      "infrastructure",
+      14
      ]
     ]
    },
@@ -195,9 +203,9 @@
    ],
    "oldest": "2026-06-23",
    "newest": "2026-12-04",
-   "n": 136,
+   "n": 125,
    "src": {
-    "press": 136
+    "press": 125
    },
    "enough": true,
    "top": [
@@ -206,23 +214,23 @@
      53
     ],
     [
-     "education",
-     23
-    ],
-    [
      "healthcare",
      20
+    ],
+    [
+     "infrastructure",
+     15
     ]
    ],
    "bySrc": {
     "economic": {
      "press": 53
     },
-    "education": {
-     "press": 23
-    },
     "healthcare": {
      "press": 20
+    },
+    "infrastructure": {
+     "press": 15
     }
    },
    "subs": {
@@ -273,23 +281,6 @@
       "url": "https://kentucky.gov/Pages/Activity-stream.aspx?n=GovernorBeshear&prId=2904"
      }
     ],
-    "education": [
-     {
-      "date": "2026-12-04",
-      "title": "Gov. Beshear Makes Appointments to Kentucky Boards and Commissions",
-      "url": "https://kentucky.gov/Pages/Activity-stream.aspx?n=GovernorBeshear&prId=2912"
-     },
-     {
-      "date": "2026-11-20",
-      "title": "Gov. Beshear Makes Appointments to Kentucky Boards and Commissions",
-      "url": "https://kentucky.gov/Pages/Activity-stream.aspx?n=GovernorBeshear&prId=2905"
-     },
-     {
-      "date": "2026-11-17",
-      "title": "Our Students Can't Wait",
-      "url": "https://kentucky.gov/Pages/Activity-stream.aspx?n=LieutenantGovernor&prId=65"
-     }
-    ],
     "healthcare": [
      {
       "date": "2026-11-12",
@@ -306,6 +297,23 @@
       "title": "Gov. Beshear: Second Round of Medical Debt Relief Complete, $153 Million Erased for 67,000 Kentuckians",
       "url": "https://kentucky.gov/Pages/Activity-stream.aspx?n=GovernorBeshear&prId=2895"
      }
+    ],
+    "infrastructure": [
+     {
+      "date": "2026-12-03",
+      "title": "Gov. Beshear Provides Team Kentucky Update",
+      "url": "https://kentucky.gov/Pages/Activity-stream.aspx?n=GovernorBeshear&prId=2909"
+     },
+     {
+      "date": "2026-11-24",
+      "title": "Team Kentucky To Open New Lanes on I-75 in Lexington Ahead of Thanksgiving Travel",
+      "url": "https://kentucky.gov/Pages/Activity-stream.aspx?n=GovernorBeshear&prId=2907"
+     },
+     {
+      "date": "2026-10-27",
+      "title": "Gov. Beshear: Kentucky Receives Approval for SBA Disaster Declaration for Counties Affected by June 2026 Storms",
+      "url": "https://kentucky.gov/Pages/Activity-stream.aspx?n=GovernorBeshear&prId=2891"
+     }
     ]
    }
   },
@@ -318,15 +326,19 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 26,
+   "read": 20,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 6,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 22,
+    "n": 16,
     "top": [
      [
       "education",
-      11
+      5
      ],
      [
       "infrastructure",
@@ -341,15 +353,15 @@
    "boilerplate": [],
    "oldest": "2026-02-25",
    "newest": "2026-11-03",
-   "n": 22,
+   "n": 16,
    "src": {
-    "press": 22
+    "press": 16
    },
    "enough": true,
    "top": [
     [
      "education",
-     11
+     5
     ],
     [
      "infrastructure",
@@ -362,7 +374,7 @@
    ],
    "bySrc": {
     "education": {
-     "press": 11
+     "press": 5
     },
     "infrastructure": {
      "press": 4
@@ -377,19 +389,19 @@
    "examples": {
     "education": [
      {
-      "date": "2026-10-30",
-      "title": "Gov. Lee Appoints Interim Commissioner at Tennessee Department of Correction",
-      "url": "https://www.tn.gov/governor/news/2026/10/30/gov--lee-appoints-interim-commissioner-at-tennessee-department-of-correction.html"
-     },
-     {
       "date": "2026-10-28",
       "title": "Gov. Lee Announces Tennessee’s Pursuit of United States Space Academy",
       "url": "https://www.tn.gov/governor/news/2026/10/28/gov--lee-announces-tennessee-s-pursuit-of-united-states-space-academy.html"
      },
      {
-      "date": "2026-09-15",
-      "title": "Gov. Lee Announces Key Judicial Appointments",
-      "url": "https://www.tn.gov/governor/news/2026/9/15/gov--lee-announces-key-judicial-appointments.html"
+      "date": "2026-05-12",
+      "title": "Gov. Lee Announces Leadership Transition in the Governor’s Office",
+      "url": "https://www.tn.gov/governor/news/2026/5/12/gov--lee-announces-leadership-transition-in-the-governor-s-office.html"
+     },
+     {
+      "date": "2026-05-07",
+      "title": "PHOTOS: Gov. Lee Signs Expansion of Education Freedom Scholarship Program",
+      "url": "https://www.tn.gov/governor/news/2026/5/7/photos--gov--lee-signs-expansion-of-education-freedom-scholarship-program.html"
      }
     ],
     "infrastructure": [
@@ -437,77 +449,64 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 66,
+   "read": 51,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 15,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 66,
+    "n": 51,
     "top": [
-     [
-      "education",
-      24
-     ],
      [
       "infrastructure",
       11
      ],
      [
+      "education",
+      10
+     ],
+     [
       "environmental",
-      8
+      7
      ]
     ]
    },
    "boilerplate": [],
    "oldest": "2026-04-28",
-   "newest": "2026-12-04",
-   "n": 66,
+   "newest": "2026-12-02",
+   "n": 51,
    "src": {
-    "press": 66
+    "press": 51
    },
    "enough": true,
    "top": [
-    [
-     "education",
-     23
-    ],
     [
      "infrastructure",
      11
     ],
     [
+     "education",
+     9
+    ],
+    [
      "environmental",
-     8
+     7
     ]
    ],
    "bySrc": {
-    "education": {
-     "press": 23
-    },
     "infrastructure": {
      "press": 11
     },
+    "education": {
+     "press": 9
+    },
     "environmental": {
-     "press": 8
+     "press": 7
     }
    },
    "examples": {
-    "education": [
-     {
-      "date": "2026-12-04",
-      "title": "Governor Ferguson appoints Anthony Jones as Kitsap County Superior Court Judge",
-      "url": "https://governor.wa.gov/news/2026/governor-ferguson-appoints-anthony-jones-kitsap-county-superior-court-judge"
-     },
-     {
-      "date": "2026-12-03",
-      "title": "Governor Ferguson appoints Judge Gloria Ochoa to Spokane County Superior Court",
-      "url": "https://governor.wa.gov/news/2026/governor-ferguson-appoints-judge-gloria-ochoa-spokane-county-superior-court"
-     },
-     {
-      "date": "2026-12-01",
-      "title": "Governor Ferguson appoints Michaela Doelman to serve as Department of Enterprise Services director",
-      "url": "https://governor.wa.gov/news/2026/governor-ferguson-appoints-michaela-doelman-serve-department-enterprise-services-director"
-     }
-    ],
     "infrastructure": [
      {
       "date": "2026-12-02",
@@ -523,6 +522,23 @@
       "date": "2026-09-28",
       "title": "Governor Ferguson requests federal Major Disaster Declaration in four counties, additional state-level action",
       "url": "https://governor.wa.gov/news/2026/governor-ferguson-requests-federal-major-disaster-declaration-four-counties-additional-state-level"
+     }
+    ],
+    "education": [
+     {
+      "date": "2026-11-23",
+      "title": "Governor Ferguson: Washington seeking to host proposed U.S. Space Academy",
+      "url": "https://governor.wa.gov/news/2026/governor-ferguson-washington-seeking-host-proposed-us-space-academy"
+     },
+     {
+      "date": "2026-11-09",
+      "title": "Governor Ferguson chooses Jimi Hendrix for Washington’s U.S. Mint Innovation Coin",
+      "url": "https://governor.wa.gov/news/2026/governor-ferguson-chooses-jimi-hendrix-washingtons-us-mint-innovation-coin"
+     },
+     {
+      "date": "2026-10-26",
+      "title": "Governor Ferguson celebrates Outstanding Leadership Award recipients",
+      "url": "https://governor.wa.gov/news/2026/governor-ferguson-celebrates-outstanding-leadership-award-recipients"
      }
     ],
     "environmental": [
@@ -553,19 +569,23 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 51,
+   "read": 44,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 7,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 42,
+    "n": 35,
     "top": [
      [
-      "education",
-      13
+      "economic",
+      11
      ],
      [
-      "economic",
-      12
+      "education",
+      8
      ],
      [
       "infrastructure",
@@ -575,20 +595,20 @@
    },
    "boilerplate": [],
    "oldest": "2026-05-21",
-   "newest": "2026-11-25",
-   "n": 41,
+   "newest": "2026-11-24",
+   "n": 34,
    "src": {
-    "press": 41
+    "press": 34
    },
    "enough": true,
    "top": [
     [
-     "education",
-     13
+     "economic",
+     11
     ],
     [
-     "economic",
-     12
+     "education",
+     8
     ],
     [
      "infrastructure",
@@ -596,11 +616,11 @@
     ]
    ],
    "bySrc": {
-    "education": {
-     "press": 13
-    },
     "economic": {
-     "press": 12
+     "press": 11
+    },
+    "education": {
+     "press": 8
     },
     "infrastructure": {
      "press": 5
@@ -609,12 +629,12 @@
    "subs": {
     "economic": [
      [
-      "Farming",
+      "Jobs and wages",
       4
      ],
      [
-      "Jobs and wages",
-      4
+      "Farming",
+      3
      ],
      [
       "Taxes",
@@ -623,29 +643,7 @@
     ]
    },
    "examples": {
-    "education": [
-     {
-      "date": "2026-11-25",
-      "title": "Gov. Little announces interim director appointments",
-      "url": "https://gov.idaho.gov/pressrelease/gov-little-announces-interim-director-appointments/"
-     },
-     {
-      "date": "2026-11-18",
-      "title": "Governor’s College Athletics Working Group submits recommendations to keep Idaho universities competitive",
-      "url": "https://gov.idaho.gov/pressrelease/governors-college-athletics-working-group-submits-recommendations-to-keep-idaho-universities-competitive/"
-     },
-     {
-      "date": "2026-11-13",
-      "title": "Gov. Little announces judicial appointments",
-      "url": "https://gov.idaho.gov/pressrelease/gov-little-announces-judicial-appointments/"
-     }
-    ],
     "economic": [
-     {
-      "date": "2026-11-13",
-      "title": "Kimberly Royer appointed to Idaho House of Representatives",
-      "url": "https://gov.idaho.gov/pressrelease/kimberly-royer-appointed-to-idaho-house-of-representatives/"
-     },
      {
       "date": "2026-11-03",
       "title": "Idaho remains one of the nation’s youngest states as household incomes continue to rise",
@@ -655,6 +653,28 @@
       "date": "2026-10-30",
       "title": "Idaho breaks record with $254 million in grocery tax refunds, delivering affordability boost for families, seniors",
       "url": "https://gov.idaho.gov/pressrelease/idaho-breaks-record-with-254-million-in-grocery-tax-refunds-delivering-affordability-boost-for-families-seniors/"
+     },
+     {
+      "date": "2026-10-09",
+      "title": "Gov. Little signs executive order to cut red tape for Idaho farmers and ranchers during harvest",
+      "url": "https://gov.idaho.gov/pressrelease/gov-little-signs-executive-order-to-cut-red-tape-for-idaho-farmers-and-ranchers-during-harvest/"
+     }
+    ],
+    "education": [
+     {
+      "date": "2026-11-18",
+      "title": "Governor’s College Athletics Working Group submits recommendations to keep Idaho universities competitive",
+      "url": "https://gov.idaho.gov/pressrelease/governors-college-athletics-working-group-submits-recommendations-to-keep-idaho-universities-competitive/"
+     },
+     {
+      "date": "2026-11-13",
+      "title": "Gov. Little proclaims Nov. 13-15 College GameDay Weekend in Idaho",
+      "url": "https://gov.idaho.gov/pressrelease/gov-little-proclaims-nov-13-15-college-gameday-weekend-in-idaho/"
+     },
+     {
+      "date": "2026-08-28",
+      "title": "Gov. Little announces changes in his administration",
+      "url": "https://gov.idaho.gov/pressrelease/gov-little-announces-changes-in-his-administration-2/"
      }
     ],
     "infrastructure": [
@@ -685,11 +705,15 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 71,
+   "read": 53,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 18,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 69,
+    "n": 51,
     "top": [
      [
       "economic",
@@ -697,7 +721,7 @@
      ],
      [
       "education",
-      25
+      7
      ],
      [
       "governance",
@@ -708,14 +732,14 @@
    "boilerplate": [
     [
      "atlanta – governor brian p.",
-     49
+     34
     ]
    ],
    "oldest": "2026-06-02",
-   "newest": "2026-12-03",
-   "n": 69,
+   "newest": "2026-12-01",
+   "n": 51,
    "src": {
-    "press": 69
+    "press": 51
    },
    "enough": true,
    "top": [
@@ -725,7 +749,7 @@
     ],
     [
      "education",
-     25
+     7
     ],
     [
      "governance",
@@ -737,7 +761,7 @@
      "press": 35
     },
     "education": {
-     "press": 25
+     "press": 7
     },
     "governance": {
      "press": 4
@@ -779,19 +803,19 @@
     ],
     "education": [
      {
-      "date": "2026-12-03",
-      "title": "Gov. Kemp Announces Appointments to Superior Courts, State Court, and District Attorneys",
-      "url": "https://gov.georgia.gov/press-releases/2026-12-03/gov-kemp-announces-appointments-superior-courts-state-court-and-district"
+      "date": "2026-11-09",
+      "title": "Gov. Kemp Announces New Stone Mountain Authority CEO",
+      "url": "https://gov.georgia.gov/press-releases/2026-11-09/gov-kemp-announces-new-stone-mountain-authority-ceo"
      },
      {
-      "date": "2026-11-13",
-      "title": "Gov. Kemp Announces 182 Appointments and Reappointments to Boards, Authorities, and Commissions",
-      "url": "https://gov.georgia.gov/press-releases/2026-11-13/gov-kemp-announces-182-appointments-and-reappointments-boards-authorities"
+      "date": "2026-10-21",
+      "title": "Gov. Kemp: Blue Bird Invests $300 Million in Peach County",
+      "url": "https://gov.georgia.gov/press-releases/2026-10-21/gov-kemp-blue-bird-invests-300-million-peach-county"
      },
      {
-      "date": "2026-11-13",
-      "title": "Gov. Kemp Announces Appointments to Cobb State Court",
-      "url": "https://gov.georgia.gov/press-releases/2026-11-13/gov-kemp-announces-appointments-cobb-state-court"
+      "date": "2026-09-29",
+      "title": "Top State for Talent Award Winners Announced at Governor’s Workforce Summit",
+      "url": "https://gov.georgia.gov/press-releases/2026-09-29/top-state-talent-award-winners-announced-governors-workforce-summit"
      }
     ],
     "governance": [
@@ -825,6 +849,10 @@
    "read": 0,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 0,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
     "n": 0,
     "top": []
@@ -847,69 +875,73 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 412,
+   "read": 361,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 51,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 397,
+    "n": 346,
     "top": [
-     [
-      "education",
-      97
-     ],
      [
       "infrastructure",
       53
      ],
      [
-      "economic",
-      49
+      "education",
+      51
+     ],
+     [
+      "environmental",
+      48
      ]
     ]
    },
    "boilerplate": [
     [
      "governor gavin newsom",
-     287
+     284
     ]
    ],
    "oldest": "2026-06-16",
    "newest": "2026-12-04",
-   "n": 396,
+   "n": 345,
    "src": {
-    "press": 396
+    "press": 345
    },
    "enough": true,
    "top": [
-    [
-     "education",
-     96
-    ],
     [
      "infrastructure",
      54
     ],
     [
-     "economic",
+     "education",
      50
+    ],
+    [
+     "economic",
+     49
     ]
    ],
    "bySrc": {
-    "education": {
-     "press": 96
-    },
     "infrastructure": {
      "press": 54
     },
-    "economic": {
+    "education": {
      "press": 50
+    },
+    "economic": {
+     "press": 49
     }
    },
    "subs": {
     "economic": [
      [
       "Jobs and wages",
-      43
+      42
      ],
      [
       "Small business",
@@ -922,23 +954,6 @@
     ]
    },
    "examples": {
-    "education": [
-     {
-      "date": "2026-12-03",
-      "title": "Governor Newsom announces appointments 12.3.2026",
-      "url": "https://www.gov.ca.gov/2026/12/03/governor-newsom-announces-appointments-12-3-2026/"
-     },
-     {
-      "date": "2026-12-03",
-      "title": "Governor Newsom nominates former Senate Leader and Mayor Darrell Steinberg to California Supreme Court",
-      "url": "https://www.gov.ca.gov/2026/12/03/governor-newsom-nominates-former-senate-leader-and-mayor-darrell-steinberg-to-california-supreme-court/"
-     },
-     {
-      "date": "2026-12-01",
-      "title": "Governor Newsom announces appointments 12.1.2026",
-      "url": "https://www.gov.ca.gov/2026/12/01/governor-newsom-announces-appointments-12-1-2026/"
-     }
-    ],
     "infrastructure": [
      {
       "date": "2026-12-04",
@@ -954,6 +969,23 @@
       "date": "2026-11-24",
       "title": "Governor Newsom readies flood-fighting crews and supplies for Thanksgiving week storm and king tides",
       "url": "https://www.gov.ca.gov/2026/11/24/governor-newsom-readies-flood-fighting-crews-and-supplies-for-thanksgiving-week-storm-and-king-tides/"
+     }
+    ],
+    "education": [
+     {
+      "date": "2026-11-29",
+      "title": "Governor, First Partner issue statement on the passing of Lenny Mendonca",
+      "url": "https://www.gov.ca.gov/2026/11/29/governor-first-partner-issue-statement-on-the-passing-of-lenny-mendonca/"
+     },
+     {
+      "date": "2026-11-19",
+      "title": "Claim your cash: Millions in CalKIDS scholarships available for community college students",
+      "url": "https://www.gov.ca.gov/2026/11/19/claim-your-cash-millions-in-calkids-scholarships-available-for-community-college-students/"
+     },
+     {
+      "date": "2026-11-18",
+      "title": "First Partner Siebel Newsom hosts California Love, California Strong community event celebrating California agriculture and farming communities",
+      "url": "https://www.gov.ca.gov/2026/11/18/first-partner-siebel-newsom-hosts-california-love-california-strong-community-event-celebrating-california-agriculture-and-farming-communities/"
      }
     ],
     "economic": [
@@ -984,57 +1016,61 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 270,
+   "read": 191,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 79,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 261,
+    "n": 182,
     "top": [
      [
-      "education",
-      100
+      "infrastructure",
+      51
      ],
      [
-      "infrastructure",
-      55
+      "education",
+      35
      ],
      [
       "economic",
-      38
+      33
      ]
     ]
    },
    "boilerplate": [],
-   "oldest": "2025-07-01",
+   "oldest": "2025-07-04",
    "newest": "2026-12-03",
-   "n": 260,
+   "n": 181,
    "src": {
-    "press": 260
+    "press": 181
    },
    "enough": true,
    "top": [
     [
-     "education",
-     100
+     "infrastructure",
+     51
     ],
     [
-     "infrastructure",
-     55
+     "education",
+     35
     ],
     [
      "economic",
-     40
+     35
     ]
    ],
    "bySrc": {
-    "education": {
-     "press": 100
-    },
     "infrastructure": {
-     "press": 55
+     "press": 51
+    },
+    "education": {
+     "press": 35
     },
     "economic": {
-     "press": 40
+     "press": 35
     }
    },
    "subs": {
@@ -1048,29 +1084,12 @@
       6
      ],
      [
-      "Social Security",
-      6
+      "Taxes",
+      4
      ]
     ]
    },
    "examples": {
-    "education": [
-     {
-      "date": "2026-11-13",
-      "title": "Governor Abbott Announces Over $2.2 Million Job Training Grant To Tarrant County College",
-      "url": "https://gov.texas.gov/news/post/governor-abbott-announces-over-2.2-million-job-training-grant-to-tarrant-county-college"
-     },
-     {
-      "date": "2026-11-12",
-      "title": "Governor Abbott Announces Texas Semiconductor Innovation Fund Grant To Texas Tech University",
-      "url": "https://gov.texas.gov/news/post/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-texas-tech-university-11-12"
-     },
-     {
-      "date": "2026-10-30",
-      "title": "Governor Abbott Announces Latest Slate Of Appointments",
-      "url": "https://gov.texas.gov/news/post/governor-abbott-announces-latest-slate-of-appointments-10-30"
-     }
-    ],
     "infrastructure": [
      {
       "date": "2026-12-03",
@@ -1086,6 +1105,23 @@
       "date": "2026-11-17",
       "title": "Governor Abbott Announces SBA Assistance Following El Paso County Flooding",
       "url": "https://gov.texas.gov/news/post/governor-abbott-announces-sba-assistance-following-el-paso-county-flooding"
+     }
+    ],
+    "education": [
+     {
+      "date": "2026-11-13",
+      "title": "Governor Abbott Announces Over $2.2 Million Job Training Grant To Tarrant County College",
+      "url": "https://gov.texas.gov/news/post/governor-abbott-announces-over-2.2-million-job-training-grant-to-tarrant-county-college"
+     },
+     {
+      "date": "2026-11-12",
+      "title": "Governor Abbott Announces Texas Semiconductor Innovation Fund Grant To Texas Tech University",
+      "url": "https://gov.texas.gov/news/post/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-texas-tech-university-11-12"
+     },
+     {
+      "date": "2026-10-29",
+      "title": "Governor Abbott Announces Over $1.7 Million In Job Training Grants To Houston And Rio Grande Valley Areas",
+      "url": "https://gov.texas.gov/news/post/governor-abbott-announces-over-1.7-million-in-job-training-grants-to-houston-and-rio-grande-valley-areas"
      }
     ],
     "economic": [
@@ -1116,11 +1152,15 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 144,
+   "read": 136,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 8,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 128,
+    "n": 124,
     "top": [
      [
       "economic",
@@ -1128,7 +1168,7 @@
      ],
      [
       "education",
-      26
+      25
      ],
      [
       "infrastructure",
@@ -1139,9 +1179,9 @@
    "boilerplate": [],
    "oldest": "2026-06-04",
    "newest": "2026-12-03",
-   "n": 128,
+   "n": 124,
    "src": {
-    "press": 128
+    "press": 124
    },
    "enough": true,
    "top": [
@@ -1151,7 +1191,7 @@
     ],
     [
      "education",
-     27
+     26
     ],
     [
      "infrastructure",
@@ -1163,7 +1203,7 @@
      "press": 49
     },
     "education": {
-     "press": 27
+     "press": 26
     },
     "infrastructure": {
      "press": 15
@@ -1248,19 +1288,23 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 115,
+   "read": 96,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 19,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 115,
+    "n": 96,
     "top": [
      [
-      "education",
-      40
+      "economic",
+      29
      ],
      [
-      "economic",
-      30
+      "education",
+      21
      ],
      [
       "infrastructure",
@@ -1271,36 +1315,36 @@
    "boilerplate": [
     [
      "contact: press@michigan.gov",
-     112
+     94
     ],
     [
      "the web browser you are currently using is unsupported, and some features of this site may not work as intended.",
-     110
+     91
     ],
     [
      "please update to a modern browser such as chrome, firefox or edge to experience all features michigan.gov has to offer.",
-     110
+     91
     ],
     [
      "for immediate release",
-     105
+     89
     ]
    ],
    "oldest": "2026-06-12",
-   "newest": "2026-12-03",
-   "n": 115,
+   "newest": "2026-11-24",
+   "n": 96,
    "src": {
-    "press": 115
+    "press": 96
    },
    "enough": true,
    "top": [
     [
-     "education",
-     40
+     "economic",
+     29
     ],
     [
-     "economic",
-     30
+     "education",
+     21
     ],
     [
      "infrastructure",
@@ -1308,11 +1352,11 @@
     ]
    ],
    "bySrc": {
-    "education": {
-     "press": 40
-    },
     "economic": {
-     "press": 30
+     "press": 29
+    },
+    "education": {
+     "press": 21
     },
     "infrastructure": {
      "press": 10
@@ -1335,29 +1379,7 @@
     ]
    },
    "examples": {
-    "education": [
-     {
-      "date": "2026-12-03",
-      "title": "Governor Whitmer Makes Appointments to Boards and Commissions",
-      "url": "https://www.michigan.gov/whitmer/news/press-releases/2026/12/03/governor-whitmer-makes-appointments-to-boards-and-commissions"
-     },
-     {
-      "date": "2026-11-24",
-      "title": "Gov. Whitmer Makes Appointment to the Bench",
-      "url": "https://www.michigan.gov/whitmer/news/press-releases/2026/11/24/whitmer-makes-appointment-to-the-bench"
-     },
-     {
-      "date": "2026-11-23",
-      "title": "Governor Whitmer Lowers Flags to Honor Former State Representative John Reilly",
-      "url": "https://www.michigan.gov/whitmer/news/press-releases/2026/11/23/governor-whitmer-lowers-flags-to-honor-former-state-representative-john-reilly"
-     }
-    ],
     "economic": [
-     {
-      "date": "2026-11-24",
-      "title": "Gov. Whitmer Makes Appointment to the Bench",
-      "url": "https://www.michigan.gov/whitmer/news/press-releases/2026/11/24/whitmer-makes-appointment-to-the-bench"
-     },
      {
       "date": "2026-11-16",
       "title": "Gov. Whitmer Concludes Final Investment Mission, Strengthening Global Partnerships and Showcasing Michigan Tourism in Germany",
@@ -1367,6 +1389,28 @@
       "date": "2026-11-12",
       "title": "Gov. Whitmer Leads Investment Mission to Germany to Strengthen Economic Partnerships, Attract New Investment",
       "url": "https://www.michigan.gov/whitmer/news/press-releases/2026/11/12/whitmer-leads-investment-mission-to-germany-strengthen-economic-partnerships"
+     },
+     {
+      "date": "2026-10-15",
+      "title": "Gov. Whitmer Announces Launch of Space Innovation Hub to Cement Michigan as National Leader in Space Economy",
+      "url": "https://www.michigan.gov/whitmer/news/press-releases/2026/10/15/whitmer-announces-launch-of-space-innovation-hub-to-cement-michigan-as-leader-in-space-economy"
+     }
+    ],
+    "education": [
+     {
+      "date": "2026-11-23",
+      "title": "Governor Whitmer Lowers Flags to Honor Former State Representative John Reilly",
+      "url": "https://www.michigan.gov/whitmer/news/press-releases/2026/11/23/governor-whitmer-lowers-flags-to-honor-former-state-representative-john-reilly"
+     },
+     {
+      "date": "2026-11-17",
+      "title": "Michigan Public School Pension System Fully Funded Ahead of Schedule, Unlocking $3.2 Billion Annually for Michigan Schools",
+      "url": "https://www.michigan.gov/whitmer/news/press-releases/2026/11/17/michigan-public-school-pension-system-funded-ahead-of-schedule-unlocking-3-billion-annually"
+     },
+     {
+      "date": "2026-11-04",
+      "title": "Gov. Whitmer Lowers Flags to Honor Former State Representative and Livonia Mayor Jack Kirksey",
+      "url": "https://www.michigan.gov/whitmer/news/press-releases/2026/11/04/whitmer-lowers-flags-to-honor-former-state-representative-and-livonia-mayor-jack-kirksey"
      }
     ],
     "infrastructure": [
@@ -1397,11 +1441,15 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 98,
+   "read": 96,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 2,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 85,
+    "n": 84,
     "top": [
      [
       "economic",
@@ -1425,9 +1473,9 @@
    ],
    "oldest": "2026-04-28",
    "newest": "2026-11-30",
-   "n": 85,
+   "n": 84,
    "src": {
-    "press": 85
+    "press": 84
    },
    "enough": true,
    "top": [
@@ -1533,6 +1581,10 @@
    "read": 0,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 0,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
     "n": 0,
     "top": []
@@ -1558,6 +1610,10 @@
    "read": 155,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 0,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
     "n": 134,
     "top": [
@@ -1690,6 +1746,10 @@
    "read": 3,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 0,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
     "n": 3,
     "top": []
@@ -1717,6 +1777,10 @@
    "read": 95,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 0,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
     "n": 92,
     "top": [
@@ -1851,11 +1915,15 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 114,
+   "read": 109,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 5,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 101,
+    "n": 96,
     "top": [
      [
       "infrastructure",
@@ -1863,25 +1931,25 @@
      ],
      [
       "economic",
-      22
+      21
      ],
      [
       "education",
-      21
+      18
      ]
     ]
    },
    "boilerplate": [
     [
      "laura strimple, (402) 580-9495",
-     109
+     104
     ]
    ],
    "oldest": "2026-06-10",
    "newest": "2026-12-05",
-   "n": 100,
+   "n": 95,
    "src": {
-    "press": 100
+    "press": 95
    },
    "enough": true,
    "top": [
@@ -1891,11 +1959,11 @@
     ],
     [
      "economic",
-     23
+     22
     ],
     [
      "education",
-     21
+     18
     ]
    ],
    "bySrc": {
@@ -1903,10 +1971,10 @@
      "press": 26
     },
     "economic": {
-     "press": 23
+     "press": 22
     },
     "education": {
-     "press": 21
+     "press": 18
     }
    },
    "subs": {
@@ -1988,15 +2056,19 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 66,
+   "read": 64,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 2,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 58,
+    "n": 56,
     "top": [
      [
       "healthcare",
-      11
+      10
      ],
      [
       "infrastructure",
@@ -2011,15 +2083,15 @@
    "boilerplate": [],
    "oldest": "2026-05-09",
    "newest": "2026-11-19",
-   "n": 58,
+   "n": 56,
    "src": {
-    "press": 58
+    "press": 56
    },
    "enough": true,
    "top": [
     [
      "healthcare",
-     11
+     10
     ],
     [
      "infrastructure",
@@ -2032,7 +2104,7 @@
    ],
    "bySrc": {
     "healthcare": {
-     "press": 11
+     "press": 10
     },
     "infrastructure": {
      "press": 10
@@ -2045,7 +2117,7 @@
     "healthcare": [
      [
       "Hospitals",
-      5
+      4
      ],
      [
       "Mental health",
@@ -2076,9 +2148,9 @@
       "url": "https://gov.nv.gov/press-releases/governor-lombardo-celebrates-opening-of-new-desert-regional-center-facilities2/"
      },
      {
-      "date": "2026-08-20",
-      "title": "Governor Lombardo Appoints Mike Neubecker to Las Vegas Stadium Authority Board",
-      "url": "https://gov.nv.gov/press-releases/governor-lombardo-appoints-mike-neubecker-to-las-vegas-stadium-authority-board/"
+      "date": "2026-08-06",
+      "title": "Nevada Announces Another $27 Million in Awards to Improve Rural Health Care",
+      "url": "https://gov.nv.gov/press-releases/nevada-announces-another-$27-million-in-awards-to-improve-rural-health-care/"
      }
     ],
     "infrastructure": [
@@ -2126,19 +2198,23 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 85,
+   "read": 81,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 4,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 80,
+    "n": 77,
     "top": [
      [
       "infrastructure",
-      32
+      31
      ],
      [
       "education",
-      18
+      16
      ],
      [
       "healthcare",
@@ -2149,47 +2225,43 @@
    "boilerplate": [
     [
      "ka moku ʻāina o hawaiʻi",
-     70
+     66
     ],
     [
      "for immediate release",
-     49
-    ],
-    [
-     "office of the governor – news release – gov.",
-     18
+     47
     ]
    ],
    "oldest": "2026-06-04",
    "newest": "2026-12-04",
-   "n": 80,
+   "n": 76,
    "src": {
-    "press": 80
+    "press": 76
    },
    "enough": true,
    "top": [
     [
      "infrastructure",
-     34
+     33
     ],
     [
      "education",
-     18
+     16
     ],
     [
      "healthcare",
-     11
+     10
     ]
    ],
    "bySrc": {
     "infrastructure": {
-     "press": 34
+     "press": 33
     },
     "education": {
-     "press": 18
+     "press": 16
     },
     "healthcare": {
-     "press": 11
+     "press": 10
     }
    },
    "subs": {
@@ -2199,11 +2271,11 @@
       5
      ],
      [
-      "Medicaid",
-      4
+      "Hospitals",
+      3
      ],
      [
-      "ACA and premiums",
+      "Medicaid",
       3
      ]
     ]
@@ -2238,9 +2310,9 @@
       "url": "https://governor.hawaii.gov/newsroom/office-of-the-governor-flag-order-gov-green-orders-flags-lowered-to-honor-the-life-and-service-of-patricia-saiki/"
      },
      {
-      "date": "2026-09-29",
-      "title": "Office of the Governor – News Release – Gov. Green Announces Appointments to Land Use Commission, Hawaiʻi Teacher Standards Board",
-      "url": "https://governor.hawaii.gov/newsroom/office-of-the-governor-news-release-gov-green-announces-appointments-to-land-use-commission-hawai%ca%bbi-teacher-standards-board/"
+      "date": "2026-09-23",
+      "title": "Office of the Governor – News Release – Closure of Some State and County Offices, Public Schools, UH for TS Nolo",
+      "url": "https://governor.hawaii.gov/newsroom/office-of-the-governor-news-release-closure-of-some-state-and-county-offices-public-schools-uh-for-ts-nolo/"
      }
     ],
     "healthcare": [
@@ -2250,14 +2322,14 @@
       "url": "https://governor.hawaii.gov/newsroom/office-of-the-governor-news-release-gov-green-announces-second-term-executive-team-led-by-chief-of-staff-brooke-wilson/"
      },
      {
-      "date": "2026-12-03",
-      "title": "Office of the Governor – News Release – Gov. Green Announces Second-Term Deputy Appointments",
-      "url": "https://governor.hawaii.gov/main/office-of-the-governor-news-release-gov-green-announces-second-term-deputy-appointments/"
-     },
-     {
       "date": "2026-11-20",
       "title": "Office of the Governor – News Release – Gov. Green Advances Mental Health Priorities, Shares Leadership Experience at Governors’ Gatherings",
       "url": "https://governor.hawaii.gov/main/office-of-the-governor-news-release-gov-green-advances-mental-health-priorities-shares-leadership-experience-at-governors-gatherings/"
+     },
+     {
+      "date": "2026-11-14",
+      "title": "Office of the Governor – News Release – Gov. Green to Travel to New Mexico and Utah for Conferences",
+      "url": "https://governor.hawaii.gov/newsroom/office-of-the-governor-news-release-gov-green-to-travel-to-new-mexico-and-utah-for-conferences/"
      }
     ]
    }
@@ -2271,11 +2343,15 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 122,
+   "read": 121,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 1,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 117,
+    "n": 116,
     "top": [
      [
       "economic",
@@ -2307,9 +2383,9 @@
    ],
    "oldest": "2026-06-17",
    "newest": "2026-12-03",
-   "n": 117,
+   "n": 116,
    "src": {
-    "press": 117
+    "press": 116
    },
    "enough": true,
    "top": [
@@ -2416,11 +2492,15 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 181,
+   "read": 172,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 9,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 171,
+    "n": 162,
     "top": [
      [
       "economic",
@@ -2428,7 +2508,7 @@
      ],
      [
       "education",
-      33
+      26
      ],
      [
       "infrastructure",
@@ -2439,9 +2519,9 @@
    "boilerplate": [],
    "oldest": "2026-06-16",
    "newest": "2026-12-03",
-   "n": 171,
+   "n": 162,
    "src": {
-    "press": 171
+    "press": 162
    },
    "enough": true,
    "top": [
@@ -2451,7 +2531,7 @@
     ],
     [
      "education",
-     34
+     26
     ],
     [
      "infrastructure",
@@ -2463,7 +2543,7 @@
      "press": 54
     },
     "education": {
-     "press": 34
+     "press": 26
     },
     "infrastructure": {
      "press": 25
@@ -2510,14 +2590,14 @@
       "url": "https://governor.nc.gov/news/press-releases/2026/11/29/governor-stein-responds-senate-bill-177"
      },
      {
-      "date": "2026-11-24",
-      "title": "Governor Stein Announces District Court Appointments",
-      "url": "https://governor.nc.gov/news/press-releases/2026/11/24/governor-stein-announces-district-court-appointments"
-     },
-     {
       "date": "2026-11-19",
       "title": "Governor Stein Signs Executive Order No. 42 Extending Task Force on Child Care and Early Education through 2027",
       "url": "https://governor.nc.gov/news/press-releases/2026/11/19/governor-stein-signs-executive-order-no-42-extending-task-force-child-care-and-early-education"
+     },
+     {
+      "date": "2026-11-18",
+      "title": "Governor Stein Recognizes 44 State Employees With Governor’s Awards for Excellence",
+      "url": "https://governor.nc.gov/news/press-releases/2026/11/18/governor-stein-recognizes-44-state-employees-governors-awards-excellence"
      }
     ],
     "infrastructure": [
@@ -2551,6 +2631,10 @@
    "read": 98,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 0,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
     "n": 82,
     "top": [
@@ -2680,19 +2764,23 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 42,
+   "read": 36,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 6,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 38,
+    "n": 33,
     "top": [
      [
       "economic",
-      16
+      14
      ],
      [
       "education",
-      13
+      10
      ],
      [
       "infrastructure",
@@ -2701,21 +2789,21 @@
     ]
    },
    "boilerplate": [],
-   "oldest": "2026-05-21",
+   "oldest": "2026-05-22",
    "newest": "2026-12-01",
-   "n": 37,
+   "n": 32,
    "src": {
-    "press": 37
+    "press": 32
    },
    "enough": true,
    "top": [
     [
      "economic",
-     16
+     14
     ],
     [
      "education",
-     11
+     8
     ],
     [
      "infrastructure",
@@ -2724,10 +2812,10 @@
    ],
    "bySrc": {
     "economic": {
-     "press": 16
+     "press": 14
     },
     "education": {
-     "press": 11
+     "press": 8
     },
     "infrastructure": {
      "press": 5
@@ -2774,14 +2862,14 @@
       "url": "https://azgovernor.gov/office-arizona-governor/news/2026/11/arizona-submits-application-nasa-host-us-space-academy"
      },
      {
-      "date": "2026-11-12",
-      "title": "Governor Katie Hobbs Announces Chief Of Staff Transition, Appoints Chief Legal Officer Kori Lorick as Chief of Staff",
-      "url": "https://azgovernor.gov/office-arizona-governor/news/2026/11/governor-katie-hobbs-announces-chief-staff-transition-appoints"
-     },
-     {
       "date": "2026-10-20",
       "title": "Governor Katie Hobbs Delivers Utility Assistance to Nearly 30,000 Arizona Families",
       "url": "https://azgovernor.gov/office-arizona-governor/news/2026/10/governor-katie-hobbs-delivers-utility-assistance-nearly-30000"
+     },
+     {
+      "date": "2026-10-09",
+      "title": "Governor Katie Hobbs Announces Statewide Effort to Secure United States Space Academy for Arizona",
+      "url": "https://azgovernor.gov/office-arizona-governor/news/2026/10/governor-katie-hobbs-announces-statewide-effort-secure-united"
      }
     ],
     "infrastructure": [
@@ -2812,19 +2900,23 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 84,
+   "read": 79,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 5,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 78,
+    "n": 73,
     "top": [
      [
       "education",
-      27
+      24
      ],
      [
       "economic",
-      15
+      14
      ],
      [
       "infrastructure",
@@ -2835,24 +2927,24 @@
    "boilerplate": [
     [
      "provided by the office of the governor of alabama | governor.alabama.gov",
-     84
+     79
     ]
    ],
    "oldest": "2026-06-04",
    "newest": "2026-12-04",
-   "n": 78,
+   "n": 73,
    "src": {
-    "press": 78
+    "press": 73
    },
    "enough": true,
    "top": [
     [
      "education",
-     27
+     24
     ],
     [
      "economic",
-     16
+     15
     ],
     [
      "infrastructure",
@@ -2861,10 +2953,10 @@
    ],
    "bySrc": {
     "education": {
-     "press": 27
+     "press": 24
     },
     "economic": {
-     "press": 16
+     "press": 15
     },
     "infrastructure": {
      "press": 13
@@ -2874,11 +2966,11 @@
     "economic": [
      [
       "Jobs and wages",
-      14
+      13
      ],
      [
       "Taxes",
-      5
+      4
      ],
      [
       "Farming",
@@ -2949,77 +3041,67 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 56,
+   "read": 47,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 9,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 47,
+    "n": 40,
     "top": [
      [
-      "education",
-      14
-     ],
-     [
       "infrastructure",
-      13
+      12
      ],
      [
-      "environmental",
-      6
+      "education",
+      10
+     ],
+     [
+      "healthcare",
+      5
      ]
     ]
    },
    "boilerplate": [],
    "oldest": "2026-05-13",
    "newest": "2026-12-03",
-   "n": 47,
+   "n": 40,
    "src": {
-    "press": 47
+    "press": 40
    },
    "enough": true,
    "top": [
     [
-     "education",
-     13
-    ],
-    [
      "infrastructure",
-     13
+     12
     ],
     [
-     "environmental",
-     6
+     "education",
+     9
+    ],
+    [
+     "healthcare",
+     5
     ]
    ],
    "bySrc": {
-    "education": {
-     "press": 13
-    },
     "infrastructure": {
-     "press": 13
+     "press": 12
     },
-    "environmental": {
-     "press": 6
+    "education": {
+     "press": 9
+    },
+    "healthcare": {
+     "press": 5
     }
    },
+   "subs": {
+    "healthcare": []
+   },
    "examples": {
-    "education": [
-     {
-      "date": "2026-11-24",
-      "title": "Governor, First Lady invite public to State Christmas Tree lighting ceremony, Christmas Kickoff on Sunday",
-      "url": "https://www.governor.nd.gov/news/governor-first-lady-invite-public-state-christmas-tree-lighting-ceremony-christmas-kickoff"
-     },
-     {
-      "date": "2026-10-20",
-      "title": "State leaders celebrate ribbon cutting for new North Dakota State Laboratory",
-      "url": "https://www.governor.nd.gov/news/state-leaders-celebrate-ribbon-cutting-new-north-dakota-state-laboratory"
-     },
-     {
-      "date": "2026-10-01",
-      "title": "Armstrong presents Rough Rider Award to ‘legendary’ wrestlers, coaches and twins Terry and Troy Steiner",
-      "url": "https://www.governor.nd.gov/news/armstrong-presents-rough-rider-award-legendary-wrestlers-coaches-and-twins-terry-and-troy"
-     }
-    ],
     "infrastructure": [
      {
       "date": "2026-12-02",
@@ -3037,21 +3119,38 @@
       "url": "https://www.governor.nd.gov/news/armstrong-lifts-statewide-drought-disaster-order-state-will-continue-reimburse-ongoing-water"
      }
     ],
-    "environmental": [
+    "education": [
      {
-      "date": "2026-09-15",
-      "title": "Armstrong welcomes EPA’s finalized rollback of burdensome Biden-era power plant regulations",
-      "url": "https://www.governor.nd.gov/news/armstrong-welcomes-epas-finalized-rollback-burdensome-biden-era-power-plant-regulations"
+      "date": "2026-11-24",
+      "title": "Governor, First Lady invite public to State Christmas Tree lighting ceremony, Christmas Kickoff on Sunday",
+      "url": "https://www.governor.nd.gov/news/governor-first-lady-invite-public-state-christmas-tree-lighting-ceremony-christmas-kickoff"
      },
      {
-      "date": "2026-07-04",
-      "title": "Armstrong, Strinden celebrate grand opening of Theodore Roosevelt Presidential Library in Medora",
-      "url": "https://www.governor.nd.gov/news/armstrong-strinden-celebrate-grand-opening-theodore-roosevelt-presidential-library-medora"
+      "date": "2026-10-20",
+      "title": "State leaders celebrate ribbon cutting for new North Dakota State Laboratory",
+      "url": "https://www.governor.nd.gov/news/state-leaders-celebrate-ribbon-cutting-new-north-dakota-state-laboratory"
      },
      {
-      "date": "2026-07-01",
-      "title": "Armstrong joins Trump, Burgum for dedication of T.R. Presidential Library, arriving by train in Medora",
-      "url": "https://www.governor.nd.gov/news/armstrong-joins-trump-burgum-dedication-tr-presidential-library-arriving-train-medora"
+      "date": "2026-10-01",
+      "title": "Armstrong presents Rough Rider Award to ‘legendary’ wrestlers, coaches and twins Terry and Troy Steiner",
+      "url": "https://www.governor.nd.gov/news/armstrong-presents-rough-rider-award-legendary-wrestlers-coaches-and-twins-terry-and-troy"
+     }
+    ],
+    "healthcare": [
+     {
+      "date": "2026-09-22",
+      "title": "Armstrong leads beam signing ceremony marking major milestone for new North Dakota State Hospital",
+      "url": "https://www.governor.nd.gov/news/armstrong-leads-beam-signing-ceremony-marking-major-milestone-new-north-dakota-state-hospital"
+     },
+     {
+      "date": "2026-09-04",
+      "title": "UPDATED: Armstrong signs bill banning synthetic kratom, restricting natural kratom to 21 and older",
+      "url": "https://www.governor.nd.gov/news/updated-armstrong-signs-bill-banning-synthetic-kratom-restricting-natural-kratom-21-and-older"
+     },
+     {
+      "date": "2026-09-02",
+      "title": "Armstrong reiterates call for kratom ban in State of the State Address to special session of Legislature",
+      "url": "https://www.governor.nd.gov/news/armstrong-reiterates-call-kratom-ban-state-state-address-special-session-legislature"
      }
     ]
    }
@@ -3068,6 +3167,10 @@
    "read": 0,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 0,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
     "n": 0,
     "top": []
@@ -3090,15 +3193,19 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 46,
+   "read": 43,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 3,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 42,
+    "n": 40,
     "top": [
      [
       "infrastructure",
-      12
+      11
      ],
      [
       "economic",
@@ -3113,15 +3220,15 @@
    "boilerplate": [],
    "oldest": "2026-05-26",
    "newest": "2026-12-02",
-   "n": 42,
+   "n": 40,
    "src": {
-    "press": 42
+    "press": 40
    },
    "enough": true,
    "top": [
     [
      "infrastructure",
-     11
+     10
     ],
     [
      "economic",
@@ -3134,7 +3241,7 @@
    ],
    "bySrc": {
     "infrastructure": {
-     "press": 11
+     "press": 10
     },
     "economic": {
      "press": 9
@@ -3168,9 +3275,9 @@
       "url": "https://oklahoma.gov/governor/newsroom/newsroom/2026/governor-stitt-announces-fema-assistance-granted-for-four-oklaho.html"
      },
      {
-      "date": "2026-10-07",
-      "title": "Governor Stitt Thanks Secretary Tim Gatz for 37 Years of Service, Appoints TJ Dill as Interim Director",
-      "url": "https://oklahoma.gov/governor/newsroom/newsroom/2026/governor-stitt-thanks-secretary-tim-gatz-for-37-years-of-service.html"
+      "date": "2026-10-06",
+      "title": "Governor Stitt thanks Director Vest for her Service, Announces Interim OEM Director",
+      "url": "https://oklahoma.gov/governor/newsroom/newsroom/2026/governor-stitt-thanks-director-vest-for-her-service--announces-i.html"
      }
     ],
     "economic": [
@@ -3218,57 +3325,61 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 85,
+   "read": 70,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 15,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 75,
+    "n": 60,
     "top": [
-     [
-      "education",
-      22
-     ],
-     [
-      "economic",
-      20
-     ],
      [
       "infrastructure",
       15
+     ],
+     [
+      "national-security",
+      14
+     ],
+     [
+      "economic",
+      14
      ]
     ]
    },
    "boilerplate": [],
    "oldest": "2026-06-02",
    "newest": "2026-12-06",
-   "n": 75,
+   "n": 60,
    "src": {
-    "press": 75
+    "press": 60
    },
    "enough": true,
    "top": [
     [
-     "education",
-     22
+     "infrastructure",
+     15
+    ],
+    [
+     "national-security",
+     14
     ],
     [
      "economic",
-     20
-    ],
-    [
-     "infrastructure",
-     15
+     14
     ]
    ],
    "bySrc": {
-    "education": {
-     "press": 22
-    },
-    "economic": {
-     "press": 20
-    },
     "infrastructure": {
      "press": 15
+    },
+    "national-security": {
+     "press": 14
+    },
+    "economic": {
+     "press": 14
     }
    },
    "subs": {
@@ -3279,49 +3390,15 @@
      ],
      [
       "Farming",
-      6
+      5
      ],
      [
-      "Social Security",
-      5
+      "Taxes",
+      3
      ]
     ]
    },
    "examples": {
-    "education": [
-     {
-      "date": "2026-12-06",
-      "title": "Gov. Reynolds orders flags at half-staff in honor of National Pearl Harbor Remembrance Day",
-      "url": "https://governor.iowa.gov/press-release/2026-12-06/gov-reynolds-orders-flags-half-staff-honor-national-pearl-harbor-remembrance-day"
-     },
-     {
-      "date": "2026-11-25",
-      "title": "Gov. Reynolds appoints James Fitzsimmons as District Judge",
-      "url": "https://governor.iowa.gov/press-release/2026-11-25/judicial-appointment"
-     },
-     {
-      "date": "2026-11-21",
-      "title": "Gov. Reynolds orders flags at half-staff Monday in honor and remembrance of Wally E. Horn",
-      "url": "https://governor.iowa.gov/press-release/2026-11-21/gov-reynolds-orders-flags-half-staff-monday-honor-and-remembrance-wally-e-horn"
-     }
-    ],
-    "economic": [
-     {
-      "date": "2026-11-28",
-      "title": "Gov. Reynolds issues statement on the passing of Steve Olson",
-      "url": "https://governor.iowa.gov/press-release/2026-11-28/gov-reynolds-issues-statement-passing-steve-olson"
-     },
-     {
-      "date": "2026-11-25",
-      "title": "Gov. Reynolds appoints James Fitzsimmons as District Judge",
-      "url": "https://governor.iowa.gov/press-release/2026-11-25/judicial-appointment"
-     },
-     {
-      "date": "2026-11-24",
-      "title": "Gov. Reynolds signs Turkey Pardoning Proclamation in celebration of Thanksgiving week",
-      "url": "https://governor.iowa.gov/press-release/2026-11-24/gov-reynolds-signs-turkey-pardoning-proclamation-celebration-thanksgiving-week"
-     }
-    ],
     "infrastructure": [
      {
       "date": "2026-11-09",
@@ -3338,6 +3415,40 @@
       "title": "Gov. Reynolds issues disaster proclamation for Harrison County to activate Federal Highway Administration funding",
       "url": "https://governor.iowa.gov/press-release/2026-10-26/gov-reynolds-issues-disaster-proclamation-harrison-county-activate-federal-highway-administration"
      }
+    ],
+    "national-security": [
+     {
+      "date": "2026-12-06",
+      "title": "Gov. Reynolds orders flags at half-staff in honor of National Pearl Harbor Remembrance Day",
+      "url": "https://governor.iowa.gov/press-release/2026-12-06/gov-reynolds-orders-flags-half-staff-honor-national-pearl-harbor-remembrance-day"
+     },
+     {
+      "date": "2026-11-28",
+      "title": "Gov. Reynolds issues statement on the passing of Steve Olson",
+      "url": "https://governor.iowa.gov/press-release/2026-11-28/gov-reynolds-issues-statement-passing-steve-olson"
+     },
+     {
+      "date": "2026-11-25",
+      "title": "Gov. Reynolds issues statement following successful detonation at Iowa Army Ammunition Plant",
+      "url": "https://governor.iowa.gov/press-release/2026-11-25/gov-reynolds-issues-statement-following-successful-detonation-iowa-army-ammunition-plant"
+     }
+    ],
+    "economic": [
+     {
+      "date": "2026-11-28",
+      "title": "Gov. Reynolds issues statement on the passing of Steve Olson",
+      "url": "https://governor.iowa.gov/press-release/2026-11-28/gov-reynolds-issues-statement-passing-steve-olson"
+     },
+     {
+      "date": "2026-11-24",
+      "title": "Gov. Reynolds signs Turkey Pardoning Proclamation in celebration of Thanksgiving week",
+      "url": "https://governor.iowa.gov/press-release/2026-11-24/gov-reynolds-signs-turkey-pardoning-proclamation-celebration-thanksgiving-week"
+     },
+     {
+      "date": "2026-11-16",
+      "title": "Gov. Reynolds Announces U.S. Treasury Approval of 44 Iowa Opportunity Zones",
+      "url": "https://governor.iowa.gov/press-release/2026-11-16/gov-reynolds-announces-us-treasury-approval-44-iowa-opportunity-zones"
+     }
     ]
    }
   },
@@ -3353,6 +3464,10 @@
    "read": 0,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 0,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
     "n": 0,
     "top": []
@@ -3378,6 +3493,10 @@
    "read": 0,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 0,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
     "n": 0,
     "top": []
@@ -3403,6 +3522,10 @@
    "read": 1,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 0,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
     "n": 1,
     "top": []
@@ -3427,15 +3550,19 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 78,
+   "read": 76,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 2,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 72,
+    "n": 70,
     "top": [
      [
       "education",
-      18
+      16
      ],
      [
       "economic",
@@ -3450,32 +3577,32 @@
    "boilerplate": [
     [
      "keep up to date by receiving a daily digest email, around noon, of current news release posts from state agencies on new",
-     50
+     48
     ],
     [
      "here you can subscribe to future news updates.",
-     50
+     48
     ],
     [
      "for immediate release",
-     46
+     44
     ],
     [
      "jonah.anderson@delaware.gov",
-     28
+     26
     ]
    ],
    "oldest": "2026-06-04",
    "newest": "2026-12-03",
-   "n": 70,
+   "n": 68,
    "src": {
-    "press": 70
+    "press": 68
    },
    "enough": true,
    "top": [
     [
      "education",
-     19
+     17
     ],
     [
      "economic",
@@ -3488,7 +3615,7 @@
    ],
    "bySrc": {
     "education": {
-     "press": 19
+     "press": 17
     },
     "economic": {
      "press": 13
@@ -3576,22 +3703,26 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 215,
+   "read": 205,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 10,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 209,
+    "n": 200,
     "top": [
      [
       "education",
-      56
-     ],
-     [
-      "economic",
-      27
+      51
      ],
      [
       "infrastructure",
+      26
+     ],
+     [
+      "economic",
       26
      ]
     ]
@@ -3599,54 +3730,54 @@
    "boilerplate": [
     [
      "- governor maura healey and lt.",
-     214
+     204
     ],
     [
      "governor kim driscoll",
-     214
+     204
     ],
     [
      "jacqueline manning, press secretary",
-     212
+     202
     ]
    ],
-   "oldest": "2026-06-10",
+   "oldest": "2026-06-11",
    "newest": "2026-12-04",
-   "n": 209,
+   "n": 200,
    "src": {
-    "press": 209
+    "press": 200
    },
    "enough": true,
    "top": [
     [
      "education",
-     54
+     49
     ],
     [
      "economic",
-     29
+     28
     ],
     [
      "healthcare",
-     24
+     23
     ]
    ],
    "bySrc": {
     "education": {
-     "press": 54
+     "press": 49
     },
     "economic": {
-     "press": 29
+     "press": 28
     },
     "healthcare": {
-     "press": 24
+     "press": 23
     }
    },
    "subs": {
     "economic": [
      [
       "Jobs and wages",
-      23
+      22
      ],
      [
       "Small business",
@@ -3680,14 +3811,14 @@
       "url": "https://www.mass.gov/news/governor-healey-awards-nearly-1-million-to-expand-dual-enrollment-opportunities-for-massachusetts-high-school-students"
      },
      {
-      "date": "2026-11-18",
-      "title": "Governor Healey Nominates Andrew Blefeld to Juvenile Court, David Farkas as Clerk Magistrate of the Berkshire County Juvenile Court",
-      "url": "https://www.mass.gov/news/governor-healey-nominates-andrew-blefeld-to-juvenile-court-david-farkas-as-clerk-magistrate-of-the-berkshire-county-juvenile-court"
-     },
-     {
       "date": "2026-11-16",
       "title": "Governor Healey Announces New Round of Early Literacy Training for Teachers",
       "url": "https://www.mass.gov/news/governor-healey-announces-new-round-of-early-literacy-training-for-teachers"
+     },
+     {
+      "date": "2026-11-06",
+      "title": "Governor Healey Announces Expansion of Paid Co-ops at Massachusetts Public Universities",
+      "url": "https://www.mass.gov/news/governor-healey-announces-expansion-of-paid-co-ops-at-massachusetts-public-universities"
      }
     ],
     "economic": [
@@ -3735,19 +3866,23 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 89,
+   "read": 75,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 14,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 73,
+    "n": 67,
     "top": [
      [
       "infrastructure",
-      21
+      19
      ],
      [
       "education",
-      20
+      16
      ],
      [
       "environmental",
@@ -3758,19 +3893,19 @@
    "boilerplate": [],
    "oldest": "2025-10-02",
    "newest": "2026-12-03",
-   "n": 73,
+   "n": 67,
    "src": {
-    "press": 73
+    "press": 67
    },
    "enough": true,
    "top": [
     [
      "infrastructure",
-     21
+     19
     ],
     [
      "education",
-     20
+     16
     ],
     [
      "environmental",
@@ -3779,10 +3914,10 @@
    ],
    "bySrc": {
     "infrastructure": {
-     "press": 21
+     "press": 19
     },
     "education": {
-     "press": 20
+     "press": 16
     },
     "environmental": {
      "press": 12
@@ -3851,15 +3986,19 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 357,
+   "read": 340,
    "truncated": 0,
    "future": 2,
+   "skipped": {
+    "appointments": 17,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 312,
+    "n": 297,
     "top": [
      [
       "economic",
-      96
+      94
      ],
      [
       "infrastructure",
@@ -3867,35 +4006,35 @@
      ],
      [
       "education",
-      57
+      46
      ]
     ]
    },
    "boilerplate": [
     [
      "for immediate release",
-     144
+     132
     ],
     [
      "office of governor mike braun",
-     79
+     71
     ],
     [
      "email: [email protected]",
-     79
+     71
     ]
    ],
    "oldest": "2026-06-01",
    "newest": "2026-12-04",
-   "n": 307,
+   "n": 298,
    "src": {
-    "press": 307
+    "press": 298
    },
    "enough": true,
    "top": [
     [
      "economic",
-     97
+     95
     ],
     [
      "infrastructure",
@@ -3903,25 +4042,25 @@
     ],
     [
      "education",
-     52
+     47
     ]
    ],
    "bySrc": {
     "economic": {
-     "press": 97
+     "press": 95
     },
     "infrastructure": {
      "press": 60
     },
     "education": {
-     "press": 52
+     "press": 47
     }
    },
    "subs": {
     "economic": [
      [
       "Jobs and wages",
-      76
+      75
      ],
      [
       "Small business",
@@ -3976,13 +4115,13 @@
      },
      {
       "date": "2026-12-03",
-      "title": "Governor Braun Appoints Jordan Tandy to Wabash Circuit Court",
-      "url": "https://events.in.gov/event/governor-braun-appoints-jordan-tandy-to-wabash-circuit-court"
-     },
-     {
-      "date": "2026-12-03",
       "title": "Governor Mike Braun Completes Eighth Annual Tour of All 92 Counties, Looks Ahead to Affordability Tour in 2027",
       "url": "https://events.in.gov/event/governor-mike-braun-completes-eighth-annual-tour-of-all-92-counties-looks-ahead-to-affordability-tour-in-2027"
+     },
+     {
+      "date": "2026-12-01",
+      "title": "Gov. Braun Strengthens College and Career Pathways with Indiana Apprenticeship Programs",
+      "url": "https://events.in.gov/event/gov-braun-strengthens-college-and-career-pathways-with-indiana-apprenticeship-programs"
      }
     ]
    }
@@ -3999,6 +4138,10 @@
    "read": 140,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 0,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
     "n": 112,
     "top": [
@@ -4128,11 +4271,15 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 103,
+   "read": 102,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 1,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 80,
+    "n": 79,
     "top": [
      [
       "education",
@@ -4140,7 +4287,7 @@
      ],
      [
       "national-security",
-      17
+      16
      ],
      [
       "economic",
@@ -4151,9 +4298,9 @@
    "boilerplate": [],
    "oldest": "2026-05-04",
    "newest": "2026-12-04",
-   "n": 76,
+   "n": 75,
    "src": {
-    "press": 76
+    "press": 75
    },
    "enough": true,
    "top": [
@@ -4163,7 +4310,7 @@
     ],
     [
      "national-security",
-     18
+     17
     ],
     [
      "economic",
@@ -4175,7 +4322,7 @@
      "press": 20
     },
     "national-security": {
-     "press": 18
+     "press": 17
     },
     "economic": {
      "press": 14
@@ -4252,57 +4399,61 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 97,
+   "read": 62,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 35,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 87,
+    "n": 52,
     "top": [
      [
-      "education",
-      41
-     ],
-     [
       "economic",
-      16
+      14
      ],
      [
       "infrastructure",
       12
+     ],
+     [
+      "criminal",
+      8
      ]
     ]
    },
    "boilerplate": [],
-   "oldest": "2026-05-29",
+   "oldest": "2026-06-12",
    "newest": "2026-12-04",
-   "n": 87,
+   "n": 52,
    "src": {
-    "press": 87
+    "press": 52
    },
    "enough": true,
    "top": [
     [
-     "education",
-     41
-    ],
-    [
      "economic",
-     16
+     14
     ],
     [
      "infrastructure",
      13
+    ],
+    [
+     "criminal",
+     7
     ]
    ],
    "bySrc": {
-    "education": {
-     "press": 41
-    },
     "economic": {
-     "press": 16
+     "press": 14
     },
     "infrastructure": {
      "press": 13
+    },
+    "criminal": {
+     "press": 7
     }
    },
    "subs": {
@@ -4314,31 +4465,10 @@
      [
       "Jobs and wages",
       4
-     ],
-     [
-      "Social Security",
-      4
      ]
     ]
    },
    "examples": {
-    "education": [
-     {
-      "date": "2026-12-04",
-      "title": "Governor Kehoe Announces Seven Gubernatorial Appointments",
-      "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-announces-seven-gubernatorial-appointments-4"
-     },
-     {
-      "date": "2026-12-01",
-      "title": "Governor Kehoe Announces Next Step in Missouri's Participation in the Federal Education Freedom Tax Credit Program",
-      "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-announces-next-step-missouris-participation-federal-education"
-     },
-     {
-      "date": "2026-11-30",
-      "title": "Governor Kehoe Announces Appointment to Missouri Court of Appeals, Western District",
-      "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-announces-appointment-missouri-court-appeals-western-district"
-     }
-    ],
     "economic": [
      {
       "date": "2026-11-30",
@@ -4372,6 +4502,23 @@
       "title": "President Trump Approves Governor Kehoe's Request for Major Disaster Declaration in Response to June 4 – 18 Severe Storms",
       "url": "https://governor.mo.gov/press-releases/archive/president-trump-approves-governor-kehoes-request-major-disaster-1"
      }
+    ],
+    "criminal": [
+     {
+      "date": "2026-12-04",
+      "title": "Governor Kehoe Orders Flags to Fly at Half-Staff in Honor of Raytown Police Corporal Joshua Phillip Kerr",
+      "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-orders-flags-fly-half-staff-honor-raytown-police-corporal"
+     },
+     {
+      "date": "2026-10-23",
+      "title": "Governor Kehoe Calls on Attorney General to Investigate Actions of the St. Louis Board of Police Commissioners",
+      "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-calls-attorney-general-investigate-actions-st-louis-board"
+     },
+     {
+      "date": "2026-10-22",
+      "title": "Governor Kehoe Announces Operation Show-Me the Money",
+      "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-announces-operation-show-me-money"
+     }
     ]
    }
   },
@@ -4384,22 +4531,26 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 210,
+   "read": 201,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 9,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 173,
+    "n": 164,
     "top": [
      [
-      "economic",
-      19
-     ],
-     [
-      "education",
+      "infrastructure",
       18
      ],
      [
-      "infrastructure",
+      "transportation",
+      18
+     ],
+     [
+      "governance",
       18
      ]
     ]
@@ -4407,21 +4558,17 @@
    "boilerplate": [
     [
      "subscribe to the governor's press list to receive important updates directly from the new jersey governor's office.",
-     210
+     201
     ]
    ],
    "oldest": "2026-06-15",
    "newest": "2026-12-04",
-   "n": 173,
+   "n": 164,
    "src": {
-    "press": 173
+    "press": 164
    },
    "enough": true,
    "top": [
-    [
-     "economic",
-     19
-    ],
     [
      "infrastructure",
      18
@@ -4429,53 +4576,24 @@
     [
      "transportation",
      18
+    ],
+    [
+     "governance",
+     18
     ]
    ],
    "bySrc": {
-    "economic": {
-     "press": 19
-    },
     "infrastructure": {
      "press": 18
     },
     "transportation": {
      "press": 18
+    },
+    "governance": {
+     "press": 18
     }
    },
-   "subs": {
-    "economic": [
-     [
-      "Jobs and wages",
-      10
-     ],
-     [
-      "Cost of living",
-      8
-     ],
-     [
-      "Small business",
-      6
-     ]
-    ]
-   },
    "examples": {
-    "economic": [
-     {
-      "date": "2026-11-10",
-      "title": "Governor Sherrill Launches “New Jersey Means Business” Economic Development Strategy to Boost the State’s Business Competitiveness, Grow the Economy, and Create Quality Jobs",
-      "url": "https://www.nj.gov/governor/news/2026/approved/20261110a.shtml"
-     },
-     {
-      "date": "2026-11-10",
-      "title": "Governor Sherrill Launches “New Jersey Means Business” Economic Development Strategy to Boost the State’s Business Competitiveness, Grow the Economy, and Create Quality Jobs",
-      "url": "https://nj.gov/governor/news/2026/approved/20261110a.shtml"
-     },
-     {
-      "date": "2026-11-09",
-      "title": "ICYMI: As Holiday Travel Season Approaches, REAL ID Appointments Widely Available in NJ",
-      "url": "https://www.nj.gov/governor/news/2026/approved/20261109b.shtml"
-     }
-    ],
     "infrastructure": [
      {
       "date": "2026-12-04",
@@ -4509,6 +4627,23 @@
       "title": "Governor Sherrill Signs Legislation",
       "url": "https://www.nj.gov/governor/news/2026/approved/20261112a.shtml"
      }
+    ],
+    "governance": [
+     {
+      "date": "2026-11-28",
+      "title": "Governor Sherrill Ends State of Emergency Following Thanksgiving Nor’easter",
+      "url": "https://nj.gov/governor/news/2026/approved/20261128.shtml"
+     },
+     {
+      "date": "2026-11-28",
+      "title": "Governor Sherrill Ends State of Emergency Following Thanksgiving Nor’easter",
+      "url": "https://www.nj.gov/governor/news/2026/approved/20261128.shtml"
+     },
+     {
+      "date": "2026-11-18",
+      "title": "Governor Sherrill Signs Executive Order to Expand State Contracting Opportunities for Small and Diverse Businesses at Statewide Black Agenda Event",
+      "url": "https://www.nj.gov/governor/news/2026/approved/20261118a.shtml"
+     }
     ]
    }
   },
@@ -4521,15 +4656,19 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 134,
+   "read": 130,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 4,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 129,
+    "n": 125,
     "top": [
      [
       "education",
-      35
+      33
      ],
      [
       "economic",
@@ -4544,15 +4683,15 @@
    "boilerplate": [],
    "oldest": "2026-06-11",
    "newest": "2026-12-04",
-   "n": 129,
+   "n": 125,
    "src": {
-    "press": 129
+    "press": 125
    },
    "enough": true,
    "top": [
     [
      "education",
-     35
+     33
     ],
     [
      "economic",
@@ -4565,7 +4704,7 @@
    ],
    "bySrc": {
     "education": {
-     "press": 35
+     "press": 33
     },
     "economic": {
      "press": 21
@@ -4653,72 +4792,90 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 404,
+   "read": 372,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 32,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 362,
+    "n": 336,
     "top": [
      [
       "infrastructure",
-      93
+      90
      ],
      [
       "economic",
-      88
+      77
      ],
      [
-      "education",
-      72
+      "healthcare",
+      64
      ]
     ]
    },
    "boilerplate": [],
    "oldest": "2026-04-10",
    "newest": "2026-12-04",
-   "n": 362,
+   "n": 336,
    "src": {
-    "press": 362
+    "press": 336
    },
    "enough": true,
    "top": [
     [
      "infrastructure",
-     93
+     90
     ],
     [
      "economic",
-     91
+     80
     ],
     [
-     "education",
-     72
+     "healthcare",
+     63
     ]
    ],
    "bySrc": {
     "infrastructure": {
-     "press": 93
+     "press": 90
     },
     "economic": {
-     "press": 91
+     "press": 80
     },
-    "education": {
-     "press": 72
+    "healthcare": {
+     "press": 63
     }
    },
    "subs": {
     "economic": [
      [
       "Jobs and wages",
-      63
+      62
      ],
      [
       "Small business",
-      23
+      20
      ],
      [
       "Taxes",
       18
+     ]
+    ],
+    "healthcare": [
+     [
+      "Medicaid",
+      56
+     ],
+     [
+      "Medicare",
+      56
+     ],
+     [
+      "Hospitals",
+      26
      ]
     ]
    },
@@ -4757,21 +4914,21 @@
       "url": "https://governor.wv.gov/article/governor-morrisey-announces-nearly-35-million-arc-power-grants-strengthen-economic-and"
      }
     ],
-    "education": [
+    "healthcare": [
+     {
+      "date": "2026-12-02",
+      "title": "Governor Morrisey Announces $3.4 Million to Promote Healthier Living Across West Virginia",
+      "url": "https://governor.wv.gov/article/governor-morrisey-announces-34-million-promote-healthier-living-across-west-virginia"
+     },
      {
       "date": "2026-12-01",
-      "title": "Governor Morrisey and First Lady Celebrate Christmas at Annual Joyful Night",
-      "url": "https://governor.wv.gov/article/governor-morrisey-and-first-lady-celebrate-christmas-annual-joyful-night"
+      "title": "Governor Morrisey Announces Nearly $3.5 Million in ARC POWER Grants to Strengthen Economic and Workforce Development",
+      "url": "https://governor.wv.gov/article/governor-morrisey-announces-nearly-35-million-arc-power-grants-strengthen-economic-and"
      },
      {
       "date": "2026-11-24",
-      "title": "Governor Morrisey Invites West Virginians to Annual Joyful Night Christmas Celebration",
-      "url": "https://governor.wv.gov/article/governor-morrisey-invites-west-virginians-annual-joyful-night-christmas-celebration"
-     },
-     {
-      "date": "2026-11-23",
-      "title": "Governor Morrisey Orders Flags to Half-Staff in Honor of Former Governor and U.S. Senator Jay Rockefeller",
-      "url": "https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-former-governor-and-us-senator-jay"
+      "title": "Governor Morrisey Announces More Than $5.3 Million to Improve Rural Healthcare, Nutrition and Workforce Health",
+      "url": "https://governor.wv.gov/article/governor-morrisey-announces-more-53-million-improve-rural-healthcare-nutrition-and"
      }
     ]
    }
@@ -4785,38 +4942,42 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 40,
+   "read": 35,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 5,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 34,
+    "n": 30,
     "top": [
      [
       "economic",
-      8
-     ],
-     [
-      "education",
       7
      ],
      [
-      "national-security",
+      "education",
       6
+     ],
+     [
+      "healthcare",
+      5
      ]
     ]
    },
    "boilerplate": [],
    "oldest": "2026-05-28",
    "newest": "2026-12-03",
-   "n": 32,
+   "n": 29,
    "src": {
-    "press": 32
+    "press": 29
    },
    "enough": true,
    "top": [
     [
      "economic",
-     7
+     6
     ],
     [
      "education",
@@ -4829,7 +4990,7 @@
    ],
    "bySrc": {
     "economic": {
-     "press": 7
+     "press": 6
     },
     "education": {
      "press": 5
@@ -4860,14 +5021,14 @@
       "url": "https://governor.vermont.gov/press-release/governor-scotts-annual-tree-cutting-celebrates-vermonts-christmas-tree-industry-0"
      },
      {
-      "date": "2026-11-18",
-      "title": "Governor Phil Scott Announces Leadership Appointments",
-      "url": "https://governor.vermont.gov/press-release/governor-phil-scott-announces-leadership-appointments-6"
-     },
-     {
       "date": "2026-09-30",
       "title": "Governor Phil Scott Announces $31.7 Million Vermont Agriculture & Timber Disaster Assistance Program",
       "url": "https://governor.vermont.gov/press-release/governor-phil-scott-announces-317-million-vermont-agriculture-timber-disaster"
+     },
+     {
+      "date": "2026-08-10",
+      "title": "Governor Phil Scott Hosts New England Governors and Eastern Canadian Premiers at 47th Annual New England Governors and Eastern Canadian Premiers Conference",
+      "url": "https://governor.vermont.gov/press-release/governor-phil-scott-hosts-new-england-governors-and-eastern-canadian-premiers-47th"
      }
     ],
     "education": [
@@ -4915,62 +5076,61 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 497,
+   "read": 220,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 277,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 453,
+    "n": 191,
     "top": [
      [
       "education",
-      304
+      49
      ],
      [
       "infrastructure",
-      45
+      43
      ],
      [
       "national-security",
-      31
+      24
      ]
     ]
    },
-   "boilerplate": [
-    [
-     "these appointments are subject to confirmation by the florida senate.",
-     116
-    ]
-   ],
-   "oldest": "2025-12-22",
+   "boilerplate": [],
+   "oldest": "2025-12-31",
    "newest": "2026-12-07",
-   "n": 453,
+   "n": 191,
    "src": {
-    "press": 453
+    "press": 191
    },
    "enough": true,
    "top": [
     [
      "education",
-     304
+     49
     ],
     [
      "infrastructure",
-     47
+     45
     ],
     [
      "national-security",
-     31
+     24
     ]
    ],
    "bySrc": {
     "education": {
-     "press": 304
+     "press": 49
     },
     "infrastructure": {
-     "press": 47
+     "press": 45
     },
     "national-security": {
-     "press": 31
+     "press": 24
     }
    },
    "examples": {
@@ -4981,14 +5141,14 @@
       "url": "https://flgov.com/eog/news/press/2026/governor-ron-desantis-awards-head-ball-coach-steve-spurrier-governors-medal-freedom"
      },
      {
-      "date": "2026-11-24",
-      "title": "Governor Ron DeSantis Makes Seventeen Judicial Appointments",
-      "url": "https://flgov.com/eog/news/press/2026/governor-ron-desantis-makes-seventeen-judicial-appointments"
+      "date": "2026-11-20",
+      "title": "Governor Ron DeSantis Announces Florida's Launch of New Federal Education Freedom Tax Credit Scholarship Program",
+      "url": "https://flgov.com/eog/news/press/2026/governor-ron-desantis-announces-floridas-launch-new-federal-education-freedom-tax"
      },
      {
-      "date": "2026-11-24",
-      "title": "Governor Ron DeSantis Makes Seventeen Judicial Appointments",
-      "url": "https://www.flgov.com/eog/news/press/2026/governor-ron-desantis-makes-seventeen-judicial-appointments"
+      "date": "2026-11-20",
+      "title": "Governor Ron DeSantis Announces Florida's Launch of New Federal Education Freedom Tax Credit Scholarship Program",
+      "url": "https://www.flgov.com/eog/news/press/2026/governor-ron-desantis-announces-floridas-launch-new-federal-education-freedom-tax"
      }
     ],
     "infrastructure": [
@@ -5036,19 +5196,23 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 72,
+   "read": 61,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 11,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 61,
+    "n": 53,
     "top": [
      [
       "education",
-      21
+      17
      ],
      [
       "economic",
-      10
+      9
      ],
      [
       "national-security",
@@ -5062,36 +5226,36 @@
      19
     ]
    ],
-   "oldest": "2026-05-22",
+   "oldest": "2026-05-29",
    "newest": "2026-11-30",
-   "n": 60,
+   "n": 52,
    "src": {
-    "press": 60
+    "press": 52
    },
    "enough": true,
    "top": [
     [
      "education",
-     22
-    ],
-    [
-     "economic",
-     8
+     18
     ],
     [
      "national-security",
      8
+    ],
+    [
+     "economic",
+     7
     ]
    ],
    "bySrc": {
     "education": {
-     "press": 22
-    },
-    "economic": {
-     "press": 8
+     "press": 18
     },
     "national-security": {
      "press": 8
+    },
+    "economic": {
+     "press": 7
     }
    },
    "subs": {
@@ -5099,20 +5263,11 @@
      [
       "Jobs and wages",
       4
-     ],
-     [
-      "Farming",
-      3
      ]
     ]
    },
    "examples": {
     "education": [
-     {
-      "date": "2026-11-20",
-      "title": "Governor Sanders Announces Appointments",
-      "url": "https://governor.arkansas.gov/news_post/governor-sanders-announces-appointments-18/"
-     },
      {
       "date": "2026-11-10",
       "title": "WTAS: Statements of Support for Governor Sanders’ Proposed Balanced Budget",
@@ -5122,23 +5277,11 @@
       "date": "2026-11-06",
       "title": "Governor Sanders Delivers Her Balanced Budget",
       "url": "https://governor.arkansas.gov/news_post/governor-sanders-delivers-her-balanced-budget-2/"
-     }
-    ],
-    "economic": [
-     {
-      "date": "2026-10-21",
-      "title": "Sanders Announces 344 Regulatory Changes to Cut Red Tape",
-      "url": "https://governor.arkansas.gov/news_post/sanders-announces-344-regulatory-changes-to-cut-red-tape/"
      },
      {
-      "date": "2026-10-08",
-      "title": "Governor Sanders Launches MyArkansas App",
-      "url": "https://governor.arkansas.gov/news_post/governor-sanders-launches-myarkansas-app/"
-     },
-     {
-      "date": "2026-09-24",
-      "title": "Sanders Announces Bridge Loan to Delta Peanut to Save Arkansas Peanut Harvest",
-      "url": "https://governor.arkansas.gov/news_post/sanders-announces-bridge-loan-to-delta-peanut-to-save-arkansas-peanut-harvest/"
+      "date": "2026-10-26",
+      "title": "Governor Sanders Announces the My Natural State Story Winners",
+      "url": "https://governor.arkansas.gov/news_post/governor-sanders-announces-the-my-natural-state-story-winners/"
      }
     ],
     "national-security": [
@@ -5157,6 +5300,23 @@
       "title": "Sanders Announces Fort Smith as Arkansas’ Capital for a Day on October 21",
       "url": "https://governor.arkansas.gov/news_post/sanders-announces-fort-smith-as-arkansas-capital-for-a-day-on-october-21/"
      }
+    ],
+    "economic": [
+     {
+      "date": "2026-10-21",
+      "title": "Sanders Announces 344 Regulatory Changes to Cut Red Tape",
+      "url": "https://governor.arkansas.gov/news_post/sanders-announces-344-regulatory-changes-to-cut-red-tape/"
+     },
+     {
+      "date": "2026-10-08",
+      "title": "Governor Sanders Launches MyArkansas App",
+      "url": "https://governor.arkansas.gov/news_post/governor-sanders-launches-myarkansas-app/"
+     },
+     {
+      "date": "2026-09-24",
+      "title": "Sanders Announces Bridge Loan to Delta Peanut to Save Arkansas Peanut Harvest",
+      "url": "https://governor.arkansas.gov/news_post/sanders-announces-bridge-loan-to-delta-peanut-to-save-arkansas-peanut-harvest/"
+     }
     ]
    }
   },
@@ -5169,23 +5329,27 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 75,
+   "read": 60,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 15,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 64,
+    "n": 51,
     "top": [
      [
       "education",
-      32
+      24
      ],
      [
       "infrastructure",
-      11
+      10
      ],
      [
-      "governance",
-      6
+      "national-security",
+      4
      ]
     ]
    },
@@ -5205,33 +5369,33 @@
    ],
    "oldest": "2026-06-01",
    "newest": "2026-12-02",
-   "n": 60,
+   "n": 47,
    "src": {
-    "press": 60
+    "press": 47
    },
    "enough": true,
    "top": [
     [
      "education",
-     31
+     23
     ],
     [
      "infrastructure",
-     11
+     10
     ],
     [
-     "governance",
+     "national-security",
      6
     ]
    ],
    "bySrc": {
     "education": {
-     "press": 31
+     "press": 23
     },
     "infrastructure": {
-     "press": 11
+     "press": 10
     },
-    "governance": {
+    "national-security": {
      "press": 6
     }
    },
@@ -5270,21 +5434,21 @@
       "url": "https://governor.utah.gov/uncategorized/utah-receives-major-disaster-declaration-for-flooding-and-mudslides-that-followed-the-2026-cottonwood-fire/"
      }
     ],
-    "governance": [
+    "national-security": [
      {
-      "date": "2026-09-20",
-      "title": "Gov. Spencer J. Cox’s Schedule: Sept. 21 – Sept. 25, 2026",
-      "url": "https://governor.utah.gov/press/gov-spencer-j-coxs-schedule-sept-21-sept-25-2026/"
+      "date": "2026-11-30",
+      "title": "NEWS RELEASE: Gov. Spencer J. Cox and Lt. Gov. Deidre M. Henderson Public Schedule Nov. 30 – Dec. 5, 2026",
+      "url": "https://governor.utah.gov/uncategorized/news-release-gov-spencer-j-cox-and-lt-gov-deidre-m-henderson-public-schedule-nov-30-dec-5-2026/"
      },
      {
-      "date": "2026-08-27",
-      "title": "Gov. Cox announces appointments to Utah Supreme Court",
-      "url": "https://governor.utah.gov/uncategorized/gov-cox-announces-appointments-to-utah-supreme-court/"
+      "date": "2026-10-01",
+      "title": "Gov. Cox honors state employees with Governor’s Award for Excellence",
+      "url": "https://governor.utah.gov/uncategorized/gov-cox-honors-state-employees-with-governors-award-for-excellence/"
      },
      {
-      "date": "2026-08-23",
-      "title": "NEWS RELEASE: Gov. Spencer J. Cox and Lt. Gov. Deidre M. Henderson Public Schedule Aug 24 – Aug 28, 2026",
-      "url": "https://governor.utah.gov/press/news-release-gov-spencer-j-cox-and-lt-gov-deidre-m-henderson-public-schedule-aug-24-aug-28-2026/"
+      "date": "2026-08-30",
+      "title": "NEWS RELEASE: Gov. Spencer J. Cox and Lt. Gov. Deidre M. Henderson Public Schedule Aug. 31 – Sept. 4, 2026",
+      "url": "https://governor.utah.gov/uncategorized/news-release-gov-spencer-j-cox-and-lt-gov-deidre-m-henderson-public-schedule-aug-31-sept-4-2026/"
      }
     ]
    }
@@ -5298,22 +5462,26 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 44,
+   "read": 31,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 13,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 44,
+    "n": 31,
     "top": [
      [
-      "education",
-      14
-     ],
-     [
       "economic",
-      13
+      12
      ],
      [
       "infrastructure",
+      6
+     ],
+     [
+      "education",
       6
      ]
     ]
@@ -5321,19 +5489,19 @@
    "boilerplate": [],
    "oldest": "2026-05-27",
    "newest": "2026-12-01",
-   "n": 43,
+   "n": 30,
    "src": {
-    "press": 43
+    "press": 30
    },
    "enough": true,
    "top": [
     [
-     "education",
-     14
+     "economic",
+     12
     ],
     [
-     "economic",
-     13
+     "education",
+     6
     ],
     [
      "infrastructure",
@@ -5341,11 +5509,11 @@
     ]
    ],
    "bySrc": {
-    "education": {
-     "press": 14
-    },
     "economic": {
-     "press": 13
+     "press": 12
+    },
+    "education": {
+     "press": 6
     },
     "infrastructure": {
      "press": 5
@@ -5355,32 +5523,11 @@
     "economic": [
      [
       "Jobs and wages",
-      12
-     ],
-     [
-      "Farming",
-      3
+      11
      ]
     ]
    },
    "examples": {
-    "education": [
-     {
-      "date": "2026-11-17",
-      "title": "Governor Tate Reeves Releases Fiscal Year 2028 Executive Budget Recommendation",
-      "url": "https://governorreeves.ms.gov/governor-tate-reeves-releases-fiscal-year-2028-executive-budget-recommendation/"
-     },
-     {
-      "date": "2026-11-16",
-      "title": "Governor Reeves Appoints C. Louis Clifford IV Chancellor for the 5th Chancery Court District",
-      "url": "https://governorreeves.ms.gov/governor-reeves-appoints-c-louis-clifford-iv-chancellor-for-the-5th-chancery-court-district/"
-     },
-     {
-      "date": "2026-11-13",
-      "title": "Governor Reeves Appoints Penny B. Lawson Chancellor for the 9th Chancery Court District, Place 2",
-      "url": "https://governorreeves.ms.gov/governor-reeves-appoints-penny-b-lawson-chancellor-for-the-9th-chancery-court-district-place-2/"
-     }
-    ],
     "economic": [
      {
       "date": "2026-11-18",
@@ -5396,6 +5543,23 @@
       "date": "2026-11-05",
       "title": "U.S. Treasury Approves 102 Mississippi Opportunity Zone Designations",
       "url": "https://governorreeves.ms.gov/u-s-treasury-approves-102-mississippi-opportunity-zone-designations/"
+     }
+    ],
+    "education": [
+     {
+      "date": "2026-11-17",
+      "title": "Governor Tate Reeves Releases Fiscal Year 2028 Executive Budget Recommendation",
+      "url": "https://governorreeves.ms.gov/governor-tate-reeves-releases-fiscal-year-2028-executive-budget-recommendation/"
+     },
+     {
+      "date": "2026-09-23",
+      "title": "Mississippi Deploying $8.5 Million to Strengthen Workforce Pell Training",
+      "url": "https://governorreeves.ms.gov/mississippi-deploying-8-5-million-to-strengthen-workforce-pell-training/"
+     },
+     {
+      "date": "2026-09-17",
+      "title": "Governor Reeves Wins Hunt Institute’s Inaugural Governor James B. Hunt, Jr. Leadership Award",
+      "url": "https://governorreeves.ms.gov/governor-reeves-wins-hunt-institutes-inaugural-governor-james-b-hunt-jr-leadership-award/"
      }
     ],
     "infrastructure": [
@@ -5426,33 +5590,20 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 45,
+   "read": 0,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 0,
+    "robotCheck": 45
+   },
    "withBoilerplate": {
     "n": 0,
     "top": []
    },
-   "boilerplate": [
-    [
-     "please solve this captcha to proceed to the website",
-     45
-    ],
-    [
-     "please validate your request",
-     25
-    ],
-    [
-     "complete this task to confirm you are a human generating this request.",
-     25
-    ],
-    [
-     "please validate your request complete this task to confirm you are a human generating this request.",
-     20
-    ]
-   ],
-   "oldest": "2026-06-01",
-   "newest": "2026-08-20",
+   "boilerplate": [],
+   "oldest": null,
+   "newest": null,
    "n": 0,
    "src": {},
    "enough": false,
@@ -5468,87 +5619,27 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 18,
+   "read": 16,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 2,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 15,
-    "top": [
-     [
-      "education",
-      7
-     ],
-     [
-      "economic",
-      3
-     ]
-    ]
+    "n": 14,
+    "top": []
    },
    "boilerplate": [],
    "oldest": "2026-10-13",
    "newest": "2026-12-04",
-   "n": 15,
+   "n": 14,
    "src": {
-    "press": 15
+    "press": 14
    },
-   "enough": true,
-   "top": [
-    [
-     "education",
-     7
-    ],
-    [
-     "economic",
-     3
-    ]
-   ],
-   "bySrc": {
-    "education": {
-     "press": 7
-    },
-    "economic": {
-     "press": 3
-    }
-   },
-   "subs": {
-    "economic": []
-   },
-   "examples": {
-    "education": [
-     {
-      "date": "2026-12-03",
-      "title": "Student Feedback Shows Promise for Governor Kotek’s Cell Phone-Free School Policy",
-      "url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/student-feedback-shows-promise-for-governor-koteks-cell-phone-free-school-policy"
-     },
-     {
-      "date": "2026-11-16",
-      "title": "Governor Kotek Honors the Life and Legacy of Former Oregon First Lady Antoinette Hatfield",
-      "url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-honors-the-life-and-legacy-of-former-oregon-first-lady-antoinette-hatfield"
-     },
-     {
-      "date": "2026-10-28",
-      "title": "Governor Kotek Appoints Judge to the 10th Judicial District",
-      "url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-appoints-judge-to-the-10th-judicial-district"
-     }
-    ],
-    "economic": [
-     {
-      "date": "2026-11-24",
-      "title": "Governor Kotek Announces $14.8 Million to Expand Oregon’s Industrial Site Readiness",
-      "url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-announces-14-8-million-to-expand-oregons-industrial-site-readiness"
-     },
-     {
-      "date": "2026-11-18",
-      "title": "Governor Kotek Issues Statement in Response to December Revenue Forecast",
-      "url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-issues-statement-in-response-to-december-revenue-forecast-1"
-     },
-     {
-      "date": "2026-10-28",
-      "title": "Governor Kotek Appoints Judge to the 10th Judicial District",
-      "url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-appoints-judge-to-the-10th-judicial-district"
-     }
-    ]
-   }
+   "enough": false,
+   "top": [],
+   "examples": {}
   },
   {
    "id": "gov-WI-tony-evers",
@@ -5559,62 +5650,66 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 75,
+   "read": 68,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 7,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 70,
+    "n": 63,
     "top": [
      [
       "economic",
-      18
-     ],
-     [
-      "education",
-      14
+      17
      ],
      [
       "infrastructure",
       9
+     ],
+     [
+      "education",
+      8
      ]
     ]
    },
    "boilerplate": [
     [
      "an online version of this release is available here.",
-     69
+     63
     ]
    ],
    "oldest": "2026-10-01",
    "newest": "2026-12-04",
-   "n": 70,
+   "n": 63,
    "src": {
-    "press": 70
+    "press": 63
    },
    "enough": true,
    "top": [
     [
      "economic",
-     18
-    ],
-    [
-     "education",
-     14
+     17
     ],
     [
      "infrastructure",
      9
+    ],
+    [
+     "education",
+     8
     ]
    ],
    "bySrc": {
     "economic": {
-     "press": 18
-    },
-    "education": {
-     "press": 14
+     "press": 17
     },
     "infrastructure": {
      "press": 9
+    },
+    "education": {
+     "press": 8
     }
    },
    "subs": {
@@ -5651,23 +5746,6 @@
       "url": "https://content.govdelivery.com/accounts/WIGOV/bulletins/434b5c1"
      }
     ],
-    "education": [
-     {
-      "date": "2026-12-01",
-      "title": "Gov. Evers Celebrates Annual Holiday Tree Lighting Ceremony at the Wisconsin State Capitol",
-      "url": "https://content.govdelivery.com/accounts/WIGOV/bulletins/4342a3e"
-     },
-     {
-      "date": "2026-11-23",
-      "title": "DSPS Secretary to Depart Evers Administration",
-      "url": "https://content.govdelivery.com/accounts/WIGOV/bulletins/4337427"
-     },
-     {
-      "date": "2026-11-13",
-      "title": "Gov. Evers Fires UW Regent",
-      "url": "https://content.govdelivery.com/accounts/WIGOV/bulletins/432c6ca"
-     }
-    ],
     "infrastructure": [
      {
       "date": "2026-11-19",
@@ -5684,6 +5762,23 @@
       "title": "Gov. Evers Joins WisDOT, Iowa Leaders to Celebrate Opening of New WIS 82/Iowa 9 Bridge Over Mississippi River",
       "url": "https://content.govdelivery.com/accounts/WIGOV/bulletins/431c62d"
      }
+    ],
+    "education": [
+     {
+      "date": "2026-12-01",
+      "title": "Gov. Evers Celebrates Annual Holiday Tree Lighting Ceremony at the Wisconsin State Capitol",
+      "url": "https://content.govdelivery.com/accounts/WIGOV/bulletins/4342a3e"
+     },
+     {
+      "date": "2026-11-23",
+      "title": "DSPS Secretary to Depart Evers Administration",
+      "url": "https://content.govdelivery.com/accounts/WIGOV/bulletins/4337427"
+     },
+     {
+      "date": "2026-11-13",
+      "title": "Gov. Evers Fires UW Regent",
+      "url": "https://content.govdelivery.com/accounts/WIGOV/bulletins/432c6ca"
+     }
     ]
    }
   },
@@ -5696,11 +5791,15 @@
    "level": "governor",
    "chamber": "governor",
    "more": false,
-   "read": 164,
+   "read": 154,
    "truncated": 0,
    "future": 0,
+   "skipped": {
+    "appointments": 10,
+    "robotCheck": 0
+   },
    "withBoilerplate": {
-    "n": 161,
+    "n": 152,
     "top": [
      [
       "economic",
@@ -5708,20 +5807,20 @@
      ],
      [
       "education",
-      35
+      28
      ],
      [
       "healthcare",
-      20
+      19
      ]
     ]
    },
    "boilerplate": [],
    "oldest": "2026-06-15",
    "newest": "2026-12-04",
-   "n": 161,
+   "n": 152,
    "src": {
-    "press": 161
+    "press": 152
    },
    "enough": true,
    "top": [
@@ -5731,11 +5830,11 @@
     ],
     [
      "education",
-     34
+     27
     ],
     [
      "healthcare",
-     19
+     18
     ]
    ],
    "bySrc": {
@@ -5743,10 +5842,10 @@
      "press": 44
     },
     "education": {
-     "press": 34
+     "press": 27
     },
     "healthcare": {
-     "press": 19
+     "press": 18
     }
    },
    "subs": {
@@ -5767,7 +5866,7 @@
     "healthcare": [
      [
       "Medicaid",
-      11
+      10
      ],
      [
       "Hospitals",
@@ -5804,14 +5903,14 @@
       "url": "https://governor.maryland.gov/news/press-releases/governor-moore-highlights-10-million-protecting-against-hate-crimes-funding-and-increased-fundin"
      },
      {
-      "date": "2026-12-01",
-      "title": "Governor Moore Announces Cabinet and Agency Head Appointments",
-      "url": "https://governor.maryland.gov/news/press-releases/governor-moore-announces-cabinet-and-agency-head-appointments"
+      "date": "2026-11-12",
+      "title": "Governor Moore Announces Additional Cabinet Leadership Transitions",
+      "url": "https://governor.maryland.gov/news/press-releases/governor-moore-announces-additional-cabinet-leadership-transitions"
      },
      {
-      "date": "2026-11-16",
-      "title": "Governor Moore Announces Staff Leadership Appointments",
-      "url": "https://governor.maryland.gov/news/press-releases/governor-moore-announces-staff-leadership-appointments"
+      "date": "2026-11-04",
+      "title": "Moore Administration Announces Over $18 Million to Revitalize Historic Buildings",
+      "url": "https://governor.maryland.gov/news/press-releases/moore-administration-announces-over-18-million-revitalize-historic-buildings"
      }
     ],
     "healthcare": [
