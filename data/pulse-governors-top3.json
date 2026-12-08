@@ -5,9 +5,9 @@
  "min": 15,
  "limits": {
   "x-ratelimit-limit-minute": "60",
-  "x-ratelimit-remaining-minute": "33",
+  "x-ratelimit-remaining-minute": "21",
   "x-ratelimit-limit-day": "10000",
-  "x-ratelimit-remaining-day": "8453"
+  "x-ratelimit-remaining-day": "8365"
  },
  "governors": [
   {
