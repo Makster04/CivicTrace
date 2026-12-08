@@ -2349,3 +2349,15 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .bi-t td{padding:7px 8px;border-top:1px solid var(--line);vertical-align:top}.bi-t .bi-n{text-align:right;font-variant-numeric:tabular-nums}.bi-t a{color:var(--ink-2)}
 .bi-via{color:var(--muted);font-size:.76rem}.bi-cav{border-left:3px solid #e0a63a;background:var(--surface-2);padding:8px 12px;border-radius:0 10px 10px 0;font-size:.8rem;color:var(--ink-2);line-height:1.5;margin:10px 0}
 .bi-t .bi-nw{white-space:nowrap}
+
+/* Evidence behind a verdict and the uncounted groups (since Dec. 8, 2026) */
+.tw-ev, .st2-part-b .tw-ev { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: -4px 18px 12px; font-size: .84rem; color: var(--muted); }
+.tw-claim .tw-ev, .st2-part-b .tw-claim .tw-ev { margin: 6px 0 0; }
+.ev { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px; border-radius: 999px; font-size: .76rem; font-weight: 700; white-space: nowrap; border: 1px solid; line-height: 1.5; }
+.ev i { width: 7px; height: 7px; border-radius: 50%; background: currentColor; flex: none; }
+.ev-off { color: var(--good); background: var(--good-soft); border-color: color-mix(in srgb, var(--good) 40%, transparent); }
+.ev-ind { color: var(--accent); background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 40%, transparent); }
+.ev-none { color: var(--muted); background: transparent; border-color: var(--line-2); border-style: dashed; }
+.tw-evkey, .st2-part-b .tw-evkey { margin: 8px 0 10px; line-height: 1.9; }
+.tw-unread, .st2-part-b .tw-unread { margin: 8px 0 14px; padding: 10px 12px; border: 1px dashed var(--line-2); border-radius: 10px; font-size: .88rem; color: var(--muted); }
+.tw-unread b { color: var(--ink, inherit); }
