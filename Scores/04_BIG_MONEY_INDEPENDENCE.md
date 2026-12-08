@@ -58,6 +58,7 @@ Each part adds or takes off percentage points, so the score is a percentage to o
 
 ## THINGS STILL NOT ADDED, UPDATED, OR CALCULATED YET
 
+- **Governors** (since Dec. 8, 2026): "Waiting" until each state's campaign finance records are read.
 - **Ten numbers IntegrityIndex.us's page leaves out** are filled in here and labeled on the tab, for example the caps of 30 on PAC Money by Type and Bundled Donations and the Share from PACs midpoint of 20%. They still need confirming.
 - **Senate candidates' reports** are read only once someone saves them from Senate eFD (`npm run efd:import`); House candidates' are read by the refresh.
 - **Gift sizes from the FEC** are read only for the 45 full profiles. For everyone else, itemized gifts count at the not-yet-sorted rate.

@@ -14,3 +14,13 @@ The parts inside two grades that aren't shares of anything are numbers from 0 to
 **On the home page's cards** they're in two groups: **Dark Money Affiliated Scores** (Big Money Independence, Ethics Record and Working Families First) and **Other Scores** (Ideology, Trustworthy and Effectiveness). The card's third group, **Wealth** (net worth, stocks owned and stock trades this cycle), comes from their own disclosures and isn't a score.
 
 The calculations are in `public/six-scores.js`; Lobbied Bills' name matching is in `public/lobbied.js`.
+
+## Governors (since Dec. 8, 2026)
+
+The Governors page (`#governors`, and `#governors-md` for one governor) shows all 50 governors. It's built by `scripts/build-governors.mjs` (npm run governors, weekly on autopilot after `npm run pulse:governors -- --top3`) into `public/governors.json`, and drawn by `public/governors.js`.
+
+- **A governor casts no votes.** Their record is the bills they sign or veto, read by hand into `data/governor-actions.json` from the legislature's bill pages and LegiScan.
+- **Rule G1** (approved by the owner, Dec. 8, 2026): a signature counts 1 toward the bill's side; a veto counts 1.5 toward the other side, since it stops a bill the legislature passed; a bill let become law unsigned counts 0; a pocket veto counts as a veto. Line-item vetoes aren't counted yet. A bill passed in House and Senate versions counts once.
+- **Working Families First** uses G1 with the Congress formula and minimum (see [its doc](06_WORKING_FAMILIES_FIRST.md#governors)). It's the only score a governor can be graded on so far: Wes Moore (Maryland) has a B, Kim Reynolds (Iowa) is provisional.
+- **Top 3 issues** come from their press releases in America's Political Pulse (see [Trustworthy](02_TRUSTWORTHY.md#governors-top-3)). Shown only, not a grade.
+- **Every other score shows "Waiting"** with what it's waiting for: Ideology until their signatures and vetoes on tagged bills give stances on 15 questions across 5 categories; Trustworthy until promises and fact-checks are collected; Big Money Independence and Ethics Record until the state's campaign finance and ethics records are read. Effectiveness shows "No rule yet": a governor formula needs the owner's approval first.

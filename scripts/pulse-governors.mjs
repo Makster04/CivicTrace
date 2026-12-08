@@ -96,7 +96,7 @@ export function governorTop3(rows,today=new Date().toISOString().slice(0,10)){
   const titles=new Map(rows.map(r=>[pick(r,'url','link'),pick(r,'title')]));
   // Left out before counting (governors only, Dec. 8, 2026): appointment notices, whose appointees' biographies
   // ("graduated from the University of…") read as Education, and pages Pulse saved as a robot check instead of the release.
-  const APPOINT=/\b(?:appoint|reappoint|nominat|names? .{0,40}\bto (?:the )?(?:board|commission|council|court|bench|cabinet)|judicial vacanc|staff leadership)/i;
+  const APPOINT=/\b(?:appoint|reappoint|nominat|names? .{0,40}\bto (?:the )?(?:board|commission|council|court|bench|cabinet)|judicial vacanc|staff leadership|cabinet (?:leadership )?transitions?)/i;
   const CAPTCHA=/solve this captcha|validate your request|are you a robot/i;
   const skipped={appointments:0,robotCheck:0};
   const keep=x=>{const t=titles.get(x.url)||'';if(CAPTCHA.test(x.text)){skipped.robotCheck++;return false;}if(APPOINT.test(t)){skipped.appointments++;return false;}return true;};

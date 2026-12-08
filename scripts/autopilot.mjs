@@ -32,6 +32,9 @@ export const JOBS=[
   // Weekly since Dec. 3, 2026 (the owner's call), as is the truth job: new promises and fact-checks count within days.
   {key:'statements-export',when:'days:7',what:'press releases and posts, and the campaign promises tagged automatically',steps:[['scripts/export-statements.mjs'],['scripts/auto-statements.mjs'],['scripts/question-statements.mjs'],['scripts/build-promises.mjs']]},
   // The Trustworthy tab's Top 3 issues they talk about, from what the refresh read of their speeches and posts (since Dec. 8, 2026).
+  // Since Dec. 8, 2026: members' press releases and newsletters from America's Political Pulse (needs PULSE_KEY in .dev.vars),
+  // saved as issue counts for the Top 3 just below. Its own job, so the Top 3 is still rebuilt when this one can't run.
+  {key:'pulse-congress',when:'days:7',what:'Trustworthy: press releases and newsletters for the top 3 issues (America\'s Political Pulse)',hours:2,steps:[['scripts/pulse-congress.mjs']]},
   {key:'top-issues',when:'days:7',what:'Trustworthy: the top 3 issues each person talks about',steps:[['scripts/top-issues.mjs']]},
   // Claude reads the new speeches, releases and posts for pledges (since Dec. 6, 2026): they wait in data/promise-extractions-queue.json for a person's approval (npm run promises:extract -- --approve). Needs ANTHROPIC_API_KEY in .dev.vars.
   {key:'promise-finder',when:'days:7',what:'Trustworthy: pledges Claude finds in new speeches and press releases, queued for review',steps:[['scripts/find-promises-ai.mjs']]},
@@ -39,6 +42,9 @@ export const JOBS=[
   {key:'truth',when:'days:7',what:'Trustworthy: fact-checked claims, and vote claims decided automatically',steps:[['scripts/export-truth.mjs'],['scripts/find-record-claims.mjs'],['scripts/check-vote-claims.mjs'],['scripts/auto-vote-claims.mjs'],['scripts/build-truth.mjs']]},
   // Since Dec. 3, 2026 a bill introduced again under the name of one already coded gets its side with no one reviewing.
   {key:'bills',when:'days:7',what:'Ideology and Working Families First: new bills on the questions, reintroduced ones coded automatically',hours:4,steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/auto-bill-coding.mjs'],['scripts/build-question-record.mjs'],['scripts/build-promises.mjs']];}},
+  // The Governors page (since Dec. 8, 2026): their press releases read again from America's Political Pulse (needs PULSE_KEY
+  // in .dev.vars), then public/governors.json rebuilt with the Top 3 and Working Families First by rule G1.
+  {key:'governors',when:'days:7',what:'Governors: Top 3 issues and Working Families First',steps:[['scripts/pulse-governors.mjs','--top3'],['scripts/build-governors.mjs']]},
   // The Senate's disclosure site can't be read by the refresh: a batch of 30 pages every 3 days, imported after.
   {key:'senate-reports',when:'days:3',what:'Senate annual and trade reports',hours:3,steps:[['scripts/efd-browser.mjs','--batch','30','--import']]},
   {key:'corporate-pacs',when:'month',what:'PAC checks, trackers and seating charts (FEC bulk files)',hours:10,steps:[['scripts/build-corporate-pacs.mjs']]},

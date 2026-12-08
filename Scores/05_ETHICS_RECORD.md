@@ -57,6 +57,7 @@ A part waiting on its records (trades come from the update service) shows its no
 
 ## THINGS STILL NOT ADDED, UPDATED, OR CALCULATED YET
 
+- **Governors** (since Dec. 8, 2026): "Waiting" until each state's ethics commission, disclosure and court records are read.
 - **Outside Income & Conflicts (35%) and Gifts & Travel (20%)** cover only the 13 sitting members whose reports are read and reviewed. Since Nov. 28, 2026, the export takes every senator and House member in office whose reports the refresh has read, and each organization on them is decided automatically from its lookup, with no one reviewing (interested when it lobbied on an issue their committees handle or holds contracts from an agency they oversee; it agrees with all 37 decisions reviewed by hand before; whether it works in an industry they oversee isn't weighed automatically). `npm start` runs the export, the lookups and the rebuild once a day. Lobbyist Overlap, Contracts for Donors and Foreign Agent aren't matched yet. A grade also needs the legal-record review, which only the full profiles have.
 - **Committee sectors** (which industries each committee oversees, for Trade Conflicts) are a draft that needs review.
 - **Senate annual reports' due and filed dates** for the last 3 years, for Stock Disclosure Dodger's annual part.

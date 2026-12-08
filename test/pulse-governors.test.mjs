@@ -81,8 +81,9 @@ test('governor Top 3 leaves out appointment notices and robot-check pages',async
   const rows=[];
   for(let i=0;i<15;i++)rows.push({url:`https://gov.example/j${i}`,date:'2026-05-01',title:`Governor Announces Jobs ${i}`,text:`The governor signed a bill to cut taxes and grow jobs for small business owners, number ${i}.`});
   for(let i=0;i<20;i++)rows.push({url:`https://gov.example/a${i}`,date:'2026-05-01',title:`Governor Announces Cabinet Appointments ${i}`,text:`She graduated from the University of Maryland and taught at a public school for students, number ${i}.`});
+  rows.push({url:'https://gov.example/t',date:'2026-05-01',title:'Governor Moore Announces Additional Cabinet Leadership Transitions',text:'She graduated from the University of Maryland and taught at a public school for many students.'});
   rows.push({url:'https://gov.example/c',date:'2026-05-01',title:'x',text:'Please solve this captcha to proceed to the website and continue reading.'});
   const t=governorTop3(rows,'2026-12-08');
-  assert.deepEqual(t.skipped,{appointments:20,robotCheck:1});
+  assert.deepEqual(t.skipped,{appointments:21,robotCheck:1},'cabinet transitions count as appointment notices');
   assert.deepEqual(t.top.map(x=>x[0]),['economic']);
 });

@@ -1,7 +1,8 @@
 // The three issues each person talks about most (since Dec. 8, 2026), for the card on the Trustworthy tab. Shown only:
 // not part of any grade. Reads what they said this Congress: their floor speeches (data/record-statements, from npm run
 // record:collect), press releases and posts (data/collected-statements, from scripts/export-statements.mjs) and their
-// campaign-site pages and posts (data/campaign-text). Each speech, release, post or page counts once, for the issue most
+// campaign-site pages and posts (data/campaign-text), and since Dec. 8, 2026 their press releases and newsletters in America's
+// Political Pulse (data/pulse-statements, from npm run pulse:congress, saved as issue counts). Each speech, release, post or page counts once, for the issue most
 // of its sentences name (two at most when tied; one spread evenly across three or more counts for none). The issues are
 // the alignment questions' 17 categories (public/questions.json), found from the words below. Top 3: the issues with the
 // most, a tie going to the one with more sentences about it. Below the minimum it says "not enough yet", never a guess.
@@ -9,6 +10,7 @@
 // Writes public/top-issues.json.
 //   npm run top-issues
 import fs from 'node:fs';
+import crypto from 'node:crypto';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 
@@ -74,6 +76,11 @@ export const SUBTOPICS={
 // Paperwork a member only submits for the Record, not their words: the Foreign Relations chair's arms-sale notices.
 export const PAPERWORK=/^ARMS SALES NOTIFICATIONS?\b/i;
 
+// The words hash and the link as compared with America's Political Pulse's statements (data/pulse-statements, from
+// npm run pulse:congress, since Dec. 8, 2026): the hash of the first 400 characters of words, and the link without its
+// http(s), www., trailing slash or #part.
+export const hashWords=w=>crypto.createHash('sha1').update(w).digest('hex').slice(0,12);
+export const linkKey=u=>u?String(u).trim().toLowerCase().replace(/^https?:\/\//,'').replace(/^www\./,'').replace(/#.*$/,'').replace(/\/+$/,''):null;
 // Everything one person said since SINCE, from the three folders: [{source, date, text, url}], each URL once.
 export function statementsOf(id,{root=ROOT,since=SINCE}={}){
   const readIf=f=>{try{return JSON.parse(fs.readFileSync(path.join(root,f),'utf8'));}catch{return null;}};
@@ -81,7 +88,7 @@ export function statementsOf(id,{root=ROOT,since=SINCE}={}){
   const out=[],seen=new Set(),words=new Set(),add=(source,date,text,url,body=text)=>{
     if(!date||date<since)return;const k=url||`${source}|${date}|${text.slice(0,80)}`;if(seen.has(k))return;seen.add(k);
     const w=String(body).replace(/\s+/g,' ').trim().toLowerCase().slice(0,400);if(w.length>40){if(words.has(w))return;words.add(w);}
-    out.push({source,date,text,url:url||null});};
+    out.push({source,date,text,url:url||null,w});};
   for(const s of readIf(`data/record-statements/${id}.json`)?.statements||[]){
     if(PAPERWORK.test(String(s.title||'').trim()))continue;
     add('floor',s.date,`${s.title||''}. ${(s.sentences||[]).join(' ')}`,s.url,(s.sentences||[]).join(' '));
@@ -94,7 +101,14 @@ export function statementsOf(id,{root=ROOT,since=SINCE}={}){
     for(const p of c.posts||[])add('post',p.date,p.text||'',p.url);
     for(const p of c.pages||[])add('site',p.date,`${p.title||''}\n${p.text||''}`,p.url);
   }
-  return out;
+  // Their press releases and newsletters in America's Political Pulse, saved as issue counts (no words): each counts
+  // unless the site already read the same link or the same words.
+  const links=new Set(out.map(s=>linkKey(s.url)).filter(Boolean)),hashes=new Set(out.filter(s=>s.w.length>40).map(s=>hashWords(s.w)));
+  for(const [date,url,source,h,main,subs] of readIf(`data/pulse-statements/${id}.json`)?.statements||[]){
+    if(!date||date<since)continue;const k=linkKey(url);if((k&&links.has(k))||hashes.has(h))continue;if(k)links.add(k);hashes.add(h);
+    out.push({source,date,text:'',url:url||null,main,subs});
+  }
+  return out.map(({w,...s})=>s);
 }
 
 // One person's result: {n (statements with a main issue), src (of those, by source), top: [[issue, statements], …] up to
@@ -102,7 +116,7 @@ export function statementsOf(id,{root=ROOT,since=SINCE}={}){
 export function topIssues(statements){
   const count={},sent={},src={},by={};let n=0;
   for(const s of statements){
-    const main=mainIssues(s.text);if(!main.length)continue;
+    const main=s.main||mainIssues(s.text);if(!main.length)continue;
     n++;src[s.source]=(src[s.source]||0)+1;
     for(const [c,k] of main){count[c]=(count[c]||0)+1;sent[c]=(sent[c]||0)+k;(by[c]||={})[s.source]=(by[c][s.source]||0)+1;}
   }
@@ -111,7 +125,7 @@ export function topIssues(statements){
   const subs={};
   for(const [c] of top){
     if(!SUBTOPICS[c])continue;const k={};
-    for(const s of statements)if(mainIssues(s.text).some(m=>m[0]===c))for(const [name,re] of SUBTOPICS[c])if(re.test(s.text))k[name]=(k[name]||0)+1;
+    for(const s of statements)if((s.main||mainIssues(s.text)).some(m=>m[0]===c))for(const [name,re] of SUBTOPICS[c])if(s.subs?s.subs.includes(name):re.test(s.text))k[name]=(k[name]||0)+1;
     subs[c]=Object.entries(k).filter(x=>x[1]>=MIN_SUBTOPIC).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,3);
   }
   // Each listed issue's statements by source, for the count's breakdown (since Dec. 8, 2026).
@@ -121,7 +135,7 @@ export function topIssues(statements){
 
 export function buildAll({root=ROOT,since=SINCE,today=new Date().toISOString().slice(0,10)}={}){
   const ids=new Set();
-  for(const d of ['data/record-statements','data/collected-statements','data/campaign-text']){
+  for(const d of ['data/record-statements','data/collected-statements','data/campaign-text','data/pulse-statements']){
     let fl=[];try{fl=fs.readdirSync(path.join(root,d));}catch{}
     for(const f of fl)if(f.endsWith('.json')&&!f.startsWith('_'))ids.add(f.slice(0,-5));
   }
