@@ -22,6 +22,7 @@
 //                                           last name, a first name or a form of it), and only when exactly one Pulse
 //                                           official passes. Up to 500 statements a person. Writes
 //                                           data/pulse-federal-check.json (counts only, no text). About 15-25 minutes.
+//                                           --only adams,aharris checks just those people.
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
@@ -149,7 +150,8 @@ async function federal(key){
     for(const o of rows.map(officialOf))if(o.bioguide)byBio.set(o.bioguide,o);
     log.officials.federal+=rows.length;cursor=nextOf(r.json);if(!cursor)break;
   }
-  const people=waitingPeople();
+  const onlyIx=process.argv.indexOf('--only'),only=onlyIx>0?new Set(String(process.argv[onlyIx+1]||'').split(',')):null;
+  const people=waitingPeople().filter(p=>!only||only.has(p.id));
   console.log(`${people.length} people say not enough yet; Pulse lists ${log.officials.federal} federal officials (${byBio.size} with a bioguide ID).`);
   for(const p of people){
     const row={id:p.id,name:p.name,kind:p.kind,siteN:p.siteN,match:null};
