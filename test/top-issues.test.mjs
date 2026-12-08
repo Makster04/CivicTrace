@@ -78,8 +78,8 @@ test('subtopics under Economic, Foreign Policy and Healthcare: each needs 3, few
   assert.deepEqual(r.subs.healthcare,[['Medicaid',4]]);
   const file={since:'2025-01-03',min:15,minIssue:3,minSubtopic:3,people:{x:r}};
   const html=topIssuesCard('x',file,{economic:'Economic',foreign:'Foreign Policy',healthcare:'Healthcare'});
-  assert.match(html,/Economic<span class="ti-sub">\(Tariffs, Taxes\)<\/span>/);
-  assert.match(html,/Foreign Policy<span class="ti-sub">\(Iran\)<\/span>/);
+  assert.match(html,/Economic<span class="ti-n"[^>]*>[^<]*<\/span><\/span><span class="ti-sub">\(Tariffs, Taxes\)<\/span>/);
+  assert.match(html,/Foreign Policy<span class="ti-n"[^>]*>[^<]*<\/span><\/span><span class="ti-sub">\(Iran\)<\/span>/);
 });
 
 test('the same words printed under two headings count once',()=>{
@@ -90,4 +90,14 @@ test('the same words printed under two headings count once',()=>{
     {date:'2026-09-14',title:'Introductory Statement on S. 5390',url:'a',sentences:words},
     {date:'2026-09-14',title:'STATEMENTS ON INTRODUCED BILLS AND JOINT RESOLUTIONS',url:'b',sentences:words}]}));
   assert.equal(statementsOf('y',{root}).length,1);
+});
+
+test('each issue shows how many statements it was found in, with the kinds on hover',()=>{
+  const st=(text,source)=>({source,date:'2026-01-01',text});
+  const med=[st('Cutting Medicaid would close rural clinics here.','floor'),st('Cutting Medicaid would close rural clinics here.','floor'),st('Medicaid keeps our hospitals open in small towns.','post')];
+  const r=topIssues([...med,...[...Array(12)].map(()=>st('Tariffs raise prices on every family in this state.','site'))]);
+  assert.deepEqual(r.bySrc.healthcare,{floor:2,post:1});
+  const html=topIssuesCard('x',{since:'2025-01-03',min:15,minIssue:3,people:{x:r}},{economic:'Economic',healthcare:'Healthcare'});
+  assert.match(html,/Economic<span class="ti-n" title="12 campaign-site pages">· 12 statements<\/span>/);
+  assert.match(html,/Healthcare<span class="ti-n" title="2 floor speeches and 1 post">· 3 statements<\/span>/);
 });

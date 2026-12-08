@@ -100,11 +100,11 @@ export function statementsOf(id,{root=ROOT,since=SINCE}={}){
 // One person's result: {n (statements with a main issue), src (of those, by source), top: [[issue, statements], …] up to
 // 3 with at least MIN_ISSUE each, enough (n meets the minimum)}.
 export function topIssues(statements){
-  const count={},sent={},src={};let n=0;
+  const count={},sent={},src={},by={};let n=0;
   for(const s of statements){
     const main=mainIssues(s.text);if(!main.length)continue;
     n++;src[s.source]=(src[s.source]||0)+1;
-    for(const [c,k] of main){count[c]=(count[c]||0)+1;sent[c]=(sent[c]||0)+k;}
+    for(const [c,k] of main){count[c]=(count[c]||0)+1;sent[c]=(sent[c]||0)+k;(by[c]||={})[s.source]=(by[c][s.source]||0)+1;}
   }
   const order=Object.keys(count).sort((a,b)=>count[b]-count[a]||sent[b]-sent[a]||a.localeCompare(b));
   const enough=n>=MIN_STATEMENTS,top=enough?order.filter(c=>count[c]>=MIN_ISSUE).slice(0,3).map(c=>[c,count[c]]):[];
@@ -114,7 +114,9 @@ export function topIssues(statements){
     for(const s of statements)if(mainIssues(s.text).some(m=>m[0]===c))for(const [name,re] of SUBTOPICS[c])if(re.test(s.text))k[name]=(k[name]||0)+1;
     subs[c]=Object.entries(k).filter(x=>x[1]>=MIN_SUBTOPIC).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,3);
   }
-  return {n,src,enough,top,...(Object.keys(subs).length?{subs}:{})};
+  // Each listed issue's statements by source, for the count's breakdown (since Dec. 8, 2026).
+  const bySrc=Object.fromEntries(top.map(([c])=>[c,by[c]]));
+  return {n,src,enough,top,...(top.length?{bySrc}:{}),...(Object.keys(subs).length?{subs}:{})};
 }
 
 export function buildAll({root=ROOT,since=SINCE,today=new Date().toISOString().slice(0,10)}={}){
@@ -125,7 +127,7 @@ export function buildAll({root=ROOT,since=SINCE,today=new Date().toISOString().s
   }
   const people={};
   for(const id of [...ids].sort())people[id]=topIssues(statementsOf(id,{root,since}));
-  return {about:`The three issues each person talks about most, for the card on the Trustworthy tab (shown only, not part of any grade): {person id: {n: their speeches, releases, posts and campaign pages since ${since} with a main issue, src: those by source, enough: at least ${MIN_STATEMENTS}, top: [[issue category, statements], …], subs: {economic, foreign or healthcare: [[subtopic, statements], …] up to 3, each in at least ${MIN_SUBTOPIC}}}}. Written by scripts/top-issues.mjs; the rules are in Scores/02_TRUSTWORTHY.md.`,
+  return {about:`The three issues each person talks about most, for the card on the Trustworthy tab (shown only, not part of any grade): {person id: {n: their speeches, releases, posts and campaign pages since ${since} with a main issue, src: those by source, enough: at least ${MIN_STATEMENTS}, top: [[issue category, statements], …], bySrc: {issue: those statements by source}, subs: {economic, foreign or healthcare: [[subtopic, statements], …] up to 3, each in at least ${MIN_SUBTOPIC}}}}. Written by scripts/top-issues.mjs; the rules are in Scores/02_TRUSTWORTHY.md.`,
     built:today,since,min:MIN_STATEMENTS,minIssue:MIN_ISSUE,minSubtopic:MIN_SUBTOPIC,people};
 }
 
