@@ -81,6 +81,7 @@
     "promises:extract": "node scripts/promise-extractions.mjs",
     "claims:check": "node --no-warnings=ExperimentalWarning scripts/claim-check.mjs",
     "review:desk": "node --no-warnings=ExperimentalWarning scripts/review-desk.mjs",
+    "research:scan": "node --no-warnings=ExperimentalWarning scripts/research-scan.mjs",
     "statements:accept": "node scripts/accept-statements.mjs",
     "truth:export": "node scripts/export-truth.mjs",
     "truth:build": "node scripts/build-truth.mjs",
