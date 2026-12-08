@@ -10,6 +10,7 @@
 //   trade    trades the stock-trade watch found (data/trade-watch-queue.json)          y the filing shows it · n it doesn't
 //   legal    records naming someone (data/legal-review-queue.json)                     n not about them · y about them: a case to write
 //   promise  commitments the promise finder linked to a bill (data/promise-queue.json) y the draft verdict · k p b c w u · n not a promise
+//   lead     High and Medium leads from the research scan (data/research-log.json)    c checked (its record was looked at) · d dismiss
 // A "y" on a claim adds it to data/record-claims.json; on a pledge, to data/question-statements.json (checked word for
 // word again); a verdict on a promise, to public/research.json (data/promise-decisions.json keeps every decision, so an
 // item never comes back). Turned-down claims and pledges are remembered, so they aren't queued again.
@@ -21,13 +22,14 @@ import {checkExtractions,docsOf,extractionKey,peopleSet} from './promise-extract
 import {CODED,merge} from './accept-statements.mjs';
 import {KEYS,reviewedStatement,addCheck,profiledIds,didText} from './review-promises.mjs';
 import {verdictLabel,FLAGS} from '../src/promise-finder.mjs';
+import {openLeads,leadKey,SCORE_NAMES} from './research-scan.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 export const BATCH='.local/review-batch.json';
 export const FILES={claim:'data/claim-check-queue.json',pledge:'data/promise-extractions-queue.json',trade:'data/trade-watch-queue.json',legal:'data/legal-review-queue.json',
-  legalReviews:'data/legal-reviews.json',promise:'data/promise-queue.json',decisions:'data/promise-decisions.json',research:'public/research.json',claims:'data/record-claims.json',coded:CODED};
-export const KINDS=['claim','pledge','trade','legal','promise'];
-export const LETTERS={claim:'yn',pledge:'yn',trade:'yn',legal:'yn',promise:'ykpbcwun'};
+  legalReviews:'data/legal-reviews.json',promise:'data/promise-queue.json',decisions:'data/promise-decisions.json',research:'public/research.json',claims:'data/record-claims.json',coded:CODED,lead:'data/research-log.json'};
+export const KINDS=['claim','pledge','trade','legal','promise','lead'];
+export const LETTERS={claim:'yn',pledge:'yn',trade:'yn',legal:'yn',promise:'ykpbcwun',lead:'cd'};
 const VERDICTS=['consistent','partial','contradiction','changed'];
 const readIf=f=>{try{return JSON.parse(fs.readFileSync(path.join(root,f),'utf8'));}catch{return null;}};
 
@@ -45,6 +47,9 @@ export function openItems(s){
     open.sort((a,b)=>(a.debate?1:0)-(b.debate?1:0)||(rank[a.confidence]??3)-(rank[b.confidence]??3));
     for(const x of open)out.push({kind:'promise',ref:x.id,item:x});
   }
+  // research leads: High first, then the newest
+  const leads=openLeads(s.lead).sort((a,b)=>(a.significance==='high'?0:1)-(b.significance==='high'?0:1)||String(b.published).localeCompare(String(a.published)));
+  for(const x of leads)out.push({kind:'lead',ref:leadKey(x),item:x});
   return out;
 }
 export function counts(s){const c=Object.fromEntries(KINDS.map(k=>[k,0]));for(const o of openItems(s))c[o.kind]++;
@@ -57,6 +62,7 @@ export function card(o,n,label=x=>x){
   if(o.kind==='pledge')return `[${n}] PLEDGE · ${x.person} · ${x.date} · ${x.where}\n    "${x.quote}"\n    ${x.url}\n    Question: ${label(x.question)}, side ${x.side} (${x.sideText||''})\n    y approves it (counts once its bills and votes are matched) · n turns it down`;
   if(o.kind==='trade')return `[${n}] STOCK TRADE · ${x.name} (${x.chamber==='S'?'Senate':'House'}) · ${x.owner==='member'?'their own account':x.owner+'\'s account'}\n    ${x.side} ${x.ticker||x.asset} (${x.kind}), ${x.amount||'amount not read'}; traded ${x.traded||'?'}, disclosed ${x.disclosed||'?'}\n    Filing: ${x.filing}\n    y the filing shows this trade · n it doesn't (wrong person or details). A disclosure isn't wrongdoing.`;
   if(o.kind==='legal')return `[${n}] LEGAL RECORD · ${x.name} (${x.person}) · ${x.source||''} ${x.date||''}\n    ${x.title||''}\n    ${x.url}\n    n not about them (someone else with the name, or only a mention) · y about them (a case to write in data/legal-reviews.json)`;
+  if(o.kind==='lead')return `[${n}] RESEARCH LEAD (${x.significance}) · ${x.people?.length?x.people.map(p=>p.name).join(', '):(x.unmatched||[]).join(', ')||'no one on the site'} · ${x.publisher} ${x.published}${x.access!=='open'?` (${x.access})`:''}\n    ${x.title}\n    ${cut(x.summary,420)}\n    ${x.url}${x.primary_url?`\n    Record: ${x.primary_url}`:''}\n    Bears on: ${(x.scores||[]).map(k=>SCORE_NAMES[k]||k).join(', ')||'no score named'}${(x.touches||[]).length?` (${x.touches.map(t=>`${t.id}: ${t.grade}`).join(', ')})`:''}${x.open_item?` · open item: ${x.open_item}`:''}\n    To do: ${x.action||'check the record it points to'}\n    A lead, not evidence: it changes no score. c checked (the record was looked at and handled through its score's own steps) · d dismiss (not relevant, or not about them)`;
   const flags=(x.flags||[]).map(f=>FLAGS[f]||f);
   return `[${n}] PROMISE vs RECORD · ${x.name||x.person} · ${x.kind==='promise'?'promise':'stance'}, ${x.side==='oppose'?'against':'for'}${x.debate?' · said in debate: shown, not scored':''}\n    Said ${x.said.date} (${x.said.src.t}): "${cut(x.said.text,420)}"\n    ${x.said.src.u}\n    Bill: ${[x.measure||x.bill,x.title].filter(Boolean).join(' ')} (${x.link?.how==='named'?'named in it':'linked by subject'})\n    Record: ${didText(x)}\n    Draft verdict: ${x.draft?.label||'none'}: ${x.draft?.why||''}${flags.length?`\n    Check: ${flags.join(' · ')}`:''}\n    y the draft${VERDICTS.includes(x.draft?.assessment)?` (${verdictLabel(x.draft.assessment)})`:' (none: answer k p b c w u or n)'} · k kept · p partly · b broken · c changed · w waiting · u unclear · n not a promise or the wrong bill`;
 }
@@ -100,6 +106,10 @@ export function apply(s,o,letter,{today=new Date().toISOString().slice(0,10),ple
     p.found=p.found.filter(y=>y.url!==x.url);if(!p.found.length)delete s.legal.people[x.person];
     return {done:`${x.name}: not about them`,dirty:['legal','legalReviews'],next:'legal'};
   }
+  if(o.kind==='lead'){
+    const f=(s.lead.findings||[]).find(y=>leadKey(y)===o.ref);f.status=letter==='c'?'checked':'dismissed';f.reviewed=today;
+    return {done:`research lead "${cut(x.title,60)}": ${f.status}`,dirty:['lead']};
+  }
   // promise
   if(letter==='n'){s.decisions[o.ref]={decision:'left out',why:'not a promise or the wrong bill (review desk)',at:today};return {done:`left out ${x.person}'s item`,dirty:['decisions']};}
   const assessment=letter==='y'?(VERDICTS.includes(x.draft?.assessment)?x.draft.assessment:null):KEYS[letter];
@@ -115,7 +125,7 @@ export const NEXT={truth:'npm run truth:build (counts the approved claims)',stat
   legal:'the monthly npm run legal:check clears the records marked not about them (or on the Mac: npm run legal:check -- --only <ids>)',case:'ask Claude to write the case for each record marked about them (data/legal-reviews.json, as the other cases are written)'};
 const SAVE={research:v=>JSON.stringify(v,null,2),decisions:v=>JSON.stringify(Object.fromEntries(Object.entries(v).sort(([a],[b])=>a.localeCompare(b))),null,1)+'\n',pledge:v=>JSON.stringify(v,null,1)};
 function load(withPromises){
-  const s={};for(const k of ['claim','pledge','trade','legal','legalReviews','claims','coded'])s[k]=readIf(FILES[k]);
+  const s={};for(const k of ['claim','pledge','trade','legal','legalReviews','claims','coded','lead'])s[k]=readIf(FILES[k]);
   if(withPromises){s.promise=readIf(FILES.promise);s.decisions=readIf(FILES.decisions)||{};s.research=readIf(FILES.research);s.profiled=s.research?profiledIds(s.research):new Set();}
   return s;
 }
@@ -151,5 +161,5 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     console.log(`${items.length} of ${total} waiting.\n\n${items.map((o,i)=>card(o,i+1,label)).join('\n\n')}\n\nAnswer like: npm run review:desk -- --decide "1y 2n 3-5y" (s or no answer skips one).`);
     process.exit(0);
   }
-  console.log(`Waiting for review: ${total} in all.\n  vote claims (claim checker)        ${c.claim}\n  pledges (promise finder)           ${c.pledge}\n  stock trades (trade watch)         ${c.trade}\n  legal records (legal check)        ${c.legal}${c.caseToWrite?` (+${c.caseToWrite} about them, a case to write)`:''}\n  promises vs record (finder queue)  ${c.promise}\nnpm run review:desk -- --next 10 shows the next 10.`);
+  console.log(`Waiting for review: ${total} in all.\n  vote claims (claim checker)        ${c.claim}\n  pledges (promise finder)           ${c.pledge}\n  stock trades (trade watch)         ${c.trade}\n  legal records (legal check)        ${c.legal}${c.caseToWrite?` (+${c.caseToWrite} about them, a case to write)`:''}\n  promises vs record (finder queue)  ${c.promise}\n  research leads (research scan)     ${c.lead}\nnpm run review:desk -- --next 10 shows the next 10.`);
 }
