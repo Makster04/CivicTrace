@@ -87,6 +87,16 @@ Since Dec. 8, 2026 the Trustworthy tab has a card listing the three issues a per
 - **Minimum:** a top 3 needs at least 15 statements with a main issue, and an issue needs at least 3 of them to be listed. Below 15 the card says "Not enough to tell yet" and gives the count. It never guesses. When fewer than 3 issues reach 3, it lists the ones that do and says so.
 - **Known limits:** floor speech files keep only the sentences that name an alignment question's phrases or make a commitment, so subjects no question covers are undercounted. A speech that kept only one passing sentence (such as "law enforcement" in a funding speech) counts for that issue.
 
+### Governors' Top 3
+
+Since Dec. 8, 2026 each governor's page has the same card, from their press releases and statements since Jan. 1, 2025 in America's Political Pulse (Westwood and Lelkes, 2024, CC BY 4.0), read by `npm run pulse:governors -- --top3` on the owner's Mac (it needs PULSE_KEY) into `data/pulse-governors-top3.json`. The issues, the one-count-per-statement rule, the subtopics and the minimums are the same as above. Three things are left out for governors only (approved Dec. 8, 2026):
+
+- **Appointment notices** (a title that says appoint, nominate, names someone to a board, commission, court or cabinet, a judicial vacancy, staff leadership or cabinet transitions): their biographies made Education look bigger than it is.
+- **Robot-check pages** ("solve this captcha", "are you a robot"): Minnesota's 45 statements are all such pages, so Tim Walz shows not enough yet, with that reason.
+- **The newsroom footer**: a sentence printed under at least 3 releases and a fifth of them is removed before counting.
+
+On Dec. 8, 2026, 41 of the 50 had a Top 3. Pulse has nothing from Illinois, Kansas, New Hampshire, Rhode Island or South Dakota, only 3 from Colorado and 1 from Wyoming, and Oregon's Tina Kotek has 14, one short.
+
 ## THINGS STILL NOT ADDED, UPDATED, OR CALCULATED YET
 
 - **Fact-checkers' terms (checked Dec. 2, 2026):** only FactCheck.org is cleared in `data/fact-checkers.json`. PolitiFact and Check Your Fact need written permission. The Washington Post's, AP's, Reuters', USA Today's, Snopes' and AFP's terms couldn't be read, and Lead Stories gives none. Until PolitiFact agrees, few people have 5 fact-checked claims.

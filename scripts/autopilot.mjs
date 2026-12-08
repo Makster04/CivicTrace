@@ -39,6 +39,9 @@ export const JOBS=[
   {key:'truth',when:'days:7',what:'Trustworthy: fact-checked claims, and vote claims decided automatically',steps:[['scripts/export-truth.mjs'],['scripts/find-record-claims.mjs'],['scripts/check-vote-claims.mjs'],['scripts/auto-vote-claims.mjs'],['scripts/build-truth.mjs']]},
   // Since Dec. 3, 2026 a bill introduced again under the name of one already coded gets its side with no one reviewing.
   {key:'bills',when:'days:7',what:'Ideology and Working Families First: new bills on the questions, reintroduced ones coded automatically',hours:4,steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/auto-bill-coding.mjs'],['scripts/build-question-record.mjs'],['scripts/build-promises.mjs']];}},
+  // The Governors page (since Dec. 8, 2026): their press releases read again from America's Political Pulse (needs PULSE_KEY
+  // in .dev.vars), then public/governors.json rebuilt with the Top 3 and Working Families First by rule G1.
+  {key:'governors',when:'days:7',what:'Governors: Top 3 issues and Working Families First',steps:[['scripts/pulse-governors.mjs','--top3'],['scripts/build-governors.mjs']]},
   // The Senate's disclosure site can't be read by the refresh: a batch of 30 pages every 3 days, imported after.
   {key:'senate-reports',when:'days:3',what:'Senate annual and trade reports',hours:3,steps:[['scripts/efd-browser.mjs','--batch','30','--import']]},
   {key:'corporate-pacs',when:'month',what:'PAC checks, trackers and seating charts (FEC bulk files)',hours:10,steps:[['scripts/build-corporate-pacs.mjs']]},

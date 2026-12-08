@@ -45,6 +45,18 @@ Corporation Compromised = 0.65 × Business-Funder Voting + 0.35 × Lobbied Bills
 - **A missing part drops out** and the other is rescaled.
 - **Minimum:** 3 scored actions for a number, and 10 scored actions on at least 5 different bills for a grade. Under that, the number is shown as **provisional**, with no letter, and left out of the Rankings and Scores lists, the share card and the news (since Nov. 20, 2026). On Nov. 21, 2026, six more bills of this Congress were scored, and on Nov. 24 one more, the repeal of the CFPB's oversight of payment apps (S.J.Res. 28), plus the Senate's vote on S. 3385, counted as a version of the three-year ACA extension (H.R. 1834): 18 bills in all, 11 of them from this Congress. Most members who served the whole term now have a grade: 461 of the 527 people graded on the site, up from none. 24 are still provisional: the senators first elected in 2024 (9 scored bills each, one short) and House members who arrived in special elections. The grades still follow party closely: every Democrat is between 78.2% and 100%, every Republican between 0% and 37% (Hawley, who voted for the ACA extension), and about two in three are exactly 0% or 100%. Bills where members crossed party lines and groups on both sides took positions are rare; the ones found (the CLARITY and GENIUS crypto bills, the Faster Labor Contracts Act and the ACA extension) are scored.
 
+## Governors
+
+Since Dec. 8, 2026 (rule G1, approved by the owner that day). A governor casts no votes, so their actions on the state bills already scored here (`public/state-pvp.json`) take the place of roll calls:
+
+- **A signature** takes the bill's own side and counts 1. **A veto** takes the other side and counts 1.5. **A bill let become law unsigned** counts 0. **A pocket veto** counts as a veto. Line-item vetoes aren't counted yet. A bill passed in House and Senate versions counts once, under the key it's scored by.
+- **Each bill weighs** |its score| ÷ 100 × the action's weight. Legislative Action is the working-people points over all points. Corporation Compromised isn't figured for governors yet, so the grade is Legislative Action alone (the same fallback as when it's missing in Congress).
+- **The minimum** is Congress's: 10 actions on 5 bills for a letter; at least 3 for a provisional number.
+- **Examples (Dec. 8, 2026):** Wes Moore signed 12 scored Maryland bills, 10 of them on the working-people side: 83.3%, a B. Kim Reynolds signed 5 scored Iowa bills, none on the working-people side: 0.0%, provisional (5 actions, short of 10).
+- **Only Iowa and Maryland** have scored bills, so the other 48 governors show "Waiting".
+
+The actions are read by hand into `data/governor-actions.json`; `scripts/build-governors.mjs` does the arithmetic.
+
 ## THINGS STILL NOT ADDED, UPDATED, OR CALCULATED YET
 
 - **State bills outside Iowa and Maryland:** California publishes the groups for and against each bill in its committee analyses (the Legislature's downloadable database, about 1.2 GB a session, to be read on the Mac); not built yet. Texas's and California's bill pages refuse automated readers, so they're left alone. Arizona (its Request to Speak lists), Colorado (lobbyists' reported bill positions) and Illinois (witness slips) also publish positions and haven't been built; Illinois's site didn't answer.
