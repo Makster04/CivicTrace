@@ -89,6 +89,7 @@
     "truth:votes": "node scripts/check-vote-claims.mjs",
     "truth:auto": "node scripts/auto-vote-claims.mjs",
     "promises:build": "node scripts/build-promises.mjs",
+    "top-issues": "node scripts/top-issues.mjs",
     "record:collect": "node --no-warnings=ExperimentalWarning scripts/collect-record.mjs",
     "coverage": "node scripts/coverage.mjs",
     "coverage:scores": "node scripts/score-coverage.mjs",
