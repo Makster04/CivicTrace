@@ -27,5 +27,19 @@ test('sums up one governor\'s page: dates, text, more pages',()=>{
 
 test('reads a governor from an officials row',()=>{
   assert.deepEqual(officialOf({id:7,first_name:'Wes',last_name:'Moore',state:'md',party:'Democrat',level:'governor'}),
-    {id:7,name:'Wes Moore',state:'MD',party:'Democrat',level:'governor',chamber:null});
+    {id:7,bioguide:null,name:'Wes Moore',state:'MD',party:'Democrat',level:'governor',chamber:null});
+});
+
+test('federal check: a statement the site already read is not new; a namesake is not them',async()=>{
+  const {newStatements,sameName}=await import('../scripts/pulse-governors.mjs');
+  const site=[{url:'https://x.house.gov/a',text:'Old release about border security and the southern border today.'}];
+  const rows=[{url:'https://x.house.gov/a',text:'anything'},{url:'https://x.house.gov/b',text:'Old release about border security and the southern border today.'},
+    {url:'https://x.house.gov/c',text:'A new release on prescription drug prices and Medicaid for seniors.'},{url:'https://x.house.gov/c',text:'dup'}];
+  const n=newStatements(rows,site);assert.equal(n.length,1);assert.equal(n[0].url,'https://x.house.gov/c');
+  const p={name:'Jason Smith',state:'MO'};
+  assert.equal(sameName(p,{name:'Jason Smith',state:'MO'}),true);
+  assert.equal(sameName(p,{name:'Adrian Smith',state:'NE'}),false);
+  assert.equal(sameName(p,{name:'Jason Smith',state:'NE'}),false);
+  assert.equal(sameName({name:'Mike Collins',state:'GA'},{name:'Michael Collins',state:'GA'}),true);
+  assert.equal(sameName({name:'Mike Collins',state:'GA'},{name:'Susan Collins',state:'GA'}),false);
 });

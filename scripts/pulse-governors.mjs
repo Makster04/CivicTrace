@@ -7,13 +7,26 @@
 //   npm run pulse:governors                 needs PULSE_KEY in .dev.vars (free key from americaspoliticalpulse.com)
 //   npm run pulse:governors -- --state MD   one state only
 // Writes data/pulse-governors-check.json (no key in it). About 105 requests, one a second.
+//   npm run pulse:governors -- --federal    instead: everyone whose Top 3 Issues card says "Not enough to tell yet"
+//                                           (public/top-issues.json, enough false), matched to Pulse, with how many of
+//                                           Pulse's statements since the Top 3 start date are new to the site (not the
+//                                           same link or the same words as one the site already read) and name an
+//                                           issue by the Top 3 rules, and whether that brings them to 15. Members of
+//                                           Congress are matched by bioguide ID only; anyone else (members-elect,
+//                                           candidates) by name and state, with the legal check's name guards (same
+//                                           last name, a first name or a form of it), and only when exactly one Pulse
+//                                           official passes. Up to 500 statements a person. Writes
+//                                           data/pulse-federal-check.json (counts only, no text). About 15-25 minutes.
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
+import {mainIssues,statementsOf,SINCE as TOP_SINCE,MIN_STATEMENTS} from './top-issues.mjs';
+import {namesOf,givenMatch} from './legal-check.mjs';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 export const API='https://api.americaspoliticalpulse.com/v1';
 export const OUT='data/pulse-governors-check.json';
+export const FED_OUT='data/pulse-federal-check.json';
 export const SOURCES=['statements_governors','tweets_governors'];
 export const SINCE='2025-01-01';
 
@@ -31,8 +44,29 @@ export function summarize(rows,json){
     avgChars:withText.length?Math.round(withText.reduce((t,r)=>t+textOf(r).length,0)/withText.length):0,
     sample:rows[0]?pick(rows[0],'url','link','source_url'):null};
 }
-export const officialOf=o=>({id:pick(o,'id','person_id','bioguide_id','openstates_id'),name:pick(o,'name','full_name')||[o?.first_name,o?.last_name].filter(Boolean).join(' ')||null,
+export const officialOf=o=>({id:pick(o,'id','person_id','openstates_id','bioguide_id'),bioguide:pick(o,'bioguide_id','bioguide'),name:pick(o,'name','full_name')||[o?.first_name,o?.last_name].filter(Boolean).join(' ')||null,
   state:String(pick(o,'state','state_abbr')||'').toUpperCase()||null,party:pick(o,'party'),level:pick(o,'level'),chamber:pick(o,'chamber')});
+
+
+// The same statement the site already read: the same link, or the same first 400 characters of words (top-issues.mjs).
+export const wordsKey=t=>String(t||'').replace(/\s+/g,' ').trim().toLowerCase().slice(0,400);
+export function newStatements(rows,site){
+  const urls=new Set(site.map(s=>s.url).filter(Boolean)),words=new Set(site.map(s=>wordsKey(s.text)).filter(w=>w.length>40)),seen=new Set();
+  const out=[];
+  for(const r of rows){const url=pick(r,'url','link','source_url'),text=textOf(r),w=wordsKey(text);
+    if(url&&urls.has(url))continue;if(w.length>40&&words.has(w))continue;
+    const k=url||w;if(k&&seen.has(k))continue;if(k)seen.add(k);out.push({url,text,date:dateOf(r),source:pick(r,'source','type')||'?'});}
+  return out;
+}
+// A Pulse official that is this person by name: same last name and a first name (or a form of it), same state.
+export function sameName(p,o){
+  const ns=namesOf(p),parts=String(o.name||'').replace(/,.*$/,'').split(/\s+/).filter(Boolean);
+  if(!parts.length||!ns.last)return false;
+  const last=parts.slice(-ns.last.split(/[\s-]+/).length).join(' ').toLowerCase().replace(/[^a-z' -]/g,'');
+  if(last!==ns.last.toLowerCase().replace(/[^a-z' -]/g,''))return false;
+  if(p.state&&o.state&&p.state!==o.state)return false;
+  return givenMatch(parts[0],ns.given);
+}
 
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const LIMIT_HEADERS=['x-ratelimit-limit-minute','x-ratelimit-remaining-minute','x-ratelimit-limit-day','x-ratelimit-remaining-day'];
@@ -48,9 +82,74 @@ async function get(pathq,key,log){
   return {status:429,json:null,error:'still rate limited after 4 tries'};
 }
 
+// Everyone whose Top 3 card says not enough yet, with what the site knows about them.
+export function waitingPeople(){
+  const R=f=>{try{return JSON.parse(fs.readFileSync(path.join(ROOT,f),'utf8'));}catch{return null;}};
+  const info=new Map(),put=(x,kind)=>{if(x?.id&&!info.has(x.id))info.set(x.id,{id:x.id,name:x.name,short:x.short,state:x.state,bioguide:x.bioguide||null,kind});};
+  for(const x of R('data/config.json')?.people||[])put(x,'profile');
+  for(const x of R('public/senate.json')?.senators||[])put(x,'senator');
+  for(const x of R('public/house.json')?.members||[])put(x,'house');
+  for(const x of R('public/members-elect.json')?.members||[])put(x,'member-elect');
+  const top=R('public/top-issues.json')?.people||{};
+  // Ids left in top-issues.json for people no longer on the site (data/removed.json) are skipped.
+  return Object.entries(top).filter(([id,v])=>!v.enough&&info.has(id)).map(([id,v])=>({...info.get(id),siteN:v.n}));
+}
+async function federal(key){
+  const log={about:'For everyone whose Top 3 Issues card says not enough yet: what America\'s Political Pulse would add (read only; counts, no text). Written by npm run pulse:governors -- --federal.',
+    checked:new Date().toISOString().slice(0,10),since:TOP_SINCE,min:MIN_STATEMENTS,limits:{},officials:{federal:0,fields:[]},people:[]};
+  const u=await get('/usage',key,log);
+  if(u.status===401||u.status===403){console.log(`The key was refused (HTTP ${u.status}). Nothing was written.`);process.exit(1);}
+  const byBio=new Map();let cursor=null;
+  for(let page=0;page<10;page++){
+    const r=await get(`/officials?level=federal&limit=100${cursor?`&cursor=${encodeURIComponent(cursor)}`:''}`,key,log);if(r.error)break;
+    const rows=rowsOf(r.json);if(!log.officials.fields.length&&rows[0])log.officials.fields=Object.keys(rows[0]);
+    for(const o of rows.map(officialOf))if(o.bioguide)byBio.set(o.bioguide,o);
+    log.officials.federal+=rows.length;cursor=nextOf(r.json);if(!cursor)break;
+  }
+  const people=waitingPeople();
+  console.log(`${people.length} people say not enough yet; Pulse lists ${log.officials.federal} federal officials (${byBio.size} with a bioguide ID).`);
+  for(const p of people){
+    const row={id:p.id,name:p.name,kind:p.kind,siteN:p.siteN,match:null};
+    let o=p.bioguide?byBio.get(p.bioguide):null;
+    if(o)row.match='bioguide';
+    else if(p.name&&p.state){
+      const last=namesOf(p).last;const r=await get(`/officials?${new URLSearchParams({q:last,state:p.state,limit:'25'})}`,key,log);
+      const hits=rowsOf(r.json).map(officialOf).filter(x=>sameName(p,x));
+      if(hits.length===1){o=hits[0];row.match='name';}else if(hits.length>1){row.match='ambiguous';row.candidates=hits.map(h=>`${h.name} (${h.level||h.chamber||'?'})`);}
+    }
+    if(!o){row.match??='none';log.people.push(row);console.log(`${p.id.padEnd(18)} not in Pulse (${row.match})`);continue;}
+    row.pulse={id:o.id,name:o.name,level:o.level||o.chamber};
+    const rows=[];cursor=null;
+    for(let page=0;page<5;page++){
+      const q=new URLSearchParams({person:String(o.id),date_from:TOP_SINCE,limit:'100'});if(cursor)q.set('cursor',cursor);
+      const r=await get(`/statements?${q}`,key,log);if(r.error){row.error=`${r.status} ${r.error}`.slice(0,200);break;}
+      rows.push(...rowsOf(r.json));cursor=nextOf(r.json);if(!cursor)break;
+    }
+    // Rows that name another person are a sign the person filter didn't work: counted, and left out.
+    const other=rows.filter(r=>{const n=pick(r,'person','name','person_name','speaker');if(n==null)return false;
+      if(/[A-Za-z]\s+[A-Za-z]/.test(String(n)))return !sameName({...p,state:null},{name:String(n)});return String(n)!==String(o.id);});
+    const today=new Date().toISOString().slice(0,10),future=rows.filter(r=>(dateOf(r)||'')>today);
+    const mine=rows.filter(r=>!other.includes(r)&&!future.includes(r));
+    const fresh=newStatements(mine,statementsOf(p.id)),withIssue=fresh.filter(x=>x.text&&mainIssues(x.text).length);
+    const bySource={};for(const x of withIssue)bySource[x.source]=(bySource[x.source]||0)+1;
+    Object.assign(row,{pulseRows:rows.length,more:!!cursor,otherNames:other.length,futureDated:future.length,alreadyRead:mine.length-fresh.length,newWithText:fresh.filter(x=>x.text.trim().length>=40).length,
+      newWithIssue:withIssue.length,truncated:mine.filter(r=>r.truncated).length,bySource,newN:p.siteN+withIssue.length,reaches:p.siteN+withIssue.length>=MIN_STATEMENTS});
+    log.people.push(row);
+    console.log(`${p.id.padEnd(18)} ${String(p.siteN).padStart(3)} now + ${String(withIssue.length).padStart(3)} from Pulse = ${String(row.newN).padStart(3)} ${row.reaches?'reaches 15':''}${other.length?` (${other.length} rows named someone else, left out)`:''}`);
+  }
+  const P=log.people,c=f=>P.filter(f).length;
+  log.summary={waiting:P.length,matchedByBioguide:c(x=>x.match==='bioguide'),matchedByName:c(x=>x.match==='name'),ambiguous:c(x=>x.match==='ambiguous'),notInPulse:c(x=>x.match==='none'),
+    withNewStatements:c(x=>x.newWithIssue>0),wouldReach15:c(x=>x.reaches),otherNameRows:P.reduce((t,x)=>t+(x.otherNames||0),0)};
+  fs.writeFileSync(path.join(ROOT,FED_OUT),JSON.stringify(log,null,1)+'\n');
+  console.log(`\n${log.summary.wouldReach15} of ${P.length} would reach 15 with Pulse added. Matched: ${log.summary.matchedByBioguide} by bioguide, ${log.summary.matchedByName} by name; ${log.summary.ambiguous} ambiguous, ${log.summary.notInPulse} not found.`);
+  console.log(`Rate limits: ${JSON.stringify(log.limits)}`);
+  console.log(`Wrote ${FED_OUT}`);
+}
+
 async function main(){
   const key=String(process.env.PULSE_KEY||'').trim().replace(/^['"]|['"]$/g,'');
   if(!key){console.log('No PULSE_KEY. Add it to .dev.vars (PULSE_KEY=...) and run again.');process.exit(1);}
+  if(process.argv.includes('--federal'))return federal(key);
   const only=(()=>{const i=process.argv.indexOf('--state');return i>0?String(process.argv[i+1]||'').toUpperCase():null;})();
   const log={about:'What America\'s Political Pulse holds for each governor (read only; not used by any score). Written by npm run pulse:governors.',
     checked:new Date().toISOString().slice(0,10),since:SINCE,limits:{},usage:null,officials:{status:null,count:0,fields:[],error:null},governors:[]};
@@ -86,4 +185,4 @@ async function main(){
   console.log(`Rate limits: ${JSON.stringify(log.limits)}`);
   console.log(`Wrote ${OUT}`);
 }
-if(import.meta.url===pathToFileURL(process.argv[1]).href)main().catch(e=>{console.error(e.message);process.exit(1);});
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)main().catch(e=>{console.error(e.message);process.exit(1);});
