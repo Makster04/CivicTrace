@@ -179,7 +179,9 @@ async function federal(key){
     row.personValues=[...new Set(rows.map(r=>String(personOf(r))))].length;row.personSample=[...new Set(rows.slice(0,50).map(r=>String(personOf(r))))].slice(0,3);
     const today=new Date().toISOString().slice(0,10),future=rows.filter(r=>(dateOf(r)||'')>today);
     const mine=rows.filter(r=>!other.includes(r)&&!future.includes(r));
-    const fresh=newStatements(mine,statementsOf(p.id)),withIssue=fresh.filter(x=>x.text&&mainIssues(x.text).length);
+    // Pulse's floor speeches are left out: the site reads every member's floor speeches from the Congressional Record
+    // itself, under other links, so the same speech could count twice.
+    const fresh=newStatements(mine.filter(r=>!/floor/.test(String(pick(r,'source')||''))),statementsOf(p.id)),withIssue=fresh.filter(x=>x.text&&mainIssues(x.text).length);
     const bySource={};for(const x of withIssue)bySource[x.source]=(bySource[x.source]||0)+1;
     Object.assign(row,{pulseRows:rows.length,more:!!cursor,otherNames:other.length,futureDated:future.length,alreadyRead:mine.length-fresh.length,newWithText:fresh.filter(x=>x.text.trim().length>=40).length,
       newWithIssue:withIssue.length,truncated:mine.filter(r=>r.truncated).length,bySource,newN:p.siteN+withIssue.length,reaches:p.siteN+withIssue.length>=MIN_STATEMENTS});
