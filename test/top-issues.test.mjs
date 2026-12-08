@@ -64,3 +64,30 @@ test('the card: three issue names, or not enough yet with the count',()=>{
   assert.equal(topIssuesCard('a',null,names),'','no data file: no card');
   assert.equal(sourceWords({press:1,post:2}),'1 press release and 2 posts');
 });
+
+test('subtopics under Economic, Foreign Policy and Healthcare: each needs 3, fewer show when fewer reach it',()=>{
+  const st=(text)=>({source:'floor',date:'2026-01-01',text});
+  const econ=[...Array(5)].map(()=>st('Tariffs raise prices on every family in this state.')),
+    tax=[...Array(3)].map(()=>st('These tax cuts went to the billionaires first.')),
+    farm=[...Array(2)].map(()=>st('Our farmers cannot sell their crops abroad anymore.')),
+    iran=[...Array(3)].map(()=>st('Iran must never get a nuclear weapon, and the regime knows it.')),
+    med=[...Array(4)].map(()=>st('Cutting Medicaid would close rural clinics in my state.'));
+  const r=topIssues([...econ,...tax,...farm,...iran,...med]);
+  assert.deepEqual(r.subs.economic.map(x=>x[0]),['Tariffs','Taxes'],'farming named twice: not shown');
+  assert.deepEqual(r.subs.foreign,[['Iran',3]]);
+  assert.deepEqual(r.subs.healthcare,[['Medicaid',4]]);
+  const file={since:'2025-01-03',min:15,minIssue:3,minSubtopic:3,people:{x:r}};
+  const html=topIssuesCard('x',file,{economic:'Economic',foreign:'Foreign Policy',healthcare:'Healthcare'});
+  assert.match(html,/Economic<span class="ti-sub">\(Tariffs, Taxes\)<\/span>/);
+  assert.match(html,/Foreign Policy<span class="ti-sub">\(Iran\)<\/span>/);
+});
+
+test('the same words printed under two headings count once',()=>{
+  const root=fs.mkdtempSync(path.join(os.tmpdir(),'ti-'));
+  fs.mkdirSync(path.join(root,'data/record-statements'),{recursive:true});
+  const words=['This Act may be cited as the End the Tariff Tax Act, and it repeals the duties.'];
+  fs.writeFileSync(path.join(root,'data/record-statements/y.json'),JSON.stringify({statements:[
+    {date:'2026-09-14',title:'Introductory Statement on S. 5390',url:'a',sentences:words},
+    {date:'2026-09-14',title:'STATEMENTS ON INTRODUCED BILLS AND JOINT RESOLUTIONS',url:'b',sentences:words}]}));
+  assert.equal(statementsOf('y',{root}).length,1);
+});

@@ -55,18 +55,36 @@ export function mainIssues(text){
   const main=Object.keys(n).filter(c=>n[c]===best);
   return main.length>2?[]:main.map(c=>[c,n[c]]);
 }
+// The subtopics shown in small type under three broad issues, Economic, Foreign Policy and Healthcare (since Dec. 8, 2026): among their statements mainly about the
+// issue, each subtopic counts once for every statement that names it; up to 3 shown, each named in at least MIN_SUBTOPIC.
+export const MIN_SUBTOPIC=3;
+const W=w=>new RegExp(`(?<![a-z])(?:${w})`,'i');
+export const SUBTOPICS={
+  economic:[['Taxes',W('tax cuts?|taxes\\b|tax code|tax credits?|\\birs\\b|tax breaks?|tax hikes?|income tax')],['Tariffs',W('tariffs?|trade deals?|trade war|free trade')],
+    ['Jobs and wages',W('minimum wage|wages\\b|paychecks?|jobs\\b|unemploy|labor unions?|collective bargaining|workers\\b|manufacturing')],
+    ['Cost of living',W('inflation|cost of living|grocer|price gouging|lower costs|high prices|rising prices|afford\\b|affordability')],
+    ['Social Security',W('social security|retirement|pensions?\\b')],['Farming',W('farmers|agricultur|farm bill|ranchers')],['Small business',W('small business')],
+    ['Budget and debt',W('federal deficit|national debt|deficits?\\b|government spending|wasteful spending|balanced budget')]],
+  foreign:[['Israel and Gaza',W('israel|gaza|hamas|palestin')],['Ukraine',W('ukrain')],['Russia',W('russia|putin|kremlin')],['China',W('china\\b|chinese|\\bccp\\b|beijing|xi jinping')],
+    ['Taiwan',W('taiwan')],['Iran',W('iran\\b|iranian|tehran')],['Venezuela',W('venezuela|maduro')],['North Korea',W('north korea')],['NATO',W('nato\\b')],
+    ['Foreign aid',W('foreign aid|usaid')],['Cuba',W('\\bcuba')],['Mexico',W('mexic')]],
+  healthcare:[['Medicaid',W('medicaid')],['Medicare',W('medicare\\b')],['ACA and premiums',W('affordable care act|obamacare|\\baca\\b|premiums|health insurance')],
+    ['Drug prices',W('prescription drug|drug prices|insulin')],['Mental health',W('mental health')],['Opioids',W('opioid|fentanyl overdose')],['Hospitals',W('hospital')]],
+};
 // Paperwork a member only submits for the Record, not their words: the Foreign Relations chair's arms-sale notices.
 export const PAPERWORK=/^ARMS SALES NOTIFICATIONS?\b/i;
 
 // Everything one person said since SINCE, from the three folders: [{source, date, text, url}], each URL once.
 export function statementsOf(id,{root=ROOT,since=SINCE}={}){
   const readIf=f=>{try{return JSON.parse(fs.readFileSync(path.join(root,f),'utf8'));}catch{return null;}};
-  const out=[],seen=new Set(),add=(source,date,text,url)=>{
+  // Each URL once, and the same words once (since Dec. 8, 2026: a bill statement the Record prints under two headings).
+  const out=[],seen=new Set(),words=new Set(),add=(source,date,text,url,body=text)=>{
     if(!date||date<since)return;const k=url||`${source}|${date}|${text.slice(0,80)}`;if(seen.has(k))return;seen.add(k);
+    const w=String(body).replace(/\s+/g,' ').trim().toLowerCase().slice(0,400);if(w.length>40){if(words.has(w))return;words.add(w);}
     out.push({source,date,text,url:url||null});};
   for(const s of readIf(`data/record-statements/${id}.json`)?.statements||[]){
     if(PAPERWORK.test(String(s.title||'').trim()))continue;
-    add('floor',s.date,`${s.title||''}. ${(s.sentences||[]).join(' ')}`,s.url);
+    add('floor',s.date,`${s.title||''}. ${(s.sentences||[]).join(' ')}`,s.url,(s.sentences||[]).join(' '));
   }
   for(const s of readIf(`data/collected-statements/${id}.json`)?.statements||[]){
     if(s.source==='floor')continue;
@@ -89,8 +107,14 @@ export function topIssues(statements){
     for(const [c,k] of main){count[c]=(count[c]||0)+1;sent[c]=(sent[c]||0)+k;}
   }
   const order=Object.keys(count).sort((a,b)=>count[b]-count[a]||sent[b]-sent[a]||a.localeCompare(b));
-  const enough=n>=MIN_STATEMENTS;
-  return {n,src,enough,top:enough?order.filter(c=>count[c]>=MIN_ISSUE).slice(0,3).map(c=>[c,count[c]]):[]};
+  const enough=n>=MIN_STATEMENTS,top=enough?order.filter(c=>count[c]>=MIN_ISSUE).slice(0,3).map(c=>[c,count[c]]):[];
+  const subs={};
+  for(const [c] of top){
+    if(!SUBTOPICS[c])continue;const k={};
+    for(const s of statements)if(mainIssues(s.text).some(m=>m[0]===c))for(const [name,re] of SUBTOPICS[c])if(re.test(s.text))k[name]=(k[name]||0)+1;
+    subs[c]=Object.entries(k).filter(x=>x[1]>=MIN_SUBTOPIC).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,3);
+  }
+  return {n,src,enough,top,...(Object.keys(subs).length?{subs}:{})};
 }
 
 export function buildAll({root=ROOT,since=SINCE,today=new Date().toISOString().slice(0,10)}={}){
@@ -101,8 +125,8 @@ export function buildAll({root=ROOT,since=SINCE,today=new Date().toISOString().s
   }
   const people={};
   for(const id of [...ids].sort())people[id]=topIssues(statementsOf(id,{root,since}));
-  return {about:`The three issues each person talks about most, for the card on the Trustworthy tab (shown only, not part of any grade): {person id: {n: their speeches, releases, posts and campaign pages since ${since} with a main issue, src: those by source, enough: at least ${MIN_STATEMENTS}, top: [[issue category, statements], …]}}. Written by scripts/top-issues.mjs; the rules are in Scores/02_TRUSTWORTHY.md.`,
-    built:today,since,min:MIN_STATEMENTS,minIssue:MIN_ISSUE,people};
+  return {about:`The three issues each person talks about most, for the card on the Trustworthy tab (shown only, not part of any grade): {person id: {n: their speeches, releases, posts and campaign pages since ${since} with a main issue, src: those by source, enough: at least ${MIN_STATEMENTS}, top: [[issue category, statements], …], subs: {economic, foreign or healthcare: [[subtopic, statements], …] up to 3, each in at least ${MIN_SUBTOPIC}}}}. Written by scripts/top-issues.mjs; the rules are in Scores/02_TRUSTWORTHY.md.`,
+    built:today,since,min:MIN_STATEMENTS,minIssue:MIN_ISSUE,minSubtopic:MIN_SUBTOPIC,people};
 }
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
