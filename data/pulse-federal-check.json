@@ -5,9 +5,9 @@
  "min": 15,
  "limits": {
   "x-ratelimit-limit-minute": "60",
-  "x-ratelimit-remaining-minute": "38",
+  "x-ratelimit-remaining-minute": "52",
   "x-ratelimit-limit-day": "10000",
-  "x-ratelimit-remaining-day": "8275"
+  "x-ratelimit-remaining-day": "8152"
  },
  "officials": {
   "federal": 539,
@@ -45,16 +45,15 @@
    "more": true,
    "otherNames": 0,
    "futureDated": 0,
-   "alreadyRead": 0,
-   "newWithText": 184,
-   "newWithIssue": 172,
+   "alreadyRead": 10,
+   "newWithText": 174,
+   "newWithIssue": 162,
    "truncated": 0,
    "bySource": {
     "newsletters": 40,
-    "statements": 122,
-    "floor": 10
+    "statements": 122
    },
-   "newN": 180,
+   "newN": 170,
    "reaches": true
   },
   {
@@ -76,16 +75,15 @@
    "more": true,
    "otherNames": 0,
    "futureDated": 0,
-   "alreadyRead": 0,
-   "newWithText": 86,
-   "newWithIssue": 77,
+   "alreadyRead": 4,
+   "newWithText": 82,
+   "newWithIssue": 75,
    "truncated": 0,
    "bySource": {
     "statements": 56,
-    "newsletters": 19,
-    "floor": 2
+    "newsletters": 19
    },
-   "newN": 81,
+   "newN": 79,
    "reaches": true
   },
   {
@@ -107,16 +105,15 @@
    "more": true,
    "otherNames": 0,
    "futureDated": 0,
-   "alreadyRead": 13,
-   "newWithText": 94,
-   "newWithIssue": 86,
+   "alreadyRead": 22,
+   "newWithText": 86,
+   "newWithIssue": 80,
    "truncated": 0,
    "bySource": {
-    "floor": 6,
     "statements": 58,
     "newsletters": 22
    },
-   "newN": 96,
+   "newN": 90,
    "reaches": true
   }
  ],
