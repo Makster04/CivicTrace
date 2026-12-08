@@ -514,6 +514,20 @@ export function peopleFirst(v,cci){
     needs:[['Votes and bills, each scored by who gains and which groups took sides',!!v?.n],[`At least ${F.actions} scored actions on ${F.bills} different bills`,firm],['Business funders\' positions and the bills they lobbied on',cci?.index!=null],['How they voted against their own party on those votes (counted when available)',cci?.parts?.businessVotes!=null]]};
 }
 
+// The short line under a provisional score tile (Dec. 8, 2026): what the number rests on and what a grade needs, in each
+// score's own terms. Until then every provisional tile used Working Families First's wording, so a provisional
+// Trustworthy read "Only undefined scored actions on undefined bills". key: a SIX key; prov: that score's .provisional.
+const nOf=(n,one,many=one+'s')=>`${n} ${n===1?one:many}`;
+export function provisionalDetail(key,prov){
+  if(!prov)return '';
+  const num=v=>Number.isFinite(v)?v:0;
+  if(key==='peoplefirst'){const F=PEOPLE_FIRST.firm;
+    return `Only ${nOf(num(prov.n),'scored action')} on ${nOf(num(prov.bills),'bill')}; a grade needs ${F.actions} on ${F.bills} bills`;}
+  if(key==='word'){const F=TRUSTWORTHY.firm;
+    return `Only ${nOf(num(prov.promises),'decided promise')} and ${nOf(num(prov.claims),'checked claim')}${num(prov.claims)?` (${num(prov.factChecked)} fact-checked)`:''}; a grade needs ${F.promises} promises, or ${F.claims} claims with ${F.factChecks} fact-checked`;}
+  return 'Too little evidence for a grade yet';
+}
+
 // q: the question each score answers, in everyday words (Dec. 2, 2026); q2: what it's built from, in plain fact.
 export const SIX=[
   {key:'ideology',name:'Ideology',tag:'POLITICAL POSITION',q:'Left, right, or somewhere in between? Where do they actually stand, not just where their campaign ads say they do?',q2:'Overall and issue by issue, from how they vote, what they sponsor and what they say.',grade:false},
