@@ -5,7 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import {compactRow,mergeEntries,otherPerson,pickOfficial} from '../scripts/pulse-congress.mjs';
 import {statementsOf,topIssues,hashWords,linkKey} from '../scripts/top-issues.mjs';
-import {wordsKey} from '../scripts/pulse-governors.mjs';
+import {wordsKey,rowsOf,nextOf,totalOf,officialOf,sameName} from '../scripts/pulse.mjs';
 
 const TAX='We must cut taxes for working families. The tax code punishes small business owners. Tax relief helps every family budget.';
 test('a Pulse row is saved as issue counts with no words: press releases and newsletters only, nothing dated after today',()=>{
@@ -47,4 +47,19 @@ test('the Top 3 counts Pulse statements beside the site\'s own, once each (same 
   const r=topIssues(st);assert.equal(r.n,15);assert.ok(r.enough);
   assert.deepEqual(r.top,[['healthcare',14]]);assert.deepEqual(r.src,{press:1,newsletter:14});
   assert.deepEqual(r.subs.healthcare.find(x=>x[0]==='Medicaid'),['Medicaid',14],'subtopics from the saved names');
+});
+test('reads Pulse responses and officials',()=>{
+  assert.equal(rowsOf({data:[1,2]}).length,2);assert.deepEqual(rowsOf({}),[]);
+  assert.equal(nextOf({next_cursor:'abc'}),'abc');assert.equal(nextOf({data:[]}),null);
+  assert.equal(totalOf({meta:{total:12}}),12);
+  assert.equal(officialOf({id:'A000370',name:'Alma Adams',level:'federal'}).bioguide,'A000370');
+  assert.equal(officialOf({id:'x-1',first_name:'Pat',last_name:'Doe',state:'md'}).name,'Pat Doe');
+});
+test('a namesake is not them: same last name and a first name or a form of it, same state',()=>{
+  const p={name:'Jason Smith',state:'MO'};
+  assert.equal(sameName(p,{name:'Jason Smith',state:'MO'}),true);
+  assert.equal(sameName(p,{name:'Adrian Smith',state:'NE'}),false);
+  assert.equal(sameName(p,{name:'Jason Smith',state:'NE'}),false);
+  assert.equal(sameName({name:'Mike Collins',state:'GA'},{name:'Michael Collins',state:'GA'}),true);
+  assert.equal(sameName({name:'Mike Collins',state:'GA'},{name:'Susan Collins',state:'GA'}),false);
 });

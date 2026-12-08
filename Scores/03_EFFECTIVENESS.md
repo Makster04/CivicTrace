@@ -42,7 +42,6 @@ Working Across the Aisle = ½ × 100% × min(1, their share of bills with an oth
 
 ## THINGS STILL NOT ADDED, UPDATED, OR CALCULATED YET
 
-- **Governors** (since Dec. 8, 2026): "No rule yet". Governors cast no roll calls, so attendance and the Congress parts don't apply; a governor formula waits for the owner's approval.
 - **The Center for Effective Lawmaking's scores:** its site says its content "may not be reproduced, modified, or used without CEL's express written permission", so they wait on its permission. Until then Lawmaking is Get It Done alone.
 - **Excused absences:** none has been reviewed yet for anyone, so every missed vote counts.
 - **Get It Done for everyone:** read for all 497 members on Nov. 19, 2026, with typical rates for both parties in every Congress since 2017. Someone with fewer than 10 sponsored bills has no Lawmaking part. Rerun `npm run getitdone:build` now and then to keep it current.

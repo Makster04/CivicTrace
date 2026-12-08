@@ -16,7 +16,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import {mainIssues,SUBTOPICS,SINCE,hashWords,linkKey} from './top-issues.mjs';
-import {API,rowsOf,nextOf,dateOf,textOf,officialOf,sameName,wordsKey} from './pulse-governors.mjs';
+import {API,rowsOf,nextOf,dateOf,textOf,officialOf,sameName,wordsKey} from './pulse.mjs';
 import {namesOf} from './legal-check.mjs';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');

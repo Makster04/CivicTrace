@@ -2373,36 +2373,3 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .ti-sub { display: block; font-weight: 500; font-size: .85rem; line-height: 1.3; color: var(--muted, #9aa4b2); margin-top: 2px; }
 .ti-head { display: flex; align-items: baseline; flex-wrap: wrap; }
 .ti-n { font-weight: 500; font-size: .85rem; color: var(--muted, #9aa4b2); margin-left: 8px; white-space: nowrap; }
-
-/* Governors (since Dec. 8, 2026): the list at #governors and each governor's page (public/governors.js). */
-.gv-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 18px 0; }
-.gv-stats div { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; background: var(--surface); }
-.gv-stats b { display: block; font-size: 1.6rem; font-family: var(--font-display); }
-.gv-stats span { font-size: .8rem; color: var(--muted); }
-.gv-filters { display: flex; gap: 8px; margin: 4px 0 14px; flex-wrap: wrap; }
-.gv-f { border: 1px solid var(--line); border-radius: 999px; padding: 5px 14px; font: inherit; font-size: .82rem; background: transparent; color: var(--ink); cursor: pointer; }
-.gv-f.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
-.gv-head, .gv-row { display: grid; grid-template-columns: 52px minmax(220px, 1.2fr) 2.4fr 170px; gap: 14px; align-items: center; padding: 10px 6px; border-bottom: 1px solid var(--line); }
-.gv-head { font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
-.gv-row { color: var(--ink); text-decoration: none; }
-.gv-row:hover { background: #ffffff08; }
-.gv-who .chip { margin-left: 6px; }
-.gv-stn { display: block; }
-.gv-iss { display: inline-block; border: 1px solid var(--line); border-radius: 6px; padding: 2px 8px; margin: 2px 6px 2px 0; font-size: .82rem; }
-.gv-wff b.hc-prov { font-size: .66rem; letter-spacing: .05em; text-transform: uppercase; padding: 2px 7px; border-radius: 999px; color: var(--warn); background: color-mix(in srgb, var(--warn) 16%, transparent); }
-.gv-foot { margin-top: 14px; max-width: 900px; }
-.gv-initials { width: 100%; height: 100%; display: grid; place-items: center; font: 700 2rem var(--font-display); color: var(--person, #cfd6e4); background: var(--person-soft, #23272e); border-radius: inherit; aspect-ratio: 1; }
-.gv-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; margin: 22px 0 40px; }
-.gv-body .st-sub { margin: 14px 0 4px; }
-.gv-exl, .gv-wait { margin: 0; padding-left: 18px; }
-.gv-exl li, .gv-wait li { margin: 4px 0; line-height: 1.45; }
-.gv-acts td { vertical-align: top; }
-.gv-act { font-size: .78rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap; background: #ffffff10; }
-.gv-act.vetoed, .gv-act.pocket { color: var(--warn); background: color-mix(in srgb, var(--warn) 16%, transparent); }
-.nowrap { white-space: nowrap; }
-@media (max-width: 760px) {
-  .gv-stats { grid-template-columns: 1fr 1fr; }
-  .gv-head { display: none; }
-  .gv-row { grid-template-columns: 40px 1fr; row-gap: 6px; }
-  .gv-top, .gv-wff { grid-column: 2; }
-}

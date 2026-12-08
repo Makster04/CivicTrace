@@ -21,7 +21,7 @@ OPENSTATES_API_KEY=
 # https://legiscan.com/legiscan
 LEGISCAN_API_KEY=
 
-# America's Political Pulse: governors' statements and X posts (free account). Read by npm run pulse:governors.
+# America's Political Pulse: members' press releases and newsletters for the Top 3 issues (free account). Read by npm run pulse:congress.
 # https://americaspoliticalpulse.com/api
 PULSE_KEY=
 

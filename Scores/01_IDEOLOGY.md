@@ -31,7 +31,6 @@
 
 ## THINGS STILL NOT ADDED, UPDATED, OR CALCULATED YET
 
-- **Governors** (since Dec. 8, 2026): not placed yet. Their signatures (1 point) and vetoes (1.5) on tagged state bills count toward a stance by rule G1, with the usual 3 points for a stance and 15 questions across 5 categories for a lean. Jared Polis has stances on 2 questions so far. See [README](README.md#governors-since-dec-8-2026).
 - **Statements for most people:** 61 people have tagged statements. The 500-plus basic profiles are placed from their votes, sponsorships, group ratings and DW-NOMINATE, without what they've said.
 - **38 of the 58 rating groups aren't read yet:**
   - 9 need a reader built (among them NTU, CWA, Common Cause and ADA).
