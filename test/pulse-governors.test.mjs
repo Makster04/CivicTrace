@@ -43,3 +43,18 @@ test('federal check: a statement the site already read is not new; a namesake is
   assert.equal(sameName({name:'Mike Collins',state:'GA'},{name:'Michael Collins',state:'GA'}),true);
   assert.equal(sameName({name:'Mike Collins',state:'GA'},{name:'Susan Collins',state:'GA'}),false);
 });
+
+test('a governor\'s Top 3 from Pulse rows: Congress rules, no future dates, each release once',async()=>{
+  const {governorTop3}=await import('../scripts/pulse-governors.mjs');
+  const mk=(i,t,d='2026-05-01')=>({url:`https://gov.example/${i}`,date:d,title:`T${i}`,text:t});
+  const rows=[];
+  for(let i=0;i<8;i++)rows.push(mk(i,`The governor announced new funding for public schools and teachers across the state, number ${i}.`));
+  for(let i=8;i<14;i++)rows.push(mk(i,`The governor signed a bill to cut taxes and grow jobs for small business owners, number ${i}.`));
+  for(let i=14;i<17;i++)rows.push(mk(i,`The governor announced new affordable housing and help for renters across the state, number ${i}.`));
+  rows.push(mk(99,'The governor announced new funding for public schools and teachers in the future.','2027-07-30'));
+  rows.push(mk(0,'duplicate link'));
+  const t=governorTop3(rows,'2026-12-08');
+  assert.equal(t.future,1);assert.equal(t.read,17);assert.equal(t.n,17);assert.equal(t.enough,true);
+  assert.deepEqual(t.top.map(x=>x[0]),['education','economic','housing']);
+  assert.equal(t.examples.education.length,3);
+});
