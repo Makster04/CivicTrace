@@ -58,3 +58,20 @@ test('a governor\'s Top 3 from Pulse rows: Congress rules, no future dates, each
   assert.deepEqual(t.top.map(x=>x[0]),['education','economic','housing']);
   assert.equal(t.examples.education.length,3);
 });
+
+test('governor Top 3 leaves out a newsroom footer repeated across releases',async()=>{
+  const {governorTop3}=await import('../scripts/pulse-governors.mjs');
+  const foot=' The Governor has made public schools and students the top priority of this administration.';
+  const rows=[];
+  for(let i=0;i<16;i++)rows.push({url:`https://gov.example/${i}`,date:'2026-05-01',text:`The governor signed a bill to cut taxes and grow jobs for small business owners, number ${i}.`+foot});
+  const t=governorTop3(rows,'2026-12-08');
+  assert.equal(t.boilerplate.length,1);
+  assert.deepEqual(t.top.map(x=>x[0]),['economic']);
+  assert.ok(t.withBoilerplate.top.some(x=>x[0]==='education'));
+});
+
+test('officials: a Pulse id that is a bioguide ID is read as one',async()=>{
+  const {officialOf}=await import('../scripts/pulse-governors.mjs');
+  assert.equal(officialOf({id:'A000370',name:'Alma Adams',level:'federal'}).bioguide,'A000370');
+  assert.equal(officialOf({id:52,name:'Wes Moore',level:'governor'}).bioguide,null);
+});
