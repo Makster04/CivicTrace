@@ -1,0 +1,92 @@
+{
+ "about": "The research scan's log (scripts/research-scan.mjs, plugins/research-scan; since Dec. 6, 2026): news and records that bear on the six scores, one row per finding. A finding is a lead, never evidence: it changes no score, and only points at a record to check. status is new until a person marks it checked or dismissed in the review desk; a legal record (queued: legal) is decided in the legal review queue instead.",
+ "findings": [
+  {
+   "run": "2026-12-08-first",
+   "found": "2026-12-08",
+   "url": "https://texastribune.org/2026/12/04/texas-lance-gooden-house-ethics-probe-resolved",
+   "primary_url": "https://ethics.house.gov/wp-content/uploads/2026/12/Committee-Report-Rep.-Gooden-12.4.26.pdf",
+   "title": "Texas Rep. Lance Gooden's House Ethics probe is resolved",
+   "publisher": "The Texas Tribune",
+   "author": "Will Hammann",
+   "published": "2026-12-04",
+   "source_type": "news",
+   "access": "open",
+   "license": "all rights reserved",
+   "summary": "The House Ethics Committee closed its review of Rep. Lance Gooden's travel reimbursements and campaign disbursements, saying it found no substantial evidence of a violation. It also faulted the Office of Congressional Conduct's referral for flagging routine, approved expenses. The committee's report (dated Dec. 4, adopted Dec. 2) still asks him to consult House Administration about a flight credit and a possible duplicate reimbursement.",
+   "people": [
+    {
+     "id": "gooden",
+     "name": "Lance Gooden",
+     "as_written": "Rep. Lance Gooden (R-Texas)",
+     "state": "TX"
+    }
+   ],
+   "topics": [
+    "ethics"
+   ],
+   "scores": [
+    "ethics"
+   ],
+   "touches": [
+    {
+     "id": "gooden",
+     "score": "ethics",
+     "grade": "graded"
+    }
+   ],
+   "significance": "high",
+   "rationale": "His Ethics Record shows this case as open as of the committee's Nov. 9 statement, and he has an Ethics Record grade.",
+   "action": "Read the committee's report and decide his case (outcome, and whether the repayment question is part of it) in data/legal-reviews.json; it is queued in the legal review queue.",
+   "legal_source": "house-ethics",
+   "query": "House Ethics Committee investigation December 2026",
+   "status": "new",
+   "queued": "legal"
+  },
+  {
+   "run": "2026-12-08-first",
+   "found": "2026-12-08",
+   "url": "https://axios.com/2026/11/23/house-ethics-gomez-nehls-collins-misconduct-findings",
+   "primary_url": "https://ethics.house.gov/committee-reports/in-the-matter-of-allegations-relating-to-representative-troy-nehls",
+   "title": "House Ethics finds misconduct by three outgoing lawmakers",
+   "publisher": "Axios",
+   "published": "2026-11-23",
+   "source_type": "news",
+   "access": "open",
+   "license": "all rights reserved",
+   "summary": "The House Ethics Committee released reports on three members who are leaving. It found Rep. Troy Nehls improperly used a company he owns as a political committee, Rep. Mike Collins failed to oversee his office after taxpayer money went to a woman tied to his then-chief of staff, and Rep. Jimmy Gomez made unwanted advances toward a staffer; Gomez disputed the findings and resigned.",
+   "people": [
+    {
+     "id": "nehls",
+     "name": "Troy E. Nehls",
+     "as_written": "Rep. Troy Nehls (R-Texas)",
+     "state": "TX"
+    }
+   ],
+   "unmatched": [
+    "Jimmy Gomez (D-Calif.), resigned effective Dec. 1",
+    "Mike Collins (R-Ga.), lost the 2026 Georgia Senate race"
+   ],
+   "topics": [
+    "ethics"
+   ],
+   "scores": [
+    "ethics"
+   ],
+   "touches": [
+    {
+     "id": "nehls",
+     "score": "ethics",
+     "grade": "graded"
+    }
+   ],
+   "significance": "low",
+   "rationale": "Nehls's finding is already a case on his page; Gomez and Collins are no longer on the site.",
+   "action": "None for Nehls. Gomez and Collins have no profile to update.",
+   "legal_source": "house-ethics",
+   "query": "House Ethics Committee investigation December 2026",
+   "status": "new"
+  }
+ ],
+ "updated": "2026-12-08"
+}

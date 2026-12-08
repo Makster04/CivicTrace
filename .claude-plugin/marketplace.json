@@ -33,6 +33,11 @@
       "name": "bill-influence",
       "source": "./plugins/bill-influence",
       "description": "Pull who lobbied on each bill (Gov Relations) and how its sponsor was funded (Poliscope), check them, and save them for the bill pages."
+    },
+    {
+      "name": "research-scan",
+      "source": "./plugins/research-scan",
+      "description": "Each week, search the news and public records for ethics probes, FEC cases, fact-checks, scorecard releases, kept or broken promises and major votes that bear on the six scores, and log them as leads (never evidence) for the review queues."
     }
   ]
 }
