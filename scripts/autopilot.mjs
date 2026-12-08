@@ -31,6 +31,8 @@ export const JOBS=[
   // and since Dec. 3, 2026 the statements the rules make sure are tagged with no one reviewing (npm run statements:auto).
   // Weekly since Dec. 3, 2026 (the owner's call), as is the truth job: new promises and fact-checks count within days.
   {key:'statements-export',when:'days:7',what:'press releases and posts, and the campaign promises tagged automatically',steps:[['scripts/export-statements.mjs'],['scripts/auto-statements.mjs'],['scripts/question-statements.mjs'],['scripts/build-promises.mjs']]},
+  // The Trustworthy tab's Top 3 issues they talk about, from what the refresh read of their speeches and posts (since Dec. 8, 2026).
+  {key:'top-issues',when:'days:7',what:'Trustworthy: the top 3 issues each person talks about',steps:[['scripts/top-issues.mjs']]},
   // Claude reads the new speeches, releases and posts for pledges (since Dec. 6, 2026): they wait in data/promise-extractions-queue.json for a person's approval (npm run promises:extract -- --approve). Needs ANTHROPIC_API_KEY in .dev.vars.
   {key:'promise-finder',when:'days:7',what:'Trustworthy: pledges Claude finds in new speeches and press releases, queued for review',steps:[['scripts/find-promises-ai.mjs']]},
   // Fact-checks of what they said, for Trustworthy's Truthful Statements (since Dec. 2, 2026).

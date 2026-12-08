@@ -2349,3 +2349,12 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .bi-t td{padding:7px 8px;border-top:1px solid var(--line);vertical-align:top}.bi-t .bi-n{text-align:right;font-variant-numeric:tabular-nums}.bi-t a{color:var(--ink-2)}
 .bi-via{color:var(--muted);font-size:.76rem}.bi-cav{border-left:3px solid #e0a63a;background:var(--surface-2);padding:8px 12px;border-radius:0 10px 10px 0;font-size:.8rem;color:var(--ink-2);line-height:1.5;margin:10px 0}
 .bi-t .bi-nw{white-space:nowrap}
+
+/* Top 3 issues they talk about, on the Trustworthy tab (public/top-issues.js, since Dec. 8, 2026) */
+.ti-card { margin-top: 16px; }
+.ti-list { list-style: none; margin: 14px 0 6px; padding: 0; display: flex; flex-direction: column; gap: 10px; counter-reset: ti; }
+.ti-list li { display: flex; align-items: center; gap: 12px; font-size: 1.15rem; font-weight: 650; counter-increment: ti; }
+.ti-list li::before { content: counter(ti); font: 600 .8rem/1.6rem var(--mono, ui-monospace, monospace); color: var(--muted, #9aa4b2); width: 1.1em; text-align: right; }
+.ti-ico { font-size: 1.25rem; width: 1.6em; height: 1.6em; display: inline-grid; place-items: center; border-radius: 8px; background: rgba(255,255,255,.06); }
+.ti-from { font-size: .85rem; color: var(--muted, #9aa4b2); margin: 10px 0 4px; }
+.ti-card .note { margin-top: 12px; }

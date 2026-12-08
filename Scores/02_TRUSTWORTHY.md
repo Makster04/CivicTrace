@@ -73,6 +73,17 @@ Truthful Statements = 100% × (True + ¾ × Mostly true + ½ × Half true + ¼ �
   - Only claims they made count, not claims about them.
 - **For a president:** PolitiFact's tracker also counts.
 
+## TOP 3 ISSUES THEY TALK ABOUT (shown only, not part of the grade)
+
+Since Dec. 8, 2026 the Trustworthy tab has a card listing the three issues a person talks about most. It does not change the grade. It's built weekly by `scripts/top-issues.mjs` (npm run top-issues, on autopilot) into `public/top-issues.json`, and drawn by `public/top-issues.js`.
+
+- **What's read:** what they said since Jan. 3, 2025 (this Congress). That covers their floor speeches in the Congressional Record (`data/record-statements`), press releases and Bluesky and Threads posts (`data/collected-statements`), and their campaign-site pages and posts (`data/campaign-text`). Each URL counts once. Arms-sale notifications aren't counted: the Foreign Relations chair only submits them, so they aren't the member's own words.
+- **Issues:** the 17 categories of the alignment questions (`public/questions.json`). A sentence names an issue when it uses one of that issue's words (listed in the script, such as "Medicaid", "the border", "tariffs"). "ICE" counts only in capitals.
+- **One count per statement:** each speech, release, post or page counts once, for the issue the most of its sentences name. When two issues tie, it counts for both. When three or more tie, it counts for none.
+- **Top 3:** the issues with the most statements. A tie goes to the issue with more sentences about it.
+- **Minimum:** a top 3 needs at least 15 statements with a main issue, and an issue needs at least 3 of them to be listed. Below 15 the card says "Not enough to tell yet" and gives the count. It never guesses. When fewer than 3 issues reach 3, it lists the ones that do and says so.
+- **Known limits:** floor speech files keep only the sentences that name an alignment question's phrases or make a commitment, so subjects no question covers are undercounted. A speech that kept only one passing sentence (such as "law enforcement" in a funding speech) counts for that issue.
+
 ## THINGS STILL NOT ADDED, UPDATED, OR CALCULATED YET
 
 - **Fact-checkers' terms (checked Dec. 2, 2026):** only FactCheck.org is cleared in `data/fact-checkers.json`. PolitiFact and Check Your Fact need written permission. The Washington Post's, AP's, Reuters', USA Today's, Snopes' and AFP's terms couldn't be read, and Lead Stories gives none. Until PolitiFact agrees, few people have 5 fact-checked claims.
