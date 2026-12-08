@@ -2361,3 +2361,15 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .tw-evkey, .st2-part-b .tw-evkey { margin: 8px 0 10px; line-height: 1.9; }
 .tw-unread, .st2-part-b .tw-unread { margin: 8px 0 14px; padding: 10px 12px; border: 1px dashed var(--line-2); border-radius: 10px; font-size: .88rem; color: var(--muted); }
 .tw-unread b { color: var(--ink, inherit); }
+/* Top 3 issues they talk about, on the Trustworthy tab (public/top-issues.js, since Dec. 8, 2026) */
+.ti-card { margin-top: 16px; }
+.ti-list { list-style: none; margin: 14px 0 6px; padding: 0; display: flex; flex-direction: column; gap: 10px; counter-reset: ti; }
+.ti-list li { display: flex; align-items: center; gap: 12px; font-size: 1.15rem; font-weight: 650; counter-increment: ti; }
+.ti-list li::before { content: counter(ti); font: 600 .8rem/1.6rem var(--mono, ui-monospace, monospace); color: var(--muted, #9aa4b2); width: 1.1em; text-align: right; }
+.ti-ico { font-size: 1.25rem; width: 1.6em; height: 1.6em; display: inline-grid; place-items: center; border-radius: 8px; background: rgba(255,255,255,.06); }
+.ti-from { font-size: .85rem; color: var(--muted, #9aa4b2); margin: 10px 0 4px; }
+.ti-card .note { margin-top: 12px; }
+.ti-name { display: flex; flex-direction: column; line-height: 1.25; }
+.ti-sub { display: block; font-weight: 500; font-size: .85rem; line-height: 1.3; color: var(--muted, #9aa4b2); margin-top: 2px; }
+.ti-head { display: flex; align-items: baseline; flex-wrap: wrap; }
+.ti-n { font-weight: 500; font-size: .85rem; color: var(--muted, #9aa4b2); margin-left: 8px; white-space: nowrap; }

@@ -6,6 +6,7 @@ import {moneyMapBlock,bundledBox} from './money-map.js';
 import {mountLegislation} from './legislation.js';
 import {floorBills,keyVotes,recordCounts,billForItem,waitingNote} from './state-record.js';
 import {openScorecard,fundingParts} from './scorecard.js';
+import {topIssuesCard} from './top-issues.js';
 import {seatChart,corporateStatus,tookShare,TERRITORIES,SEAT_COLORS} from './seats.js';
 import {compassOf,compassSvg,compassWord,signedLean} from './compass.js';
 import {KV_MIN,leanOfVote,whyNotMarked,sideTaken,keyVoteRows,keyVoteScore,positionByCategory,poolIdeo} from './lean.js';
@@ -32,7 +33,7 @@ import {rangeText} from './net-worth.js';
 import {wealthTimeline,headerWealth} from './wealth-timeline.js';
 import {pledgeCheck} from './pledges.js';
 import {holdingsLead,reviewedHoldingsSummary,assetKind} from './holdings.js';
-import {SIX,UNBOUGHT,UNBOUGHT_MEANING,PART_MEANING,TRUSTWORTHY,TRUTH_RULE,TRUTH_POINTS,TRUTH_LABEL,UNBOUGHT_PAC_LABEL,unbought,unboughtPledges,lobbySummary,bonusBadges,aboveBoard,leanLabel,PEOPLE_FIRST,tradeCoverage,PROMISE_RULE} from './six-scores.js';
+import {SIX,UNBOUGHT,UNBOUGHT_MEANING,PART_MEANING,TRUSTWORTHY,TRUTH_RULE,TRUTH_POINTS,TRUTH_LABEL,UNBOUGHT_PAC_LABEL,unbought,unboughtPledges,lobbySummary,bonusBadges,aboveBoard,leanLabel,PEOPLE_FIRST,tradeCoverage,PROMISE_RULE,provisionalDetail} from './six-scores.js';
 import {METHOD_TREE,BUILT_SECTIONS,topicOf,blurbOf} from './method-tree.js';
 import {keyQuestions,QPOINTS,IMPORTANCE,MIN_POINTS,IDEOLOGY_MIN_CATEGORIES,QFORMULA,LEGACY_ISSUES,personStances,matchFrom,stanceWord,recordRows,stanceNet,questionLean,billLink,rollUrl} from './question-scores.js';
 import {OUTCOME,raceResult,outcomeOf,seatNote,resultCounts,termAfter,tallyOf,sharePct,nomineeKey,seatChange} from './results.js';
@@ -1379,7 +1380,7 @@ function stGrade(key,res){
   return `${head}<div class="st2-gc-ng"><b>Not graded yet</b><span>${esc(String(res?.why||'').replace(/^Not graded yet:\s*/,''))}</span></div><div class="st2-meter"><i style="width:0"></i></div>`;
 }
 const stCardBox=(ico,title,sub,body,extra='',cls='')=>`<section class="st2-card ${cls}"><header class="st2-ch"><span class="st2-ico" aria-hidden="true">${ico}</span><div><h3>${title}</h3>${sub?`<p>${sub}</p>`:''}</div>${extra}</header>${body}</section>`;
-function stFrame(s,key,{res,breakdown='',rows=false,formula='',breakdownTitle='Score breakdown',breakdownNote='',chip='',sources,needs,notes=[],needsTitle='What we need before grading',evidenceTitle,evidence='',shown='',calc,assumptions=[],method,side='',lead='',under=''}){
+function stFrame(s,key,{res,breakdown='',rows=false,formula='',breakdownTitle='Score breakdown',breakdownNote='',chip='',sources,needs,notes=[],needsTitle='What we need before grading',evidenceTitle,evidence='',shown='',calc,assumptions=[],method,side='',lead='',under='',afterGrid=''}){
   const m=SIX_BY[key],tick=ok=>`<span class="st2-tick ${ok?'ok':'no'}" aria-hidden="true">${ok?'✓':''}</span>`;
   const body=rows&&res?.parts?.length?unboughtBreakdown(res):`${res?.position!=null?`<div class="st2-pos">${res.position}</div>`:''}${breakdown||(rows?'<p class="muted">The parts show once the records are read.</p>':'')}`;
   const top=`<div class="st2-top">
@@ -1396,7 +1397,7 @@ function stFrame(s,key,{res,breakdown='',rows=false,formula='',breakdownTitle='S
         ${notes.length?`<details class="st2-acc"><summary>Notes</summary>${notes.map(([h,t])=>`<p class="st-note"><span aria-hidden="true">ⓘ</span><span><b>${h}</b> ${t}</span></p>`).join('')}</details>`:''}
         ${assumptions.length?`<details class="st2-acc"><summary>Documented assumptions</summary><ol class="st-assume">${assumptions.map(a=>`<li>${a}</li>`).join('')}</ol></details>`:''}
         <p class="st2-method"><a href="#method-${method}">Public Ledger methodology</a>${key==='unbought'?'<br><span class="muted">The formula is adapted from IntegrityIndex.us\'s published formula.</span>':''}</p>`,'','st2-needs')}
-      ${side}</div></div></div>`;
+      ${side}</div></div>${afterGrid}</div>`;
   return `<div class="st st2" data-score="${key}" data-party="${esc(s.party||'')}">${top}
     <h3 class="st-evh">${evidenceTitle}</h3><div class="st-evidence">${evidence}</div>
     ${shown?`<details class="st-more st-shown"><summary>Shown, not counted in ${esc(m.name)}</summary><div class="st-more-b">${shown}</div></details>`:''}</div>`;
@@ -1806,6 +1807,7 @@ function paneWord(s,pane){
     :`<p class="small">${on[0][0]} counts in full: ${pct1(on[0][1])}.${pvNote||` ${on[0][2]==='promises'?`Truthful Statements needs ${TRUTH_RULE} (${t.n} so far, ${t.factChecked} fact-checked).`:`Campaign Promises Kept needs ${PROMISE_RULE} (${p.clear} so far).`}`}</p>`;
   const impliedSec=`<section class="tw-imp" id="w-implied"><h4 class="st-sub">Implied promises</h4><p class="small tw-lede">A position they ran on and were backed for, without an “I will…” sentence. It counts the same as a stated promise, but only when a reviewer finds all three parts, each with sources: the backing they had (the signal), the deciding action against it (the break), and their backers treating it as a broken commitment (the reaction).</p>${implied.length?implied.map(it=>impliedCard(it)).join(''):`<p class="small muted">None for ${esc(s.short||s.name)}.</p>${impliedCard({status:'broken'},true)}`}</section>`;
   pane.innerHTML=stFrame(s,'word',{
+    afterGrid:topIssuesCard(s.id,window.TOP_ISSUES,Object.fromEntries((QUESTIONS.categories||[]).map(c=>[c.id,c.name]))),
     res:x,breakdown,formula:'Trustworthy = 70% × Campaign Promises Kept + 30% × Truthful Statements',breakdownNote:'Two parts: the promises they make, and whether what they say is true.',
     sources:[s.basic?'<b>Promises:</b> their own words on the Senate or House floor (the Congressional Record) and their campaign websites (archived copies, dated), each tagged by hand to the question it\'s about.':'<b>Promises:</b> campaign websites (archived copies, dated), campaign posts, speeches, press releases and signed pledges.','<b>Checked against:</b> roll-call votes, and the bills and amendments they sponsored or cosponsored.','<b>Implied promises:</b> the backing they had on an issue (group ratings, endorsements, money from that side) and their own words, the deciding action against it, and their backers\' public reaction, each with a source and approved by a reviewer.','<b>Truthful Statements:</b> published fact-checks (Google\'s Fact Check Tools), only from fact-checkers whose terms allow showing their ratings; and what they say about how they voted, checked by a reviewer against the roll calls (Voteview).','<b>Money pledges:</b> FEC filings.',s.office?'<b>A president:</b> PolitiFact\'s promise tracker.':null].filter(Boolean),
     needs:x.needs,
@@ -2666,7 +2668,7 @@ function sixTiles(s,links,only){
   const tip=k=>SIX_BY[k].q;
   const ideo=`<${links?'a':'div'} class="hc-gt hc-ideo-t"${links?` href="${h('ideology')}"`:''} title="${esc(tip('ideology'))}"><div class="hc-gl">Ideology</div><div class="hc-gv">${i.lean!=null?`<b class="lean"${leanStyle(i.lean)}>${signed(i.lean)}</b><span>${esc(i.label)}</span>`:i.provisional?`<b class="hc-prov">Provisional</b><span>${signed(i.provisional.lean)}</span>`:'<span class="hc-ng">Not placed yet</span>'}</div><div class="hc-gd">${i.lean==null?esc(i.provisional?`${i.provisional.questions} questions, ${i.provisional.categories} categories with 2 or more`:i.why):`${i.questions} questions${i.dw!=null?` · DW-NOMINATE ${signed(i.dw)}`:''}`}</div></${links?'a':'div'}>`;
   const tile=(k,res,detail,empty='Not graded yet')=>{const t=links?'a':'div',g=res?.pct==null?null:gradeKey(res.pct),pv=!g&&res?.provisional;
-    return `<${t} class="hc-gt" data-six-tile="${k}"${links?` href="${h(k)}"`:''} title="${esc(tip(k))}"><div class="hc-gl">${esc(SIX_BY[k].name)}</div><div class="hc-gv">${g?`<b class="gr-${g}">${gradeMark(res.pct)}</b><span>${pct1(res.pct)}</span>`:pv?`<b class="hc-prov">Provisional</b><span>${pct1(pv.pct)}</span>`:`<span class="hc-ng">${esc(empty)}</span>`}</div><div class="hc-gd">${g?esc(detail||''):pv?esc(`Only ${pv.n} scored action${pv.n===1?'':'s'} on ${pv.bills} bill${pv.bills===1?'':'s'}; a grade needs ${PEOPLE_FIRST.firm.actions} on ${PEOPLE_FIRST.firm.bills} bills`):esc(res?.why||detail||'')}</div></${t}>`;};
+    return `<${t} class="hc-gt" data-six-tile="${k}"${links?` href="${h(k)}"`:''} title="${esc(tip(k))}"><div class="hc-gl">${esc(SIX_BY[k].name)}</div><div class="hc-gv">${g?`<b class="gr-${g}">${gradeMark(res.pct)}</b><span>${pct1(res.pct)}</span>`:pv?`<b class="hc-prov">Provisional</b><span>${pct1(pv.pct)}</span>`:`<span class="hc-ng">${esc(empty)}</span>`}</div><div class="hc-gd">${g?esc(detail||''):pv?esc(provisionalDetail(k,pv)):esc(res?.why||detail||'')}</div></${t}>`;};
   const w=x.word.score,u=x.showsup,pf=x.peoplefirst;
   const T={ideology:()=>ideo,word:()=>tile('word',x.word,`${w.clear} promise${w.clear===1?'':'s'} decided`),showsup:()=>tile('showsup',u,`${u.parts[0].note||''}${u.basis==='attendance'?' · attendance only':''}`),
     unbought:()=>s.office?tile('unbought',unbought(s),''):tile('unbought',{pct:null,why:'Reading their disclosure…'},'','Loading'),

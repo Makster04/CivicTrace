@@ -486,6 +486,8 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
       // not decided by the search result: the case's own page decides it
       if(!d&&h.source==='fec'){const isThem=r=>cmteKey(r)===cmteKey(h.respondent)||names(r,p,ns)||ownCmte(r);d=fecPageDecision(h,await fecPageOf(h).catch(()=>null),isThem);}
       if(d)auto.push(d);else wait.push(h);}
+    // records the research scan queued (scripts/research-scan.mjs) wait until read, even when this search doesn't find them
+    for(const h of queue.people[p.id]?.found||[])if(h.via==='research-scan'&&!seen.has(urlKey(h.url))&&!wait.some(w=>urlKey(w.url)===urlKey(h.url)))wait.push(h);
     const cases=[...(rev.cases||[]),...auto];
     if(wait.length){delete out[p.id];q[p.id]={name:p.name,checked:today,found:wait,...(cases.length?{decided:cases.length}:{})};waits++;}
     // cleared: records naming them that were read and weren't about them (no case), so the page doesn't say none names them

@@ -1,0 +1,2938 @@
+{
+ "about": "What America's Political Pulse holds for each governor (read only; not used by any score). Written by npm run pulse:governors.",
+ "checked": "2026-12-08",
+ "since": "2025-01-01",
+ "limits": {
+  "x-ratelimit-limit-minute": "60",
+  "x-ratelimit-remaining-minute": "33",
+  "x-ratelimit-limit-day": "10000",
+  "x-ratelimit-remaining-day": "9898"
+ },
+ "usage": {
+  "data": {
+   "limits": {
+    "requests_per_minute": 60,
+    "requests_per_day": 10000,
+    "downloads_per_day": 100
+   },
+   "today": {
+    "requests": 1,
+    "by_resource": {
+     "usage": 1
+    }
+   },
+   "days": [
+    {
+     "date": "20261208",
+     "requests": 1
+    }
+   ]
+  },
+  "next_cursor": null,
+  "total": null,
+  "meta": {
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "citation": "Westwood, S. J., & Lelkes, Y. (2024). America's Political Pulse [Data set]. https://americaspoliticalpulse.com/data",
+   "sources": "https://americaspoliticalpulse.com/data#sources",
+   "docs": "https://americaspoliticalpulse.com/api"
+  }
+ },
+ "officials": {
+  "status": 200,
+  "count": 50,
+  "fields": [
+   "id",
+   "level",
+   "name",
+   "party",
+   "state",
+   "chamber",
+   "district",
+   "photo",
+   "csip",
+   "statements",
+   "extremeRate"
+  ],
+  "error": null
+ },
+ "governors": [
+  {
+   "id": "gov-VA-abigail-spanberger",
+   "name": "Abigail Spanberger",
+   "state": "VA",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 100,
+     "more": true,
+     "total": 414,
+     "oldest": "2026-09-11",
+     "newest": "2026-12-07",
+     "withText": 100,
+     "avgChars": 5202,
+     "sample": "https://www.governor.virginia.gov//newsroom/news-releases/2026/december-releases/name-1130801-en.html",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 1361,
+     "oldest": "2026-03-17",
+     "newest": "2026-12-04",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/SpanbergerForVA/status/2128997231693021339",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-KY-andy-beshear",
+   "name": "Andy Beshear",
+   "state": "KY",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 100,
+     "more": true,
+     "total": 141,
+     "oldest": "2026-08-12",
+     "newest": "2026-12-04",
+     "withText": 100,
+     "avgChars": 5435,
+     "sample": "https://kentucky.gov/Pages/Activity-stream.aspx?n=GovernorBeshear&prId=2910",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 1423,
+     "oldest": "2026-11-12",
+     "newest": "2026-12-06",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/i/status/2129570305865592997",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-TN-bill-lee",
+   "name": "Bill Lee",
+   "state": "TN",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 26,
+     "more": false,
+     "total": 26,
+     "oldest": "2026-02-25",
+     "newest": "2026-11-03",
+     "withText": 26,
+     "avgChars": 2876,
+     "sample": "https://www.tn.gov/governor/news/2026/11/3/gov--lee-congratulates-governor-elect-marsha-blackburn.html",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 151,
+     "oldest": "2026-07-15",
+     "newest": "2026-12-03",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/GovBillLee/status/2128584566168515065",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-WA-bob-ferguson",
+   "name": "Bob Ferguson",
+   "state": "WA",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 66,
+     "more": false,
+     "total": 66,
+     "oldest": "2026-04-28",
+     "newest": "2026-12-04",
+     "withText": 66,
+     "avgChars": 4643,
+     "sample": "https://governor.wa.gov/news/2026/governor-ferguson-appoints-anthony-jones-kitsap-county-superior-court-judge",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 72,
+     "more": false,
+     "total": 72,
+     "oldest": "2025-01-10",
+     "newest": "2026-06-23",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/BobFergusonGov/status/2069537078996828655",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-ID-brad-little",
+   "name": "Brad Little",
+   "state": "ID",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 51,
+     "more": false,
+     "total": 51,
+     "oldest": "2026-05-21",
+     "newest": "2026-11-25",
+     "withText": 51,
+     "avgChars": 3113,
+     "sample": "https://gov.idaho.gov/pressrelease/gov-little-announces-interim-director-appointments/",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 467,
+     "oldest": "2026-06-26",
+     "newest": "2026-12-05",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/GovernorLittle/status/2129023225367789745",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-GA-brian-kemp",
+   "name": "Brian Kemp",
+   "state": "GA",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 71,
+     "more": false,
+     "total": 71,
+     "oldest": "2026-06-02",
+     "newest": "2026-12-03",
+     "withText": 71,
+     "avgChars": 5040,
+     "sample": "https://gov.georgia.gov/press-releases/2026-12-03/gov-kemp-announces-appointments-superior-courts-state-court-and-district",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 433,
+     "oldest": "2026-09-17",
+     "newest": "2026-12-06",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/i/status/2129613188673003747",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-RI-daniel-mckee",
+   "name": "Daniel McKee",
+   "state": "RI",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 0,
+     "more": false,
+     "total": 0,
+     "oldest": null,
+     "newest": null,
+     "withText": 0,
+     "avgChars": 0,
+     "sample": null,
+     "fields": []
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 366,
+     "oldest": "2026-09-01",
+     "newest": "2026-12-04",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/i/status/2128971015917318551",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-CA-gavin-newsom",
+   "name": "Gavin Newsom",
+   "state": "CA",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 100,
+     "more": true,
+     "total": 412,
+     "oldest": "2026-10-23",
+     "newest": "2026-12-04",
+     "withText": 100,
+     "avgChars": 7737,
+     "sample": "https://www.gov.ca.gov/2026/12/04/california-deepens-its-climate-cooperation-with-mexico-through-two-new-partnerships/",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 2077,
+     "oldest": "2026-11-13",
+     "newest": "2026-12-06",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/i/status/2129622343580557411",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-TX-greg-abbott",
+   "name": "Greg Abbott",
+   "state": "TX",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 100,
+     "more": true,
+     "total": 270,
+     "oldest": "2026-08-31",
+     "newest": "2026-12-03",
+     "withText": 100,
+     "avgChars": 2096,
+     "sample": "https://gov.texas.gov/news/post/governor-abbott-activates-state-emergency-response-resources-ahead-of-severe-weather-threat-across-east-texas",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 1638,
+     "oldest": "2026-05-28",
+     "newest": "2026-11-14",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/GregAbbott_TX/status/2121420985836417115",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-MT-greg-gianforte",
+   "name": "Greg Gianforte",
+   "state": "MT",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 100,
+     "more": true,
+     "total": 144,
+     "oldest": "2026-08-14",
+     "newest": "2026-12-03",
+     "withText": 100,
+     "avgChars": 3446,
+     "sample": "https://news.mt.gov/Governors-Office/Gov-Gianforte-Highlights-Organization-Providing-Locally-Raised-Beef-to-Community",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 7,
+     "more": false,
+     "total": 7,
+     "oldest": "2025-11-18",
+     "newest": "2026-10-26",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/GregForMontana/status/2114850882076782978",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-MI-gretchen-whitmer",
+   "name": "Gretchen Whitmer",
+   "state": "MI",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 100,
+     "more": true,
+     "total": 115,
+     "oldest": "2026-07-01",
+     "newest": "2026-12-03",
+     "withText": 100,
+     "avgChars": 8326,
+     "sample": "https://www.michigan.gov/whitmer/news/press-releases/2026/12/03/governor-whitmer-makes-appointments-to-boards-and-commissions",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 790,
+     "oldest": "2026-10-26",
+     "newest": "2026-12-04",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/i/status/2128972875629772938",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-SC-henry-mcmaster",
+   "name": "Henry McMaster",
+   "state": "SC",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 98,
+     "more": false,
+     "total": 98,
+     "oldest": "2026-04-28",
+     "newest": "2026-11-30",
+     "withText": 98,
+     "avgChars": 2271,
+     "sample": "https://governor.sc.gov/news/2026-11/governor-henry-mcmasters-schedule-tuesday-december-1-2026",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 457,
+     "oldest": "2026-04-23",
+     "newest": "2026-12-04",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/henrymcmaster/status/2128964385339273223",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-IL-j-b-pritzker",
+   "name": "J.B. Pritzker",
+   "state": "IL",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 0,
+     "more": false,
+     "total": 0,
+     "oldest": null,
+     "newest": null,
+     "withText": 0,
+     "avgChars": 0,
+     "sample": null,
+     "fields": []
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 2110,
+     "oldest": "2026-11-20",
+     "newest": "2026-12-06",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/i/status/2129693105565692185",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-ME-janet-mills",
+   "name": "Janet Mills",
+   "state": "ME",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 100,
+     "more": true,
+     "total": 155,
+     "oldest": "2026-07-12",
+     "newest": "2026-12-02",
+     "withText": 100,
+     "avgChars": 3550,
+     "sample": "https://www.maine.gov/governor/mills/news/governor-mills-and-legislative-leaders-introduce-bipartisan-home-heating-relief-proposal-2026",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 484,
+     "oldest": "2026-04-12",
+     "newest": "2026-12-04",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/GovJanetMills/status/2128979121464352801",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-CO-jared-polis",
+   "name": "Jared Polis",
+   "state": "CO",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 3,
+     "more": false,
+     "total": 3,
+     "oldest": "2026-07-09",
+     "newest": "2026-12-07",
+     "withText": 3,
+     "avgChars": 2253,
+     "sample": "https://www.colorado.gov/governor/news/governor-polis-orders-flags-fly-half-staff-pearl-harbor-remembrance-day-1",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 798,
+     "oldest": "2026-11-13",
+     "newest": "2026-12-06",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/i/status/2129667260214038771",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-LA-jeff-landry",
+   "name": "Jeff Landry",
+   "state": "LA",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 95,
+     "more": false,
+     "total": 95,
+     "oldest": "2026-05-13",
+     "newest": "2026-11-25",
+     "withText": 95,
+     "avgChars": 4292,
+     "sample": "https://gov.louisiana.gov/news/5217",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 534,
+     "oldest": "2026-05-30",
+     "newest": "2026-12-05",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/JeffLandry/status/2129320686724485224",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-NE-jim-pillen",
+   "name": "Jim Pillen",
+   "state": "NE",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 100,
+     "more": true,
+     "total": 114,
+     "oldest": "2026-07-02",
+     "newest": "2026-12-05",
+     "withText": 100,
+     "avgChars": 2507,
+     "sample": "https://governor.nebraska.gov/gov-pillen-first-lady-light-state-christmas-tree",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 578,
+     "oldest": "2026-10-21",
+     "newest": "2026-12-06",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/i/status/2129404535206474182",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-NV-joe-lombardo",
+   "name": "Joe Lombardo",
+   "state": "NV",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 66,
+     "more": false,
+     "total": 66,
+     "oldest": "2026-05-09",
+     "newest": "2026-11-19",
+     "withText": 66,
+     "avgChars": 2631,
+     "sample": "https://gov.nv.gov/press-releases/state-government-offices-in-six-counties-closing-due-to-inclement-weather/",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 483,
+     "oldest": "2026-09-17",
+     "newest": "2026-11-04",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/JoeLombardoNV/status/2117804289053856224",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-HI-josh-green",
+   "name": "Josh Green",
+   "state": "HI",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 85,
+     "more": false,
+     "total": 85,
+     "oldest": "2026-06-04",
+     "newest": "2026-12-04",
+     "withText": 85,
+     "avgChars": 8058,
+     "sample": "https://governor.hawaii.gov/newsroom/office-of-the-governor-news-release-gov-green-announces-second-term-executive-team-led-by-chief-of-staff-brooke-wilson/",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 196,
+     "oldest": "2026-09-16",
+     "newest": "2026-12-03",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/i/status/2128603737380012542",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-PA-josh-shapiro",
+   "name": "Josh Shapiro",
+   "state": "PA",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 100,
+     "more": true,
+     "total": 122,
+     "oldest": "2026-07-13",
+     "newest": "2026-12-03",
+     "withText": 100,
+     "avgChars": 8945,
+     "sample": "https://www.pa.gov/governor/newsroom/2026-press-releases/icymi--gov--shapiro-and-pittsburgh-leaders-support-proposal-for-",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 881,
+     "oldest": "2026-10-29",
+     "newest": "2026-12-06",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/JoshShapiroPA/status/2129686075463323844",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-NC-josh-stein",
+   "name": "Josh Stein",
+   "state": "NC",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 100,
+     "more": true,
+     "total": 181,
+     "oldest": "2026-09-14",
+     "newest": "2026-12-03",
+     "withText": 100,
+     "avgChars": 3745,
+     "sample": "https://governor.nc.gov/news/press-releases/2026/12/03/governor-stein-announces-lotus-bakeries-302-million-expansion-mebane-biscoff-manufacturing-facility",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 151,
+     "oldest": "2026-05-10",
+     "newest": "2026-12-05",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/JoshStein_/status/2129340342646284692",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-NY-kathy-hochul",
+   "name": "Kathy Hochul",
+   "state": "NY",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 98,
+     "more": false,
+     "total": 98,
+     "oldest": "2026-06-26",
+     "newest": "2026-07-15",
+     "withText": 98,
+     "avgChars": 10018,
+     "sample": "https://www.governor.ny.gov/news/audio-rush-transcript-governor-hochul-guest-msnows-morning-joe",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 1288,
+     "oldest": "2026-11-02",
+     "newest": "2026-12-06",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/i/status/2129594431535812842",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-AZ-katie-hobbs",
+   "name": "Katie Hobbs",
+   "state": "AZ",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 42,
+     "more": false,
+     "total": 42,
+     "oldest": "2026-05-21",
+     "newest": "2026-12-01",
+     "withText": 42,
+     "avgChars": 3176,
+     "sample": "https://azgovernor.gov/office-arizona-governor/news/2026/12/governor-katie-hobbs-announces-federal-approval-arizonas-new",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 534,
+     "oldest": "2026-09-19",
+     "newest": "2026-12-05",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/katiehobbs/status/2129362851643162744",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-AL-kay-ivey",
+   "name": "Kay Ivey",
+   "state": "AL",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 84,
+     "more": false,
+     "total": 84,
+     "oldest": "2026-06-04",
+     "newest": "2026-12-04",
+     "withText": 84,
+     "avgChars": 4253,
+     "sample": "https://governor.alabama.gov/newsroom/2026/12/governor-ivey-announces-alabama-wins-national-deal-of-the-year-assistant-state-finance-director-susan-wilhelm-honored-as-trailblazing-woman-in-public-finance/",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 351,
+     "oldest": "2026-10-10",
+     "newest": "2026-12-06",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/i/status/2129599637061599240",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-ND-kelly-armstrong",
+   "name": "Kelly Armstrong",
+   "state": "ND",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 56,
+     "more": false,
+     "total": 56,
+     "oldest": "2026-05-13",
+     "newest": "2026-12-03",
+     "withText": 56,
+     "avgChars": 2328,
+     "sample": "https://www.governor.nd.gov/news/armstrong-presents-2027-29-executive-budget-calling-more-property-tax-relief-closing-general",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 16,
+     "more": false,
+     "total": 16,
+     "oldest": "2025-01-08",
+     "newest": "2026-10-23",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/Armstrong_ND/status/2113711176513143194",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-NH-kelly-ayotte",
+   "name": "Kelly Ayotte",
+   "state": "NH",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 0,
+     "more": false,
+     "total": 0,
+     "oldest": null,
+     "newest": null,
+     "withText": 0,
+     "avgChars": 0,
+     "sample": null,
+     "fields": []
+    },
+    "tweets_governors": {
+     "n": 0,
+     "more": false,
+     "total": 0,
+     "oldest": null,
+     "newest": null,
+     "withText": 0,
+     "avgChars": 0,
+     "sample": null,
+     "fields": []
+    }
+   }
+  },
+  {
+   "id": "gov-OK-kevin-stitt",
+   "name": "Kevin Stitt",
+   "state": "OK",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 46,
+     "more": false,
+     "total": 46,
+     "oldest": "2026-05-26",
+     "newest": "2026-12-02",
+     "withText": 46,
+     "avgChars": 1893,
+     "sample": "https://oklahoma.gov/governor/newsroom/newsroom/2026/governor-stitt-applauds-passage-of-federal-permitting-reform.html",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 273,
+     "oldest": "2026-08-04",
+     "newest": "2026-12-03",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/GovStitt/status/2128615547369648467",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-IA-kim-reynolds",
+   "name": "Kim Reynolds",
+   "state": "IA",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 85,
+     "more": false,
+     "total": 85,
+     "oldest": "2026-06-02",
+     "newest": "2026-12-06",
+     "withText": 85,
+     "avgChars": 1688,
+     "sample": "https://governor.iowa.gov/press-release/2026-12-06/gov-reynolds-orders-flags-half-staff-honor-national-pearl-harbor-remembrance-day",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 585,
+     "oldest": "2026-09-28",
+     "newest": "2026-12-06",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/i/status/2129635428072649194",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-SD-larry-rhoden",
+   "name": "Larry Rhoden",
+   "state": "SD",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 0,
+     "more": false,
+     "total": 0,
+     "oldest": null,
+     "newest": null,
+     "withText": 0,
+     "avgChars": 0,
+     "sample": null,
+     "fields": []
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 623,
+     "oldest": "2026-10-06",
+     "newest": "2026-12-05",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/GovLarryRhoden/status/2129306695004254442",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-KS-laura-kelly",
+   "name": "Laura Kelly",
+   "state": "KS",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 0,
+     "more": false,
+     "total": 0,
+     "oldest": null,
+     "newest": null,
+     "withText": 0,
+     "avgChars": 0,
+     "sample": null,
+     "fields": []
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 280,
+     "oldest": "2026-09-18",
+     "newest": "2026-12-02",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/i/status/2128255934824698360",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-WY-mark-gordon",
+   "name": "Mark Gordon",
+   "state": "WY",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 1,
+     "more": false,
+     "total": 1,
+     "oldest": "2026-12-03",
+     "newest": "2026-12-03",
+     "withText": 1,
+     "avgChars": 2640,
+     "sample": "https://governor.wyo.gov/news-releases",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 43,
+     "more": false,
+     "total": 43,
+     "oldest": "2026-05-18",
+     "newest": "2026-11-11",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/GovernorGordon/status/2120558563290759200",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-DE-matt-meyer",
+   "name": "Matt Meyer",
+   "state": "DE",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 78,
+     "more": false,
+     "total": 78,
+     "oldest": "2026-06-04",
+     "newest": "2026-12-03",
+     "withText": 78,
+     "avgChars": 5815,
+     "sample": "https://news.delaware.gov/2026/12/03/governor-meyer-release-jobsfirst-progress-report-highlighting-major-permitting-economic-development-wins/",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 1193,
+     "oldest": "2026-06-12",
+     "newest": "2026-12-04",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/MattMeyerDE/status/2128977170852667606",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-MA-maura-healey",
+   "name": "Maura Healey",
+   "state": "MA",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 100,
+     "more": true,
+     "total": 215,
+     "oldest": "2026-09-03",
+     "newest": "2026-12-04",
+     "withText": 100,
+     "avgChars": 8131,
+     "sample": "https://www.mass.gov/news/governor-healey-awards-nearly-1-million-to-expand-dual-enrollment-opportunities-for-massachusetts-high-school-students",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 443,
+     "oldest": "2026-10-05",
+     "newest": "2026-12-04",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/i/status/2128959051417493990",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-NM-michelle-lujan-grisham",
+   "name": "Michelle Lujan Grisham",
+   "state": "NM",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 89,
+     "more": false,
+     "total": 89,
+     "oldest": "2025-10-02",
+     "newest": "2026-12-03",
+     "withText": 89,
+     "avgChars": 2659,
+     "sample": "https://www.governor.nm.gov/newsroom/fema-rejects-new-mexico-s-request-for-october-flooding-disaster-relief-2266/",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 203,
+     "oldest": "2026-08-12",
+     "newest": "2026-12-04",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/i/status/2128960552063963169",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-IN-mike-braun",
+   "name": "Mike Braun",
+   "state": "IN",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 100,
+     "more": true,
+     "total": 359,
+     "oldest": "2026-10-26",
+     "newest": "2027-07-30",
+     "withText": 100,
+     "avgChars": 2597,
+     "sample": "https://events.in.gov/event/gov-braun-indiana-state-police-tout-major-public-safety-successes-in-southeast-indiana",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 84,
+     "more": false,
+     "total": 84,
+     "oldest": "2025-01-01",
+     "newest": "2026-05-06",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/braun4indiana/status/2051874949552333025",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-OH-mike-dewine",
+   "name": "Mike DeWine",
+   "state": "OH",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 100,
+     "more": true,
+     "total": 140,
+     "oldest": "2026-07-28",
+     "newest": "2026-12-03",
+     "withText": 100,
+     "avgChars": 2932,
+     "sample": "https://governor.ohio.gov/wps/portal/gov/governor/media/news-and-media/governor-dewine-celebrates-completion-of-rest-area-modernization-initiative",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 291,
+     "oldest": "2026-08-28",
+     "newest": "2026-12-05",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/GovMikeDeWine/status/2129229324016611573",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-AK-mike-dunleavy",
+   "name": "Mike Dunleavy",
+   "state": "AK",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 100,
+     "more": true,
+     "total": 103,
+     "oldest": "2026-05-06",
+     "newest": "2026-12-04",
+     "withText": 100,
+     "avgChars": 1899,
+     "sample": "https://gov.alaska.gov/an-open-letter-to-the-people-of-alaska/",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 52,
+     "more": false,
+     "total": 52,
+     "oldest": "2026-05-21",
+     "newest": "2026-12-04",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/GovDunleavy/status/2128993111988924876",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-MO-mike-kehoe",
+   "name": "Mike Kehoe",
+   "state": "MO",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 97,
+     "more": false,
+     "total": 97,
+     "oldest": "2026-05-29",
+     "newest": "2026-12-04",
+     "withText": 97,
+     "avgChars": 2685,
+     "sample": "https://governor.mo.gov/press-releases/archive/governor-kehoe-announces-seven-gubernatorial-appointments-4",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 75,
+     "more": false,
+     "total": 75,
+     "oldest": "2025-01-07",
+     "newest": "2026-11-26",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/MikeLKehoe/status/2125763807611961556",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-NJ-mikie-sherrill",
+   "name": "Mikie Sherrill",
+   "state": "NJ",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 100,
+     "more": true,
+     "total": 210,
+     "oldest": "2026-08-21",
+     "newest": "2026-12-04",
+     "withText": 100,
+     "avgChars": 4557,
+     "sample": "https://www.nj.gov/governor/news/2026/approved/20261204a.shtml",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 1732,
+     "oldest": "2026-01-15",
+     "newest": "2026-12-03",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/MikieSherrill/status/2128624919311495362",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-CT-ned-lamont",
+   "name": "Ned Lamont",
+   "state": "CT",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 100,
+     "more": true,
+     "total": 134,
+     "oldest": "2026-07-27",
+     "newest": "2026-12-04",
+     "withText": 100,
+     "avgChars": 3954,
+     "sample": "https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-directs-flags-to-half-staff-monday-for-national-pearl-harbor-remembrance-day",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 752,
+     "oldest": "2026-10-25",
+     "newest": "2026-12-05",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/i/status/2129228000948343219",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-WV-patrick-morrisey",
+   "name": "Patrick Morrisey",
+   "state": "WV",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 100,
+     "more": true,
+     "total": 404,
+     "oldest": "2026-09-16",
+     "newest": "2026-12-04",
+     "withText": 100,
+     "avgChars": 2963,
+     "sample": "https://governor.wv.gov/article/governor-morrisey-announces-more-11-million-strengthen-school-safety-and-combat-drug",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 1118,
+     "oldest": "2026-11-05",
+     "newest": "2026-12-06",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/i/status/2129659241082265718",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-VT-phil-scott",
+   "name": "Phil Scott",
+   "state": "VT",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 40,
+     "more": false,
+     "total": 40,
+     "oldest": "2026-05-28",
+     "newest": "2026-12-03",
+     "withText": 40,
+     "avgChars": 2878,
+     "sample": "https://governor.vermont.gov/press-release/governor-phil-scott-announces-5-million-federal-grant-strengthen-school-safety-across",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 195,
+     "oldest": "2026-10-26",
+     "newest": "2026-12-06",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/GovPhilScott/status/2129548293428371840",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-FL-ron-desantis",
+   "name": "Ron DeSantis",
+   "state": "FL",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 100,
+     "more": true,
+     "total": 497,
+     "oldest": "2026-10-05",
+     "newest": "2026-12-07",
+     "withText": 100,
+     "avgChars": 7061,
+     "sample": "https://flgov.com/eog/news/press/2026/flags-half-staff-honor-pearl-harbor-remembrance-day",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 4045,
+     "oldest": "2026-11-20",
+     "newest": "2026-12-06",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/i/status/2129626487691071843",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-AR-sarah-huckabee-sanders",
+   "name": "Sarah Huckabee Sanders",
+   "state": "AR",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 72,
+     "more": false,
+     "total": 72,
+     "oldest": "2026-05-22",
+     "newest": "2026-11-30",
+     "withText": 72,
+     "avgChars": 4672,
+     "sample": "https://governor.arkansas.gov/news_post/governor-sanders-declares-results-of-the-november-3rd-ballot-measures/",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 1317,
+     "oldest": "2026-10-01",
+     "newest": "2026-12-06",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/SarahHuckabee/status/2129593197189898577",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-UT-spencer-cox",
+   "name": "Spencer Cox",
+   "state": "UT",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 75,
+     "more": false,
+     "total": 75,
+     "oldest": "2026-06-01",
+     "newest": "2026-12-02",
+     "withText": 75,
+     "avgChars": 3125,
+     "sample": "https://governor.utah.gov/uncategorized/news-release-gov-cox-unveils-fy28-budget-focused-on-affordability-strong-communities-and-opportunity-for-the-next-generation/",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 427,
+     "oldest": "2025-11-17",
+     "newest": "2026-12-05",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/SpencerJCox/status/2129252390679523641",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-MS-tate-reeves",
+   "name": "Tate Reeves",
+   "state": "MS",
+   "party": "R",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 44,
+     "more": false,
+     "total": 44,
+     "oldest": "2026-05-27",
+     "newest": "2026-12-01",
+     "withText": 44,
+     "avgChars": 3816,
+     "sample": "https://governorreeves.ms.gov/mississippi-submits-proposal-to-host-next-great-american-base/",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 1738,
+     "oldest": "2026-10-06",
+     "newest": "2026-12-06",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/tatereeves/status/2129697718096322763",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-MN-tim-walz",
+   "name": "Tim Walz",
+   "state": "MN",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 45,
+     "more": false,
+     "total": 45,
+     "oldest": "2026-06-01",
+     "newest": "2026-08-20",
+     "withText": 45,
+     "avgChars": 236,
+     "sample": "https://mn.gov/governor/newsroom/press-releases/#/detail/appId/1/id/764697",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 529,
+     "oldest": "2026-09-24",
+     "newest": "2026-12-06",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/i/status/2129688543392084059",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-OR-tina-kotek",
+   "name": "Tina Kotek",
+   "state": "OR",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 18,
+     "more": false,
+     "total": 18,
+     "oldest": "2026-10-13",
+     "newest": "2026-12-04",
+     "withText": 18,
+     "avgChars": 2374,
+     "sample": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-solicits-applications-to-fill-tillamook-county-district-attorney-vacancy",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 797,
+     "oldest": "2026-10-24",
+     "newest": "2026-11-05",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/TinaKotek/status/2118140431167103338",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-WI-tony-evers",
+   "name": "Tony Evers",
+   "state": "WI",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 75,
+     "more": false,
+     "total": 75,
+     "oldest": "2026-10-01",
+     "newest": "2026-12-04",
+     "withText": 75,
+     "avgChars": 5482,
+     "sample": "https://content.govdelivery.com/accounts/WIGOV/bulletins/4345489",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 572,
+     "oldest": "2026-10-30",
+     "newest": "2026-12-06",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/GovEvers/status/2129649773175079071",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gov-MD-wes-moore",
+   "name": "Wes Moore",
+   "state": "MD",
+   "party": "D",
+   "level": "governor",
+   "chamber": "governor",
+   "sources": {
+    "statements_governors": {
+     "n": 100,
+     "more": true,
+     "total": 164,
+     "oldest": "2026-08-25",
+     "newest": "2026-12-04",
+     "withText": 100,
+     "avgChars": 4720,
+     "sample": "https://governor.maryland.gov/news/press-releases/governor-moore-highlights-10-million-protecting-against-hate-crimes-funding-and-increased-fundin",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated"
+     ]
+    },
+    "tweets_governors": {
+     "n": 100,
+     "more": true,
+     "total": 1068,
+     "oldest": "2026-11-05",
+     "newest": "2026-12-06",
+     "withText": 0,
+     "avgChars": 0,
+     "sample": "https://x.com/i/status/2129634827649298657",
+     "fields": [
+      "id",
+      "source",
+      "date",
+      "text",
+      "url",
+      "categories",
+      "policy_areas",
+      "extreme",
+      "attack",
+      "person",
+      "title",
+      "truncated",
+      "tweet_id"
+     ]
+    }
+   }
+  }
+ ],
+ "summary": {
+  "governors": 50,
+  "withStatements": 45,
+  "withPosts": 49,
+  "withAtLeast15Texts": 43
+ }
+}
