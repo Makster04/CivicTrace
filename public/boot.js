@@ -50,6 +50,7 @@ try {
   // Who lobbied on each bill and how its sponsor was funded (scripts/bill-influence.mjs, since Dec. 6, 2026).
   const billInfluence=fetch('/bill-influence.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Whose legal record was checked automatically with no case found (scripts/legal-check.mjs, since Dec. 3, 2026).
+  const topIssues=fetch('/top-issues.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const legalChecks=fetch('/legal-checks.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const response=await fetch('/research.json',{cache:'no-cache'});
   if(!response.ok)throw new Error('Research file unavailable');
@@ -75,6 +76,7 @@ try {
   window.NEWS=await news;
   window.NONPROFITS=await nonprofits;
   window.LEGAL_CHECKS=await legalChecks;
+  window.TOP_ISSUES=await topIssues;
   window.LOBBIED=await lobbied;
   window.BILL_INFLUENCE=await billInfluence;
   window.QUESTIONS=(await questions)||{questions:[],categories:[]};
