@@ -94,8 +94,15 @@ export function governorTop3(rows,today=new Date().toISOString().slice(0,10)){
   const st=newStatements(rows.filter(r=>{const d=dateOf(r);return d&&d>=GOV_SINCE&&d<=today;}),[])
     .filter(x=>x.text.trim().length>=40).map(x=>({...x,source:'press',title:null}));
   const titles=new Map(rows.map(r=>[pick(r,'url','link'),pick(r,'title')]));
+  // Left out before counting (governors only, Dec. 8, 2026): appointment notices, whose appointees' biographies
+  // ("graduated from the University of…") read as Education, and pages Pulse saved as a robot check instead of the release.
+  const APPOINT=/\b(?:appoint|reappoint|nominat|names? .{0,40}\bto (?:the )?(?:board|commission|council|court|bench|cabinet)|judicial vacanc|staff leadership)/i;
+  const CAPTCHA=/solve this captcha|validate your request|are you a robot/i;
+  const skipped={appointments:0,robotCheck:0};
+  const keep=x=>{const t=titles.get(x.url)||'';if(CAPTCHA.test(x.text)){skipped.robotCheck++;return false;}if(APPOINT.test(t)){skipped.appointments++;return false;}return true;};
   // Boilerplate: a sentence that repeats in at least 3 of a governor's releases and a fifth of them (a newsroom footer,
   // "About the Office of the Governor…") is left out before counting; how many and which are recorded.
+  for(let i=st.length-1;i>=0;i--)if(!keep(st[i]))st.splice(i,1);
   const freq=new Map();for(const x of st)for(const z of new Set(sentences(x.text).map(y=>y.toLowerCase())))freq.set(z,(freq.get(z)||0)+1);
   const boiler=[...freq].filter(([,k])=>k>=3&&k>=st.length/5).sort((a,b)=>b[1]-a[1]);const B=new Set(boiler.map(([z])=>z));
   const raw=topIssues(st);
@@ -104,7 +111,7 @@ export function governorTop3(rows,today=new Date().toISOString().slice(0,10)){
   for(const [c] of t.top)examples[c]=st.filter(x=>mainIssues(x.text).some(m=>m[0]===c)).sort((a,b)=>String(b.date).localeCompare(String(a.date)))
     .slice(0,3).map(x=>({date:x.date,title:titles.get(x.url)||null,url:x.url}));
   return {read:st.length,truncated:rows.filter(r=>r.truncated).length,future:rows.filter(r=>(dateOf(r)||'')>today).length,
-    withBoilerplate:{n:raw.n,top:raw.top},boilerplate:boiler.slice(0,5).map(([z,k])=>[z.slice(0,120),k]),oldest:st.map(x=>x.date).sort()[0]||null,newest:st.map(x=>x.date).sort().at(-1)||null,...t,examples};
+    skipped,withBoilerplate:{n:raw.n,top:raw.top},boilerplate:boiler.slice(0,5).map(([z,k])=>[z.slice(0,120),k]),oldest:st.map(x=>x.date).sort()[0]||null,newest:st.map(x=>x.date).sort().at(-1)||null,...t,examples};
 }
 async function top3(key){
   const log={about:'Each governor\'s Top 3 Issues from their America\'s Political Pulse statements, by the Congress rules (scripts/top-issues.mjs). Counts, titles and links only. Written by npm run pulse:governors -- --top3. Not shown on the site yet.',
