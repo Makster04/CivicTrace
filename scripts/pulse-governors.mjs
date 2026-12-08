@@ -22,10 +22,11 @@
 //                                           last name, a first name or a form of it), and only when exactly one Pulse
 //                                           official passes. Up to 500 statements a person. Writes
 //                                           data/pulse-federal-check.json (counts only, no text). About 15-25 minutes.
+//                                           --only adams,aharris checks just those people.
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
-import {mainIssues,statementsOf,topIssues,SINCE as TOP_SINCE,MIN_STATEMENTS} from './top-issues.mjs';
+import {mainIssues,sentences,statementsOf,topIssues,SINCE as TOP_SINCE,MIN_STATEMENTS} from './top-issues.mjs';
 import {namesOf,givenMatch} from './legal-check.mjs';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -50,7 +51,7 @@ export function summarize(rows,json){
     avgChars:withText.length?Math.round(withText.reduce((t,r)=>t+textOf(r).length,0)/withText.length):0,
     sample:rows[0]?pick(rows[0],'url','link','source_url'):null};
 }
-export const officialOf=o=>({id:pick(o,'id','person_id','openstates_id','bioguide_id'),bioguide:pick(o,'bioguide_id','bioguide'),name:pick(o,'name','full_name')||[o?.first_name,o?.last_name].filter(Boolean).join(' ')||null,
+export const officialOf=o=>({id:pick(o,'id','person_id','openstates_id','bioguide_id'),bioguide:pick(o,'bioguide_id','bioguide')??(/^[A-Z]\d{6}$/.test(String(o?.id||''))?String(o.id):null),name:pick(o,'name','full_name')||[o?.first_name,o?.last_name].filter(Boolean).join(' ')||null,
   state:String(pick(o,'state','state_abbr')||'').toUpperCase()||null,party:pick(o,'party'),level:pick(o,'level'),chamber:pick(o,'chamber')});
 
 
@@ -93,11 +94,17 @@ export function governorTop3(rows,today=new Date().toISOString().slice(0,10)){
   const st=newStatements(rows.filter(r=>{const d=dateOf(r);return d&&d>=GOV_SINCE&&d<=today;}),[])
     .filter(x=>x.text.trim().length>=40).map(x=>({...x,source:'press',title:null}));
   const titles=new Map(rows.map(r=>[pick(r,'url','link'),pick(r,'title')]));
+  // Boilerplate: a sentence that repeats in at least 3 of a governor's releases and a fifth of them (a newsroom footer,
+  // "About the Office of the Governor…") is left out before counting; how many and which are recorded.
+  const freq=new Map();for(const x of st)for(const z of new Set(sentences(x.text).map(y=>y.toLowerCase())))freq.set(z,(freq.get(z)||0)+1);
+  const boiler=[...freq].filter(([,k])=>k>=3&&k>=st.length/5).sort((a,b)=>b[1]-a[1]);const B=new Set(boiler.map(([z])=>z));
+  const raw=topIssues(st);
+  for(const x of st)x.text=sentences(x.text).filter(z=>!B.has(z.toLowerCase())).join(' ');
   const t=topIssues(st),examples={};
   for(const [c] of t.top)examples[c]=st.filter(x=>mainIssues(x.text).some(m=>m[0]===c)).sort((a,b)=>String(b.date).localeCompare(String(a.date)))
     .slice(0,3).map(x=>({date:x.date,title:titles.get(x.url)||null,url:x.url}));
   return {read:st.length,truncated:rows.filter(r=>r.truncated).length,future:rows.filter(r=>(dateOf(r)||'')>today).length,
-    oldest:st.map(x=>x.date).sort()[0]||null,newest:st.map(x=>x.date).sort().at(-1)||null,...t,examples};
+    withBoilerplate:{n:raw.n,top:raw.top},boilerplate:boiler.slice(0,5).map(([z,k])=>[z.slice(0,120),k]),oldest:st.map(x=>x.date).sort()[0]||null,newest:st.map(x=>x.date).sort().at(-1)||null,...t,examples};
 }
 async function top3(key){
   const log={about:'Each governor\'s Top 3 Issues from their America\'s Political Pulse statements, by the Congress rules (scripts/top-issues.mjs). Counts, titles and links only. Written by npm run pulse:governors -- --top3. Not shown on the site yet.',
@@ -143,7 +150,8 @@ async function federal(key){
     for(const o of rows.map(officialOf))if(o.bioguide)byBio.set(o.bioguide,o);
     log.officials.federal+=rows.length;cursor=nextOf(r.json);if(!cursor)break;
   }
-  const people=waitingPeople();
+  const onlyIx=process.argv.indexOf('--only'),only=onlyIx>0?new Set(String(process.argv[onlyIx+1]||'').split(',')):null;
+  const people=waitingPeople().filter(p=>!only||only.has(p.id));
   console.log(`${people.length} people say not enough yet; Pulse lists ${log.officials.federal} federal officials (${byBio.size} with a bioguide ID).`);
   for(const p of people){
     const row={id:p.id,name:p.name,kind:p.kind,siteN:p.siteN,match:null};
@@ -152,7 +160,8 @@ async function federal(key){
     else if(p.name&&p.state){
       const last=namesOf(p).last;const r=await get(`/officials?${new URLSearchParams({q:last,state:p.state,limit:'25'})}`,key,log);
       const hits=rowsOf(r.json).map(officialOf).filter(x=>sameName(p,x));
-      if(hits.length===1){o=hits[0];row.match='name';}else if(hits.length>1){row.match='ambiguous';row.candidates=hits.map(h=>`${h.name} (${h.level||h.chamber||'?'})`);}
+      const fedHits=hits.filter(x=>/federal/i.test(String(x.level||'')));
+      if(hits.length===1){o=hits[0];row.match='name';}else if(fedHits.length===1&&p.kind!=='member-elect'){o=fedHits[0];row.match='name (federal)';}else if(hits.length>1){row.match='ambiguous';row.candidates=hits.map(h=>`${h.name} (${h.level||h.chamber||'?'})`);}
     }
     if(!o){row.match??='none';log.people.push(row);console.log(`${p.id.padEnd(18)} not in Pulse (${row.match})`);continue;}
     row.pulse={id:o.id,name:o.name,level:o.level||o.chamber};
@@ -163,8 +172,11 @@ async function federal(key){
       rows.push(...rowsOf(r.json));cursor=nextOf(r.json);if(!cursor)break;
     }
     // Rows that name another person are a sign the person filter didn't work: counted, and left out.
-    const other=rows.filter(r=>{const n=pick(r,'person','name','person_name','speaker');if(n==null)return false;
-      if(/[A-Za-z]\s+[A-Za-z]/.test(String(n)))return !sameName({...p,state:null},{name:String(n)});return String(n)!==String(o.id);});
+    const personOf=r=>{const n=pick(r,'person','bioguide_id','name','person_name','speaker');return n&&typeof n==='object'?(n.id??n.bioguide_id??n.name??JSON.stringify(n)):n;};
+    const other=rows.filter(r=>{const n=personOf(r);if(n==null)return false;if(String(n)===String(o.id))return false;
+      const clean=String(n).replace(/^(?:rep|representative|sen|senator|del|delegate|gov|governor|hon)\.?\s+/i,'').replace(/\s*\([^)]*\)\s*$/,'');
+      return !(/[A-Za-z]\s+[A-Za-z]/.test(clean)&&sameName({...p,state:null},{name:clean}));});
+    row.personValues=[...new Set(rows.map(r=>String(personOf(r))))].length;row.personSample=[...new Set(rows.slice(0,50).map(r=>String(personOf(r))))].slice(0,3);
     const today=new Date().toISOString().slice(0,10),future=rows.filter(r=>(dateOf(r)||'')>today);
     const mine=rows.filter(r=>!other.includes(r)&&!future.includes(r));
     const fresh=newStatements(mine,statementsOf(p.id)),withIssue=fresh.filter(x=>x.text&&mainIssues(x.text).length);
