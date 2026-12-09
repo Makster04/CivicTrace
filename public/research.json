@@ -11078,7 +11078,7 @@
           }
         },
         {
-          "topic":"Supplemental Appropriations Act, 2019 (H.R. 2157)",
+          "topic": "Supplemental Appropriations Act, 2019 (H.R. 2157)",
           "said": {
             "text": "\"Madam Chair, I rise in strong support of H.R. 2157, the Supplemental Appropriations Act for 2019.\"",
             "date": "2019-05-10",
@@ -40345,6 +40345,31 @@
       "codes": [],
       "excluded": "The bill combines a congressional stock-trading ban with a voter-ID requirement, so a vote cannot be assigned to one side of either issue.",
       "measureKey": "S:H.R.7008(119thCongress)"
+    },
+    {
+      "id": "119-2-270",
+      "congress": 119,
+      "session": 2,
+      "number": 270,
+      "date": "2026-11-19",
+      "short": "Bipartisan American Affordability and Jobs Act (permitting reform)",
+      "issue": "H.R. 2347, the permitting bill, as amended by the Senate",
+      "question": "On passage of the bill",
+      "result": "Passed 62-33",
+      "area": "Energy & environment",
+      "pos": {},
+      "bill": {
+        "measure": "H.R. 2347 (119th Congress)",
+        "popularTitle": "Bipartisan American Affordability and Jobs Act of 2026",
+        "officialTitle": "Survivor Justice Tax Prevention Act (the Senate replaced its text with the permitting bill)",
+        "summary": "Reforms federal permitting: streamlines reviews under the National Environmental Policy Act, the Clean Water Act, the Endangered Species Act and the National Historic Preservation Act, expands federal authority over interstate electricity transmission, and speeds up onshore and offshore energy projects (White House).",
+        "summarySrc": {
+          "t": "White House: Congressional Bill H.R. 2347 Signed into Law (Dec. 3, 2026)",
+          "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+        }
+      },
+      "codes": [],
+      "excluded": "Shown, not scored: a bipartisan coalition voted on each side (Republicans Josh Hawley and Mike Rounds against in the Senate, 46 House Democrats for), so the vote doesn't separate liberal from conservative."
     }
   ],
   "hvotes": [
@@ -55301,6 +55326,30 @@
       },
       "codes": [],
       "measureKey": "H:H.R.7(117thCongress)"
+    },
+    {
+      "id": "h-119-2-332",
+      "year": 2026,
+      "roll": 332,
+      "date": "2026-12-01",
+      "short": "Bipartisan American Affordability and Jobs Act (permitting reform)",
+      "issue": "H.R. 2347: agreeing to the Senate's permitting text sends it to the president",
+      "question": "On motion to concur in the Senate amendment",
+      "result": "Passed 249-176",
+      "area": "Energy & environment",
+      "pos": {},
+      "bill": {
+        "measure": "H.R. 2347 (119th Congress)",
+        "popularTitle": "Bipartisan American Affordability and Jobs Act of 2026",
+        "officialTitle": "Survivor Justice Tax Prevention Act (the Senate replaced its text with the permitting bill)",
+        "summary": "Reforms federal permitting: streamlines reviews under the National Environmental Policy Act, the Clean Water Act, the Endangered Species Act and the National Historic Preservation Act, expands federal authority over interstate electricity transmission, and speeds up onshore and offshore energy projects (White House).",
+        "summarySrc": {
+          "t": "White House: Congressional Bill H.R. 2347 Signed into Law (Dec. 3, 2026)",
+          "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+        }
+      },
+      "codes": [],
+      "excluded": "Shown, not scored: a bipartisan coalition voted on each side (Republicans Josh Hawley and Mike Rounds against in the Senate, 46 House Democrats for), so the vote doesn't separate liberal from conservative."
     }
   ],
   "categories": {
@@ -91174,6 +91223,34 @@
             "link": "named",
             "reviewed": "2026-11-28",
             "auto": true
+          }
+        },
+        {
+          "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in strong support of the Bipartisan American Affordability and Jobs Act, or BAAJA.\"",
+            "date": "2026-12-01",
+            "src": {
+              "t": "Congressional Record, December 1, 2026: Survivor Justice Tax Prevention Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6395-3"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+            "date": "2026-12-01",
+            "src": {
+              "t": "House roll call 332, 2026",
+              "u": "https://clerk.house.gov/Votes/2026332"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-09"
           }
         }
       ],
@@ -405024,6 +405101,28 @@
         "t": "CRS summary of S.J.Res. 28 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres28.xml"
       }
+    },
+    {
+      "id": "119-hr-2347",
+      "title": "Bipartisan American Affordability and Jobs Act of 2026 (permitting reform)",
+      "aka": [
+        "BAAJA",
+        "Survivor Justice Tax Prevention Act"
+      ],
+      "status": "law",
+      "law": "Public Law 119-155",
+      "date": "2026-12-03",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "White House: Congressional Bill H.R. 2347 Signed into Law (Dec. 3, 2026)",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+      },
+      "summary": "Reforms federal permitting: streamlines reviews under the National Environmental Policy Act, the Clean Water Act, the Endangered Species Act and the National Historic Preservation Act, expands federal authority over interstate electricity transmission, and speeds up onshore and offshore energy projects. It also keeps non-punitive damages for sexual assault out of taxable income, the bill's original subject.",
+      "summarySrc": {
+        "t": "White House: Congressional Bill H.R. 2347 Signed into Law (Dec. 3, 2026)",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+      },
+      "note": "Official records still call H.R. 2347 the Survivor Justice Tax Prevention Act: the Senate replaced its text with the permitting bill. Its Senate and House votes are shown but not scored, since a bipartisan coalition voted on each side."
     }
   ],
   "bundled": {
