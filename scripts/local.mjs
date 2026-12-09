@@ -17,7 +17,9 @@ db.exec(await fs.readFile(path.join(root,'migrations','0001_initial.sql'),'utf8'
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.webp':'image/webp'};
 // Every key and contact line named in sources.mjs, read from .dev.vars (or the environment).
 const keys=Object.fromEntries([...new Set(Object.values(HOSTS).flatMap(h=>[...(h.keys||[]),...(h.agent?[h.agent]:[])]))].filter(k=>process.env[k]).map(k=>[k,process.env[k]]));
-const env={DB:db,LOCAL_MODE:true,...keys,ASSETS:{async fetch(req){
+// Keys that only npm scripts read (not the refresh): just whether each is set, for the API updates key table.
+const SCRIPT_KEYS_SET=Object.fromEntries(['PULSE_KEY','ANTHROPIC_API_KEY'].map(k=>[k,!!String(process.env[k]||'').trim()]));
+const env={DB:db,LOCAL_MODE:true,SCRIPT_KEYS_SET,...keys,ASSETS:{async fetch(req){
   const url=new URL(req.url);let relative;try{relative=decodeURIComponent(url.pathname);}catch{return new Response('Invalid path',{status:400});}
   // The news: whichever of public/news.json and the daily .local/news.json was built later (scripts/news-file.mjs).
   if(relative==='/news.json'){const n=newestNews(root);if(n)return new Response(JSON.stringify(n.news),{headers:{'Content-Type':mime['.json'],'Cache-Control':'no-cache','X-Content-Type-Options':'nosniff'}});}
