@@ -14,6 +14,8 @@ export function isOld(d,asOf){
   const m=/^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(String(d||''));const a=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(asOf||''));if(!m||!a)return false;
   const when=Date.UTC(+m[1],+m[2]-1,m[3]?+m[3]:28),now=Date.UTC(+a[1],+a[2]-1,+a[3]);return now-when>365*864e5;
 }
+// The switch at the top of both 2028 pages: Presidential races (#race-2028) and Congressional races (#race-2028-congress).
+export const SWITCH=on=>`<nav class="r28-switch" aria-label="Which 2028 races"><a href="#race-2028"${on==='pres'?' class="on" aria-current="page"':''}>Presidential races</a><a href="#race-2028-congress"${on==='cong'?' class="on" aria-current="page"':''}>Congressional races</a></nav>`;
 const usd=n=>'$'+Math.round(n).toLocaleString('en-US');
 const initials=n=>String(n).replace(/\b(Jr|Sr|II|III|IV)\.?$/,'').trim().split(/\s+/).filter(Boolean).map(w=>w[0]).filter((c,i,a)=>i===0||i===a.length-1).join('').toUpperCase();
 const LABEL={D:'Democrats',R:'Republicans',O:'Other parties and independents'};
@@ -44,7 +46,7 @@ function cell(key,label,list,card,k,ids,d,note,empty){
 const names=a=>a.map(esc).join(', ').replace(/, ([^,]*)$/,' and $1');
 
 export function raceHTML(d,ids=new Set()){
-  if(!d?.parties)return `<section class="section" id="race-2028"><div class="page-eyebrow">THE 2028 PRESIDENTIAL RACE</div><h1>Who's running for president in 2028</h1><p class="r28-empty">Waiting: the list hasn't been built yet (npm run race:2028).</p></section>`;
+  if(!d?.parties)return `<section class="section" id="race-2028">${SWITCH('pres')}<div class="page-eyebrow">THE 2028 PRESIDENTIAL RACE</div><h1>Who's running for president in 2028</h1><p class="r28-empty">Waiting: the list hasn't been built yet (npm run race:2028).</p></section>`;
   const min=usd(d.minRaised);
   const rows=['D','R','O'].map(k=>{const x=d.parties[k];
     const underNote=x.under.length?`Also filed, under ${min}: ${names(x.under.map(u=>`${u.name} (${usd(u.raised)})`))}${x.under.length>=3?', and others':''}.`:'';
@@ -56,7 +58,7 @@ export function raceHTML(d,ids=new Set()){
       ${cell('filed','Filed',x.filed,filedCard,k,ids,d,underNote,'No one meets the bar yet.')}
       ${cell('cons','Considering',x.considering,consCard,k,ids,d,consNote,'No one yet.')}
       ${cell('media','Media speculated',x.media,mediaCard,k,ids,d,medNote,'No one yet.')}</div></section>`;}).join('');
-  return `<section class="section" id="race-2028">
+  return `<section class="section" id="race-2028">${SWITCH('pres')}
 <div class="page-eyebrow">THE 2028 PRESIDENTIAL RACE</div>
 <h1>Who's running for president in 2028</h1>
 <p class="intro r28-intro">Three levels of evidence, kept apart: federal filings, the person's own words, and what news outlets speculate. Nothing here is a prediction or an endorsement.</p>
