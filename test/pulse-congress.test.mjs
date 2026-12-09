@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import {compactRow,mergeEntries,otherPerson,pickOfficial} from '../scripts/pulse-congress.mjs';
+import {compactRow,mergeEntries,otherPerson,pickOfficial,pulseGet,why,oneLine} from '../scripts/pulse-congress.mjs';
 import {statementsOf,topIssues,hashWords,linkKey} from '../scripts/top-issues.mjs';
 import {wordsKey,rowsOf,nextOf,totalOf,officialOf,sameName} from '../scripts/pulse.mjs';
 
@@ -62,4 +62,20 @@ test('a namesake is not them: same last name and a first name or a form of it, s
   assert.equal(sameName(p,{name:'Jason Smith',state:'NE'}),false);
   assert.equal(sameName({name:'Mike Collins',state:'GA'},{name:'Michael Collins',state:'GA'}),true);
   assert.equal(sameName({name:'Mike Collins',state:'GA'},{name:'Susan Collins',state:'GA'}),false);
+});
+test('a dropped connection or an error page is one readable line, not a crash or a lone "}"',async()=>{
+  const err=Object.assign(new TypeError('fetch failed'),{cause:Object.assign(new Error('getaddrinfo ENOTFOUND api.americaspoliticalpulse.com'),{code:'ENOTFOUND'})});
+  assert.equal(why(err),'fetch failed (getaddrinfo ENOTFOUND api.americaspoliticalpulse.com)');
+  assert.equal(why('x'),'x');
+  assert.equal(oneLine('{\n  "error": "boom"\n}'),'{ "error": "boom" }');
+  assert.equal(oneLine('<html><body><h1>502 Bad Gateway</h1></body></html>'),'502 Bad Gateway');
+  let calls=0;const quiet=console.log;console.log=()=>{};
+  try{
+    const r=await pulseGet('/usage','k',{fetchFn:async()=>{calls++;throw err;},wait:async()=>{}});
+    assert.equal(calls,4,'tried 4 times');assert.equal(r.json,null);assert.match(r.error,/no answer after 4 tries: fetch failed \(getaddrinfo ENOTFOUND/);
+    calls=0;const ok=await pulseGet('/usage','k',{fetchFn:async()=>{calls++;if(calls<2)throw err;return new Response('{"data":[1]}',{status:200});},wait:async()=>{}});
+    assert.deepEqual(ok.json,{data:[1]});assert.equal(ok.error,null,'a second try that works is fine');
+    const bad=await pulseGet('/x','k',{fetchFn:async()=>new Response('{\n  "error": "boom"\n}',{status:500}),wait:async()=>{}});
+    assert.equal(bad.status,500);assert.equal(bad.error,'{ "error": "boom" }');
+  }finally{console.log=quiet;}
 });

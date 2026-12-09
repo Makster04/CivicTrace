@@ -109,13 +109,17 @@ const writeJSON=(f,v)=>{fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeF
 const lastLine=s=>String(s||'').trim().split('\n').filter(Boolean).at(-1)||'';
 // Why a step failed: the error itself when it crashed ("TypeError: fetch failed"), not the lines Node prints after it
 // (its stack, the source line and the "Node.js v26.7.0" it ends with), with its cause when it has one (a network error's
-// "getaddrinfo ENOTFOUND www.fec.gov"); otherwise its last line.
+// "getaddrinfo ENOTFOUND www.fec.gov"); otherwise its last line that says something. Node also prints an error as
+// "[TypeError: fetch failed] {", "DOMException [TimeoutError]: …" or "UnhandledPromiseRejection: …", each followed by
+// its properties and a closing "}": a lone "}" was all a job's reminder showed until Dec. 9, 2026.
+const ERR=/^\[?((?:\w*(?:Error|Exception|Rejection))(?:\s\[\w+\])?: .+?)(?:\]\s*\{?)?$/;
 export function errorLine(s){
   const lines=String(s||'').split('\n').map(l=>l.trimEnd()).filter(l=>l.trim());
-  const err=lines.filter(l=>/^(\w*Error|Error)(\s\[\w+\])?: /.test(l.trim())).at(-1);
-  const cause=lines.map(l=>/^\s*\[cause\]: (?:\w*Error: )?(.+?)[ {]*$/.exec(l)?.[1]).filter(Boolean).at(-1);
-  if(err)return err.trim()+(cause?` (${cause})`:'');
-  return (lines.filter(l=>!/^(Node\.js v\d|\s+at |\s*\^+\s*$|file:\/\/)/.test(l)).at(-1)||'').trim();
+  const err=lines.map(l=>ERR.exec(l.trim())?.[1]).filter(Boolean).at(-1);
+  const cause=lines.map(l=>/^\s*\[?cause\]?: (?:\w*(?:Error|Exception)(?:\s\[\w+\])?: )?(.+?)[ {]*$/.exec(l)?.[1]).filter(Boolean).at(-1);
+  const why=/The promise rejected with the reason "(.*)"\.?\]?$/.exec(err||'');if(why)return `Unhandled rejection: ${why[1]}`;
+  if(err)return err.trim()+(cause&&!err.includes(cause)?` (${cause})`:'');
+  return (lines.filter(l=>!/^(Node\.js v\d|\s+at |\s*\^+\s*$|file:\/\/|node:internal\/)/.test(l)&&!/^\s*[{}\[\](),]+\s*$/.test(l)&&!/^\s+[\w$\[\]]+: /.test(l)).at(-1)||'').trim();
 }
 const took=ms=>{const m=Math.round(ms/60000);return m<60?`${m} min`:`${Math.floor(m/60)} h ${m%60} min`;};
 
