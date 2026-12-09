@@ -549,7 +549,8 @@ function route(){
   const h=(location.hash||'#home').slice(1);
   // A bill's page: #legislation-<bill id> (its id has digits and dashes, which the pattern below doesn't take).
   const lgm=/^legislation(?:-(\d+-[a-z]+-\d+))?$/.exec(h);
-  const m=lgm?['',  'legislation',lgm[1]]:h.match(/^([a-zA-Z0-9]+)(?:-([a-z]+))?$/)||[];
+  // The 2028 presidential race page (#race-2028, since Dec. 9, 2026; public/race-2028.js): its address has digits after the dash.
+  const m=lgm?['',  'legislation',lgm[1]]:h==='race-2028'?['','race2028']:h.match(/^([a-zA-Z0-9]+)(?:-([a-z]+))?$/)||[];
   const current=byId[m[1]]||BASIC[m[1]];
   document.body.dataset.party=current?(['D','R'].includes(current.party)?current.party:'I'):'';
   document.body.dataset.page=current?'profile':(m[1]||'home');
@@ -566,6 +567,7 @@ function route(){
   else if(m[1]==='stocks'){mountStocks(app,financeExplorerModel());}
   // The Races page was taken down on Nov. 19, 2026, the midterms over: its old links open the home page.
   else if(m[1]==='races'){location.replace('#home');}
+  else if(m[1]==='race2028'){document.title='The 2028 presidential race · Public Ledger';import('./race-2028.js').then(r=>r.renderRace(app,new Set([...Object.keys(byId),...Object.keys(BASIC)])));}
   else if(m[1]==='legislation'){if(m[2])renderBill(m[2]);else renderLegislation();}
   // The old Bills page became Legislation: its links open it (#bills-law with Became law picked).
   else if(m[1]==='bills'){history.replaceState(null,'','#legislation');renderLegislation({status:m[2]==='law'?'law':''});}
