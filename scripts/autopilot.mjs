@@ -42,6 +42,9 @@ export const JOBS=[
   {key:'truth',when:'days:7',what:'Trustworthy: fact-checked claims, and vote claims decided automatically',steps:[['scripts/export-truth.mjs'],['scripts/find-record-claims.mjs'],['scripts/check-vote-claims.mjs'],['scripts/auto-vote-claims.mjs'],['scripts/build-truth.mjs']]},
   // Since Dec. 3, 2026 a bill introduced again under the name of one already coded gets its side with no one reviewing.
   {key:'bills',when:'days:7',what:'Ideology and Working Families First: new bills on the questions, reintroduced ones coded automatically',hours:4,steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/auto-bill-coding.mjs'],['scripts/build-question-record.mjs'],['scripts/build-promises.mjs']];}},
+  // New 2028 launches, exploratory committees, retirements and challengers (since Dec. 9, 2026): Claude searches the news
+  // (needs ANTHROPIC_API_KEY in .dev.vars) and each item, with its dated link, waits in data/race-2028-queue.json for review.
+  {key:'race-2028-scan',when:'days:7',what:'2028 race: new launches, exploratory committees, retirements and challengers, queued for review',steps:[['scripts/scan-2028.mjs']]},
   // The Senate's disclosure site can't be read by the refresh: a batch of 30 pages every 3 days, imported after.
   {key:'senate-reports',when:'days:3',what:'Senate annual and trade reports',hours:3,steps:[['scripts/efd-browser.mjs','--batch','30','--import']]},
   {key:'corporate-pacs',when:'month',what:'PAC checks, trackers and seating charts (FEC bulk files)',hours:10,steps:[['scripts/build-corporate-pacs.mjs']]},

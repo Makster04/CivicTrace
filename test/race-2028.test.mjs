@@ -17,7 +17,8 @@ test('Filed: $50,000 or more raised, and nobody under it', ()=>{
   assert.ok(filed.every(f=>f.raised>=MIN_RAISED));
   const pope=under.find(u=>u.fec==='P00013045');
   assert.equal(pope.raised,44060,'the largest Democrat stays under the bar');
-  assert.equal(under.find(u=>u.fec==='P80010549').name,'Royce White','announced, but $0 raised');
+  // The monthly refresh saves only filers who reported money (Dec. 9, 2026), so an announced $0 filer like Royce White isn't in the copy.
+  assert.ok(fec.candidates.every(c=>c.raised>0));
 });
 
 test('Filed: the bar is exact, the officeholder exception, the won\'t-run list and duplicate rows', ()=>{
