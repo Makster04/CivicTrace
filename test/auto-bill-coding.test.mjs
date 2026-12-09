@@ -125,7 +125,7 @@ test('coverage:scores and the Who\'s graded view say, for each score, whether so
   assert.deepEqual([pv.word.graded,pv.word.provisional,pv.word.value,reasonOf(pv.word)],[false,true,75,'Provisional: fewer than 10 decided promises']);
   assert.deepEqual([pv.ideology.graded,pv.ideology.provisional,pv.ideology.value,pv.ideology.what],[false,true,-30,'6 questions with a stance, 2 categories with 2 or more']);
   assert.deepEqual([reasonOf(pv.ideology),pv.ideology.gap],['Provisional: short of 15 questions across 5 categories','Provisional: needs 9 more questions and 3 more categories with 2 or more']);
-  assert.match(coverageHTML([{id:'p',name:'P',cover:pv}],{key:'ideology'}),/−30 provisional/);
+  assert.match(coverageHTML([{id:'p',name:'P',cover:pv}],{key:'ideology'}),/−30 <span class="prov-q"[^>]*data-prov="Provisional: not enough evidence to place them on the scale yet\. This is based on stances on 6 questions, with 2 categories having 2 or more, and placing them needs 15 questions[^"]*">provisional<\/span>/);
   // the page: with the refresh's records, Big Money Independence counts too
   const page=coverageRow(x);assert.equal(page.unbought.graded,false);assert.match(page.unbought.what,/waiting on the cycle's FEC report/);
   const rows=[{id:'a',name:'Ann A',party:'D',state:'CA',chamber:'H',cover:page},{id:'b',name:'Bob B',party:'R',state:'TX',chamber:'S',cover:{...page,word:{graded:true,value:90,what:'5 decided',why:null}}}];

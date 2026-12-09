@@ -33,7 +33,7 @@ import {rangeText} from './net-worth.js';
 import {wealthTimeline,headerWealth} from './wealth-timeline.js';
 import {pledgeCheck} from './pledges.js';
 import {holdingsLead,reviewedHoldingsSummary,assetKind} from './holdings.js';
-import {SIX,UNBOUGHT,UNBOUGHT_MEANING,PART_MEANING,TRUSTWORTHY,TRUTH_RULE,TRUTH_POINTS,TRUTH_LABEL,UNBOUGHT_PAC_LABEL,unbought,unboughtPledges,lobbySummary,bonusBadges,aboveBoard,leanLabel,PEOPLE_FIRST,tradeCoverage,PROMISE_RULE,provisionalDetail} from './six-scores.js';
+import {SIX,UNBOUGHT,UNBOUGHT_MEANING,PART_MEANING,TRUSTWORTHY,TRUTH_RULE,TRUTH_POINTS,TRUTH_LABEL,UNBOUGHT_PAC_LABEL,unbought,unboughtPledges,lobbySummary,bonusBadges,aboveBoard,leanLabel,PEOPLE_FIRST,tradeCoverage,PROMISE_RULE,provisionalDetail,provisionalExplain,provisionalPartExplain} from './six-scores.js';
 import {METHOD_TREE,BUILT_SECTIONS,topicOf,blurbOf} from './method-tree.js';
 import {keyQuestions,QPOINTS,IMPORTANCE,MIN_POINTS,IDEOLOGY_MIN_CATEGORIES,QFORMULA,LEGACY_ISSUES,personStances,matchFrom,stanceWord,recordRows,stanceNet,questionLean,billLink,rollUrl} from './question-scores.js';
 import {OUTCOME,raceResult,outcomeOf,seatNote,resultCounts,termAfter,tallyOf,sharePct,nomineeKey,seatChange} from './results.js';
@@ -290,6 +290,8 @@ const cmOf=i=>IE.cm[i];
 const ORGS=makeOrgs(DATA);
 const orgName=(name,about,inner,group)=>{const g=group?` data-group="${esc(group)}"`:'';return about?`<span class="org"${g} data-tip="${esc(`${name}: ${about}`)}">${inner??esc(name)}</span>`:g?`<span${g}>${inner??esc(name)}</span>`:(inner??esc(name));};
 const candName=id=>IE.cands[id]||id;
+// A "Provisional" label that explains itself (Dec. 9, 2026): the reason shows on hover, keyboard focus and tap (see provTips).
+const provQ=(label,explain,{tag='span',cls=''}={})=>explain?`<${tag} class="prov-q${cls?' '+cls:''}" tabindex="0" role="button" aria-label="${esc(explain)}" data-prov="${esc(explain)}">${label}</${tag}>`:`<${tag}${cls?` class="${cls}"`:''}>${label}</${tag}>`;
 const flag=(t,why)=>`<span class="flag" ${why?`data-tip="${esc(why)}" tabindex="0"`:''}>${t}</span>`;
 // A profile's 2026 race: the profiled race they ran in, or the results-only race whose nominee names their profile.
 function raceOf(s){return DATA.races.find(r=>r.keys.includes(s.id))||DATA.liteRaces.find(r=>r.nominees.some(n=>n.profile===s.id))||ELECT_RACES.find(r=>r.nominees.some(n=>n.profile===s.id))}
@@ -1370,13 +1372,13 @@ new MutationObserver(()=>{
 const ptsText=v=>v==null?'waiting':`${v>0?'+':v<0?'−':''}${Math.abs(v).toFixed(1)} pts`;
 function stGrade(key,res){
   if(res?.position!=null){const v=res.lean,pos=v==null?null:leanPos(v);
-    return `<div class="st2-gc-h"><span>Political position</span></div>${v==null&&res.provisional?`<div class="st2-gc-pct st2-prov"><b>${signed(res.provisional.lean)}</b></div><div class="st2-gc-label">Provisional, not placed yet</div>`:v==null?`<div class="st2-gc-ng"><b>Not placed yet</b><span>${esc(res.why||'')}</span></div>`
+    return `<div class="st2-gc-h"><span>Political position</span></div>${v==null&&res.provisional?`<div class="st2-gc-pct st2-prov"><b>${signed(res.provisional.lean)}</b></div><div class="st2-gc-label">${provQ('Provisional, not placed yet',provisionalExplain('ideology',res.provisional))}</div>`:v==null?`<div class="st2-gc-ng"><b>Not placed yet</b><span>${esc(res.why||'')}</span></div>`
       :`<div class="st2-gc-pct"${leanStyle(v)}><b>${signed(v)}</b></div><div class="st2-gc-label">${esc(res.label||'')}</div><div class="st2-lean" role="img" aria-label="${esc(`${signed(v)} on a scale from −100 (liberal) to +100 (conservative)`)}"><i style="left:${pos}%"></i></div><div class="st2-lean-k"><span>−100 liberal</span><span>+100 conservative</span></div>`}`;}
   const g=res?.pct==null?null:gradeKey(res.pct),pv=!g&&res?.provisional;
   const head=`<div class="st2-gc-h"><span>Grade</span>${g?`<b class="st2-letter gr-${g}">${gradeMark(res.pct)}</b>`:'<b class="st2-letter none">—</b>'}</div>`;
   if(res?.loading)return `${head}<div class="st2-gc-ng"><b>Reading the records…</b><span>${esc(res.loading)}</span></div><div class="st2-meter"><i style="width:0"></i></div>`;
   if(g)return `${head}<div class="st2-gc-pct">${res.atMost?'<small class="st2-atmost">at most</small>':''}<b>${num1(res.pct)}</b><span>%</span></div>${res.atMost?`<div class="st2-gc-label">${esc(`At least ${pct1(res.range.low)}: a stock's value is open-ended, so the grade is a maximum. The letter is the same either way.`)}</div>`:''}<div class="st2-meter" role="img" aria-label="${pct1(res.pct)} of 100%"><i class="gr-bg-${g}" style="width:${Math.min(100,res.pct)}%"></i></div>`;
-  if(pv)return `${head}<div class="st2-gc-pct st2-prov"><b>${num1(pv.pct)}</b><span>%</span></div><div class="st2-gc-label">Provisional, no grade yet</div><div class="st2-meter"><i class="prov" style="width:${Math.min(100,pv.pct)}%"></i></div>`;
+  if(pv)return `${head}<div class="st2-gc-pct st2-prov"><b>${num1(pv.pct)}</b><span>%</span></div><div class="st2-gc-label">${provQ('Provisional, no grade yet',provisionalExplain(key,pv))}</div><div class="st2-meter"><i class="prov" style="width:${Math.min(100,pv.pct)}%"></i></div>`;
   return `${head}<div class="st2-gc-ng"><b>Not graded yet</b><span>${esc(String(res?.why||'').replace(/^Not graded yet:\s*/,''))}</span></div><div class="st2-meter"><i style="width:0"></i></div>`;
 }
 const stCardBox=(ico,title,sub,body,extra='',cls='')=>`<section class="st2-card ${cls}"><header class="st2-ch"><span class="st2-ico" aria-hidden="true">${ico}</span><div><h3>${title}</h3>${sub?`<p>${sub}</p>`:''}</div>${extra}</header>${body}</section>`;
@@ -1586,7 +1588,7 @@ function paneIdeology(s,pane){
   const ratings=leanLegendHTML()+stTable(['Issue','Conservative side','Liberal side'],issues.map(i=>[esc(i),cells(byIssue[i].conservative),cells(byIssue[i].liberal)]),'st-pairs',[])
     +(noSide.length?`<p class="small muted">On neither side (shown, not counted in the Ratings lean): ${noSide.join(' · ')}</p>`:'');
   const pv=x.lean==null?x.provisional:null;
-  const position=`<div class="st-ideo-pos"><div class="st-ideo-n">${x.lean!=null?`<b${leanStyle(x.lean)}>${signed(x.lean)}</b><span>${esc(x.label)}</span>`:pv?`<b class="st2-prov">${signed(pv.lean)}</b><span>Provisional, not placed yet</span>`:'<b>Not placed yet</b>'}</div>${leanScale(s,x)}${x.lean==null?`<p class="small">${esc(x.why)}.</p>`:''}</div>`;
+  const position=`<div class="st-ideo-pos"><div class="st-ideo-n">${x.lean!=null?`<b${leanStyle(x.lean)}>${signed(x.lean)}</b><span>${esc(x.label)}</span>`:pv?`<b class="st2-prov">${signed(pv.lean)}</b>${provQ('Provisional, not placed yet',provisionalExplain('ideology',pv))}`:'<b>Not placed yet</b>'}</div>${leanScale(s,x)}${x.lean==null?`<p class="small">${esc(x.why)}.</p>`:''}</div>`;
   const checks=`<div class="st-checks"><div class="st-check"><h4>DW-NOMINATE <span class="muted small">(Voteview)</span></h4>${x.dw==null?'<p class="small muted">No score: it covers members of Congress, from their roll-call votes.</p>':`<div class="st-check-n">${s.ideo.dim1.toFixed(3)} → <b>${signed(x.dw)}</b></div><p class="small muted">Their career score, on the same scale. It rarely passes ±80, so it reads closer to the middle than the issue leans.</p>`}</div>
     <div class="st-check"><h4>Ratings lean</h4>${x.ratings.lean==null?'<p class="small muted">Not read yet: the groups\' scorecards are read from their own sites once a year.</p>':`<div class="st-check-n"><b>${signed(x.ratings.lean)}</b></div>`}</div></div>`;
   const measures=stTable(['Measure','Lean','Based on'],[['Category leans (overall)',x.lean==null?'—':`<b>${signed(x.lean)}</b>`,`${x.scored} categor${x.scored===1?'y':'ies'} of questions`],['Ratings lean',x.ratings.lean==null?'<span class="muted">not read yet</span>':`<b>${signed(x.ratings.lean)}</b>`,`${x.ratings.rows.length} group rating${x.ratings.rows.length===1?'':'s'}`],['DW-NOMINATE',x.dw==null?'—':`<b>${signed(x.dw)}</b>`,'Voteview, career']],'st-measures');
@@ -1788,7 +1790,7 @@ function paneWord(s,pane){
     {label:'Claims about how they voted',value:`${t.ownMatch} <small>of ${t.own} match</small>`,cls:t.own?(t.ownMatch===t.own?'pos':'warnc'):'muted',
       body:`<p class="small tw-rule">What they say about how they voted on a bill they name ("I voted for…", "I voted against…"), checked against the roll calls. A match is 1 point, a mismatch 0. Only vote claims count: "I introduced…" or "I cosponsored…" is nearly always true, so it would only pad the score. The same claim on several pages counts once.</p>${cList(claims.filter(c=>c.kind==='record'))}`}]);
   // a part's number with its weight; below the minimum for a grade (since Dec. 3, 2026), marked provisional
-  const wt=k=>`<small>× ${Math.round(x.weights[k]*100)}%</small>`,partVal=(v,have,need,k,firm=true)=>v==null?`<span class="muted">${have} of ${need}</span> ${wt(k)}`:`${pct1(v)} ${firm?'':'<small class="muted">provisional</small> '}${wt(k)}`;
+  const wt=k=>`<small>× ${Math.round(x.weights[k]*100)}%</small>`,partVal=(v,have,need,k,firm=true)=>v==null?`<span class="muted">${have} of ${need}</span> ${wt(k)}`:`${pct1(v)} ${firm?'':provQ('provisional',provisionalPartExplain(k,{clear:p.clear,n:t.n,factChecked:t.factChecked}),{tag:'small',cls:'muted'})+' '}${wt(k)}`;
   const breakdown=partRows([
     {label:'Campaign Promises Kept',tip:TM.promises,value:partVal(p.pct,p.clear,TRUSTWORTHY.firm.promises,'promises',p.firm),cls:p.pct==null?'muted':`gr-${gradeKey(p.pct)}`,body:promisesBody},
     {label:'Truthful Statements',tip:TM.truth,value:t.pct==null&&t.n>=TRUSTWORTHY.minClaims?`<span class="muted">needs a fact-check</span> ${wt('truth')}`:partVal(t.pct,t.n,TRUSTWORTHY.firm.claims,'truth',t.firm),cls:t.pct==null?'muted':`gr-${gradeKey(t.pct)}`,
@@ -2143,7 +2145,7 @@ function unboughtCycles(s,inputs,d){
   const current=curCycle(s),past=Object.keys(unboughtPast(s,d).camp).map(Number).filter(c=>c<current);
   return [...new Set(past)].sort((a,b)=>a-b).concat(current).map(cy=>{
     const x=unboughtFor(s,inputs,d,cy===current?'this':`cycle:${cy}`),pv=x.pct==null&&x.provisional?.pct!=null?x.provisional.pct:null,pct=x.pct??pv;
-    return {cycle:cy,pct,grade:pct==null?null:gradeKey(pct),mark:pct==null?null:gradeMark(pct),provisional:pv!=null,why:x.why||null};});
+    return {cycle:cy,pct,grade:pct==null?null:gradeKey(pct),mark:pct==null?null:gradeMark(pct),provisional:pv!=null,explain:pv!=null?provisionalExplain('unbought',x.provisional):null,why:x.why||null};});
 }
 // The panel under the score card: the chart, the cycles in the period picked on a lighter band, and a table view.
 function unboughtTrendHTML(s,d,pts,period){
@@ -2156,7 +2158,7 @@ function unboughtTrendHTML(s,d,pts,period){
   return `${head}<p class="small muted">Stocks held are from the latest annual report in every cycle.${change}</p>
     <div class="cx-plot" id="u-trend-plot"></div>
     <p class="small muted sc-key"><span class="sc-ki"><span class="sc-k sc-sel-k"></span>In the period picked above</span><span class="sc-ki"><span class="sc-k sc-none-k"></span>Not graded yet</span><span class="sc-ki">Tap a cycle to show it</span></p>
-    ${tableView(['Cycle','Score','Grade'],[...pts].reverse().map(p=>[`${p.cycle-1}–${p.cycle}`,p.pct==null?'—':pct1(p.pct),p.pct==null?esc(p.why?`Not graded yet: ${p.why}`:'Not graded yet'):p.provisional?'Provisional':`<b class="gr-${p.grade}">${p.mark}</b>`]))}</section>`;
+    ${tableView(['Cycle','Score','Grade'],[...pts].reverse().map(p=>[`${p.cycle-1}–${p.cycle}`,p.pct==null?'—':pct1(p.pct),p.pct==null?esc(p.why?`Not graded yet: ${p.why}`:'Not graded yet'):p.provisional?provQ('Provisional',p.explain):`<b class="gr-${p.grade}">${p.mark}</b>`]))}</section>`;
 }
 function unboughtPeriodBar(s,d){
   const current=curCycle(s),past=Object.keys(unboughtPast(s,d).camp).map(Number);
@@ -2666,9 +2668,9 @@ const MONEY_SCORES=['unbought','aboveboard','peoplefirst'],OTHER_SCORES=['ideolo
 function sixTiles(s,links,only){
   const x=sixOf(s),h=k=>links?`#${s.id}-${k}`:'',i=x.ideology;
   const tip=k=>SIX_BY[k].q;
-  const ideo=`<${links?'a':'div'} class="hc-gt hc-ideo-t"${links?` href="${h('ideology')}"`:''} title="${esc(tip('ideology'))}"><div class="hc-gl">Ideology</div><div class="hc-gv">${i.lean!=null?`<b class="lean"${leanStyle(i.lean)}>${signed(i.lean)}</b><span>${esc(i.label)}</span>`:i.provisional?`<b class="hc-prov">Provisional</b><span>${signed(i.provisional.lean)}</span>`:'<span class="hc-ng">Not placed yet</span>'}</div><div class="hc-gd">${i.lean==null?esc(i.provisional?`${i.provisional.questions} questions, ${i.provisional.categories} categories with 2 or more`:i.why):`${i.questions} questions${i.dw!=null?` · DW-NOMINATE ${signed(i.dw)}`:''}`}</div></${links?'a':'div'}>`;
+  const ideo=`<${links?'a':'div'} class="hc-gt hc-ideo-t"${links?` href="${h('ideology')}"`:''} title="${esc(tip('ideology'))}"><div class="hc-gl">Ideology</div><div class="hc-gv">${i.lean!=null?`<b class="lean"${leanStyle(i.lean)}>${signed(i.lean)}</b><span>${esc(i.label)}</span>`:i.provisional?`${provQ('Provisional',provisionalExplain('ideology',i.provisional),{tag:'b',cls:'hc-prov'})}<span>${signed(i.provisional.lean)}</span>`:'<span class="hc-ng">Not placed yet</span>'}</div><div class="hc-gd">${i.lean==null?esc(i.provisional?`${i.provisional.questions} questions, ${i.provisional.categories} categories with 2 or more`:i.why):`${i.questions} questions${i.dw!=null?` · DW-NOMINATE ${signed(i.dw)}`:''}`}</div></${links?'a':'div'}>`;
   const tile=(k,res,detail,empty='Not graded yet')=>{const t=links?'a':'div',g=res?.pct==null?null:gradeKey(res.pct),pv=!g&&res?.provisional;
-    return `<${t} class="hc-gt" data-six-tile="${k}"${links?` href="${h(k)}"`:''} title="${esc(tip(k))}"><div class="hc-gl">${esc(SIX_BY[k].name)}</div><div class="hc-gv">${g?`<b class="gr-${g}">${gradeMark(res.pct)}</b><span>${pct1(res.pct)}</span>`:pv?`<b class="hc-prov">Provisional</b><span>${pct1(pv.pct)}</span>`:`<span class="hc-ng">${esc(empty)}</span>`}</div><div class="hc-gd">${g?esc(res.atMost?`At most: ${pct1(res.range.low)} to ${pct1(res.pct)}, a stock's value is open-ended`:detail||''):pv?esc(provisionalDetail(k,pv)):esc(res?.why||detail||'')}</div></${t}>`;};
+    return `<${t} class="hc-gt" data-six-tile="${k}"${links?` href="${h(k)}"`:''} title="${esc(tip(k))}"><div class="hc-gl">${esc(SIX_BY[k].name)}</div><div class="hc-gv">${g?`<b class="gr-${g}">${gradeMark(res.pct)}</b><span>${pct1(res.pct)}</span>`:pv?`${provQ('Provisional',provisionalExplain(k,pv),{tag:'b',cls:'hc-prov'})}<span>${pct1(pv.pct)}</span>`:`<span class="hc-ng">${esc(empty)}</span>`}</div><div class="hc-gd">${g?esc(res.atMost?`At most: ${pct1(res.range.low)} to ${pct1(res.pct)}, a stock's value is open-ended`:detail||''):pv?esc(provisionalDetail(k,pv)):esc(res?.why||detail||'')}</div></${t}>`;};
   const w=x.word.score,u=x.showsup,pf=x.peoplefirst;
   const T={ideology:()=>ideo,word:()=>tile('word',x.word,`${w.clear} promise${w.clear===1?'':'s'} decided`),showsup:()=>tile('showsup',u,`${u.parts[0].note||''}${u.basis==='attendance'?' · attendance only':''}`),
     unbought:()=>s.office?tile('unbought',unbought(s),''):tile('unbought',{pct:null,why:'Reading their disclosure…'},'','Loading'),
@@ -5516,6 +5518,29 @@ function methodTree(root){
 }
 
 // ---------- tooltips ----------
+// Provisional labels (provQ): one set of listeners for the whole page, so a label drawn anywhere, at any time, works.
+// Hover and keyboard focus show the reason; a tap shows it (and doesn't follow the tile's link or open its row);
+// a tap elsewhere or Escape hides it. The tile's own title is held back while the label is hovered, so two tips don't stack.
+(function provTips(){
+  let on=null;
+  const place=el=>{const r=el.getBoundingClientRect(),t=el.dataset.prov,m=/^Provisional:/.exec(t);tip.textContent='';
+    if(m){const b=document.createElement('b');b.textContent=m[0];tip.append(b,t.slice(m[0].length));}else tip.textContent=t;tip.classList.add('show');
+    const w=tip.offsetWidth,h=tip.offsetHeight,x=Math.max(10,Math.min(r.left,window.innerWidth-w-10)),below=r.bottom+6+h<=window.innerHeight;
+    tip.style.left=x+'px';tip.style.top=(below?r.bottom+6:Math.max(6,r.top-6-h))+'px';on=el;};
+  const hide=()=>{tip.classList.remove('show');if(on){const t=on.closest('[data-title-held]');if(t){t.title=t.dataset.titleHeld;delete t.dataset.titleHeld;}}on=null;};
+  const hold=el=>{const t=el.parentElement?.closest('[title]');if(t){t.dataset.titleHeld=t.title;t.removeAttribute('title');}};
+  document.addEventListener('mouseover',e=>{const el=e.target.closest?.('.prov-q');if(el&&el!==on){hold(el);place(el);}});
+  document.addEventListener('mouseout',e=>{const el=e.target.closest?.('.prov-q');if(el&&!el.contains(e.relatedTarget)&&document.activeElement!==el)hide();});
+  document.addEventListener('focusin',e=>{const el=e.target.closest?.('.prov-q');if(el)place(el);});
+  document.addEventListener('focusout',e=>{if(e.target.closest?.('.prov-q'))hide();});
+  document.addEventListener('click',e=>{const el=e.target.closest?.('.prov-q');
+    if(el){e.preventDefault();e.stopPropagation();place(el);return;}
+    if(on)hide();},true);
+  document.addEventListener('keydown',e=>{const el=e.target.closest?.('.prov-q');
+    if(el&&(e.key==='Enter'||e.key===' ')){e.preventDefault();e.stopPropagation();place(el);}
+    else if(e.key==='Escape'&&on)hide();},true);
+  window.addEventListener('scroll',()=>{if(on)hide();},{passive:true});
+})();
 function bindTips(root){
   root.querySelectorAll('[data-tip]').forEach(el=>{
     el.addEventListener('mouseenter',()=>{tip.textContent=el.dataset.tip;tip.classList.add('show');});
