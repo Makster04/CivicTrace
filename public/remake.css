@@ -2500,4 +2500,11 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 .cg-newh { font-weight: 700; font-size: .84rem; margin: 6px 0 2px; }
 .cg-na { font-style: italic; color: var(--muted); }
 .cg-up { font-size: .78rem; color: var(--muted); }
-.cg-ul .cg-dot { display: none; }
+.cg-ul { list-style: none; padding-left: 14px; }
+.cg-party h4 .cg-dot { width: 10px; height: 10px; vertical-align: 1px; }
+.cg-party.inc h4 { font-size: 1.2rem; }
+.cg-ul li.cg-inc { font-size: 1.1rem; font-weight: 600; }
+.cg-ul li.cg-inc .cg-up, .cg-ul li.cg-inc .cg-ret { font-size: .95rem; }
+.cg-party.inc .cg-newh { font-size: .84rem; }
+.cg-party.inc .cg-newh + .cg-ul { font-size: .9rem; font-weight: 400; }
+.cg-ul li.cg-inc .cg-m { font-weight: 400; }

@@ -35,14 +35,14 @@ const T=congressModel(senate,seats,{senate:cur.senate,seats:[
 test('hover lays out the race by party: incumbent with (Retiring) or (Up for re-election), then challengers', () => {
   const ny=senatePanel(m,'NY',allIds);
   assert.match(ny,/New York Senate Race/);
-  assert.match(ny,/<h4>Democrat:<\/h4>[\s\S]*Charles E\. Schumer<\/a>[\s\S]*\(Retiring\)[\s\S]*Dec\. 6, 2026[\s\S]*New Challengers\/Nominees:[\s\S]*Ocasio-Cortez[\s\S]*<h4>Republican:<\/h4>/);
-  assert.match(ny,/<h4>Republican:<\/h4><ul class="cg-ul"><li class="cg-na">\(Not Yet Announced\)/);
-  assert.match(ny,/<h4>Other:<\/h4><ul class="cg-ul"><li class="cg-na">\(Not Yet Announced\)/);
+  assert.match(ny,/<div class="cg-party inc"><h4><span class="cg-dot D"><\/span>Democrat:<\/h4>[\s\S]*Charles E\. Schumer<\/a>[\s\S]*\(Retiring\)[\s\S]*Dec\. 6, 2026[\s\S]*New Challengers\/Nominees:[\s\S]*Ocasio-Cortez[\s\S]*Republican:<\/h4>/);
+  assert.match(ny,/<div class="cg-party"><h4><span class="cg-dot R"><\/span>Republican:<\/h4><ul class="cg-ul"><li class="cg-na">\(Not Yet Announced\)/);
+  assert.match(ny,/Other:<\/h4><ul class="cg-ul"><li class="cg-na">\(Not Yet Announced\)/);
   const az=senatePanel(m,'AZ',allIds);assert.match(az,/Mark Kelly<\/a>[\s\S]*\(Up for re-election\)/);assert.match(az,/href="#kelly"/);
   assert.equal((az.match(/Not Yet Announced/g)||[]).length,2);
   const ca7=housePanel(T,'CA',allIds,'CA-7');
   assert.match(ca7,/CA-7 House Race/);assert.match(ca7,/Doris O\. Matsui<\/a>[\s\S]*\(Retiring\)/);
-  assert.match(ca7,/<h4>Republican:<\/h4><div class="cg-newh">New Challengers\/Nominees:<\/div>[\s\S]*Jane Roe/);
+  assert.match(ca7,/Republican:<\/h4><div class="cg-newh">New Challengers\/Nominees:<\/div>[\s\S]*Jane Roe/);
   assert.doesNotMatch(ca7,/CA-1|Mike McGuire/,'a district panel shows only that seat');
   assert.match(housePanel(T,'AZ',allIds,'AZ-1'),/\(Up for re-election\)/);
 });

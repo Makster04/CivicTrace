@@ -67,9 +67,9 @@ function racePanel(m,chamber,key,ids,title,extra=''){
   const h=holderOf(m,chamber,key),inc=h&&!h.pending?h:null,ch=m.challengers[chamber]?.[key]||[];
   const parts=PARTIES.map(([k,label])=>{
     const me=inc&&inParty(inc.party,k),cs=ch.filter(c=>inParty(c.party,k));
-    const body=me||cs.length?`${me?`<ul class="cg-ul"><li>${incumbent(m,chamber,key,ids)}</li></ul>`:''}${cs.length?`<div class="cg-newh">New Challengers/Nominees:</div><ul class="cg-ul">${cs.map(c=>`<li>${who(c,ids)}<div class="cg-m">Announced a run, ${fmtDate(c.date)} · ${src(c)}</div></li>`).join('')}</ul>`:''}`
+    const body=me||cs.length?`${me?`<ul class="cg-ul"><li class="cg-inc">${incumbent(m,chamber,key,ids)}</li></ul>`:''}${cs.length?`<div class="cg-newh">New Challengers/Nominees:</div><ul class="cg-ul">${cs.map(c=>`<li>${who(c,ids)}<div class="cg-m">Announced a run, ${fmtDate(c.date)} · ${src(c)}</div></li>`).join('')}</ul>`:''}`
       :'<ul class="cg-ul"><li class="cg-na">(Not Yet Announced)</li></ul>';
-    return `<div class="cg-party"><h4>${label}:</h4>${body}</div>`;}).join('');
+    return `<div class="cg-party${me?' inc':''}"><h4><span class="cg-dot ${k==='O'?'I':k}"></span>${label}:</h4>${body}</div>`;}).join('');
   return `${title}${h?.pending?`<p class="cg-m">${incumbent(m,chamber,key,ids)}</p>`:''}${extra}${parts}`;
 }
 export function senatePanel(m,st,ids=new Set()){
