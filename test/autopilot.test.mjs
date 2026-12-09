@@ -181,3 +181,30 @@ test('each step\'s time is logged and summarized',async()=>{
   const by=summarize(lines.map(l=>JSON.stringify(l)));
   assert.equal(by['groups-lean'].runs,1);assert.equal(by['groups-lean'].max,60000);
 });
+
+test('failing jobs go into data/autopilot-failures.json with their log, secrets hidden, and come off when they work again (Dec. 9, 2026)',async()=>{
+  const {FAILURES,scrub}=await import('../scripts/autopilot.mjs');
+  const root=tmp();let clock=d('2026-11-29'),fail=true;
+  const opts={now:()=>clock,sleep:async()=>{},log:()=>{},notify:false,running:async()=>false,
+    run:async step=>step[0].includes('pulse-congress')&&fail?{error:new Error('Command failed'),out:'Reading 535 members…\nfetch https://api.example.com/x?api_key=abc123secret&page=2',err:'file:///Users/mak/Public-Ledger/scripts/pulse-congress.mjs:40\nSyntaxError: Unexpected token \'}\'\n}'}:{out:'ok'}};
+  await runDue(root,opts);
+  assert.ok(!fs.existsSync(path.join(root,FAILURES)),'nothing failing, no file');
+  const st=JSON.parse(fs.readFileSync(path.join(root,STATE),'utf8'));st['pulse-congress'].at=d('2026-11-01').toISOString();fs.writeFileSync(path.join(root,STATE),JSON.stringify(st));
+  clock=d('2026-11-30');await runDue(root,opts);
+  let f=JSON.parse(fs.readFileSync(path.join(root,FAILURES),'utf8'));
+  const p=f.jobs['pulse-congress'];
+  assert.deepEqual(Object.keys(f.jobs),['pulse-congress'],'only the failing job');
+  assert.equal(p.failures,1);assert.equal(p.step,'scripts/pulse-congress.mjs');
+  assert.match(p.log,/SyntaxError: Unexpected token/,'the log says why');
+  assert.ok(!p.log.includes('abc123secret')&&p.log.includes('api_key=[hidden]'),'a key in a link is hidden');
+  assert.ok(!p.log.includes('/Users/mak')&&p.log.includes('~/Public-Ledger'),'no user name');
+  clock=new Date(clock.getTime()+7*3600e3);await runDue(root,opts);
+  f=JSON.parse(fs.readFileSync(path.join(root,FAILURES),'utf8'));
+  assert.equal(f.jobs['pulse-congress'].failures,2);assert.equal(f.jobs['pulse-congress'].since,d('2026-11-30').toISOString(),'since the first failure');
+  const before=fs.readFileSync(path.join(root,FAILURES),'utf8');await runDue(root,opts);
+  assert.equal(fs.readFileSync(path.join(root,FAILURES),'utf8'),before,'unchanged when nothing ran, so no new commit');
+  fail=false;clock=new Date(clock.getTime()+7*3600e3);await runDue(root,opts);
+  assert.deepEqual(JSON.parse(fs.readFileSync(path.join(root,FAILURES),'utf8')).jobs,{},'off the list once it works');
+  assert.equal(scrub('key sk-ant-xyz987654 used',{ANTHROPIC_API_KEY:'sk-ant-xyz987654'}),'key [hidden] used','a .dev.vars secret is hidden wherever it shows');
+  assert.equal(scrub('Authorization: Bearer abc.def-123',{}),'Authorization: Bearer [hidden]');
+});
