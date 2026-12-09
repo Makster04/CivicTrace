@@ -30,10 +30,25 @@ test('when each kind of job is due',()=>{
   assert.ok(!isDue(job('attendance'),{at:d('2026-11-01').toISOString(),failedAt:new Date(d('2026-12-01')-3600e3).toISOString()},d('2026-12-01')),'a failed job waits 6 hours');
 });
 
+test('the new-legislation scan runs once a week, from Monday at 7 AM (Dec. 9, 2026)',()=>{
+  const at=s=>new Date(s);
+  assert.equal(periodStart('week',at('2026-12-09T09:00:00'),1,7).toString(),at('2026-12-07T07:00:00').toString(),'a Wednesday: from that Monday');
+  assert.equal(periodStart('week',at('2026-12-14T06:59:00'),1,7).toString(),at('2026-12-07T07:00:00').toString(),'Monday before 7: still last week');
+  assert.equal(periodStart('week',at('2026-12-14T07:00:00'),1,7).toString(),at('2026-12-14T07:00:00').toString());
+  const j=job('new-legislation');
+  assert.ok(!isDue(j,{at:at('2026-12-07T07:10:00').toISOString()},at('2026-12-13T23:00:00')),'once a week');
+  assert.ok(!isDue(j,{at:at('2026-12-07T07:10:00').toISOString()},at('2026-12-14T06:00:00')));
+  assert.ok(isDue(j,{at:at('2026-12-07T07:10:00').toISOString()},at('2026-12-14T07:05:00')),'Monday morning');
+  assert.ok(isDue(j,{at:at('2026-12-07T07:10:00').toISOString()},at('2026-12-16T10:00:00')),'a Mac that was asleep Monday catches up');
+  const steps=j.steps(at('2026-12-14T07:05:00'));
+  assert.deepEqual(steps.map(s=>s[0]),['scripts/build-bill-index.mjs','scripts/scan-legislation.mjs'],'the bills are read again first');
+  assert.deepEqual(steps[0].slice(1),['--from','119','--to','119']);
+});
+
 test('the first start runs nothing: everything counts as just done until its next date',()=>{
   const now=d('2026-11-29'),st=seed(now);
   assert.deepEqual(dueJobs(st,now),[]);
-  assert.deepEqual(dueJobs(st,d('2026-12-01')).map(j=>j.key).slice(0,4),['corporate-pacs','groups-lean','superpac-races','outside'],'in the list\'s order');
+  assert.deepEqual(dueJobs(st,d('2026-12-01')).map(j=>j.key).slice(0,5),['new-legislation','corporate-pacs','groups-lean','superpac-races','outside'],'in the list\'s order (the weekly scan\'s Monday, Nov. 30, came after the start)');
   assert.ok(dueJobs(st,d('2026-12-15')).some(j=>j.key==='pac-lines'));
   assert.ok(dueJobs(st,d('2027-01-03')).some(j=>j.key==='new-congress'));
 });

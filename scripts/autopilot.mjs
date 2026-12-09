@@ -4,7 +4,8 @@
 // the promise finder (weekly) run apart, in scripts/local.mjs.
 //   when    month: once each calendar month, from the 1st · quarter: once after each lobbying deadline (from Jan. 21,
 //           Apr. 21, Jul. 21, Oct. 21) · year: once each January · election-december: from Dec. 1 or 15 of an
-//           election year · new-congress: from Jan. 3 of an odd year · days:N: every N days
+//           election year · new-congress: from Jan. 3 of an odd year · days:N: every N days · week: each week from
+//           its weekday (day, 1 = Monday) at its hour (hour, default 7 AM)
 //   steps   the scripts to run, in order, each [script, ...arguments] (or a function of the date that gives them)
 //   wait    minutes to wait first when an FEC job ran just before it in the same run (the FEC's hourly allowance)
 //   hours   how long a step may run before it's stopped (it picks up where it left off next time)
@@ -44,6 +45,11 @@ export const JOBS=[
   {key:'bills',when:'days:7',what:'Ideology and Working Families First: new bills on the questions, reintroduced ones coded automatically',hours:4,steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/auto-bill-coding.mjs'],['scripts/build-question-record.mjs'],['scripts/build-promises.mjs']];}},
   // New 2028 launches, exploratory committees, retirements and challengers (since Dec. 9, 2026): Claude searches the news
   // (needs ANTHROPIC_API_KEY in .dev.vars) and each item, with its dated link, waits in data/race-2028-queue.json for review.
+  // New legislation (since Dec. 9, 2026): every Monday from 7 AM, this Congress's bills read again, then the bills that
+  // became law or had a roll call last week and aren't on the Legislation tab, including ones renamed when their text was
+  // replaced (like BAAJA), wait in data/legislation-queue.json for review (npm run bills:scan -- --list). No key needed.
+  {key:'new-legislation',when:'week',day:1,hour:7,what:'Legislation: new laws and roll calls not on the Legislation tab, queued for review',hours:2,
+    steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/scan-legislation.mjs']];}},
   {key:'race-2028-scan',when:'days:7',what:'2028 race: new launches, exploratory committees, retirements and challengers, queued for review',steps:[['scripts/scan-2028.mjs']]},
   // The Senate's disclosure site can't be read by the refresh: a batch of 30 pages every 3 days, imported after.
   {key:'senate-reports',when:'days:3',what:'Senate annual and trade reports',hours:3,steps:[['scripts/efd-browser.mjs','--batch','30','--import']]},
@@ -74,8 +80,10 @@ export const JOBS=[
 
 const DAY=864e5,RETRY=6*3600e3;
 // The start of the period a job is due in, for the date given (a Date), or null when it isn't due at all yet.
-export function periodStart(when,now,day=1){
+// week (since Dec. 9, 2026): from the job's weekday (day: 0 Sunday, 1 Monday…) at its hour (default 7 AM), the Mac's clock.
+export function periodStart(when,now,day=1,hour=7){
   const y=now.getFullYear(),m=now.getMonth();
+  if(when==='week'){const d=new Date(y,m,now.getDate(),hour);d.setDate(d.getDate()-((now.getDay()-day+7)%7));if(d>now)d.setDate(d.getDate()-7);return d;}
   if(when==='month')return new Date(y,m,1);
   if(when==='quarter'){const starts=[0,3,6,9].map(q=>new Date(y,q,21)).filter(d=>d<=now);return starts.at(-1)||new Date(y-1,9,21);}
   if(when==='year')return new Date(y,0,1);
@@ -89,7 +97,7 @@ export function isDue(job,st={},now=new Date()){
   const last=st.at?new Date(st.at):null;
   const days=/^days:(\d+)$/.exec(job.when);
   if(days)return !last||now-last>=Number(days[1])*DAY;
-  const start=periodStart(job.when,now,job.day);
+  const start=periodStart(job.when,now,job.day,job.hour);
   return !last||last<start;
 }
 // The first time: everything counts as just done, so nothing runs at once and each job waits for its next date.
