@@ -88,7 +88,7 @@ export function cardWealth(own,{cycle=config.cycle,officialFrom=null}={}){
   const netWorth=annual?.unreadable?{year:annual.year??null,unreadable:true,url:annual.url||null}
     :annual&&annual.low!=null?{year:annual.year??null,low:annual.low,high:annual.high??null,url:annual.url||null,was:was?{year:was.year,low:was.low,high:was.high??null}:null}:null;
   const lead=annual?holdingsLead(annual):null,held=annual?stockHoldings(annual,lead?.status==='blind-trust'?{status:'blind-trust'}:null):null;
-  const stocks=annual?{value:held.value,count:held.count??lead?.stocks??null,year:annual.year??null,blindTrust:!!held.blindTrust,why:held.why||null}:null;
+  const stocks=annual?{value:held.value,count:held.count??lead?.stocks??null,year:annual.year??null,blindTrust:!!held.blindTrust,atLeast:!!held.atLeast,why:held.why||null}:null;
   const sources=TRADE_KINDS.map(k=>own[k]).filter(Boolean);
   let trades=null;
   if(sources.length){
