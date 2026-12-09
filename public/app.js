@@ -5523,7 +5523,8 @@ function methodTree(root){
 // a tap elsewhere or Escape hides it. The tile's own title is held back while the label is hovered, so two tips don't stack.
 (function provTips(){
   let on=null;
-  const place=el=>{const r=el.getBoundingClientRect();tip.textContent=el.dataset.prov;tip.classList.add('show');
+  const place=el=>{const r=el.getBoundingClientRect(),t=el.dataset.prov,m=/^Provisional:/.exec(t);tip.textContent='';
+    if(m){const b=document.createElement('b');b.textContent=m[0];tip.append(b,t.slice(m[0].length));}else tip.textContent=t;tip.classList.add('show');
     const w=tip.offsetWidth,h=tip.offsetHeight,x=Math.max(10,Math.min(r.left,window.innerWidth-w-10)),below=r.bottom+6+h<=window.innerHeight;
     tip.style.left=x+'px';tip.style.top=(below?r.bottom+6:Math.max(6,r.top-6-h))+'px';on=el;};
   const hide=()=>{tip.classList.remove('show');if(on){const t=on.closest('[data-title-held]');if(t){t.title=t.dataset.titleHeld;delete t.dataset.titleHeld;}}on=null;};

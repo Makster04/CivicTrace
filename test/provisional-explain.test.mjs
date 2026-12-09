@@ -22,5 +22,6 @@ test('provisional labels work on hover, tap and keyboard focus, everywhere they 
   const app=readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
   assert.match(app,/class="prov-q\$\{cls\?' '\+cls:''\}" tabindex="0" role="button" aria-label="\$\{esc\(explain\)\}" data-prov=/);
   for(const ev of ['mouseover','focusin','click','keydown'])assert.ok(app.includes(`document.addEventListener('${ev}'`),ev);
+  assert.ok(app.includes("b.textContent=m[0];tip.append(b,t.slice(m[0].length))"),'"Provisional:" in bold at the start of the hover text');
   assert.ok(!/>Provisional<\/b>|<small class="muted">provisional<\/small>|'Provisional':`/.test(app),'no provisional label left without its reason');
 });
