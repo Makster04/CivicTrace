@@ -70,16 +70,25 @@ export function pickOfficial(p,byBio,hits=[]){
 const shiftDays=(d,n)=>new Date(Date.parse(d)+n*864e5).toISOString().slice(0,10);
 
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-async function get(pathq,key){
+// A network error as one line: "fetch failed (getaddrinfo ENOTFOUND api.americaspoliticalpulse.com)".
+export const why=e=>{const c=e?.cause;return `${e?.message||e}${c?` (${c.code&&!String(c.message).includes(c.code)?c.code+' ':''}${c.message||c})`:''}`;};
+// An error page as one line (a pretty-printed JSON error used to end the job's output with a lone "}").
+export const oneLine=b=>String(b||'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim().slice(0,300);
+async function get(pathq,key,{fetchFn=fetch,wait=sleep}={}){
+  let lastErr=null;
   for(let tries=0;tries<4;tries++){
-    const res=await fetch(API+pathq,{headers:{Authorization:`Bearer ${key}`,Accept:'application/json'}});
-    if(res.status===429){const wait=Number(res.headers.get('retry-after'))||30;console.log(`  rate limited, waiting ${wait}s`);await sleep(wait*1000);continue;}
-    const body=await res.text();let json=null;try{json=JSON.parse(body);}catch{}
-    await sleep(1000);
-    return {status:res.status,json,error:res.ok?null:body.slice(0,300),left:res.headers.get('x-ratelimit-remaining-day')};
+    let res,body;
+    // No answer in a minute, or the connection dropped: waited out and tried again (4 tries), not a crash.
+    try{res=await fetchFn(API+pathq,{headers:{Authorization:`Bearer ${key}`,Accept:'application/json'},signal:AbortSignal.timeout(60_000)});body=await res.text();}
+    catch(e){lastErr=why(e);console.log(`  Pulse didn't answer (${lastErr}); trying again`);await wait(15000*(tries+1));continue;}
+    if(res.status===429){const w=Math.min(Number(res.headers.get('retry-after'))||30,900);console.log(`  rate limited, waiting ${w}s`);await wait(w*1000);lastErr='rate limited';continue;}
+    let json=null;try{json=JSON.parse(body);}catch{}
+    await wait(1000);
+    return {status:res.status,json,error:res.ok?null:oneLine(body)||`HTTP ${res.status}`,left:res.headers.get('x-ratelimit-remaining-day')};
   }
-  return {status:429,json:null,error:'still rate limited after 4 tries'};
+  return {status:0,json:null,error:`no answer after 4 tries: ${lastErr}`};
 }
+export {get as pulseGet};
 
 async function main(){
   const key=String(process.env.PULSE_KEY||'').trim().replace(/^['"]|['"]$/g,'');
@@ -91,41 +100,53 @@ async function main(){
   fs.mkdirSync(path.join(ROOT,DIR),{recursive:true});
   const byBio=new Map();let cursor=null;
   for(let page=0;page<10;page++){
-    const r=await get(`/officials?level=federal&limit=100${cursor?`&cursor=${encodeURIComponent(cursor)}`:''}`,key);if(r.error)break;
+    const r=await get(`/officials?level=federal&limit=100${cursor?`&cursor=${encodeURIComponent(cursor)}`:''}`,key);
+    // Without the list, members would be looked up by name instead of bioguide ID: stopped, nothing written.
+    if(r.error&&!page){console.error(`Error: Pulse's list of federal officials didn't load (HTTP ${r.status}: ${r.error.slice(0,160)}). Nothing was written; the weekly job tries again.`);process.exit(1);}
+    if(r.error)break;
     for(const o of rowsOf(r.json).map(officialOf))if(o.bioguide)byBio.set(o.bioguide,o);
     cursor=nextOf(r.json);if(!cursor)break;
   }
   const people=sitePeople().filter(p=>!only||only.has(p.id));
   console.log(`${people.length} people with a Top 3 card; Pulse lists ${byBio.size} federal officials with a bioguide ID.`);
-  const tally={found:0,none:0,ambiguous:0,added:0,other:0,future:0,filterFailed:0};
-  for(const p of people){
+  const tally={found:0,none:0,ambiguous:0,added:0,other:0,future:0,filterFailed:0},failed=[];
+  for(const p of people)try{
     const file=path.join(ROOT,DIR,`${p.id}.json`);let old=null;try{old=JSON.parse(fs.readFileSync(file,'utf8'));}catch{}
     let hits=[];
-    if(!(p.bioguide&&byBio.has(p.bioguide))&&p.name&&p.state){const r=await get(`/officials?${new URLSearchParams({q:namesOf(p).last||'',state:p.state,limit:'25'})}`,key);hits=rowsOf(r.json).map(officialOf);}
+    if(!(p.bioguide&&byBio.has(p.bioguide))&&p.name&&p.state){const r=await get(`/officials?${new URLSearchParams({q:namesOf(p).last||'',state:p.state,limit:'25'})}`,key);
+      // A search that failed isn't "not in Pulse": left as it was, and counted below.
+      if(r.error){failed.push(`${p.id}: name search ${r.status} ${r.error.slice(0,120)}`);console.log(`${p.id.padEnd(18)} not read: name search ${r.status} ${r.error.slice(0,120)}`);continue;}
+      hits=rowsOf(r.json).map(officialOf);}
     const m=pickOfficial(p,byBio,hits);
     if(!m.o){tally[m.match==='ambiguous'?'ambiguous':'none']++;console.log(`${p.id.padEnd(18)} not in Pulse (${m.match}${m.candidates?.length?`: ${m.candidates.join('; ')}`:''})`);continue;}
     tally.found++;
     const from=!fresh&&old?.statements?.length&&old.pulse?.id===m.o.id?shiftDays(old.statements[0][0],-OVERLAP_DAYS):SINCE;
-    const add=[];let other=0,future=0,more=false;
+    const add=[];let other=0,future=0,more=false,broke=null;
     for(const source of Object.keys(PULSE_SOURCES)){
       let c=null,pages=0;
       do{const q=new URLSearchParams({person:String(m.o.id),source,date_from:from,limit:'100'});if(c)q.set('cursor',c);
-        const r=await get(`/statements?${q}`,key);if(r.error){console.log(`  ${p.id}: ${source} ${r.status} ${r.error.slice(0,120)}`);break;}
+        const r=await get(`/statements?${q}`,key);if(r.error){broke=`${source} ${r.status} ${r.error.slice(0,120)}`;break;}
         const rows=rowsOf(r.json);
         // The source filter not working shows as other kinds coming back: counted, and they don't count.
         if(rows.some(x=>pick(x,'source')&&pick(x,'source')!==source))tally.filterFailed++;
         for(const x of rows){if(otherPerson(x,m.o,p)){other++;continue;}if((dateOf(x)||'')>today){future++;continue;}const e=compactRow(x,{today});if(e)add.push(e);}
         c=nextOf(r.json);pages++;}while(c&&pages<MAX_PAGES);
-      if(c)more=true;
+      if(broke)break;if(c)more=true;
     }
+    // Part of their record didn't load: the file stays as it was (not marked checked today), and it's read next run.
+    if(broke){failed.push(`${p.id}: ${broke}`);console.log(`${p.id.padEnd(18)} not read: ${broke}`);continue;}
     const statements=mergeEntries(old?.pulse?.id===m.o.id&&!fresh?old.statements:[],add);
     tally.added+=statements.length-(old?.pulse?.id===m.o.id&&!fresh?old.statements.length:0);tally.other+=other;tally.future+=future;
     fs.writeFileSync(file,JSON.stringify({id:p.id,pulse:{id:m.o.id,name:m.o.name},match:m.match,checked:today,since:SINCE,more,statements})+'\n');
     console.log(`${p.id.padEnd(18)} ${String(statements.length).padStart(4)} with a main issue (${m.match})${other?`, ${other} rows named someone else, left out`:''}${more?', more than 20 pages, the rest next run':''}`);
-  }
+  }catch(e){const w=e?.stack?String(e.stack).split('\n').find(l=>/^\s+at /.test(l))?.trim():'';failed.push(`${p.id}: ${why(e)}`);console.log(`${p.id.padEnd(18)} not read: ${why(e)}${w?` (${w})`:''}`);}
   console.log(`\nFound ${tally.found}; ${tally.none} not in Pulse, ${tally.ambiguous} with two or more possible matches (left out). ${tally.added} new statements with a main issue saved in ${DIR}/.`);
   if(tally.other)console.log(`${tally.other} rows named someone else and were left out.`);
   if(tally.filterFailed)console.log(`Warning: ${tally.filterFailed} pages had other kinds of statements than asked for; they were left out.`);
+  if(failed.length)console.log(`${failed.length} not read this time (kept as they were, read again next run). First: ${failed[0]}`);
+  // Most people failing is a problem with Pulse or the key, not with a few records: the job shows it as failed.
+  if(failed.length&&failed.length>=Math.max(5,people.length/4)){console.error(`Error: ${failed.length} of ${people.length} people couldn't be read from Pulse. First: ${failed[0]}`);process.exit(1);}
   console.log('Next: npm run top-issues');
 }
-if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)main();
+// Any crash as one line the autopilot's reminder can show.
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)main().catch(e=>{console.error(String(e?.stack||'').split('\n').slice(1).join('\n'));console.error(`Error: the Pulse check stopped: ${why(e)}`);process.exit(1);});

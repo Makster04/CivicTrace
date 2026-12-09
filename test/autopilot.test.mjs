@@ -143,6 +143,12 @@ test('a crash is reported by its error and its cause, not by the lines Node prin
   assert.equal(errorLine(crash),'TypeError: fetch failed (getaddrinfo ENOTFOUND www.fec.gov)');
   assert.equal(errorLine('Reading…\n  Congress.gov didn\'t answer; waiting, then trying again\n'),'Congress.gov didn\'t answer; waiting, then trying again','no crash: the last line');
   assert.equal(errorLine(''),'');
+  // Other ways Node prints a crash, each ending in a lone "}" (a Pulse job reminder showed only "}" on Dec. 9, 2026).
+  assert.equal(errorLine('node:internal/process/promises:394\n    triggerUncaughtException(err, true);\n    ^\n\n[TypeError: fetch failed] {\n  cause: Error: other side closed\n      at f (x:1:1) {\n    code: \'UND_ERR_SOCKET\'\n  }\n}\n\nNode.js v26.7.0\n'),'TypeError: fetch failed (other side closed)');
+  assert.equal(errorLine('node:internal/process/promises:392\n      new UnhandledPromiseRejection(reason);\n      ^\n\nUnhandledPromiseRejection: This error originated either by throwing inside of an async function without a catch block, or by rejecting a promise which was not handled with .catch(). The promise rejected with the reason "x".\n    at throwUnhandledRejectionsMode (node:internal/process/promises:392:7) {\n  code: \'ERR_UNHANDLED_REJECTION\'\n}\n\nNode.js v26.7.0\n'),'Unhandled rejection: x');
+  assert.equal(errorLine('node:internal/deps/undici/undici:15456\n      Error.captureStackTrace(err);\n            ^\n\nDOMException [TimeoutError]: The operation was aborted due to timeout\n    at node:internal/deps/undici/undici:15456:13\n\nNode.js v26.7.0\n'),'DOMException [TimeoutError]: The operation was aborted due to timeout');
+  assert.equal(errorLine('{\n  status: 500,\n  body: \'x\'\n}\n'),'','an object dump alone says nothing: the step\'s output is used instead');
+  assert.equal(errorLine('    at main (file:///x.mjs:1:1)\nError: the Pulse check stopped: fetch failed (getaddrinfo ENOTFOUND api.americaspoliticalpulse.com)\n'),'Error: the Pulse check stopped: fetch failed (getaddrinfo ENOTFOUND api.americaspoliticalpulse.com)');
 });
 
 test('the FEC money job has time to wait out the key\'s hourly limit',()=>{
