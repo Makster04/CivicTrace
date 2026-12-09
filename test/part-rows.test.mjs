@@ -31,7 +31,7 @@ test('one row builder: the name with its meaning on hover, the value, and the de
 
 test('Keeps Their Word, Effectiveness, Ethics Record and Working Families First use the rows; Ideology keeps its table',()=>{
   assert.ok(app.includes("const kwGrid=partRows([vRow('kept','Kept','pos'),vRow('partly','Partially kept','warnc'),vRow('broken','Broken','neg'),vRow('alleged','Allegedly broken','neg'),"));
-  assert.ok(app.includes('<div class="kw-bar" aria-hidden="true">${bar}</div>${kwGrid}`'),'the promise bar stays above the rows');
+  assert.match(app,/<div class="kw-bar" aria-hidden="true">\$\{bar\}<\/div><p class="small muted tw-evkey">[^`]*<\/p>\$\{kwGrid\}`/,'the promise bar stays above the rows, with the evidence key between them');
   assert.ok(app.includes('    breakdown:effGrid+'));
   assert.ok(app.includes("  return partRows(x.parts.map(p=>({label:p.label,tip:M[p.key],value:p.points==null?'waiting':ptsText(p.points),"),'points taken off, as on Big Money Independence');
   assert.ok(app.includes('    breakdown:pfGrid+'));

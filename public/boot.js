@@ -32,6 +32,8 @@ try {
   // What members-elect and others did in a state legislature, tagged to the questions (scripts/state-acts.mjs).
   const questionState=fetch('/question-state.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const statePvp=fetch('/state-pvp.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  // Who served in a state legislature before Congress (scripts/state-service.mjs, since Dec. 6, 2026), for the profiles.
+  const stateService=fetch('/state-service.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Each profile's promises to voters and whether they kept them (scripts/build-promises.mjs), for Trustworthy.
   const promises=fetch('/promises.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const corporatePacs=fetch('/corporate-pacs.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
@@ -48,6 +50,7 @@ try {
   // Who lobbied on each bill and how its sponsor was funded (scripts/bill-influence.mjs, since Dec. 6, 2026).
   const billInfluence=fetch('/bill-influence.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Whose legal record was checked automatically with no case found (scripts/legal-check.mjs, since Dec. 3, 2026).
+  const topIssues=fetch('/top-issues.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const legalChecks=fetch('/legal-checks.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const response=await fetch('/research.json',{cache:'no-cache'});
   if(!response.ok)throw new Error('Research file unavailable');
@@ -73,6 +76,7 @@ try {
   window.NEWS=await news;
   window.NONPROFITS=await nonprofits;
   window.LEGAL_CHECKS=await legalChecks;
+  window.TOP_ISSUES=await topIssues;
   window.LOBBIED=await lobbied;
   window.BILL_INFLUENCE=await billInfluence;
   window.QUESTIONS=(await questions)||{questions:[],categories:[]};
@@ -80,6 +84,7 @@ try {
   window.QSTATEMENTS=(await questionStatements)||{people:{}};
   window.QSTATE=(await questionState)||{people:{}};
   window.STATE_PVP=(await statePvp)||{bills:{},people:{}};
+  window.STATE_SERVICE=(await stateService)||{people:{}};
   window.PROMISES=(await promises)||{people:{}};
   for(const p of [...(DATA.members||[]),...(DATA.cands||[]),...(DATA.featured||[])])p.promises=window.PROMISES.people?.[p.id]||[];
   const sen=await senate;window.SENATE=sen?.senators||[];for(const p of window.SENATE)p.promises||=window.PROMISES.people?.[p.id]||[];window.SENATE_INFO=sen?{checked:sen.checked,source:sen.source,congress:sen.congress,lost:sen.lostSeats||[]}:null;

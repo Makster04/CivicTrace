@@ -2,15 +2,43 @@
  "about": "What this person said that the local refresh collected (floor speeches in their own words, press releases, Bluesky and Threads posts), keeping only the sentences that name an alignment question's search phrases, for tagging to the questions (data/question-statements.json). From scripts/export-statements.mjs.",
  "person": "mendoza",
  "name": "JoAnna Mendoza",
- "built": "2026-12-01",
+ "built": "2026-12-08",
  "since": 2016,
  "counts": {
   "floor": 0,
   "press": 0,
-  "bluesky": 14,
+  "bluesky": 16,
   "threads": 0
  },
  "statements": [
+  {
+   "date": "2026-12-06",
+   "source": "bluesky",
+   "where": "Bluesky post",
+   "url": "https://bsky.app/profile/joannamendoza.com/post/3n3zqcls7uy2z",
+   "sentences": [
+    "Restoring Medicaid is just the start."
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "source": "bluesky",
+   "where": "Bluesky post",
+   "url": "https://bsky.app/profile/joannamendoza.com/post/3n3unwyiw5v2j",
+   "sentences": [
+    "Last night, I joined neighbors in Cochise County to hear their thoughts on the proposed SpaceX data center. #AZ06 deserves straight answers on the center's plan to protect our national security and natural resources."
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "source": "bluesky",
+   "where": "Bluesky post",
+   "url": "https://bsky.app/profile/joannamendoza.com/post/3n3scpmdspq2g",
+   "sentences": [
+    "Here are three reasons why I oppose the SpaceX data center near Willcox:",
+    "When The Washington Post reports that Iran used Starlink to support attacks on American troops, I expect answers. (1/5)"
+   ]
+  },
   {
    "date": "2026-11-30",
    "source": "bluesky",
@@ -129,15 +157,6 @@
    "url": "https://bsky.app/profile/joannamendoza.com/post/3mxwndpsmdl22",
    "sentences": [
     "Southern AZ workers deserve fair pay, a safe workplace, and the right to organize without fear."
-   ]
-  },
-  {
-   "date": "2026-10-12",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/joannamendoza.com/post/3mxpfzcm5732u",
-   "sentences": [
-    "This race comes down to who will show up for working families when it actually matters."
    ]
   }
  ]

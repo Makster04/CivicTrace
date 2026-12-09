@@ -2162,7 +2162,8 @@
   "118-s-4652": [1, "Coded automatically: the same bill as 113-hr-3335, introduced again under the same name (Firearms Interstate Commerce Reform Act)."],
   "119-hr-9548": [0, "Coded automatically: the same bill as 116-s-2272, introduced again under the same name (Blair Holt Firearm Owner Licensing and Record of Sale Act of 2026)."],
   "119-hr-11108": [0, "Coded automatically: the same bill as 116-hr-2674, introduced again under the same name (Gun Theft Prevention Act)."],
-  "119-s-4921": [0, "Coded automatically: the same bill as 116-s-2272, introduced again under the same name (Blair Holt Firearm Owner Licensing and Record of Sale Act of 2026)."]
+  "119-s-4921": [0, "Coded automatically: the same bill as 116-s-2272, introduced again under the same name (Blair Holt Firearm Owner Licensing and Record of Sale Act of 2026)."],
+  "119-s-5791": [0, "Coded automatically: the same bill as 116-hr-2674, introduced again under the same name (Gun Theft Prevention Act)."]
  },
  "gun-age-21": {
   "117-hr-7910": [0, "Protecting Our Kids Act: raises the age to buy semiautomatic rifles to 21, with other gun restrictions."],
@@ -6690,7 +6691,9 @@
   "117-hr-4036": [0, "Coded automatically: the same bill as 116-hr-5473, introduced again under the same name (EASE Behavioral Health Services Act)."],
   "117-s-1390": [0, "Coded automatically: the same bill as 116-hr-1395, introduced again under the same name (Youth Mental Health Services Act of 2021)."],
   "117-s-2112": [0, "Coded automatically: the same bill as 116-hr-5473, introduced again under the same name (EASE Behavioral Health Services Act)."],
-  "118-s-730": [0, "Coded automatically: the same bill as 116-hr-5473, introduced again under the same name (EASE Behavioral Health Services Act)."]
+  "118-s-730": [0, "Coded automatically: the same bill as 116-hr-5473, introduced again under the same name (EASE Behavioral Health Services Act)."],
+  "119-hr-11181": [0, "Coded automatically: the same bill as 117-hr-5937, introduced again under the same name (Mental Health Workforce and Language Access Act of 2026)."],
+  "119-s-5831": [0, "Coded automatically: the same bill as 117-hr-5937, introduced again under the same name (Mental Health Workforce and Language Access Act of 2026)."]
  },
  "medical-debt": {
   "118-hr-8311": [0, "Medical Debt Cancellation Act: has the federal government buy up and cancel medical debt."]

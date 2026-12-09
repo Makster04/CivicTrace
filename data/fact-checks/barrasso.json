@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "barrasso",
  "name": "John Barrasso",
- "built": "2026-12-02",
+ "built": "2026-12-09",
  "claims": [
   {
    "claim": "Under the Democrats’ Build Back Better bill, “the experts are telling us that 30% of middle class Americans will end up paying higher taxes” while giving “a tax break to two-thirds of the millionaires in America.”",
@@ -51,14 +51,6 @@
    "publisher": "FactCheck.org",
    "rating": "Spins the Facts",
    "url": "https://www.factcheck.org/2021/03/factchecking-barrassos-claims-about-stimulus-check-recipients/"
-  },
-  {
-   "claim": "Claimed “every Supreme Court vote in the United States Senate, for over 200 and some years, has been an up-or-down vote.\"",
-   "claimant": "John Barrasso",
-   "date": "2017-03-31",
-   "publisher": "FactCheck.org",
-   "rating": "Misleading",
-   "url": "https://www.factcheck.org/2017/03/partisan-spin-gorsuch-vote/"
   }
  ]
 }
