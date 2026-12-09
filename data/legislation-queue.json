@@ -1,5 +1,1137 @@
 {
  "note": "Bills that moved in Congress and aren't on the Legislation tab, and new roll calls on the ones that are, waiting for review (npm run bills:scan -- --list). Nothing here is on the site.",
- "checked": null,
- "items": []
+ "checked": "2026-12-09",
+ "items": [
+  {
+   "kind": "new",
+   "id": "119-hr-2302",
+   "num": "H.R. 2302",
+   "congress": 119,
+   "title": "Shingle Springs Band of Miwok Indians Land Transfer Act of 2025",
+   "aka": [],
+   "acronym": "SSBMILTA",
+   "sameAs": [
+    "119-s-2735"
+   ],
+   "status": "law",
+   "law": "Public Law 119-150",
+   "date": "2026-12-02",
+   "steps": [
+    {
+     "date": "2025-12-09",
+     "ch": "H",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5071)"
+    },
+    {
+     "date": "2026-11-16",
+     "ch": "S",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+     "date": "2026-12-02",
+     "ch": null,
+     "what": "law",
+     "roll": null,
+     "law": "119-150",
+     "text": "Became Public Law No: 119-150."
+    }
+   ],
+   "last": {
+    "date": "2026-12-02",
+    "text": "Became Public Law No: 119-150."
+   },
+   "rolls": [],
+   "area": "Native Americans",
+   "summary": "Shingle Springs Band of Miwok Indians Land Transfer Act of 2025 This bill takes approximately 204.14 acres of specified lands in El Dorado County, California, into trust for the benefit of the Shingle Springs Band of Miwok Indians. The bill revokes a specified public land order and administratively transfers the land from the Forest Service to the Department of the Interior. (In the public land order, the land was designated for use by the Forest Service as an experiment station.) The bill directs Interior to take the following lands into trust for the benefit of the tribe: (1) approximately 8 …",
+   "sponsor": {
+    "id": "M001177",
+    "party": "R",
+    "state": "CA"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/2302",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/2302/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2302.xml"
+   },
+   "found": "2026-12-09",
+   "n": 1
+  },
+  {
+   "kind": "new",
+   "id": "119-hr-2400",
+   "num": "H.R. 2400",
+   "congress": 119,
+   "title": "Pit River Land Transfer Act of 2025",
+   "aka": [],
+   "acronym": "PRLTA",
+   "sameAs": [
+    "119-s-2871"
+   ],
+   "status": "law",
+   "law": "Public Law 119-151",
+   "date": "2026-12-02",
+   "steps": [
+    {
+     "date": "2025-12-15",
+     "ch": "H",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5886-5887)"
+    },
+    {
+     "date": "2026-09-30",
+     "ch": "S",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent."
+    },
+    {
+     "date": "2026-11-17",
+     "ch": "H",
+     "what": "agreed",
+     "roll": null,
+     "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H6247-6248)"
+    },
+    {
+     "date": "2026-12-02",
+     "ch": null,
+     "what": "law",
+     "roll": null,
+     "law": "119-151",
+     "text": "Became Public Law No: 119-151."
+    }
+   ],
+   "last": {
+    "date": "2026-12-02",
+    "text": "Became Public Law No: 119-151."
+   },
+   "rolls": [],
+   "area": "Native Americans",
+   "summary": "Pit River Land Transfer Act of 2026 This bill takes approximately 557 acres of specified federal land in Shasta County, California, into trust for the benefit of the Pit River Tribe. The land, known as the Four Corners Property, is currently administered and managed by the Forest Service. Administrative jurisdiction over the land must be transferred to the Department of the Interior. Interior must then take the land into trust for the benefit of the Tribe. The land taken into trust shall be part of the Tribe's reservation. The bill also prohibits gaming on the land taken into trust.",
+   "sponsor": {
+    "id": "L000578",
+    "party": "R",
+    "state": "CA"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/2400",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/2400/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2400.xml"
+   },
+   "found": "2026-12-09",
+   "n": 2
+  },
+  {
+   "kind": "new",
+   "id": "119-hr-5254",
+   "num": "H.R. 5254",
+   "congress": 119,
+   "title": "Gateway Partnership Act",
+   "aka": [],
+   "acronym": "GPA",
+   "sameAs": [
+    "119-s-2767"
+   ],
+   "status": "law",
+   "law": "Public Law 119-152",
+   "date": "2026-12-02",
+   "steps": [
+    {
+     "date": "2026-03-16",
+     "ch": "H",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2519-2520)"
+    },
+    {
+     "date": "2026-11-17",
+     "ch": "S",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+     "date": "2026-12-02",
+     "ch": null,
+     "what": "law",
+     "roll": null,
+     "law": "119-152",
+     "text": "Became Public Law No: 119-152."
+    }
+   ],
+   "last": {
+    "date": "2026-12-02",
+    "text": "Became Public Law No: 119-152."
+   },
+   "rolls": [],
+   "area": "Public Lands and Natural Resources",
+   "summary": "Gateway Partnership Act This bill authorizes the National Park Service (NPS) to enter into a one-time agreement with the Gateway Arch Park Foundation to host private events at the Gateway Arch National Park and its buildings for a period of up to five years. The NPS manages the park, located in St. Louis, Missouri, and its buildings, such as the Arch Visitor Center and the Old Courthouse. The bill outlines the terms and conditions that must be included in the agreement. The bill also requires private events hosted at the park or its buildings to be consistent with the park's purposes and compa …",
+   "sponsor": {
+    "id": "B001324",
+    "party": "D",
+    "state": "MO"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/5254",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/5254/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5254.xml"
+   },
+   "found": "2026-12-09",
+   "n": 3
+  },
+  {
+   "kind": "new",
+   "id": "119-hr-7834",
+   "num": "H.R. 7834",
+   "congress": 119,
+   "title": "Safe Cloud Storage Act",
+   "aka": [],
+   "acronym": "SCSA",
+   "sameAs": [
+    "119-s-3023"
+   ],
+   "status": "law",
+   "law": "Public Law 119-153",
+   "date": "2026-12-02",
+   "steps": [
+    {
+     "date": "2026-09-16",
+     "ch": "H",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5936-5937)"
+    },
+    {
+     "date": "2026-11-16",
+     "ch": "S",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+     "date": "2026-12-02",
+     "ch": null,
+     "what": "law",
+     "roll": null,
+     "law": "119-153",
+     "text": "Became Public Law No: 119-153."
+    }
+   ],
+   "last": {
+    "date": "2026-12-02",
+    "text": "Became Public Law No: 119-153."
+   },
+   "rolls": [],
+   "area": "Crime and Law Enforcement",
+   "summary": "Safe Cloud Storage Act This bill limits the civil and criminal liability of vendors that contract with law enforcement agencies to provide digital storage services (e.g., cloud-based storage) for storing, maintaining, and processing child sexual abuse material (CSAM) in investigations of online child sexual exploitation. Under current law, the National Center for Missing & Exploited Children (NCMEC) receives reports of online child sexual exploitation via its CyberTipline, evaluates and prioritizes the reports, and refers the reports to law enforcement agencies to investigate. Currently, feder …",
+   "sponsor": {
+    "id": "L000597",
+    "party": "R",
+    "state": "FL"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/7834",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/7834/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7834.xml"
+   },
+   "found": "2026-12-09",
+   "n": 4
+  },
+  {
+   "kind": "new",
+   "id": "119-hr-8454",
+   "num": "H.R. 8454",
+   "congress": 119,
+   "title": "To provide for the transfer of administrative jurisdiction over certain Federal land in the State of California, and for other purposes.",
+   "aka": [],
+   "status": "law",
+   "law": "Public Law 119-154",
+   "date": "2026-12-02",
+   "steps": [
+    {
+     "date": "2026-09-14",
+     "ch": "H",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5567)"
+    },
+    {
+     "date": "2026-11-17",
+     "ch": "S",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+     "date": "2026-12-02",
+     "ch": null,
+     "what": "law",
+     "roll": null,
+     "law": "119-154",
+     "text": "Became Public Law No: 119-154."
+    }
+   ],
+   "last": {
+    "date": "2026-12-02",
+    "text": "Became Public Law No: 119-154."
+   },
+   "rolls": [],
+   "area": "Public Lands and Natural Resources",
+   "summary": "This bill exchanges administrative jurisdiction over specified parcels of federal land between Yosemite National Park and Stanislaus National Forest in California. By way of background, cattle are grazing on the land currently managed by the National Park Service. However, grazing on federal lands primarily occurs on lands managed by the Bureau of Land Management or the Forest Service. The transfer would allow the land with cattle grazing to be managed by the Forest Service, which has a multiple-use management plan that is consistent with grazing.",
+   "sponsor": {
+    "id": "M001177",
+    "party": "R",
+    "state": "CA"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/8454",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/8454/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8454.xml"
+   },
+   "found": "2026-12-09",
+   "n": 5
+  },
+  {
+   "kind": "new",
+   "id": "119-hr-185",
+   "num": "H.R. 185",
+   "congress": 119,
+   "title": "Epstein Files Transparency Act II",
+   "aka": [
+    "Responsible Legislating Act"
+   ],
+   "renamed": {
+    "from": "Responsible Legislating Act",
+    "to": "Epstein Files Transparency Act II"
+   },
+   "acronym": "EFTA",
+   "sameAs": [
+    "119-hr-9694",
+    "119-s-5005"
+   ],
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-12-01",
+     "ch": "H",
+     "what": "passed",
+     "roll": 333,
+     "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333). (text: CR H6451-6452)"
+    },
+    {
+     "date": "2026-12-02",
+     "ch": "S",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent."
+    }
+   ],
+   "last": {
+    "date": "2026-12-02",
+    "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent."
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 333,
+     "date": "2026-12-01",
+     "session": 2,
+     "c": 119,
+     "what": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333). (text: CR H6451-6452)",
+     "url": "https://clerk.house.gov/Votes/2026333"
+    }
+   ],
+   "area": "Law",
+   "summary": "Two analyses are included below. The first, updated analysis below is based on draft bill text that was made available by the House of Representatives and differs from the bill text as introduced. The second analysis is based on the bill text as originally introduced. Epstein Files Transparency Act II This bill strengthens the disclosure requirements under the Epstein Files Transparency Act (EFTA) and establishes a mechanism to enforce the requirements. EFTA, enacted in 2025, requires the Department of Justice (DOJ) to make publicly available all unclassified records in its possession related  …",
+   "sponsor": {
+    "id": "M000312",
+    "party": "D",
+    "state": "MA"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/185",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/185/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr185.xml"
+   },
+   "found": "2026-12-09",
+   "n": 6
+  },
+  {
+   "kind": "new",
+   "id": "119-hr-3100",
+   "num": "H.R. 3100",
+   "congress": 119,
+   "title": "Comprehensive Health and Integrity in Licensing and Documentation Act of 2026",
+   "aka": [
+    "CHILD Act of 2026"
+   ],
+   "acronym": "CHILDA",
+   "sameAs": [
+    "119-s-1528",
+    "119-hr-413"
+   ],
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-11-30",
+     "ch": "H",
+     "what": "passed",
+     "roll": 329,
+     "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 390 - 1 (Roll no. 329). (text: CR H6361)"
+    }
+   ],
+   "last": {
+    "date": "2026-11-30",
+    "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 390 - 1 (Roll no. 329). (text: CR H6361)"
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 329,
+     "date": "2026-12-01",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026329"
+    }
+   ],
+   "area": "Crime and Law Enforcement",
+   "summary": "Comprehensive Health and Integrity in Licensing and Documentation Act of 2026 or the CHILD Act of 2026 This bill restores the authority for businesses and organizations that provide care or care placement services for children, the elderly, or individuals with disabilities (care-providing businesses and organizations) to request national criminal history background checks for contractors and for individuals they certify or license. Federal law authorizes care-providing businesses and organizations to request national criminal history background checks for certain covered individuals . A 2018 l …",
+   "sponsor": {
+    "id": "F000478",
+    "party": "R",
+    "state": "SC"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/3100",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/3100/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3100.xml"
+   },
+   "found": "2026-12-09",
+   "n": 7
+  },
+  {
+   "kind": "new",
+   "id": "119-hr-3495",
+   "num": "H.R. 3495",
+   "congress": 119,
+   "title": "Direct Seller and Real Estate Agent Harmonization Act",
+   "aka": [],
+   "acronym": "DSREAHA",
+   "sameAs": [
+    "119-s-5646"
+   ],
+   "substitute": [
+    {
+     "id": "119-hamdt-276",
+     "purpose": "Pursuant to the provisions of H. Res. 1679, the amendment in the nature of a substitute recommended by the Committee on Education and Workforce now printed in the bill is considered adopted.",
+     "sponsor": null,
+     "date": "2026-12-03"
+    }
+   ],
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-12-03",
+     "ch": "H",
+     "what": "passed",
+     "roll": 339,
+     "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 237 - 180 (Roll no. 339). (text: CR H6523)"
+    }
+   ],
+   "last": {
+    "date": "2026-12-03",
+    "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 237 - 180 (Roll no. 339). (text: CR H6523)"
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 339,
+     "date": "2026-12-03",
+     "session": 2,
+     "c": 119,
+     "what": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 237 - 180 (Roll no. 339). (text: CR H6523)",
+     "url": "https://clerk.house.gov/Votes/2026339"
+    }
+   ],
+   "area": "Labor and Employment",
+   "summary": "Direct Seller and Real Estate Agent Harmonization Act This bill excludes a real estate agent or a direct seller of consumer products from the definition of an employee for the purpose of applying the Fair Labor Standards Act of 1938 (FLSA). Workers who are considered employees under the FLSA must be paid the minimum wage and are generally eligible to receive overtime compensation for hours worked in excess of a 40-hour workweek.",
+   "sponsor": {
+    "id": "K000401",
+    "party": "R",
+    "state": "CA"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/3495",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/3495/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3495.xml"
+   },
+   "found": "2026-12-09",
+   "n": 8
+  },
+  {
+   "kind": "new",
+   "id": "119-hr-5267",
+   "num": "H.R. 5267",
+   "congress": 119,
+   "title": "American Franchise Act",
+   "aka": [],
+   "acronym": "AFA",
+   "sameAs": [
+    "119-s-3525"
+   ],
+   "substitute": [
+    {
+     "id": "119-hamdt-275",
+     "purpose": "Pursuant to the provisions of H.Res. 1679, the amendment in the nature of a substitute recommended by the Committee on Education and Workforce, printed in the bill, modified by the amendment printed in House Report 119-901, is considered adopted.",
+     "sponsor": null,
+     "date": "2026-12-02"
+    }
+   ],
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-12-02",
+     "ch": "H",
+     "what": "passed",
+     "roll": 337,
+     "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 231 - 187 (Roll no. 337). (text: CR H6506-6507)"
+    }
+   ],
+   "last": {
+    "date": "2026-12-02",
+    "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 231 - 187 (Roll no. 337). (text: CR H6506-6507)"
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 337,
+     "date": "2026-12-02",
+     "session": 2,
+     "c": 119,
+     "what": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 231 - 187 (Roll no. 337). (text: CR H6506-6507)",
+     "url": "https://clerk.house.gov/Votes/2026337"
+    }
+   ],
+   "area": "Labor and Employment",
+   "summary": "American Franchise Act This bill explicitly states that, for purposes of requirements under the National Labor Relations Act (NLRA) and the Fair Labor Standards Act of 1938 (FLSA), franchisors are only considered to be joint employers with their franchisees if they regularly exercise direct and immediate control over the terms and conditions of employment for a franchisee's employees (e.g., directly hiring or firing employees on a regular basis). (The NLRA provides for collective bargaining rights in the private sector. The FLSA provides for a minimum wage, overtime pay, and other standards fo …",
+   "sponsor": {
+    "id": "H001082",
+    "party": "R",
+    "state": "OK"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/5267",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/5267/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5267.xml"
+   },
+   "found": "2026-12-09",
+   "n": 9
+  },
+  {
+   "kind": "new",
+   "id": "119-s-162",
+   "num": "S. 162",
+   "congress": 119,
+   "title": "Recruiting Families Using Data Act of 2025",
+   "aka": [],
+   "acronym": "RFUDA",
+   "sameAs": [
+    "119-hr-579"
+   ],
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-06-11",
+     "ch": "S",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent. (text: CR S2770-2771)"
+    },
+    {
+     "date": "2026-12-02",
+     "ch": "H",
+     "what": "passed",
+     "roll": 334,
+     "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 382 - 42 (Roll no. 334). (text: CR H6493)"
+    }
+   ],
+   "last": {
+    "date": "2026-12-02",
+    "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 382 - 42 (Roll no. 334). (text: CR H6493)"
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 334,
+     "date": "2026-12-02",
+     "session": 2,
+     "c": 119,
+     "what": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 382 - 42 (Roll no. 334). (text: CR H6493)",
+     "url": "https://clerk.house.gov/Votes/2026334"
+    }
+   ],
+   "area": "Families",
+   "summary": "Recruiting Families Using Data Act of 2025 This bill requires state plans for child welfare services to provide for the development and implementation of a family partnership plan to improve foster care placement stability, increase rates of kinship placements, and align the composition of foster and adoptive families with the needs of children in or entering foster care. The Children's Bureau of the Administration for Children and Families also must include in its annual report information from states about the number, demographics, and characteristics of foster and adoptive families as well  …",
+   "sponsor": {
+    "id": "G000386",
+    "party": "R",
+    "state": "IA"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/senate-bill/162",
+    "actions": "https://www.congress.gov/bill/119th-congress/senate-bill/162/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s162.xml"
+   },
+   "found": "2026-12-09",
+   "n": 10
+  },
+  {
+   "kind": "new",
+   "id": "119-s-4394",
+   "num": "S. 4394",
+   "congress": 119,
+   "title": "Promoting Police Leadership Act",
+   "aka": [],
+   "acronym": "PPLA",
+   "sameAs": [
+    "119-hr-8849"
+   ],
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-06-10",
+     "ch": "S",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote."
+    },
+    {
+     "date": "2026-11-30",
+     "ch": "H",
+     "what": "passed",
+     "roll": 328,
+     "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 352 - 44 (Roll no. 328). (text: CR H6359-6360)"
+    }
+   ],
+   "last": {
+    "date": "2026-11-30",
+    "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 352 - 44 (Roll no. 328). (text: CR H6359-6360)"
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 328,
+     "date": "2026-12-01",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026328"
+    }
+   ],
+   "area": "Crime and Law Enforcement",
+   "summary": "Promoting Police Leadership Act This bill directs the Department of Justice (DOJ) to develop training curricula or identify existing training curricula for command-level personnel related to leadership and strategic thinking, critical incident response and management, risk management, officer wellness, data analysis and data-driven policing tactics, evidence-based decision-making, and building community trust. The term command-level personnel means state, local, or tribal law enforcement officers whose responsibilities include managing, directing, or overseeing law enforcement operations in a  …",
+   "sponsor": {
+    "id": "C001056",
+    "party": "R",
+    "state": "TX"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/senate-bill/4394",
+    "actions": "https://www.congress.gov/bill/119th-congress/senate-bill/4394/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4394.xml"
+   },
+   "found": "2026-12-09",
+   "n": 11
+  },
+  {
+   "kind": "new",
+   "id": "119-hjres-210",
+   "num": "H.J.Res. 210",
+   "congress": 119,
+   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
+   "aka": [],
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-09-15",
+     "ch": "H",
+     "what": "passed",
+     "roll": 306,
+     "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 216 - 211 (Roll no. 306)."
+    },
+    {
+     "date": "2026-12-03",
+     "ch": "S",
+     "what": "passed",
+     "roll": 288,
+     "text": "Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote. 51 - 46. Record Vote Number: 288."
+    }
+   ],
+   "last": {
+    "date": "2026-12-03",
+    "text": "Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote. 51 - 46. Record Vote Number: 288."
+   },
+   "rolls": [
+    {
+     "ch": "S",
+     "roll": 288,
+     "date": "2026-12-03",
+     "session": 2,
+     "c": 119,
+     "what": "Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote. 51 - 46. Record Vote Number: 288.",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00288.htm"
+    }
+   ],
+   "area": "Environmental Protection",
+   "summary": "This joint resolution revokes the authorization granted to the California Air Resources Board (CARB) to amend its Ocean-Going Vessels At-Berth Regulation. Among other elements, the amendment proposed by CARB and authorized by the Environmental Protection Agency (EPA) expanded auxiliary engine emissions reductions requirements to include additional categories of ocean-going vessels. (Under the Clean Air Act, the EPA may authorize California to adopt and enforce standards relating to the control of emissions from nonroad vehicles or engines if those standards meet certain requirements.) Specific …",
+   "sponsor": {
+    "id": "F000480",
+    "party": "R",
+    "state": "CA"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres210.xml"
+   },
+   "found": "2026-12-09",
+   "n": 12
+  },
+  {
+   "kind": "new",
+   "id": "119-hjres-213",
+   "num": "H.J.Res. 213",
+   "congress": 119,
+   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\".",
+   "aka": [],
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-09-16",
+     "ch": "H",
+     "what": "passed",
+     "roll": 311,
+     "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 214 - 208 (Roll no. 311)."
+    },
+    {
+     "date": "2026-12-03",
+     "ch": "S",
+     "what": "passed",
+     "roll": 291,
+     "text": "Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote. 50 - 39. Record Vote Number: 291."
+    }
+   ],
+   "last": {
+    "date": "2026-12-03",
+    "text": "Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote. 50 - 39. Record Vote Number: 291."
+   },
+   "rolls": [
+    {
+     "ch": "S",
+     "roll": 291,
+     "date": "2026-12-03",
+     "session": 2,
+     "c": 119,
+     "what": "Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote. 50 - 39. Record Vote Number: 291.",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00291.htm"
+    }
+   ],
+   "area": "Environmental Protection",
+   "summary": "This joint resolution revokes the partial authorization granted to the California Air Resources Board (CARB) to amend its Commercial Harbor Craft regulation. Among other elements, the amendments proposed by CARB and partially authorized by the Environmental Protection Agency (EPA) create new emission standards and compliance dates depending on vessel category and engine model year and expand the types of vessels covered by the regulation (e.g. commercial fishing boats). (Under the Clean Air Act, the EPA may authorize California to adopt and enforce standards relating to the control of emission …",
+   "sponsor": {
+    "id": "G000607",
+    "party": "R",
+    "state": "CA"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres213.xml"
+   },
+   "found": "2026-12-09",
+   "n": 13
+  },
+  {
+   "kind": "new",
+   "id": "119-sjres-204",
+   "num": "S.J.Res. 204",
+   "congress": 119,
+   "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the United States Fish and Wildlife Service and the National Oceanic and Atmospheric Administration relating to \"Rescinding the Definition of 'Harm' Under the Endangered Species Act\".",
+   "aka": [],
+   "status": "voted",
+   "steps": [],
+   "last": {
+    "date": "2026-12-03",
+    "text": "Motion to proceed to consideration of measure rejected in Senate by Yea-Nay Vote. 36 - 51. Record Vote Number: 292."
+   },
+   "rolls": [
+    {
+     "ch": "S",
+     "roll": 292,
+     "date": "2026-12-03",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00292.htm"
+    }
+   ],
+   "area": "Environmental Protection",
+   "summary": null,
+   "sponsor": {
+    "id": "S001150",
+    "party": "D",
+    "state": "CA"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/204",
+    "actions": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/204/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres204.xml"
+   },
+   "found": "2026-12-09",
+   "n": 14
+  },
+  {
+   "kind": "new",
+   "id": "119-sjres-209",
+   "num": "S.J.Res. 209",
+   "congress": 119,
+   "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
+   "aka": [],
+   "status": "voted",
+   "steps": [],
+   "last": {
+    "date": "2026-12-03",
+    "text": "Indefinitely postponed by Senate by Unanimous Consent."
+   },
+   "rolls": [
+    {
+     "ch": "S",
+     "roll": 286,
+     "date": "2026-12-02",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00286.htm"
+    },
+    {
+     "ch": "S",
+     "roll": 287,
+     "date": "2026-12-02",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00287.htm"
+    }
+   ],
+   "area": "Environmental Protection",
+   "summary": null,
+   "sponsor": {
+    "id": "S001198",
+    "party": "R",
+    "state": "AK"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/209",
+    "actions": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/209/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres209.xml"
+   },
+   "found": "2026-12-09",
+   "n": 15
+  },
+  {
+   "kind": "new",
+   "id": "119-sjres-210",
+   "num": "S.J.Res. 210",
+   "congress": 119,
+   "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\".",
+   "aka": [],
+   "status": "voted",
+   "steps": [],
+   "last": {
+    "date": "2026-12-03",
+    "text": "Indefinitely postponed by Senate by Unanimous Consent."
+   },
+   "rolls": [
+    {
+     "ch": "S",
+     "roll": 289,
+     "date": "2026-12-03",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00289.htm"
+    },
+    {
+     "ch": "S",
+     "roll": 290,
+     "date": "2026-12-03",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00290.htm"
+    }
+   ],
+   "area": "Environmental Protection",
+   "summary": null,
+   "sponsor": {
+    "id": "M001242",
+    "party": "R",
+    "state": "OH"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/210",
+    "actions": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/210/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres210.xml"
+   },
+   "found": "2026-12-09",
+   "n": 16
+  },
+  {
+   "kind": "new",
+   "id": "119-sjres-213",
+   "num": "S.J.Res. 213",
+   "congress": 119,
+   "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to \"Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media\".",
+   "aka": [],
+   "status": "voted",
+   "steps": [],
+   "last": {
+    "date": "2026-12-02",
+    "text": "Motion to proceed to consideration of measure rejected in Senate by Yea-Nay Vote. 46 - 52. Record Vote Number: 285."
+   },
+   "rolls": [
+    {
+     "ch": "S",
+     "roll": 285,
+     "date": "2026-12-02",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00285.htm"
+    }
+   ],
+   "area": "Immigration",
+   "summary": null,
+   "sponsor": {
+    "id": "D000563",
+    "party": "D",
+    "state": "IL"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
+    "actions": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres213.xml"
+   },
+   "found": "2026-12-09",
+   "n": 17
+  }
+ ],
+ "ruleOne": [
+  {
+   "id": "119-hr-4382",
+   "num": "H.R. 4382",
+   "title": "America’s Olympic and Paralympic Games Commemorative Coins Act",
+   "why": "commemorative coins"
+  },
+  {
+   "id": "119-hres-1678",
+   "num": "H.Res. 1678",
+   "title": "Providing for consideration of the Senate amendment to the bill (H.R. 2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
+   "why": "a rule for debate"
+  },
+  {
+   "id": "119-hres-1679",
+   "num": "H.Res. 1679",
+   "title": "Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes.",
+   "why": "a rule for debate"
+  },
+  {
+   "id": "119-sres-979",
+   "num": "S.Res. 979",
+   "title": "An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
+   "why": "en bloc nominations"
+  }
+ ],
+ "voiceOnly": [
+  {
+   "id": "119-hr-1155",
+   "num": "H.R. 1155",
+   "title": "Recovery of Stolen Checks Act"
+  },
+  {
+   "id": "119-hr-1493",
+   "num": "H.R. 1493",
+   "title": "Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026"
+  },
+  {
+   "id": "119-hr-1669",
+   "num": "H.R. 1669",
+   "title": "To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program."
+  },
+  {
+   "id": "119-hr-2001",
+   "num": "H.R. 2001",
+   "title": "Action for Dental Health Act"
+  },
+  {
+   "id": "119-hr-2317",
+   "num": "H.R. 2317",
+   "title": "Pershing County Economic Development and Conservation Act"
+  },
+  {
+   "id": "119-hr-2332",
+   "num": "H.R. 2332",
+   "title": "SHARE Act of 2026"
+  },
+  {
+   "id": "119-hr-2846",
+   "num": "H.R. 2846",
+   "title": "To amend title II of the Public Health Service Act to include as an additional right or privilege of commissioned officers of the Public Health Service (and their beneficiaries) certain leave provided under title 10, United States Code to commissioned officers of the Army (or their beneficiaries)."
+  },
+  {
+   "id": "119-hr-3491",
+   "num": "H.R. 3491",
+   "title": "DeOndra Dixon INCLUDE Project Act of 2025"
+  },
+  {
+   "id": "119-hr-3514",
+   "num": "H.R. 3514",
+   "title": "Improving Seniors’ Timely Access to Care Act of 2026"
+  },
+  {
+   "id": "119-hr-4449",
+   "num": "H.R. 4449",
+   "title": "Advocating for Small Business Act"
+  },
+  {
+   "id": "119-hr-4624",
+   "num": "H.R. 4624",
+   "title": "Muhammad Ali American Boxing Revival Act of 2026"
+  },
+  {
+   "id": "119-hr-6392",
+   "num": "H.R. 6392",
+   "title": "Home School Graduation Recognition Act"
+  },
+  {
+   "id": "119-hr-8463",
+   "num": "H.R. 8463",
+   "title": "Pre-Payment Fraud Prevention and Treasury Data Access Act"
+  },
+  {
+   "id": "119-hr-9503",
+   "num": "H.R. 9503",
+   "title": "Officer Leslie Coffelt U.S. Secret Service Police Act"
+  },
+  {
+   "id": "119-s-388",
+   "num": "S. 388",
+   "title": "Promoting Resilient Buildings Act"
+  },
+  {
+   "id": "119-s-494",
+   "num": "S. 494",
+   "title": "National Plan for Epilepsy Act"
+  },
+  {
+   "id": "119-s-900",
+   "num": "S. 900",
+   "title": "Make American Flags in America Act of 2025"
+  },
+  {
+   "id": "119-s-921",
+   "num": "S. 921",
+   "title": "Tyler’s Law"
+  },
+  {
+   "id": "119-s-1157",
+   "num": "S. 1157",
+   "title": "Women and Lung Cancer Research and Preventive Services Act of 2025"
+  },
+  {
+   "id": "119-s-1433",
+   "num": "S. 1433",
+   "title": "Northwest Straits Marine Conservation Initiative Reauthorization Act of 2026"
+  },
+  {
+   "id": "119-s-1552",
+   "num": "S. 1552",
+   "title": "Living Donor Protection Act of 2025"
+  },
+  {
+   "id": "119-s-2357",
+   "num": "S. 2357",
+   "title": "Young Fishermen’s Development Program Reauthorization Act"
+  },
+  {
+   "id": "119-s-3296",
+   "num": "S. 3296",
+   "title": "Improving Access to Workers’ Compensation for Injured Federal Workers Act of 2025"
+  },
+  {
+   "id": "119-s-4600",
+   "num": "S. 4600",
+   "title": "South China Sea Strategy Act of 2026"
+  },
+  {
+   "id": "119-s-4631",
+   "num": "S. 4631",
+   "title": "Expanding Whistleblower Protections for Contractors Act of 2026"
+  },
+  {
+   "id": "119-s-4850",
+   "num": "S. 4850",
+   "title": "Diversity Jurisdiction Inflation Adjustment Act"
+  },
+  {
+   "id": "119-s-5463",
+   "num": "S. 5463",
+   "title": "National American History and Founders Month Act"
+  },
+  {
+   "id": "119-s-5848",
+   "num": "S. 5848",
+   "title": "A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes."
+  },
+  {
+   "id": "119-sres-972",
+   "num": "S.Res. 972",
+   "title": "A resolution designating November 2026 as \"American Diabetes Month\"."
+  },
+  {
+   "id": "119-sres-973",
+   "num": "S.Res. 973",
+   "title": "A resolution designating November 2026 as \"National Hospice and Palliative Care Month\"."
+  },
+  {
+   "id": "119-sres-974",
+   "num": "S.Res. 974",
+   "title": "A resolution designating November 29, 2026, as \"Drive Safer Sunday\"."
+  },
+  {
+   "id": "119-sres-980",
+   "num": "S.Res. 980",
+   "title": "A resolution recognizing the 60th anniversary of the University of Missouri Research Reactor and its contributions to medicine, scientific research, education, national security, and the State of Missouri."
+  },
+  {
+   "id": "119-sres-981",
+   "num": "S.Res. 981",
+   "title": "A resolution expressing support for the designation of September 2026 as \"National Prostate Cancer Awareness Month\"."
+  },
+  {
+   "id": "119-sres-982",
+   "num": "S.Res. 982",
+   "title": "A resolution to constitute the majority party's membership on certain committees for the One Hundred Nineteenth Congress, or until their successors are chosen."
+  },
+  {
+   "id": "119-sres-984",
+   "num": "S.Res. 984",
+   "title": "A resolution commemorating 1 year since the tragic act of violence on September 10, 2025, in Evergreen, Colorado, recognizing the victims, survivors, and responders, and expressing condolences and support to their families and their communities."
+  }
+ ]
 }

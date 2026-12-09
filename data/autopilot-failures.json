@@ -1,0 +1,15 @@
+{
+ "note": "Autopilot jobs failing on the computer that runs npm start, written by scripts/autopilot.mjs. Empty when every job is working.",
+ "jobs": {
+  "pulse-congress": {
+   "what": "Trustworthy: press releases and newsletters for the top 3 issues (America's Political Pulse)",
+   "failures": 3,
+   "since": "2026-12-09T12:33:58.161Z",
+   "lastFailedAt": "2026-12-09T12:33:58.161Z",
+   "error": "}",
+   "step": null,
+   "log": null
+  }
+ },
+ "updated": "2026-12-09T16:06:54.510Z"
+}
