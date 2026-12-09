@@ -32,23 +32,27 @@ const T=congressModel(senate,seats,{senate:cur.senate,seats:[
   {chamber:'senate',state:'AZ',district:null,kind:'running',name:'Mark Kelly',date:'2027-02-01',source:'Y',url:'https://y.test/'},
   {chamber:'senate',state:'AZ',district:null,kind:'challenger',name:'Rick Doe',party:'R',date:'2027-02-02',source:'V',url:'https://v.test/'}]});
 
-test('hover shows the incumbent up for re-election, with (Retiring) once they say so', () => {
+test('hover lays out the race by party: incumbent with (Retiring) or (Up for re-election), then challengers', () => {
+  const ny=senatePanel(m,'NY',allIds);
+  assert.match(ny,/New York Senate Race/);
+  assert.match(ny,/<h4>Democrat:<\/h4>[\s\S]*Charles E\. Schumer<\/a>[\s\S]*\(Retiring\)[\s\S]*Dec\. 6, 2026[\s\S]*New Challengers\/Nominees:[\s\S]*Ocasio-Cortez[\s\S]*<h4>Republican:<\/h4>/);
+  assert.match(ny,/<h4>Republican:<\/h4><ul class="cg-ul"><li class="cg-na">\(Not Yet Announced\)/);
+  assert.match(ny,/<h4>Other:<\/h4><ul class="cg-ul"><li class="cg-na">\(Not Yet Announced\)/);
+  const az=senatePanel(m,'AZ',allIds);assert.match(az,/Mark Kelly<\/a>[\s\S]*\(Up for re-election\)/);assert.match(az,/href="#kelly"/);
+  assert.equal((az.match(/Not Yet Announced/g)||[]).length,2);
   const ca7=housePanel(T,'CA',allIds,'CA-7');
-  assert.match(ca7,/<h3>CA-7 /);assert.match(ca7,/Up for re-election/);
-  assert.match(ca7,/Doris O\. Matsui<\/a>[\s\S]*\(Retiring\)/);assert.match(ca7,/Announced they won't run again, Jan\. 5, 2027/);
+  assert.match(ca7,/CA-7 House Race/);assert.match(ca7,/Doris O\. Matsui<\/a>[\s\S]*\(Retiring\)/);
+  assert.match(ca7,/<h4>Republican:<\/h4><div class="cg-newh">New Challengers\/Nominees:<\/div>[\s\S]*Jane Roe/);
   assert.doesNotMatch(ca7,/CA-1|Mike McGuire/,'a district panel shows only that seat');
-  const az1=housePanel(T,'AZ',allIds,'AZ-1');assert.doesNotMatch(az1,/Retiring/);assert.match(az1,/Announced they're running again/);
-  const az=senatePanel(T,'AZ',allIds);assert.match(az,/Mark Kelly/);assert.doesNotMatch(az,/Retiring/);
+  assert.match(housePanel(T,'AZ',allIds,'AZ-1'),/\(Up for re-election\)/);
 });
 
-test('unknown is not none: no word from the incumbent means no tag, and no profile reads Waiting', () => {
-  const az=senatePanel(m,'AZ',allIds);
-  assert.match(az,/href="#kelly"/,'Mark Kelly links to kelly, not mkelly or tkelly');assert.doesNotMatch(az,/Retiring|running again/);
-  assert.match(senatePanel(m,'NY',allIds),/Charles E\. Schumer[\s\S]*Announced challengers[\s\S]*Ocasio-Cortez[\s\S]*Dec\. 8, 2026/);
+test('unknown is not none: no announcements read "(Not Yet Announced)", and no profile reads Waiting', () => {
   assert.match(senatePanel(m,'TX',allIds),/No Senate election here in 2028/);
   const oh=senatePanel(m,'OH',allIds);assert.match(oh,/Sherrod Brown/);assert.match(oh,/Waiting/);assert.doesNotMatch(oh,/href="#brown/);
+  assert.match(oh,/special election/);
   const pend=Object.keys(seats.seats).find(k=>seats.seats[k].pending);
-  if(pend)assert.match(housePanel(m,pend.split('-')[0],allIds,pend),/isn't called yet/);
+  if(pend){const p=housePanel(m,pend.split('-')[0],allIds,pend);assert.match(p,/isn't called yet/);assert.equal((p.match(/Not Yet Announced/g)||[]).length,3);}
 });
 
 test('House: all 435 seats are up; a state panel lists every seat', () => {
@@ -57,12 +61,12 @@ test('House: all 435 seats are up; a state panel lists every seat', () => {
   assert.equal(seatLabel('AK-0'),'AK at large');
   const ca=housePanel(T,'CA',allIds);assert.equal((ca.match(/<li data-seat=/g)||[]).length,52);assert.match(ca,/1 retiring/);
   assert.match(summary(m,'house'),/All 435 House seats<\/b> are up in 2028/);
-  assert.match(summary(m,'senate'),/34 Senate seats<\/b> are up in 2028: 16 held by Democrats, 18 by Republicans/);
+  assert.match(summary(m,'senate'),/34 Senate seats<\/b> are up in 2028: 16 held by Democrats, 18 by Republicans\. 1 of them retiring/);
   assert.match(summary(T,'house'),/1 retiring/);
 });
 
 test('map colors: incumbent party, darker when retiring, gray only where there is no 2028 election', () => {
-  assert.equal(stateFill(m,'senate','AZ'),'var(--cg-D)');assert.equal(stateFill(m,'senate','AK'),'var(--cg-R)');
+  assert.equal(stateFill(m,'senate','AZ'),'var(--cg-D)');assert.equal(stateFill(m,'senate','NY'),'var(--cg-D-ret)','Schumer is retiring');assert.equal(stateFill(m,'senate','AK'),'var(--cg-R)');
   assert.equal(stateFill(m,'senate','TX'),'var(--cg-none)','no Senate race is gray');
   const r=congressModel(senate,seats,{seats:[{chamber:'senate',state:'AK',kind:'retiring',name:'Lisa Murkowski',date:'2027-01-01',source:'S',url:'https://s.test/'}]});
   assert.equal(stateFill(r,'senate','AK'),'var(--cg-R-ret)');
