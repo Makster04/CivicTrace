@@ -33,6 +33,19 @@
       "date": "2026-12-08",
       "source": "France 24",
       "url": "https://www.france24.com/en/americas/20261208-us-congresswoman-ocasio-cortez-announces-2028-campaign-for-senate-passing-on-a-presidential-run"
+    },
+    {
+      "chamber": "senate",
+      "state": "NY",
+      "district": null,
+      "kind": "retiring",
+      "name": "Charles E. Schumer",
+      "id": "schumer",
+      "party": "D",
+      "quote": null,
+      "date": "2026-12-06",
+      "source": "NPR, via OPB",
+      "url": "https://www.opb.org/article/2026/12/06/democratic-leader-chuck-schumer-to-retire-at-the-end-of-2028/"
     }
   ]
 }

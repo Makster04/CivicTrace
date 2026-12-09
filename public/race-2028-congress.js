@@ -48,28 +48,41 @@ function who(p,ids){
 const plan=(m,chamber,key)=>m.running[chamber]?.[key]||null;
 export const isRetiring=(m,chamber,key)=>plan(m,chamber,key)?.status==='no';
 const holderOf=(m,chamber,key)=>chamber==='senate'?m.sen[key]:(m.house[String(key).split('-')[0]]||[]).find(y=>y.seat===key);
-// The incumbent up in 2028, with "(Retiring)" once they've said so. Unknown is not none: no word means no tag.
+// The incumbent's tag: "(Retiring)" once they've said so with a dated source, otherwise "(Up for re-election)".
+function tag(m,chamber,key){
+  const r=plan(m,chamber,key);
+  return r?.status==='no'?' <span class="cg-ret">(Retiring)</span>':' <span class="cg-up">(Up for re-election)</span>';
+}
 function incumbent(m,chamber,key,ids){
   const h=holderOf(m,chamber,key);if(!h)return '';
-  if(h.pending)return `<span class="cg-m">The 2026 race for this seat isn't called yet: ${esc(String(h.pending).replace(/^Not called yet:?\s*/i,''))}</span>`;
+  if(h.pending)return `<span class="cg-m">The 2026 race isn't called yet: ${esc(String(h.pending).replace(/^Not called yet:?\s*/i,''))}</span>`;
   const r=plan(m,chamber,key);
-  return `${who(h,ids)}${r?.status==='no'?' <span class="cg-ret">(Retiring)</span>':''}${h.via==='elect'?' <span class="cg-new" title="Won the seat on Nov. 3, 2026; takes office Jan. 3, 2027">new</span>':''}${r?`<div class="cg-m">${r.status==='no'?'Announced they won\'t run again':'Announced they\'re running again'}, ${fmtDate(r.date)} · ${src(r)}</div>`:''}`;
+  return `${who(h,ids)}${tag(m,chamber,key)}${h.via==='elect'?' <span class="cg-new" title="Won the seat on Nov. 3, 2026; takes office Jan. 3, 2027">new</span>':''}${r?`<div class="cg-m">${r.status==='no'?'Announced they won\'t run again':'Announced they\'re running again'}, ${fmtDate(r.date)} · ${src(r)}</div>`:''}`;
 }
-const chal=(m,chamber,key,ids)=>{const l=m.challengers[chamber]?.[key]||[];return l.length?`<div class="cg-row"><div class="cg-l">Announced challengers</div><div>${l.map(c=>`<div class="cg-ch">${who(c,ids)}<div class="cg-m">Announced a run, ${fmtDate(c.date)} · ${src(c)}</div></div>`).join('')}</div></div>`:'';};
-
+const PARTIES=[['D','Democrat'],['R','Republican'],['O','Other']];
+const inParty=(p,k)=>k==='O'?p!=='D'&&p!=='R':p===k;
+// One race, laid out by party: the incumbent under their party with (Retiring) or (Up for re-election), then that
+// party's announced challengers; a party with no one yet reads "(Not Yet Announced)".
+function racePanel(m,chamber,key,ids,title,extra=''){
+  const h=holderOf(m,chamber,key),inc=h&&!h.pending?h:null,ch=m.challengers[chamber]?.[key]||[];
+  const parts=PARTIES.map(([k,label])=>{
+    const me=inc&&inParty(inc.party,k),cs=ch.filter(c=>inParty(c.party,k));
+    const body=me||cs.length?`${me?`<ul class="cg-ul"><li>${incumbent(m,chamber,key,ids)}</li></ul>`:''}${cs.length?`<div class="cg-newh">New Challengers/Nominees:</div><ul class="cg-ul">${cs.map(c=>`<li>${who(c,ids)}<div class="cg-m">Announced a run, ${fmtDate(c.date)} · ${src(c)}</div></li>`).join('')}</ul>`:''}`
+      :'<ul class="cg-ul"><li class="cg-na">(Not Yet Announced)</li></ul>';
+    return `<div class="cg-party"><h4>${label}:</h4>${body}</div>`;}).join('');
+  return `${title}${h?.pending?`<p class="cg-m">${incumbent(m,chamber,key,ids)}</p>`:''}${extra}${parts}`;
+}
 export function senatePanel(m,st,ids=new Set()){
   const name=STATES[st]||st,s=m.sen[st];
   if(!s)return `<h3>${esc(name)}</h3><p class="cg-m">No Senate election here in 2028. This state's senators are up in 2026 or 2030.</p>`;
-  return `<h3>${esc(name)} <span class="cg-tag">Senate · ${fmtDate(ELECTION)}</span></h3>
-<div class="cg-row"><div class="cg-l">Up for re-election</div><div>${incumbent(m,'senate',st,ids)}<div class="cg-m">${PARTY[s.party]||esc(s.party)}${s.since?` · in the Senate since ${esc(s.since)}`:''}</div>${s.note?`<div class="cg-m">${esc(s.note)} · ${src(s)}</div>`:''}</div></div>${chal(m,'senate',st,ids)}`;
+  return racePanel(m,'senate',st,ids,`<h3 class="cg-race">${esc(name)} Senate Race</h3><div class="cg-tag">${fmtDate(ELECTION)}</div>`,s.note?`<p class="cg-m">${esc(s.note)} · ${src(s)}</p>`:'');
 }
 const redrawNote=(m,st)=>m.redrawn?.[st]&&m.hasDistricts?`<p class="cg-m cg-warn">District lines may be out of date: ${esc(m.redrawn[st])} (<a href="${esc(m.redrawnSource)}" target="_blank" rel="noopener">Ballotpedia</a>), after the Census map this one is drawn from.</p>`:'';
 // A House district's panel; with no district picked (no district shapes, or a keyboard on a state), every seat in the state.
 export function housePanel(m,st,ids=new Set(),seat=null){
   const name=STATES[st]||st,h=m.house[st]||[];
   if(!h.length)return `<h3>${esc(name)}</h3><p class="cg-m">No voting House seat.</p>`;
-  if(seat)return `<h3>${esc(seatLabel(seat))} <span class="cg-tag">${esc(name)} · House · ${fmtDate(ELECTION)}</span></h3>
-<div class="cg-row"><div class="cg-l">Up for re-election</div><div>${incumbent(m,'house',seat,ids)}</div></div>${chal(m,'house',seat,ids)}${redrawNote(m,st)}`;
+  if(seat)return racePanel(m,'house',seat,ids,`<h3 class="cg-race">${esc(seatLabel(seat))} House Race</h3><div class="cg-tag">${esc(name)} · ${fmtDate(ELECTION)}</div>`)+redrawNote(m,st);
   const c=counts(h),ret=h.filter(x=>isRetiring(m,'house',x.seat)).length;
   return `<h3>${esc(name)} <span class="cg-tag">House · ${c.total} seat${c.total>1?'s':''}</span></h3>
 <p class="cg-m">Every seat is up on ${fmtDate(ELECTION)}: <b class="cg-D">${c.D} D</b> · <b class="cg-R">${c.R} R</b>${c.I?` · <b>${c.I} I</b>`:''}${c.pending?` · <b>${c.pending} not called yet</b>`:''}${ret?` · ${ret} retiring`:''}</p>
