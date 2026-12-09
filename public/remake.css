@@ -2051,6 +2051,7 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .st2-meter i.prov { background: var(--muted); }
 .st2-gc-pct.st2-prov b { color: var(--ink-2); }
 .st2-gc-label { color: var(--p-sub); font-size: .92rem; margin: -6px 0 12px; }
+.st2-gc-pct .st2-atmost { align-self: center; margin-right: 8px; color: var(--p-sub); font: 700 .8rem/1.1 var(--font-body, inherit); letter-spacing: .06em; text-transform: uppercase; }
 .st2-lean { position: relative; height: 8px; border-radius: 99px; background: linear-gradient(90deg, var(--dem) 0%, #3a4150 50%, var(--rep) 100%); }
 .st2-lean i { position: absolute; top: 50%; width: 14px; height: 14px; border-radius: 50%; background: var(--ink); border: 2px solid var(--p-deep); transform: translate(-50%, -50%); }
 .st2-lean-k { display: flex; justify-content: space-between; margin-top: 8px; color: var(--p-sub); font-size: .74rem; }

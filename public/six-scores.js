@@ -6,6 +6,7 @@
 // Shared by the profile tabs (public/app.js) and the tests; nothing here fetches.
 import {ownSponsorship,promiseScore,legalTrouble,tradeChecks,amountMid,ownTrades,disclosureDodger,oneCreditPerBill,ACTION_TYPES,MIN_CHECKS,MIN_PVP_ACTIONS,LATE_DAYS,HOLDINGS,letter,ix1} from './grades.js';
 import {ideologyLeans,IDEOLOGY_MIN_CATEGORIES,QFORMULA,ratingScore} from './question-scores.js';
+import {valueRange} from './net-worth.js';
 import {hill,showingUpComponent,getItDoneComponent,showingUpPart,conflictsComponent} from './integrity.js';
 import {assetKind} from './holdings.js';
 import {SIZE_BRACKETS} from './donor-sizes.js';
@@ -269,11 +270,14 @@ export function stockHoldings(snapshot,holdings){
   // during the year; it's listed for its income or sale): $0 (since Dec. 9, 2026; until then it held the grade back as
   // unreadable). "Undetermined" and "Unascertainable" stay unknown.
   const values=stocks.map(a=>{const v=String(a.value||'').trim();return /^none$/i.test(v)?0:/over|or more/i.test(v)?null:amountMid(v);});
-  if(values.some(v=>v==null)){
-    const open=stocks.some((a,i)=>values[i]==null&&/over|or more/i.test(String(a.value||'')));
-    return {value:null,count:stocks.length,why:open?'A stock on their annual report has an open-ended value (such as "Over $1,000,000"), so the total has no top':'A stock on their annual report has a value that can\'t be read'};
-  }
-  return {value:values.reduce((t,v)=>t+v,0),count:stocks.length,year:snapshot.year||null,url:snapshot.url||null,why:null};
+  // An open-ended top value ("Over $1,000,000" for a spouse's asset, "Over $50,000,000") counts at its floor, and the total
+  // is a minimum: atLeast (Rule 1, approved Dec. 9, 2026; until then the grade waited for it). One that can't be read
+  // at all still holds it back.
+  const isOpen=a=>/over|or more/i.test(String(a.value||''));
+  const floors=stocks.map((a,i)=>values[i]!=null?values[i]:isOpen(a)?(valueRange(a.value)?.[0]??null):null);
+  if(floors.some(v=>v==null))return {value:null,count:stocks.length,why:'A stock on their annual report has a value that can\'t be read'};
+  const open=stocks.filter(isOpen).map(a=>({name:a.name||null,owner:a.owner||null,value:a.value,floor:valueRange(a.value)[0]}));
+  return {value:floors.reduce((t,v)=>t+v,0),count:stocks.length,year:snapshot.year||null,url:snapshot.url||null,why:null,atLeast:open.length>0,open};
 }
 // Whether someone's official trade reports count as read, and why not. sec: their chamber's trade-report record (null
 // when never read; more: older reports still to read); job: its check's status (status, stale, last_success, error);
@@ -419,7 +423,7 @@ export function unbought(person,{sizes=null,pacRows=null,earmarks=[],snapshot=nu
     {key:'pac',label:'PAC Money by Type',points:pac==null?null:-round1(pac),note:thin?thinWhy:!pacKnown?'Their PAC money isn\'t sorted by type yet':`${pacTotal?`$${Math.round(pacTotal).toLocaleString('en-US')} from PACs, by type`:'No PAC money'}`,by:pacBy},
     {key:'reliance',label:'Share from PACs',points:-round1(reliance),note:`${(share(pacTotal)*100).toFixed(1)}% of receipts from PACs`},
     {key:'earmarks',label:'Bundled Donations',points:-round1(earmark),floor:!earmarksComplete,note:`${earmarksComplete?'':'At least '}$${Math.round(earmarked).toLocaleString('en-US')} in gifts routed through groups${earmarksComplete?' (every group the FEC shows forwarding gifts to them)':' found so far: not every group has been searched, so the penalty can only grow'}${earmarkRaw>earmark?`; capped at ${UNBOUGHT.earmarkMax} points (it would be ${round1(earmarkRaw)})`:''}`},
-    {key:'stocks',label:'Stocks Owned',points:stocks==null?null:-round1(stocks),note:held.blindTrust?'In a qualified blind trust: no penalty':held.unreadable?`Left out: ${held.why.replace(/^Their/,'their')}`:held.value==null?held.why:`$${Math.round(held.value).toLocaleString('en-US')} in ${held.count} individual stock${held.count===1?'':'s'}`},
+    {key:'stocks',label:'Stocks Owned',points:stocks==null?null:-round1(stocks),floor:!!(held.atLeast&&stocks!=null),floorText:'at least',note:held.blindTrust?'In a qualified blind trust: no penalty':held.unreadable?`Left out: ${held.why.replace(/^Their/,'their')}`:held.value==null?held.why:`${held.atLeast?'At least ':''}$${Math.round(held.value).toLocaleString('en-US')} in ${held.count} individual stock${held.count===1?'':'s'}${held.atLeast?`: ${held.open.length} ${held.open.length===1?'is':'are'} listed only as "${String(held.open[0].value).replace(/\s+and held independently.*$/i,'')}"${held.open.length>1?' or similar':''}, counted at the bottom of that range, so the penalty can only be higher (at most ${UNBOUGHT.stocks.max} points)`:''}`},
     {key:'trades',label:'Stock Trading',points:tradePts==null?null:tradePts?-round1(tradePts):0,note:traded.notRequired?'Not in Congress, so no stock trade reports are filed: none counted':traded.count==null?traded.why:`${traded.count} trade${traded.count===1?'':'s'} in this period${traded.asOf?` (their trade reports as read on ${shortDay(traded.asOf)})`:''}${traded.paper?`; ${traded.paper} trade report${traded.paper===1?' was':'s were'} filed on paper this cycle and ${traded.paper===1?'wasn\'t':'weren\'t'} read, so any trades on ${traded.paper===1?'it':'them'} aren't counted`:''}`},
     {key:'bonuses',label:'Independence Bonuses',points:bonus,note:list(bonusItems),items:bonusItems},
     {key:'pledges',label:'Reform Pledges',points:pledgePts,note:list(pledgeItems),items:pledgeItems},
@@ -429,6 +433,15 @@ export function unbought(person,{sizes=null,pacRows=null,earmarks=[],snapshot=nu
   if(!pacKnown)return {...base,pct:null,raw:null,why:thinWhy||'Their PAC money hasn\'t been sorted by type yet'};
   if(!disclosed)return {...base,pct:null,raw:null,why:held.value==null&&!held.unreadable?held.why:traded.why};
   const pct=Math.min(UNBOUGHT.ceiling,Math.max(0,round1(raw)));
+  // Rule 1 (Dec. 9, 2026): with an open-ended stock value the grade is a maximum. Its worst case takes the full Stocks Owned
+  // penalty; when both get the same letter the grade stands, shown as "at most"; otherwise it is provisional (no letter,
+  // not ranked), with the range.
+  if(held.atLeast&&!held.blindTrust){
+    const low=Math.min(UNBOUGHT.ceiling,Math.max(0,round1(raw+(stocks||0)-UNBOUGHT.stocks.max))),range={low,high:pct};
+    if(letter(low)!==letter(pct))return {...base,pct:null,raw,range,provisional:{pct,low,openEnded:true},
+      why:`Between ${low}% and ${pct}%: a stock on their annual report has an open-ended value, so the letter isn't decided`};
+    return {...base,pct,letter:letter(pct),raw,capped:raw>UNBOUGHT.ceiling,atMost:true,range,why:null};
+  }
   return {...base,pct,letter:letter(pct),raw,capped:raw>UNBOUGHT.ceiling,why:null};
 }
 
@@ -531,6 +544,7 @@ export function provisionalDetail(key,prov){
     return `Only ${nOf(num(prov.n),'scored action')} on ${nOf(num(prov.bills),'bill')}; a grade needs ${F.actions} on ${F.bills} bills`;}
   if(key==='word'){const F=TRUSTWORTHY.firm;
     return `Only ${nOf(num(prov.promises),'decided promise')} and ${nOf(num(prov.claims),'checked claim')}${num(prov.claims)?` (${num(prov.factChecked)} fact-checked)`:''}; a grade needs ${F.promises} promises, or ${F.claims} claims with ${F.factChecks} fact-checked`;}
+  if(key==='unbought'&&prov.openEnded)return `Between ${prov.low}% and ${prov.pct}%: a stock's value is open-ended, so the letter isn't decided`;
   return 'Too little evidence for a grade yet';
 }
 

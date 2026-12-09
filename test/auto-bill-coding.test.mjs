@@ -98,9 +98,11 @@ test('bmi:why names what a member\'s Big Money Independence grade waits on',asyn
   assert.deepEqual(waitsOn(p,stale,{bulkKinds:kinds,now}),['trade reports last read over 14 days ago']);
   assert.deepEqual(waitsOn({...p,holdings:{status:'blind-trust'}},{people:{}},{bulkKinds:kinds,now}),['trade reports never read']);
   assert.deepEqual(waitsOn({...p,pac:0},ok,{bulkKinds:{},now}),[],'no PAC money at all: nothing to sort');
-  // a stock with an open-ended value holds it back and is named (Dec. 9, 2026); a House "None" (sold in the year) doesn't
+  // a stock value that can't be read holds it back and is named (Dec. 9, 2026); an open-ended one (counted at its floor,
+  // Rule 1) and a House "None" (sold in the year) don't
   const withAssets=assets=>({...ok,people:{x:{netWorth:{assets}}}});
-  assert.deepEqual(waitsOn(p,withAssets([{name:'Chipotle (CMG)',code:'ST',value:'Spouse/DC Over $1,000,000'}]),{bulkKinds:kinds,now}),['a stock value on their annual report is open-ended']);
+  assert.deepEqual(waitsOn(p,withAssets([{name:'Chipotle (CMG)',code:'ST',value:'Spouse/DC Over $1,000,000'}]),{bulkKinds:kinds,now}),[]);
+  assert.deepEqual(waitsOn(p,withAssets([{name:'Acme',type:'Stock',value:'Undetermined'}]),{bulkKinds:kinds,now}),['a stock value on their annual report can\'t be read']);
   assert.deepEqual(waitsOn(p,withAssets([{name:'PayPal (PYPL)',code:'ST',value:'None'}]),{bulkKinds:kinds,now}),[]);
 });
 
