@@ -98,6 +98,10 @@ test('bmi:why names what a member\'s Big Money Independence grade waits on',asyn
   assert.deepEqual(waitsOn(p,stale,{bulkKinds:kinds,now}),['trade reports last read over 14 days ago']);
   assert.deepEqual(waitsOn({...p,holdings:{status:'blind-trust'}},{people:{}},{bulkKinds:kinds,now}),['trade reports never read']);
   assert.deepEqual(waitsOn({...p,pac:0},ok,{bulkKinds:{},now}),[],'no PAC money at all: nothing to sort');
+  // a stock with an open-ended value holds it back and is named (Dec. 9, 2026); a House "None" (sold in the year) doesn't
+  const withAssets=assets=>({...ok,people:{x:{netWorth:{assets}}}});
+  assert.deepEqual(waitsOn(p,withAssets([{name:'Chipotle (CMG)',code:'ST',value:'Spouse/DC Over $1,000,000'}]),{bulkKinds:kinds,now}),['a stock value on their annual report is open-ended']);
+  assert.deepEqual(waitsOn(p,withAssets([{name:'PayPal (PYPL)',code:'ST',value:'None'}]),{bulkKinds:kinds,now}),[]);
 });
 
 test('coverage:scores and the Who\'s graded view say, for each score, whether someone is graded, what was counted and why not',async()=>{

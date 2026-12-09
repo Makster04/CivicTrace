@@ -265,8 +265,14 @@ export function stockHoldings(snapshot,holdings){
   if(snapshot?.unreadable)return {value:null,unreadable:true,year:snapshot.year||null,url:snapshot.url||null,why:'Their latest annual report was filed on paper and can\'t be read automatically'};
   if(!snapshot||!Array.isArray(snapshot.assets))return {value:null,why:'Their latest annual financial disclosure hasn\'t been read yet'};
   const stocks=snapshot.assets.filter(a=>assetKind(a)==='stock');
-  const values=stocks.map(a=>/over|or more/i.test(String(a.value||''))?null:amountMid(a.value));
-  if(values.some(v=>v==null))return {value:null,count:stocks.length,why:'A stock on their annual report has an open-ended or unreadable value'};
+  // A House report's value of plain "None" means the stock was no longer held at the year's end (sold or given away
+  // during the year; it's listed for its income or sale): $0 (since Dec. 9, 2026; until then it held the grade back as
+  // unreadable). "Undetermined" and "Unascertainable" stay unknown.
+  const values=stocks.map(a=>{const v=String(a.value||'').trim();return /^none$/i.test(v)?0:/over|or more/i.test(v)?null:amountMid(v);});
+  if(values.some(v=>v==null)){
+    const open=stocks.some((a,i)=>values[i]==null&&/over|or more/i.test(String(a.value||'')));
+    return {value:null,count:stocks.length,why:open?'A stock on their annual report has an open-ended value (such as "Over $1,000,000"), so the total has no top':'A stock on their annual report has a value that can\'t be read'};
+  }
   return {value:values.reduce((t,v)=>t+v,0),count:stocks.length,year:snapshot.year||null,url:snapshot.url||null,why:null};
 }
 // Whether someone's official trade reports count as read, and why not. sec: their chamber's trade-report record (null
