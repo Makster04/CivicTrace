@@ -2509,3 +2509,8 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 .cg-party .cg-newh + .cg-ul li { font-size: 1.1rem; font-weight: 600; }
 .cg-party .cg-newh + .cg-ul li .cg-m { font-weight: 400; }
 .cg-ul li.cg-inc .cg-m { font-weight: 400; }
+/* The incumbent's party section in a 2028 race panel: a gold box, the same in every state, labeled. */
+:root { --cg-inc: #d6aa3c; }
+:root[data-theme=light] { --cg-inc: #9a7212; }
+.cg-party.inc { background: color-mix(in srgb, var(--cg-inc) 13%, transparent); border: 1px solid color-mix(in srgb, var(--cg-inc) 60%, transparent); border-radius: 12px; padding: 12px 14px 8px; margin: 8px -6px 4px; }
+.cg-party.inc::before { content: "INCUMBENT'S SEAT"; display: block; font-size: .66rem; letter-spacing: .1em; font-weight: 800; color: var(--cg-inc); margin-bottom: 4px; }
