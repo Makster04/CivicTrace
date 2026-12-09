@@ -19,22 +19,24 @@ const st=a=>({assessment:a});
 const fc=rating=>({kind:'factcheck',claim:'x',rating,url:'https://example.org/'+Math.random()});
 
 test('the formula: 70% promises and 30% truthful statements; a part without enough drops out',()=>{
-  assert.deepEqual(TRUSTWORTHY,{promises:0.70,truth:0.30,minClaims:5,minFactChecks:1,firm:{promises:10,claims:10,factChecks:3}});
+  assert.deepEqual(TRUSTWORTHY,{promises:0.70,truth:0.30,minClaims:5,minFactChecks:1,firm:{promises:7,claims:10,factChecks:3}});
   assert.deepEqual(TRUTH_POINTS,{'true':1,'mostly-true':0.75,'half-true':0.5,'mostly-false':0.25,'false':0});
   assert.equal(SIX.find(s=>s.key==='word').name,'Trustworthy');
   assert.equal(keepsTheirWord,trustworthy,'the old name still works');
   // 4 kept, 2 partly, 1 broken: 71.4. Claims: true, mostly true, half true, false, a record check that matches: 3.25 ÷ 5 = 65.
   const promises={statements:[st('consistent'),st('consistent'),st('consistent'),st('consistent'),st('partial'),st('compromise'),st('contradiction')]};
   const truth={claims:[fc('true'),fc('mostly-true'),fc('half-true'),fc('false'),{kind:'record',claim:'I voted for it',matches:true}]};
-  // (since Dec. 3, 2026 these are provisional: 7 decided promises and 5 claims, short of 10 and of 10 with 3 fact-checks)
-  const both=trustworthy(promises,{truth});
-  assert.deepEqual([both.score.pct,both.truth.pct,both.pct,both.provisional.pct],[71.4,65,null,69.5]);
+  // (since Dec. 6, 2026 a grade needs 7 decided promises: these 7 have enough, the 5 claims (short of 10 with 3 fact-checks) drop out)
+  const fewer={statements:promises.statements.slice(1)};
+  const both=trustworthy(fewer,{truth});
+  assert.deepEqual([both.score.pct,both.truth.pct,both.pct,both.provisional.pct],[66.7,65,null,66.2],'6 decided promises and 5 claims: provisional');
+  assert.equal(trustworthy(promises,{truth}).pct,71.4,'7 decided promises: graded, the 5 claims drop out');
   assert.deepEqual(both.weights,{promises:0.7,truth:0.3});
-  assert.match(both.why,/^Provisional: based on only 7 decided promises, 5 checked claims, 4 from fact-checkers; a grade needs at least 10 decided promises, or at least 10 checked claims, at least 3 of them from published fact-checkers$/);
-  assert.equal(trustworthy(promises,{truth:{claims:truth.claims.slice(0,4)}}).provisional.pct,71.4,'4 claims: Truthful Statements drops out, promises count in full');
+  assert.match(both.why,/^Provisional: based on only 6 decided promises, 5 checked claims, 4 from fact-checkers; a grade needs at least 7 decided promises, or at least 10 checked claims, at least 3 of them from published fact-checkers$/);
+  assert.equal(trustworthy(fewer,{truth:{claims:truth.claims.slice(0,4)}}).provisional.pct,66.7,'4 claims: Truthful Statements drops out, promises count in full');
   const onlyTruth=trustworthy({statements:[st('consistent')]},{truth});
   assert.deepEqual([onlyTruth.provisional.pct,onlyTruth.weights.truth],[65,1],'1 promise: Truthful Statements counts in full');
-  // A grade: 10 decided promises, or 10 checked claims with 3 from fact-checkers; a part with enough counts alone
+  // A grade: 7 decided promises, or 10 checked claims with 3 from fact-checkers; a part with enough counts alone
   const ten={statements:[...promises.statements,st('consistent'),st('consistent'),st('contradiction')]};
   const g=trustworthy(ten,{truth});assert.equal(g.score.clear,10);assert.equal(g.pct,g.score.pct,'promises with enough; the 5 claims drop out');assert.equal(g.provisional,null);
   assert.deepEqual(g.weights,{promises:1,truth:0});
@@ -42,7 +44,7 @@ test('the formula: 70% promises and 30% truthful statements; a part without enou
   const t10=trustworthy({},{truth:tenClaims});assert.equal(t10.truth.firm,true);assert.ok(Number.isFinite(t10.pct));
   assert.equal(trustworthy({},{truth:{claims:[...Array.from({length:8},()=>({kind:'record',claim:'I voted for it',matches:true})),fc('true'),fc('true')]}}).truth.firm,false,'10 claims, only 2 fact-checks: provisional');
   const none=trustworthy({},{});
-  assert.equal(none.pct,null);assert.equal(none.provisional,null);assert.match(none.why,/^Needs at least 10 decided promises \(0 so far\), or at least 10 checked claims, at least 3 of them from published fact-checkers \(0 so far, 0 fact-checked\)$/);
+  assert.equal(none.pct,null);assert.equal(none.provisional,null);assert.match(none.why,/^Needs at least 7 decided promises \(0 so far\), or at least 10 checked claims, at least 3 of them from published fact-checkers \(0 so far, 0 fact-checked\)$/);
   // Since Dec. 2, 2026: what they say about their own votes can't grade them alone.
   const votes={claims:Array.from({length:5},()=>({kind:'record',claim:'I voted for it',matches:true}))};
   assert.deepEqual([truthfulStatements(votes).n,truthfulStatements(votes).pct],[5,null],'5 vote claims, no fact-check: not counted');

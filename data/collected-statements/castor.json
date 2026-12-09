@@ -2,11 +2,11 @@
  "about": "What this person said that the local refresh collected (floor speeches in their own words, press releases, Bluesky and Threads posts), keeping only the sentences that name an alignment question's search phrases, for tagging to the questions (data/question-statements.json). From scripts/export-statements.mjs.",
  "person": "castor",
  "name": "Kathy Castor",
- "built": "2026-12-01",
+ "built": "2026-12-08",
  "since": 2016,
  "counts": {
   "floor": 144,
-  "press": 3,
+  "press": 2,
   "bluesky": 0,
   "threads": 0
  },
@@ -47,16 +47,6 @@
     "Mr. Speaker, Congress and the public needs greater transparency on DOE nuclear reactor research and fast-tracking, particularly as DOE has lost a lot of professional staff and technical expertise over the past year.",
     "Nuclear energy cannot succeed in the United States without public trust in the industry.",
     "With responsible leadership and the right policy support, nuclear energy can safely power the U.S. economy with clean, reliable energy."
-   ]
-  },
-  {
-   "date": "2026-09-16",
-   "source": "press",
-   "where": "Press release: Castor Champions Passage of Bipartisan Ratepayer Protection Act to Shield Neighbors from Higher Electric Bills Tied to Data Centers",
-   "url": "https://castor.house.gov/news/documentsingle.aspx?DocumentID=405289",
-   "sentences": [
-    "Castor Champions Passage of Bipartisan Ratepayer Protection Act to Shield Neighbors from Higher Electric Bills Tied to Data Centers.",
-    "Kathy Castor (FL-14) and Gabe Evans (CO-08) celebrated the passage of their bipartisan Ratepayer Protection Act , which protects American families and small businesses from the costs of energy and grid upgrades required for new hyperscale data centers."
    ]
   },
   {

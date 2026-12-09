@@ -4,7 +4,8 @@
 // the promise finder (weekly) run apart, in scripts/local.mjs.
 //   when    month: once each calendar month, from the 1st · quarter: once after each lobbying deadline (from Jan. 21,
 //           Apr. 21, Jul. 21, Oct. 21) · year: once each January · election-december: from Dec. 1 or 15 of an
-//           election year · new-congress: from Jan. 3 of an odd year · days:N: every N days
+//           election year · new-congress: from Jan. 3 of an odd year · days:N: every N days · week: each week from
+//           its weekday (day, 1 = Monday) at its hour (hour, default 7 AM)
 //   steps   the scripts to run, in order, each [script, ...arguments] (or a function of the date that gives them)
 //   wait    minutes to wait first when an FEC job ran just before it in the same run (the FEC's hourly allowance)
 //   hours   how long a step may run before it's stopped (it picks up where it left off next time)
@@ -19,6 +20,9 @@ import {execFile} from 'node:child_process';
 import {congressOn} from './build-across.mjs';
 
 export const STATE='.local/autopilot.json',REMINDERS='.local/reminders.json',TIMES='.local/job-times.jsonl';
+// The jobs failing right now, with the end of each one's output (since Dec. 9, 2026): in data/ so AUTO_PUSH takes it to
+// GitHub, where the daily auto-fix task reads it. Only jobs that are failing are listed; a job that succeeds is taken off.
+export const FAILURES='data/autopilot-failures.json';
 const FEC=new Set(['corporate-pacs','superpac-races','outside','money','campaign-sites','legal']);
 export const JOBS=[
   // Every few days first (score-critical, cheap), so a long monthly FEC job never holds them up; then monthly, quarterly, yearly.
@@ -31,23 +35,38 @@ export const JOBS=[
   // and since Dec. 3, 2026 the statements the rules make sure are tagged with no one reviewing (npm run statements:auto).
   // Weekly since Dec. 3, 2026 (the owner's call), as is the truth job: new promises and fact-checks count within days.
   {key:'statements-export',when:'days:7',what:'press releases and posts, and the campaign promises tagged automatically',steps:[['scripts/export-statements.mjs'],['scripts/auto-statements.mjs'],['scripts/question-statements.mjs'],['scripts/build-promises.mjs']]},
+  // The Trustworthy tab's Top 3 issues they talk about, from what the refresh read of their speeches and posts (since Dec. 8, 2026).
+  // Since Dec. 8, 2026: members' press releases and newsletters from America's Political Pulse (needs PULSE_KEY in .dev.vars),
+  // saved as issue counts for the Top 3 just below. Its own job, so the Top 3 is still rebuilt when this one can't run.
+  {key:'pulse-congress',when:'days:7',what:'Trustworthy: press releases and newsletters for the top 3 issues (America\'s Political Pulse)',hours:2,steps:[['scripts/pulse-congress.mjs']]},
+  {key:'top-issues',when:'days:7',what:'Trustworthy: the top 3 issues each person talks about',steps:[['scripts/top-issues.mjs']]},
   // Claude reads the new speeches, releases and posts for pledges (since Dec. 6, 2026): they wait in data/promise-extractions-queue.json for a person's approval (npm run promises:extract -- --approve). Needs ANTHROPIC_API_KEY in .dev.vars.
   {key:'promise-finder',when:'days:7',what:'Trustworthy: pledges Claude finds in new speeches and press releases, queued for review',steps:[['scripts/find-promises-ai.mjs']]},
   // Fact-checks of what they said, for Trustworthy's Truthful Statements (since Dec. 2, 2026).
   {key:'truth',when:'days:7',what:'Trustworthy: fact-checked claims, and vote claims decided automatically',steps:[['scripts/export-truth.mjs'],['scripts/find-record-claims.mjs'],['scripts/check-vote-claims.mjs'],['scripts/auto-vote-claims.mjs'],['scripts/build-truth.mjs']]},
   // Since Dec. 3, 2026 a bill introduced again under the name of one already coded gets its side with no one reviewing.
   {key:'bills',when:'days:7',what:'Ideology and Working Families First: new bills on the questions, reintroduced ones coded automatically',hours:4,steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/auto-bill-coding.mjs'],['scripts/build-question-record.mjs'],['scripts/build-promises.mjs']];}},
+  // New 2028 launches, exploratory committees, retirements and challengers (since Dec. 9, 2026): Claude searches the news
+  // (needs ANTHROPIC_API_KEY in .dev.vars) and each item, with its dated link, waits in data/race-2028-queue.json for review.
+  // New legislation (since Dec. 9, 2026): every Monday from 7 AM, this Congress's bills read again, then the bills that
+  // became law or had a roll call last week and aren't on the Legislation tab, including ones renamed when their text was
+  // replaced (like BAAJA), wait in data/legislation-queue.json for review (npm run bills:scan -- --list). No key needed.
+  {key:'new-legislation',when:'week',day:1,hour:7,what:'Legislation: new laws and roll calls not on the Legislation tab, queued for review',hours:2,
+    steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/scan-legislation.mjs']];}},
+  {key:'race-2028-scan',when:'days:7',what:'2028 race: new launches, exploratory committees, retirements and challengers, queued for review',steps:[['scripts/scan-2028.mjs']]},
   // The Senate's disclosure site can't be read by the refresh: a batch of 30 pages every 3 days, imported after.
   {key:'senate-reports',when:'days:3',what:'Senate annual and trade reports',hours:3,steps:[['scripts/efd-browser.mjs','--batch','30','--import']]},
   {key:'corporate-pacs',when:'month',what:'PAC checks, trackers and seating charts (FEC bulk files)',hours:10,steps:[['scripts/build-corporate-pacs.mjs']]},
   {key:'groups-lean',when:'month',what:'which way each group leans',steps:[['scripts/build-group-lean.mjs']]},
   {key:'superpac-races',when:'month',what:'super PAC spending for and against each candidate',hours:4,steps:[['scripts/build-super-pac-races.mjs']]},
   {key:'outside',when:'month',what:'outside spending on the profiles',hours:4,steps:[['scripts/build-outside-spending.mjs']]},
-  {key:'state-export',when:'month',what:'state legislature records, for tagging and the profiles',steps:[['scripts/export-state-records.mjs','--legiscan'],['scripts/auto-bill-coding.mjs'],['scripts/state-acts.mjs']]},
+  {key:'state-export',when:'month',what:'who served in a state legislature, and their records, for tagging and the profiles',steps:[['scripts/state-service.mjs','--wikidata'],['scripts/export-state-records.mjs','--legiscan'],['scripts/auto-bill-coding.mjs'],['scripts/state-acts.mjs']]},
   {key:'money',when:'month',what:'campaign totals and money routed through groups (FEC)',wait:60,hours:12,steps:[['scripts/update-campaign-money.mjs'],['scripts/build-bundled.mjs']]},
   // The legal record checked automatically (since Dec. 3, 2026), an hour after the FEC money job: no case in the ethics committees' or the FEC's records.
   {key:'legal',when:'month',what:'Ethics: legal records checked automatically (ethics committees, FEC enforcement)',hours:2,wait:60,steps:[['scripts/legal-check.mjs']]},
   // Blind trusts and stock holdings the annual reports make sure (since Dec. 3, 2026), from the reports the refresh read.
+  // The 2028 presidential race page's Filed column, from the FEC's candidate totals (since Dec. 9, 2026; needs FEC_API_KEY).
+  {key:'race-2028',when:'month',what:'2028 race: who has filed to run for president (FEC)',steps:[['scripts/build-race-2028.mjs']]},
   {key:'holdings',when:'month',what:'Ethics: blind trusts and stock holdings set from the annual reports',steps:[['scripts/review-holdings.mjs','--auto']]},
   {key:'scores-monthly',when:'month',what:'the monthly grade log, and who has each grade yet',steps:[['scripts/scores-monthly.mjs'],['scripts/integrity-preview-monthly.mjs'],['scripts/score-coverage.mjs']]},
   // Quarterly, after the lobbying deadlines.
@@ -64,8 +83,10 @@ export const JOBS=[
 
 const DAY=864e5,RETRY=6*3600e3;
 // The start of the period a job is due in, for the date given (a Date), or null when it isn't due at all yet.
-export function periodStart(when,now,day=1){
+// week (since Dec. 9, 2026): from the job's weekday (day: 0 Sunday, 1 Monday…) at its hour (default 7 AM), the Mac's clock.
+export function periodStart(when,now,day=1,hour=7){
   const y=now.getFullYear(),m=now.getMonth();
+  if(when==='week'){const d=new Date(y,m,now.getDate(),hour);d.setDate(d.getDate()-((now.getDay()-day+7)%7));if(d>now)d.setDate(d.getDate()-7);return d;}
   if(when==='month')return new Date(y,m,1);
   if(when==='quarter'){const starts=[0,3,6,9].map(q=>new Date(y,q,21)).filter(d=>d<=now);return starts.at(-1)||new Date(y-1,9,21);}
   if(when==='year')return new Date(y,0,1);
@@ -79,7 +100,7 @@ export function isDue(job,st={},now=new Date()){
   const last=st.at?new Date(st.at):null;
   const days=/^days:(\d+)$/.exec(job.when);
   if(days)return !last||now-last>=Number(days[1])*DAY;
-  const start=periodStart(job.when,now,job.day);
+  const start=periodStart(job.when,now,job.day,job.hour);
   return !last||last<start;
 }
 // The first time: everything counts as just done, so nothing runs at once and each job waits for its next date.
@@ -91,13 +112,17 @@ const writeJSON=(f,v)=>{fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeF
 const lastLine=s=>String(s||'').trim().split('\n').filter(Boolean).at(-1)||'';
 // Why a step failed: the error itself when it crashed ("TypeError: fetch failed"), not the lines Node prints after it
 // (its stack, the source line and the "Node.js v26.7.0" it ends with), with its cause when it has one (a network error's
-// "getaddrinfo ENOTFOUND www.fec.gov"); otherwise its last line.
+// "getaddrinfo ENOTFOUND www.fec.gov"); otherwise its last line that says something. Node also prints an error as
+// "[TypeError: fetch failed] {", "DOMException [TimeoutError]: …" or "UnhandledPromiseRejection: …", each followed by
+// its properties and a closing "}": a lone "}" was all a job's reminder showed until Dec. 9, 2026.
+const ERR=/^\[?((?:\w*(?:Error|Exception|Rejection))(?:\s\[\w+\])?: .+?)(?:\]\s*\{?)?$/;
 export function errorLine(s){
   const lines=String(s||'').split('\n').map(l=>l.trimEnd()).filter(l=>l.trim());
-  const err=lines.filter(l=>/^(\w*Error|Error)(\s\[\w+\])?: /.test(l.trim())).at(-1);
-  const cause=lines.map(l=>/^\s*\[cause\]: (?:\w*Error: )?(.+?)[ {]*$/.exec(l)?.[1]).filter(Boolean).at(-1);
-  if(err)return err.trim()+(cause?` (${cause})`:'');
-  return (lines.filter(l=>!/^(Node\.js v\d|\s+at |\s*\^+\s*$|file:\/\/)/.test(l)).at(-1)||'').trim();
+  const err=lines.map(l=>ERR.exec(l.trim())?.[1]).filter(Boolean).at(-1);
+  const cause=lines.map(l=>/^\s*\[?cause\]?: (?:\w*(?:Error|Exception)(?:\s\[\w+\])?: )?(.+?)[ {]*$/.exec(l)?.[1]).filter(Boolean).at(-1);
+  const why=/The promise rejected with the reason "(.*)"\.?\]?$/.exec(err||'');if(why)return `Unhandled rejection: ${why[1]}`;
+  if(err)return err.trim()+(cause&&!err.includes(cause)?` (${cause})`:'');
+  return (lines.filter(l=>!/^(Node\.js v\d|\s+at |\s*\^+\s*$|file:\/\/|node:internal\/)/.test(l)&&!/^\s*[{}\[\](),]+\s*$/.test(l)&&!/^\s+[\w$\[\]]+: /.test(l)).at(-1)||'').trim();
 }
 const took=ms=>{const m=Math.round(ms/60000);return m<60?`${m} min`:`${Math.floor(m/60)} h ${m%60} min`;};
 
@@ -117,6 +142,33 @@ export function remind(root,key,text,{notify=process.platform==='darwin',now=new
   if(notify)execFile('osascript',['-e',`display notification ${JSON.stringify(text.slice(0,220))} with title "Public Ledger"`],()=>{});
   return true;
 }
+// Keys, tokens and passwords never leave the Mac: the values of .dev.vars' secrets, api_key=… in a link, a Bearer token
+// and a home folder's user name are hidden before a log goes into data/autopilot-failures.json.
+export function scrub(s,env=process.env){
+  let t=String(s||'');
+  for(const [k,v] of Object.entries(env))if(/KEY|TOKEN|SECRET|PASSWORD|PASS\b/i.test(k)&&v&&String(v).length>=6)t=t.split(String(v)).join('[hidden]');
+  return t.replace(/((?:api[_-]?key|apikey|token|key|access_token|secret)=)[^&\s"']+/gi,'$1[hidden]')
+    .replace(/(Bearer\s+)[\w.\-~+\/]+=*/gi,'$1[hidden]').replace(/(x-api-key["']?\s*[:=]\s*["']?)[^\s"',}]+/gi,'$1[hidden]')
+    .replace(/\/(Users|home)\/[^\/\s]+/g,'~');
+}
+// The last lines a failed step printed (its error output, then what it printed before), cut to what's useful.
+export function logTail(r,lines=40){
+  const all=[...String(r?.out||'').split('\n'),...String(r?.err||'').split('\n')].map(l=>l.trimEnd()).filter(l=>l.trim());
+  return scrub(all.slice(-lines).join('\n')).slice(-6000);
+}
+// data/autopilot-failures.json from the state: every job with a failure since its last success. Written only when it changes.
+export function writeFailures(root,state,logs={},{now=new Date()}={}){
+  const file=path.join(root,FAILURES),old=readJSON(file,{});
+  const jobs={};
+  for(const j of JOBS){const st=state[j.key];if(!st?.failures)continue;
+    const prev=old.jobs?.[j.key]||{};
+    jobs[j.key]={what:j.what,failures:st.failures,since:st.since||prev.since||st.failedAt,lastFailedAt:st.failedAt,error:scrub(st.error||''),
+      step:logs[j.key]?.step||prev.step||null,log:logs[j.key]?.log??prev.log??null};}
+  const next={note:'Autopilot jobs failing on the computer that runs npm start, written by scripts/autopilot.mjs. Empty when every job is working.',jobs};
+  if(JSON.stringify({...old,updated:undefined})===JSON.stringify({...next,updated:undefined}))return false;
+  if(!Object.keys(jobs).length&&!fs.existsSync(file))return false;
+  writeJSON(file,{...next,updated:now.toISOString()});return true;
+}
 export function clearReminder(root,key){const file=path.join(root,REMINDERS),all=readJSON(file,{});if(all[key]){delete all[key];writeJSON(file,all);}}
 
 // One run: every job that's due, in order. run(step, hours) is runStep unless a test gives its own.
@@ -125,7 +177,7 @@ export const scriptRunning=script=>new Promise(done=>execFile('pgrep',['-f',path
 export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(root,step,hours),running=scriptRunning,sleep=ms=>new Promise(z=>setTimeout(z,ms)),log=console.log,notify,only}={}){
   const file=path.join(root,STATE);let state=readJSON(file,null);
   if(!state){state=seed(now());writeJSON(file,state);log('Autopilot: on. Monthly, quarterly and yearly upkeep will run here when each is due.');return [];}
-  const jobs=dueJobs(state,now()).filter(j=>!only||j.key===only),ran=[];let fecJustRan=false;
+  const jobs=dueJobs(state,now()).filter(j=>!only||j.key===only),ran=[],logs={};let fecJustRan=false;
   for(const job of jobs){
     const steps=typeof job.steps==='function'?job.steps(now()):job.steps,busy=[];for(const [script] of steps)if(await running(script))busy.push(path.basename(script));
     // Started by hand and still running: checked again each hour, so it starts within the hour after that run ends; said once a day.
@@ -135,12 +187,12 @@ export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(
     if(job.wait&&fecJustRan){log(`Autopilot: waiting ${job.wait} minutes for the FEC's hourly allowance before ${job.key}…`);await sleep(job.wait*60_000);}
     log(`Autopilot: ${job.key} (${job.what})…`);const t0=now();let failed=null;
     const stepMs=[];
-    for(const step of steps){const t1=now(),r=await run(step,job.hours||2);stepMs.push([step[0].replace(/^scripts\//,''),now()-t1,!r.error]);if(r.error){failed=errorLine(r.err)||lastLine(r.out)||String(r.error.message).split('\n')[0];break;}}
+    for(const step of steps){const t1=now(),r=await run(step,job.hours||2);stepMs.push([step[0].replace(/^scripts\//,''),now()-t1,!r.error]);if(r.error){failed=errorLine(r.err)||lastLine(r.out)||String(r.error.message).split('\n')[0];logs[job.key]={step:step.join(' '),log:logTail(r)||String(r.error.message||'').slice(0,2000)};break;}}
     const st=state[job.key]||{};
     // How long each step took, kept in .local/job-times.jsonl (npm run jobs:times prints them).
     try{fs.mkdirSync(path.join(root,'.local'),{recursive:true});fs.appendFileSync(path.join(root,TIMES),JSON.stringify({job:job.key,at:t0.toISOString(),ms:now()-t0,ok:!failed,steps:stepMs})+'\n');}catch{}
     if(failed){
-      state[job.key]={...st,failedAt:now().toISOString(),failures:(st.failures||0)+1,error:failed.slice(0,300)};
+      state[job.key]={...st,since:st.since||(st.failures?st.failedAt:now().toISOString()),failedAt:now().toISOString(),failures:(st.failures||0)+1,error:failed.slice(0,300)};
       log(`Autopilot: ${job.key} failed (tried again in 6 hours): ${failed.slice(0,200)}`);
       if(state[job.key].failures>=2)remind(root,`job:${job.key}`,`${job.what} (${job.key}) failed ${state[job.key].failures} times in a row: ${failed.slice(0,160)}`,{notify});
       if(job.key==='senate-reports'&&/Cannot find (package|module) 'playwright'|Executable doesn't exist|browserType\.launch/i.test(failed))
@@ -150,7 +202,9 @@ export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(
       log(`Autopilot: ${job.key} done in ${took(now()-t0)}.`);
     }
     fecJustRan=FEC.has(job.key);writeJSON(file,state);ran.push(job.key);
+    try{writeFailures(root,state,logs,{now:now()});}catch{}
   }
+  try{writeFailures(root,state,logs,{now:now()});}catch{}
   return ran;
 }
 

@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "hawley",
  "name": "Josh Hawley",
- "built": "2026-12-02",
+ "built": "2026-12-09",
  "claims": [
   {
    "claim": "“Mifepristone sends 1 in 10 women who use it to the emergency room with life threatening conditions.\"",
@@ -64,7 +64,7 @@
    "claim": "Antifa protestors vandalized Josh Hawley's DC area home, threatened his wife and baby and attempted to pound open the door.",
    "claimant": "Josh Hawley",
    "date": "2021-01-07",
-   "publisher": "BOOM Fact Check",
+   "publisher": "Boom Live",
    "rating": "False",
    "url": "https://www.boomlive.in/world/josh-hawley-antifa-maga-us-protests-11432"
   },
@@ -93,6 +93,14 @@
    "url": "https://politifact.com/factchecks/2018/nov/05/josh-hawley/checking-josh-hawley-whether-gunstock-company-his/"
   },
   {
+   "claim": "Says a bill co-sponsored by Sen. Claire McCaskill “would give a free pass to any illegal immigrant who brings a child to the border.”",
+   "claimant": "Josh Hawley",
+   "date": "2018-10-08",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2018/oct/06/josh-hawley/hawley-misconstrues-mccaskills-support-keep-famili/"
+  },
+  {
    "claim": "Says \"Claire McCaskill receives the second-most contributions from insurance companies in the entire Senate.\"",
    "claimant": "Josh Hawley",
    "date": "2018-09-21",
@@ -107,14 +115,6 @@
    "publisher": "PolitiFact",
    "rating": "Mostly False",
    "url": "https://politifact.com/factchecks/2018/aug/14/josh-hawley/josh-hawley-only-state-ag-going-after-tech-giants/"
-  },
-  {
-   "claim": "Says “Claire McCaskill voted for 100 percent of President Obama’s judicial nominees.”",
-   "claimant": "Josh Hawley",
-   "date": "2018-07-11",
-   "publisher": "PolitiFact",
-   "rating": "Mostly True",
-   "url": "https://politifact.com/factchecks/2018/jul/10/josh-hawley/did-claire-mccaskill-vote-100-obamas-judicial-nomi/"
   }
  ]
 }

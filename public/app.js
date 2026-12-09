@@ -4,7 +4,9 @@ import {coverageRow,coverageHTML} from './coverage.js';
 import {mountConsistency} from './consistency.js';
 import {moneyMapBlock,bundledBox} from './money-map.js';
 import {mountLegislation} from './legislation.js';
+import {floorBills,keyVotes,recordCounts,billForItem,waitingNote} from './state-record.js';
 import {openScorecard,fundingParts} from './scorecard.js';
+import {topIssuesCard} from './top-issues.js';
 import {seatChart,corporateStatus,tookShare,TERRITORIES,SEAT_COLORS} from './seats.js';
 import {compassOf,compassSvg,compassWord,signedLean} from './compass.js';
 import {KV_MIN,leanOfVote,whyNotMarked,sideTaken,keyVoteRows,keyVoteScore,positionByCategory,poolIdeo} from './lean.js';
@@ -31,7 +33,7 @@ import {rangeText} from './net-worth.js';
 import {wealthTimeline,headerWealth} from './wealth-timeline.js';
 import {pledgeCheck} from './pledges.js';
 import {holdingsLead,reviewedHoldingsSummary,assetKind} from './holdings.js';
-import {SIX,UNBOUGHT,UNBOUGHT_MEANING,PART_MEANING,TRUSTWORTHY,TRUTH_RULE,TRUTH_POINTS,TRUTH_LABEL,UNBOUGHT_PAC_LABEL,unbought,unboughtPledges,lobbySummary,bonusBadges,aboveBoard,leanLabel,PEOPLE_FIRST,tradeCoverage,PROMISE_RULE} from './six-scores.js';
+import {SIX,UNBOUGHT,UNBOUGHT_MEANING,PART_MEANING,TRUSTWORTHY,TRUTH_RULE,TRUTH_POINTS,TRUTH_LABEL,UNBOUGHT_PAC_LABEL,unbought,unboughtPledges,lobbySummary,bonusBadges,aboveBoard,leanLabel,PEOPLE_FIRST,tradeCoverage,PROMISE_RULE,provisionalDetail,provisionalExplain,provisionalPartExplain} from './six-scores.js';
 import {METHOD_TREE,BUILT_SECTIONS,topicOf,blurbOf} from './method-tree.js';
 import {keyQuestions,QPOINTS,IMPORTANCE,MIN_POINTS,IDEOLOGY_MIN_CATEGORIES,QFORMULA,LEGACY_ISSUES,personStances,matchFrom,stanceWord,recordRows,stanceNet,questionLean,billLink,rollUrl} from './question-scores.js';
 import {OUTCOME,raceResult,outcomeOf,seatNote,resultCounts,termAfter,tallyOf,sharePct,nomineeKey,seatChange} from './results.js';
@@ -288,6 +290,8 @@ const cmOf=i=>IE.cm[i];
 const ORGS=makeOrgs(DATA);
 const orgName=(name,about,inner,group)=>{const g=group?` data-group="${esc(group)}"`:'';return about?`<span class="org"${g} data-tip="${esc(`${name}: ${about}`)}">${inner??esc(name)}</span>`:g?`<span${g}>${inner??esc(name)}</span>`:(inner??esc(name));};
 const candName=id=>IE.cands[id]||id;
+// A "Provisional" label that explains itself (Dec. 9, 2026): the reason shows on hover, keyboard focus and tap (see provTips).
+const provQ=(label,explain,{tag='span',cls=''}={})=>explain?`<${tag} class="prov-q${cls?' '+cls:''}" tabindex="0" role="button" aria-label="${esc(explain)}" data-prov="${esc(explain)}">${label}</${tag}>`:`<${tag}${cls?` class="${cls}"`:''}>${label}</${tag}>`;
 const flag=(t,why)=>`<span class="flag" ${why?`data-tip="${esc(why)}" tabindex="0"`:''}>${t}</span>`;
 // A profile's 2026 race: the profiled race they ran in, or the results-only race whose nominee names their profile.
 function raceOf(s){return DATA.races.find(r=>r.keys.includes(s.id))||DATA.liteRaces.find(r=>r.nominees.some(n=>n.profile===s.id))||ELECT_RACES.find(r=>r.nominees.some(n=>n.profile===s.id))}
@@ -545,7 +549,9 @@ function route(){
   const h=(location.hash||'#home').slice(1);
   // A bill's page: #legislation-<bill id> (its id has digits and dashes, which the pattern below doesn't take).
   const lgm=/^legislation(?:-(\d+-[a-z]+-\d+))?$/.exec(h);
-  const m=lgm?['',  'legislation',lgm[1]]:h.match(/^([a-zA-Z0-9]+)(?:-([a-z]+))?$/)||[];
+  // The 2028 presidential race page (#race-2028, since Dec. 9, 2026; public/race-2028.js) and its Congressional races map
+  // (#race-2028-congress; public/race-2028-congress.js): their addresses have digits after the dash.
+  const m=lgm?['',  'legislation',lgm[1]]:h==='race-2028'?['','race2028']:h==='race-2028-congress'?['','race2028congress']:h.match(/^([a-zA-Z0-9]+)(?:-([a-z]+))?$/)||[];
   const current=byId[m[1]]||BASIC[m[1]];
   document.body.dataset.party=current?(['D','R'].includes(current.party)?current.party:'I'):'';
   document.body.dataset.page=current?'profile':(m[1]||'home');
@@ -553,7 +559,7 @@ function route(){
   document.body.dataset.view=current?(TAB_ALIAS[m[2]]?.[0]||m[2]||'overview'):'';
   document.title=current?`${current.name} · Public Ledger`:'Public Ledger · Follow the record';
   document.querySelectorAll('.nav-more[open]').forEach(el=>el.open=false);
-  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('active',a.dataset.route===m[1]||(a.dataset.route==='trackers'&&(m[1]==='superpacs'||m[1]==='career'||m[1]==='tiers'))||(a.dataset.route==='rankings'&&m[1]==='graded')||(a.dataset.route==='latest'&&m[1]==='latest')||(a.dataset.route==='home'&&!!byId[m[1]])||(a.dataset.route==='senate'&&BASIC[m[1]]?.chamber==='S')||(a.dataset.route==='house'&&BASIC[m[1]]?.chamber==='H')));
+  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('active',a.dataset.route===m[1]||(a.dataset.route==='trackers'&&(m[1]==='superpacs'||m[1]==='career'||m[1]==='tiers'))||(a.dataset.route==='rankings'&&m[1]==='graded')||(a.dataset.route==='race2028'&&m[1]==='race2028congress')||(a.dataset.route==='latest'&&m[1]==='latest')||(a.dataset.route==='home'&&!!byId[m[1]])||(a.dataset.route==='senate'&&BASIC[m[1]]?.chamber==='S')||(a.dataset.route==='house'&&BASIC[m[1]]?.chamber==='H')));
   if(!h||m[1]==='home'){homeCh=m[2]==='senate'?'S':m[2]==='house'?'H':m[2]==='candidates'?'C':homeCh;renderHome();}
   else if(m[1]==='updates'){window.RecordLive.dashboard(app);}
   else if(m[1]==='websites'){window.RecordLive.sites(app);}
@@ -562,6 +568,8 @@ function route(){
   else if(m[1]==='stocks'){mountStocks(app,financeExplorerModel());}
   // The Races page was taken down on Nov. 19, 2026, the midterms over: its old links open the home page.
   else if(m[1]==='races'){location.replace('#home');}
+  else if(m[1]==='race2028congress'){document.title='The 2028 Congressional races · Public Ledger';import('./race-2028-congress.js').then(r=>r.renderCongress(app,new Set([...Object.keys(byId),...Object.keys(BASIC)])));}
+  else if(m[1]==='race2028'){document.title='The 2028 presidential race · Public Ledger';import('./race-2028.js').then(r=>r.renderRace(app,new Set([...Object.keys(byId),...Object.keys(BASIC)])));}
   else if(m[1]==='legislation'){if(m[2])renderBill(m[2]);else renderLegislation();}
   // The old Bills page became Legislation: its links open it (#bills-law with Became law picked).
   else if(m[1]==='bills'){history.replaceState(null,'','#legislation');renderLegislation({status:m[2]==='law'?'law':''});}
@@ -1368,17 +1376,17 @@ new MutationObserver(()=>{
 const ptsText=v=>v==null?'waiting':`${v>0?'+':v<0?'−':''}${Math.abs(v).toFixed(1)} pts`;
 function stGrade(key,res){
   if(res?.position!=null){const v=res.lean,pos=v==null?null:leanPos(v);
-    return `<div class="st2-gc-h"><span>Political position</span></div>${v==null&&res.provisional?`<div class="st2-gc-pct st2-prov"><b>${signed(res.provisional.lean)}</b></div><div class="st2-gc-label">Provisional, not placed yet</div>`:v==null?`<div class="st2-gc-ng"><b>Not placed yet</b><span>${esc(res.why||'')}</span></div>`
+    return `<div class="st2-gc-h"><span>Political position</span></div>${v==null&&res.provisional?`<div class="st2-gc-pct st2-prov"><b>${signed(res.provisional.lean)}</b></div><div class="st2-gc-label">${provQ('Provisional, not placed yet',provisionalExplain('ideology',res.provisional))}</div>`:v==null?`<div class="st2-gc-ng"><b>Not placed yet</b><span>${esc(res.why||'')}</span></div>`
       :`<div class="st2-gc-pct"${leanStyle(v)}><b>${signed(v)}</b></div><div class="st2-gc-label">${esc(res.label||'')}</div><div class="st2-lean" role="img" aria-label="${esc(`${signed(v)} on a scale from −100 (liberal) to +100 (conservative)`)}"><i style="left:${pos}%"></i></div><div class="st2-lean-k"><span>−100 liberal</span><span>+100 conservative</span></div>`}`;}
   const g=res?.pct==null?null:gradeKey(res.pct),pv=!g&&res?.provisional;
   const head=`<div class="st2-gc-h"><span>Grade</span>${g?`<b class="st2-letter gr-${g}">${gradeMark(res.pct)}</b>`:'<b class="st2-letter none">—</b>'}</div>`;
   if(res?.loading)return `${head}<div class="st2-gc-ng"><b>Reading the records…</b><span>${esc(res.loading)}</span></div><div class="st2-meter"><i style="width:0"></i></div>`;
-  if(g)return `${head}<div class="st2-gc-pct"><b>${num1(res.pct)}</b><span>%</span></div><div class="st2-meter" role="img" aria-label="${pct1(res.pct)} of 100%"><i class="gr-bg-${g}" style="width:${Math.min(100,res.pct)}%"></i></div>`;
-  if(pv)return `${head}<div class="st2-gc-pct st2-prov"><b>${num1(pv.pct)}</b><span>%</span></div><div class="st2-gc-label">Provisional, no grade yet</div><div class="st2-meter"><i class="prov" style="width:${Math.min(100,pv.pct)}%"></i></div>`;
+  if(g)return `${head}<div class="st2-gc-pct">${res.atMost?'<small class="st2-atmost">at most</small>':''}<b>${num1(res.pct)}</b><span>%</span></div>${res.atMost?`<div class="st2-gc-label">${esc(`At least ${pct1(res.range.low)}: a stock's value is open-ended, so the grade is a maximum. The letter is the same either way.`)}</div>`:''}<div class="st2-meter" role="img" aria-label="${pct1(res.pct)} of 100%"><i class="gr-bg-${g}" style="width:${Math.min(100,res.pct)}%"></i></div>`;
+  if(pv)return `${head}<div class="st2-gc-pct st2-prov"><b>${num1(pv.pct)}</b><span>%</span></div><div class="st2-gc-label">${provQ('Provisional, no grade yet',provisionalExplain(key,pv))}</div><div class="st2-meter"><i class="prov" style="width:${Math.min(100,pv.pct)}%"></i></div>`;
   return `${head}<div class="st2-gc-ng"><b>Not graded yet</b><span>${esc(String(res?.why||'').replace(/^Not graded yet:\s*/,''))}</span></div><div class="st2-meter"><i style="width:0"></i></div>`;
 }
 const stCardBox=(ico,title,sub,body,extra='',cls='')=>`<section class="st2-card ${cls}"><header class="st2-ch"><span class="st2-ico" aria-hidden="true">${ico}</span><div><h3>${title}</h3>${sub?`<p>${sub}</p>`:''}</div>${extra}</header>${body}</section>`;
-function stFrame(s,key,{res,breakdown='',rows=false,formula='',breakdownTitle='Score breakdown',breakdownNote='',chip='',sources,needs,notes=[],needsTitle='What we need before grading',evidenceTitle,evidence='',shown='',calc,assumptions=[],method,side='',lead='',under=''}){
+function stFrame(s,key,{res,breakdown='',rows=false,formula='',breakdownTitle='Score breakdown',breakdownNote='',chip='',sources,needs,notes=[],needsTitle='What we need before grading',evidenceTitle,evidence='',shown='',calc,assumptions=[],method,side='',lead='',under='',afterGrid=''}){
   const m=SIX_BY[key],tick=ok=>`<span class="st2-tick ${ok?'ok':'no'}" aria-hidden="true">${ok?'✓':''}</span>`;
   const body=rows&&res?.parts?.length?unboughtBreakdown(res):`${res?.position!=null?`<div class="st2-pos">${res.position}</div>`:''}${breakdown||(rows?'<p class="muted">The parts show once the records are read.</p>':'')}`;
   const top=`<div class="st2-top">
@@ -1395,7 +1403,7 @@ function stFrame(s,key,{res,breakdown='',rows=false,formula='',breakdownTitle='S
         ${notes.length?`<details class="st2-acc"><summary>Notes</summary>${notes.map(([h,t])=>`<p class="st-note"><span aria-hidden="true">ⓘ</span><span><b>${h}</b> ${t}</span></p>`).join('')}</details>`:''}
         ${assumptions.length?`<details class="st2-acc"><summary>Documented assumptions</summary><ol class="st-assume">${assumptions.map(a=>`<li>${a}</li>`).join('')}</ol></details>`:''}
         <p class="st2-method"><a href="#method-${method}">Public Ledger methodology</a>${key==='unbought'?'<br><span class="muted">The formula is adapted from IntegrityIndex.us\'s published formula.</span>':''}</p>`,'','st2-needs')}
-      ${side}</div></div></div>`;
+      ${side}</div></div>${afterGrid}</div>`;
   return `<div class="st st2" data-score="${key}" data-party="${esc(s.party||'')}">${top}
     <h3 class="st-evh">${evidenceTitle}</h3><div class="st-evidence">${evidence}</div>
     ${shown?`<details class="st-more st-shown"><summary>Shown, not counted in ${esc(m.name)}</summary><div class="st-more-b">${shown}</div></details>`:''}</div>`;
@@ -1584,7 +1592,7 @@ function paneIdeology(s,pane){
   const ratings=leanLegendHTML()+stTable(['Issue','Conservative side','Liberal side'],issues.map(i=>[esc(i),cells(byIssue[i].conservative),cells(byIssue[i].liberal)]),'st-pairs',[])
     +(noSide.length?`<p class="small muted">On neither side (shown, not counted in the Ratings lean): ${noSide.join(' · ')}</p>`:'');
   const pv=x.lean==null?x.provisional:null;
-  const position=`<div class="st-ideo-pos"><div class="st-ideo-n">${x.lean!=null?`<b${leanStyle(x.lean)}>${signed(x.lean)}</b><span>${esc(x.label)}</span>`:pv?`<b class="st2-prov">${signed(pv.lean)}</b><span>Provisional, not placed yet</span>`:'<b>Not placed yet</b>'}</div>${leanScale(s,x)}${x.lean==null?`<p class="small">${esc(x.why)}.</p>`:''}</div>`;
+  const position=`<div class="st-ideo-pos"><div class="st-ideo-n">${x.lean!=null?`<b${leanStyle(x.lean)}>${signed(x.lean)}</b><span>${esc(x.label)}</span>`:pv?`<b class="st2-prov">${signed(pv.lean)}</b>${provQ('Provisional, not placed yet',provisionalExplain('ideology',pv))}`:'<b>Not placed yet</b>'}</div>${leanScale(s,x)}${x.lean==null?`<p class="small">${esc(x.why)}.</p>`:''}</div>`;
   const checks=`<div class="st-checks"><div class="st-check"><h4>DW-NOMINATE <span class="muted small">(Voteview)</span></h4>${x.dw==null?'<p class="small muted">No score: it covers members of Congress, from their roll-call votes.</p>':`<div class="st-check-n">${s.ideo.dim1.toFixed(3)} → <b>${signed(x.dw)}</b></div><p class="small muted">Their career score, on the same scale. It rarely passes ±80, so it reads closer to the middle than the issue leans.</p>`}</div>
     <div class="st-check"><h4>Ratings lean</h4>${x.ratings.lean==null?'<p class="small muted">Not read yet: the groups\' scorecards are read from their own sites once a year.</p>':`<div class="st-check-n"><b>${signed(x.ratings.lean)}</b></div>`}</div></div>`;
   const measures=stTable(['Measure','Lean','Based on'],[['Category leans (overall)',x.lean==null?'—':`<b>${signed(x.lean)}</b>`,`${x.scored} categor${x.scored===1?'y':'ies'} of questions`],['Ratings lean',x.ratings.lean==null?'<span class="muted">not read yet</span>':`<b>${signed(x.ratings.lean)}</b>`,`${x.ratings.rows.length} group rating${x.ratings.rows.length===1?'':'s'}`],['DW-NOMINATE',x.dw==null?'—':`<b>${signed(x.dw)}</b>`,'Voteview, career']],'st-measures');
@@ -1613,14 +1621,44 @@ function paneIdeology(s,pane){
 // ----- Trustworthy (called Keeps Their Word until Dec. 2, 2026; the key stays "word") -----
 // Each promise (public/promises.json, scripts/build-promises.mjs) and each reviewed check (research statements), with
 // what they did afterward and the verdict. Status: [class, icon, label].
-const PSTAT={broken:['b','✕','Broken'],alleged:['al','✕','Allegedly broken'],unclear:['u','?','Unclear · needs review'],partly:['pk','◐','Partially kept (½)'],kept:['k','✓','Kept'],'no-action':['n','○','No action yet'],'not-tested':['t','⧗','Not tested yet'],'not-counted':['t','–','Listed, not scored'],'alleged-review':['u','?','Allegedly broken · waiting for review']};
+const PSTAT={broken:['b','✕','Broken'],alleged:['al','✕','Allegedly broken'],unclear:['u','?','Unclear · needs review'],partly:['pk','◐','Partially kept (½)'],kept:['k','✓','Kept'],'no-action':['n','◷','Not yet due'],'not-tested':['t','⧗','Not tested yet'],'due':['n','◷','Not yet due'],'second-bill':['t','⧗','Waiting for a second bill'],'nothing-yet':['t','⧗','Waiting for something to vote on'],'reviewed-wait':['t','–','Reviewed, not counted'],'out':['t','⧗','Not in office'],'not-counted':['t','–','Listed, not scored'],'alleged-review':['u','?','Allegedly broken · waiting for review']};
 // The four verdicts as the tab explains them (approved 2026-11-13): [status, points, rule, example].
 const VERDICTS=[
   ['kept','1 point','They acted on it in office: they voted for, introduced or (co)sponsored bills that do what they promised (at least 2 bills: one alone isn\'t enough), and nothing they did afterward went against it.','Example: they promised Medicare for All, and in office they cosponsored the Medicare for All Act each time it was reintroduced.'],
   ['partly','½ point','They acted on part of it: they introduced, (co)sponsored or voted for a bill that goes only partway, or only part of what they said holds up.','Example: they promised a $15 minimum wage, then cosponsored a bill raising it to $12.'],
   ['alleged','0 points','They promised to act, then introduced, (co)sponsored or voted on nothing about it for GRACE, while other members of their chamber were acting on it. "Alleged" because it rests on what\'s missing from the record, not on a vote against it.','Example: they campaigned on stronger antitrust laws, but years into their term they haven\'t introduced, cosponsored or voted on an antitrust bill, while colleagues acted on the issue dozens of times.'],
   ['broken','0 points','They voted against what they promised on at least 2 bills, or backed it at first and then voted against it on 2 later bills.','Example: they promised to support capping insulin prices, then voted no when the cap came to the floor.']];
-const PORDER=['broken','alleged','alleged-review','unclear','partly','kept','no-action','not-tested','not-counted'];
+const PORDER=['broken','alleged','alleged-review','unclear','partly','kept','due','second-bill','nothing-yet','reviewed-wait','out','no-action','not-tested','not-counted'];
+// What an uncounted promise is waiting for (since Dec. 8, 2026), shown as its own group: a deadline that hasn't come
+// ("no action yet", or someone who won and hasn't taken office), a second bill, something to vote on, a reviewer's
+// decision, or a seat. Only the label changes: the grade reads the status, as before.
+const nextJan3=today=>{const t=String(today||new Date().toISOString().slice(0,10)),y=+t.slice(0,4),d=`${y}-01-03`;return t<=d?d:`${y+1}-01-03`;};
+const startsOf=(p,today)=>p.starts||(/^Won in \d{4}; checked once they take office/.test(p.why||'')?nextJan3(today):null);
+const addMonthsISO=(d,m)=>{const [y,mo,dd]=d.split('-').map(Number),x=new Date(Date.UTC(y,mo-1+m,dd));return x.toISOString().slice(0,10);};
+function waitKind(p,status,today){
+  if(status==='no-action')return 'due';
+  if(status!=='not-tested')return status;
+  if(startsOf(p,today))return 'due';
+  return {'one-bill':'second-bill','nothing-to-oppose':'nothing-yet',reviewed:'reviewed-wait','not-in-office':'out','left-office':'out'}[p.rule]||'not-tested';
+}
+// The strength of the evidence behind a verdict (since Dec. 8, 2026), after Plain Promise's evidence grades: official
+// records (votes, bills, official actions), an independent fact-check, or none yet. Only shown, never scored.
+const EVC={official:['ev-off','Official records'],independent:['ev-ind','Independent fact-check'],none:['ev-none','None yet']};
+const evLine=(k,text)=>`<p class="tw-ev"><span class="ev ${EVC[k][0]}"><i aria-hidden="true"></i>${EVC[k][1]}</span><span>${esc(text)}</span></p>`;
+function promiseEvidence(p){
+  const acts=p.acts||[],plural=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
+  if(acts.length){
+    const state=acts.filter(a=>String(a[1]).startsWith('state:')),fed=acts.filter(a=>!String(a[1]).startsWith('state:'));
+    const roll=c=>fed.filter(a=>(a[2]==='y'||a[2]==='n')&&String(a[1]).includes(`#${c}`)).length;
+    const parts=[[fed.filter(a=>a[2]==='s').length,'sponsorship'],[fed.filter(a=>a[2]==='c').length,'cosponsorship'],[roll('H'),'House vote'],[roll('S'),'Senate vote'],[state.length,'state legislature action']].filter(([n])=>n).map(([n,w])=>plural(n,w));
+    const from=[fed.some(a=>a[2]==='s'||a[2]==='c')&&'Congress.gov',roll('H')&&'the House Clerk',roll('S')&&'the Senate',state.length&&'the state legislature\'s records'].filter(Boolean);
+    const list=parts.length>1?`${parts.slice(0,-1).join(', ')} and ${parts.at(-1)}`:parts[0]||plural(acts.length,'action');
+    return evLine('official',`${p.rule==='reviewed'?'Read by a reviewer: ':''}${list}${from.length?`, from ${from.length>1?`${from.slice(0,-1).join(', ')} and ${from.at(-1)}`:from[0]}`:''}.`);}
+  if(p.rule==='reviewed')return evLine('official','A reviewer\'s reading of the public record: bills, votes and official actions.');
+  if(p.rule==='no-action')return evLine('official','No bill or vote of theirs on it in the congressional record, while other members acted on it.');
+  if(p.rule==='no-record')return evLine('official','No bill or vote on it from anyone in their chamber in the records read.');
+  return evLine('none','No bill or vote of theirs on it since the promise.');
+}
 // A reviewed check's status: consistent is kept, partial (partly supported) and changed (a changed position) partially
 // kept, contradiction (what they did went against what they said) broken.
 const CHECK_STATUS={consistent:'kept',partial:'partly',compromise:'partly',changed:'partly',contradiction:'broken',unclear:'unclear',outcome:'unclear',pending:'not-tested'};
@@ -1629,10 +1667,12 @@ const checkVerdict=x=>x.vague||x.debate?'not-counted':x.assessment==='contradict
 const PKIND={campaign:'Campaign',office:'In office',check:'Reviewed check',implied:'Implied promise'};
 const pPill=st=>{const [c,i,l]=PSTAT[st]||PSTAT['not-tested'];return `<span class="kw-pill kw-${c}">${i} ${esc(l)}</span>`;};
 const PACT={s:'Sponsored',c:'Cosponsored',y:'Voted Yes',n:'Voted No'};
+// A government site's host name (congress.gov, clerk.house.gov…), or null.
+const govHost=u=>{try{const h=new URL(u).hostname.replace(/^www\./,'');return /\.gov$/.test(h)?h:null;}catch{return null;}};
 function wordItems(s){
   const today=SIX_CTX.today,pledged=new Set((s.statements||[]).filter(x=>x.pledge?.kind==='stock-trading').map(()=>'congress-stock-trading'));
   // A promise on a reviewed pledge's question (stock trading) is left to the reviewed check, as in the grade.
-  const promises=(s.promises||[]).filter(p=>!p.qs.some(([q])=>pledged.has(q))).map(p=>({type:'promise',p,status:promiseStatus(p,today),kind:p.kind,date:p.date}));
+  const promises=(s.promises||[]).filter(p=>!p.qs.some(([q])=>pledged.has(q))).map(p=>({type:'promise',p,status:waitKind(p,promiseStatus(p,today),today),kind:p.kind,date:p.date}));
   const checks=(s.statements||[]).map(x=>({type:'check',x,status:checkVerdict(x),kind:'check',date:String(x.said?.date||'').slice(0,10)}));
   return [...promises,...checks].sort((a,b)=>PORDER.indexOf(a.status)-PORDER.indexOf(b.status)||String(b.date).localeCompare(String(a.date)));
 }
@@ -1656,13 +1696,16 @@ function promiseCard(s,it,meta,open){
   const acts=[...p.acts].sort((a,b)=>b[3].localeCompare(a[3])),shown=4,sideOf=a=>sides.get(a[0]);
   const actsHTML=acts.length?`<details class="kw-acts kw-after"><summary><h6>What ${esc(s.short)} did after the promise (${acts.length})</h6><span class="kw-open" aria-hidden="true"></span></summary>${acts.map((a,i)=>i<shown?pActRow(a,sideOf(a),meta):`<div class="kw-extra" hidden>${pActRow(a,sideOf(a),meta)}</div>`).join('')}${acts.length>shown?`<button type="button" class="qt-more kw-more" data-n="${acts.length}">Show all ${acts.length} →</button>`:''}</details>`:'';
   const before=p.beforeN?`<details class="kw-bg"><summary>Before the promise: ${p.beforeN} action${p.beforeN===1?'':'s'} (background, not counted)</summary>${p.before.map(a=>pActRow(a,sideOf(a),meta)).join('')}${p.beforeN>p.before.length?`<p class="small muted">The latest ${p.before.length} shown.</p>`:''}</details>`:'';
-  const label=PSTAT[it.status]?.[2]||it.status,why=(it.status==='alleged'||it.status==='alleged-review')&&p.status==='no-action'?`No bill or vote on it by ${fmtDate(p.deadline)}, ${GRACE_TEXT} after the promise.`:p.why;
+  const label=PSTAT[it.status]?.[2]||it.status,starts=it.status==='due'?startsOf(p,SIX_CTX.today):null;
+  const why=(it.status==='alleged'||it.status==='alleged-review')&&p.status==='no-action'?`No bill or vote on it by ${fmtDate(p.deadline)}, ${GRACE_TEXT} after the promise.`
+    :starts?`Won in ${+starts.slice(0,4)-1}. Their record is checked from the day they take office, ${fmtDate(starts)}; with no bill or vote of theirs on it by ${fmtDate(addMonthsISO(starts,window.PROMISES?.graceMonths||6))}, it would count as allegedly broken.`:p.why;
+  const pill=it.status==='due'?`<span class="kw-pill kw-n">◷ Not yet due · ${esc(starts?`starts ${fmtDate(starts)}`:fmtDate(p.deadline))}</span>`:pPill(it.status);
   return `<details class="kw-p ${PSTAT[it.status]?.[0]||'t'}" data-status="${it.status}" data-kind="${p.kind}"${open?' open':''}><summary>
-    <div class="kw-ph">${pPill(it.status)}<span class="kw-topic">${esc(cat)}${PKIND[p.kind]?` · ${esc(PKIND[p.kind])}`:''}</span></div>
+    <div class="kw-ph">${pill}<span class="kw-topic">${esc(cat)}${PKIND[p.kind]?` · ${esc(PKIND[p.kind])}`:''}</span></div>
     ${qs.length?`<p class="kw-pos">Filed as: ${qs.map(q=>`<b>${esc(q.sides[sides.get(q.id)])}</b> <span class="muted">on “${esc(q.q)}”</span>`).join('; ')}</p>`:''}
     <p class="kw-q">${issIcon(catId)}“${quote}”</p>${from}
     <p class="kw-meta">${esc(p.where)} · ${esc(fmtDate(p.date))}${p.url?` · <a href="${esc(p.url)}" target="_blank" rel="noopener">source ↗</a>`:''}</p>
-    <p class="kw-why"><b>${esc(label)}.</b> ${esc(why)}${p.reviewed?` <span class="muted small">Reviewed ${esc(fmtDate(p.reviewed))}.</span>`:''}</p></summary>
+    <p class="kw-why"><b>${esc(label)}.</b> ${esc(why)}${p.reviewed?` <span class="muted small">Reviewed ${esc(fmtDate(p.reviewed))}.</span>`:''}</p>${promiseEvidence(p)}</summary>
     <p class="kw-check"><b>Checked against</b> ${qs.map(q=>`“${esc(q.q)}” <span class="muted">(the promise takes the ${esc(q.sides[sides.get(q.id)])} side)</span>`).join('; ')}</p>
     ${actsHTML}${before}</details>`;
 }
@@ -1673,7 +1716,7 @@ function checkCard(s,it,open){
     <div class="kw-ph">${pPill(it.status)}<span class="kw-topic">${esc(x.topic||'')} · ${x.pledge?'Signed pledge':'Reviewed check'}</span></div>
     <p class="kw-q">${issIcon(topicCategory(x.topic))}“${esc(String(x.said?.text||'').replace(/^"|"$/g,''))}”</p>
     <p class="kw-meta">${esc(fmtDate(String(x.said?.date||'').slice(0,10)))}${src(x.said?.src)}</p>
-    <p class="kw-why"><b>${esc(PSTAT[it.status]?.[2]||'')}.</b> ${esc(note)}</p></summary>
+    <p class="kw-why"><b>${esc(PSTAT[it.status]?.[2]||'')}.</b> ${esc(note)}</p>${govHost(x.did?.src?.u)?evLine('official',`A reviewer's reading of ${govHost(x.did.src.u)}.`):''}</summary>
     <div class="kw-acts"><h6>What the record shows</h6><p class="small" style="margin:0">${esc(x.did?.text||'')}</p><p class="kw-meta" style="margin:6px 0 0">${esc(String(x.did?.date||''))}${src(x.did?.src)}</p>${x.record?`<p class="small muted" style="margin:6px 0 0">Context: ${esc(x.record)}${src(x.recordSrc)}</p>`:''}${x.pledge?pledgeBlock(s,x):''}</div></details>`;
 }
 const GRACE_TEXT=`${window.PROMISES?.graceMonths||6} months in office`;
@@ -1706,10 +1749,10 @@ const TRUTH_PILL={'true':['k','✓'],'mostly-true':['k','✓'],'half-true':['pk'
 function claimRow(c){
   const link=(u,t)=>u?` · <a href="${esc(u)}" target="_blank" rel="noopener">${t} ↗</a>`:'';
   if(c.kind==='record')return `<div class="tw-claim" data-k="record"><span class="kw-pill kw-${c.matches?'k':'b'}">${c.matches?'✓ Matches the record':'✕ Doesn\'t match the record'}</span><div><p class="tw-cq">“${esc(c.claim)}”</p>
-    <p class="kw-meta">${[c.where,c.date?fmtDate(c.date):null].filter(Boolean).map(esc).join(' · ')}${link(c.url,'source')}</p><p class="kw-meta">Record: ${esc(c.record?.text||'')}${c.record?.url?` <a href="${esc(c.record.url)}" target="_blank" rel="noopener">↗</a>`:''}${c.note?` · ${esc(c.note)}`:''}</p></div></div>`;
+    <p class="kw-meta">${[c.where,c.date?fmtDate(c.date):null].filter(Boolean).map(esc).join(' · ')}${link(c.url,'source')}</p><p class="kw-meta">Record: ${esc(c.record?.text||'')}${c.record?.url?` <a href="${esc(c.record.url)}" target="_blank" rel="noopener">↗</a>`:''}${c.note?` · ${esc(c.note)}`:''}</p>${evLine('official','Checked against the roll call.')}</div></div>`;
   const [cls,ic]=TRUTH_PILL[c.rating]||['t','–'],label=TRUTH_LABEL[c.rating]||c.label||'';
   return `<div class="tw-claim" data-k="factcheck"><span class="kw-pill kw-${cls}">${ic} ${esc(label)}</span><div><p class="tw-cq">“${esc(c.claim)}”</p>
-    <p class="kw-meta"><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.publisher||'Fact-checker')} ↗</a>${c.date?` · ${esc(fmtDate(c.date))}`:''}${c.label&&String(c.label).toLowerCase().replace(/[!.]+$/,'')!==label.toLowerCase()?` · rated “${esc(c.label)}”`:''}</p></div></div>`;
+    <p class="kw-meta"><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.publisher||'Fact-checker')} ↗</a>${c.date?` · ${esc(fmtDate(c.date))}`:''}${c.label&&String(c.label).toLowerCase().replace(/[!.]+$/,'')!==label.toLowerCase()?` · rated “${esc(c.label)}”`:''}</p>${evLine('independent',`Rated by ${c.publisher||'a fact-checker'}, independent of every campaign.`)}</div></div>`;
 }
 // A breakdown row's list: the first TW_SHOW items, then a "Show all N" button for the rest.
 const TW_SHOW=3;
@@ -1727,8 +1770,12 @@ function paneWord(s,pane){
   // the Works wait.
   let rated=0;for(const tr of s.promiseTrackers||[]){const c=tr.counts||{};for(const [k,v] of [['kept',c.kept],['partly',c.compromise],['broken',c.broken],['not-tested',(c.stalled||0)+(c.inTheWorks||0)]])if(v){n[k]=(n[k]||0)+v;rated+=v;}}
   const total=all.length+rated,bar=PORDER.filter(k=>n[k]).map(k=>`<i class="kw-bar-${PSTAT[k][0]}" style="flex:${n[k]}" title="${esc(PSTAT[k][2])}: ${n[k]}"></i>`).join('');
-  const WM=PART_MEANING.word,TM=PART_MEANING.trust,WAIT=['alleged-review','unclear','no-action','not-tested','not-counted'],nw=WAIT.reduce((tt,k)=>tt+(n[k]||0),0);
+  const WM=PART_MEANING.word,TM=PART_MEANING.trust,WAIT=['alleged-review','unclear','due','second-bill','nothing-yet','reviewed-wait','out','no-action','not-tested','not-counted'],nw=WAIT.reduce((tt,k)=>tt+(n[k]||0),0);
   const nP=k=>`${n[k]||0} <small>${(n[k]||0)===1?'promise':'promises'}</small>`;
+  // Possible promises not looked at yet (since Dec. 8, 2026): found in their statements, waiting for a first review, so
+  // not listed or counted. Unknown is not none: the list says it isn't complete.
+  const wr=window.PROMISES?.waitingReview?.[s.id]||0,who=esc(s.short||s.name);
+  const unread=wr?`<div class="tw-unread"><b>Not looked at yet: ${wr} more.</b> Possible promises found in ${who}'s statements are waiting for a first review. They aren't listed or counted until then, so this list isn't complete.</div>`:'';
   // Each verdict's row lists its own promises, as full cards (since Dec. 2, 2026; the long list under the breakdown is
   // gone): the first TW_SHOW, then "Show all N". The cards are drawn once the bills' titles load (qMeta).
   const pList=k=>`<div class="tw-plist" data-st="${k}"><p class="small muted">Loading the promises…</p></div>`;
@@ -1736,9 +1783,9 @@ function paneWord(s,pane){
     body:v?`<p class="tw-rule"><b>${esc(v[1])} each.</b> ${esc(v[2].replace('GRACE',`${window.PROMISES?.graceMonths||6} months or more in office`))}</p>${n[k]?pList(k):`<p class="small muted">${esc(v[3])}</p><p class="small muted tw-none">None for ${esc(s.short||s.name)}.</p>`}`:''};};
   const kwGrid=partRows([vRow('kept','Kept','pos'),vRow('partly','Partially kept','warnc'),vRow('broken','Broken','neg'),vRow('alleged','Allegedly broken','neg'),
     {label:'Not counted yet',tip:WM.waiting,value:`${nw} <small>${nw===1?'promise':'promises'}</small>`,cls:'muted',
-      body:`<p class="small muted tw-rule">Waiting on a reviewer, no action or test yet, or too vague to check. None of these count until the record settles them.</p>${WAIT.filter(k=>n[k]).map(k=>`<h6 class="tw-group">${esc(PSTAT[k][2].replace(/ · needs review/,''))} <span>${n[k]}</span></h6>${pList(k)}`).join('')||'<p class="small muted tw-none">None.</p>'}`}]);
-  const promisesBody=total?`<p class="small" style="margin:0 0 6px">${items.length?`${items.length} stated promise${items.length===1?'':'s'} and reviewed check${items.length===1?'':'s'}`:''}${implied.length?`${items.length?'; ':''}${implied.length} implied promise${implied.length===1?'':'s'}`:''}${rated?`${items.length||implied.length?'; ':''}${rated} promises rated by PolitiFact`:''}${p.clear?`; ${p.clear} decided`:''}.</p><div class="kw-bar" aria-hidden="true">${bar}</div>${kwGrid}`
-    :`<p class="small muted" style="margin:0">No promises found yet: their campaign sites, posts and statements are read for "I will…" commitments.</p>`;
+      body:`<p class="small muted tw-rule">None of these count yet. Each says what it's waiting for: a deadline that hasn't come, a second bill, something to vote on, or a reviewer.</p>${unread}${WAIT.filter(k=>n[k]).map(k=>`<h6 class="tw-group">${esc(PSTAT[k][2].replace(/ · needs review/,''))} <span>${n[k]}</span></h6>${pList(k)}`).join('')||'<p class="small muted tw-none">None.</p>'}`}]);
+  const promisesBody=total?`<p class="small" style="margin:0 0 6px">${items.length?`${items.length} stated promise${items.length===1?'':'s'} and reviewed check${items.length===1?'':'s'}`:''}${implied.length?`${items.length?'; ':''}${implied.length} implied promise${implied.length===1?'':'s'}`:''}${rated?`${items.length||implied.length?'; ':''}${rated} promises rated by PolitiFact`:''}${p.clear?`; ${p.clear} decided`:''}.</p><div class="kw-bar" aria-hidden="true">${bar}</div><p class="small muted tw-evkey">Each verdict shows the evidence behind it: <span class="ev ev-off"><i aria-hidden="true"></i>Official records</span> (votes, bills and official actions) or <span class="ev ev-none"><i aria-hidden="true"></i>None yet</span>.</p>${kwGrid}`
+    :`<p class="small muted" style="margin:0">No promises found yet: their campaign sites, posts and statements are read for "I will…" commitments.</p>${unread}`;
   const TK=Object.keys(TRUTH_POINTS),PTS=['1 point','¾ point','½ point','¼ point','0 points'];
   // Each rating's row lists its own claims, the same way.
   const claims=window.TRUTH?.people?.[s.id]?.claims||[],cList=arr=>arr.length?twList(arr.map(claimRow)):`<p class="small muted tw-none">None for ${esc(s.short||s.name)}.</p>`;
@@ -1747,7 +1794,7 @@ function paneWord(s,pane){
     {label:'Claims about how they voted',value:`${t.ownMatch} <small>of ${t.own} match</small>`,cls:t.own?(t.ownMatch===t.own?'pos':'warnc'):'muted',
       body:`<p class="small tw-rule">What they say about how they voted on a bill they name ("I voted for…", "I voted against…"), checked against the roll calls. A match is 1 point, a mismatch 0. Only vote claims count: "I introduced…" or "I cosponsored…" is nearly always true, so it would only pad the score. The same claim on several pages counts once.</p>${cList(claims.filter(c=>c.kind==='record'))}`}]);
   // a part's number with its weight; below the minimum for a grade (since Dec. 3, 2026), marked provisional
-  const wt=k=>`<small>× ${Math.round(x.weights[k]*100)}%</small>`,partVal=(v,have,need,k,firm=true)=>v==null?`<span class="muted">${have} of ${need}</span> ${wt(k)}`:`${pct1(v)} ${firm?'':'<small class="muted">provisional</small> '}${wt(k)}`;
+  const wt=k=>`<small>× ${Math.round(x.weights[k]*100)}%</small>`,partVal=(v,have,need,k,firm=true)=>v==null?`<span class="muted">${have} of ${need}</span> ${wt(k)}`:`${pct1(v)} ${firm?'':provQ('provisional',provisionalPartExplain(k,{clear:p.clear,n:t.n,factChecked:t.factChecked}),{tag:'small',cls:'muted'})+' '}${wt(k)}`;
   const breakdown=partRows([
     {label:'Campaign Promises Kept',tip:TM.promises,value:partVal(p.pct,p.clear,TRUSTWORTHY.firm.promises,'promises',p.firm),cls:p.pct==null?'muted':`gr-${gradeKey(p.pct)}`,body:promisesBody},
     {label:'Truthful Statements',tip:TM.truth,value:t.pct==null&&t.n>=TRUSTWORTHY.minClaims?`<span class="muted">needs a fact-check</span> ${wt('truth')}`:partVal(t.pct,t.n,TRUSTWORTHY.firm.claims,'truth',t.firm),cls:t.pct==null?'muted':`gr-${gradeKey(t.pct)}`,
@@ -1766,6 +1813,7 @@ function paneWord(s,pane){
     :`<p class="small">${on[0][0]} counts in full: ${pct1(on[0][1])}.${pvNote||` ${on[0][2]==='promises'?`Truthful Statements needs ${TRUTH_RULE} (${t.n} so far, ${t.factChecked} fact-checked).`:`Campaign Promises Kept needs ${PROMISE_RULE} (${p.clear} so far).`}`}</p>`;
   const impliedSec=`<section class="tw-imp" id="w-implied"><h4 class="st-sub">Implied promises</h4><p class="small tw-lede">A position they ran on and were backed for, without an “I will…” sentence. It counts the same as a stated promise, but only when a reviewer finds all three parts, each with sources: the backing they had (the signal), the deciding action against it (the break), and their backers treating it as a broken commitment (the reaction).</p>${implied.length?implied.map(it=>impliedCard(it)).join(''):`<p class="small muted">None for ${esc(s.short||s.name)}.</p>${impliedCard({status:'broken'},true)}`}</section>`;
   pane.innerHTML=stFrame(s,'word',{
+    under:topIssuesCard(s.id,window.TOP_ISSUES,Object.fromEntries((QUESTIONS.categories||[]).map(c=>[c.id,c.name]))),
     res:x,breakdown,formula:'Trustworthy = 70% × Campaign Promises Kept + 30% × Truthful Statements',breakdownNote:'Two parts: the promises they make, and whether what they say is true.',
     sources:[s.basic?'<b>Promises:</b> their own words on the Senate or House floor (the Congressional Record) and their campaign websites (archived copies, dated), each tagged by hand to the question it\'s about.':'<b>Promises:</b> campaign websites (archived copies, dated), campaign posts, speeches, press releases and signed pledges.','<b>Checked against:</b> roll-call votes, and the bills and amendments they sponsored or cosponsored.','<b>Implied promises:</b> the backing they had on an issue (group ratings, endorsements, money from that side) and their own words, the deciding action against it, and their backers\' public reaction, each with a source and approved by a reviewer.','<b>Truthful Statements:</b> published fact-checks (Google\'s Fact Check Tools), only from fact-checkers whose terms allow showing their ratings; and what they say about how they voted, checked by a reviewer against the roll calls (Voteview).','<b>Money pledges:</b> FEC filings.',s.office?'<b>A president:</b> PolitiFact\'s promise tracker.':null].filter(Boolean),
     needs:x.needs,
@@ -1891,7 +1939,7 @@ function unboughtBreakdown(x){
   // (No corporate PAC money and No lobby money as one badge, since Nov. 28, 2026: its halves under it, +5 each as before)
   const badge=g=>`<li class="${g.status} st-badge"><span aria-hidden="true">${mark(g.status)}</span><span><b>${esc(g.label)}</b> ${g.status==='yes'?spct1(g.points):g.status==='waiting'?'<span class="muted">waiting</span>':`${g.points?spct1(g.points):'<span class="muted">+0.0%</span>'} <span class="muted">of ${spct1(g.max).replace(/^\+/,'')}</span>`}<ul class="st-items st-sub">${g.parts.map(line).join('')}</ul></span></li>`;
   const items=p=>p.items?`<ul class="st-items">${bonusBadges(p.items).map(b=>b.parts?badge(b):line(b)).join('')}</ul>`:`<div class="small muted">${esc(p.note||'')}</div>`;
-  return `<div class="st2-parts">${x.parts.map(p=>`<details class="st2-part"><summary><span class="st2-part-n">${esc(p.label)}${UNBOUGHT_MEANING[p.key]?`<span class="st2-tip" aria-hidden="true">${partDef(p.key)}</span>`:''}</span>${UNBOUGHT_MEANING[p.key]?`<span class="sr-only">: ${esc(UNBOUGHT_MEANING[p.key].join(' '))}</span>`:''}<b class="st2-pts ${p.points==null?'muted':p.points<0?'neg':p.points>0?'pos':''}">${ptsText(p.points)}${p.floor?' <small>so far</small>':''}</b><span class="st2-chev" aria-hidden="true"></span></summary><div class="st2-part-b">${UNBOUGHT_MEANING[p.key]?`<p class="st2-def-touch" aria-hidden="true">${partDef(p.key)}</p>`:''}${items(p)}</div></details>`).join('')}</div>`;
+  return `<div class="st2-parts">${x.parts.map(p=>`<details class="st2-part"><summary><span class="st2-part-n">${esc(p.label)}${UNBOUGHT_MEANING[p.key]?`<span class="st2-tip" aria-hidden="true">${partDef(p.key)}</span>`:''}</span>${UNBOUGHT_MEANING[p.key]?`<span class="sr-only">: ${esc(UNBOUGHT_MEANING[p.key].join(' '))}</span>`:''}<b class="st2-pts ${p.points==null?'muted':p.points<0?'neg':p.points>0?'pos':''}">${ptsText(p.points)}${p.floor?` <small>${esc(p.floorText||'so far')}</small>`:''}</b><span class="st2-chev" aria-hidden="true"></span></summary><div class="st2-part-b">${UNBOUGHT_MEANING[p.key]?`<p class="st2-def-touch" aria-hidden="true">${partDef(p.key)}</p>`:''}${items(p)}</div></details>`).join('')}</div>`;
 }
 // "How it's calculated" for Big Money Independence, laid out as IntegrityIndex.us lays out its method: the formula, what goes in, the
 // weights for the House and the Senate, the curves, the bonuses, notes, this person's own numbers, and the sources.
@@ -2038,7 +2086,7 @@ function holdingsEvidence(s,d,x){
   const nw=d?.netWorth,held=x?.held,tr=x?.traded;
   const stocks=(nw?.assets||[]).filter(a=>assetKind(a)==='stock');
   return `<section class="st-sec" id="u-holdings"><h4 class="st-sub">Stocks held and trades</h4>
-    <p class="small">${held?.blindTrust?'Their holdings are in a qualified blind trust, so there is no stock penalty.':held?.value!=null?`Their ${nw?.year||'latest'} annual report lists ${held.count} individual stock${held.count===1?'':'s'} or option${held.count===1?'':'s'} worth ${fmtFull(Math.round(held.value))} (the middle of each range).${nw?.url?` <a href="${esc(nw.url)}" target="_blank" rel="noopener">Report ↗</a>`:''}`:esc(held?.why||'Their annual financial disclosure hasn\'t been read yet.')}</p>
+    <p class="small">${held?.blindTrust?'Their holdings are in a qualified blind trust, so there is no stock penalty.':held?.value!=null?`Their ${nw?.year||'latest'} annual report lists ${held.count} individual stock${held.count===1?'':'s'} or option${held.count===1?'':'s'} worth ${held.atLeast?'at least ':''}${fmtFull(Math.round(held.value))} (the middle of each range${held.atLeast?`; ${held.open.length===1?'one is':`${held.open.length} are`} listed only as "${esc(String(held.open[0].value).replace(/\s+and held independently.*$/i,''))}" and counted at the bottom of that range`:''}).${nw?.url?` <a href="${esc(nw.url)}" target="_blank" rel="noopener">Report ↗</a>`:''}`:esc(held?.why||'Their annual financial disclosure hasn\'t been read yet.')}</p>
     ${topStocks(stocks,nw)}${assetTable(nw)}
     <p class="small">${tr?.count!=null?`${tr.count} trade${tr.count===1?'':'s'} in the campaign's reporting period, worth ${fmtFull(Math.round(tr.value))} in all (the middle of each range).`:esc(tr?.why||'Their stock trade reports haven\'t been read yet.')} The full list of their trades, with filing dates and conflict checks, is on the <a href="#${s.id}-aboveboard">Ethics Record</a> tab.</p></section>`;
 }
@@ -2101,7 +2149,7 @@ function unboughtCycles(s,inputs,d){
   const current=curCycle(s),past=Object.keys(unboughtPast(s,d).camp).map(Number).filter(c=>c<current);
   return [...new Set(past)].sort((a,b)=>a-b).concat(current).map(cy=>{
     const x=unboughtFor(s,inputs,d,cy===current?'this':`cycle:${cy}`),pv=x.pct==null&&x.provisional?.pct!=null?x.provisional.pct:null,pct=x.pct??pv;
-    return {cycle:cy,pct,grade:pct==null?null:gradeKey(pct),mark:pct==null?null:gradeMark(pct),provisional:pv!=null,why:x.why||null};});
+    return {cycle:cy,pct,grade:pct==null?null:gradeKey(pct),mark:pct==null?null:gradeMark(pct),provisional:pv!=null,explain:pv!=null?provisionalExplain('unbought',x.provisional):null,why:x.why||null};});
 }
 // The panel under the score card: the chart, the cycles in the period picked on a lighter band, and a table view.
 function unboughtTrendHTML(s,d,pts,period){
@@ -2114,7 +2162,7 @@ function unboughtTrendHTML(s,d,pts,period){
   return `${head}<p class="small muted">Stocks held are from the latest annual report in every cycle.${change}</p>
     <div class="cx-plot" id="u-trend-plot"></div>
     <p class="small muted sc-key"><span class="sc-ki"><span class="sc-k sc-sel-k"></span>In the period picked above</span><span class="sc-ki"><span class="sc-k sc-none-k"></span>Not graded yet</span><span class="sc-ki">Tap a cycle to show it</span></p>
-    ${tableView(['Cycle','Score','Grade'],[...pts].reverse().map(p=>[`${p.cycle-1}–${p.cycle}`,p.pct==null?'—':pct1(p.pct),p.pct==null?esc(p.why?`Not graded yet: ${p.why}`:'Not graded yet'):p.provisional?'Provisional':`<b class="gr-${p.grade}">${p.mark}</b>`]))}</section>`;
+    ${tableView(['Cycle','Score','Grade'],[...pts].reverse().map(p=>[`${p.cycle-1}–${p.cycle}`,p.pct==null?'—':pct1(p.pct),p.pct==null?esc(p.why?`Not graded yet: ${p.why}`:'Not graded yet'):p.provisional?provQ('Provisional',p.explain):`<b class="gr-${p.grade}">${p.mark}</b>`]))}</section>`;
 }
 function unboughtPeriodBar(s,d){
   const current=curCycle(s),past=Object.keys(unboughtPast(s,d).camp).map(Number);
@@ -2400,7 +2448,7 @@ function paneUnbought(s,pane){
     evidence:`${s.office?'':moneyMapBlock(s,{...mm,v2:true,withBundled:false,under:'<div id="u-states-slot"></div>'})}${s.office?'':'<div id="u-trackers"></div>'}<div id="u-fec"></div>${s.office?'':wealthTimelineHTML(s,undefined,null)}${holdingsEvidence(s,d,x)}${pledgesEvidence(s,inputs.pledges)}`,
     shown:`<div id="u-finance"></div><div id="u-connections"></div>`,
     calc:unboughtCalc(s,x),
-    assumptions:['PAC Money by Type: at most 30 points (their page says it is capped but gives no number).','Bundled Donations (the formula\'s Earmark Penalty): at most 30 points, the same as PAC Money by Type (their page gives no cap).','Not in Congress (a candidate or a member-elect): no stock trade reports are filed, so Stock Trading is 0 and the grade needs only their candidate financial report.','Shown at most 100% (their final score has no upper cap; a grade here is a percentage).','Donor score: 0 to 16 for the House, 0 to 14 for the Senate.','Share from PACs uses a 20% midpoint.','Stocks: the total of the middle of each individual stock\'s value range on their latest annual report ("avg_value" on their page is read as that total). Funds, bonds, property and cash are left out; a qualified blind trust removes the penalty.','Trade value: their published maximum (0.00001) is copied as published, so trade value barely counts. Trades are those in the campaign\'s reporting period.','The itemized PAC lines read so far give each PAC type\'s share, applied to the FEC\'s PAC total for the period.','When the FEC\'s gift-size split isn\'t read for the period, itemized gifts count at the not-yet-sorted rate, as their formula scores gifts the FEC hasn\'t sorted.','A broken pledge earns no point; a cosponsored bill still can. This is our one deliberate difference from their page.','Joint fundraising: the money a joint fundraising committee passed on is credited to the people who gave it, by the size of each one\'s share on the FEC\'s memo entries; the part no entry lists is shares of $200 or less, counted as small gifts. Committees\' shares and other transfers stay at the joint fundraising weight.','Earlier periods add up each cycle\'s totals, gift sizes, PAC lines (each cycle\'s PAC shares applied to that cycle\'s PAC total), earmarks and joint fundraising; trades count over the whole span; stocks held are from the latest annual report.','PAC money in reports the FEC hasn\'t processed yet is shown with a * and counts once it\'s processed.','Disclosures are read automatically from the official reports; paper filings and open-ended values wait.'],
+    assumptions:['PAC Money by Type: at most 30 points (their page says it is capped but gives no number).','Bundled Donations (the formula\'s Earmark Penalty): at most 30 points, the same as PAC Money by Type (their page gives no cap).','Not in Congress (a candidate or a member-elect): no stock trade reports are filed, so Stock Trading is 0 and the grade needs only their candidate financial report.','Shown at most 100% (their final score has no upper cap; a grade here is a percentage).','Donor score: 0 to 16 for the House, 0 to 14 for the Senate.','Share from PACs uses a 20% midpoint.','Stocks: the total of the middle of each individual stock\'s value range on their latest annual report ("avg_value" on their page is read as that total). Funds, bonds, property and cash are left out; a qualified blind trust removes the penalty.','Trade value: their published maximum (0.00001) is copied as published, so trade value barely counts. Trades are those in the campaign\'s reporting period.','The itemized PAC lines read so far give each PAC type\'s share, applied to the FEC\'s PAC total for the period.','When the FEC\'s gift-size split isn\'t read for the period, itemized gifts count at the not-yet-sorted rate, as their formula scores gifts the FEC hasn\'t sorted.','A broken pledge earns no point; a cosponsored bill still can. This is our one deliberate difference from their page.','Joint fundraising: the money a joint fundraising committee passed on is credited to the people who gave it, by the size of each one\'s share on the FEC\'s memo entries; the part no entry lists is shares of $200 or less, counted as small gifts. Committees\' shares and other transfers stay at the joint fundraising weight.','Earlier periods add up each cycle\'s totals, gift sizes, PAC lines (each cycle\'s PAC shares applied to that cycle\'s PAC total), earmarks and joint fundraising; trades count over the whole span; stocks held are from the latest annual report.','PAC money in reports the FEC hasn\'t processed yet is shown with a * and counts once it\'s processed.','Disclosures are read automatically from the official reports; paper filings are left out and noted. An open-ended stock value ("Over $1,000,000") counts at the bottom of its range; the grade is then a maximum, shown as "at most", and is given only when the full Stocks Owned penalty would leave the letter the same (otherwise it is provisional).'],
     method:'unbought'});
   const first=s.office?unbought(s):unbought(s,{...inputs});
   pane.innerHTML=draw(s.office?first:{...first,pct:null,why:null,loading:'the FEC gift sizes and their financial disclosure'},null);
@@ -2617,16 +2665,16 @@ function fillProfileTiles(s){
 function fillSixTile(tile,x){
   const g=x?.pct==null?null:gradeKey(x.pct);
   tile.querySelector('.hc-gv').innerHTML=g?`<b class="gr-${g}">${gradeMark(x.pct)}</b><span>${pct1(x.pct)}</span>`:'<span class="hc-ng">Not graded yet</span>';
-  tile.querySelector('.hc-gd').textContent=g?'':(x?.why||'');
+  tile.querySelector('.hc-gd').textContent=g?(x.atMost?`At most ${pct1(x.pct)}, at least ${pct1(x.range.low)}: a stock's value is open-ended`:''):(x?.why||'');
 }
 // only: which tiles, in order (the home cards split them into the money scores and the others); all six when not given.
 const MONEY_SCORES=['unbought','aboveboard','peoplefirst'],OTHER_SCORES=['ideology','word','showsup'];
 function sixTiles(s,links,only){
   const x=sixOf(s),h=k=>links?`#${s.id}-${k}`:'',i=x.ideology;
   const tip=k=>SIX_BY[k].q;
-  const ideo=`<${links?'a':'div'} class="hc-gt hc-ideo-t"${links?` href="${h('ideology')}"`:''} title="${esc(tip('ideology'))}"><div class="hc-gl">Ideology</div><div class="hc-gv">${i.lean!=null?`<b class="lean"${leanStyle(i.lean)}>${signed(i.lean)}</b><span>${esc(i.label)}</span>`:i.provisional?`<b class="hc-prov">Provisional</b><span>${signed(i.provisional.lean)}</span>`:'<span class="hc-ng">Not placed yet</span>'}</div><div class="hc-gd">${i.lean==null?esc(i.provisional?`${i.provisional.questions} questions, ${i.provisional.categories} categories with 2 or more`:i.why):`${i.questions} questions${i.dw!=null?` · DW-NOMINATE ${signed(i.dw)}`:''}`}</div></${links?'a':'div'}>`;
+  const ideo=`<${links?'a':'div'} class="hc-gt hc-ideo-t"${links?` href="${h('ideology')}"`:''} title="${esc(tip('ideology'))}"><div class="hc-gl">Ideology</div><div class="hc-gv">${i.lean!=null?`<b class="lean"${leanStyle(i.lean)}>${signed(i.lean)}</b><span>${esc(i.label)}</span>`:i.provisional?`${provQ('Provisional',provisionalExplain('ideology',i.provisional),{tag:'b',cls:'hc-prov'})}<span>${signed(i.provisional.lean)}</span>`:'<span class="hc-ng">Not placed yet</span>'}</div><div class="hc-gd">${i.lean==null?esc(i.provisional?`${i.provisional.questions} questions, ${i.provisional.categories} categories with 2 or more`:i.why):`${i.questions} questions${i.dw!=null?` · DW-NOMINATE ${signed(i.dw)}`:''}`}</div></${links?'a':'div'}>`;
   const tile=(k,res,detail,empty='Not graded yet')=>{const t=links?'a':'div',g=res?.pct==null?null:gradeKey(res.pct),pv=!g&&res?.provisional;
-    return `<${t} class="hc-gt" data-six-tile="${k}"${links?` href="${h(k)}"`:''} title="${esc(tip(k))}"><div class="hc-gl">${esc(SIX_BY[k].name)}</div><div class="hc-gv">${g?`<b class="gr-${g}">${gradeMark(res.pct)}</b><span>${pct1(res.pct)}</span>`:pv?`<b class="hc-prov">Provisional</b><span>${pct1(pv.pct)}</span>`:`<span class="hc-ng">${esc(empty)}</span>`}</div><div class="hc-gd">${g?esc(detail||''):pv?esc(`Only ${pv.n} scored action${pv.n===1?'':'s'} on ${pv.bills} bill${pv.bills===1?'':'s'}; a grade needs ${PEOPLE_FIRST.firm.actions} on ${PEOPLE_FIRST.firm.bills} bills`):esc(res?.why||detail||'')}</div></${t}>`;};
+    return `<${t} class="hc-gt" data-six-tile="${k}"${links?` href="${h(k)}"`:''} title="${esc(tip(k))}"><div class="hc-gl">${esc(SIX_BY[k].name)}</div><div class="hc-gv">${g?`<b class="gr-${g}">${gradeMark(res.pct)}</b><span>${pct1(res.pct)}</span>`:pv?`${provQ('Provisional',provisionalExplain(k,pv),{tag:'b',cls:'hc-prov'})}<span>${pct1(pv.pct)}</span>`:`<span class="hc-ng">${esc(empty)}</span>`}</div><div class="hc-gd">${g?esc(res.atMost?`At most ${pct1(res.pct)}, at least ${pct1(res.range.low)}: a stock's value is open-ended`:detail||''):pv?esc(provisionalDetail(k,pv)):esc(res?.why||detail||'')}</div></${t}>`;};
   const w=x.word.score,u=x.showsup,pf=x.peoplefirst;
   const T={ideology:()=>ideo,word:()=>tile('word',x.word,`${w.clear} promise${w.clear===1?'':'s'} decided`),showsup:()=>tile('showsup',u,`${u.parts[0].note||''}${u.basis==='attendance'?' · attendance only':''}`),
     unbought:()=>s.office?tile('unbought',unbought(s),''):tile('unbought',{pct:null,why:'Reading their disclosure…'},'','Loading'),
@@ -2648,7 +2696,7 @@ function wealthTiles(s,w){
     :na(wait,'Net worth',member?'from their annual financial disclosure':'from their candidate financial report, once read');
   const stocks=president?na('On profile','Stocks owned','from OGE reports, on the profile')
     :st?.blindTrust?`<div class="hc-mt"><div class="hc-gl">Stocks owned</div><b>Blind trust</b><small>a qualified blind trust holds them${st.year?` · ${esc(st.year)} report`:''}</small></div>`
-    :st&&st.value!=null?`<div class="hc-mt"><div class="hc-gl">Stocks owned</div><b>${m1(st.value)}</b><small>${st.count?`in ${st.count} compan${st.count===1?'y':'ies'}`:'no individual stocks'}${st.year?` · ${esc(st.year)} annual report`:''}</small></div>`
+    :st&&st.value!=null?`<div class="hc-mt"><div class="hc-gl">Stocks owned</div><b>${st.atLeast?'At least ':''}${m1(st.value)}</b><small>${st.count?`in ${st.count} compan${st.count===1?'y':'ies'}`:'no individual stocks'}${st.year?` · ${esc(st.year)} annual report`:''}</small></div>`
     :st?na('Can\'t total','Stocks owned',/open-ended/.test(st.why||'')?'a stock on their report has an open-ended value':'their report can\'t be read for this'):na(wait,'Stocks owned',member?'from their annual financial disclosure':'from their candidate financial report, once read');
   const trades=president?na('On profile','Stock trades','from OGE reports, on the profile')
     :!member?na('Not covered','Stock trades','trade reports cover members of Congress')
@@ -3148,15 +3196,6 @@ const BASIC_LIVE={promises:['crec-day','hearings','statements','factcheck','news
   ethics:['netWorth','trades','legal'],pvp:['donorOrgs'],finance:['campaign','campaign-history','donor-sizes','pac','outside','donorOrgs','outside-groups']};
 const BASIC_INTRO='These update on their own from official sources. Nothing here has been reviewed yet, so none of it counts toward a grade.';
 function renderBasic(s,tab,focus){renderProfile(s,tab,focus);}
-// A member-elect's state legislative service (from their Wikipedia article; since Nov. 19, 2026), in the record on the
-// Ideology tab: the chambers and years. Their state bills and votes, from Open States and LegiScan, are in Latest
-// official records below it.
-function stateServiceBlock(s){
-  if(!s.elect||!(s.stateLeg||[]).length)return '';
-  return `<section class="recsec state" id="state-service"><div class="kicker">State legislature · not a congressional record</div><h3 style="margin-top:4px">State legislative service</h3>
-    <ul class="list small" style="margin:6px 0 10px">${s.stateLeg.map(e=>`<li>${esc(e)}</li>`).join('')}</ul>
-    <p class="small muted">${s.stateLegSrc?`<a href="${esc(s.stateLegSrc.u)}" target="_blank" rel="noopener">${esc(s.stateLegSrc.t)} ↗</a>. `:''}${(s.stateLegYears||[])[1]<2010?`Open States and LegiScan cover state legislatures from about 2010, after ${esc(s.short)}'s service, so they list none of it.`:`${esc(s.short)}'s state bills and recorded votes are under State legislative record below, from Open States and LegiScan. They aren't reviewed, so they don't count toward a grade.`}</p></section>`;
-}
 // The score tabs a basic profile shows in the full design: all of them, filled from the official records it has.
 const BASIC_FULL=new Set(Object.keys(SIX_BY));
 function paneBasicContent(s,view,pane){
@@ -3676,54 +3715,82 @@ function senateVoteList(s){
   return `<h3 style="margin-top:26px">Key U.S. Senate votes</h3><p class="small muted" style="margin:4px 0 8px">The same ${V.length} roll calls shown for the other senators, each linked to the official tally. ${esc(s.short)} cast ${n} of them${V.length>n?`; "Not in office" marks votes cast when ${esc(s.short)} was not a senator`:''}.</p>
   <div>${V.slice().sort((x,y)=>y.date.localeCompare(x.date)).map(v=>{const p=v.pos[s.id]||'—';return `<div class="vote"><div class="d">${v.date}</div><div><div class="t"><a href="${voteUrl(v)}" target="_blank" rel="noopener">${esc(v.short)}</a></div><div class="s">${esc(v.issue)} · ${esc(v.result)}</div><div class="s muted">${esc(v.area)}</div></div><div class="pos"><span class="chip ${posClass(p)}">${esc(p)}</span></div></div>`}).join('')}</div>`;
 }
-function stateRecordBlock(s){
-  const r=s.stateRecord;
-  if(!r){
-    if(s.recordType==='state_legislator')return '';
-    return '';
-  }
-  const kindN={vote:'Recorded vote',authored:'Bill authored',sponsored:'Bill sponsored',cosponsored:'Co-sponsored',leadership:'Leadership post'};
-  return `<section class="recsec state">
-    <div class="kicker">State legislative record · not a congressional record</div>
-    <h3 style="margin-top:4px">State legislative record</h3>
-    <ul class="list small" style="margin:6px 0 10px">${r.service.map(x=>`<li><b>${esc(x.chamber)}</b>${x.district?`, District ${esc(x.district)}`:''}, ${esc(x.start)}–${esc(x.end)}${x.roles?` (${esc(x.roles)})`:''} ${x.src?`<a href="${esc(x.src.u)}" target="_blank" rel="noopener">source ↗</a>`:''}</li>`).join('')}</ul>
-    ${r.stateIdeology?`<p class="small" style="margin:0 0 10px"><b>Published ranking:</b> ${esc(r.stateIdeology.text)} <a href="${esc(r.stateIdeology.src.u)}" target="_blank" rel="noopener">${esc(r.stateIdeology.src.t)} ↗</a> <span class="muted">(state-legislature ranking; not comparable with congressional scores)</span></p>`:''}
-    ${r.items.length?r.items.map(it=>`<div class="vote"><div class="d">${esc(it.date||'')}</div><div><div class="t">${esc(it.title)}</div><div class="s">${esc(it.summary||'')}</div>${it.result?`<div class="s"><b>Result:</b> ${esc(it.result)}</div>`:''}<div class="s muted">${esc(kindN[it.kind]||it.kind)}${it.session?' · '+esc(it.session):''} · ${esc(it.area||'')}${it.areaWhy?` <span class="term" tabindex="0" data-tip="Why this policy area: ${esc(it.areaWhy)}">why this area?</span>`:''}${it.src?` · <a href="${esc(it.src.u)}" target="_blank" rel="noopener">${esc(it.src.t)} ↗</a>`:''}</div></div><div class="pos"><span class="chip ${posClass(it.position)}">${esc(it.position||'')}</span></div></div>`).join(''):`<div class="note">No recorded votes or bills from this service could be sourced for this release.</div>`}
-    ${r.searched?`<p class="small muted" style="margin-top:8px"><b>What was searched:</b> ${esc(r.searched)}</p>`:''}
-  </section>`;
-}
-// A state legislator's bills and votes from the saved copy (public/state-records/<id>.json, npm run state:acts, since
-// Dec. 2, 2026), so they show without the live refresh: the bills they sponsored or cosponsored, newest first, with the
-// votes that decided each and the issue questions it counts toward in Ideology; filters, and 10 at a time.
+// The "Before Congress" state legislative record (since Dec. 6, 2026; the saved bills since Dec. 2): where and when they
+// served, the reviewed highlights with their own votes on those bills, the bills they were listed as a sponsor on that
+// reached a floor vote (Rule 1, public/state-record.js), their votes on the bills that count in Ideology, and every bill,
+// with filters, 10 at a time. Someone whose bills haven't been read shows "Waiting", never a clean record. Never graded.
 const SB_SHOW=10;
-const hasStateRecord=s=>!s.stateRecord&&!!((s.stateLeg||[]).length||s.recordType==='state_legislator');
+const stateSvc=s=>window.STATE_SERVICE?.people?.[s.id]||null;
+const hasStateRecord=s=>!!(s.stateRecord||(s.stateLeg||[]).length||s.recordType==='state_legislator'||stateSvc(s));
+// [first, last] year of their state service, from the reviewed record, the members-elect build or Wikidata.
+function stateYears(s){
+  const sv=s.stateRecord?.service||[],ys=sv.flatMap(x=>[Number(x.start),Number(x.end)||null]).filter(Boolean);
+  if(ys.length)return [Math.min(...ys),Math.max(...ys)];
+  if(s.stateLegYears?.[1])return s.stateLegYears;
+  const w=stateSvc(s);return w?.from&&w?.to?[w.from,w.to]:null;
+}
+function stateServiceLines(s){
+  const w=stateSvc(s);
+  if(s.stateRecord?.service?.length)return `<ul class="list small" style="margin:6px 0 10px">${s.stateRecord.service.map(x=>`<li><b>${esc(x.chamber)}</b>${x.district?`, District ${esc(x.district)}`:''}, ${esc(x.start)}–${esc(x.end)}${x.roles?` (${esc(x.roles)})`:''} ${x.src?`<a href="${esc(x.src.u)}" target="_blank" rel="noopener">source ↗</a>`:''}</li>`).join('')}</ul>`;
+  if((s.stateLeg||[]).length&&Array.isArray(s.stateLeg))return `<ul class="list small" style="margin:6px 0 10px">${s.stateLeg.map(e=>`<li>${esc(e)}</li>`).join('')}</ul>${s.stateLegSrc?`<p class="small muted" style="margin:-4px 0 10px"><a href="${esc(s.stateLegSrc.u)}" target="_blank" rel="noopener">${esc(s.stateLegSrc.t)} ↗</a></p>`:''}`;
+  if(w)return `<ul class="list small" style="margin:6px 0 10px"><li><b>${esc(w.chambers.join(' and '))}</b>${w.from?`, ${w.from}${w.to&&w.to!==w.from?`–${w.to}`:''}`:', years not recorded'} <a href="${esc(w.src.u)}" target="_blank" rel="noopener">${esc(w.src.t)} ↗</a></li></ul>`;
+  return '';
+}
+const SB_ROLE={sponsor:'Listed sponsor',cosponsor:'Cosponsored'};
+const sbVotes=b=>(b?.v||[]).map(([d,o,m])=>`<div class="s"><span class="sb-${o==='yes'?'y':'n'}">Voted ${esc(o)}</span>${m?` on ${esc(m)}`:''}${d?` · ${esc(fmtDate(d))}`:''}</div>`).join('');
+// A reviewed item, with the matching saved bill's role, link and their votes on it when the record has them.
+function stateItemRow(it,bill){
+  const kindN={vote:'Recorded vote',authored:'Bill authored',sponsored:'Bill sponsored',cosponsored:'Co-sponsored',leadership:'Leadership post'};
+  return `<div class="vote"><div class="d">${esc(it.date||'')}</div><div><div class="t">${esc(it.title)}</div><div class="s">${esc(it.summary||'')}</div>${it.result?`<div class="s"><b>Result:</b> ${esc(it.result)}</div>`:''}<div class="s muted">${esc(kindN[it.kind]||it.kind)}${it.session?' · '+esc(it.session):''} · ${esc(it.area||'')}${it.areaWhy?` <span class="term" tabindex="0" data-tip="Why this policy area: ${esc(it.areaWhy)}">why this area?</span>`:''}${it.src?` · <a href="${esc(it.src.u)}" target="_blank" rel="noopener">${esc(it.src.t)} ↗</a>`:''}</div>
+    ${bill?`<div class="s sb-from"><b>${esc(SB_ROLE[bill.r]||'Voted on')}</b> in the bill record${bill.u?` · <a href="${esc(bill.u)}" target="_blank" rel="noopener">${esc(`${bill.s} ${bill.i} (${bill.y})`)} ↗</a>`:''}${bill.v?.length?'':' · no deciding vote recorded'}</div>${sbVotes(bill)}`:''}</div><div class="pos"><span class="chip ${posClass(it.position)}">${esc(it.position||'')}</span></div></div>`;
+}
 function mountStateBills(s,host){
   if(!host)return;
+  // Members, members-elect and former members served there before Congress; a governor or state legislator running didn't.
+  const name=s.short||s.name,before=!s.cand||!!s.elect||['member_of_congress','senator','former_member_of_congress'].includes(s.recordType);
+  const kicker=before?'Before Congress · state legislature · not part of any grade':'State legislature · not a congressional record';
   fetch(`/state-records/${encodeURIComponent(s.id)}.json`,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null).then(rec=>{
     if(!host.isConnected)return;
-    // No saved copy yet: the refresh's live state record instead.
-    if(!rec?.bills?.length){host.innerHTML='';window.RecordLive?.profile(s,host,['stateBills']);return;}
-    const B=rec.bills,QB=Object.fromEntries((QUESTIONS.questions||[]).map(q=>[q.id,q])),ROLE={sponsor:'Sponsored',cosponsor:'Cosponsored'};
-    const F=[['all','All',()=>true],['sponsor','Sponsored',b=>b.r==='sponsor'],['cosponsor','Cosponsored',b=>b.r==='cosponsor'],['voted','Voted on',b=>!!b.v],['tagged','Counts in Ideology',b=>!!b.q]];
-    const votes=B.reduce((t,b)=>t+(b.v?.length||0),0),n=Object.fromEntries(F.map(([k,,f])=>[k,B.filter(f).length]));
+    const sr=s.stateRecord,B=rec?.bills||[],w=stateSvc(s);
+    const state=w?.state||Object.entries(B.reduce((t,b)=>(t[b.s]=(t[b.s]||0)+1,t),{})).sort((a,b)=>b[1]-a[1])[0]?.[0]||null;
+    const ranking=sr?.stateIdeology?`<p class="small" style="margin:0 0 10px"><b>Published ranking:</b> ${esc(sr.stateIdeology.text)} <a href="${esc(sr.stateIdeology.src.u)}" target="_blank" rel="noopener">${esc(sr.stateIdeology.src.t)} ↗</a> <span class="muted">(state-legislature ranking; not comparable with congressional scores)</span></p>`:'';
+    const reviewed=(sr?.items||[]).length?`<h4 class="st-sub" style="margin-top:16px">Reviewed highlights</h4>${B.length?`<p class="small muted" style="margin:2px 0 6px">Picked and summarized by hand${sr.items.some(it=>billForItem(it,B,state))?`, with ${esc(name)}'s own votes from the bill record where it has them`:''}.</p>`:''}${sr.items.map(it=>stateItemRow(it,B.length?billForItem(it,B,state):null)).join('')}`:'';
+    // The hand review's search came before the bill record was read; with bills, it's labeled so its "not found" isn't read as the record's.
+    const searched=sr?.searched?`<p class="small muted" style="margin-top:8px"><b>${B.length?'What the hand review searched, before the bill record was read':'What was searched'}:</b> ${esc(sr.searched)}</p>`:'';
+    const head=`<div class="kicker">${esc(kicker)}</div><h3 style="margin-top:4px">State legislative record</h3>${stateServiceLines(s)}${ranking}`;
+    if(!B.length){
+      const wn=waitingNote(name,stateYears(s),{read:!!rec});
+      host.innerHTML=`${head}${reviewed}<div class="note sb-wait"><b>${esc(wn.head)}</b> ${esc(wn.body)}</div>${searched}<div class="sb-live"></div>`;
+      // No saved copy yet: the refresh's live state record, if it has one.
+      if((s.stateLeg||[]).length||s.recordType==='state_legislator')window.RecordLive?.profile(s,host.querySelector('.sb-live'),['stateBills']);
+      bindTips(host);return;
+    }
+    const QB=Object.fromEntries((QUESTIONS.questions||[]).map(q=>[q.id,q])),ROLE=SB_ROLE;
+    const F=[['all','All',()=>true],['sponsor','Listed sponsor',b=>b.r==='sponsor'],['cosponsor','Cosponsored',b=>b.r==='cosponsor'],['voted','Voted on',b=>!!b.v],['tagged','Counts in Ideology',b=>!!b.q]];
+    const c=recordCounts(B),n=Object.fromEntries(F.map(([k,,f])=>[k,B.filter(f).length])),years=stateYears(s);
+    const tags=b=>(b.q||[]).map(([q,side])=>QB[q]?`<div class="s"><span class="sb-tag">Counts in Ideology: “${esc(QB[q].label||QB[q].q)}” (the bill takes the ${esc(QB[q].sides[side])} side)</span></div>`:'').join('');
     const row=b=>`<div class="vote sb-row"><div class="d">${esc(fmtDate(b.d))}</div><div>
       <div class="t">${b.u?`<a href="${esc(b.u)}" target="_blank" rel="noopener">${esc(b.t)}</a>`:esc(b.t)}</div>
       <div class="s">${esc(`${b.s} ${b.i} (${b.y})`)} · <b>${esc(ROLE[b.r]||(b.v?'Voted on':'Listed'))}</b></div>
-      ${(b.v||[]).map(([d,o,m])=>`<div class="s"><span class="sb-${o==='yes'?'y':'n'}">Voted ${o}</span>${m?` on ${esc(m)}`:''}${d?` · ${esc(fmtDate(d))}`:''}</div>`).join('')}
-      ${(b.q||[]).map(([q,side])=>QB[q]?`<div class="s"><span class="sb-tag">Counts in Ideology: “${esc(QB[q].label||QB[q].q)}” (the bill takes the ${esc(QB[q].sides[side])} side)</span></div>`:'').join('')}
+      ${sbVotes(b)}${tags(b)}
     </div></div>`;
-    host.innerHTML=`<div class="kicker">State legislature · not a congressional record</div><h3 style="margin-top:4px">State legislative record</h3>
-      ${(s.stateLeg||[]).length&&!stateServiceBlock(s)?`<ul class="list small" style="margin:6px 0 10px">${s.stateLeg.map(e=>`<li>${esc(e)}</li>`).join('')}</ul>`:''}
-      <p class="sb-stats"><b>${n.all.toLocaleString('en-US')}</b> bills · <b>${n.sponsor.toLocaleString('en-US')}</b> sponsored · <b>${n.cosponsor.toLocaleString('en-US')}</b> cosponsored · <b>${votes.toLocaleString('en-US')}</b> votes that decided a bill · <b>${n.tagged}</b> count in Ideology</p>
+    const fb=floorBills(B),kv=keyVotes(B);
+    const floor=fb.length?`<h4 class="st-sub" style="margin-top:18px">Bills ${esc(name)} was listed as a sponsor on that reached a floor vote</h4>
+      <p class="small muted" style="margin:2px 0 6px">${fb.length} of the ${c.sponsoredBills} bills ${esc(name)} was listed on as a sponsor${c.resolutions?`, not counting ${c.resolutions} resolution${c.resolutions===1?'':'s'} (commendations and the like)`:''}. The ${Math.min(5,fb.length)} newest:</p>${fb.slice(0,5).map(row).join('')}`:'';
+    const key=kv.length?`<h4 class="st-sub" style="margin-top:18px">Key votes</h4><p class="small muted" style="margin:2px 0 6px">Votes on the state bills tagged to an Ideology issue question${kv.length>5?`: the 5 newest of ${kv.length}`:''}.</p>${kv.slice(0,5).map(row).join('')}`:'';
+    host.innerHTML=`${head}
+      <p class="sb-stats"><b>${c.bills.toLocaleString('en-US')}</b> bills · <b>${c.sponsor.toLocaleString('en-US')}</b> listed as sponsor · <b>${c.cosponsor.toLocaleString('en-US')}</b> cosponsored · <b>${c.votes.toLocaleString('en-US')}</b> votes that decided a bill · <b>${n.tagged}</b> count in Ideology${years?` · ${years[0]}–${years[1]}`:''}</p>
+      ${reviewed}${floor}${key}
+      <details class="st-more sb-all-bills"${reviewed||floor||key?'':' open'}><summary><b>All ${c.bills.toLocaleString('en-US')} state bills and votes</b></summary>
       <div class="kw-filters sb-filters" role="group" aria-label="Show bills">${F.filter(([k])=>k==='all'||n[k]).map(([k,l],i)=>`<button type="button" class="kw-chip${i?'':' on'}" data-f="${k}" aria-pressed="${i?'false':'true'}">${esc(l)} ${n[k].toLocaleString('en-US')}</button>`).join('')}</div>
-      <div class="sb-list"></div><div class="sb-more-row"></div>
-      <p class="small muted">Sources: Open States and LegiScan, refreshed monthly. ${B.some(b=>!b.r)?`Listed: the bills ${esc(s.short||s.name)} sponsored or cosponsored, and the other bills on the issue questions they voted on.`:`Listed: the bills ${esc(s.short||s.name)} sponsored or cosponsored, with their votes on them; their votes on other bills aren't collected yet.`} Only votes that decide a bill are shown (passage, third reading, enactment, concurring with the other chamber, a veto override), not amendments or motions to table or postpone. A bill counts in Ideology once it's tagged by hand to the issue question it decides.</p>`;
+      <div class="sb-list"></div><div class="sb-more-row"></div></details>
+      <p class="small muted">Sources: Open States and LegiScan, refreshed monthly, matched by the legislator's ID in those records and the years served. ${B.some(b=>!b.r)?`Listed: the bills ${esc(name)} sponsored or cosponsored, and the other bills on the issue questions they voted on.`:`Listed: the bills ${esc(name)} sponsored or cosponsored, with their votes on them; their votes on other bills aren't collected yet.`} "Listed sponsor" means the record lists them as a sponsor; in some states, Alabama among them, everyone who signs on is listed, so it doesn't mean they wrote the bill. Only votes that decide a bill are shown (passage, third reading, enactment, concurring with the other chamber, a veto override), not amendments or motions to table or postpone. A bill counts in Ideology once it's tagged to the issue question it decides. None of this counts toward a grade.</p>${searched}`;
     const list=host.querySelector('.sb-list'),more=host.querySelector('.sb-more-row');let f='all',shown=SB_SHOW;
     const draw=()=>{const L=B.filter(F.find(x=>x[0]===f)[2]);list.innerHTML=L.slice(0,shown).map(row).join('');
       more.innerHTML=L.length>shown?`<button type="button" class="qt-more sb-more">Show ${Math.min(20,L.length-shown)} more →</button> <button type="button" class="qt-more sb-all">Show all ${L.length.toLocaleString('en-US')}</button>`:'';
       more.querySelector('.sb-more')?.addEventListener('click',()=>{shown+=20;draw();});more.querySelector('.sb-all')?.addEventListener('click',()=>{shown=L.length;draw();});};
     host.querySelectorAll('.sb-filters .kw-chip').forEach(b=>b.addEventListener('click',()=>{host.querySelectorAll('.sb-filters .kw-chip').forEach(c=>{const o=c===b;c.classList.toggle('on',o);c.setAttribute('aria-pressed',o?'true':'false');});f=b.dataset.f;shown=SB_SHOW;draw();}));
-    draw();
+    draw();bindTips(host);
   });
 }
 function recordHeading(s){
@@ -4419,7 +4486,7 @@ function recordInto(s,host){
   const SV=inc?(s.chamber==='S'?DATA.votes:[]):(s.senateVotes?DATA.votes.filter(v=>s.id in v.pos):[]);
   const HV=inc?(s.chamber==='H'?DATA.hvotes:[]):(s.ideoKind==='house'?DATA.hvotes.filter(v=>s.id in v.pos):[]);
   const ev=evidenceOf(s);
-  const jump=[SV.length&&['rec-sv','Senate votes'],HV.length&&['rec-hv','House votes'],!inc&&['rec-other',recordHeading(s)],committeesOf(s).length&&['rec-cmte','Committees'],(s.stateRecord?['rec-state','State legislative record']:stateServiceBlock(s)&&['rec-state','State legislative service']),hasStateRecord(s)&&['state-bills','State legislative record'],['live-records','Latest official records']].filter(Boolean);
+  const jump=[SV.length&&['rec-sv','Senate votes'],HV.length&&['rec-hv','House votes'],!inc&&['rec-other',recordHeading(s)],committeesOf(s).length&&['rec-cmte','Committees'],hasStateRecord(s)&&['state-bills','State legislative record'],['live-records','Latest official records']].filter(Boolean);
   host.innerHTML=`
   <h2 id="m-record" style="margin-top:34px">Votes, committees & official actions</h2>
   <p class="intro">${inc?`${esc(s.short)}'s positions on consequential ${CH[s.chamber].name} roll calls, sponsored bills`:esc(REC_LABEL[s.recordType]||'')+'. '+esc({member_of_congress:'Positions on key House roll calls and notable sponsored bills',senator:'Positions on key Senate roll calls and notable sponsored bills',former_member_of_congress:'Votes and bills from '+s.short+"'s time in Congress",state_legislator:'Recorded votes and bills from '+s.short+"'s time in a state legislature",executive:'No legislative votes in executive office; major official actions are listed instead',none:'No legislative voting record; documented public actions and commitments are listed instead'}[s.recordType]||'')}${hasStateLeg(s)&&s.recordType!=='state_legislator'?', a separate state legislative record':''}. Each item links to its source. Your match uses the coded evidence from these records.</p>
@@ -4431,7 +4498,6 @@ function recordInto(s,host){
   `<section class="recsec" id="rec-other"><div class="kicker">${esc(recordKicker(s))}</div><h3 style="margin-top:4px">${esc(recordHeading(s))}</h3>
     <div>${s.record.map(r=>`<div class="vote"><div class="d">${esc(r.date||'')}</div><div><div class="t">${esc(r.title)}</div><div class="s">${esc(r.detail)}</div><div class="s muted">${esc(r.area||'')}${r.src?` · <a href="${esc(r.src.u)}" target="_blank" rel="noopener">${esc(r.src.t)} ↗</a>`:''}${(r.more||[]).map(m=>` · <a href="${esc(m.u)}" target="_blank" rel="noopener">${esc(m.t)} ↗</a>`).join('')}</div></div><div class="pos"><span class="chip ${posClass(r.position)}">${esc(r.position||'')}</span></div></div>`).join('')}</div></section>`}
   ${committeeBlock(s)}
-  <div id="rec-state">${stateRecordBlock(s)||stateServiceBlock(s)}</div>
   ${hasStateRecord(s)?'<section class="recsec state" id="state-bills"><p class="small muted">Loading the state legislative record…</p></section>':''}
   <section id="live-records" style="margin-top:28px"></section>`;
   mountStateBills(s,host.querySelector('#state-bills'));
@@ -4440,7 +4506,7 @@ function recordInto(s,host){
     draw('');f.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;f.querySelector('.active').classList.remove('active');b.classList.add('active');draw(b.dataset.a);});});
   host.querySelectorAll('.jump a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const t=document.getElementById(a.getAttribute('href').slice(1));if(t)t.scrollIntoView({behavior:'smooth',block:'start'});}));
   bindTips(host);
-  // The saved state record (above) takes the place of the refresh's live one, which reads the same bills.
+  // The state record (above) takes the place of the refresh's live one, which it shows itself when nothing is saved.
   window.RecordLive.profile(s,host.querySelector('#live-records'),hasStateRecord(s)?['crs','official-acts','committees','votes']:['crs','official-acts','stateBills','committees','votes']);
 }
 
@@ -5456,6 +5522,29 @@ function methodTree(root){
 }
 
 // ---------- tooltips ----------
+// Provisional labels (provQ): one set of listeners for the whole page, so a label drawn anywhere, at any time, works.
+// Hover and keyboard focus show the reason; a tap shows it (and doesn't follow the tile's link or open its row);
+// a tap elsewhere or Escape hides it. The tile's own title is held back while the label is hovered, so two tips don't stack.
+(function provTips(){
+  let on=null;
+  const place=el=>{const r=el.getBoundingClientRect(),t=el.dataset.prov,m=/^Provisional:/.exec(t);tip.textContent='';
+    if(m){const b=document.createElement('b');b.textContent=m[0];tip.append(b,t.slice(m[0].length));}else tip.textContent=t;tip.classList.add('show');
+    const w=tip.offsetWidth,h=tip.offsetHeight,x=Math.max(10,Math.min(r.left,window.innerWidth-w-10)),below=r.bottom+6+h<=window.innerHeight;
+    tip.style.left=x+'px';tip.style.top=(below?r.bottom+6:Math.max(6,r.top-6-h))+'px';on=el;};
+  const hide=()=>{tip.classList.remove('show');if(on){const t=on.closest('[data-title-held]');if(t){t.title=t.dataset.titleHeld;delete t.dataset.titleHeld;}}on=null;};
+  const hold=el=>{const t=el.parentElement?.closest('[title]');if(t){t.dataset.titleHeld=t.title;t.removeAttribute('title');}};
+  document.addEventListener('mouseover',e=>{const el=e.target.closest?.('.prov-q');if(el&&el!==on){hold(el);place(el);}});
+  document.addEventListener('mouseout',e=>{const el=e.target.closest?.('.prov-q');if(el&&!el.contains(e.relatedTarget)&&document.activeElement!==el)hide();});
+  document.addEventListener('focusin',e=>{const el=e.target.closest?.('.prov-q');if(el)place(el);});
+  document.addEventListener('focusout',e=>{if(e.target.closest?.('.prov-q'))hide();});
+  document.addEventListener('click',e=>{const el=e.target.closest?.('.prov-q');
+    if(el){e.preventDefault();e.stopPropagation();place(el);return;}
+    if(on)hide();},true);
+  document.addEventListener('keydown',e=>{const el=e.target.closest?.('.prov-q');
+    if(el&&(e.key==='Enter'||e.key===' ')){e.preventDefault();e.stopPropagation();place(el);}
+    else if(e.key==='Escape'&&on)hide();},true);
+  window.addEventListener('scroll',()=>{if(on)hide();},{passive:true});
+})();
 function bindTips(root){
   root.querySelectorAll('[data-tip]').forEach(el=>{
     el.addEventListener('mouseenter',()=>{tip.textContent=el.dataset.tip;tip.classList.add('show');});

@@ -14,6 +14,74 @@
   "at": "2026-11-28",
   "auto": true
  },
+ "barragan|119-hr-2347|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "barragan",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"Mr. Speaker, I oppose this bill, H.R. 2347.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6395-3"
+    }
+   },
+   "did": {
+    "text": "Voted Nay on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Nay (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "named",
+    "reviewed": "2026-12-09"
+   }
+  }
+ },
+ "begich|119-hr-2347|support": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "begich",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"Mr. Speaker, I rise in strong support of H.R. 2347, the Bipartisan American Affordability and Jobs Act.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6395-3"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "named",
+    "reviewed": "2026-12-09"
+   }
+  }
+ },
  "brown|115-s-2155|oppose": {
   "decision": "consistent",
   "at": "2026-11-28",
@@ -23,6 +91,40 @@
   "decision": "contradiction",
   "at": "2026-11-28",
   "auto": true
+ },
+ "cammack|119-hr-2347|support": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "cammack",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"I urge my colleagues to support this bill.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6395-3"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "subject",
+    "reviewed": "2026-12-09"
+   }
+  }
  },
  "castor|116-hr-1|support": {
   "decision": "consistent",
@@ -39,15 +141,223 @@
   "at": "2026-11-28",
   "auto": true
  },
+ "cole|119-hr-2347|support": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "cole",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"Mr. Speaker, I rise in support of the rule and the underlying legislation.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Providing for Consideration of Senate Amendment to H.R. 2347, Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6379"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "subject",
+    "reviewed": "2026-12-09"
+   }
+  }
+ },
+ "graves|119-hr-2347|support": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "graves",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"Mr. Speaker, I rise today in support of the Senate amendment to H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6395-3"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "named",
+    "reviewed": "2026-12-09"
+   }
+  }
+ },
+ "grijalva|119-hr-2347|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "grijalva",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"Mr. Speaker, I rise in strong opposition to BAAJA, H.R. 2347, and urge my colleagues to vote ``no.'' This bill represents the same blatant disregard for Tribal sovereignty, the same weakened protections for clean air and water, and the same corporate giveaways that put profits ahead of our public lands and the health of our people.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6395-3"
+    }
+   },
+   "did": {
+    "text": "Voted Nay on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Nay (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "named",
+    "reviewed": "2026-12-09"
+   }
+  }
+ },
+ "guthrie|119-hr-2347|support": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "guthrie",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"Mr. Speaker, I rise in support of the Bipartisan American Affordability and Jobs Act.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6395-3"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "named",
+    "reviewed": "2026-12-09"
+   }
+  }
+ },
  "hageman|118-hr-1|support": {
   "decision": "consistent",
   "at": "2026-11-28",
   "auto": true
  },
+ "hageman|119-hr-2347|support": {
+  "decision": "consistent",
+  "at": "2026-12-09"
+ },
  "hern|118-hjres-98|support": {
   "decision": "consistent",
   "at": "2026-11-28",
   "auto": true
+ },
+ "houchin|119-hr-2347|support": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "houchin",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"Mr. Speaker, I rise in support of this rule and the underlying bill.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Providing for Consideration of Senate Amendment to H.R. 2347, Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6379"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "subject",
+    "reviewed": "2026-12-09"
+   }
+  }
+ },
+ "huffman|119-hr-2347|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "huffman",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"Mr. Speaker and colleagues, I rise in strong opposition to H.R. 2347.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6395-3"
+    }
+   },
+   "did": {
+    "text": "Voted Nay on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Nay (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "named",
+    "reviewed": "2026-12-09"
+   }
+  }
  },
  "kaptur|115-hr-1997|support": {
   "decision": "consistent",
@@ -79,6 +389,210 @@
   "at": "2026-11-28",
   "auto": true
  },
+ "langworthy|119-hr-2347|support": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "langworthy",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"Mr. Speaker, I rise in support of this rule and in support of the underlying legislation.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Providing for Consideration of Senate Amendment to H.R. 2347, Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6379"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "subject",
+    "reviewed": "2026-12-09"
+   }
+  }
+ },
+ "lee|119-hr-2347|support": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "lee",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"I urge my colleagues to support this bill.\"",
+    "date": "2026-11-10",
+    "src": {
+     "t": "Congressional Record, November 10, 2026: Survivor Justice Tax Prevention Act--Motion to Proceed--Continued",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-11-10/CREC-2026-11-10-pt1-PgS5385-4"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on passage of the bill of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Nov 19, 2026). Also voted Yea on motion (Nov 18, 2026); voted Yea on amendment (Nov 18, 2026); voted Yea on cloture motion (Nov 18, 2026).",
+    "date": "2026-11-19",
+    "src": {
+     "t": "Senate roll call 119-2-270",
+     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00270.htm"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Urged colleagues to support the bill during the debate on taking it up (Nov 10, 2026), then voted Yea on passage (Nov 19, 2026).",
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "subject",
+    "reviewed": "2026-12-09"
+   }
+  }
+ },
+ "levin|119-hr-2347|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "levin",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"But I can't support this bill as written because it risks our air quality, our water quality, and there are serious risks to our communities.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6395-3"
+    }
+   },
+   "did": {
+    "text": "Voted Nay on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Nay (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "promise": true,
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "subject",
+    "reviewed": "2026-12-09"
+   }
+  }
+ },
+ "meuser|119-hr-2347|support": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "meuser",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"Mr. Speaker, I rise in support of the Bipartisan American Affordability and Jobs Act.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6395-3"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "named",
+    "reviewed": "2026-12-09"
+   }
+  }
+ },
+ "newhouse|119-hr-2347|support": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "newhouse",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"Mr. Speaker, today, I rise in support of the rule for the Bipartisan American Affordability and Jobs Act of 2026.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Providing for Consideration of Senate Amendment to H.R. 2347, Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6379"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "named",
+    "reviewed": "2026-12-09"
+   }
+  }
+ },
+ "pallone|119-hr-2347|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "pallone",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"Mr. Speaker, I rise in opposition to this bill.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6395-3"
+    }
+   },
+   "did": {
+    "text": "Voted Nay on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Nay (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "subject",
+    "reviewed": "2026-12-09"
+   }
+  }
+ },
  "pappas|116-hr-925|support": {
   "decision": "consistent",
   "at": "2026-12-05",
@@ -98,5 +612,311 @@
   "decision": "consistent",
   "at": "2026-11-28",
   "auto": true
+ },
+ "pettersen|119-hr-2347|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "pettersen",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"Mr. Speaker, I rise today in opposition to this bill.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6395-3"
+    }
+   },
+   "did": {
+    "text": "Voted Nay on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Nay (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "subject",
+    "reviewed": "2026-12-09"
+   }
+  }
+ },
+ "pfluger|119-hr-2347|support": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "pfluger",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"Mr. Speaker, I rise today in support of the Bipartisan American Affordability and Jobs Act of 2026.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6395-3"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "named",
+    "reviewed": "2026-12-09"
+   }
+  }
+ },
+ "ruiz|119-hr-2347|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "ruiz",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"I urge my colleagues to oppose the rule and oppose BAAJA so we can fix this bill and get it right.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Providing for Consideration of Senate Amendment to H.R. 2347, Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6379"
+    }
+   },
+   "did": {
+    "text": "Voted Nay on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Nay (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "subject",
+    "reviewed": "2026-12-09"
+   }
+  }
+ },
+ "scalise|119-hr-2347|support": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "scalise",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"I urge all my colleagues to adopt it and pass it to the President for his signature.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6395-3"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "subject",
+    "reviewed": "2026-12-09"
+   }
+  }
+ },
+ "smucker|119-hr-2347|support": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "smucker",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"Mr. Speaker, I rise in support of the Bipartisan American Affordability and Jobs Act.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6395-3"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "named",
+    "reviewed": "2026-12-09"
+   }
+  }
+ },
+ "stauber|119-hr-2347|unclear": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "stauber",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"The Senate has already passed the Bipartisan American Affordability and Jobs Act, and I urge my House colleagues to vote ``yes'' and finish the job.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Providing for Consideration of Senate Amendment to H.R. 2347, Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6379"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Urged House colleagues to vote \"yes\" on the Senate-passed bill, then voted Yea on the motion to concur (Dec 1, 2026).",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "named",
+    "reviewed": "2026-12-09"
+   }
+  }
+ },
+ "titus|119-hr-2347|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "titus",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"Mr. Speaker, I urge my colleagues to reject it.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6395-3"
+    }
+   },
+   "did": {
+    "text": "Voted Nay on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Nay (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "subject",
+    "reviewed": "2026-12-09"
+   }
+  }
+ },
+ "westerman|119-hr-2347|support": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "westerman",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"Mr. Speaker, I rise today to support H.R. 2347 because we are approaching a critical inflection point in our Nation's history.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6395-3"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "named",
+    "reviewed": "2026-12-09"
+   }
+  }
+ },
+ "whitehouse|119-hr-2347|support": {
+  "decision": "consistent",
+  "at": "2026-12-09",
+  "waiting": "no profile",
+  "person": "whitehouse",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"Mr. President, I rise today in support of the Bipartisan American Affordability and Jobs Act, of which I am one of the four co-authors.\"",
+    "date": "2026-11-19",
+    "src": {
+     "t": "Congressional Record, November 19, 2026: Survivor Justice Tax Prevention Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-11-19/CREC-2026-11-19-pt1-PgS5797-2"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on passage of the bill of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Nov 19, 2026).",
+    "date": "2026-11-19",
+    "src": {
+     "t": "Senate roll call 119-2-270",
+     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00270.htm"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (passage of the bill, Nov 19, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "named",
+    "reviewed": "2026-12-09"
+   }
+  }
  }
 }

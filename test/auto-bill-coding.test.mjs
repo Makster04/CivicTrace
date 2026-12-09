@@ -72,7 +72,7 @@ test('the autopilot runs the automatic rules where their inputs are ready',async
   const {JOBS}=await import('../scripts/autopilot.mjs');
   const steps=k=>{const j=JOBS.find(x=>x.key===k);return (typeof j.steps==='function'?j.steps(new Date()):j.steps).map(s=>s[0]);};
   assert.deepEqual(steps('bills'),['scripts/build-bill-index.mjs','scripts/auto-bill-coding.mjs','scripts/build-question-record.mjs','scripts/build-promises.mjs']);
-  assert.deepEqual(steps('state-export'),['scripts/export-state-records.mjs','scripts/auto-bill-coding.mjs','scripts/state-acts.mjs']);
+  assert.deepEqual(steps('state-export'),['scripts/state-service.mjs','scripts/export-state-records.mjs','scripts/auto-bill-coding.mjs','scripts/state-acts.mjs']);
   assert.deepEqual(steps('statements-export'),['scripts/export-statements.mjs','scripts/auto-statements.mjs','scripts/question-statements.mjs','scripts/build-promises.mjs']);
   assert.deepEqual(JOBS.find(x=>x.key==='holdings').steps,[['scripts/review-holdings.mjs','--auto']]);
 });
@@ -98,6 +98,12 @@ test('bmi:why names what a member\'s Big Money Independence grade waits on',asyn
   assert.deepEqual(waitsOn(p,stale,{bulkKinds:kinds,now}),['trade reports last read over 14 days ago']);
   assert.deepEqual(waitsOn({...p,holdings:{status:'blind-trust'}},{people:{}},{bulkKinds:kinds,now}),['trade reports never read']);
   assert.deepEqual(waitsOn({...p,pac:0},ok,{bulkKinds:{},now}),[],'no PAC money at all: nothing to sort');
+  // a stock value that can't be read holds it back and is named (Dec. 9, 2026); an open-ended one (counted at its floor,
+  // Rule 1) and a House "None" (sold in the year) don't
+  const withAssets=assets=>({...ok,people:{x:{netWorth:{assets}}}});
+  assert.deepEqual(waitsOn(p,withAssets([{name:'Chipotle (CMG)',code:'ST',value:'Spouse/DC Over $1,000,000'}]),{bulkKinds:kinds,now}),[]);
+  assert.deepEqual(waitsOn(p,withAssets([{name:'Acme',type:'Stock',value:'Undetermined'}]),{bulkKinds:kinds,now}),['a stock value on their annual report can\'t be read']);
+  assert.deepEqual(waitsOn(p,withAssets([{name:'PayPal (PYPL)',code:'ST',value:'None'}]),{bulkKinds:kinds,now}),[]);
 });
 
 test('coverage:scores and the Who\'s graded view say, for each score, whether someone is graded, what was counted and why not',async()=>{
@@ -109,17 +115,17 @@ test('coverage:scores and the Who\'s graded view say, for each score, whether so
     peoplefirst:{pct:null,provisional:{pct:80},v:{n:4},why:'Provisional'},unbought:{pct:null,why:'No FEC report for this cycle yet',needs:[['The cycle\'s FEC report',false],['Their financial disclosure read (holdings and trades)',true]]}};
   const r=coverageOf(x);
   assert.equal(r.ideology.graded,true);assert.equal(r.ideology.what,'3 questions with a stance, 1 category with 2 or more');
-  assert.equal(r.word.graded,false);assert.equal(r.word.what,'2 decided of 5 promises found, 1 checked claim');assert.equal(r.word.gap,'Needs 8 more decided promises, or 9 more checked claims (3 more from fact-checkers)');
+  assert.equal(r.word.graded,false);assert.equal(r.word.what,'2 decided of 5 promises found, 1 checked claim');assert.equal(r.word.gap,'Needs 5 more decided promises, or 9 more checked claims (3 more from fact-checkers)');
   assert.equal(reasonOf(r.word),'1 or 2 decided promises');
   assert.equal(r.showsup.what,'1,200 roll calls');
   assert.equal(r.aboveboard.what,'legal record not reviewed, 1 of 4 other parts read');
   assert.equal(r.peoplefirst.provisional,true);assert.equal(r.peoplefirst.value,80);
   assert.equal(r.unbought.graded,null,'the script leaves Big Money Independence to bmi:why');
   const pv=coverageOf({...x,word:{...x.word,score:{clear:4,promises:6},provisional:{pct:75},why:'Provisional: based on only 4 decided promises'},ideology:{lean:null,provisional:{lean:-30},categories:[],questions:6,deep:2,why:'Provisional'}});
-  assert.deepEqual([pv.word.graded,pv.word.provisional,pv.word.value,reasonOf(pv.word)],[false,true,75,'Provisional: fewer than 10 decided promises']);
+  assert.deepEqual([pv.word.graded,pv.word.provisional,pv.word.value,reasonOf(pv.word)],[false,true,75,'Provisional: fewer than 7 decided promises']);
   assert.deepEqual([pv.ideology.graded,pv.ideology.provisional,pv.ideology.value,pv.ideology.what],[false,true,-30,'6 questions with a stance, 2 categories with 2 or more']);
   assert.deepEqual([reasonOf(pv.ideology),pv.ideology.gap],['Provisional: short of 15 questions across 5 categories','Provisional: needs 9 more questions and 3 more categories with 2 or more']);
-  assert.match(coverageHTML([{id:'p',name:'P',cover:pv}],{key:'ideology'}),/−30 provisional/);
+  assert.match(coverageHTML([{id:'p',name:'P',cover:pv}],{key:'ideology'}),/−30 <span class="prov-q"[^>]*data-prov="Provisional: not enough evidence to place them on the scale yet\. This is based on stances on 6 questions, with 2 categories having 2 or more, and placing them needs 15 questions[^"]*">provisional<\/span>/);
   // the page: with the refresh's records, Big Money Independence counts too
   const page=coverageRow(x);assert.equal(page.unbought.graded,false);assert.match(page.unbought.what,/waiting on the cycle's FEC report/);
   const rows=[{id:'a',name:'Ann A',party:'D',state:'CA',chamber:'H',cover:page},{id:'b',name:'Bob B',party:'R',state:'TX',chamber:'S',cover:{...page,word:{graded:true,value:90,what:'5 decided',why:null}}}];

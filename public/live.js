@@ -6,6 +6,7 @@ import {rangeText} from './net-worth.js';
 import {holdingsLead,officialDisclosureCoverage} from './holdings.js';
 import {tradeCoverage} from './six-scores.js';
 import {npOf,npLine,npDetails,npChip} from './nonprofits.js';
+import {KEY_RECORD,RECORD_STATES,RECORD_CHECKED} from './key-record.js';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const cash=n=>n==null?'Not reported':new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(n);
 const date=v=>v?new Date(/^\d{4}-\d{2}-\d{2}$/.test(v)?v+'T12:00:00Z':v).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}):'Not yet checked';
@@ -27,7 +28,9 @@ const KEYS=[['FEC_API_KEY','https://api.open.fec.gov/developers/','Campaign tota
   ['REGULATIONS_API_KEY','https://open.gsa.gov/api/regulationsgov/','Comments on federal rules (the Congress.gov key also works)'],
   ['SAM_API_KEY','https://open.gsa.gov/api/entity-api','Companies\' federal IDs, for federal contracts'],
   ['SEC_USER_AGENT','https://www.sec.gov/search-filings/edgar-application-programming-interfaces','Your name and email, which SEC EDGAR asks for (not a key)'],
-  ['THREADS_ACCESS_TOKEN','https://developers.facebook.com/docs/threads/keyword-search','Threads posts that mention an issue (free; needs Meta\'s approval, and the token lasts 60 days)']];
+  ['THREADS_ACCESS_TOKEN','https://developers.facebook.com/docs/threads/keyword-search','Threads posts that mention an issue (free; needs Meta\'s approval, and the token lasts 60 days)'],
+  ['PULSE_KEY','https://americaspoliticalpulse.com/api','Members\' press releases and newsletters for the Top 3 issues (free account; read by npm run pulse:congress)'],
+  ['ANTHROPIC_API_KEY','https://console.anthropic.com/','The promise finder reads new statements by itself every week (optional: without it, a Claude session reads them)']];
 // The websites the refresh reads directly (pages, files and feeds posted for people, not an API), in the order Website
 // updates lists them. match picks out each one's jobs.
 const SITES=[
@@ -73,8 +76,13 @@ export function netWorthYears(x){
 const profileCache=new Map();
 function profileData(id){const c=profileCache.get(id);if(c&&Date.now()-c.t<15000)return c.p;const p=get('/api/profile?id='+encodeURIComponent(id)).catch(e=>{profileCache.delete(id);throw e;});profileCache.set(id,{t:Date.now(),p});return p;}
 async function get(url){const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Object.assign(new Error('Saved records are temporarily unavailable.'),{status:r.status});return r.json();}
+// One key's track record: a dot, its label, what was found and the sources. A key with no record reads "Not checked yet".
+const keyRecord=k=>{const r=KEY_RECORD[k];if(!r)return '<div class="kr-rec"><i class="kr-dot gray" aria-hidden="true"></i><div><b>Not checked yet</b></div></div>';const st=RECORD_STATES[r.state];
+  return `<div class="kr-rec"><i class="kr-dot ${st.dot}" aria-hidden="true"></i><div><b>${esc(st.label)}</b><span class="live-meta">${esc(r.found)}${r.sources.length?' '+r.sources.map(([l,u])=>link(u,l+' ↗')).join(' · '):''}</span></div></div>`;};
 const setup=s=>{const have=KEYS.filter(([k])=>s.keys[k]).length,needed=KEYS.filter(([k,,what])=>!s.keys[k]&&!/optional/i.test(what)).length;return `<details class="live-card live-setup" ${needed?'open':''}><summary>Connect official data sources (${have} of ${KEYS.length} keys set)</summary>${pts([['No key needed','The Federal Register, Bluesky, the Wayback Machine, GDELT, DOJ releases, FARA, USAspending and ProPublica. The websites on <a href="#websites">Website updates</a> need no key either.'],['More Bluesky accounts','Run <code>npm run social:bluesky</code> to find and confirm them.'],['Free keys','Each key below unlocks only its own sources. Every key that is set is used at the same time.']])}
-  <div class="tablewrap"><table><thead><tr><th>Key in <code>.dev.vars</code></th><th>Unlocks</th><th>Set</th></tr></thead><tbody>${KEYS.map(([k,u,what])=>`<tr><td><code>${esc(k)}</code><div class="live-meta">${link(u,'Get it')}</div></td><td>${esc(what)}</td><td>${s.keys[k]?'<span class="live-state ready">Set</span>':/optional/i.test(what)?'<span class="live-state">Optional</span>':'<span class="live-state blocked">Not set</span>'}</td></tr>`).join('')}</tbody></table></div>
+  <p class="live-footnote">Each key is a private password, even when it's free. <b>Public</b> means a government agency runs the source; <b>Private</b> means a company, nonprofit or university lab does. The track record says whether the provider has faced criticism, with a source for each item. It doesn't say the data is wrong, and court rulings are kept apart from accusations. Checked ${esc(RECORD_CHECKED)}.</p>
+  <div class="kr-legend">${Object.values(RECORD_STATES).map(x=>`<span><i class="kr-dot ${x.dot}" aria-hidden="true"></i>${esc(x.label)}</span>`).join('')}</div>
+  ${[['public','Public: run by a government agency','The data is what filers and agencies report. The agency doesn\'t confirm that every filing is true.'],['private','Private: run by a company, nonprofit or university lab','Their data comes with each provider\'s terms of use.']].map(([g,head,sub])=>{const rows=KEYS.filter(([k])=>(KEY_RECORD[k]?.group||'private')===g);return `<div class="kr-group"><h4>${head} (${rows.length})</h4><p>${sub}</p><div class="tablewrap"><table class="kr-table"><thead><tr><th>Key in <code>.dev.vars</code></th><th>Unlocks</th><th>Track record</th><th>Set</th></tr></thead><tbody>${rows.map(([k,u,what])=>`<tr><td><code>${esc(k).replace(/_/g,'_<wbr>')}</code><div class="live-meta">${esc(KEY_RECORD[k]?.who||'')}</div><div class="live-meta">${link(u,'Get it')}</div></td><td>${esc(what)}</td><td>${keyRecord(k)}</td><td>${s.keys[k]?'<span class="live-state ready">Set</span>':/optional/i.test(what)?'<span class="live-state">Optional</span>':'<span class="live-state blocked">Not set</span>'}</td></tr>`).join('')}</tbody></table></div></div>`;}).join('')}
   <ol><li>Copy <code>.dev.vars.example</code> to <code>.dev.vars</code> in the project folder and enter each key after its name.</li><li>Restart the local server. Queued sources start updating on their own.</li></ol>${pts([['Keys','Stay on the backend and are never saved in links.'],['Scheduled checks','Need this local server running. Deploying to Cloudflare runs them unattended.']])}</details>`;};
 function jobsFor(s,id){return s.jobs.filter(j=>j.subject===id);}
 function freshness(s,id,kind,checkedAt){const j=s.jobs.find(j=>j.subject===id&&j.kind===kind);return `<div class="live-meta">${j?badge(j):''} Last successful check: ${time(checkedAt)}${j?.error?` · ${esc(j.error)}`:''}</div>`;}

@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "kaine",
  "name": "Tim Kaine",
- "built": "2026-12-02",
+ "built": "2026-12-09",
  "claims": [
   {
    "claim": "“New Haven, Conn., had to issue bonds for a bridge after using funds for that bridge to pay for a police misconduct settlement.\"",
@@ -27,22 +27,6 @@
    "publisher": "FactCheck.org",
    "rating": "We Explain the Bill",
    "url": "https://www.factcheck.org/2019/03/the-facts-on-the-born-alive-debate/"
-  },
-  {
-   "claim": "\"In December of 2017, the Prince William board of supervisors had a meeting ... (Corey Stewart) skipped that meeting to go campaign in Alabama for Roy Moore to be a U.S. senator … You haven't disavowed Roy Moore's name yet.\"",
-   "claimant": "Tim Kaine",
-   "date": "2018-07-24",
-   "publisher": "PolitiFact",
-   "rating": "True",
-   "url": "https://politifact.com/factchecks/2018/jul/24/tim-kaine/kaine-correct-stewart-skipped-board-meeting-campai/"
-  },
-  {
-   "claim": "\"This administration is separating kids from their parents and unable to account for 1,500 lost children! Shame.\"",
-   "claimant": "Tim Kaine",
-   "date": "2018-05-30",
-   "publisher": "The Washington Post",
-   "rating": "False",
-   "url": "https://www.washingtonpost.com/news/fact-checker/wp/2018/05/30/fact-checking-immigration-spin-on-separating-families-and-1500-lost-children/"
   },
   {
    "claim": "Judge Neil Gorsuch \"has cavalierly referred to contraceptive use ... as ‘the wrongdoing of others.'”",
@@ -125,11 +109,11 @@
    "url": "https://politifact.com/factchecks/2016/oct/05/tim-kaine/tim-kaine-says-donald-trump-mike-pence-want-elimin/"
   },
   {
-   "claim": "Quoted Mike Pence as saying, “I don’t want to get into the name-calling business,” when asked if David Duke is “deplorable.”",
+   "claim": "Claims Donald Trump was “dissing 2 million young men and women” soldiers when he called the U.S. military \"a disaster.\"",
    "claimant": "Tim Kaine",
    "date": "2016-09-17",
    "publisher": "FactCheck.org",
-   "rating": "Not the Whole Story",
+   "rating": "Cherry Picks",
    "url": "https://www.factcheck.org/2016/09/kaine-twists-words-of-gop-rivals/"
   },
   {
@@ -157,28 +141,12 @@
    "url": "https://www.factcheck.org/2016/09/groundhog-friday-13/"
   },
   {
-   "claim": "\"In Congress right now, we're doing the best job we have ever done in women in the federal legislature,\" but it’s still only \"19 percent.\"",
-   "claimant": "Tim Kaine",
-   "date": "2016-08-22",
-   "publisher": "PolitiFact",
-   "rating": "True",
-   "url": "https://politifact.com/factchecks/2016/aug/22/tim-kaine/tim-kaine-correct-about-how-poorly-us-fares-percen/"
-  },
-  {
    "claim": "\"I haven't switched my position\" on the Trans-Pacific Partnership trade deal.",
    "claimant": "Tim Kaine",
    "date": "2016-08-07",
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2016/aug/07/tim-kaine/tim-kaine-says-he-hasnt-changed-his-position-trans/"
-  },
-  {
-   "claim": "Florida retirees and families \"lost tens of thousands of dollars\" in deposits on failed Trump condo projects, but he \"pocketed their money and walked away.\"",
-   "claimant": "Tim Kaine",
-   "date": "2016-07-29",
-   "publisher": "PolitiFact",
-   "rating": "Half True",
-   "url": "https://politifact.com/factchecks/2016/jul/29/tim-kaine/did-trump-bail-building-condos-florida/"
   },
   {
    "claim": "\"John McCain’s chief economic adviser during the ’08 race … estimated that Trump’s promises would cause America to lose 3.5 million jobs.\"",

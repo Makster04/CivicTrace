@@ -1341,11 +1341,15 @@
         "site": "https://www.murkowski.senate.gov",
         "feed": "https://www.murkowski.senate.gov/public/?a=rss.feed"
       },
-      "stateLeg": null,
+      "stateLeg": "AK",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1999,
+        2002
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "britt",
@@ -1546,11 +1550,15 @@
         "site": "https://www.gallego.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "AZ",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        2011,
+        2014
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "kelly",
@@ -1625,11 +1633,15 @@
         "site": "https://www.padilla.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "CA",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        2006,
+        2014
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "schiff",
@@ -1667,11 +1679,15 @@
         "site": "https://www.schiff.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "CA",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1996,
+        2000
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "bennet",
@@ -1753,11 +1769,15 @@
         "site": "https://www.blumenthal.senate.gov",
         "feed": "https://www.blumenthal.senate.gov/rss/feeds/?type=all"
       },
-      "stateLeg": null,
+      "stateLeg": "CT",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1984,
+        1990
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "cmurphy",
@@ -1796,11 +1816,15 @@
         "site": "https://www.murphy.senate.gov",
         "feed": "https://www.theday.com/article/20121216/nws12/312169935/1069/rss"
       },
-      "stateLeg": null,
+      "stateLeg": "CT",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1999,
+        2007
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "bluntrochester",
@@ -2034,11 +2058,15 @@
         "site": "https://www.hirono.senate.gov",
         "feed": "https://www.hirono.senate.gov/rss/feeds/?type=all"
       },
-      "stateLeg": null,
+      "stateLeg": "HI",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1981,
+        1994
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "schatz",
@@ -2077,11 +2105,15 @@
         "site": "https://www.schatz.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "HI",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1998,
+        2006
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "ernst",
@@ -2119,11 +2151,15 @@
         "site": "https://www.ernst.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "IA",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        2011,
+        2014
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "grassley",
@@ -2162,11 +2198,15 @@
         "site": "https://www.grassley.senate.gov",
         "feed": "https://grassley.senate.gov/customcf/rss_feed.cfm"
       },
-      "stateLeg": null,
+      "stateLeg": "IA",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1959,
+        1975
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "crapo",
@@ -2205,11 +2245,15 @@
         "site": "https://www.crapo.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "ID",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1984,
+        1992
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "risch",
@@ -2247,11 +2291,15 @@
         "site": "https://www.risch.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "ID",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1974,
+        2002
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "duckworth",
@@ -2373,11 +2421,15 @@
         "site": "https://www.banks.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "IN",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        2010,
+        2016
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "young",
@@ -2459,11 +2511,15 @@
         "site": "https://www.moran.senate.gov",
         "feed": "https://www.moran.senate.gov/public/index.cfm/rss/feed"
       },
-      "stateLeg": null,
+      "stateLeg": "KS",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1989,
+        1997
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "mcconnell",
@@ -2588,11 +2644,15 @@
         "site": "https://www.cassidy.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "LA",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        2006,
+        2008
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "kennedy",
@@ -2672,11 +2732,15 @@
         "site": "https://www.markey.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "MA",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1973,
+        1976
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "warren",
@@ -2797,11 +2861,15 @@
         "site": "https://www.vanhollen.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "MD",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1990,
+        2002
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "king",
@@ -2882,11 +2950,15 @@
         "site": "https://www.peters.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "MI",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1995,
+        2002
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "slotkin",
@@ -3083,11 +3155,15 @@
         "site": "https://www.schmitt.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "MO",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        2009,
+        2017
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "wicker",
@@ -3126,11 +3202,15 @@
         "site": "https://www.wicker.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "MS",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1988,
+        1995
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "daines",
@@ -3287,11 +3367,15 @@
         "site": "https://www.tillis.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "NC",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        2007,
+        2015
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "cramer",
@@ -3416,11 +3500,15 @@
         "site": "https://www.fischer.senate.gov",
         "feed": "https://www.fischer.senate.gov/public/index.cfm/rss/feed"
       },
-      "stateLeg": null,
+      "stateLeg": "NE",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        2005,
+        2013
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "hassan",
@@ -3456,11 +3544,15 @@
         "site": "https://www.hassan.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "NH",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        2004,
+        2010
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "shaheen",
@@ -3499,11 +3591,15 @@
         "site": "https://www.shaheen.senate.gov",
         "feed": "https://www.shaheen.senate.gov/rss"
       },
-      "stateLeg": null,
+      "stateLeg": "NH",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1992,
+        1996
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "kim",
@@ -3788,11 +3884,15 @@
         "site": "https://www.schumer.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "NY",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1975,
+        1980
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "moreno",
@@ -3947,11 +4047,15 @@
         "site": "https://www.merkley.senate.gov",
         "feed": "https://www.merkley.senate.gov/rss"
       },
-      "stateLeg": null,
+      "stateLeg": "OR",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1999,
+        2009
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "wyden",
@@ -4108,11 +4212,15 @@
         "site": "https://www.reed.senate.gov",
         "feed": "https://www.reed.senate.gov//rss/feeds/?type=all"
       },
-      "stateLeg": null,
+      "stateLeg": "RI",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1985,
+        1991
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "whitehouse",
@@ -4194,11 +4302,15 @@
         "site": "https://www.scott.senate.gov",
         "feed": "https://www.scott.senate.gov/rss.xml"
       },
-      "stateLeg": null,
+      "stateLeg": "SC",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        2009,
+        2011
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "rounds",
@@ -4236,11 +4348,15 @@
         "site": "https://www.rounds.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "SD",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1991,
+        2001
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "thune",
@@ -4322,11 +4438,15 @@
         "site": "https://www.blackburn.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "TN",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1999,
+        2003
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "hagerty",
@@ -4701,11 +4821,15 @@
         "site": "https://www.welch.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "VT",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1981,
+        2007
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "cantwell",
@@ -4743,11 +4867,15 @@
         "site": "https://www.cantwell.senate.gov",
         "feed": "https://www.cantwell.senate.gov/public/index.cfm/rss/feed"
       },
-      "stateLeg": null,
+      "stateLeg": "WA",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1987,
+        1993
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "murray",
@@ -4785,11 +4913,15 @@
         "site": "https://www.murray.senate.gov",
         "feed": "https://www.murray.senate.gov/public/?a=rss.feed"
       },
-      "stateLeg": null,
+      "stateLeg": "WA",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1989,
+        1993
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "baldwin",
@@ -4828,11 +4960,15 @@
         "site": "https://www.baldwin.senate.gov",
         "feed": "https://www.baldwin.senate.gov/rss/feeds/?type=all"
       },
-      "stateLeg": null,
+      "stateLeg": "WI",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1993,
+        1999
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "johnson",
@@ -4913,11 +5049,15 @@
         "site": "https://www.capito.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "WV",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1996,
+        2000
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "justice",
@@ -4990,11 +5130,15 @@
         "site": "https://www.barrasso.senate.gov",
         "feed": "https://www.barrasso.senate.gov/public/index.cfm?FuseAction=Rss.Feed"
       },
-      "stateLeg": null,
+      "stateLeg": "WY",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        2003,
+        2007
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "lummis",
@@ -5031,11 +5175,15 @@
         "site": "https://www.lummis.senate.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "WY",
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegYears": null
+      "stateLegYears": [
+        1979,
+        1995
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "begich",
@@ -5156,11 +5304,15 @@
         "site": "https://mikerogers.house.gov",
         "feed": "https://mikerogers.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "AL",
+      "stateLegYears": [
+        1994,
+        2002
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "aderholt",
@@ -5506,11 +5658,15 @@
         "site": "https://westerman.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "AR",
+      "stateLegYears": [
+        2011,
+        2015
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "radewagen",
@@ -5596,11 +5752,15 @@
         "site": "https://schweikert.house.gov",
         "feed": "https://schweikert.house.gov/rss/press-releases.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "AZ",
+      "stateLegYears": [
+        1989,
+        1994
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "crane",
@@ -5760,11 +5920,15 @@
         "site": "https://biggs.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "AZ",
+      "stateLegYears": [
+        2003,
+        2016
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "grijalva",
@@ -5923,11 +6087,15 @@
         "site": "https://huffman.house.gov",
         "feed": "https://huffman.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        2006,
+        2012
+      ],
       "campaignSite": "https://huffmanforcongress.com/",
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "mcclintock",
@@ -5968,11 +6136,15 @@
         "site": "https://mcclintock.house.gov",
         "feed": "https://mcclintock.house.gov/atom.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        1982,
+        2008
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "bera",
@@ -6103,11 +6275,15 @@
         "site": "https://garamendi.house.gov",
         "feed": "https://garamendi.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        1974,
+        1990
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "harder",
@@ -6185,11 +6361,15 @@
         "site": "https://desaulnier.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        2006,
+        2014
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "pelosi",
@@ -6309,11 +6489,15 @@
         "site": "https://gray.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        2012,
+        2022
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "wahab",
@@ -6344,14 +6528,18 @@
         "site": "https://wahab.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        2022,
+        2026
+      ],
       "campaignSite": "https://aishawahab.com/",
       "notCampaignSites": [
         "https://aishaforcongress.com/"
       ],
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "mullin",
@@ -6388,11 +6576,15 @@
         "site": "https://kevinmullin.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        2012,
+        2022
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "liccardo",
@@ -6596,11 +6788,15 @@
         "site": "https://fong.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        2016,
+        2024
+      ],
       "campaignSite": "https://vincefong.com/",
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "costa",
@@ -6640,11 +6836,15 @@
         "site": "https://costa.house.gov",
         "feed": "https://costa.house.gov/index.php?format=feed&type=rss"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        1978,
+        2002
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "obernolte",
@@ -6678,11 +6878,15 @@
         "site": "https://obernolte.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        2014,
+        2020
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "carbajal",
@@ -6810,11 +7014,15 @@
         "site": "https://juliabrownley.house.gov",
         "feed": "https://juliabrownley.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        2006,
+        2012
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "whitesides",
@@ -6895,11 +7103,15 @@
         "site": "https://chu.house.gov",
         "feed": "https://chu.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        2001,
+        2006
+      ],
       "campaignSite": "https://judychu.org/",
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "rivas",
@@ -6935,11 +7147,15 @@
         "site": "https://rivas.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        2018,
+        2024
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "friedman",
@@ -6975,11 +7191,15 @@
         "site": "https://friedman.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        2016,
+        2024
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "cisneros",
@@ -7148,11 +7368,15 @@
         "site": "https://torres.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        2008,
+        2014
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "lieu",
@@ -7192,11 +7416,15 @@
         "site": "https://lieu.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        2005,
+        2014
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "kamlagerdove",
@@ -7232,11 +7460,15 @@
         "site": "https://kamlager-dove.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        2018,
+        2022
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "sanchez",
@@ -7363,11 +7595,15 @@
         "site": "https://youngkim.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        2014,
+        2016
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "calvert",
@@ -7493,11 +7729,15 @@
         "site": "https://waters.house.gov",
         "feed": "https://waters.house.gov/news/rss.aspx"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        1977,
+        1991
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "barragan",
@@ -7615,11 +7855,15 @@
         "site": "https://correa.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        1998,
+        2014
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "min",
@@ -7652,11 +7896,15 @@
         "site": "https://min.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        2020,
+        2024
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "issa",
@@ -7865,14 +8113,18 @@
         "site": "https://vargas.house.gov",
         "feed": "https://vargas.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CA",
+      "stateLegYears": [
+        2000,
+        2012
+      ],
       "campaignSite": "https://vargasforcongress.com/",
       "openstates": null,
       "legiscan": null,
       "notCampaignSites": [
         "https://juanvargas.com/"
-      ]
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "degette",
@@ -7912,11 +8164,15 @@
         "site": "https://degette.house.gov",
         "feed": "https://degette.house.gov/index.php?option=com_ninjarsssyndicator&feed_id=1&format=raw"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CO",
+      "stateLegYears": [
+        1992,
+        1996
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "neguse",
@@ -8073,11 +8329,15 @@
         "site": "https://pettersen.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CO",
+      "stateLegYears": [
+        2013,
+        2023
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "larson",
@@ -8118,11 +8378,15 @@
         "site": "https://larson.house.gov",
         "feed": "https://www.larson.house.gov/index.php?format=feed&type=rss"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CT",
+      "stateLegYears": [
+        1983,
+        1995
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "courtney",
@@ -8163,11 +8427,15 @@
         "site": "https://courtney.house.gov",
         "feed": "https://courtney.house.gov/index.php?format=feed&type=rss"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "CT",
+      "stateLegYears": [
+        1987,
+        1994
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "delauro",
@@ -8379,11 +8647,15 @@
         "site": "https://mcbride.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "DE",
+      "stateLegYears": [
+        2020,
+        2025
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "patronis",
@@ -8416,11 +8688,15 @@
         "site": "https://patronis.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "FL",
+      "stateLegYears": [
+        2006,
+        2014
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "dunn",
@@ -8538,11 +8814,15 @@
         "site": "https://bean.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "FL",
+      "stateLegYears": [
+        2000,
+        2022
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "rutherford",
@@ -8617,11 +8897,15 @@
         "site": "https://fine.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "FL",
+      "stateLegYears": [
+        2016,
+        2025
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "mills",
@@ -8695,11 +8979,15 @@
         "site": "https://haridopolos.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "FL",
+      "stateLegYears": [
+        2000,
+        2012
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "soto",
@@ -8738,11 +9026,15 @@
         "site": "https://soto.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "FL",
+      "stateLegYears": [
+        2007,
+        2016
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "frost",
@@ -8822,11 +9114,15 @@
         "site": "https://webster.house.gov",
         "feed": "https://webster.house.gov/news/rss.aspx"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "FL",
+      "stateLegYears": [
+        1980,
+        2008
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "bilirakis",
@@ -8867,11 +9163,15 @@
         "site": "https://bilirakis.house.gov",
         "feed": "https://bilirakis.house.gov/index.php?format=feed&type=rss"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "FL",
+      "stateLegYears": [
+        1998,
+        2006
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "luna",
@@ -9034,11 +9334,12 @@
         "site": "https://steube.house.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "FL",
       "stateLegYears": null,
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "franklin",
@@ -9115,11 +9416,15 @@
         "site": "https://donalds.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "FL",
+      "stateLegYears": [
+        2016,
+        2020
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "mast",
@@ -9203,11 +9508,15 @@
         "site": "https://frankel.house.gov",
         "feed": "https://frankel.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "FL",
+      "stateLegYears": [
+        1986,
+        2002
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "moskowitz",
@@ -9244,11 +9553,12 @@
         "site": "https://moskowitz.house.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "FL",
       "stateLegYears": null,
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "fwilson",
@@ -9289,11 +9599,15 @@
         "site": "https://wilson.house.gov",
         "feed": "https://wilson.house.gov/common/rss//index.cfm?rss=49"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "FL",
+      "stateLegYears": [
+        1998,
+        2010
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "wassermanschultz",
@@ -9334,11 +9648,15 @@
         "site": "https://wassermanschultz.house.gov",
         "feed": "https://wassermanschultz.house.gov/atom.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "FL",
+      "stateLegYears": [
+        1992,
+        2004
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "diazbalart",
@@ -9379,11 +9697,15 @@
         "site": "https://mariodiazbalart.house.gov",
         "feed": "https://mariodiazbalart.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "FL",
+      "stateLegYears": [
+        1988,
+        2002
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "salazar",
@@ -9503,11 +9825,15 @@
         "site": "https://buddycarter.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "GA",
+      "stateLegYears": [
+        2005,
+        2014
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "bishop",
@@ -9547,11 +9873,15 @@
         "site": "https://bishop.house.gov",
         "feed": "https://bishop.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "GA",
+      "stateLegYears": [
+        1977,
+        1993
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "jack",
@@ -9672,11 +10002,15 @@
         "site": "https://nikemawilliams.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "GA",
+      "stateLegYears": [
+        2017,
+        2021
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "mcbath",
@@ -9797,11 +10131,15 @@
         "site": "https://austinscott.house.gov",
         "feed": "https://austinscott.house.gov/index.php?format=feed&type=rss"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "GA",
+      "stateLegYears": [
+        1997,
+        2010
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "clyde",
@@ -9882,11 +10220,15 @@
         "site": "https://loudermilk.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "GA",
+      "stateLegYears": [
+        2005,
+        2013
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "allen",
@@ -10039,11 +10381,15 @@
         "site": "https://moylan.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "GU",
+      "stateLegYears": [
+        2019,
+        2023
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "case",
@@ -10082,11 +10428,15 @@
         "site": "https://case.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "HI",
+      "stateLegYears": [
+        1994,
+        2002
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "tokuda",
@@ -10123,11 +10473,15 @@
         "site": "https://tokuda.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "HI",
+      "stateLegYears": [
+        2006,
+        2018
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "feenstra",
@@ -10162,11 +10516,12 @@
         "site": "https://feenstra.house.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "IA",
       "stateLegYears": null,
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "fulcher",
@@ -10204,11 +10559,15 @@
         "site": "https://fulcher.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "ID",
+      "stateLegYears": [
+        2005,
+        2014
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "simpson",
@@ -10249,11 +10608,15 @@
         "site": "https://simpson.house.gov",
         "feed": "https://simpson.house.gov/news/rss.aspx"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "ID",
+      "stateLegYears": [
+        1984,
+        1998
+      ],
       "campaignSite": "https://simpsonforcongress.com/",
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "jjackson",
@@ -10332,11 +10695,15 @@
         "site": "https://robinkelly.house.gov",
         "feed": "https://robinkelly.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "IL",
+      "stateLegYears": [
+        2003,
+        2007
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "ramirez",
@@ -10372,11 +10739,15 @@
         "site": "https://ramirez.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "IL",
+      "stateLegYears": [
+        2018,
+        2022
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "jgarcia",
@@ -10412,11 +10783,15 @@
         "site": "https://chuygarcia.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "IL",
+      "stateLegYears": [
+        1993,
+        1999
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "quigley",
@@ -10630,11 +11005,15 @@
         "site": "https://schakowsky.house.gov",
         "feed": "https://schakowsky.house.gov/index.php?format=feed&type=rss"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "IL",
+      "stateLegYears": [
+        1990,
+        1998
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "schneider",
@@ -10761,11 +11140,15 @@
         "site": "https://bost.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "IL",
+      "stateLegYears": [
+        1995,
+        2014
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "budzinski",
@@ -10923,11 +11306,15 @@
         "site": "https://lahood.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "IL",
+      "stateLegYears": [
+        2011,
+        2015
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "sorensen",
@@ -11083,11 +11470,15 @@
         "site": "https://stutzman.house.gov",
         "feed": "https://stutzman.house.gov/press_releases.rss"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "IN",
+      "stateLegYears": [
+        2002,
+        2010
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "baird",
@@ -11124,11 +11515,15 @@
         "site": "https://baird.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "IN",
+      "stateLegYears": [
+        2010,
+        2018
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "shreve",
@@ -11248,11 +11643,15 @@
         "site": "https://messmer.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "IN",
+      "stateLegYears": [
+        2008,
+        2024
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "houchin",
@@ -11288,11 +11687,15 @@
         "site": "https://houchin.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "IN",
+      "stateLegYears": [
+        2014,
+        2022
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "mann",
@@ -11368,11 +11771,15 @@
         "site": "https://schmidt.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "KS",
+      "stateLegYears": [
+        2001,
+        2011
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "davids",
@@ -11492,11 +11899,15 @@
         "site": "https://comer.house.gov",
         "feed": "https://comer.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "KY",
+      "stateLegYears": [
+        2001,
+        2012
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "guthrie",
@@ -11537,11 +11948,15 @@
         "site": "https://guthrie.house.gov",
         "feed": "https://guthrie.house.gov/common/rss/?rss=24"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "KY",
+      "stateLegYears": [
+        1999,
+        2008
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "mcgarvey",
@@ -11577,11 +11992,15 @@
         "site": "https://mcgarvey.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "KY",
+      "stateLegYears": [
+        2012,
+        2023
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "massie",
@@ -11712,11 +12131,15 @@
         "site": "https://scalise.house.gov",
         "feed": "https://scalise.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "LA",
+      "stateLegYears": [
+        1995,
+        2008
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "tcarter",
@@ -11751,11 +12174,12 @@
         "site": "https://troycarter.house.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "LA",
       "stateLegYears": null,
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "higgins",
@@ -11836,11 +12260,15 @@
         "site": "https://mikejohnson.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "LA",
+      "stateLegYears": [
+        2015,
+        2017
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "fields",
@@ -11878,11 +12306,15 @@
         "site": "https://fields.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "LA",
+      "stateLegYears": [
+        1988,
+        2020
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "neal",
@@ -12094,11 +12526,15 @@
         "site": "https://katherineclark.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MA",
+      "stateLegYears": [
+        2008,
+        2013
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "moulton",
@@ -12225,11 +12661,15 @@
         "site": "https://lynch.house.gov",
         "feed": "https://lynch.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MA",
+      "stateLegYears": [
+        1995,
+        2001
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "keating",
@@ -12269,11 +12709,15 @@
         "site": "https://keating.house.gov",
         "feed": "https://keating.house.gov/index.php?format=feed&type=rss"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MA",
+      "stateLegYears": [
+        1977,
+        1998
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "aharris",
@@ -12313,11 +12757,15 @@
         "site": "https://harris.house.gov",
         "feed": "https://harris.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MD",
+      "stateLegYears": [
+        1998,
+        2010
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "olszewski",
@@ -12352,11 +12800,15 @@
         "site": "https://olszewski.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MD",
+      "stateLegYears": [
+        2006,
+        2015
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "elfreth",
@@ -12392,11 +12844,15 @@
         "site": "https://elfreth.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MD",
+      "stateLegYears": [
+        2019,
+        2025
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "ivey",
@@ -12477,11 +12933,15 @@
         "site": "https://hoyer.house.gov",
         "feed": "https://hoyer.house.gov/index.php?format=feed&type=rss"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MD",
+      "stateLegYears": [
+        1967,
+        1978
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "mcclaindelaney",
@@ -12603,11 +13063,15 @@
         "site": "https://raskin.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MD",
+      "stateLegYears": [
+        2007,
+        2016
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "pingree",
@@ -12649,11 +13113,15 @@
         "site": "https://pingree.house.gov",
         "feed": "https://pingree.house.gov/index.php?format=feed&type=rss"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "ME",
+      "stateLegYears": [
+        1992,
+        2000
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "golden",
@@ -12688,11 +13156,15 @@
         "site": "https://golden.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "ME",
+      "stateLegYears": [
+        2014,
+        2018
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "bergman",
@@ -12775,11 +13247,15 @@
         "site": "https://moolenaar.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MI",
+      "stateLegYears": [
+        2003,
+        2014
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "scholten",
@@ -12863,11 +13339,15 @@
         "site": "https://walberg.house.gov",
         "feed": "https://walberg.house.gov/news/rss.aspx"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MI",
+      "stateLegYears": [
+        1983,
+        1998
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "dingell",
@@ -12947,11 +13427,15 @@
         "site": "https://mcdonaldrivet.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MI",
+      "stateLegYears": [
+        2023,
+        2025
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "mcclain",
@@ -13110,11 +13594,15 @@
         "site": "https://tlaib.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MI",
+      "stateLegYears": [
+        2009,
+        2014
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "thanedar",
@@ -13150,11 +13638,15 @@
         "site": "https://thanedar.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MI",
+      "stateLegYears": [
+        2021,
+        2023
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "finstad",
@@ -13191,11 +13683,15 @@
         "site": "https://finstad.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MN",
+      "stateLegYears": [
+        2003,
+        2009
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "craig",
@@ -13271,11 +13767,15 @@
         "site": "https://morrison.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MN",
+      "stateLegYears": [
+        2019,
+        2024
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "mccollum",
@@ -13316,11 +13816,15 @@
         "site": "https://mccollum.house.gov",
         "feed": "https://mccollum.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MN",
+      "stateLegYears": [
+        1992,
+        2001
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "omar",
@@ -13355,11 +13859,15 @@
         "site": "https://omar.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MN",
+      "stateLegYears": [
+        2017,
+        2019
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "emmer",
@@ -13399,11 +13907,15 @@
         "site": "https://emmer.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MN",
+      "stateLegYears": [
+        2005,
+        2011
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "fischbach",
@@ -13440,11 +13952,15 @@
         "site": "https://fischbach.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MN",
+      "stateLegYears": [
+        1996,
+        2018
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "stauber",
@@ -13559,14 +14075,18 @@
         "site": "https://onder.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MO",
+      "stateLegYears": [
+        2007,
+        2023
+      ],
       "campaignSite": "https://robertonder.com/",
       "campaignSites": [
         "https://bobonder.com/"
       ],
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "alford",
@@ -13695,11 +14215,15 @@
         "site": "https://graves.house.gov",
         "feed": "https://graves.house.gov/common/rss/index.cfm?rss=25"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MO",
+      "stateLegYears": [
+        1992,
+        2000
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "burlison",
@@ -13736,14 +14260,18 @@
         "site": "https://burlison.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MO",
+      "stateLegYears": [
+        2009,
+        2023
+      ],
       "campaignSite": "https://ericburlisonforcongress.com/",
       "openstates": null,
       "legiscan": null,
       "campaignSites": [
         "https://ericburlison.com/"
-      ]
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "jsmith",
@@ -13783,11 +14311,15 @@
         "site": "https://jasonsmith.house.gov",
         "feed": "https://jasonsmith.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MO",
+      "stateLegYears": [
+        2005,
+        2013
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "kinghinds",
@@ -14031,11 +14563,15 @@
         "site": "https://zinke.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "MT",
+      "stateLegYears": [
+        2009,
+        2011
+      ],
       "campaignSite": "https://ryanzinke.com/",
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "downing",
@@ -14111,14 +14647,18 @@
         "site": "https://dondavis.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NC",
+      "stateLegYears": [
+        2009,
+        2023
+      ],
       "campaignSite": "https://votedondavis.com/",
       "notCampaignSites": [
         "https://dondavis.com/"
       ],
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "ross",
@@ -14154,11 +14694,12 @@
         "site": "https://ross.house.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "NC",
       "stateLegYears": null,
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "foushee",
@@ -14195,11 +14736,15 @@
         "site": "https://foushee.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NC",
+      "stateLegYears": [
+        2013,
+        2023
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "foxx",
@@ -14240,11 +14785,15 @@
         "site": "https://foxx.house.gov",
         "feed": "https://foxx.house.gov/common/rss/?rss=55"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NC",
+      "stateLegYears": [
+        1994,
+        2004
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "rouzer",
@@ -14284,11 +14833,15 @@
         "site": "https://rouzer.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NC",
+      "stateLegYears": [
+        2009,
+        2012
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "mharris",
@@ -14404,11 +14957,15 @@
         "site": "https://edwards.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NC",
+      "stateLegYears": [
+        2016,
+        2023
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "adams",
@@ -14449,11 +15006,15 @@
         "site": "https://adams.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NC",
+      "stateLegYears": [
+        1994,
+        2014
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "fedorchak",
@@ -14528,7 +15089,7 @@
         "site": "https://flood.house.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "NE",
       "stateLegYears": null,
       "campaignSite": "https://mikeflood.com/",
       "openstates": null,
@@ -14536,7 +15097,8 @@
       "campaignSites": [
         "https://floodforcongress.com/",
         "https://mikefloodforcongress.com/"
-      ]
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "bacon",
@@ -14620,11 +15182,15 @@
         "site": "https://adriansmith.house.gov",
         "feed": "https://adriansmith.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NE",
+      "stateLegYears": [
+        1999,
+        2007
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "goodlander",
@@ -14704,11 +15270,15 @@
         "site": "https://norcross.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NJ",
+      "stateLegYears": [
+        2010,
+        2014
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "conaway",
@@ -14742,11 +15312,15 @@
         "site": "https://conaway.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NJ",
+      "stateLegYears": [
+        1998,
+        2025
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "csmith",
@@ -14873,11 +15447,15 @@
         "site": "https://pallone.house.gov",
         "feed": "https://pallone.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NJ",
+      "stateLegYears": [
+        1983,
+        1988
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "menendez",
@@ -14953,11 +15531,15 @@
         "site": "https://pou.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NJ",
+      "stateLegYears": [
+        1997,
+        2025
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "mciver",
@@ -15072,14 +15654,18 @@
         "site": "https://watsoncoleman.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NJ",
+      "stateLegYears": [
+        1998,
+        2014
+      ],
       "campaignSite": "https://bonniewatsoncoleman.com/",
       "campaignSites": [
         "https://bonniewatsoncoleman.org/"
       ],
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "stansbury",
@@ -15114,11 +15700,15 @@
         "site": "https://stansbury.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NM",
+      "stateLegYears": [
+        2019,
+        2021
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "vasquez",
@@ -15241,11 +15831,15 @@
         "site": "https://titus.house.gov",
         "feed": "https://titus.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NV",
+      "stateLegYears": [
+        1989,
+        2008
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "amodei",
@@ -15286,11 +15880,15 @@
         "site": "https://amodei.house.gov",
         "feed": "https://amodei.house.gov/common/rss//?rss=49"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NV",
+      "stateLegYears": [
+        1997,
+        2011
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "slee",
@@ -15370,11 +15968,15 @@
         "site": "https://horsford.house.gov",
         "feed": "https://horsford.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NV",
+      "stateLegYears": [
+        2004,
+        2012
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "lalota",
@@ -15449,11 +16051,15 @@
         "site": "https://garbarino.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NY",
+      "stateLegYears": [
+        2013,
+        2020
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "suozzi",
@@ -15575,11 +16181,15 @@
         "site": "https://meeks.house.gov",
         "feed": "https://meeks.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NY",
+      "stateLegYears": [
+        1992,
+        1998
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "meng",
@@ -15618,11 +16228,15 @@
         "site": "https://meng.house.gov",
         "feed": "https://meng.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NY",
+      "stateLegYears": [
+        2009,
+        2012
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "velazquez",
@@ -15706,11 +16320,15 @@
         "site": "https://jeffries.house.gov",
         "feed": "https://jeffries.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NY",
+      "stateLegYears": [
+        2007,
+        2012
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "clarke",
@@ -15830,11 +16448,15 @@
         "site": "https://malliotakis.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NY",
+      "stateLegYears": [
+        2011,
+        2021
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "nadler",
@@ -15874,11 +16496,15 @@
         "site": "https://nadler.house.gov",
         "feed": "https://nadler.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NY",
+      "stateLegYears": [
+        1977,
+        1992
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "espaillat",
@@ -15917,11 +16543,15 @@
         "site": "https://espaillat.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NY",
+      "stateLegYears": [
+        1996,
+        2016
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "ocasiocortez",
@@ -16038,11 +16668,15 @@
         "site": "https://latimer.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NY",
+      "stateLegYears": [
+        2005,
+        2017
+      ],
       "campaignSite": "https://latimerforcongress.com/",
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "ryan",
@@ -16160,11 +16794,15 @@
         "site": "https://tonko.house.gov",
         "feed": "https://tonko.house.gov/rss/press-releases.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NY",
+      "stateLegYears": [
+        1983,
+        2007
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "stefanik",
@@ -16244,11 +16882,15 @@
         "site": "https://mannion.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NY",
+      "stateLegYears": [
+        2020,
+        2024
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "langworthy",
@@ -16325,11 +16967,15 @@
         "site": "https://tenney.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NY",
+      "stateLegYears": [
+        2011,
+        2016
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "morelle",
@@ -16365,11 +17011,15 @@
         "site": "https://morelle.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NY",
+      "stateLegYears": [
+        1991,
+        2018
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "tkennedy",
@@ -16407,11 +17057,15 @@
         "site": "https://kennedy.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "NY",
+      "stateLegYears": [
+        2011,
+        2024
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "landsman",
@@ -16531,11 +17185,15 @@
         "site": "https://beatty.house.gov",
         "feed": "https://beatty.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "OH",
+      "stateLegYears": [
+        1999,
+        2008
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "jordan",
@@ -16575,11 +17233,15 @@
         "site": "https://jordan.house.gov",
         "feed": "https://jordan.house.gov/news/rss.aspx"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "OH",
+      "stateLegYears": [
+        1995,
+        2006
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "latta",
@@ -16620,11 +17282,15 @@
         "site": "https://latta.house.gov",
         "feed": "https://latta.house.gov/news/rss.aspx"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "OH",
+      "stateLegYears": [
+        1997,
+        2007
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "rulli",
@@ -16657,11 +17323,15 @@
         "site": "https://rulli.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "OH",
+      "stateLegYears": [
+        2019,
+        2024
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "davidson",
@@ -16782,11 +17452,12 @@
         "site": "https://balderson.house.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "OH",
       "stateLegYears": null,
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "sykes",
@@ -16823,11 +17494,15 @@
         "site": "https://sykes.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "OH",
+      "stateLegYears": [
+        2015,
+        2022
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "djoyce",
@@ -16909,11 +17584,15 @@
         "site": "https://brecheen.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "OK",
+      "stateLegYears": [
+        2010,
+        2018
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "lucas",
@@ -16954,11 +17633,15 @@
         "site": "https://lucas.house.gov",
         "feed": "https://lucas.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "OK",
+      "stateLegYears": [
+        1988,
+        1994
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "cole",
@@ -16999,11 +17682,15 @@
         "site": "https://cole.house.gov",
         "feed": "https://cole.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "OK",
+      "stateLegYears": [
+        1988,
+        1991
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "bice",
@@ -17038,11 +17725,15 @@
         "site": "https://bice.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "OK",
+      "stateLegYears": [
+        2014,
+        2020
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "bonamici",
@@ -17083,11 +17774,15 @@
         "site": "https://bonamici.house.gov",
         "feed": "https://bonamici.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "OR",
+      "stateLegYears": [
+        2007,
+        2011
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "bentz",
@@ -17123,11 +17818,12 @@
         "site": "https://bentz.house.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "OR",
       "stateLegYears": null,
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "dexter",
@@ -17163,11 +17859,15 @@
         "site": "https://dexter.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "OR",
+      "stateLegYears": [
+        2020,
+        2024
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "hoyle",
@@ -17203,11 +17903,15 @@
         "site": "https://hoyle.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "OR",
+      "stateLegYears": [
+        2009,
+        2017
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "bynum",
@@ -17243,11 +17947,15 @@
         "site": "https://bynum.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "OR",
+      "stateLegYears": [
+        2017,
+        2025
+      ],
       "campaignSite": "https://janellebynum.com/",
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "salinas",
@@ -17283,14 +17991,18 @@
         "site": "https://salinas.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "OR",
+      "stateLegYears": [
+        2017,
+        2023
+      ],
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
       "notCampaignSites": [
         "https://jasonminnicozzi.com/"
-      ]
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "boyle",
@@ -17329,11 +18041,15 @@
         "site": "https://boyle.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "PA",
+      "stateLegYears": [
+        2008,
+        2014
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "devans",
@@ -17371,11 +18087,15 @@
         "site": "https://evans.house.gov",
         "feed": "https://evans.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "PA",
+      "stateLegYears": [
+        1981,
+        2016
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "dean",
@@ -17413,11 +18133,15 @@
         "site": "https://dean.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "PA",
+      "stateLegYears": [
+        2012,
+        2018
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "scanlon",
@@ -17578,14 +18302,18 @@
         "site": "https://smucker.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "PA",
+      "stateLegYears": [
+        2009,
+        2016
+      ],
       "campaignSite": "https://smuckerforcongress.com/",
       "notCampaignSites": [
         "https://lloydsmuckerforcongress.com/"
       ],
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "leepa",
@@ -17622,11 +18350,15 @@
         "site": "https://summerlee.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "PA",
+      "stateLegYears": [
+        2019,
+        2022
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "jjoyce",
@@ -17703,11 +18435,15 @@
         "site": "https://reschenthaler.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "PA",
+      "stateLegYears": [
+        2015,
+        2019
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "gthompson",
@@ -17990,11 +18726,15 @@
         "site": "https://mace.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "SC",
+      "stateLegYears": [
+        2018,
+        2020
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "jwilson",
@@ -18035,11 +18775,15 @@
         "site": "https://joewilson.house.gov",
         "feed": "https://joewilson.house.gov/news/rss.aspx"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "SC",
+      "stateLegYears": [
+        1984,
+        2001
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "sbiggs",
@@ -18119,11 +18863,15 @@
         "site": "https://timmons.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "SC",
+      "stateLegYears": [
+        2016,
+        2018
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "norman",
@@ -18162,11 +18910,15 @@
         "site": "https://norman.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "SC",
+      "stateLegYears": [
+        2005,
+        2017
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "clyburn",
@@ -18247,11 +18999,15 @@
         "site": "https://fry.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "SC",
+      "stateLegYears": [
+        2015,
+        2022
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "djohnson",
@@ -18364,11 +19120,12 @@
         "site": "https://burchett.house.gov",
         "feed": null
       },
-      "stateLeg": null,
+      "stateLeg": "TN",
       "stateLegYears": null,
       "campaignSite": "https://burchettforcongress.com/",
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "fleischmann",
@@ -18614,11 +19371,15 @@
         "site": "https://cohen.house.gov",
         "feed": "https://cohen.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "TN",
+      "stateLegYears": [
+        1982,
+        2006
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "nmoran",
@@ -18776,11 +19537,15 @@
         "site": "https://fallon.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "TX",
+      "stateLegYears": [
+        2013,
+        2021
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "gooden",
@@ -18815,11 +19580,15 @@
         "site": "https://gooden.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "TX",
+      "stateLegYears": [
+        2017,
+        2019
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "ellzey",
@@ -18853,11 +19622,15 @@
         "site": "https://ellzey.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "TX",
+      "stateLegYears": [
+        2021,
+        2021
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "fletcher",
@@ -19103,11 +19876,15 @@
         "site": "https://craiggoldman.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "TX",
+      "stateLegYears": [
+        2013,
+        2025
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "rjackson",
@@ -19188,11 +19965,15 @@
         "site": "https://weber.house.gov",
         "feed": "https://weber.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "TX",
+      "stateLegYears": [
+        2009,
+        2013
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "escobar",
@@ -19398,11 +20179,15 @@
         "site": "https://castro.house.gov",
         "feed": "https://castro.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "TX",
+      "stateLegYears": [
+        2002,
+        2012
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "roy",
@@ -19690,11 +20475,15 @@
         "site": "https://cuellar.house.gov",
         "feed": "https://cuellar.house.gov/news/rss.aspx"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "TX",
+      "stateLegYears": [
+        1987,
+        2001
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "sgarcia",
@@ -19730,11 +20519,15 @@
         "site": "https://sylviagarcia.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "TX",
+      "stateLegYears": [
+        2013,
+        2019
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "crockett",
@@ -19770,11 +20563,15 @@
         "site": "https://crockett.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "TX",
+      "stateLegYears": [
+        2021,
+        2023
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "jcarter",
@@ -19855,11 +20652,15 @@
         "site": "https://juliejohnson.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "TX",
+      "stateLegYears": [
+        2019,
+        2025
+      ],
       "campaignSite": "https://juliejohnsonforcongress.com/",
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "veasey",
@@ -19900,11 +20701,15 @@
         "site": "https://veasey.house.gov",
         "feed": "https://veasey.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "TX",
+      "stateLegYears": [
+        2004,
+        2012
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "casar",
@@ -20027,11 +20832,15 @@
         "site": "https://doggett.house.gov",
         "feed": "https://doggett.house.gov/index.php/component/ninjarsssyndicator/?feed_id=1&format=raw"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "TX",
+      "stateLegYears": [
+        1973,
+        1985
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "hunt",
@@ -20186,11 +20995,15 @@
         "site": "https://mikekennedy.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "UT",
+      "stateLegYears": [
+        2013,
+        2025
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "owens",
@@ -20272,11 +21085,15 @@
         "site": "https://bobbyscott.house.gov",
         "feed": "https://www.house.gov/index.php?format=feed&type=rss"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "VA",
+      "stateLegYears": [
+        1978,
+        1993
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "mcclellan",
@@ -20311,11 +21128,15 @@
         "site": "https://mcclellan.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "VA",
+      "stateLegYears": [
+        2006,
+        2023
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "mcguire",
@@ -20351,11 +21172,15 @@
         "site": "https://mcguire.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "VA",
+      "stateLegYears": [
+        2018,
+        2025
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "cline",
@@ -20393,11 +21218,15 @@
         "site": "https://cline.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "VA",
+      "stateLegYears": [
+        2002,
+        2018
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "vindman",
@@ -20523,11 +21352,15 @@
         "site": "https://morgangriffith.house.gov",
         "feed": "https://morgangriffith.house.gov/news/rss.aspx"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "VA",
+      "stateLegYears": [
+        1994,
+        2010
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "subramanyam",
@@ -20563,11 +21396,15 @@
         "site": "https://subramanyam.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "VA",
+      "stateLegYears": [
+        2020,
+        2025
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "walkinshaw",
@@ -20683,11 +21520,15 @@
         "site": "https://balint.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "VT",
+      "stateLegYears": [
+        2015,
+        2023
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "delbene",
@@ -20816,11 +21657,15 @@
         "site": "https://newhouse.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "WA",
+      "stateLegYears": [
+        2003,
+        2009
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "baumgartner",
@@ -20855,11 +21700,15 @@
         "site": "https://baumgartner.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "WA",
+      "stateLegYears": [
+        2011,
+        2019
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "randall",
@@ -20892,11 +21741,15 @@
         "site": "https://randall.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "WA",
+      "stateLegYears": [
+        2019,
+        2024
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "jayapal",
@@ -20936,11 +21789,15 @@
         "site": "https://jayapal.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "WA",
+      "stateLegYears": [
+        2015,
+        2016
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "schrier",
@@ -21021,11 +21878,15 @@
         "site": "https://adamsmith.house.gov",
         "feed": "https://www.house.gov/news/rss.aspx"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "WA",
+      "stateLegYears": [
+        1991,
+        1997
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "strickland",
@@ -21106,11 +21967,15 @@
         "site": "https://pocan.house.gov",
         "feed": "https://pocan.house.gov/rss.xml"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "WI",
+      "stateLegYears": [
+        1999,
+        2013
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "gmoore",
@@ -21151,11 +22016,15 @@
         "site": "https://gwenmoore.house.gov",
         "feed": "https://gwenmoore.house.gov/common/rss/index.cfm?rss=49"
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "WI",
+      "stateLegYears": [
+        1989,
+        2004
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "fitzgerald",
@@ -21189,11 +22058,15 @@
         "site": "https://fitzgerald.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "WI",
+      "stateLegYears": [
+        1995,
+        2021
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "grothman",
@@ -21233,11 +22106,15 @@
         "site": "https://grothman.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "WI",
+      "stateLegYears": [
+        1993,
+        2015
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "tiffany",
@@ -21271,11 +22148,15 @@
         "site": "https://tiffany.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "WI",
+      "stateLegYears": [
+        2011,
+        2020
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "wied",
@@ -21351,14 +22232,18 @@
         "site": "https://miller.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "WV",
+      "stateLegYears": [
+        2006,
+        2018
+      ],
       "campaignSite": "https://carolmillerforcongress.com/",
       "openstates": null,
       "legiscan": null,
       "campaignSites": [
         "https://electcarolmiller.com/"
-      ]
+      ],
+      "stateLegFrom": "state-service"
     },
     {
       "id": "rmoore",
@@ -21391,11 +22276,15 @@
         "site": "https://rileymoore.house.gov",
         "feed": null
       },
-      "stateLeg": null,
-      "stateLegYears": null,
+      "stateLeg": "WV",
+      "stateLegYears": [
+        2017,
+        2019
+      ],
       "campaignSite": null,
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "stateLegFrom": "state-service"
     },
     {
       "id": "colom",

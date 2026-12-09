@@ -21,6 +21,10 @@ OPENSTATES_API_KEY=
 # https://legiscan.com/legiscan
 LEGISCAN_API_KEY=
 
+# America's Political Pulse: members' press releases and newsletters for the Top 3 issues (free account). Read by npm run pulse:congress.
+# https://americaspoliticalpulse.com/api
+PULSE_KEY=
+
 # Optional. LDA.gov: lobbying filings (works without a key at a lower rate limit)
 # https://lda.gov/
 LDA_API_KEY=

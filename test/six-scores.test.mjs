@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {leanLabel,issueLeans,ideology,ratingsLean,dwLean,keepsTheirWord,showsUp,unbought,unboughtPledges,stockHoldings,aboveBoard,tradeConflicts,behaviorCci,peopleFirst,SIX,UNBOUGHT,lobbySummary,tradeCoverage,tradesIn,TRADES_FRESH_DAYS} from '../public/six-scores.js';
+import {leanLabel,issueLeans,ideology,ratingsLean,dwLean,keepsTheirWord,showsUp,unbought,unboughtPledges,stockHoldings,aboveBoard,tradeConflicts,behaviorCci,peopleFirst,SIX,UNBOUGHT,lobbySummary,tradeCoverage,tradesIn,TRADES_FRESH_DAYS,provisionalDetail} from '../public/six-scores.js';
 import {makeScorer} from '../public/scoring.js';
 
 const read=f=>JSON.parse(fs.readFileSync(new URL(`../${f}`,import.meta.url),'utf8'));
@@ -30,8 +30,8 @@ test('Trustworthy (Keeps Their Word before Dec. 2, 2026) and Effectiveness (Show
   const st=a=>({assessment:a});
   // 4 kept, 2 partially kept (one a compromise), 1 broken: 100 × (4 + 0.5 + 0.5) ÷ 7 = 71.
   const w=keepsTheirWord({statements:[st('consistent'),st('consistent'),st('consistent'),st('consistent'),st('partial'),st('compromise'),st('contradiction'),{assessment:'consistent',debate:true}]});
-  // 7 decided: provisional since Dec. 3, 2026 (a grade needs 10)
-  assert.deepEqual([w.pct,w.letter,w.provisional.pct],[null,undefined,71.4]);
+  // 7 decided: a grade (since Dec. 6, 2026 it needs 7; 10 before)
+  assert.deepEqual([w.pct,w.letter,w.provisional],[71.4,'C',null]);
   assert.deepEqual(w.parts.find(p=>p.key==='partly'),{key:'partly',label:'Partially kept (½)',value:2});
   assert.deepEqual(w.parts.map(p=>p.key),['promises','truth','kept','partly','broken','alleged','clear'],'the two parts, then the four verdicts and the count');
   assert.deepEqual([w.parts[0].value,w.parts[0].weight,w.parts[1].value,w.parts[1].weight],[71.4,1,null,0],'no checked claims: promises count in full');
@@ -73,7 +73,31 @@ test('Big Money Independence: their published formula, with the House weights',(
   const sen=unbought({...member,chamber:'S'},{sizes,pacRows:[{kind:'corporate',amount:400_000}],snapshot,trades,pledges});
   assert.deepEqual([sen.parts[0].points,sen.parts[1].points],[7.6,-4]);
   // An open-ended value on their report, or a blind trust.
-  assert.match(stockHoldings({assets:[{name:'Acme',type:'Stock',value:'Over $50,000,000'}]}).why,/open-ended/);
+  // Rule 1 (Dec. 9, 2026): an open-ended value counts at its floor, and the total is a minimum.
+  const openH=stockHoldings({assets:[{name:'Acme',type:'Stock',value:'Over $50,000,000'},{name:'CMG - Chipotle',type:'Corporate Securities Stock',owner:'spouse',value:'Over $1,000,000 and held independently by spouse or dependent child'},{name:'Beta',type:'Stock',value:'$1,001 - $15,000'}]});
+  assert.equal(openH.why,null);assert.equal(openH.atLeast,true);assert.equal(openH.value,50_000_001+1_000_001+8000.5);
+  assert.deepEqual(openH.open.map(o=>o.floor),[50_000_001,1_000_001]);
+  // The grade is a maximum: its worst case takes the full 20 points; it stands ("at most") when the letter is the same.
+  const spouseOpen={assets:[{name:'CMG - Chipotle',type:'Corporate Securities Stock',owner:'spouse',value:'Over $1,000,000 and held independently by spouse or dependent child'}]};
+  const atMost=unbought(member,{sizes,pacRows:[{kind:'corporate',amount:300_000},{kind:'labor',amount:100_000}],snapshot:spouseOpen,trades,pledges});
+  const st1=atMost.parts.find(p=>p.key==='stocks');
+  assert.equal(st1.floor,true);assert.match(st1.note,/^At least \$1,000,001 in 1 individual stock: 1 is listed only as "Over \$1,000,000", counted at the bottom/);
+  assert.ok(atMost.range.low<atMost.range.high);
+  assert.equal(atMost.range.low,Math.round((atMost.raw+(-st1.points)-UNBOUGHT.stocks.max)*10)/10);
+  if(atMost.pct!=null){assert.equal(atMost.atMost,true);assert.equal(atMost.letter,atMost.pct>=60?atMost.pct>=70?atMost.letter:'D':'F');}
+  // When the worst case would change the letter, it is provisional with the range: no letter, not ranked.
+  let split=null;
+  for(let g=0;g<=400_000&&!split;g+=2_000){const x=unbought(member,{sizes,pacRows:[{kind:'labor',amount:100_000}],earmarks:g?[{group:'J Street',amount:g}]:[],snapshot:spouseOpen,trades,pledges});
+    if(x.provisional?.openEnded)split=x;}
+  assert.ok(split,'some earmark total puts the floor and the worst case on two letters');
+  assert.equal(split.pct,null);assert.equal(split.letter,undefined);assert.match(split.why,/^Between [\d.]+% and [\d.]+%: a stock on their annual report has an open-ended value/);
+  assert.match(provisionalDetail('unbought',split.provisional),/^Between/);
+  // A House report's "None" (sold during the year, so nothing held at its end) counts as $0, not unreadable; seen on
+  // Pelosi's 2025 report (PayPal, [ST], value None, income "Dividends, Capital Loss").
+  const sold=stockHoldings({assets:[{name:'PayPal Holdings, Inc. (PYPL)',code:'ST',owner:'spouse',value:'None'},{name:'Apple Inc. (AAPL)',code:'ST',value:'$15,001 - $50,000'}]});
+  assert.equal(sold.why,null);assert.equal(sold.value,32500.5);assert.equal(sold.count,2);
+  assert.match(stockHoldings({assets:[{name:'Acme',type:'Stock',value:'Undetermined'}]}).why,/can't be read/,'unknown stays unknown');
+  assert.equal(stockHoldings({assets:[{name:'Acme',type:'Stock',value:'Undetermined'}]}).value,null);
   assert.equal(stockHoldings(null,{status:'blind-trust'}).value,0);
   assert.match(unbought({...member,office:'President'}).why,/president/);
   // Not in Congress (a candidate, a member-elect): no trade reports are filed, so the grade needs only their report.

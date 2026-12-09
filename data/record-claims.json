@@ -514,6 +514,32 @@
     "matches": true,
     "note": null,
     "reviewed": "2026-12-02"
+   },
+   {
+    "type": "vote",
+    "claim": "Bill proudly voted for HR 1, the For the People Act.",
+    "date": "2020-10-21",
+    "url": "https://web.archive.org/web/20201021222718/https://billfoster.com/issue/election-security-reform/",
+    "where": "Campaign website, 2020: Election Security & Ethics Reform - Bill Foster for Congress",
+    "bill": null,
+    "record": {
+     "text": "Voted yes on passage of H.R. 1 (116th Congress; House, March 8, 2019).",
+     "url": "https://voteview.com/rollcall/RH1160117",
+     "votes": [
+      {
+       "bill": "116-hr-1",
+       "chamber": "H",
+       "roll": 117,
+       "date": "2019-03-08",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1160117"
+      }
+     ]
+    },
+    "matches": true,
+    "note": "Checked automatically: Their final votes match what they said.",
+    "reviewed": "2026-12-09",
+    "auto": true
    }
   ],
   "green": [
@@ -1584,6 +1610,34 @@
     "matches": true,
     "note": null,
     "reviewed": "2026-12-02"
+   }
+  ],
+  "simpson": [
+   {
+    "type": "vote",
+    "claim": "- I voted in favor of H.R. 358, the Protect Life Act",
+    "date": "2016-10-19",
+    "url": "https://web.archive.org/web/20161019170236/http://www.simpsonforcongress.com/hot-issues/",
+    "where": "Campaign website, 2016: Hot Issues | Mike Simpson for Congress - Idaho's Congressman",
+    "bill": null,
+    "record": {
+     "text": "Voted yes on passage of H.R. 358 (112th Congress; House, October 13, 2011).",
+     "url": "https://voteview.com/rollcall/RH1120785",
+     "votes": [
+      {
+       "bill": "112-hr-358",
+       "chamber": "H",
+       "roll": 785,
+       "date": "2011-10-13",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1120785"
+      }
+     ]
+    },
+    "matches": true,
+    "note": "Checked automatically: Their final votes match what they said.",
+    "reviewed": "2026-12-09",
+    "auto": true
    }
   ]
  }

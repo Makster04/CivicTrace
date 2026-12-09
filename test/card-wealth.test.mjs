@@ -20,7 +20,8 @@ test('stocks owned: individual stocks only, at the middle of each range; a blind
   const bt=cardWealth({'net-worth-senate':annual({assets:[{name:'Qualified Blind Trust',type:'Trust',value:'$1,000,001 - $5,000,000'}]})},{cycle:2026});
   assert.equal(bt.stocks.blindTrust,true);
   const open=cardWealth({'net-worth-senate':annual({assets:[{name:'Apple Inc.',type:'Stock',value:'Over $50,000,000'}]})},{cycle:2026});
-  assert.equal(open.stocks.value,null);assert.match(open.stocks.why,/open-ended/);
+  // an open-ended value counts at its floor and the total is a minimum (Rule 1, Dec. 9, 2026)
+  assert.deepEqual([open.stocks.value,open.stocks.atLeast,open.stocks.why],[50_000_001,true,null]);
 });
 test('stock trades: this cycle\'s, with those reported more than 45 days after the trade',()=>{
   const rows=[trade('a','2025-03-01','2025-03-20'),trade('b','2025-06-01','2025-09-01'),trade('c','2024-11-01','2024-11-10')];
