@@ -74,6 +74,12 @@ test('Big Money Independence: their published formula, with the House weights',(
   assert.deepEqual([sen.parts[0].points,sen.parts[1].points],[7.6,-4]);
   // An open-ended value on their report, or a blind trust.
   assert.match(stockHoldings({assets:[{name:'Acme',type:'Stock',value:'Over $50,000,000'}]}).why,/open-ended/);
+  // A House report's "None" (sold during the year, so nothing held at its end) counts as $0, not unreadable; seen on
+  // Pelosi's 2025 report (PayPal, [ST], value None, income "Dividends, Capital Loss").
+  const sold=stockHoldings({assets:[{name:'PayPal Holdings, Inc. (PYPL)',code:'ST',owner:'spouse',value:'None'},{name:'Apple Inc. (AAPL)',code:'ST',value:'$15,001 - $50,000'}]});
+  assert.equal(sold.why,null);assert.equal(sold.value,32500.5);assert.equal(sold.count,2);
+  assert.match(stockHoldings({assets:[{name:'Acme',type:'Stock',value:'Undetermined'}]}).why,/can't be read/,'unknown stays unknown');
+  assert.equal(stockHoldings({assets:[{name:'Acme',type:'Stock',value:'Undetermined'}]}).value,null);
   assert.equal(stockHoldings(null,{status:'blind-trust'}).value,0);
   assert.match(unbought({...member,office:'President'}).why,/president/);
   // Not in Congress (a candidate, a member-elect): no trade reports are filed, so the grade needs only their report.

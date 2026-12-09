@@ -8,7 +8,7 @@
 //   npm run bmi:why -- --names    also lists who waits on each
 import fs from 'node:fs';
 import {fileURLToPath,pathToFileURL} from 'node:url';
-import {tradeCoverage,TRADES_FRESH_DAYS} from '../public/six-scores.js';
+import {tradeCoverage,stockHoldings,TRADES_FRESH_DAYS} from '../public/six-scores.js';
 
 const read=f=>JSON.parse(fs.readFileSync(fileURLToPath(new URL(`../${f}`,import.meta.url)),'utf8'));
 // What one member's grade waits on: a list of reasons (empty when nothing in the disclosures holds it back).
@@ -18,6 +18,8 @@ export function waitsOn(person,fin,{bulkKinds={},now=Date.now()}={}){
   if(person.pac!==0&&!Object.values(bulkKinds[person.id]||{}).some(a=>a>0))out.push('PAC money not sorted by type (FEC bulk files)');
   const snap=d?.netWorth;
   if(person.holdings?.status!=='blind-trust'&&(!snap||(!snap.unreadable&&!Array.isArray(snap.assets))))out.push('annual disclosure not read yet');
+  // A read report whose stocks can't be totaled (an open-ended "Over $1,000,000" value, or one that can't be read).
+  else if(person.holdings?.status!=='blind-trust'&&Array.isArray(snap?.assets)&&!snap.unreadable){const h=stockHoldings(snap);if(h.value==null)out.push(/open-ended/.test(h.why)?'a stock value on their annual report is open-ended':'a stock value on their annual report can\'t be read');}
   const kind=person.chamber==='S'?'trades-senate':'trades-house',job=fin?.sourceCoverage?.[person.id]?.[kind];
   const t=tradeCoverage(job?.last_success?{more:!!d?.tradesMore}:null,job,d?.tradesUnread||[],now);
   if(!t.readable){
