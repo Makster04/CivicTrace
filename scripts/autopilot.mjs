@@ -20,6 +20,9 @@ import {execFile} from 'node:child_process';
 import {congressOn} from './build-across.mjs';
 
 export const STATE='.local/autopilot.json',REMINDERS='.local/reminders.json',TIMES='.local/job-times.jsonl';
+// The jobs failing right now, with the end of each one's output (since Dec. 9, 2026): in data/ so AUTO_PUSH takes it to
+// GitHub, where the daily auto-fix task reads it. Only jobs that are failing are listed; a job that succeeds is taken off.
+export const FAILURES='data/autopilot-failures.json';
 const FEC=new Set(['corporate-pacs','superpac-races','outside','money','campaign-sites','legal']);
 export const JOBS=[
   // Every few days first (score-critical, cheap), so a long monthly FEC job never holds them up; then monthly, quarterly, yearly.
@@ -135,6 +138,33 @@ export function remind(root,key,text,{notify=process.platform==='darwin',now=new
   if(notify)execFile('osascript',['-e',`display notification ${JSON.stringify(text.slice(0,220))} with title "Public Ledger"`],()=>{});
   return true;
 }
+// Keys, tokens and passwords never leave the Mac: the values of .dev.vars' secrets, api_key=… in a link, a Bearer token
+// and a home folder's user name are hidden before a log goes into data/autopilot-failures.json.
+export function scrub(s,env=process.env){
+  let t=String(s||'');
+  for(const [k,v] of Object.entries(env))if(/KEY|TOKEN|SECRET|PASSWORD|PASS\b/i.test(k)&&v&&String(v).length>=6)t=t.split(String(v)).join('[hidden]');
+  return t.replace(/((?:api[_-]?key|apikey|token|key|access_token|secret)=)[^&\s"']+/gi,'$1[hidden]')
+    .replace(/(Bearer\s+)[\w.\-~+\/]+=*/gi,'$1[hidden]').replace(/(x-api-key["']?\s*[:=]\s*["']?)[^\s"',}]+/gi,'$1[hidden]')
+    .replace(/\/(Users|home)\/[^\/\s]+/g,'~');
+}
+// The last lines a failed step printed (its error output, then what it printed before), cut to what's useful.
+export function logTail(r,lines=40){
+  const all=[...String(r?.out||'').split('\n'),...String(r?.err||'').split('\n')].map(l=>l.trimEnd()).filter(l=>l.trim());
+  return scrub(all.slice(-lines).join('\n')).slice(-6000);
+}
+// data/autopilot-failures.json from the state: every job with a failure since its last success. Written only when it changes.
+export function writeFailures(root,state,logs={},{now=new Date()}={}){
+  const file=path.join(root,FAILURES),old=readJSON(file,{});
+  const jobs={};
+  for(const j of JOBS){const st=state[j.key];if(!st?.failures)continue;
+    const prev=old.jobs?.[j.key]||{};
+    jobs[j.key]={what:j.what,failures:st.failures,since:st.since||prev.since||st.failedAt,lastFailedAt:st.failedAt,error:scrub(st.error||''),
+      step:logs[j.key]?.step||prev.step||null,log:logs[j.key]?.log??prev.log??null};}
+  const next={note:'Autopilot jobs failing on the computer that runs npm start, written by scripts/autopilot.mjs. Empty when every job is working.',jobs};
+  if(JSON.stringify({...old,updated:undefined})===JSON.stringify({...next,updated:undefined}))return false;
+  if(!Object.keys(jobs).length&&!fs.existsSync(file))return false;
+  writeJSON(file,{...next,updated:now.toISOString()});return true;
+}
 export function clearReminder(root,key){const file=path.join(root,REMINDERS),all=readJSON(file,{});if(all[key]){delete all[key];writeJSON(file,all);}}
 
 // One run: every job that's due, in order. run(step, hours) is runStep unless a test gives its own.
@@ -143,7 +173,7 @@ export const scriptRunning=script=>new Promise(done=>execFile('pgrep',['-f',path
 export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(root,step,hours),running=scriptRunning,sleep=ms=>new Promise(z=>setTimeout(z,ms)),log=console.log,notify,only}={}){
   const file=path.join(root,STATE);let state=readJSON(file,null);
   if(!state){state=seed(now());writeJSON(file,state);log('Autopilot: on. Monthly, quarterly and yearly upkeep will run here when each is due.');return [];}
-  const jobs=dueJobs(state,now()).filter(j=>!only||j.key===only),ran=[];let fecJustRan=false;
+  const jobs=dueJobs(state,now()).filter(j=>!only||j.key===only),ran=[],logs={};let fecJustRan=false;
   for(const job of jobs){
     const steps=typeof job.steps==='function'?job.steps(now()):job.steps,busy=[];for(const [script] of steps)if(await running(script))busy.push(path.basename(script));
     // Started by hand and still running: checked again each hour, so it starts within the hour after that run ends; said once a day.
@@ -153,12 +183,12 @@ export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(
     if(job.wait&&fecJustRan){log(`Autopilot: waiting ${job.wait} minutes for the FEC's hourly allowance before ${job.key}…`);await sleep(job.wait*60_000);}
     log(`Autopilot: ${job.key} (${job.what})…`);const t0=now();let failed=null;
     const stepMs=[];
-    for(const step of steps){const t1=now(),r=await run(step,job.hours||2);stepMs.push([step[0].replace(/^scripts\//,''),now()-t1,!r.error]);if(r.error){failed=errorLine(r.err)||lastLine(r.out)||String(r.error.message).split('\n')[0];break;}}
+    for(const step of steps){const t1=now(),r=await run(step,job.hours||2);stepMs.push([step[0].replace(/^scripts\//,''),now()-t1,!r.error]);if(r.error){failed=errorLine(r.err)||lastLine(r.out)||String(r.error.message).split('\n')[0];logs[job.key]={step:step.join(' '),log:logTail(r)||String(r.error.message||'').slice(0,2000)};break;}}
     const st=state[job.key]||{};
     // How long each step took, kept in .local/job-times.jsonl (npm run jobs:times prints them).
     try{fs.mkdirSync(path.join(root,'.local'),{recursive:true});fs.appendFileSync(path.join(root,TIMES),JSON.stringify({job:job.key,at:t0.toISOString(),ms:now()-t0,ok:!failed,steps:stepMs})+'\n');}catch{}
     if(failed){
-      state[job.key]={...st,failedAt:now().toISOString(),failures:(st.failures||0)+1,error:failed.slice(0,300)};
+      state[job.key]={...st,since:st.since||(st.failures?st.failedAt:now().toISOString()),failedAt:now().toISOString(),failures:(st.failures||0)+1,error:failed.slice(0,300)};
       log(`Autopilot: ${job.key} failed (tried again in 6 hours): ${failed.slice(0,200)}`);
       if(state[job.key].failures>=2)remind(root,`job:${job.key}`,`${job.what} (${job.key}) failed ${state[job.key].failures} times in a row: ${failed.slice(0,160)}`,{notify});
       if(job.key==='senate-reports'&&/Cannot find (package|module) 'playwright'|Executable doesn't exist|browserType\.launch/i.test(failed))
@@ -168,7 +198,9 @@ export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(
       log(`Autopilot: ${job.key} done in ${took(now()-t0)}.`);
     }
     fecJustRan=FEC.has(job.key);writeJSON(file,state);ran.push(job.key);
+    try{writeFailures(root,state,logs,{now:now()});}catch{}
   }
+  try{writeFailures(root,state,logs,{now:now()});}catch{}
   return ran;
 }
 
