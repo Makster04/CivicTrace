@@ -44,55 +44,68 @@ function who(p,ids){
   const linked=!!(p.id&&ids.has(p.id));
   return `<span class="cg-dot ${esc(p.party)}"></span>${linked?`<a href="#${esc(p.id)}">${esc(p.name)}</a>`:esc(p.name)} <span class="cg-m">${esc(p.party)}</span>${linked?'':` <span class="cg-wait" title="This person's records haven't been read yet. Unknown, not a clean record.">Waiting</span>`}`;
 }
-function again(r){
-  if(!r)return 'Running again: <b>not announced yet</b>';
-  return `Running again: <b>${r.status==='no'?'no, not running':'yes'}</b> · ${fmtDate(r.date)} · ${src(r)}`;
+// Who is running for a seat in 2028: the seat holder once they say they're running again, then announced challengers.
+// Only dated announcements count, so a seat with none has no candidates yet (unknown, not "nobody").
+export function candidates(m,chamber,key){
+  const holder=chamber==='senate'?m.sen[key]:(m.house[String(key).split('-')[0]]||[]).find(y=>y.seat===key);
+  const r=m.running[chamber]?.[key],out=[];
+  if(r&&r.status!=='no'&&holder&&!holder.pending)out.push({...holder,kind:'running',quote:r.quote,date:r.date,source:r.source,url:r.url});
+  for(const c of m.challengers[chamber]?.[key]||[])out.push({...c,kind:'challenger'});
+  return out;
 }
-const chal=(list,ids)=>list?.length?list.map(c=>`<div class="cg-ch">${who(c,ids)}${c.quote?`<blockquote>“${esc(c.quote)}”</blockquote>`:''}<div class="cg-m">Announced a run, ${fmtDate(c.date)} · ${src(c)}</div></div>`).join(''):'<span class="cg-m">None announced yet</span>';
-
+// A seat's color: the party of its announced 2028 candidates, split when both parties have one, gray when none has.
+export function partyFill(list){
+  const ps=[...new Set(list.map(c=>c.party))];
+  if(!ps.length)return 'var(--cg-none)';if(ps.length>1)return 'var(--cg-split)';
+  return ps[0]==='D'?'var(--cg-D)':ps[0]==='R'?'var(--cg-R)':'var(--cg-I)';
+}
+const candHTML=(c,ids)=>`<div class="cg-ch">${who(c,ids)}<div class="cg-m">${c.kind==='running'?'Running for re-election':'Announced a run'}, ${fmtDate(c.date)} · ${src(c)}</div>${c.quote?`<blockquote>“${esc(c.quote)}”</blockquote>`:''}</div>`;
+// One seat's panel: who is running there in 2028, then one quiet line on who holds it now.
+function seatPanel(m,chamber,key,ids,title){
+  const list=candidates(m,chamber,key);
+  const holder=chamber==='senate'?m.sen[key]:(m.house[String(key).split('-')[0]]||[]).find(y=>y.seat===key);
+  const r=m.running[chamber]?.[key];
+  let now='';
+  if(holder?.pending)now='The 2026 race for this seat isn\'t called yet.';
+  else if(holder){const nm=holder.id&&ids.has(holder.id)?`<a href="#${esc(holder.id)}">${esc(holder.name)}</a>`:esc(holder.name);
+    now=`Held now by ${nm} (${esc(holder.party)}). ${r?.status==='no'?`Not running again: ${fmtDate(r.date)} · ${src(r)}.`:r?'':'They haven\'t said whether they\'ll run again.'}`;}
+  return `${title}
+<div class="cg-row"><div class="cg-l">Running in 2028</div><div>${list.length?list.map(c=>candHTML(c,ids)).join(''):'<span class="cg-none-yet">No one has announced a run yet.</span>'}</div></div>
+${now?`<p class="cg-m cg-now">${now}</p>`:''}`;
+}
 export function senatePanel(m,st,ids=new Set()){
-  const name=STATES[st]||st,s=m.sen[st];
-  if(!s)return `<h3>${esc(name)}</h3><p class="cg-m">No Senate race here in 2028. This state's senators are up in 2026 or 2030.</p>`;
-  return `<h3>${esc(name)} <span class="cg-tag">Senate · ${fmtDate(ELECTION)}</span></h3>
-<div class="cg-row"><div class="cg-l">Holds the seat</div><div>${who(s,ids)}<div class="cg-m">${PARTY[s.party]||esc(s.party)}${s.since?` · in the Senate since ${esc(s.since)}`:''}</div>${s.note?`<div class="cg-m">${esc(s.note)} · ${src(s)}</div>`:''}<div class="cg-m">${again(m.running.senate?.[st])}</div></div></div>
-<div class="cg-row"><div class="cg-l">Announced challengers</div><div>${chal(m.challengers.senate?.[st],ids)}</div></div>`;
+  const name=STATES[st]||st;
+  if(!m.sen[st])return `<h3>${esc(name)}</h3><p class="cg-m">No Senate race here in 2028. This state's senators are up in 2026 or 2030.</p>`;
+  return seatPanel(m,'senate',st,ids,`<h3>${esc(name)} <span class="cg-tag">Senate · ${fmtDate(ELECTION)}</span></h3>`);
 }
+const redrawNote=(m,st)=>m.redrawn?.[st]&&m.hasDistricts?`<p class="cg-m cg-warn">District lines may be out of date: ${esc(m.redrawn[st])} (<a href="${esc(m.redrawnSource)}" target="_blank" rel="noopener">Ballotpedia</a>), after the Census map this one is drawn from.</p>`:'';
+// A House district's panel, or (no district picked) the state's seats that have a 2028 candidate.
 export function housePanel(m,st,ids=new Set(),seat=null){
   const name=STATES[st]||st,h=m.house[st]||[];
   if(!h.length)return `<h3>${esc(name)}</h3><p class="cg-m">No voting House seat.</p>`;
-  const c=counts(h);
-  const rows=h.map(x=>{
-    const r=m.running.house?.[x.seat],ch=m.challengers.house?.[x.seat];
-    const body=x.pending?`<span class="cg-m">Not called yet from 2026: ${esc(String(x.pending).replace(/^Not called yet:?\s*/i,''))}</span>`
-      :`${who(x,ids)}${x.via==='elect'?' <span class="cg-new" title="Won the seat on Nov. 3, 2026; takes office Jan. 3, 2027">new</span>':''}${x.unconfirmed?`<span class="cg-m cg-sub" title="${esc(x.unconfirmed)}">Result not confirmed yet</span>`:''}${r?`<span class="cg-m cg-sub">${again(r)}</span>`:''}${ch?.length?`<span class="cg-sub">Challenger: ${ch.map(y=>`${who(y,ids)} <span class="cg-m">${fmtDate(y.date)} · ${src(y)}</span>`).join('; ')}</span>`:''}`;
-    return `<li data-seat="${esc(x.seat)}"${x.seat===seat?' class="on"':''}><span class="cg-seat">${esc(seatLabel(x.seat))}</span>${body}</li>`;}).join('');
-  return `<h3>${esc(name)} <span class="cg-tag">House · ${c.total} seat${c.total>1?'s':''}</span></h3>
-<p class="cg-m">Every seat is up on ${fmtDate(ELECTION)}. Held from Jan. 3, 2027: <b class="cg-D">${c.D} D</b> · <b class="cg-R">${c.R} R</b>${c.I?` · <b>${c.I} I</b>`:''}${c.pending?` · <b>${c.pending} not called yet</b>`:''}</p>
-${m.redrawn?.[st]&&m.hasDistricts?`<p class="cg-m cg-warn">District lines may be out of date: ${esc(m.redrawn[st])} (<a href="${esc(m.redrawnSource)}" target="_blank" rel="noopener">Ballotpedia</a>), after the Census map this one is drawn from.</p>`:''}
-<ol class="cg-list">${rows}</ol>`;
+  if(seat)return seatPanel(m,'house',seat,ids,`<h3>${esc(seatLabel(seat))} <span class="cg-tag">${esc(name)} · House · ${fmtDate(ELECTION)}</span></h3>`)+redrawNote(m,st);
+  const withC=h.filter(x=>candidates(m,'house',x.seat).length);
+  return `<h3>${esc(name)} <span class="cg-tag">House · ${h.length} seat${h.length>1?'s':''}</span></h3>
+<p class="cg-m">Every seat is up on ${fmtDate(ELECTION)}. ${withC.length?`A candidate has announced in ${withC.length} of ${h.length}.`:`No one has announced a run for any of them yet.`}</p>
+${withC.length?`<ol class="cg-list">${withC.map(x=>`<li data-seat="${esc(x.seat)}"><span class="cg-seat">${esc(seatLabel(x.seat))}</span><span>${candidates(m,'house',x.seat).map(c=>candHTML(c,ids)).join('')}</span></li>`).join('')}</ol>`:''}${redrawNote(m,st)}`;
 }
-// The map color of a state: Senate, the party holding the seat that's up (or none); House, which party holds most seats.
+// Map colors. Senate: a state with a 2028 race takes the color of its announced candidates; no race or none
+// announced stays gray. House: each district the same way (or, without district shapes, the state's candidates).
 export function stateFill(m,view,st){
-  if(view==='senate'){const s=m.sen[st];return s?(s.party==='D'?'var(--cg-D)':s.party==='R'?'var(--cg-R)':'var(--cg-I)'):'var(--cg-none)';}
-  const c=counts(m.house[st]||[]);const called=c.D+c.R;if(!called)return 'var(--cg-none)';
-  if(c.D===c.R)return 'var(--cg-split)';
-  const share=Math.max(c.D,c.R)/called,pct=Math.round(45+(share-.5)*110);
-  return `color-mix(in srgb,var(--cg-${c.D>c.R?'D':'R'}) ${pct}%,var(--cg-none))`;
+  if(view==='senate')return m.sen[st]?partyFill(candidates(m,'senate',st)):'var(--cg-none)';
+  return partyFill((m.house[st]||[]).flatMap(x=>candidates(m,'house',x.seat)));
 }
-// The map color of a House district: the party of whoever won it in 2026, grey while it isn't called.
-export function seatFill(m,key){
-  const x=(m.house[String(key).split('-')[0]]||[]).find(y=>y.seat===key);
-  if(!x||x.pending)return 'var(--cg-pending)';return x.party==='D'?'var(--cg-D)':x.party==='R'?'var(--cg-R)':'var(--cg-I)';
-}
+export function seatFill(m,key){return partyFill(candidates(m,'house',key));}
 export function summary(m,view){
-  if(view==='senate'){const v=Object.values(m.sen),d=v.filter(x=>x.party==='D').length,r=v.filter(x=>x.party==='R').length,o=v.length-d-r;
-    return `<b>${v.length} Senate seats</b> are up: ${d} held by Democrats, ${r} by Republicans${o?`, ${o} by independents`:''}. That's every seat in the Senate's class 3, including Florida's and Ohio's, filled in 2026 special elections.`;}
-  const c=counts(Object.values(m.house).flat());
-  return `<b>All ${c.total} House seats</b> are up: ${c.D} held by Democrats, ${c.R} by Republicans${c.I?`, ${c.I} by independents`:''}${c.pending?`, and ${c.pending} not called yet from 2026`:''}.`;
+  if(view==='senate'){const ks=Object.keys(m.sen),n=ks.filter(k=>candidates(m,'senate',k).length).length;
+    return `<b>${ks.length} Senate seats</b> are up in 2028. A candidate has announced in ${n} so far.`;}
+  const all=Object.values(m.house).flat(),n=all.filter(x=>candidates(m,'house',x.seat).length).length;
+  return `<b>All ${all.length} House seats</b> are up in 2028. A candidate has announced in ${n} so far.`;
 }
-const LEGEND={senate:'<span><i style="background:var(--cg-D)"></i>Democrat holds the seat</span><span><i style="background:var(--cg-R)"></i>Republican holds the seat</span><span><i style="background:var(--cg-none)"></i>No Senate race in 2028</span>',
-  house:'<span><i style="background:var(--cg-D)"></i>Most seats held by Democrats</span><span><i style="background:var(--cg-R)"></i>Most seats held by Republicans</span><span><i style="background:var(--cg-split)"></i>Even split</span><span class="cg-m">Darker = more one-sided</span>',
-  district:'<span><i style="background:var(--cg-D)"></i>Democrat holds the seat</span><span><i style="background:var(--cg-R)"></i>Republican holds the seat</span><span><i style="background:var(--cg-pending)"></i>Not called yet from 2026</span><span class="cg-m">Each shape is one House district</span>'};
+const KEY='<span><i style="background:var(--cg-D)"></i>Democratic candidate announced</span><span><i style="background:var(--cg-R)"></i>Republican candidate announced</span><span><i style="background:var(--cg-split)"></i>Both parties</span>';
+const LEGEND={senate:KEY+'<span><i style="background:var(--cg-none)"></i>No candidate announced yet, or no Senate race</span>',
+  house:KEY+'<span><i style="background:var(--cg-none)"></i>No candidate announced yet</span>',
+  district:KEY+'<span><i style="background:var(--cg-none)"></i>No candidate announced yet</span><span class="cg-m">Each shape is one House district</span>'};
 const legendFor=(m,view)=>LEGEND[view==='house'&&m.hasDistricts?'district':view];
 
 export function congressHTML(m,geo,view='senate',ids=new Set(),dist=null){
@@ -102,10 +115,10 @@ export function congressHTML(m,geo,view='senate',ids=new Set(),dist=null){
   // With district shapes (public/us-districts.json), the House view draws every district under the state borders.
   const dists=m.hasDistricts?`<g class="cg-dists">${Object.entries(dist.districts).map(([k,g])=>`<path data-seat="${esc(k)}" data-st="${esc(k.split('-')[0])}" d="${esc(g.d)}" style="fill:${seatFill(m,k)}" aria-label="${esc(seatLabel(k))}"></path>`).join('')}</g>`:'';
   return `<section class="section" id="cg">${head}
-<p class="intro">On ${fmtDate(ELECTION)}, every House seat and a third of the Senate are on the ballot along with the presidential race. Hover over a state${m.hasDistricts?' or a House district':''} (tap it on a phone) to see who holds each seat and who has announced a run.</p>
+<p class="intro">On ${fmtDate(ELECTION)}, every House seat and a third of the Senate are on the ballot along with the presidential race. Hover over a state${m.hasDistricts?' or a House district':''} (tap it on a phone) to see who is running there in 2028. Seats stay gray until someone announces.</p>
 <div class="cg-bar"><div class="cg-seg" role="group" aria-label="Chamber"><button type="button" data-cg-view="senate" aria-pressed="${view==='senate'}">Senate</button><button type="button" data-cg-view="house" aria-pressed="${view==='house'}">House</button></div><p class="cg-sum">${summary(m,view)}</p></div>
 <div class="cg-wrap"><div class="cg-mapbox"><svg viewBox="0 0 975 610" class="cg-map${m.hasDistricts?' has-dists':''}" data-view="${view}" role="group" aria-label="Map of the United States">${dists}<g class="cg-states">${paths}</g></svg><div class="cg-legend">${legendFor(m,view)}</div></div><aside class="cg-panel" aria-live="polite"><p class="cg-hint">Pick a state on the map to see who's up in 2028.</p></aside></div>
-<p class="cg-foot small muted">Who holds each seat: the Senate as it sits, the 2026 special elections in Florida and Ohio, and who won each House seat on Nov. 3, 2026. "Running again" and challengers count only announcements with a dated source; with none, a seat reads "not announced yet". "Waiting" means the site hasn't read that person's records yet. Hand-checked ${fmtDate(m.checked)}. Map: US Census Bureau boundaries${m.hasDistricts?', House districts as drawn for the 2026 elections (Census, Jan. 1, 2026)':''}.</p></section>`;
+<p class="cg-foot small muted">A candidate counts once they announce with a dated source: a seat holder saying they'll run again, or a challenger launching a run. Gray means no one has announced yet, not that no one will run. Who holds each seat now: the Senate as it sits, the 2026 special elections in Florida and Ohio, and who won each House seat on Nov. 3, 2026. "Waiting" means the site hasn't read that person's records yet. Hand-checked ${fmtDate(m.checked)}. Map: US Census Bureau boundaries${m.hasDistricts?', House districts as drawn for the 2026 elections (Census, Jan. 1, 2026)':''}.</p></section>`;
 }
 
 const json=u=>fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);

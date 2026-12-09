@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {congressModel,withDistricts,counts,senatePanel,housePanel,stateFill,seatFill,summary,congressHTML,seatLabel} from '../public/race-2028-congress.js';
+import {congressModel,withDistricts,candidates,senatePanel,housePanel,stateFill,seatFill,summary,congressHTML,seatLabel} from '../public/race-2028-congress.js';
 import {project,toPath,seatKey,buildDistricts,readLayer,REDRAWN,FIPS} from '../scripts/build-house-districts.mjs';
 const J=f=>JSON.parse(fs.readFileSync(f,'utf8'));
 const senate=J('public/senate.json'),seats=J('public/house-seats.json'),cur=J('public/race-2028-congress.json'),geo=J('public/us-states.json');
@@ -23,50 +23,72 @@ test('announcements: every seat entry has a dated source, and the map files them
     if(a.id)assert.ok(allIds.has(a.id),`${a.name}: id ${a.id} is a real profile`);
   }
   assert.equal(m.challengers.senate.NY[0].name,'Alexandria Ocasio-Cortez');
-  const t=congressModel(senate,seats,{seats:[{chamber:'house',state:'CA',district:7,kind:'retiring',name:'Doris O. Matsui',date:'2027-01-05',source:'X',url:'https://x.test/'},{chamber:'senate',state:'AZ',district:null,kind:'running',name:'Mark Kelly',date:'2027-02-01',source:'Y',url:'https://y.test/'}]});
-  assert.equal(t.running.house['CA-7'].status,'no');assert.equal(t.running.senate.AZ.status,'yes');
-  assert.match(housePanel(t,'CA',allIds),/Running again: <b>no, not running<\/b>/);
-  assert.match(senatePanel(t,'AZ',allIds),/Running again: <b>yes<\/b>/);
 });
 
-test('unknown is not none: with no statement a seat holder reads "not announced yet", and no profile reads Waiting', () => {
+const T=congressModel(senate,seats,{senate:cur.senate,seats:[
+  {chamber:'house',state:'CA',district:7,kind:'retiring',name:'Doris O. Matsui',date:'2027-01-05',source:'X',url:'https://x.test/'},
+  {chamber:'house',state:'CA',district:7,kind:'challenger',name:'Jane Roe',party:'R',date:'2027-02-05',source:'Z',url:'https://z.test/'},
+  {chamber:'house',state:'AZ',district:1,kind:'running',name:'Amish Shah',date:'2027-03-01',source:'W',url:'https://w.test/'},
+  {chamber:'senate',state:'AZ',district:null,kind:'running',name:'Mark Kelly',date:'2027-02-01',source:'Y',url:'https://y.test/'},
+  {chamber:'senate',state:'AZ',district:null,kind:'challenger',name:'Rick Doe',party:'R',date:'2027-02-02',source:'V',url:'https://v.test/'}]});
+
+test('a seat shows only who is running there in 2028', () => {
+  const ca7=housePanel(T,'CA',allIds,'CA-7');
+  assert.match(ca7,/<h3>CA-7 /);assert.match(ca7,/Jane Roe[\s\S]*Announced a run, Feb\. 5, 2027/);
+  assert.doesNotMatch(ca7,/Running for re-election/,'a retiring seat holder is not a candidate');
+  assert.match(ca7,/Not running again: Jan\. 5, 2027/);
+  assert.doesNotMatch(ca7,/CA-1|Mike McGuire/,'no other California seats in a district panel');
+  const az=senatePanel(T,'AZ',allIds);
+  assert.match(az,/Mark Kelly[\s\S]*Running for re-election, Feb\. 1, 2027/);assert.match(az,/Rick Doe/);
+  assert.deepEqual(candidates(T,'senate','AZ').map(c=>c.name),['Mark Kelly','Rick Doe']);
+});
+
+test('unknown is not none: no announcement reads "No one has announced a run yet", and no profile reads Waiting', () => {
   const az=senatePanel(m,'AZ',allIds);
-  assert.match(az,/Running again: <b>not announced yet<\/b>/);assert.match(az,/None announced yet/);
+  assert.match(az,/No one has announced a run yet/);assert.match(az,/They haven't said whether they'll run again/);
   assert.match(az,/href="#kelly"/,'Mark Kelly links to kelly, not mkelly or tkelly');
-  const oh=senatePanel(m,'OH',allIds);assert.match(oh,/Sherrod Brown/);assert.match(oh,/Waiting/);assert.doesNotMatch(oh,/href="#brown/);
+  const ny=senatePanel(m,'NY',allIds);assert.match(ny,/Ocasio-Cortez[\s\S]*Dec\. 8, 2026[\s\S]*France 24/);
   assert.match(senatePanel(m,'TX',allIds),/No Senate race here in 2028/);
-  assert.match(senatePanel(m,'NY',allIds),/Ocasio-Cortez[\s\S]*Dec\. 8, 2026[\s\S]*France 24/);
+  const oh=senatePanel(T,'OH',allIds);assert.match(oh,/Sherrod Brown/);assert.doesNotMatch(oh,/href="#brown/);
+  const pend=Object.keys(seats.seats).find(k=>seats.seats[k].pending);
+  if(pend)assert.match(housePanel(m,pend.split('-')[0],allIds,pend),/isn't called yet/);
+  const w=congressModel(senate,seats,{seats:[{chamber:'senate',state:'AZ',kind:'challenger',name:'No Profile',party:'R',date:'2027-01-01',source:'S',url:'https://s.test/'}]});
+  assert.match(senatePanel(w,'AZ',allIds),/No Profile[\s\S]*Waiting/);
 });
 
-test('House: all 435 seats by state, with pending seats said plainly', () => {
-  const all=Object.values(m.house).flat();const c=counts(all);
-  assert.equal(c.total,435);assert.equal(c.D+c.R+c.I+c.pending,435);
+test('House: all 435 seats are up; a state panel lists only seats with a candidate', () => {
+  const all=Object.values(m.house).flat();assert.equal(all.length,435);
   assert.deepEqual(m.house.CA.slice(0,3).map(x=>x.seat),['CA-1','CA-2','CA-3'],'districts in number order');
   assert.equal(seatLabel('AK-0'),'AK at large');
-  const ak=housePanel(m,'AK',allIds);assert.match(ak,/AK at large/);
-  if(seats.seats['AK-0'].pending)assert.match(ak,/Not called yet from 2026/);
-  const ca=housePanel(m,'CA',allIds,'CA-7');assert.match(ca,/<li data-seat="CA-7" class="on">/);
-  for(const x of all.filter(y=>y.id&&!y.pending))if(allIds.has(x.id))assert.ok(housePanel(m,x.seat.split('-')[0],allIds).includes(`href="#${x.id}"`));
-  assert.match(summary(m,'house'),/All 435 House seats/);
+  assert.match(housePanel(m,'CA',allIds),/No one has announced a run for any of them yet/);
+  const ca=housePanel(T,'CA',allIds);assert.match(ca,/A candidate has announced in 1 of 52/);assert.match(ca,/data-seat="CA-7"/);assert.doesNotMatch(ca,/data-seat="CA-1"/);
+  assert.match(summary(m,'house'),/All 435 House seats<\/b> are up in 2028\. A candidate has announced in 0 so far/);
+  assert.match(summary(m,'senate'),/34 Senate seats<\/b> are up in 2028\. A candidate has announced in 1 so far/);
 });
 
-test('map colors: Senate by the party holding the seat; House districts by who won them', () => {
-  assert.equal(stateFill(m,'senate','AZ'),'var(--cg-D)');assert.equal(stateFill(m,'senate','TX'),'var(--cg-none)');
-  assert.match(stateFill(m,'house','CA'),/cg-D/);
-  const pend=Object.keys(seats.seats).find(k=>seats.seats[k].pending);if(pend)assert.equal(seatFill(m,pend),'var(--cg-pending)');
-  assert.equal(seatFill(m,'NOPE-1'),'var(--cg-pending)','a district with no seat record is grey, never a party');
+test('map colors: gray until a candidate announces, then the candidates\' party, split when both', () => {
+  assert.equal(stateFill(m,'senate','AZ'),'var(--cg-none)','a seat holder alone does not color the state');
+  assert.equal(stateFill(m,'senate','TX'),'var(--cg-none)','no Senate race is gray');
+  assert.equal(stateFill(m,'senate','NY'),'var(--cg-D)');
+  assert.equal(stateFill(T,'senate','AZ'),'var(--cg-split)','a Democrat and a Republican running');
+  assert.equal(seatFill(m,'CA-1'),'var(--cg-none)');
+  assert.equal(seatFill(T,'CA-7'),'var(--cg-R)','the retiring Democrat does not count; the Republican challenger does');
+  assert.equal(seatFill(T,'AZ-1'),'var(--cg-D)');
+  assert.equal(seatFill(m,'NOPE-1'),'var(--cg-none)');
+  assert.equal(stateFill(T,'house','CA'),'var(--cg-R)');
 });
 
 test('page: switch, both chambers, escaping, and districts only when the shapes are there', () => {
   const h=congressHTML(withDistricts(m,null),geo,'senate',allIds);
   assert.match(h,/href="#race-2028"[^>]*>Presidential races/);assert.match(h,/class="on" aria-current="page">Congressional races/);
   assert.equal((h.match(/<path data-st=/g)||[]).length,51);assert.doesNotMatch(h,/cg-dists/);
+  assert.match(h,/Seats stay gray until someone announces/);
   const dist={districts:{'AZ-1':{d:'M1,1L2,2L1,2Z'}},redrawn:{FL:'Florida enacted a new map on May 4, 2026'},redrawnSource:'https://ballotpedia.org/x'};
   const md=withDistricts(m,dist);const hd=congressHTML(md,geo,'house',allIds,dist);
   assert.match(hd,/<path data-seat="AZ-1" data-st="AZ"/);assert.match(hd,/has-dists/);assert.match(hd,/Each shape is one House district/);
-  assert.match(housePanel(md,'FL',allIds),/District lines may be out of date: Florida enacted/);
-  const evil=congressModel({senators:[{class:3,nextElection:2028,state:'AZ',name:'<img src=x onerror=1>',party:'D',id:'x"y',since:'2020'}]},{seats:{}},{});
-  const p=senatePanel(evil,'AZ',new Set(['x"y']));assert.doesNotMatch(p,/<img/);assert.doesNotMatch(p,/href="#x"y"/);
+  assert.match(housePanel(md,'FL',allIds,'FL-1'),/District lines may be out of date: Florida enacted/);
+  const evil=congressModel({senators:[{class:3,nextElection:2028,state:'AZ',name:'<img src=x onerror=1>',party:'D',id:'x"y',since:'2020'}]},{seats:{}},{seats:[{chamber:'senate',state:'AZ',kind:'challenger',name:'<b>x</b>',party:'R',date:'2027-01-01',source:'<i>',url:'https://e.test/"'}]});
+  const p=senatePanel(evil,'AZ',new Set(['x"y']));assert.doesNotMatch(p,/<img|<b>x|<i>/);assert.doesNotMatch(p,/href="#x"y"/);
   assert.match(congressHTML(null,geo),/Waiting: the seat data or the map didn't load/);
 });
 
