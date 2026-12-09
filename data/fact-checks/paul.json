@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "paul",
  "name": "Rand Paul",
- "built": "2026-12-02",
+ "built": "2026-12-09",
  "claims": [
   {
    "claim": "\"Natural infection ... is giving profound immunity and then giving an immunity better than the vaccine\".",
@@ -171,14 +171,6 @@
    "publisher": "PolitiFact",
    "rating": "Mostly True",
    "url": "https://politifact.com/factchecks/2019/oct/17/rand-paul/fact-checking-rand-pauls-appearance-view/"
-  },
-  {
-   "claim": "“The bottom line has to equal 1 percent. A 1 percent cut each year is about $13 billion, actually balances the budget in five years.”",
-   "claimant": "Rand Paul",
-   "date": "2018-04-26",
-   "publisher": "The Washington Post",
-   "rating": "Four Pinocchios",
-   "url": "https://www.washingtonpost.com/news/fact-checker/wp/2018/04/26/rand-pauls-claim-that-cutting-13-billion-a-year-would-balance-the-budget/"
   },
   {
    "claim": "\"It cost us more to shut the government down than to keep it open.\"",

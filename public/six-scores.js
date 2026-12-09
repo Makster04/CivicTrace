@@ -96,7 +96,7 @@ export function ideology(person,issues,{ratings=null,questions=null}={}){
 // firm.claims checked claims with firm.factChecks of them from published fact-checkers. Short of that, the part's number
 // from the earlier minimums (3 decided promises; minClaims checked claims, minFactChecks of them a fact-check) is
 // provisional: shown, with no letter, and not ranked (as Working Families First's).
-export const TRUSTWORTHY={promises:0.70,truth:0.30,minClaims:5,minFactChecks:1,firm:{promises:10,claims:10,factChecks:3}};
+export const TRUSTWORTHY={promises:0.70,truth:0.30,minClaims:5,minFactChecks:1,firm:{promises:7,claims:10,factChecks:3}};
 // What each part needs for a grade, in words.
 export const TRUTH_RULE=`at least ${TRUSTWORTHY.firm.claims} checked claims, at least ${TRUSTWORTHY.firm.factChecks} of them from published fact-checkers`;
 export const PROMISE_RULE=`at least ${TRUSTWORTHY.firm.promises} decided promises`;
@@ -546,6 +546,31 @@ export function provisionalDetail(key,prov){
     return `Only ${nOf(num(prov.promises),'decided promise')} and ${nOf(num(prov.claims),'checked claim')}${num(prov.claims)?` (${num(prov.factChecked)} fact-checked)`:''}; a grade needs ${F.promises} promises, or ${F.claims} claims with ${F.factChecks} fact-checked`;}
   if(key==='unbought'&&prov.openEnded)return `Between ${prov.low}% and ${prov.pct}%: a stock's value is open-ended, so the letter isn't decided`;
   return 'Too little evidence for a grade yet';
+}
+
+// The hover text on a "Provisional" label (Dec. 9, 2026): why there is no letter yet, with that person's own numbers and
+// the score's own minimum (the same constants the grades use), shown on hover, tap and keyboard focus. key: a SIX key;
+// prov: that score's .provisional.
+const UNRANKED=' It isn\'t ranked until then.';
+export function provisionalExplain(key,prov){
+  if(!prov)return '';
+  const num=v=>Number.isFinite(v)?v:0;
+  if(key==='word'){const F=TRUSTWORTHY.firm,c=num(prov.claims);
+    return `Provisional: not enough evidence for a letter grade yet. This is based on ${nOf(num(prov.promises),'decided promise')}${c?` and ${nOf(c,'checked claim')} (${num(prov.factChecked)} from fact-checkers)`:''}, and a grade needs ${F.promises}${c?' decided promises':''} (or ${F.claims} checked claims with ${F.factChecks} from fact-checkers).${UNRANKED}`;}
+  if(key==='peoplefirst'){const F=PEOPLE_FIRST.firm;
+    return `Provisional: not enough evidence for a letter grade yet. This is based on ${nOf(num(prov.n),'scored action')} on ${nOf(num(prov.bills),'bill')}, and a grade needs ${F.actions} actions on at least ${F.bills} different bills.${UNRANKED}`;}
+  if(key==='ideology'){const F=IDEOLOGY_FIRM;
+    return `Provisional: not enough evidence to place them on the scale yet. This is based on stances on ${nOf(num(prov.questions),'question')}, with ${nOf(num(prov.categories),'category','categories')} having ${F.perCategory} or more, and placing them needs ${F.questions} questions across ${F.categories} categories, ${F.perCategory} or more in each.${UNRANKED}`;}
+  if(key==='unbought'&&prov.openEnded)
+    return `Provisional: the letter grade isn't decided yet. A stock on their financial disclosure is reported only as open-ended (like "Over $1,000,000"), so the score is somewhere from ${prov.low}% to ${prov.pct}%, and those fall under different letters.${UNRANKED}`;
+  return `Provisional: not enough evidence for a letter grade yet.${UNRANKED}`;
+}
+// The same for one Trustworthy part marked provisional in the Score breakdown. part: 'promises' or 'truth';
+// clear: decided promises; n: checked claims; factChecked: those from fact-checkers.
+export function provisionalPartExplain(part,{clear=0,n=0,factChecked=0}={}){
+  const F=TRUSTWORTHY.firm;
+  if(part==='promises')return `Provisional: this part rests on only ${nOf(clear,'decided promise')}. It counts toward a letter grade at ${F.promises}.`;
+  return `Provisional: this part rests on only ${nOf(n,'checked claim')} (${factChecked} from fact-checkers). It counts toward a letter grade at ${F.claims} checked claims with ${F.factChecks} from fact-checkers.`;
 }
 
 // q: the question each score answers, in everyday words (Dec. 2, 2026); q2: what it's built from, in plain fact.

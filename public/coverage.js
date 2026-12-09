@@ -3,7 +3,7 @@
 // the Rankings page ranks (public/app.js rankRows), so it is always as current as the grades themselves.
 // scripts/score-coverage.mjs prints the same counts from the command line.
 import {gradeMark,gradeKey,pct1} from './grades.js';
-import {leanLabel,TRUSTWORTHY,IDEOLOGY_FIRM} from './six-scores.js';
+import {leanLabel,TRUSTWORTHY,IDEOLOGY_FIRM,provisionalExplain} from './six-scores.js';
 import {WHO} from './rankings.js';
 
 export const COVER_SCORES=[
@@ -26,13 +26,13 @@ export function coverageRow(x,{unbought=x.unbought,aboveboard=x.aboveboard}={}){
   const ab=(a.parts||[]).filter(pt=>pt&&pt.key!=='legal'&&Number.isFinite(pt.index)).length,legal=(a.parts||[]).find(pt=>pt?.key==='legal');
   const has=(u?.needs||[]).filter(([,ok])=>ok).map(([l])=>l),lacks=(u?.needs||[]).filter(([,ok])=>!ok).map(([l])=>l.replace(/^[A-Z]/,c=>c.toLowerCase()));
   return {
-    ideology:{graded:Number.isFinite(i.lean),value:i.lean??i.provisional?.lean??null,provisional:!!i.provisional&&!Number.isFinite(i.lean),what:`${plural(qs,'question')} with a stance, ${plural(deep,'category','categories')} with 2 or more`,why:i.why||null,...ideoGap(i,qs,deep)},
+    ideology:{graded:Number.isFinite(i.lean),value:i.lean??i.provisional?.lean??null,provisional:!!i.provisional&&!Number.isFinite(i.lean),what:`${plural(qs,'question')} with a stance, ${plural(deep,'category','categories')} with 2 or more`,why:i.why||null,explain:provisionalExplain('ideology',i.provisional&&{...i.provisional,questions:i.provisional.questions??qs,categories:i.provisional.categories??deep}),...ideoGap(i,qs,deep)},
     word:{graded:Number.isFinite(w.pct),value:w.pct??w.provisional?.pct??null,provisional:!!w.provisional&&!Number.isFinite(w.pct),what:`${n(w.score?.promises)>=n(w.score?.clear)?`${n(w.score?.clear).toLocaleString('en-US')} decided of ${plural(n(w.score?.promises),'promise')} found`:plural(n(w.score?.clear),'decided promise')}, ${plural(n(w.truth?.n),'checked claim')}`,
-      why:w.why||null,...trustGap(w)},
+      why:w.why||null,explain:provisionalExplain('word',w.provisional),...trustGap(w)},
     showsup:{graded:Number.isFinite(s.pct),value:s.pct??null,what:`${plural(n(att.votes),'roll call')}${law.bills!=null?`, ${plural(n(law.bills),'bill')} sponsored`:''}`,why:s.why||att.why||null},
     unbought:{graded:u?Number.isFinite(u.pct):null,value:u?.pct??null,what:!u?'their disclosures are being read':has.length?`${has.join('; ')}${lacks.length?`; waiting on ${lacks.join('; ')}`:''}`:`waiting on ${lacks.join('; ')||'its records'}`,why:u?.why||null},
     aboveboard:{graded:Number.isFinite(a.pct),value:a.pct??null,what:`legal record ${Number.isFinite(legal?.index)?`reviewed (${plural(a.legal?.rows?.length||0,'case')})`:'not reviewed'}, ${ab} of 4 other parts read`,why:a.why||null},
-    peoplefirst:{graded:Number.isFinite(f.pct),value:f.pct??(f.provisional?.pct??null),provisional:!!f.provisional&&!Number.isFinite(f.pct),what:plural(n(f.v?.n),'scored action'),why:f.why||null},
+    peoplefirst:{graded:Number.isFinite(f.pct),value:f.pct??(f.provisional?.pct??null),provisional:!!f.provisional&&!Number.isFinite(f.pct),what:plural(n(f.v?.n),'scored action'),why:f.why||null,explain:provisionalExplain('peoplefirst',f.provisional)},
   };
 }
 
@@ -45,7 +45,7 @@ function ideoGap(i,qs,deep){
   return i.provisional?{group:`Provisional: short of ${F.questions} questions across ${F.categories} categories`,gap:`Provisional: needs ${parts}`}
     :{group:'Stances in fewer than 3 categories',gap:`Needs ${parts}`};
 }
-// (since Dec. 3, 2026: 10 decided promises, or 10 checked claims with 3 from fact-checkers; from 3 promises, provisional)
+// (since Dec. 6, 2026: 7 decided promises, or 10 checked claims with 3 from fact-checkers; from 3 promises, provisional)
 function trustGap(w){
   if(Number.isFinite(w.pct))return {};
   const F=TRUSTWORTHY.firm,clear=n(w.score?.clear),found=n(w.score?.promises),claims=n(w.truth?.n),fact=n(w.truth?.factChecked);
@@ -85,7 +85,7 @@ export function coverageHTML(rows,state={},{states=[],loading=false}={}){
     if(state.reason&&reasonOf(c)!==state.reason)return false;
     return !q||String(r.name).toLowerCase().includes(q);}).sort((a,b)=>String(a.name).localeCompare(String(b.name)));
   const shown=state.all?list:list.slice(0,COVER_PAGE);
-  const value=c=>!c.graded?(c.provisional&&Number.isFinite(c.value)?`<span class="cv-prov">${score.key==='ideology'?esc(signed(c.value)):pct1(c.value)} provisional</span>`:'<span class="cv-none">—</span>')
+  const value=c=>!c.graded?(c.provisional&&Number.isFinite(c.value)?`<span class="cv-prov">${score.key==='ideology'?esc(signed(c.value)):pct1(c.value)} ${c.explain?`<span class="prov-q" tabindex="0" role="button" aria-label="${esc(c.explain)}" data-prov="${esc(c.explain)}">provisional</span>`:'provisional'}</span>`:'<span class="cv-none">—</span>')
     :score.key==='ideology'?`<b>${esc(signed(c.value))}</b> <span class="rk-chip rk-lean rk-${c.value<0?'lib':'con'}">${esc(leanLabel(c.value))}</span>`
     :`<b>${pct1(c.value)}</b> <span class="rk-chip gr-${gradeKey(c.value)}">${gradeMark(c.value)}</span>`;
   const row=r=>{const c=r.cover[k];return `<tr><th scope="row"><a href="#${esc(r.id)}">${esc(r.name)}</a><span class="cv-meta">${esc([r.party,r.state,r.officeLabel||(r.cand?'Candidate':r.chamber==='S'?'Senate':r.chamber==='H'?'House':'')].filter(Boolean).join(' · '))}</span></th>`

@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "mcconnell",
  "name": "Mitch McConnell",
- "built": "2026-12-02",
+ "built": "2026-12-09",
  "claims": [
   {
    "claim": "President Biden’s student loan forgiveness plan is a “wildly unfair redistribution of wealth toward higher-earning people.”",
@@ -101,7 +101,7 @@
    "url": "https://politifact.com/article/2019/feb/08/democrats-seek-expand-voting-access-2020-election/"
   },
   {
-   "claim": "\"The bottom line is clear: Under the policies of this unified Republican government, American workers, families, and business owners are achieving economic growth that is unmatched in recent memory. … More than 1 million new jobs have been created just since we passed tax reform last December.\"",
+   "claim": "“The bottom line is clear: Under the policies of this unified Republican government, American workers, families, and business owners are achieving economic growth that is unmatched in recent memory. … More than 1 million new jobs have been created just since we passed tax reform last December.”",
    "claimant": "Mitch McConnell",
    "date": "2018-06-05",
    "publisher": "PolitiFact",
@@ -123,22 +123,6 @@
    "publisher": "PolitiFact",
    "rating": "Yes, they flip- flopped",
    "url": "https://politifact.com/article/2017/jun/20/7-questions-about-senate-health-care-bill-and-tran/"
-  },
-  {
-   "claim": "“Unfortunately, it will have to be a Republicans-only exercise. But we’re working hard to get there.”",
-   "claimant": "Mitch McConnell",
-   "date": "2017-06-19",
-   "publisher": "The Washington Post",
-   "rating": "Flip- Flop",
-   "url": "https://www.washingtonpost.com/news/fact-checker/wp/2017/06/19/mitch-mcconnell-on-the-health-care-legislative-process-2010-versus-2017/"
-  },
-  {
-   "claim": "“This was a strike that was well-planned, well- executed, went right to the heart of the matter, which is using chemical weapons.”",
-   "claimant": "Mitch McConnell",
-   "date": "2017-04-06",
-   "publisher": "The Washington Post",
-   "rating": "Flip- Flop",
-   "url": "https://www.washingtonpost.com/news/fact-checker/wp/2017/04/09/ryan-and-mcconnell-flip-flop-on-the-use-of-force-in-syria-to-deter-chemical-weapons/"
   },
   {
    "claim": "\"Not a single Democrat opposed Neil Gorsuch's confirmation in 2006.\"",

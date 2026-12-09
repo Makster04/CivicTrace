@@ -30,10 +30,25 @@ test('when each kind of job is due',()=>{
   assert.ok(!isDue(job('attendance'),{at:d('2026-11-01').toISOString(),failedAt:new Date(d('2026-12-01')-3600e3).toISOString()},d('2026-12-01')),'a failed job waits 6 hours');
 });
 
+test('the new-legislation scan runs once a week, from Monday at 7 AM (Dec. 9, 2026)',()=>{
+  const at=s=>new Date(s);
+  assert.equal(periodStart('week',at('2026-12-09T09:00:00'),1,7).toString(),at('2026-12-07T07:00:00').toString(),'a Wednesday: from that Monday');
+  assert.equal(periodStart('week',at('2026-12-14T06:59:00'),1,7).toString(),at('2026-12-07T07:00:00').toString(),'Monday before 7: still last week');
+  assert.equal(periodStart('week',at('2026-12-14T07:00:00'),1,7).toString(),at('2026-12-14T07:00:00').toString());
+  const j=job('new-legislation');
+  assert.ok(!isDue(j,{at:at('2026-12-07T07:10:00').toISOString()},at('2026-12-13T23:00:00')),'once a week');
+  assert.ok(!isDue(j,{at:at('2026-12-07T07:10:00').toISOString()},at('2026-12-14T06:00:00')));
+  assert.ok(isDue(j,{at:at('2026-12-07T07:10:00').toISOString()},at('2026-12-14T07:05:00')),'Monday morning');
+  assert.ok(isDue(j,{at:at('2026-12-07T07:10:00').toISOString()},at('2026-12-16T10:00:00')),'a Mac that was asleep Monday catches up');
+  const steps=j.steps(at('2026-12-14T07:05:00'));
+  assert.deepEqual(steps.map(s=>s[0]),['scripts/build-bill-index.mjs','scripts/scan-legislation.mjs'],'the bills are read again first');
+  assert.deepEqual(steps[0].slice(1),['--from','119','--to','119']);
+});
+
 test('the first start runs nothing: everything counts as just done until its next date',()=>{
   const now=d('2026-11-29'),st=seed(now);
   assert.deepEqual(dueJobs(st,now),[]);
-  assert.deepEqual(dueJobs(st,d('2026-12-01')).map(j=>j.key).slice(0,4),['corporate-pacs','groups-lean','superpac-races','outside'],'in the list\'s order');
+  assert.deepEqual(dueJobs(st,d('2026-12-01')).map(j=>j.key).slice(0,5),['new-legislation','corporate-pacs','groups-lean','superpac-races','outside'],'in the list\'s order (the weekly scan\'s Monday, Nov. 30, came after the start)');
   assert.ok(dueJobs(st,d('2026-12-15')).some(j=>j.key==='pac-lines'));
   assert.ok(dueJobs(st,d('2027-01-03')).some(j=>j.key==='new-congress'));
 });
@@ -128,6 +143,12 @@ test('a crash is reported by its error and its cause, not by the lines Node prin
   assert.equal(errorLine(crash),'TypeError: fetch failed (getaddrinfo ENOTFOUND www.fec.gov)');
   assert.equal(errorLine('Reading…\n  Congress.gov didn\'t answer; waiting, then trying again\n'),'Congress.gov didn\'t answer; waiting, then trying again','no crash: the last line');
   assert.equal(errorLine(''),'');
+  // Other ways Node prints a crash, each ending in a lone "}" (a Pulse job reminder showed only "}" on Dec. 9, 2026).
+  assert.equal(errorLine('node:internal/process/promises:394\n    triggerUncaughtException(err, true);\n    ^\n\n[TypeError: fetch failed] {\n  cause: Error: other side closed\n      at f (x:1:1) {\n    code: \'UND_ERR_SOCKET\'\n  }\n}\n\nNode.js v26.7.0\n'),'TypeError: fetch failed (other side closed)');
+  assert.equal(errorLine('node:internal/process/promises:392\n      new UnhandledPromiseRejection(reason);\n      ^\n\nUnhandledPromiseRejection: This error originated either by throwing inside of an async function without a catch block, or by rejecting a promise which was not handled with .catch(). The promise rejected with the reason "x".\n    at throwUnhandledRejectionsMode (node:internal/process/promises:392:7) {\n  code: \'ERR_UNHANDLED_REJECTION\'\n}\n\nNode.js v26.7.0\n'),'Unhandled rejection: x');
+  assert.equal(errorLine('node:internal/deps/undici/undici:15456\n      Error.captureStackTrace(err);\n            ^\n\nDOMException [TimeoutError]: The operation was aborted due to timeout\n    at node:internal/deps/undici/undici:15456:13\n\nNode.js v26.7.0\n'),'DOMException [TimeoutError]: The operation was aborted due to timeout');
+  assert.equal(errorLine('{\n  status: 500,\n  body: \'x\'\n}\n'),'','an object dump alone says nothing: the step\'s output is used instead');
+  assert.equal(errorLine('    at main (file:///x.mjs:1:1)\nError: the Pulse check stopped: fetch failed (getaddrinfo ENOTFOUND api.americaspoliticalpulse.com)\n'),'Error: the Pulse check stopped: fetch failed (getaddrinfo ENOTFOUND api.americaspoliticalpulse.com)');
 });
 
 test('the FEC money job has time to wait out the key\'s hourly limit',()=>{
@@ -159,4 +180,31 @@ test('each step\'s time is logged and summarized',async()=>{
   assert.ok(a&&a.ok&&a.steps[0][1]===60000);
   const by=summarize(lines.map(l=>JSON.stringify(l)));
   assert.equal(by['groups-lean'].runs,1);assert.equal(by['groups-lean'].max,60000);
+});
+
+test('failing jobs go into data/autopilot-failures.json with their log, secrets hidden, and come off when they work again (Dec. 9, 2026)',async()=>{
+  const {FAILURES,scrub}=await import('../scripts/autopilot.mjs');
+  const root=tmp();let clock=d('2026-11-29'),fail=true;
+  const opts={now:()=>clock,sleep:async()=>{},log:()=>{},notify:false,running:async()=>false,
+    run:async step=>step[0].includes('pulse-congress')&&fail?{error:new Error('Command failed'),out:'Reading 535 members…\nfetch https://api.example.com/x?api_key=abc123secret&page=2',err:'file:///Users/mak/Public-Ledger/scripts/pulse-congress.mjs:40\nSyntaxError: Unexpected token \'}\'\n}'}:{out:'ok'}};
+  await runDue(root,opts);
+  assert.ok(!fs.existsSync(path.join(root,FAILURES)),'nothing failing, no file');
+  const st=JSON.parse(fs.readFileSync(path.join(root,STATE),'utf8'));st['pulse-congress'].at=d('2026-11-01').toISOString();fs.writeFileSync(path.join(root,STATE),JSON.stringify(st));
+  clock=d('2026-11-30');await runDue(root,opts);
+  let f=JSON.parse(fs.readFileSync(path.join(root,FAILURES),'utf8'));
+  const p=f.jobs['pulse-congress'];
+  assert.deepEqual(Object.keys(f.jobs),['pulse-congress'],'only the failing job');
+  assert.equal(p.failures,1);assert.equal(p.step,'scripts/pulse-congress.mjs');
+  assert.match(p.log,/SyntaxError: Unexpected token/,'the log says why');
+  assert.ok(!p.log.includes('abc123secret')&&p.log.includes('api_key=[hidden]'),'a key in a link is hidden');
+  assert.ok(!p.log.includes('/Users/mak')&&p.log.includes('~/Public-Ledger'),'no user name');
+  clock=new Date(clock.getTime()+7*3600e3);await runDue(root,opts);
+  f=JSON.parse(fs.readFileSync(path.join(root,FAILURES),'utf8'));
+  assert.equal(f.jobs['pulse-congress'].failures,2);assert.equal(f.jobs['pulse-congress'].since,d('2026-11-30').toISOString(),'since the first failure');
+  const before=fs.readFileSync(path.join(root,FAILURES),'utf8');await runDue(root,opts);
+  assert.equal(fs.readFileSync(path.join(root,FAILURES),'utf8'),before,'unchanged when nothing ran, so no new commit');
+  fail=false;clock=new Date(clock.getTime()+7*3600e3);await runDue(root,opts);
+  assert.deepEqual(JSON.parse(fs.readFileSync(path.join(root,FAILURES),'utf8')).jobs,{},'off the list once it works');
+  assert.equal(scrub('key sk-ant-xyz987654 used',{ANTHROPIC_API_KEY:'sk-ant-xyz987654'}),'key [hidden] used','a .dev.vars secret is hidden wherever it shows');
+  assert.equal(scrub('Authorization: Bearer abc.def-123',{}),'Authorization: Bearer [hidden]');
 });
