@@ -45,7 +45,7 @@ function ideoGap(i,qs,deep){
   return i.provisional?{group:`Provisional: short of ${F.questions} questions across ${F.categories} categories`,gap:`Provisional: needs ${parts}`}
     :{group:'Stances in fewer than 3 categories',gap:`Needs ${parts}`};
 }
-// (since Dec. 3, 2026: 10 decided promises, or 10 checked claims with 3 from fact-checkers; from 3 promises, provisional)
+// (since Dec. 6, 2026: 7 decided promises, or 10 checked claims with 3 from fact-checkers; from 3 promises, provisional)
 function trustGap(w){
   if(Number.isFinite(w.pct))return {};
   const F=TRUSTWORTHY.firm,clear=n(w.score?.clear),found=n(w.score?.promises),claims=n(w.truth?.n),fact=n(w.truth?.factChecked);

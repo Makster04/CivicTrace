@@ -96,7 +96,7 @@ export function ideology(person,issues,{ratings=null,questions=null}={}){
 // firm.claims checked claims with firm.factChecks of them from published fact-checkers. Short of that, the part's number
 // from the earlier minimums (3 decided promises; minClaims checked claims, minFactChecks of them a fact-check) is
 // provisional: shown, with no letter, and not ranked (as Working Families First's).
-export const TRUSTWORTHY={promises:0.70,truth:0.30,minClaims:5,minFactChecks:1,firm:{promises:10,claims:10,factChecks:3}};
+export const TRUSTWORTHY={promises:0.70,truth:0.30,minClaims:5,minFactChecks:1,firm:{promises:7,claims:10,factChecks:3}};
 // What each part needs for a grade, in words.
 export const TRUTH_RULE=`at least ${TRUSTWORTHY.firm.claims} checked claims, at least ${TRUSTWORTHY.firm.factChecks} of them from published fact-checkers`;
 export const PROMISE_RULE=`at least ${TRUSTWORTHY.firm.promises} decided promises`;
