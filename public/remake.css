@@ -2018,10 +2018,15 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .st2-hero p { color: var(--p-text); font-size: 1.05rem; line-height: 1.5; max-width: 34rem; margin: 0; }
 .st2-hero p.st2-q { font-weight: 600; }
 .st2-hero p.st2-q2 { font-size: .92rem; opacity: .8; margin-top: 6px; }
-.st2-who { display: flex; align-items: center; gap: 10px; margin-top: 18px; }
-.st2-photo { width: 38px; height: 38px; border-radius: 10px; overflow: hidden; flex: none; border: 1px solid var(--p-line); background: var(--surface-2); }
-.st2-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; display: block; }
-.st2-who b { display: block; font-size: .95rem; }
+.st2-who { display: flex; align-items: center; gap: 14px; margin-top: 18px; }
+/* The portrait tile beside the name on a score tab: head and shoulders, framed like the profile header's photo.
+   The cut-out (.hc-pv) fills the tile instead of keeping its 88x104 home-card size, which showed only its top-left corner. */
+.st2-photo { position: relative; width: 60px; height: 74px; border-radius: 10px; overflow: hidden; flex: none; border: 1px solid var(--person); background: var(--person-soft, var(--surface-2)); }
+.st2-photo .hc-pv { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; clip-path: none; border: 0; border-radius: 0; }
+.st2-photo .hc-pv::before { display: none; }
+.st2-photo .hc-pv img { position: absolute; inset: auto 0 0; width: 100%; height: 100%; object-fit: contain; object-position: center bottom; transform: scale(1.24); transform-origin: center bottom; filter: none; display: block; }
+.st2-photo .hc-pv span { inset: 0; left: 0; top: 0; width: 100%; height: 100%; border-radius: 0; font-size: 1.35rem; color: var(--person); }
+.st2-who b { display: block; font-size: 1.05rem; }
 .st2-who small { color: var(--p-ink); font-size: .8rem; }
 .st2-gc { background: var(--p-card); border: 1px solid var(--p-line-2); border-radius: 14px; padding: 18px 20px 20px; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
 .st2-gc-h { display: flex; justify-content: space-between; align-items: center; font: 700 .76rem/1 var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--p-sub); }
