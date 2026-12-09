@@ -2488,3 +2488,5 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
   .r28-switch { display: flex; } .r28-switch a { flex: 1; text-align: center; padding: 7px 8px; }
   .cg-sub { padding-left: 0; }
 }
+.cg-none-yet { color: var(--muted); font-size: .88rem; }
+.cg-now { border-top: 1px solid var(--line); padding-top: 8px; margin: 2px 0 0; }
