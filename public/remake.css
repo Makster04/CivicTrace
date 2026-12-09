@@ -2439,8 +2439,8 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 }
 
 /* The 2028 Congressional races map (#race-2028-congress, public/race-2028-congress.js) and the switch on both 2028 pages. */
-:root { --cg-D: #3f6fd1; --cg-R: #c8524c; --cg-I: #8a7a3a; --cg-none: #2a303a; --cg-split: #7a6aa8; --cg-pending: #59606b; }
-:root[data-theme=light] { --cg-none: #e3e6ec; --cg-pending: #a9aeb6; }
+:root { --cg-D: #4a78d6; --cg-R: #cf5a53; --cg-I: #8a7a3a; --cg-D-ret: #1b3a8f; --cg-R-ret: #8a1f1a; --cg-I-ret: #5a4f22; --cg-none: #3a404a; --cg-tbd: #7b818b; --cg-split: #7a6aa8; }
+:root[data-theme=light] { --cg-none: #dfe2e7; --cg-tbd: #8a8f97; }
 .r28-switch { display: inline-flex; gap: 4px; margin: 4px 0 18px; padding: 4px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); }
 .r28-switch a { padding: 7px 16px; border-radius: 999px; font-weight: 700; font-size: .9rem; color: var(--ink-2); text-decoration: none; }
 .r28-switch a.on { background: var(--accent-soft); color: var(--accent); }
@@ -2490,3 +2490,4 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 }
 .cg-none-yet { color: var(--muted); font-size: .88rem; }
 .cg-now { border-top: 1px solid var(--line); padding-top: 8px; margin: 2px 0 0; }
+.cg-ret { font-size: .78rem; font-weight: 700; color: var(--ink-2); }
