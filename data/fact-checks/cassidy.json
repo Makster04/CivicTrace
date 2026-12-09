@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "cassidy",
  "name": "Bill Cassidy",
- "built": "2026-12-02",
+ "built": "2026-12-09",
  "claims": [
   {
    "claim": "Sen. Bill Cassidy criticized the White House for selling merchandise commemorating former President Trump's indictment.",
@@ -85,7 +85,7 @@
    "url": "https://www.washingtonpost.com/news/fact-checker/wp/2017/09/21/sen-cassidys-rebuttal-to-jimmy-kimmel-more-people-will-have-coverage/"
   },
   {
-   "claim": "Under the Graham-Cassidy health insurance bill, in \"states like Maine, Virginia, Florida, Missouri, there will be billions more dollars to provide health insurance coverage for those in those states who have been passed by by Obamacare.\"",
+   "claim": "Under the Graham-Cassidy health insurance bill, in “states like Maine, Virginia, Florida, Missouri, there will be billions more dollars to provide health insurance coverage for those in those states who have been passed by by Obamacare.”",
    "claimant": "Bill Cassidy",
    "date": "2017-09-20",
    "publisher": "PolitiFact",
@@ -93,7 +93,7 @@
    "url": "https://politifact.com/factchecks/2017/sep/20/bill-cassidy/bill-cassidy-offers-misleading-defense-face-jimmy/"
   },
   {
-   "claim": "Claimed William Wilberforce in the 18th century “realized that there’s a lot of problems with drunkenness related to gin. And so the way he mitigated that was he pushed the sale of beer.”",
+   "claim": "Claimed William Wilberforce in the 18th century \"realized that there’s a lot of problems with drunkenness related to gin. And so the way he mitigated that was he pushed the sale of beer.\"",
    "claimant": "Bill Cassidy",
    "date": "2017-04-18",
    "publisher": "FactCheck.org",
