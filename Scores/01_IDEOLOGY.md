@@ -29,6 +29,19 @@
    - The ratings lean: a conservative group's score counts as 2 × score − 100, a liberal group's as the reverse.
    - DW-NOMINATE × 100.
 
+## Summary: Stance on Mainstream Issues (since Dec. 10, 2026)
+
+A tab under "Evidence: positions and outside ratings" marks 21 issues the owner picked (12 liberal, 9 conservative). Shown, never scored. Each reads one existing question's record with the same points (`public/mainstream-issues.js`):
+
+- **Supports / Opposes:** at least 3 points (the question minimum) and a stance of at least 0.2 toward one side. Shown dark green / dark red.
+- **Leans supports / Leans opposes** (approved Dec. 10, 2026): under 3 points, more on one side. Shown light green / light red.
+- **Mixed record:** a stance between −0.2 and +0.2.
+- **No evidence yet:** nothing on record. Never shown as opposes.
+- **Not tracked yet:** no question covers the issue (Cancel Student Debt, Recognize Gaza Genocide, Ban Transgenderism in Sports, Deport All Undocumented Immigrants, Require Ten Commandments displays in schools).
+- **Narrowed issues:** Arms Embargo on Israel counts only the bills on arms for Israel in "arms sales to countries accused of human rights abuses"; End Citizens United counts only the constitutional amendments on campaign money in "a limit on how much one donor can give". Their bill lists are written to `public/mainstream-issues.json` by `scripts/build-question-record.mjs`.
+- **Closest-question issues:** Wealth Tax for Billionaires reads "taxes on the wealthy go up"; Raise Minimum Wage $15+ reads "minimum wage go up" (the $15 level isn't checked); Federalize Voter ID law reads "voters have to show a photo ID".
+- **Known limit:** a vote on a package bill counts on each question it's coded to. Example: Sanders voted no on the 2024 Ukraine-Israel-Taiwan package over the Israel aid, which counts 1 point toward "Stop U.S. aid to Ukraine" (he still shows Opposes, 1 point to 3).
+
 ## THINGS STILL NOT ADDED, UPDATED, OR CALCULATED YET
 
 - **Statements for most people:** 61 people have tagged statements. The 500-plus basic profiles are placed from their votes, sponsorships, group ratings and DW-NOMINATE, without what they've said.

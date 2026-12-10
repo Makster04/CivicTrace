@@ -18,6 +18,7 @@ import {makeOrgs,SMALL_DOLLAR_ABOUT,EMPLOYER_ABOUT} from './orgs.js';
 import {billFamilies,groupInfo,issueEvidence} from './bills.js';
 import {npOf,npLine,npDetails,npChip} from './nonprofits.js';
 import BILL_QUESTIONS from './bill-questions.js';
+import {MAINSTREAM_ISSUES,issueMarks,issueSources,issueTally,hasEvidence,MARK_ICON,MARK_WORD,issueKey} from './mainstream-issues.js';
 import {billInfluenceHTML} from './bill-influence.js';
 import {legislationModel,gridHTML,cardHTML as lgCardHTML,issueChips,filterBills,helpedVoted,pfText,money as lgMoney,ordinal,normVote,leanTag as groupLeanTag,leanLegendHTML} from './legislation-page.js';
 import {sizeParts,sizeShare} from './donor-sizes.js';
@@ -1584,6 +1585,36 @@ function mountQCats(s,host,x){
     bindTips(d);};
   host.querySelectorAll('details.q-cat').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)fill(d);}));
 }
+// "Summary: Stance on Mainstream Issues" (Dec. 10, 2026): the owner's list of widely debated proposals, each read from
+// the question record below (public/mainstream-issues.js). Shown, not scored. A row opens to the record behind it.
+let MI_BILLS=null;
+const miBills=()=>MI_BILLS||=fetch('/mainstream-issues.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>j?.bills||{}).catch(()=>({}));
+function miRowHTML(x,i,grp){
+  const open=hasEvidence(x),sub=x.mark==='untracked'?'No question on the site covers this yet':x.mark==='none'?'No vote, bill or statement of theirs on it in the records read':`${x.pts} pt${x.pts===1?'':'s'} for, ${x.against} against`;
+  const head=`<span class="mi-ic ${x.mark}" aria-hidden="true">${MARK_ICON[x.mark]}</span><span class="mi-l">${esc(x.label)}<small>${esc(sub)}</small></span><span class="mi-w ${x.mark}"><b>${MARK_WORD[x.mark]}</b></span>`;
+  return open?`<details class="mi-row" data-mi="${grp}${i}"><summary>${head}</summary><div class="mi-src"><p class="small muted">Loading the record…</p></div></details>`:`<div class="mi-row mi-static"><div class="mi-h">${head}</div></div>`;
+}
+function miColHTML(title,list,grp){
+  return `<div class="mi-col"><h5>${title}<small>${list.filter(hasEvidence).length} of ${list.length} with evidence</small></h5>${list.map((x,i)=>miRowHTML(x,i,grp)).join('')}</div>`;
+}
+async function mountMainstream(s,host){
+  if(!host)return;
+  const [ev,bills]=await Promise.all([qEvidence(s),miBills()]),stances=qstOf(s),marks=issueMarks({stances,evidence:ev||{},bills});
+  const t=issueTally(marks),name=s.short||s.name;
+  host.innerHTML=`<details class="st-more mi" id="mi-sum"><summary><span class="mi-t">Summary: Stance on Mainstream Issues</span><span class="mi-tally"><span class="y"><b>${t.supports}</b> supports</span><span class="n"><b>${t.opposes}</b> opposes</span><span><b>${t.mixed}</b> mixed</span><span><b>${t.none}</b> no evidence yet</span></span></summary><div class="st-more-b">
+    <p class="small muted">Where ${esc(name)} stands on ${marks.liberal.length+marks.conservative.length} widely debated proposals, from their votes, the bills they sponsored or cosponsored, and statements tagged with a quote and link. Open a row for the record behind it. This summarizes the question record below; it isn't scored.</p>
+    <div class="mi-legend">${['yes','no','lean-yes','lean-no','mixed','none','untracked'].map(k=>`<span><i class="mi-ic ${k}" aria-hidden="true">${MARK_ICON[k]}</i>${MARK_WORD[k]}</span>`).join('')}<span class="muted">(Leans: under 3 points of record)</span></div>
+    <div class="mi-cols">${miColHTML('Liberal mainstream issues',marks.liberal,'l')}${miColHTML('Conservative mainstream issues',marks.conservative,'c')}</div>
+    <p class="mi-foot">Same points as the questions below: a vote or cosponsorship 1, a sponsored bill 1.5, a group rating on the topic up to 3, a statement 1 beside a record of votes or bills (3 without one); a bill reintroduced counts once. Supports or Opposes needs at least 3 points, as a question's stance does; under 3 it leans. No evidence is never shown as opposition.</p></div></details>`;
+  host.querySelectorAll('details.mi-row').forEach(d=>d.addEventListener('toggle',async()=>{
+    if(!d.open||d.dataset.done)return;d.dataset.done='1';
+    const grp=d.dataset.mi[0]==='l'?'liberal':'conservative',it=MAINSTREAM_ISSUES[grp][+d.dataset.mi.slice(1)],meta=await qMeta(),metaQ=meta?.[it.q]||{};
+    const src=issueSources(it,{st:stances[it.q],ev:ev?.[it.q]||[],bills:bills[issueKey(it)],metaQ}),shown=4,q=QUESTIONS.questions.find(x=>x.id===it.q);
+    const lead=!marks[grp][+d.dataset.mi.slice(1)].mark.endsWith('no');
+    const li=x=>`<li${x.forIssue===lead?'':' class="mi-ag"'}>${x.said?`Said: <i>“${esc(x.text)}”</i>`:esc(x.text)}${x.date?` · ${esc(fmtDate(String(x.date).slice(0,10)))}`:''}${x.url?` <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.link)} ↗</a>`:''}${x.forIssue===lead?'':' <span class="muted">(the other way)</span>'}</li>`;
+    d.querySelector('.mi-src').innerHTML=`<ul>${src.slice(0,shown).map(li).join('')}</ul>${src.length>shown?`<p>+ ${src.length-shown} more in the question record below.</p>`:''}<p>${it.approx?`${esc(it.approx)}.`:q?`From the question “${esc(q.ask||q.q)}”`:''}</p>`;
+  }));
+}
 function paneIdeology(s,pane){
   const x=sixOf(s).ideology,max=100;
   const byIssue=ratingGroups(s),cells=list=>list.length?list.map(x=>ratingCell(s,x.g.org)).join('<br>'):'<span class="muted">None tracked</span>';
@@ -1603,7 +1634,7 @@ function paneIdeology(s,pane){
     needs:x.needs,
     notes:[['A position, not a grade.','Liberal and conservative are shown neutrally. Trustworthy, Effectiveness, Big Money Independence, Ethics Record and Working Families First are the grades.'],['When the measures disagree,','the gap is shown, not averaged away.']],
     evidenceTitle:'Evidence: positions and outside ratings',
-    evidence:`<h4 class="st-sub">Lean on each category <span class="muted small">(−100 liberal to +100 conservative)</span></h4><div class="q-cats" id="q-cats"><p class="small muted">Open a category for its questions and the record behind each.</p></div>${checks}<h4 class="st-sub">Interest-group ratings</h4><p class="small muted">Published ratings, shown in opposing pairs, with the year and a link. A group that scores in percent is shown as a letter on this site's scale (A 90 and up, B 80, C 70, D 60, F below 60), with its percent beside it; a group that gives letter grades is shown with its own. The color is how highly that group rates them, green high to red low, not a judgment of the group or the person.${GROUP_RATINGS.checked?` Read ${esc(fmtDate(GROUP_RATINGS.checked))}.`:''} A group without a rating says why; groups with no current ratings of members of Congress aren't listed. A group whose scorecard is about one topic also counts on that topic's question, up to 3 points; it's listed with the question's record.</p>${ratings}
+    evidence:`<div id="mi-host"></div><h4 class="st-sub">Lean on each category <span class="muted small">(−100 liberal to +100 conservative)</span></h4><div class="q-cats" id="q-cats"><p class="small muted">Open a category for its questions and the record behind each.</p></div>${checks}<h4 class="st-sub">Interest-group ratings</h4><p class="small muted">Published ratings, shown in opposing pairs, with the year and a link. A group that scores in percent is shown as a letter on this site's scale (A 90 and up, B 80, C 70, D 60, F below 60), with its percent beside it; a group that gives letter grades is shown with its own. The color is how highly that group rates them, green high to red low, not a judgment of the group or the person.${GROUP_RATINGS.checked?` Read ${esc(fmtDate(GROUP_RATINGS.checked))}.`:''} A group without a rating says why; groups with no current ratings of members of Congress aren't listed. A group whose scorecard is about one topic also counts on that topic's question, up to 3 points; it's listed with the question's record.</p>${ratings}
       <section class="st-match" id="i-match"><h4 class="st-sub">Your Match</h4><p class="small muted">Compare your positions on each question with ${esc(s.short||s.name)}'s record. Saved only in this browser.</p><details class="st-more st-match-b"><summary>Set your positions</summary><div class="st-more-b"><div id="m-al"></div></div></details></section>`,
     lead:`${compassBlock(s)}${ideoBlock(s,'ideo2',{compact:true})}`,
     shown:`<div id="rec-ideo"><div class="chart">${kvBlock(s,'kv2',true)}</div></div>${positionBlock(s)}<p class="small">The bills ${esc(s.short||s.name)} sponsored and cosponsored are on the <a href="#${s.id}-showsup">Effectiveness</a> tab.</p><div id="legislation-record"></div>`,
@@ -1615,6 +1646,7 @@ function paneIdeology(s,pane){
   mountIdeo('ideo2',s);mountKV('kv2',s);mountCompass(pane,s);
   recordInto(s,pane.querySelector('#legislation-record'));
   mountQCats(s,pane.querySelector('#q-cats'),x);
+  mountMainstream(s,pane.querySelector('#mi-host'));
   bindTips(pane);
 }
 
