@@ -3,7 +3,8 @@
 // it out (public/scoring.js six, public/question-scores.js personStances, public/coverage.js), with what it counted ("3 decided promises")
 // and, when there's no grade, the reason the page gives. Big Money Independence also needs the local server's records of
 // their disclosures, so it's counted by npm run bmi:why on the computer that runs npm start, not here.
-// Writes data/score-coverage.json (read by the coverage page) and prints the totals.
+// Writes data/score-coverage.json (read by the coverage page) and prints the totals. Also adds today's date to
+// public/first-graded.json for anyone graded on a score for the first time (the Rankings tab's dot, public/first-graded.js).
 //   npm run coverage:scores
 import fs from 'node:fs';
 import path from 'node:path';
@@ -13,6 +14,7 @@ import {applyLegalCheck} from '../public/legal-checks.js';
 import {personStances} from '../public/question-scores.js';
 import {sixFiles} from './scores-monthly.mjs';
 import {coverageRow} from '../public/coverage.js';
+import {recordFirstGraded,FIRST_FILE} from '../public/first-graded.js';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=f=>JSON.parse(fs.readFileSync(path.join(ROOT,f),'utf8')),readIf=f=>{try{return read(f);}catch{return null;}};
@@ -44,6 +46,10 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const totals=Object.fromEntries(SCORES.map(([k])=>[k,{graded:rows.filter(r=>r.scores[k].graded===true).length,not:rows.filter(r=>r.scores[k].graded===false).length}]));
   fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify({about:'Who has each grade and who doesn\'t yet, with the evidence behind each, worked out as the page does (scripts/score-coverage.mjs). Big Money Independence: npm run bmi:why on the computer running npm start.',built:today,totals,people:rows})+'\n');
   console.log(`${rows.length} people.`);
+  const first=recordFirstGraded(readIf(FIRST_FILE),rows,today);
+  if(first.added.length){fs.writeFileSync(path.join(ROOT,FIRST_FILE),JSON.stringify(first.file)+'\n');
+    const name=Object.fromEntries(rows.map(r=>[r.id,r.name])),label=Object.fromEntries(SCORES);
+    console.log(`Graded for the first time today (${FIRST_FILE}):`);for(const {id,key} of first.added)console.log(`  ${name[id]}: ${label[key]}`);}
   // Big Money Independence: the counts npm run bmi:why -- --save last saved on the computer that runs npm start (since Dec. 10, 2026).
   const bmi=readIf('data/bmi-coverage.json'),bmiLine=bmi?`${bmi.ready} of ${bmi.members} members have what their disclosures need, ${bmi.waiting} wait (npm run bmi:why, ${bmi.built})`:'counted by npm run bmi:why (not saved yet)';
   for(const [k,name] of SCORES)console.log(`  ${name.padEnd(24)} ${k==='unbought'?bmiLine:`${totals[k].graded} graded, ${totals[k].not} not yet`}`);

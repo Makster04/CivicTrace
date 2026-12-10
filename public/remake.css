@@ -2303,6 +2303,17 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .cv-table thead th { border-top: 0; font-size: .74rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 700; }
 .cv-table tbody th a { color: var(--ink); font-weight: 700; text-decoration: none; } .cv-table tbody th a:hover { text-decoration: underline; }
 .cv-meta { display: block; font-size: .76rem; color: var(--muted); font-weight: 400; }
+/* New grades (Dec. 10, 2026): the dot on the Rankings and Who's graded tabs, and the "New" marks in Who's graded (public/first-graded.js). */
+:root { --new-dot: #ff5a5f; --new-ink: #ff8a8e; }
+:root[data-theme=light] { --new-dot: #e5484d; --new-ink: #c62a30; }
+.has-dot { position: relative; }
+.nav-dot { position: absolute; top: -3px; right: -10px; width: 8px; height: 8px; border-radius: 50%; background: var(--new-dot); box-shadow: 0 0 0 2px var(--bg); }
+.cv-new { border: 1px solid var(--line-2); border-left: 3px solid var(--new-dot); background: var(--surface); border-radius: 10px; padding: 10px 14px; margin: 0 0 16px; color: var(--ink-2); font-size: .92rem; }
+.cv-new b { color: var(--ink); }
+.cv-new button { font: inherit; font-weight: 700; color: var(--ink); background: none; border: 0; padding: 0; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.cv-tile .cv-name { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+.cv-newchip { flex: none; font-size: .7rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--new-ink); border: 1px solid currentColor; border-radius: 4px; padding: 0 5px; }
+.cv-table .cv-newtag { color: var(--new-ink); }
 .cv-table td { color: var(--ink-2); } .cv-val { white-space: nowrap; } .cv-why { color: var(--muted); }
 .cv-none { color: var(--muted); } .cv-prov { color: var(--muted); font-size: .8rem; }
 @media (max-width: 700px) { .cv-table thead { display: none; } .cv-table tr { display: grid; grid-template-columns: 1fr auto; padding: 8px 4px; border-top: 1px solid var(--line); } .cv-table th, .cv-table td { border: 0; padding: 3px 10px; } .cv-table td:nth-child(3), .cv-table td:nth-child(4) { grid-column: 1 / -1; } .cv-table tbody tr:first-child { border-top: 0; } }
