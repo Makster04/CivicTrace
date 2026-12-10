@@ -6,8 +6,8 @@ import {MAINSTREAM_ISSUES,issueMark,issueMarks,issueBills,issueSources,issueTall
 const Q=JSON.parse(fs.readFileSync(new URL('../public/questions.json',import.meta.url))).questions;
 const byLabel=l=>[...MAINSTREAM_ISSUES.liberal,...MAINSTREAM_ISSUES.conservative].find(x=>x.label===l);
 
-test('the owner\'s list: 12 liberal and 9 conservative issues, renamed labels, every question exists', ()=>{
-  assert.equal(MAINSTREAM_ISSUES.liberal.length,12);assert.equal(MAINSTREAM_ISSUES.conservative.length,9);
+test('the owner\'s list: 14 liberal and 11 conservative issues, renamed labels, every question exists', ()=>{
+  assert.equal(MAINSTREAM_ISSUES.liberal.length,14);assert.equal(MAINSTREAM_ISSUES.conservative.length,11);
   for(const l of ['Stop U.S. aid to Ukraine','Abolish the Department of Education','Require Ten Commandments displays in schools'])assert.ok(byLabel(l),l);
   for(const it of [...MAINSTREAM_ISSUES.liberal,...MAINSTREAM_ISSUES.conservative])if(!it.none){const q=Q.find(x=>x.id===it.q);assert.ok(q,it.q);assert.ok(it.support===0||it.support===1);}
 });
@@ -60,5 +60,13 @@ test('real record: Sanders and Hawley on the wall, voter ID and Ukraine', ()=>{
   assert.equal(h['Stop U.S. aid to Ukraine'],'yes');
   assert.equal(s['Arms Embargo on Israel'],'yes');
   const t=issueTally(issueMarks({stances:st('S000033'),evidence:ev('S000033'),bills}));
-  assert.equal(t.supports+t.opposes+t.mixed+t.none,21);
+  assert.equal(t.supports+t.opposes+t.mixed+t.none,25);
+});
+
+test('Expand the Court counts the Court-size bills, not the term-limit ones', ()=>{
+  const meta={'court-reform':{'117-hr-2584':[0,'Judiciary Act: raises the number of Supreme Court justices from 9 to 13.','Judiciary Act of 2021'],'119-hr-1074':[0,'Sets 18-year term limits for Supreme Court justices, with regular appointments.','Supreme Court Term Limits and Regular Appointments Act of 2025'],'118-hjres-8':[1,'Constitutional amendment to keep the Supreme Court at nine justices.','Proposing an amendment']}};
+  const bills=issueBills(meta)['Expand the Court'];
+  assert.deepEqual(bills,['117-hr-2584','118-hjres-8']);
+  assert.equal(issueMark(byLabel('Expand the Court'),{ev:[['119-hr-1074','c','2025-02-05',0]],bills}).mark,'none');
+  assert.equal(issueMark(byLabel('Eliminate Tax on Tips and Overtime'),{}).mark,'untracked');
 });

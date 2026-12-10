@@ -2,7 +2,7 @@
 // reads one of the alignment questions (public/questions.json) the site already keeps a record on, with the same points
 // (public/question-scores.js). Shown, never scored.
 //   support      the question's side (index into its sides) that supports the issue
-//   bills        only the coded bills whose title matches count (the issue is narrower than its question); the matching
+//   bills, why   only the coded bills whose title (bills) or plain-English reason (why) matches count (the issue is narrower than its question); the matching
 //                bill ids are listed in public/mainstream-issues.json (scripts/build-question-record.mjs), so the page
 //                doesn't need the whole question-meta.json for the counts
 //   none         no question on the site covers it yet: "Not tracked yet"
@@ -25,6 +25,8 @@ export const MAINSTREAM_ISSUES={
     {label:'End Citizens United',q:'donation-limits',support:0,bills:'constitution',approx:'Only the constitutional amendments on campaign money coded to "Should there be a limit on how much one donor can give a candidate?"'},
     {label:'Ban Congressional Stock Trading',q:'congress-stock-trading',support:1},
     {label:'Recognize Gaza Genocide',none:true},
+    {label:'Federally legalize Marijuana',q:'marijuana',support:0,approx:'From the question "Should marijuana be legal?", which also counts medical-marijuana and decriminalization bills'},
+    {label:'Expand the Court',q:'court-reform',support:0,why:'from 9 to 13|nine justices|adding seats',approx:'Only the bills on the number of Supreme Court seats coded to "Should the Supreme Court get more seats and term limits for justices?" (the term-limit bills don\'t count)'},
   ],
   conservative:[
     {label:'Ban Transgenderism in Sports',none:true},
@@ -36,6 +38,8 @@ export const MAINSTREAM_ISSUES={
     {label:'Federalize Voter ID law',q:'voter-id',support:0,approx:'From the question "Should voters have to show a photo ID?"'},
     {label:'Stop U.S. aid to Ukraine',q:'ukraine-aid',support:1},
     {label:'End Birth Right Citizenship',q:'birthright-citizenship',support:1},
+    {label:'More Drilling and "Energy Dominance"',q:'offshore-drilling',support:0,approx:'From the question "Should the U.S. expand offshore oil drilling?", the drilling question with the most coded bills'},
+    {label:'Eliminate Tax on Tips and Overtime',none:true},
   ]};
 export const issueKey=it=>it.label;
 const ALL=()=>[...MAINSTREAM_ISSUES.liberal,...MAINSTREAM_ISSUES.conservative];
@@ -43,7 +47,7 @@ const ALL=()=>[...MAINSTREAM_ISSUES.liberal,...MAINSTREAM_ISSUES.conservative];
 // The bill ids that count for each narrowed issue, from the question meta ({question: {bill: [side, why, title]}}).
 export function issueBills(meta){
   const out={};
-  for(const it of ALL())if(it.bills){const re=new RegExp(it.bills,'i');out[issueKey(it)]=Object.keys(meta?.[it.q]||{}).filter(b=>re.test(String(meta[it.q][b]?.[2]||''))).sort();}
+  for(const it of ALL())if(it.bills||it.why){const re=new RegExp(it.bills||it.why,'i'),col=it.bills?2:1;out[issueKey(it)]=Object.keys(meta?.[it.q]||{}).filter(b=>re.test(String(meta[it.q][b]?.[col]||''))).sort();}
   return out;
 }
 
@@ -53,7 +57,7 @@ export function issueBills(meta){
 export function issueMark(it,{st=null,ev=[],bills=null,metaQ=null}={}){
   if(it.none)return {mark:'untracked',pts:0,against:0,n:0};
   let a,b,n;
-  if(it.bills){
+  if(it.bills||it.why){
     const keep=new Set(bills||[]),raw=(ev||[]).filter(([ref])=>keep.has(billOf(ref))).map(([ref,kind,date,side])=>({ref,kind,date,side}));
     const family=metaQ?id=>familyOf(id,metaQ[id]?.[2]):null,r=recordPoints(raw,{family});a=r.a;b=r.b;n=creditItems(raw,{family}).length;
   }else{a=st?.a||0;b=st?.b||0;n=null;}
@@ -74,7 +78,7 @@ export function issueMarks({stances={},evidence={},bills={}}={}){
 const KIND={s:'Sponsored',c:'Cosponsored',y:'Voted yes on',n:'Voted no on',vote:'Voted on',state:'State vote on',act:'Official act'};
 export function issueSources(it,{st=null,ev=[],bills=null,metaQ={}}={}){
   if(it.none)return [];
-  const keep=it.bills?new Set(bills||[]):null,family=id=>familyOf(id,metaQ?.[id]?.[2]);
+  const keep=it.bills||it.why?new Set(bills||[]):null,family=id=>familyOf(id,metaQ?.[id]?.[2]);
   const raw=(ev||[]).filter(([ref])=>!keep||keep.has(billOf(ref))).map(([ref,kind,date,side])=>({ref,kind,date,side}));
   const rank={s:0,y:1,n:1,vote:1,c:2};
   const items=creditItems(raw,{family}).sort((x,y)=>(rank[x.kind]??3)-(rank[y.kind]??3)||String(y.date).localeCompare(String(x.date))).map(c=>{
