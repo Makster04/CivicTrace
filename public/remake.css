@@ -2592,3 +2592,32 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 .seat-box-lab { font: 700 13px ui-monospace, Menlo, Consolas, monospace; fill: var(--ink-2); }
 .seats-zoom select { font: 600 12px ui-monospace, Menlo, Consolas, monospace; color: var(--ink); background: var(--bg-2, #1d2128); border: 1px solid var(--line-2); border-radius: 8px; padding: 3px 8px; min-height: 30px; text-transform: none; letter-spacing: 0; }
 .seats-hatch { background: repeating-linear-gradient(45deg, #2a303a 0 2px, #c9d1dc 2px 3.4px); }
+/* Who takes money from: the How much shades and their scale (public/seats.js amountBar). */
+.seats-shadeseg { margin-left: 0; }
+.seats-row { display: flex; gap: 18px; align-items: flex-start; }
+.seats-row > .seats-charts, .seats-row > .seats-maps { flex: 1; min-width: 0; }
+.seats-scale { flex: none; margin-top: 34px; position: sticky; top: 80px; font-size: 11px; color: var(--ink-2); }
+.seats-scale-h { font: 700 11px ui-monospace, Menlo, Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; margin: 2px 0; }
+.seats-scale ol { list-style: none; margin: 0; padding: 0; }
+.seats-scale li { display: flex; align-items: center; gap: 6px; line-height: 1; }
+.seats-scale li i { display: block; width: 16px; height: 26px; }
+.seats-scale li:first-child i { border-radius: 4px 4px 0 0; } .seats-scale li:last-child i { border-radius: 0 0 4px 4px; }
+.seats-scale li span { font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (max-width: 640px) {
+  .seats-row { flex-direction: column-reverse; }
+  .seats-scale { position: static; margin-top: 10px; display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: center; gap: 6px; }
+  .seats-scale ol { display: flex; flex-direction: row-reverse; }
+  .seats-scale li { flex-direction: column; gap: 3px; font-size: 10px; }
+  .seats-scale li i { width: 50px; height: 12px; border-radius: 0 !important; }
+}
+.seats-scale .short { display: none; }
+@media (max-width: 640px) {
+  .seats-scale .long, .seats-scale-h { display: none; }
+  .seats-scale .short { display: inline; }
+  .seats-scale::before { content: "Less"; font-size: 11px; order: 3; }
+  .seats-scale::after { content: "More"; font-size: 11px; order: 1; }
+  .seats-scale ol { order: 2; }
+}
+/* None is white: on the light theme, give white seats and the white legend dot an outline so they don't vanish. */
+:root[data-theme=light] .seats-svg circle[fill="#ffffff"], :root[data-theme=light] .seats-map [fill="#ffffff"] { stroke: #8b95a5; stroke-width: .8; }
+:root[data-theme=light] .seats-dot[style*="#ffffff"] { box-shadow: inset 0 0 0 1px #8b95a5; }

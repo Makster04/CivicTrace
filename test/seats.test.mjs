@@ -80,7 +80,7 @@ test('the charts show each chamber from Jan. 3, 2027: the newly elected in their
   assert.equal(tookShare(c.counts),'50%','not counted as read');
   const app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
   assert.match(app,/function nextChambers\(\)/);assert.match(app,/of=c=>every\.filter\(s=>nextOf\(s\)===c&&!\(c==='H'&&TERRITORIES\.has\(s\.state\)\)\)/,'the House and Senate from Jan. 3');
-  assert.match(app,/label:'House',statusOf,says,lost:houseLost,pending\}/);
+  assert.match(app,/label:'House',statusOf,says,lost:houseLost,pending,...shadeOpts\}/);
   // The bulk files read the newly elected too, a sitting member's own ID first.
   const byCand=membersByCandidate({senators:[{id:'pappas',fecCand:'H6NH01990'}]},{members:[]},[{id:'carl',fecCand:'H0AL01055'},{id:'pappasdup',fecCand:'H6NH01990'},{id:'nofec'}]);
   assert.deepEqual([...byCand],[['H6NH01990','pappas'],['H0AL01055','carl']]);
