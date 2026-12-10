@@ -80,7 +80,7 @@ test('the page: three columns per party, Waiting for anyone without a profile, l
   assert.equal((html.match(/class="r28-cell /g)||[]).length,9);
   assert.match(html,/href="#kelly">Profile/);
   assert.doesNotMatch(html,/href="#khanna"/,'a profile not loaded gets Waiting, not a link');
-  assert.match(html,/Media speculated · 11/);assert.match(html,/Not their own words/);
+  assert.match(html,new RegExp(`Media speculated · ${people.media.length}<`),"the count is everyone in data/race-2028.json's media list");assert.match(html,/Not their own words/);
   assert.match(html,/No one meets the bar yet\./,'Democrats have no one filed');
   assert.match(html,/Oct\. 17, 2025 · <a [^>]+>AP, via OPB<\/a> · <span class="r28-old">over a year old/);
   assert.match(html,/Rick Scott is left off/);

@@ -1,6 +1,7 @@
 import {mountRankings,mountStocks,officialData} from './explore-finance.js';
 import {rankingsHTML} from './rankings.js';
 import {coverageRow,coverageHTML} from './coverage.js';
+import {newlyGraded,showDot} from './first-graded.js';
 import {mountConsistency} from './consistency.js';
 import {moneyMapBlock,bundledBox} from './money-map.js';
 import {mountLegislation} from './legislation.js';
@@ -561,6 +562,7 @@ function route(){
   document.title=current?`${current.name} · Public Ledger`:'Public Ledger · Follow the record';
   document.querySelectorAll('.nav-more[open]').forEach(el=>el.open=false);
   document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('active',a.dataset.route===m[1]||(a.dataset.route==='trackers'&&(m[1]==='superpacs'||m[1]==='career'||m[1]==='tiers'))||(a.dataset.route==='rankings'&&m[1]==='graded')||(a.dataset.route==='race2028'&&m[1]==='race2028congress')||(a.dataset.route==='latest'&&m[1]==='latest')||(a.dataset.route==='home'&&!!byId[m[1]])||(a.dataset.route==='senate'&&BASIC[m[1]]?.chamber==='S')||(a.dataset.route==='house'&&BASIC[m[1]]?.chamber==='H')));
+  newGradeDots(m[1]);
   if(!h||m[1]==='home'){homeCh=m[2]==='senate'?'S':m[2]==='house'?'H':m[2]==='candidates'?'C':homeCh;renderHome();}
   else if(m[1]==='updates'){window.RecordLive.dashboard(app);}
   else if(m[1]==='websites'){window.RecordLive.sites(app);}
@@ -1228,15 +1230,42 @@ function rankRows(fin,cards=null){
 let rankState={key:'ideology',state:'',who:'',open:{}};
 // The Rankings page's two views (since Dec. 3, 2026, approved from the mockup): Rankings, and Who's graded (#graded:
 // public/coverage.js), worked out from the same rows, so it's as current as the grades.
-const rankViews=v=>`<nav class="seg tr-page-tabs tr-views" aria-label="Rankings">${[['rankings','Rankings'],['graded','Who\'s graded']].map(([k,l])=>`<a href="#${k}"${k===v?' class="active" aria-current="page"':''}>${l}</a>`).join('')}</nav>`;
+// New grades (since Dec. 10, 2026, approved from the mockup; public/first-graded.js): a dot on the Rankings tab and the
+// Who's graded tab when someone got a grade on a score for the first time. Each browser keeps the newest first grade it
+// has seen: opening Rankings clears the menu's dot, opening Who's graded clears both.
+const NEW_SEEN={rankings:'pl-new-grades-rankings',graded:'pl-new-grades-graded'};
+const seenGet=k=>{try{return localStorage.getItem(NEW_SEEN[k]);}catch{return null;}},seenSet=(k,v)=>{try{if(v)localStorage.setItem(NEW_SEEN[k],v);}catch{}};
+const localToday=()=>new Date().toLocaleDateString('en-CA');
+let FIRST_GRADED=null;const firstGraded=()=>FIRST_GRADED||=fetch('/first-graded.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null).then(f=>newlyGraded(f,localToday()));
+let newDots={rankings:false,graded:false};
+const dotHTML='<span class="nav-dot" role="img" aria-label="New grades"></span>';
+const dotted=(label,on)=>on?`<span class="has-dot">${label}${dotHTML}</span>`:label;
+function paintDots(){
+  const set=(a,on)=>{if(!a)return;const w=a.querySelector('.has-dot');if(on&&!w)a.innerHTML=dotted(a.innerHTML,true);else if(!on&&w)w.replaceWith(...[...w.childNodes].filter(n=>!n.classList?.contains('nav-dot')));};
+  set(document.querySelector('#nav a[data-route="rankings"]'),newDots.rankings);
+  set(document.querySelector('.tr-views a[href="#graded"]'),newDots.graded);
+}
+function newGradeDots(route){
+  firstGraded().then(({latest})=>{
+    if(route==='rankings'||route==='graded')seenSet('rankings',latest);
+    if(route==='graded')seenSet('graded',latest);
+    newDots={rankings:showDot(latest,seenGet('rankings')),graded:showDot(latest,seenGet('graded'))};paintDots();
+  });
+}
+const rankViews=v=>`<nav class="seg tr-page-tabs tr-views" aria-label="Rankings">${[['rankings','Rankings'],['graded','Who\'s graded']].map(([k,l])=>`<a href="#${k}"${k===v?' class="active" aria-current="page"':''}>${dotted(l,k==='graded'&&v!=='graded'&&newDots.graded)}</a>`).join('')}</nav>`;
 let coverState={key:'word',show:'not',state:'',who:'',q:'',reason:'',all:false};
 function renderGraded(){
   app.innerHTML=`<section class="rk cv" id="cv"></section>`;
   const host=$('#cv'),hash=location.hash,states=[...new Map(ALL.concat(BASIC_LIST).filter(s=>s.state&&s.state!=='US').map(s=>[s.state,s.stateName||s.state])).entries()].sort((a,b)=>a[1].localeCompare(b[1]));
-  let loading=true,rows=rankRows(null);
-  const draw=focus=>{host.innerHTML=coverageHTML(rows,{...coverState,views:rankViews('graded')},{states,loading});if(focus)host.querySelector(focus)?.focus();};
+  let loading=true,rows=rankRows(null),fresh=null;const seenBefore=seenGet('graded');
+  const draw=focus=>{host.innerHTML=coverageHTML(rows,{...coverState,views:rankViews('graded')},{states,loading,fresh});if(focus)host.querySelector(focus)?.focus();};
+  // Opened with first grades this browser hasn't seen: start on the score with the newest one, showing who's new.
+  firstGraded().then(({byKey,latest})=>{if(!host.isConnected||location.hash!==hash)return;fresh={byKey,seen:seenBefore};
+    if(showDot(latest,seenBefore)){const key=Object.keys(byKey).find(k=>[...byKey[k].values()].includes(latest));if(key)coverState={...coverState,key,show:'new',reason:'',all:false};}
+    draw();});
   host.addEventListener('click',e=>{
     const t=e.target.closest('[data-cover]');if(t){coverState={...coverState,key:t.dataset.cover,reason:'',all:false};draw(`[data-cover="${t.dataset.cover}"]`);return;}
+    const nk=e.target.closest('[data-newkey]');if(nk){coverState={...coverState,key:nk.dataset.newkey,show:'new',reason:'',all:false};draw(`[data-cover="${nk.dataset.newkey}"]`);return;}
     const r=e.target.closest('[data-reason]');if(r){coverState={...coverState,reason:coverState.reason===r.dataset.reason?'':r.dataset.reason,show:'not',all:false};draw();return;}
     if(e.target.closest('[data-call]')){coverState={...coverState,all:true};draw();}
   });
