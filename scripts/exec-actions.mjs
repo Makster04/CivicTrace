@@ -87,7 +87,7 @@ export function orderRows(results){
 // Orders not coded yet (codes: {id: {...}} from data/exec-order-codes.json), oldest first, for the coding skill.
 export const waiting=(orders,codes)=>orders.filter(o=>!codes?.[o.id]).sort((a,b)=>String(a.signed||a.published).localeCompare(String(b.signed||b.published)));
 
-async function fetchOrders(slug,terms,{fetchImpl=fetch,log=console.log}={}){
+export async function fetchOrders(slug,terms,{fetchImpl=fetch,log=console.log}={}){
   const rows=[];
   for(const [from,to] of terms){
     const u=new URL('https://www.federalregister.gov/api/v1/documents.json');
@@ -95,7 +95,9 @@ async function fetchOrders(slug,terms,{fetchImpl=fetch,log=console.log}={}){
     u.searchParams.append('conditions[president][]',slug);u.searchParams.append('conditions[type][]','PRESDOCU');
     for(const t of DOC_TYPES)u.searchParams.append('conditions[presidential_document_type][]',t);
     u.searchParams.set('conditions[signing_date][gte]',from);u.searchParams.set('conditions[signing_date][lte]',to);
-    for(const f of ['document_number','title','type','subtype','presidential_document_type','executive_order_number','proclamation_number','signing_date','publication_date','html_url'])u.searchParams.append('fields[]',f);
+    // presidential_document_type is a search condition, not a field it returns: asking for it answered 400 (Dec. 10,
+    // 2026). The kind comes back as subtype ("Executive Order", "Proclamation", "Memorandum").
+    for(const f of ['document_number','title','type','subtype','executive_order_number','proclamation_number','signing_date','publication_date','html_url'])u.searchParams.append('fields[]',f);
     let next=u.href,pages=0;
     while(next&&pages<20){
       const r=await fetchImpl(next,{headers:{accept:'application/json'}});

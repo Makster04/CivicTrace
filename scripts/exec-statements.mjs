@@ -2,7 +2,8 @@
 // exec:statements, weekly through scripts/autopilot.mjs). No key.
 //
 // Read from the American Presidency Project's collection (UC Santa Barbara), which keeps each statement as plain text
-// with its date: https://www.presidency.ucsb.edu/documents/app-categories/presidential/statements-administration-policy
+// with its date, newest first, 50 to a page (the address below since Dec. 10, 2026; the app-categories one answered 404):
+// https://www.presidency.ucsb.edu/documents/presidential-documents-archive-guidebook/statements-administration-policy-reagan-1985
 //
 // Rule 1 (decides itself): the position comes from the statement's own words. "Recommend that he veto", "would veto" or
 // "opposes" is oppose; "supports" (and no veto threat or "opposes") is support. A statement with both, or neither, is
@@ -11,8 +12,9 @@
 // SAVED ONLY, NOT COUNTED: the owner wants these to count as the president's statements, but the exact weight is waiting
 // for sign-off (proposal of Dec. 10, 2026). Until then they go in data/exec-statements.json and nothing reads them for a score.
 //
-//   npm run exec:statements            read the newest pages of the collection (3 the first time back to 2025, then 1)
-//   npm run exec:statements -- --pages 40   read further back
+//   npm run exec:statements            read from the newest page back to the first statement already saved, or the first
+//                                      time back to the start of the current term (Jan. 20, 2025)
+//   npm run exec:statements -- --since 2017-01-20   read back to another date (the first term too)
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
@@ -20,7 +22,7 @@ import {fileURLToPath,pathToFileURL} from 'node:url';
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 export const OUT='data/exec-statements.json';
 const BASE='https://www.presidency.ucsb.edu';
-const LIST=`${BASE}/documents/app-categories/presidential/statements-administration-policy`;
+const LIST=`${BASE}/documents/presidential-documents-archive-guidebook/statements-administration-policy-reagan-1985`;
 // The president in office on a date, for the profile id (TERMS in scripts/exec-actions.mjs).
 import {TERMS,inTerm} from './exec-actions.mjs';
 const presidentOn=date=>Object.entries(TERMS).find(([,p])=>inTerm(date,p.terms))?.[0]||null;
@@ -41,34 +43,39 @@ export function positionOf(body){
   const against=/recommend (that )?(he|the president) veto|would veto|strongly opposes|\bopposes\b/.test(t),forIt=/\b(strongly )?supports\b/.test(t);
   return against&&!forIt?'oppose':forIt&&!against?'support':null;
 }
-// The collection's list page: [{url, title, date}] from its rows.
+// The collection's list page: [{url, title, date}], one for each row of its table (Bill, President, Date, Title). The
+// date reads "Jun 03, 2026"; a row without a document link and a date (the header, the pager) is skipped.
 export function listRows(html){
   const out=[];
-  for(const m of String(html).matchAll(/<div class="views-row[\s\S]*?(?=<div class="views-row|<\/div>\s*<\/div>\s*<nav|$)/g)){
-    const row=m[0],a=/<a href="(\/documents\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/.exec(row),d=/content="(\d{4}-\d{2}-\d{2})/.exec(row)||/(\w+ \d{1,2}, \d{4})/.exec(text(row));
-    if(!a)continue;
-    const date=d?(/^\d{4}/.test(d[1])?d[1]:new Date(d[1]+' UTC').toISOString().slice(0,10)):null;
-    out.push({url:BASE+a[1],title:text(a[2]),date});
+  for(const row of String(html).split(/<tr\b/i).slice(1)){
+    const a=/<a href="((?:https:\/\/www\.presidency\.ucsb\.edu)?\/documents\/(?!app-categories|presidential-documents-archive-guidebook)[^"?#]+)"[^>]*>([\s\S]*?)<\/a>/.exec(row);
+    const d=/content="(\d{4}-\d{2}-\d{2})/.exec(row)||/\b([A-Z][a-z]{2,8}\.? \d{1,2}, \d{4})\b/.exec(text(row));
+    if(!a||!d)continue;
+    const t=Date.parse(`${d[1].replace('.','')} UTC`),date=/^\d{4}/.test(d[1])?d[1]:Number.isFinite(t)?new Date(t).toISOString().slice(0,10):null;
+    if(!date)continue;
+    out.push({url:a[1].startsWith('http')?a[1]:BASE+a[1],title:text(a[2]),date});
   }
   return out;
 }
 // One statement page: its text, as plain words.
 export const bodyOf=html=>{const m=/<div class="field-docs-content">([\s\S]*?)<\/div>/.exec(String(html));return text(m?m[1]:html);};
 
-export async function run({pages=null,fetchImpl=fetch,log=console.log,today=new Date().toISOString().slice(0,10)}={}){
-  const old=readIf(OUT)||{statements:[]},seen=new Set(old.statements.map(s=>s.url));
-  const n=pages||(old.statements.length?1:3),found=[];
-  for(let p=0;p<n;p++){
-    const r=await fetchImpl(`${LIST}?page=${p}`);if(!r.ok)throw new Error(`American Presidency Project answered ${r.status}`);
+export async function run({since=null,fetchImpl=fetch,log=console.log,today=new Date().toISOString().slice(0,10),maxPages=120}={}){
+  const old=readIf(OUT)||{statements:[]},seen=new Set(old.statements.map(s=>s.url)),found=[];
+  // How far back: a date given, else the newest saved statement (each day reads only what's new), else the current term.
+  const stop=since||old.statements[0]?.date||Object.values(TERMS).map(p=>p.terms.at(-1)[0]).sort().at(-1);
+  for(let p=0;p<maxPages;p++){
+    const r=await fetchImpl(`${LIST}${p?`?page=${p}`:''}`);if(!r.ok)throw new Error(`American Presidency Project answered ${r.status} for page ${p}`);
     const rows=listRows(await r.text());if(!rows.length){if(p===0)throw new Error('No statements found on the collection page: its layout may have changed');break;}
     for(const row of rows){
-      if(seen.has(row.url))continue;
-      const who=row.date&&presidentOn(row.date);if(!who)continue;
+      if(seen.has(row.url)||row.date<stop)continue;
+      const who=presidentOn(row.date);if(!who)continue;
       const d=await fetchImpl(row.url);if(!d.ok)continue;
       const body=bodyOf(await d.text()),c=congressOn(row.date);
       const bills=billsIn(row.title).concat(billsIn(body.slice(0,400))).filter((b,i,a)=>a.indexOf(b)===i).map(b=>`${c}-${b}`);
       found.push({person:who,date:row.date,title:row.title,bills,pos:positionOf(body),url:row.url,excerpt:body.slice(0,300)});seen.add(row.url);
     }
+    if(rows.every(r=>r.date<stop))break;
   }
   const statements=[...found,...old.statements].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
   const out={about:'Statements of Administration Policy (the White House\'s formal positions on bills), from the American Presidency Project, with the position read from each statement\'s words (Rule 1: veto threat or "opposes" is oppose, "supports" is support, both or neither waits for a reviewer). Saved only: not counted toward any score until the owner signs off on how they count (scripts/exec-statements.mjs).',built:today,statements};
@@ -78,5 +85,5 @@ export async function run({pages=null,fetchImpl=fetch,log=console.log,today=new 
 }
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
-  const i=process.argv.indexOf('--pages');await run({pages:i>0?Number(process.argv[i+1]):null});
+  const i=process.argv.indexOf('--since');await run({since:i>0?process.argv[i+1]:null});
 }

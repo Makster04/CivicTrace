@@ -3,8 +3,8 @@
 // leads and OGE links (scripts/president-legal.mjs), and the daily schedule.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {billAction,lawActions,orderRows,waiting,inTerm,billUrl,TERMS} from '../scripts/exec-actions.mjs';
-import {billsIn,positionOf,congressOn} from '../scripts/exec-statements.mjs';
+import {billAction,lawActions,orderRows,waiting,inTerm,billUrl,TERMS,fetchOrders} from '../scripts/exec-actions.mjs';
+import {billsIn,positionOf,congressOn,listRows} from '../scripts/exec-statements.mjs';
 import {trackerCounts,checkCounts} from '../scripts/refresh-trackers.mjs';
 import {namesPresident,leadRows,ogeLinks} from '../scripts/president-legal.mjs';
 import {executiveActions,attachExecActions} from '../public/scoring.js';
@@ -63,14 +63,18 @@ test('the White House\'s formal positions: bills named and Rule 1\'s position fr
 });
 
 test('promise-tracker counts are saved only when all five are found and nothing looks wrong',()=>{
-  const html='<div><span>Promise Kept</span> <b>17</b></div><div>Compromise (4)</div><div>Promise Broken 3</div><div>Stalled 20</div><div>In the Works 31</div>';
+  // PolitiFact's scorecard as it reads on Dec. 10, 2026: each label, its share, then its count ("0% 15 Promises").
+  // Reading the first number took the 0 of "0%", so every count was 0 and the job stopped.
+  const html='<h5>Promise Kept</h5><div>0%</div><a>15 Promises</a><h5>Compromise</h5><div>4%</div><a>3 Promises</a><h5>Promise Broken</h5><div>9%</div><a>7 Promises</a>'+
+    '<h5>Stalled</h5><div>27%</div><a>20 Promises</a><h5>In the Works</h5><div>40%</div><a>30 Promises</a><ul><li>Compromise</li><li>Promise Kept</li></ul>';
   const c=trackerCounts(html);
-  assert.deepEqual(c,{kept:17,compromise:4,broken:3,stalled:20,inTheWorks:31});
+  assert.deepEqual(c,{kept:15,compromise:3,broken:7,stalled:20,inTheWorks:30});
+  assert.deepEqual(trackerCounts('<h5>Promise Kept</h5> 15 Promises <h5>Stalled</h5> 1 Promise'),{kept:15,compromise:null,broken:null,stalled:1,inTheWorks:null},'no share between them, and a lone promise');
   const old={kept:15,compromise:3,broken:3,stalled:22,inTheWorks:32};
-  assert.equal(checkCounts(c,old),null);
+  assert.equal(checkCounts(c,old),null,'75 promises then and now');
   assert.match(checkCounts({...c,stalled:null},old),/Stalled/);
   assert.match(checkCounts({...c,stalled:200},old),/total went from 75/);
-  assert.match(checkCounts({...c,kept:10},old),/rated promises fell/);
+  assert.match(checkCounts({kept:12,compromise:3,broken:3,stalled:22,inTheWorks:35},old),/rated promises fell/);
 });
 
 test('court leads: the full name is "named", relatives and companies are "other"',()=>{
@@ -78,7 +82,13 @@ test('court leads: the full name is "named", relatives and companies are "other"
   assert.ok(namesPresident('State of New York v. Donald J. Trump',n));assert.ok(namesPresident('Doe v. Trump, Donald John',n)===false,'surname first is left for a reviewer');
   assert.ok(namesPresident('Carroll v. Donald Trump',n));assert.ok(!namesPresident('Smith v. Donald Trump Jr.',n));assert.ok(!namesPresident('Doe v. Eric Trump',n));
   assert.deepEqual(leadRows([{caseName:'X v. Trump Organization',docketNumber:'1:25-cv-1',docket_absolute_url:'/docket/1/x/'},{caseName:'no url'}],n).map(r=>[r.named,r.url]),[['other','https://www.courtlistener.com/docket/1/x/']]);
-  assert.deepEqual(ogeLinks('<a href="/web/oge.nsf/x/$FILE/Trump-2026-278e.pdf">Trump, Donald J. 2026 Annual</a><a href="/other.pdf">Vance</a>','Trump').map(l=>l.title),['Trump, Donald J. 2026 Annual']);
+  // The White House's Public Disclosures page (OGE's search answered 404, Dec. 10, 2026).
+  const page='<a href="https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf">President Donald J. Trump 2025 Annual Report</a>'+
+    '<a href="/wp-content/uploads/2025/06/President-Donald-J.-Trump.pdf">President Donald J. Trump</a>'+
+    '<a href="https://www.whitehouse.gov/wp-content/uploads/2026/11/President-Donald-J.-Trump-Periodic-Transaction-Report-11.01.26.pdf">President Donald J. Trump Periodic Transaction Report 11.01.26</a>'+
+    '<a href="https://www.whitehouse.gov/wp-content/uploads/2026/06/Vice-President-JD-Vance.pdf">Vice President JD Vance 2026 Annual Report</a>'+
+    '<a href="https://www.whitehouse.gov/wp-content/uploads/2026/09/Martin-Margo-2026-Annual.pdf">Martin Margo 2026 Annual</a><a href="/news/">President Donald J. Trump news</a>';
+  assert.deepEqual(ogeLinks(page,n).map(l=>[l.form,l.url.split('/').at(-1)]),[['278e','President-Donald-J.-Trump-2025-Annual-Report.pdf'],['278e','President-Donald-J.-Trump.pdf'],['278-T','President-Donald-J.-Trump-Periodic-Transaction-Report-11.01.26.pdf']]);
 });
 
 test('the president\'s jobs run daily (the owner\'s call, Dec. 10, 2026)',()=>{
@@ -94,4 +104,25 @@ test('a reviewer-approved order code needs a side and a reason',async()=>{
   assert.throws(()=>addCode({},'eo-1',{questions:[{question:'x',side:2,why:'y'}]}),/side 0 or 1/);
   assert.throws(()=>addCode({},'hr-1',{none:'n'}),/Not an order id/);
   assert.throws(()=>addCode({},'eo-1',{}),/at least one/);
+});
+
+test('the Federal Register is asked only for fields it returns (it answered 400 for presidential_document_type, Dec. 10, 2026)',async()=>{
+  const asked=[];
+  const fake=async u=>{asked.push(new URL(u));return {ok:true,json:async()=>({results:[{subtype:'Executive Order',executive_order_number:14251,title:'X',signing_date:'2025-03-27',html_url:'https://fr/1'}],next_page_url:null})};};
+  const rows=await fetchOrders('donald-trump',[['2025-01-20','2029-01-20']],{fetchImpl:fake,log:()=>{}});
+  const fields=asked[0].searchParams.getAll('fields[]');
+  assert.ok(!fields.includes('presidential_document_type'));assert.ok(fields.includes('subtype'));
+  assert.deepEqual(asked[0].searchParams.getAll('conditions[presidential_document_type][]'),['executive_order','proclamation','memorandum'],'still a search condition');
+  assert.deepEqual(rows.map(r=>r.id),['eo-14251'],'the kind is read from subtype');
+});
+
+test('the American Presidency Project\'s collection table: one row per statement, header and pager skipped',()=>{
+  const html='<table><thead><tr><th>Bill</th><th>President</th><th>Date</th><th>Title</th></tr></thead><tbody>'+
+    '<tr><td></td><td><a href="/people/president/donald-j-trump">Donald J. Trump (2nd Term)</a></td><td><span class="date-display-single">Jun 03, 2026</span></td>'+
+    '<td><a href="/documents/statement-administration-policy-h-con-res-86-directing-the-removal-united-states-armed-1">Statement of Administration Policy: H. Con. Res. 86 - Directing the Removal</a></td></tr>'+
+    '<tr><td></td><td>Donald J. Trump (2nd Term)</td><td>May 21, 2026</td><td><a href="https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-1041-veterans-2nd-amendment-protection-act">Statement of Administration Policy: H.R. 1041 - Veterans 2nd Amendment Protection Act</a></td></tr>'+
+    '</tbody></table><ul class="pager"><li><a href="/documents/presidential-documents-archive-guidebook/statements-administration-policy-reagan-1985?page=1">next</a></li></ul>';
+  const rows=listRows(html);
+  assert.deepEqual(rows.map(r=>[r.date,r.url.split('/').at(-1)]),[['2026-06-03','statement-administration-policy-h-con-res-86-directing-the-removal-united-states-armed-1'],['2026-05-21','statement-administration-policy-hr-1041-veterans-2nd-amendment-protection-act']]);
+  assert.deepEqual(billsIn(rows[0].title),['hconres-86']);assert.deepEqual(billsIn(rows[1].title),['hr-1041']);
 });
