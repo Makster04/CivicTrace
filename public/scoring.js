@@ -3,7 +3,7 @@
 // use this, so they always agree. Your match is not here: it depends on each visitor's own choices.
 import {applyLegalCheck} from './legal-checks.js';
 import {billKey,billKeyFromText,promiseScore,tradeChecks,ethicsScore,pvpScore,pvpActions,billScore,ownTrades,corporationCompromised,workersOverProfit} from './grades.js';
-import {tradesInDonors,businessLoyalty,bulkFunders,BUSINESS_FUNDERS} from './influence.js';
+import {tradesInDonors,markDonorTrades,businessLoyalty,bulkFunders,BUSINESS_FUNDERS} from './influence.js';
 import {topBusinessDonors,bulkBusinessDonors,lobbiedBills} from './lobbied.js';
 import {pacTypeOf} from './pac-types.js';
 import {ideology,trustworthy,showsUp,aboveBoard,peopleFirst,behaviorCci} from './six-scores.js';
@@ -105,7 +105,8 @@ export function makeScorer(data,committees={committees:{},people:{}},sectors={},
   const reviewedTrades=s=>{
     if(!coveredBy(s))return {rows:[],covered:false,why:s.office?'Not scored for a president':'These reports cover members of Congress only'};
     if(!s.trades?.length)return {rows:[],covered:false,why:'Their stock trade reports haven\'t been read yet'};
-    return {rows:s.trades,covered:true,overseen:overseen(s),inDonors:trading(s).inDonors};
+    // Each trade in a donor's company is marked (inDonor), for the breakdown's "In donor companies" row.
+    return {rows:markDonorTrades(s.trades,donorsOf(s)).rows,covered:true,overseen:overseen(s),inDonors:trading(s).inDonors};
   };
   return {
     bills,marks,committeesOf,fullCommittee,overseen,trading,asOfYear,cci,actionsOf,businessDonors,ccInputs,
