@@ -2,12 +2,30 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "lujan",
  "name": "Ben Ray Luján",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 16,
-  "sentences": 139
+  "speeches": 17,
+  "sentences": 148
  },
  "statements": [
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EPSTEIN FILES TRANSPARENCY ACT II",
+   "title": "EPSTEIN FILES TRANSPARENCY ACT II",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/html/CREC-2026-12-02-pt1-PgS5902-2.htm",
+   "sentences": [
+    "Mr. President, over a year ago, Senator Merkley and I joined with Representatives Khanna and Massie--Representative Massie, who is with us here today--to pass the Epstein Files Transparency Act.",
+    "We did it for one reason: The American people deserve the truth, and the victims and the families of those that are no longer with us--the victims of Jeffrey Epstein's horrific crimes deserve justice.",
+    "Like many of you, I have listened to Epstein's victims speak on the steps of the U.S. Capitol about the horrors they endured.",
+    "In my home State of New Mexico, Jeffrey Epstein committed heinous crimes at the Zorro Ranch.",
+    "I have read parts of the unredacted version of the Epstein files that pertain to the Zorro Ranch, and it is downright disgusting and horrifying.",
+    "President Trump promised transparency and accountability on Jeffrey Epstein's crimes, but for months, the Trump administration refused to act.",
+    "That is why Senator Merkley and I introduced the Epstein Files Transparency Act II in the U.S. Senate.",
+    "The U.S. Senate must pass this legislation to ensure that the public has access to the full information about Epstein and his network--consistent with prosecutions for survivors and to help deliver the long-overdue justice survivors deserve.",
+    "No one is above the law in America--not Jeffrey Epstein, not Donald Trump, not Todd Blanche."
+   ]
+  },
   {
    "date": "2026-09-23",
    "source": "floor",

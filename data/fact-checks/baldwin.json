@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "baldwin",
  "name": "Tammy Baldwin",
- "built": "2026-12-09",
+ "built": "2026-12-10",
  "claims": [
   {
    "claim": "“When I worked on the Affordable Care Act, I wrote the amendment that allows all young people to stay on their parents’ health insurance until they turn 26. Overnight, millions of young Americans got health care.”",
@@ -123,14 +123,6 @@
    "publisher": "PolitiFact",
    "rating": "Mostly True",
    "url": "https://politifact.com/factchecks/2020/feb/05/tammy-baldwin/wisconsin-sen-baldwin-makes-cents-costs-climate-ch/"
-  },
-  {
-   "claim": "\"Wisconsin lost over 600 farms last year & our farmers can't afford the #TrumpShutdown.\"",
-   "claimant": "Tammy Baldwin",
-   "date": "2019-01-09",
-   "publisher": "PolitiFact",
-   "rating": "Mostly True",
-   "url": "https://politifact.com/factchecks/2019/jan/09/tammy-baldwin/sen-tammy-baldwin-makes-hay-farm-claim/"
   },
   {
    "claim": "Fact-checking Donald Trump's statement on Saudi Arabia, Khashoggi murder",

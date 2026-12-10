@@ -2,12 +2,24 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "graves",
  "name": "Sam Graves",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 15,
-  "sentences": 45
+  "speeches": 16,
+  "sentences": 48
  },
  "statements": [
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "title": "SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6395-3.htm",
+   "sentences": [
+    "I am proud of the work done by the Transportation and Infrastructure Committee, both this Congress and last, to advance commonsense reforms to Clean Water Act permitting processes through the House of Representatives and to see many of those reforms incorporated into the legislation before us today.",
+    "Mr. Speaker, I rise today in support of the Senate amendment to H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026.",
+    "Mr. Speaker, I urge my colleagues to support this legislation, and I thank the chairman for yielding."
+   ]
+  },
   {
    "date": "2026-09-16",
    "source": "floor",

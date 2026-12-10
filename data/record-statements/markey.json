@@ -2,12 +2,41 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "markey",
  "name": "Edward J. Markey",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 58,
-  "sentences": 1101
+  "speeches": 60,
+  "sentences": 1112
  },
  "statements": [
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR CONGRESSIONAL DISAPPROVAL OF THE AGREEMENT FOR CIVILIAN NUCLEAR COOPERATION BETWEEN THE UNITED STATES AND THE KINGDOM OF SAUDI ARABIA PURSUANT TO SECT",
+   "title": "PROVIDING FOR CONGRESSIONAL DISAPPROVAL OF THE AGREEMENT FOR CIVILIAN NUCLEAR COOPERATION BETWEEN THE UNITED STATES AND THE KINGDOM OF SAUDI ARABIA PURSUANT TO SECTION 123 OF THE ATOMIC ENERGY ACT...",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgS6041-3.htm",
+   "sentences": [
+    "The administration points to the possibility of Saudi normalization of relations with Israel as a condition for moving forward with the deal, but that condition does not appear in the text of the nuclear agreement itself.",
+    "A standard that not only inspects the nuclear power plant for its uranium and plutonium potential, but also any other site that might clandestinely be used to construct a nuclear bomb.",
+    "We attacked Iran on the basis of saying that we wanted to prevent Iran from having a nuclear weapons program, from enriching uranium which was essential to the American national security.",
+    "And Trump has spent enormous resources, sacrificed American lives, destabilized the Middle East region in the name of stopping Iran's nuclear ambition.",
+    "For Iran, enrichment is supposedly an unacceptable risk.",
+    "For Iran, the administration says: We must use military force to prevent nuclear proliferation.",
+    "It is all about whether or not we are going to stand our ground here today, whether or not the United States is going to be the beacon of nuclear nonproliferation policy or we are going to open the door for the rest of the world to see that we are no longer the protector against the expansion of nuclear weapons in country after country after country in the world.",
+    "I thank Senator Merkley for his great leadership on this issue, and I urge support for this provision."
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: YOUNG FISHERMEN'S DEVELOPMENT PROGRAM REAUTHORIZATION ACT",
+   "title": "YOUNG FISHERMEN'S DEVELOPMENT PROGRAM REAUTHORIZATION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/html/CREC-2026-12-02-pt1-PgS5917-2.htm",
+   "sentences": [
+    "And much like our rising seas, the barrier to entry for the commercial fishing industry is high and is only getting higher, with rising costs of diesel, high waterfront costs of living, eye-wateringly expensive permits needed to fish, and foreign competition artificially deflating fish prices for our fisher men and women here in the United States.",
+    "Massachusetts and Alaska are the No. 1 and No. 2 fishing States in the Union.",
+    "And I urge the rest of the Senate to give the same approval to this very important legislation that my friend Dan Sullivan and I are giving to it tonight."
+   ]
+  },
   {
    "date": "2026-11-16",
    "source": "floor",

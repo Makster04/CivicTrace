@@ -2,12 +2,26 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "jayapal",
  "name": "Pramila Jayapal",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 32,
-  "sentences": 214
+  "speeches": 33,
+  "sentences": 219
  },
  "statements": [
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EPSTEIN FILES TRANSPARENCY ACT II",
+   "title": "EPSTEIN FILES TRANSPARENCY ACT II",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6451.htm",
+   "sentences": [
+    "The Department of Justice refused to follow the original Epstein Files Transparency Act that Congress passed into law.",
+    "Now, we are coming back with EFTA 2.0 to give State attorneys general and survivors the ability to sue the Department for these failures because we will not rest until DOJ follows the law.",
+    "That is why I introduced the REDACT Act, which allows survivors to sue the Department for these disclosures.",
+    "Today, we make a commitment that when we come back and convene again in January, we intend to pass the REDACT Act to ensure that survivors get justice for these violations and the terrible pain they have suffered.",
+    "Mr. Speaker, we will not rest until justice is done."
+   ]
+  },
   {
    "date": "2026-07-22",
    "source": "floor",

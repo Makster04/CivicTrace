@@ -402335,15 +402335,7 @@
           "t": "CBO: H.R. 6703, Lower Health Care Premiums for All Americans Act",
           "u": "https://www.cbo.gov/publication/61959"
         }
-      },
-      "cosponsors": [
-        {
-          "person": "millermeeks",
-          "bill": "119-hr-6703",
-          "sponsor": true,
-          "date": "2025-12-15"
-        }
-      ]
+      }
     },
     {
       "id": "119-hr-1834",
@@ -402435,11 +402427,6 @@
           "person": "ricketts",
           "bill": "119-s-1582",
           "date": "2025-06-17"
-        },
-        {
-          "person": "sullivan",
-          "bill": "119-s-1582",
-          "date": "2025-05-07"
         }
       ]
     },
@@ -402476,6 +402463,28 @@
             "t": "NFIB How Congress Voted, 119th Congress Pre-Election Report",
             "u": "https://www.nfib.com/wp-content/uploads/2026/09/HCV-119-Pre-Election-Digital.pdf"
           }
+        }
+      ],
+      "cosponsors": [
+        {
+          "person": "booker",
+          "bill": "119-s-844",
+          "date": "2025-03-04"
+        },
+        {
+          "person": "castor",
+          "bill": "119-hr-5408",
+          "date": "2026-04-27"
+        },
+        {
+          "person": "ossoff",
+          "bill": "119-s-844",
+          "date": "2025-12-18"
+        },
+        {
+          "person": "pappas",
+          "bill": "119-hr-5408",
+          "date": "2026-04-27"
         }
       ]
     },
@@ -402628,6 +402637,18 @@
             "u": "https://www.clubforgrowth.org/scorecards/2025-congressional-scorecard/"
           }
         }
+      ],
+      "cosponsors": [
+        {
+          "person": "barr",
+          "bill": "119-hjres-59",
+          "date": "2025-02-13"
+        },
+        {
+          "person": "ricketts",
+          "bill": "119-sjres-18",
+          "date": "2025-02-13"
+        }
       ]
     },
     {
@@ -402654,6 +402675,19 @@
             "t": "Club for Growth Foundation 2025 Congressional Scorecard (House and Senate)",
             "u": "https://www.clubforgrowth.org/scorecards/2025-congressional-scorecard/"
           }
+        }
+      ],
+      "cosponsors": [
+        {
+          "person": "barr",
+          "bill": "119-hjres-64",
+          "date": "2025-03-26"
+        },
+        {
+          "person": "ricketts",
+          "bill": "119-sjres-28",
+          "sponsor": true,
+          "date": "2025-02-27"
         }
       ]
     },
@@ -403343,47 +403377,12 @@
           "date": "2025-02-12"
         },
         {
-          "person": "hinson",
-          "bill": "118-hr-1200",
-          "date": "2023-02-27"
-        },
-        {
-          "person": "hinson",
-          "bill": "119-hr-1232",
-          "date": "2025-02-12"
-        },
-        {
           "person": "letlow",
           "bill": "118-hr-1200",
           "date": "2023-04-13"
         },
         {
           "person": "letlow",
-          "bill": "119-hr-1232",
-          "date": "2025-02-12"
-        },
-        {
-          "person": "marshall",
-          "bill": "115-hr-785",
-          "date": "2017-09-27"
-        },
-        {
-          "person": "mcollins",
-          "bill": "118-hr-1200",
-          "date": "2023-12-12"
-        },
-        {
-          "person": "mcollins",
-          "bill": "119-hr-1232",
-          "date": "2025-02-12"
-        },
-        {
-          "person": "millermeeks",
-          "bill": "118-hr-1200",
-          "date": "2024-10-04"
-        },
-        {
-          "person": "millermeeks",
           "bill": "119-hr-1232",
           "date": "2025-02-12"
         },
@@ -403396,21 +403395,6 @@
           "person": "moore",
           "bill": "119-hr-1232",
           "date": "2025-03-31"
-        },
-        {
-          "person": "perry",
-          "bill": "115-hr-785",
-          "date": "2017-10-05"
-        },
-        {
-          "person": "perry",
-          "bill": "118-hr-1200",
-          "date": "2023-02-27"
-        },
-        {
-          "person": "perry",
-          "bill": "119-hr-1232",
-          "date": "2025-02-12"
         },
         {
           "person": "ricketts",
@@ -404130,13 +404114,13 @@
           "term": "Second term (2025–2029)",
           "final": false,
           "url": "https://www.politifact.com/truth-o-meter/promises/maga-meter-tracking-donald-trumps-2024-promises/",
-          "asOf": "October 2026",
+          "asOf": "December 2026",
           "counts": {
             "kept": 15,
             "compromise": 3,
-            "broken": 3,
-            "stalled": 22,
-            "inTheWorks": 32
+            "broken": 7,
+            "stalled": 20,
+            "inTheWorks": 30
           },
           "about": "75 promises from the 2024 campaign. Ratings change as results come in; Stalled and In the Works are not counted until they become Promise Kept, Compromise or Promise Broken.",
           "src": {
@@ -404727,38 +404711,6 @@
       "stage": "Passed the House 232–198 on July 22, 2026; in the Senate, the motion to take it up fell short, 53–47 with 60 needed, on Sept. 30, 2026.",
       "reform": [
         "stock-trading"
-      ],
-      "cosponsors": [
-        {
-          "person": "evans",
-          "bill": "119-hr-7008",
-          "date": "2026-01-27"
-        },
-        {
-          "person": "hinson",
-          "bill": "119-hr-7008",
-          "date": "2026-01-12"
-        },
-        {
-          "person": "lawler",
-          "bill": "119-hr-7008",
-          "date": "2026-01-12"
-        },
-        {
-          "person": "mcollins",
-          "bill": "119-hr-7008",
-          "date": "2026-01-12"
-        },
-        {
-          "person": "millermeeks",
-          "bill": "119-hr-7008",
-          "date": "2026-01-12"
-        },
-        {
-          "person": "perry",
-          "bill": "119-hr-7008",
-          "date": "2026-01-12"
-        }
       ]
     },
     {
@@ -404843,24 +404795,9 @@
           "date": "2026-03-09"
         },
         {
-          "person": "lawler",
-          "bill": "119-hr-5106",
-          "date": "2026-03-24"
-        },
-        {
-          "person": "mcollins",
-          "bill": "119-hr-5106",
-          "date": "2025-11-12"
-        },
-        {
           "person": "mgp",
           "bill": "119-hr-5106",
           "date": "2025-10-08"
-        },
-        {
-          "person": "millermeeks",
-          "bill": "119-hr-5106",
-          "date": "2025-09-11"
         },
         {
           "person": "moore",
@@ -404871,11 +404808,6 @@
           "person": "pappas",
           "bill": "119-hr-5106",
           "date": "2025-10-28"
-        },
-        {
-          "person": "perry",
-          "bill": "119-hr-5106",
-          "date": "2025-09-03"
         }
       ],
       "reform": [
@@ -405180,34 +405112,9 @@
       ],
       "cosponsors": [
         {
-          "person": "collins",
-          "bill": "113-sjres-17",
-          "date": "2013-06-13"
-        },
-        {
-          "person": "hinson",
-          "bill": "119-hjres-101",
-          "date": "2025-06-13"
-        },
-        {
           "person": "letlow",
           "bill": "119-hjres-101",
           "date": "2025-06-25"
-        },
-        {
-          "person": "marshall",
-          "bill": "115-hjres-61",
-          "date": "2018-03-05"
-        },
-        {
-          "person": "marshall",
-          "bill": "119-sjres-58",
-          "date": "2025-12-17"
-        },
-        {
-          "person": "mcollins",
-          "bill": "119-hjres-101",
-          "date": "2025-06-13"
         }
       ]
     },

@@ -2,12 +2,66 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "schiff",
  "name": "Adam B. Schiff",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 60,
-  "sentences": 794
+  "speeches": 63,
+  "sentences": 821
  },
  "statements": [
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: NUCLEAR POWER",
+   "title": "NUCLEAR POWER",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgS6041-2.htm",
+   "sentences": [
+    "Mr. President, for my entire lifetime, the U.S. Government has understood the risks of the most awesome and potentially dangerous energy ever wielded by humanity: nuclear power.",
+    "It certainly has not been a cure-all as Iran's nuclear program has demonstrated, but President Trump himself has supported these guardrails in the past.",
+    "After nearly a year of war, a war supposedly predicated on limiting nuclear development by Iran, why on Earth are we doing this?",
+    "Can we be absolutely sure that this agreement in this moment won't simply trigger a new race to nuclearize the Middle East, that other Gulf allies will not demand the same, and that Iran will not feel compelled to try to match or exceed anything done by the Saudis or the Qataris or the Emiratis or any other country that demands equal treatment?",
+    "If the Saudis don't need an Additional Protocol, if the Saudis don't have to make available nonclaimed nuclear sites, then why should Iran or any other country?",
+    "We are going to set a new lower bar for nuclear energy in the Middle East of all places.",
+    "We are going to go marching into this agreement with no Additional Protocol.",
+    "We are talking about a potential nuclear domino in a region already at war, and we are going to do this without hearing any of the rationale and the reason and the motivations?"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: HOME SCHOOL GRADUATION RECOGNITION ACT",
+   "title": "HOME SCHOOL GRADUATION RECOGNITION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-03/html/CREC-2026-12-03-pt1-PgS5944.htm",
+   "sentences": [
+    "Nothing is more precious and more worthy of preservation than the rich array of animal life with which our country has been blessed.",
+    "By contrast, here is a quote from our current President: For far too long, Radical Climate Activists attempted to hold our Great Country hostage by drastically and unreasonably expanding the intended scope of Endangered Species Act.",
+    "It was the losing side of a 6-to-3 Supreme Court case.",
+    "I think so much of what we have seen in the last election was about not putting the interests of billionaires and large corporations and large industries over the interests of people.",
+    "Since my colleague Senator Whitehouse and I introduced this resolution, though, the Trump administration hasn't stopped there.",
+    "I urge my colleagues to vote yes on this resolution.",
+    "And this degradation of our environment, this decision by the administration to let industry destroy the habitat of endangered species, to incidentally take--which means kill--these species and get away with it, is something we will come to deeply regret.",
+    "So I urge my colleagues to join me in this resolution."
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: YOUNG FISHERMEN'S DEVELOPMENT PROGRAM REAUTHORIZATION ACT",
+   "title": "YOUNG FISHERMEN'S DEVELOPMENT PROGRAM REAUTHORIZATION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/html/CREC-2026-12-02-pt1-PgS5917-2.htm",
+   "sentences": [
+    "People are paying 50 percent more for gas than they were before the Iran war started, but, what, we are going to make fuel efficiency even worse today?",
+    "Where is the action on rent, on utility bills, on reining in data centers or the risks of AI?",
+    "There was a time in our Nation's history before the Environmental Protection Agency, before the Clean Air Act, where the U.S. Government had no method of protecting our air or telling the polluters that the chemicals they were belching into the atmosphere were putting our communities and our health at risk.",
+    "A Republican President believed clean air was a birthright of every American.",
+    "Over and over again, they are tearing down environmental standards to protect the profits of the polluting industries, to prioritize their billionaire buddies in Big Oil over the health and well-being of millions of Americans.",
+    "The Trump EPA has already given billionaire polluters a free pass to profit and pollute.",
+    "They have told oil and gas companies that the EPA won't bother enforcing environmental laws against them, and if these companies want a full exemption from clean air standards, they can just email EPA and ask for one.",
+    "Another rule Republicans want to kill has required the use of newer, cleaner diesel engines since 2009.",
+    "The Golden State has remained the gold standard when it comes to standing on the side of public health and our environment, protecting our natural resources and our public lands, and fighting climate change.",
+    "Under a future administration, the Congressional Review Act will allow oil- and gas- friendly policies to experience the same fate as our Clean Air Act.",
+    "I urge my colleagues to consider that when they take these votes, but more than that, consider the health and prosperity of those who will breathe the air you are choosing for them, tens of millions of kids who will have to grow up in a world that is hazier and harsher with every extra gallon of gas burned, with every pound of coal consumed."
+   ]
+  },
   {
    "date": "2026-11-19",
    "source": "floor",

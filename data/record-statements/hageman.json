@@ -2,12 +2,39 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "hageman",
  "name": "Harriet Hageman",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 27,
-  "sentences": 108
+  "speeches": 29,
+  "sentences": 117
  },
  "statements": [
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: AMERICAN FRANCHISE ACT",
+   "title": "AMERICAN FRANCHISE ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/html/CREC-2026-12-02-pt1-PgH6506.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in strong support of H.R. 5267, the American Franchise Act, which codifies a clear joint employer standard and provides much needed certainty for franchise businesses across our great Nation.",
+    "Despite the clear success of the franchise business model, shifting Federal joint employer standards through rulemaking has created significant uncertainty and threatened the independence of local franchise owners.",
+    "Under the Obama and Biden-Harris administrations, longstanding interpretation of what constituted a joint employer was abandoned in place of a far broader standard, creating new liabilities for franchise businesses and discouraging such partnerships.",
+    "By codifying a clear joint employer standard rooted in the exercise of direct and immediate control over the essential terms and conditions of employment, we are putting an end to regulatory limbo and giving franchise businesses the legal certainty they need to operate successfully.",
+    "I urge all of my colleagues to support H.R. 5267."
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "title": "SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6395-3.htm",
+   "sentences": [
+    "Last year, the Supreme Court confirmed that Congress never intended for NEPA to be a mechanism to block our ability to build things.",
+    "We haven't built a new refinery since the 1970s and wonder why gas and diesel prices are so high.",
+    "Mr. Speaker, I rise today in strong support of the Bipartisan American Affordability and Jobs Act, or BAAJA.",
+    "Mr. Speaker, I urge all of my colleagues to support this bill."
+   ]
+  },
   {
    "date": "2026-09-16",
    "source": "floor",

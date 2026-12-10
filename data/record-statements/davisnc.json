@@ -2,12 +2,23 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "davisnc",
  "name": "Donald G. Davis",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 35,
-  "sentences": 73
+  "speeches": 36,
+  "sentences": 75
  },
  "statements": [
+  {
+   "date": "2026-12-03",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: CONDITIONS OF RIVERS CORRECTIONAL INSTITUTION",
+   "title": "CONDITIONS OF RIVERS CORRECTIONAL INSTITUTION",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-03/html/CREC-2026-12-03-pt1-PgH6522.htm",
+   "sentences": [
+    "Some of the questions they have raised include the quality of care detainees would receive, access to legal representation, as well as the burden this may cause local emergency services in the local community.",
+    "The people of North Carolina, particularly in rural communities, and others deserve answers to these questions from the Department of Homeland Security and Immigration and Customs Enforcement."
+   ]
+  },
   {
    "date": "2026-09-15",
    "source": "floor",

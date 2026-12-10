@@ -2,12 +2,65 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "stansbury",
  "name": "Melanie A. Stansbury",
- "built": "2026-12-02",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 109,
-  "sentences": 464
+  "speeches": 113,
+  "sentences": 481
  },
  "statements": [
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: ANTICORRUPTION AND STOCK TRADING",
+   "title": "ANTICORRUPTION AND STOCK TRADING",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6556-2.htm",
+   "sentences": [
+    "We see a President whose family has made billions of dollars from cryptocurrency deals and stock trades, while he sits in the White House and brags about it.",
+    "We see foreign investors pumping billions of dollars into businesses owned by his son-in-law, while his son-in-law is apparently doing diplomatic work in the Middle East.",
+    "The President is selling pardons and personal favors and positions of power to his wealthy donors, large corporations, and billionaires, that is not public service.",
+    "Mr. Speaker, I do not personally own any stocks, but what we have seen time and time again is that officials who are serving in this body are using their access to information that can move markets to enrich themselves and their families.",
+    "Mr. Speaker, that is why we are calling for the strongest possible stock-trading ban to come to the floor this week that not only makes it illegal for Members of Congress but the President, who is doing it inside the Oval Office.",
+    "We have to shut the revolving door between government and corporate donors.",
+    "We have to end the influence of dark money in elections.",
+    "We need to overturn Citizens United and get big money out of politics.",
+    "The seniors who are trying to afford their prescription drugs and their groceries, the parents who are worried about putting food on their tables or roofs over their heads, or families who are struggling to pay their most basic bills are all wondering if this government serves them or serves the billionaires who have access to the Oval Office.",
+    "Well, that is why, this January, we will crack down on corruption."
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR CONSIDERATION OF SENATE AMENDMENT TO H.R. 2347, SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "title": "PROVIDING FOR CONSIDERATION OF SENATE AMENDMENT TO H.R. 2347, SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6379.htm",
+   "sentences": [
+    "It will feed corruption at the expense of Tribal sovereignty, sacred sites, clean water, and the environment.",
+    "That is why we are asking our colleagues on both sides of the aisle to stand with Americans, stand with American workers, stand with building our economy, stand with Tribal nations, stand with our lands and waters, and vote ``no'' on this bill and vote ``no'' on selling out the heritage, culture, languages, and sacred places of our communities."
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "title": "SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6395-3.htm",
+   "sentences": [
+    "I urge you to appeal to your moral conscience, to your compass, and what brought you to this Chamber and to vote ``no'' on this bad BAAJA deal."
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EPSTEIN FILES TRANSPARENCY ACT II",
+   "title": "EPSTEIN FILES TRANSPARENCY ACT II",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6451.htm",
+   "sentences": [
+    "For years, the survivors of abuse have awaited answers and demanded accountability in the Epstein case.",
+    "Over a year ago, this body passed the Epstein Files Transparency Act, and yet, the DOJ continues to withhold files to obstruct justice and refuses to comply.",
+    "No one--regardless of wealth, power, political connections, no one is above the law.",
+    "We owe the survivors the truth, and we owe the American people accountability, which is why I urge this body to pass the Epstein act 2.0 today."
+   ]
+  },
   {
    "date": "2026-11-30",
    "source": "floor",

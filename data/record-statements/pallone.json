@@ -2,12 +2,30 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "pallone",
  "name": "Frank Pallone, Jr.",
- "built": "2026-12-02",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 103,
-  "sentences": 769
+  "speeches": 104,
+  "sentences": 778
  },
  "statements": [
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "title": "SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6395-3.htm",
+   "sentences": [
+    "It may even help rein in some costs by data centers, but I agree with the ranking member of the Natural Resources Committee that it is probably not much.",
+    "For example, right now, communities I visited recently in Memphis, Tennessee, and South Haven, Mississippi, are forced to endure Elon Musk's rapidly expanding Colossus data centers, running on massive diesel generators, which the Trump EPA says don't need air permits.",
+    "While the amendment adopted by the Senate made good but insufficient changes in certain areas, it also made it harder to protect consumers from the cost of data centers.",
+    "It did this by removing a provision that would have protected people in one State from the costs created by data centers in another State.",
+    "We need real guardrails for data centers, and I promise that next year I will fight in the Energy and Commerce Committee for strong guardrails.",
+    "Mr. Speaker, I rise in opposition to this bill.",
+    "I will tell you that I have been there.",
+    "I have fought to protect the sovereignty of Tribal nations throughout my entire career in Congress, and I am not going to shy away from that fight right now.",
+    "Therefore, I urge my colleagues to vote ``no.'' This is not a good bill, and my colleagues should not support it."
+   ]
+  },
   {
    "date": "2026-11-30",
    "source": "floor",
