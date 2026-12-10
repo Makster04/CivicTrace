@@ -19,7 +19,7 @@ test('seat maps: Senate, each state split into its two seats, Democrats on the l
   const list=[{id:'a',name:'Ann A',party:'R',state:'MI'},{id:'b',name:'Bo B',party:'D',state:'MI'},{id:'c',name:'Cy C',party:'I',state:'VT'},{id:'d',name:'Di D',party:'D',state:'VT'}];
   const statusOf=m=>({a:'took',b:'none',c:'waiting',d:'took'})[m.id];
   const svg=senateMap(geo,list,{statusOf});
-  assert.match(svg,/<a href="#b"><path d="[^"]+" clip-path="url\(#sl-MI\)" fill="#f2e3a9"/,'the Democrat on the left half');
+  assert.match(svg,/<a href="#b"><path d="[^"]+" clip-path="url\(#sl-MI\)" fill="#ffffff"/,'the Democrat on the left half');
   assert.match(svg,/<a href="#a"><path d="[^"]+" clip-path="url\(#sr-MI\)" fill="#C04000"/,'the Republican on the right half');
   assert.match(svg,/<a href="#d"><path d="[^"]+" clip-path="url\(#sl-VT\)"/,'a Democrat left of an independent');
   assert.match(svg,/<title>Cy C \(I-VT\): not read yet<\/title>/,'not read is not none');
@@ -47,4 +47,28 @@ test('seat maps: zoom to a state or a city, the rest faded',()=>{
   assert.ok(Object.values(METROS).every(([,ks])=>ks.every(k=>dist.districts[k])),'every city district exists');
   assert.match(houseMap(dist,geo,[],houseSeats.seats,{statusOf:()=>'none',zoom:'IL'}),/class="seat-dim"/);
   assert.equal(Object.keys(STATE_NAMES).length,50);
+});
+
+test('how much: round bands, the most always darkest, none and not read kept apart',async()=>{
+  const {amountBreaks,shadeOf,amountBar,AMOUNT_SHADES,money,seatChart}=await import('../public/seats.js');
+  assert.deepEqual(amountBreaks([]),[]);
+  const v=Array.from({length:600},(_,i)=>(i+1)*1000);
+  const b=amountBreaks(v);
+  assert.ok(b.every((x,i)=>i===0||x>b[i-1]),'rising');
+  assert.ok(b.every(x=>/^[125]0*$/.test(String(x))),'round numbers');
+  assert.equal(shadeOf(1,b),AMOUNT_SHADES[0]);assert.equal(shadeOf(600000,b),AMOUNT_SHADES[AMOUNT_SHADES.length-1]);
+  assert.equal(shadeOf(1,[]),AMOUNT_SHADES[3],'one band, a middle shade');
+  assert.equal(money(1874280),'$1.9M');assert.equal(money(20000),'$20K');assert.equal(money(500),'$500');
+  const bar=amountBar([20000,100000],1874280);
+  assert.ok(bar.indexOf('$100K–$1.9M')<bar.indexOf('Under $20K'),'most on top');
+  // The seats who took, by amount toward the middle; none stays white, not read gray, an unknown amount striped.
+  const list=[{id:'a',party:'D',state:'NY',name:'A'},{id:'b',party:'D',state:'NY',name:'B'},{id:'c',party:'D',state:'NY',name:'C'},{id:'d',party:'D',state:'NY',name:'D'},{id:'e',party:'D',state:'NY',name:'E'}];
+  const st={a:'took',b:'took',c:'none',d:'waiting',e:'took'},amt={a:900000,b:1000,e:null};
+  const fillOf=(m,s)=>s!=='took'?null:amt[m.id]>0?shadeOf(amt[m.id],[20000]):'url(#seat-unk)';
+  const {svg}=seatChart(list,{total:5,rows:1,r0:40,r1:40,dot:4,label:'T',statusOf:m=>st[m.id],fillOf,amountOf:m=>amt[m.id]});
+  const order=[...svg.matchAll(/href="#(\w)"/g)].map(m=>m[1]);
+  assert.ok(order.indexOf('b')<order.indexOf('a'),'less on the outside, more toward the middle');
+  assert.match(svg,/fill="#ffffff"><title>C/);assert.match(svg,/fill="#3b4452"><title>D/);
+  assert.match(svg,/fill="url\(#seat-unk\)"><title>E[^<]*amount not read yet/);
+  assert.match(svg,/<title>A[^<]*\$900,000/);
 });
