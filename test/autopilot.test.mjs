@@ -98,9 +98,9 @@ test('a reminder is shown at most once a day unless it changes',()=>{
 
 test('npm start runs it every hour, and prints what\'s waiting when it starts',()=>{
   const local=fs.readFileSync(new URL('../scripts/local.mjs',import.meta.url),'utf8');
-  assert.ok(local.includes("import {runDue,liveSite,REMINDERS} from './autopilot.mjs';"));
+  assert.ok(local.includes("import {runDue,liveSite,REMINDERS,retryAfterRestart} from './autopilot.mjs';"));
   assert.ok(local.includes('updateConflicts();updatePromises();autopilot();},60*60_000);')&&local.includes('setTimeout(autopilot,30*60_000);'));
-  assert.ok(local.includes('console.log(`Waiting on you: ${r.text}`)'));
+  assert.ok(local.includes('`Waiting on you: ${r.text}`')&&local.includes('retryAfterRestart(root)'),'a failing job is tried again after a restart, and says so');
 });
 
 test('the live site: a reminder of what\'s waiting, or with AUTO_PUSH=true a commit, pull and push of data and public',async()=>{
@@ -254,4 +254,23 @@ test('bmi:why counts who waits on what, by chamber, with their ids for the saved
   const pac=s.waits.find(w=>/PAC money/.test(w.why));
   assert.deepEqual([pac.count,pac.senators,pac.house,pac.who],[1,0,1,['b']],'no PAC money at all needs no sorting');
   assert.ok(s.waits.every((w,i,a)=>!i||a[i-1].count>=w.count),'most common first');
+});
+
+test('a restart lifts the 6-hour wait, so a job fixed by a pull runs at the first check and its reminder clears (Dec. 10, 2026)',async()=>{
+  const {retryAfterRestart}=await import('../scripts/autopilot.mjs');
+  const root=tmp(),failedAt=d('2026-12-10');
+  fs.mkdirSync(path.join(root,'.local'),{recursive:true});
+  const st=seed(d('2026-12-01'));st['exec-statements']={at:d('2026-12-01').toISOString(),failedAt:failedAt.toISOString(),failures:2,error:'404'};
+  fs.writeFileSync(path.join(root,STATE),JSON.stringify(st));
+  remind(root,'job:exec-statements','failed 2 times',{notify:false,now:failedAt});
+  const soon=new Date(failedAt.getTime()+3600e3);
+  assert.ok(!isDue(job('exec-statements'),st['exec-statements'],soon),'before: waits 6 hours');
+  assert.deepEqual(retryAfterRestart(root),['exec-statements']);
+  const after=JSON.parse(fs.readFileSync(path.join(root,STATE),'utf8'))['exec-statements'];
+  assert.ok(isDue(job('exec-statements'),after,soon),'after a restart: due at the next check');
+  assert.equal(after.failures,2,'the count stays, so a job still broken reminds again at once');
+  const ran=await runDue(root,{now:()=>soon,run:async()=>({out:'ok'}),running:async()=>false,sleep:async()=>{},log:()=>{},notify:false,only:'exec-statements'});
+  assert.deepEqual(ran.map(j=>j.key??j),['exec-statements']);
+  assert.ok(!JSON.parse(fs.readFileSync(path.join(root,REMINDERS),'utf8'))['job:exec-statements'],'the reminder is gone once it works');
+  assert.deepEqual(retryAfterRestart(root),[],'nothing failing, nothing to retry');
 });
