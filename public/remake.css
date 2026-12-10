@@ -2573,3 +2573,22 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 .mi-src p { margin: 6px 0 0; color: var(--muted); }
 .mi-foot { font-size: .78rem; color: var(--muted); margin-top: 12px; }
 :root[data-theme=light] .mi-w.yes b, :root[data-theme=light] .mi-tally .y b { color: #157a47; } :root[data-theme=light] .mi-w.lean-yes b { color: #3f9a6a; } :root[data-theme=light] .mi-w.no b, :root[data-theme=light] .mi-tally .n b { color: #b8252f; } :root[data-theme=light] .mi-w.lean-no b { color: #d0646c; }
+/* Who takes money from: the Map view (public/seats.js senateMap, houseMap). State borders thicker than the line
+   splitting a state's two Senate seats and the district lines. */
+.seats-viewseg { margin-left: auto; }
+.seats-viewseg button { padding: 6px 14px; font-size: .82rem; }
+.seats-maps { display: flex; gap: 22px; flex-wrap: wrap; margin-top: 12px; align-items: flex-start; }
+.seats-maps figure { margin: 0; flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; align-items: center; }
+.seats-maps figcaption { font: 700 13px ui-monospace, Menlo, Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); margin-bottom: 6px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; justify-content: center; }
+.seats-map { display: block; width: 100%; height: auto; }
+.seats-map .seat-dists path { stroke: var(--bg, #15181d); stroke-width: .5; }
+.seats-map .seat-borders { fill: none; stroke: var(--bg, #15181d); stroke-width: 2.2; pointer-events: none; }
+.seats-map .seat-mid line { stroke: var(--bg, #15181d); stroke-width: 1; pointer-events: none; }
+.seats-map a path, .seats-map a rect { cursor: pointer; }
+.seats-map a:hover path, .seats-map a:hover rect { fill-opacity: .75; }
+.seats-house-map { aspect-ratio: 975 / 610; }
+.seats-house-map .seat-borders { stroke-width: 1.8; }
+.seats-map .seat-dim { opacity: .3; }
+.seat-box-lab { font: 700 13px ui-monospace, Menlo, Consolas, monospace; fill: var(--ink-2); }
+.seats-zoom select { font: 600 12px ui-monospace, Menlo, Consolas, monospace; color: var(--ink); background: var(--bg-2, #1d2128); border: 1px solid var(--line-2); border-radius: 8px; padding: 3px 8px; min-height: 30px; text-transform: none; letter-spacing: 0; }
+.seats-hatch { background: repeating-linear-gradient(45deg, #2a303a 0 2px, #c9d1dc 2px 3.4px); }
