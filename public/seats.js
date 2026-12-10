@@ -1,13 +1,13 @@
 // The House and the Senate as seating charts on the home page: Democrats on the left, Republicans on the right,
 // independents between them, each seat a dot colored by whether the member's campaign took corporate PAC money this
-// cycle (public/corporate-pacs.json, from scripts/build-corporate-pacs.mjs): mahogany took some, white took none, gray not
+// cycle (public/corporate-pacs.json, from scripts/build-corporate-pacs.mjs): mahogany took some, blank (an empty ring) took none, gray not
 // read yet; a vacant seat is a hollow ring. A seat whose member lost in 2026 and was taken off the site (they serve until
 // Jan. 3, 2027) is a small gray dot in their party's place, without a name or a link. A seat whose 2026 race isn't
 // called yet (pending) is a dashed ring between the parties. Within each party the dots are
 // grouped by color, so each side's share shows as wedges. Each dot links to the member's profile, with their name and
 // status on hover.
 
-export const SEAT_COLORS={took:'#C04000',none:'#ffffff',waiting:'#3b4452',lost:'#8b95a5'};
+export const SEAT_COLORS={took:'#C04000',none:'transparent',waiting:'#3b4452',lost:'#8b95a5'};
 // The House's delegates and resident commissioner (no floor vote), left off its 435 seats.
 export const TERRITORIES=new Set(['DC','PR','GU','VI','AS','MP']);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -151,7 +151,7 @@ export function houseMap(dist,geo,list,seats,{statusOf,says=SAYS,zoom=null,fillO
 // ---------- How much (since Dec. 10, 2026) ----------
 // Shades of red for how much a seat's member took, lightest (least) to darkest (most), in bands whose edges are round
 // dollar amounts near the sixths of everyone who took some (so each shade holds about as many seats). Took none stays
-// white and not read stays gray, so a small amount never looks like none. Took, with no amount on file (read from a
+// blank and not read stays gray, so a small amount never looks like none. Took, with no amount on file (read from a
 // full profile, not the FEC's bulk files): striped.
 export const AMOUNT_SHADES=['#f6b48f','#ea8a63','#d6603f','#b33a25','#862014','#560c08'];
 const nice=x=>{if(x<=0)return 0;const p=10**Math.floor(Math.log10(x)),f=x/p;return (f<1.5?1:f<3.5?2:f<7.5?5:10)*p;};
