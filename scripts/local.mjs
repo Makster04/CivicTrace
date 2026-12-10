@@ -106,16 +106,16 @@ async function updateConflicts(){
     await fs.writeFile(CONFLICTS_STAMP,JSON.stringify({date:today}));
   }finally{conflictsRunning=false;}
 }
-// Trustworthy, kept up to date with no one reviewing (since Nov. 28, 2026): once a week, the promise finder reads
+// Trustworthy, kept up to date with no one reviewing (since Nov. 28, 2026): once a day (once a week until Dec. 10, 2026), the promise finder reads
 // the statements collected since (scripts/find-promises.mjs), each sure item takes the finder's own verdict
 // (scripts/review-promises.mjs --auto: the bill named, a clear final vote, nothing in doubt), and the promises are
 // rebuilt (scripts/build-promises.mjs). Items that aren't sure yet stay in the queue, not counted, until the record
-// settles them. .local/promises-run.json keeps it to once a week.
+// settles them. .local/promises-run.json keeps it to once a day.
 const PROMISES_STAMP=path.join(root,'.local','promises-run.json');
 let promisesRunning=false;
 async function updatePromises(){
   if(promisesRunning)return;
-  try{if((Date.now()-Date.parse(JSON.parse(await fs.readFile(PROMISES_STAMP,'utf8')).at))/864e5<7)return;}catch{}
+  try{if(new Date(JSON.parse(await fs.readFile(PROMISES_STAMP,'utf8')).at).toDateString()===new Date().toDateString())return;}catch{}
   promisesRunning=true;
   try{
     const find=await runScript([path.join(root,'scripts','find-promises.mjs')],2*60*60_000);
