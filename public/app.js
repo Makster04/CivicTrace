@@ -928,7 +928,8 @@ function seatCharts(by){
   const amts=amountOf?[...house,...senate].filter(m=>statusOf(m)==='took').map(amountOf).filter(x=>x>0):[];
   const breaks=amountBreaks(amts),maxAmt=Math.max(0,...amts);
   const fillOf=amountOf?(m,st)=>{if(st!=='took')return null;const x=amountOf(m);return x>0?shadeOf(x,breaks):'url(#seat-unk)';}:null;
-  const shadeOpts=amountOf?{fillOf,amountOf}:{};
+  // The hover card always shows the amount, in either view.
+  const shadeOpts={amountFor:m=>seatAmount(m,by),...(amountOf?{fillOf,amountOf}:{})};
   const scale=amountOf&&breaks.length?amountBar(breaks,maxAmt):'';
   const charts=[house.length&&seatChart(house,{total:435,rows:12,r0:66,r1:168,dot:4.3,label:'House',statusOf,says,lost:houseLost,pending,...shadeOpts}),
     senate.length&&seatChart(senate,{total:100,rows:5,r0:44,r1:100,dot:5.6,label:'Senate',statusOf,says,lost:senateLost,...shadeOpts})].filter(Boolean);
@@ -964,6 +965,21 @@ function seatsBlock(){
     <div id="seats-body" aria-live="polite">${seatCharts(seatBy)}</div></section>`;
 }
 // The Seats | Map switch, the Took or not | How much switch, and the House map's zoom.
+// The hover card on a seat (charts and maps): their name and party letter, the amount below. The seat's own <title> is
+// set aside while the card shows, so the browser's tooltip doesn't show too; a click opens the profile as before.
+(()=>{
+  let tip=null,on=null,held=null;
+  const hide=()=>{if(tip)tip.hidden=true;if(on&&held)on.prepend(held);on=null;held=null;};
+  document.addEventListener('mouseover',e=>{
+    const el=e.target.closest?.('.seats [data-tip-name]');if(!el){if(on)hide();return;}if(el===on)return;hide();
+    if(!tip){tip=document.createElement('div');tip.className='seats-tip';tip.setAttribute('role','tooltip');document.body.append(tip);}
+    const t=el.querySelector('title');if(t){held=t;t.parentNode.removeChild(t);}on=el;
+    const p=el.dataset.tipParty;tip.innerHTML=`<b>${esc(el.dataset.tipName)}${p?` (${esc(p)})`:''}</b>${el.dataset.tipAmt?`<span>${esc(el.dataset.tipAmt)}</span>`:''}`;tip.hidden=false;
+  });
+  document.addEventListener('mousemove',e=>{if(!on||!tip)return;const w=tip.offsetWidth,h=tip.offsetHeight;
+    tip.style.left=Math.min(e.clientX+14,window.innerWidth-w-8)+'px';tip.style.top=(e.clientY-h-12<4?e.clientY+18:e.clientY-h-12)+'px';});
+  window.addEventListener('scroll',hide,{passive:true});
+})();
 document.addEventListener('click',e=>{const b=e.target.closest?.('[data-seats-shade]');if(!b)return;seatShade=b.dataset.seatsShade;document.querySelectorAll('[data-seats-shade]').forEach(x=>x.setAttribute('aria-pressed',x===b));const c=document.getElementById('seats-body');if(c)c.innerHTML=seatCharts(seatBy);});
 document.addEventListener('click',e=>{const b=e.target.closest?.('[data-seats-view]');if(!b)return;seatView=b.dataset.seatsView;document.querySelectorAll('[data-seats-view]').forEach(x=>x.setAttribute('aria-pressed',x===b));const c=document.getElementById('seats-body');if(c)c.innerHTML=seatCharts(seatBy);});
 document.addEventListener('change',e=>{if(e.target?.id!=='seats-zoom')return;seatZoom=e.target.value;const b=document.getElementById('seats-body');if(b)b.innerHTML=seatCharts(seatBy);});

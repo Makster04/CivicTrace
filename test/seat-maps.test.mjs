@@ -7,7 +7,7 @@ import geo from '../public/us-states.json' with {type:'json'};
 import dist from '../public/us-districts.json' with {type:'json'};
 import houseSeats from '../public/house-seats.json' with {type:'json'};
 
-const fills=svg=>[...svg.matchAll(/<a href="#([^"]+)">[^<]*<(?:path|rect)[^>]*fill="([^"]+)"/g)].map(m=>[m[1],m[2]]);
+const fills=svg=>[...svg.matchAll(/<a href="#([^"]+)"[^>]*>[^<]*<(?:path|rect)[^>]*fill="([^"]+)"/g)].map(m=>[m[1],m[2]]);
 
 test('seat maps: a square path\'s box and centroid',()=>{
   const s=shapeStats('M0,0L10,0L10,10L0,10Z');
@@ -19,9 +19,9 @@ test('seat maps: Senate, each state split into its two seats, Democrats on the l
   const list=[{id:'a',name:'Ann A',party:'R',state:'MI'},{id:'b',name:'Bo B',party:'D',state:'MI'},{id:'c',name:'Cy C',party:'I',state:'VT'},{id:'d',name:'Di D',party:'D',state:'VT'}];
   const statusOf=m=>({a:'took',b:'none',c:'waiting',d:'took'})[m.id];
   const svg=senateMap(geo,list,{statusOf});
-  assert.match(svg,/<a href="#b"><path d="[^"]+" clip-path="url\(#sl-MI\)" fill="transparent"/,'the Democrat on the left half');
-  assert.match(svg,/<a href="#a"><path d="[^"]+" clip-path="url\(#sr-MI\)" fill="#C04000"/,'the Republican on the right half');
-  assert.match(svg,/<a href="#d"><path d="[^"]+" clip-path="url\(#sl-VT\)"/,'a Democrat left of an independent');
+  assert.match(svg,/<a href="#b"[^>]*><path d="[^"]+" clip-path="url\(#sl-MI\)" fill="transparent"/,'the Democrat on the left half');
+  assert.match(svg,/<a href="#a"[^>]*><path d="[^"]+" clip-path="url\(#sr-MI\)" fill="#C04000"/,'the Republican on the right half');
+  assert.match(svg,/<a href="#d"[^>]*><path d="[^"]+" clip-path="url\(#sl-VT\)"/,'a Democrat left of an independent');
   assert.match(svg,/<title>Cy C \(I-VT\): not read yet<\/title>/,'not read is not none');
   // VT is small, so it has its boxes too; a state with no senators in the list shows two vacant halves.
   assert.equal(fills(svg).filter(([id])=>id==='c').length,2,'on the map and in the box');
@@ -71,4 +71,15 @@ test('how much: round bands, the most always darkest, none and not read kept apa
   assert.match(svg,/fill="transparent"><title>C/);assert.match(svg,/fill="#3b4452"><title>D/);
   assert.match(svg,/fill="url\(#seat-unk\)"><title>E[^<]*amount not read yet/);
   assert.match(svg,/<title>A[^<]*\$900,000/);
+});
+
+test('hover card: name, party letter and the amount; not read is not $0',async()=>{
+  const {tipAttrs}=await import('../public/seats.js');
+  const m={name:'Brett Guthrie',party:'R'};
+  assert.equal(tipAttrs(m,'took',()=>1874280),' data-tip-name="Brett Guthrie" data-tip-party="R" data-tip-amt="$1,874,280"');
+  assert.match(tipAttrs(m,'none',()=>0),/data-tip-amt="\$0"/);
+  assert.match(tipAttrs(m,'waiting',()=>null),/data-tip-amt="Not read yet"/);
+  assert.match(tipAttrs(m,'took',()=>null),/data-tip-amt="Took some; amount not read yet"/);
+  const svg=houseMap(dist,geo,[],houseSeats.seats,{statusOf:()=>'none'});
+  assert.match(svg,/<g data-tip-name="AK at large" data-tip-party="" data-tip-amt="Not called yet">/);
 });
