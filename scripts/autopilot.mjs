@@ -7,6 +7,8 @@
 //           election year · new-congress: from Jan. 3 of an odd year · days:N: every N days · week: each week from
 //           its weekday (day, 1 = Monday) at its hour (hour, default 7 AM)
 //   steps   the scripts to run, in order, each [script, ...arguments] (or a function of the date that gives them)
+//   until   a date (YYYY-MM-DD) from which the job is no longer due (since Dec. 10, 2026)
+//   needs   an environment variable (a key in .dev.vars) without which the job is skipped, not failed (since Dec. 10, 2026)
 //   wait    minutes to wait first when an FEC job ran just before it in the same run (the FEC's hourly allowance)
 //   hours   how long a step may run before it's stopped (it picks up where it left off next time)
 // A job whose script is already running (started by hand in another window) is left for the next day, never run twice.
@@ -23,7 +25,7 @@ export const STATE='.local/autopilot.json',REMINDERS='.local/reminders.json',TIM
 // The jobs failing right now, with the end of each one's output (since Dec. 9, 2026): in data/ so AUTO_PUSH takes it to
 // GitHub, where the daily auto-fix task reads it. Only jobs that are failing are listed; a job that succeeds is taken off.
 export const FAILURES='data/autopilot-failures.json';
-const FEC=new Set(['corporate-pacs','superpac-races','outside','money','campaign-sites','legal']);
+const FEC=new Set(['corporate-pacs','superpac-races','outside','money','campaign-sites','legal','pac-types']);
 export const JOBS=[
   // How often (since Dec. 10, 2026, the owner's call): daily wherever the source can change daily, otherwise as soon as
   // the source publishes. Daily: Voteview's roll calls, Congress.gov and GovInfo's bill files, press releases and posts,
@@ -51,7 +53,19 @@ export const JOBS=[
   // Fact-checks of what they said, for Trustworthy's Truthful Statements (since Dec. 2, 2026).
   {key:'truth',when:'day',what:'Trustworthy: fact-checked claims, and vote claims decided automatically',steps:[['scripts/export-truth.mjs'],['scripts/find-record-claims.mjs'],['scripts/check-vote-claims.mjs'],['scripts/auto-vote-claims.mjs'],['scripts/build-truth.mjs']]},
   // Since Dec. 3, 2026 a bill introduced again under the name of one already coded gets its side with no one reviewing.
-  {key:'bills',when:'day',what:'Ideology and Working Families First: new bills on the questions, reintroduced ones coded automatically',hours:4,steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/auto-bill-coding.mjs'],['scripts/build-question-record.mjs'],['scripts/build-promises.mjs']];}},
+  {key:'bills',when:'day',what:'Ideology and Working Families First: new bills on the questions, reintroduced ones coded automatically',hours:4,steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/auto-bill-coding.mjs'],['scripts/build-question-record.mjs'],['scripts/build-promises.mjs'],['scripts/build-bill-issues.mjs']];}},
+  // Added Dec. 10, 2026 (the owner's call): jobs that waited for someone to type them. The Legislation tab's issue tags
+  // (bills:issues) are rebuilt as the last step of the bills job above, since its automatic coding can add a bill.
+  // The Congressional Record's floor speeches (GovInfo, no key), every day Congress meets: the days not read yet.
+  {key:'floor-record',when:'day',what:'Trustworthy and Ideology: floor speeches from the Congressional Record',hours:3,steps:[['scripts/collect-record.mjs']]},
+  // Party splits and each member's position on the saved roll calls (Voteview and the House Clerk, no key): seconds when
+  // nothing is new; matters after a roll call is added and when new members take their seats.
+  {key:'vote-positions',when:'day',what:'party splits and members\' positions on the saved roll calls',steps:[['scripts/build-vote-party.mjs'],['scripts/fill-vote-positions.mjs']]},
+  // The members-elect and the House's 435 seats (Wikipedia and the FEC's bulk files, no key), daily until the new House
+  // sits on Jan. 3, 2027, when the new-congress job takes over. A race on data/members-elect-skip.json still waits there.
+  {key:'members-elect',when:'day',until:'2027-01-03',what:'House members-elect and who won each seat',steps:[['scripts/build-members-elect.mjs'],['scripts/build-house-seats.mjs']]},
+  // Who sponsored and cosponsored the bills on file (Congress.gov, CONGRESS_API_KEY): members sign on every week.
+  {key:'cosponsors',when:'week',day:1,hour:7,what:'Working Families First: sponsors and cosponsors of the bills on file',steps:[['scripts/fill-bill-cosponsors.mjs']]},
   // New 2028 launches, exploratory committees, retirements and challengers (since Dec. 9, 2026): Claude searches the news
   // (needs ANTHROPIC_API_KEY in .dev.vars) and each item, with its dated link, waits in data/race-2028-queue.json for review.
   // New legislation (since Dec. 9, 2026; daily since Dec. 10): this Congress's bills read again, then the bills that
@@ -80,7 +94,9 @@ export const JOBS=[
   {key:'groups-lean',when:'days:7',what:'which way each group leans',steps:[['scripts/build-group-lean.mjs']]},
   {key:'superpac-races',when:'day',what:'super PAC spending for and against each candidate',hours:4,steps:[['scripts/build-super-pac-races.mjs']]},
   {key:'outside',when:'day',what:'outside spending on the profiles',hours:4,steps:[['scripts/build-outside-spending.mjs']]},
-  {key:'state-export',when:'week',day:1,hour:7,what:'who served in a state legislature, and their records, for tagging and the profiles',steps:[['scripts/state-service.mjs','--wikidata'],['scripts/export-state-records.mjs','--legiscan'],['scripts/auto-bill-coding.mjs'],['scripts/state-acts.mjs']]},
+  {key:'state-export',when:'week',day:1,hour:7,what:'who served in a state legislature, and their records, for tagging and the profiles',steps:[['scripts/state-service.mjs','--wikidata'],['scripts/export-state-records.mjs','--legiscan'],['scripts/auto-bill-coding.mjs'],['scripts/state-acts.mjs'],
+    // Since Dec. 10, 2026: which groups were for and against each state bill (Iowa, Maryland), then those bills scored.
+    ['scripts/collect-state-positions.mjs','--state','IA'],['scripts/collect-state-positions.mjs','--state','MD'],['scripts/build-state-pvp.mjs']]},
   {key:'money',when:'day',what:'campaign totals and money routed through groups (FEC)',wait:60,hours:12,steps:[['scripts/update-campaign-money.mjs'],['scripts/build-bundled.mjs']]},
   // The legal record checked automatically (since Dec. 3, 2026), an hour after the FEC money job: no case in the ethics committees' or the FEC's records.
   {key:'legal',when:'day',what:'Ethics: legal records checked automatically (ethics committees, FEC enforcement)',hours:2,wait:60,steps:[['scripts/legal-check.mjs']]},
@@ -88,12 +104,31 @@ export const JOBS=[
   // The 2028 presidential race page's Filed column, from the FEC's candidate totals (since Dec. 9, 2026; needs FEC_API_KEY).
   {key:'race-2028',when:'day',what:'2028 race: who has filed to run for president (FEC)',steps:[['scripts/build-race-2028.mjs']]},
   {key:'holdings',when:'day',what:'Ethics: blind trusts and stock holdings set from the annual reports',steps:[['scripts/review-holdings.mjs','--auto']]},
+  // Each PAC's FEC ID and type (shown only; since Dec. 10, 2026), an hour after another FEC job.
+  {key:'pac-types',when:'month',what:'each PAC\'s FEC committee ID and type',wait:60,hours:2,steps:[['scripts/build-pac-types.mjs']]},
+  // What each member's Big Money Independence grade waits on, from npm start's own records, saved to data/bmi-coverage.json
+  // (since Dec. 10, 2026); before the monthly coverage count, which reads it.
+  {key:'bmi-why',when:'month',what:'Big Money Independence: what each member\'s grade waits on',steps:[['scripts/bmi-coverage.mjs','--save']]},
   {key:'scores-monthly',when:'month',what:'the monthly grade log, and who has each grade yet',steps:[['scripts/scores-monthly.mjs'],['scripts/integrity-preview-monthly.mjs'],['scripts/score-coverage.mjs']]},
   // Quarterly, after the lobbying deadlines; 990s monthly, as the IRS posts them.
   {key:'lobbying',when:'quarter',what:'Working Families First: bills their donors lobbied on',hours:4,steps:[['scripts/build-lobbied-bills.mjs']]},
   {key:'nonprofits',when:'month',what:'nonprofits\' 990 filings',hours:4,steps:[['scripts/build-990.mjs']]},
   // Scorecards monthly (each group publishes on its own schedule); yearly, and around elections and a new Congress.
   {key:'ratings',when:'month',what:'Ideology: interest-group scorecards',hours:4,steps:[['scripts/collect-ratings.mjs']]},
+  // What each group's scorecard pages serve, plain and in a headless browser (since Dec. 10, 2026), so a reader can be
+  // written or fixed when a page changes. Nothing is scored from these; the browser needs Playwright, as the Senate reports do.
+  {key:'ratings-pages',when:'month',what:'Ideology: what the scorecard pages serve, for writing their readers',hours:3,steps:[['scripts/ratings-probe.mjs'],['scripts/ratings-browse.mjs']]},
+  // Statement–action consistency (since Dec. 10, 2026): the next 20 statement and action pairs read by the model, at the
+  // confidence and margin already set (scripts/consistency/cli.py), then the profiles' file. Uses the owner's OpenAI key,
+  // so it runs only when OPENAI_API_KEY is in .dev.vars, and is skipped quietly otherwise.
+  {key:'consistency',when:'week',day:3,hour:7,needs:'OPENAI_API_KEY',what:'statement–action consistency on the profiles',steps:[['scripts/consistency.mjs','prepare'],['scripts/consistency.mjs','run'],['scripts/consistency.mjs','export']]},
+  // Confirmed Bluesky accounts (no key; since Dec. 10, 2026): accounts change rarely. Only ones linked from their own
+  // website are saved; a verified badge with a matching name can be a namesake, so it's listed, not saved.
+  {key:'bluesky',when:'quarter',what:'confirmed Bluesky accounts',steps:[['scripts/find-bluesky.mjs','--write','--linked-only']]},
+  // Every election's tracker cards on the Super PACs page, 2018 on, from fresh FEC bulk files (since Dec. 10, 2026): the
+  // current cycle is rebuilt weekly inside corporate-pacs; the past ones change only as the FEC finishes processing and
+  // publishes official results, so once each January (and once now, when this job is first seen). Several GB.
+  {key:'superpacs-history',when:'year',what:'the Super PACs page\'s tracker cards for every election since 2018',hours:8,steps:[['scripts/build-midterm-trackers.mjs','--refresh']]},
   {key:'labor-pacs',when:'year',what:'the union committees for Pro-Union',steps:[['scripts/build-labor-pacs.mjs']]},
   {key:'pac-lines',when:'election-december',day:15,what:'PAC lines from the post-election reports',hours:4,steps:[['scripts/fill-pac-lines.mjs']]},
   {key:'campaign-sites',when:'election-december',day:1,what:'campaign websites from the Wayback Machine',hours:48,
@@ -118,6 +153,8 @@ export function periodStart(when,now,day=1,hour=7){
 // Is it due? state[key] = {at: last success, failedAt, failures}. A failed job waits 6 hours before it's tried again (a day until Dec. 6, 2026).
 export function isDue(job,st={},now=new Date()){
   if(st.failedAt&&now-new Date(st.failedAt)<RETRY)return false;
+  // until (since Dec. 10, 2026): the last day a job runs is the day before this date (the Mac's clock).
+  if(job.until&&now>=new Date(`${job.until}T00:00:00`))return false;
   const last=st.at?new Date(st.at):null;
   const days=/^days:(\d+)$/.exec(job.when);
   if(days)return !last||now-last>=Number(days[1])*DAY;
@@ -200,6 +237,10 @@ export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(
   if(!state){state=seed(now());writeJSON(file,state);log('Autopilot: on. Monthly, quarterly and yearly upkeep will run here when each is due.');return [];}
   const jobs=dueJobs(state,now()).filter(j=>!only||j.key===only),ran=[],logs={};let fecJustRan=false;
   for(const job of jobs){
+    // A job whose key isn't set here is skipped, not failed: said once a day.
+    if(job.needs&&!String(process.env[job.needs]||'').trim()){const day=now().toISOString().slice(0,10),st=state[job.key]||{};
+      if(st.skipNoted!==day){log(`Autopilot: ${job.key} skipped: it needs ${job.needs} in .dev.vars.`);state[job.key]={...st,skipNoted:day};writeJSON(file,state);}
+      continue;}
     const steps=typeof job.steps==='function'?job.steps(now()):job.steps,busy=[];for(const [script] of steps)if(await running(script))busy.push(path.basename(script));
     // Started by hand and still running: checked again each hour, so it starts within the hour after that run ends; said once a day.
     if(busy.length){const day=now().toISOString().slice(0,10),st=state[job.key]||{};

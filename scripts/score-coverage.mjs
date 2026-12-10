@@ -44,7 +44,9 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const totals=Object.fromEntries(SCORES.map(([k])=>[k,{graded:rows.filter(r=>r.scores[k].graded===true).length,not:rows.filter(r=>r.scores[k].graded===false).length}]));
   fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify({about:'Who has each grade and who doesn\'t yet, with the evidence behind each, worked out as the page does (scripts/score-coverage.mjs). Big Money Independence: npm run bmi:why on the computer running npm start.',built:today,totals,people:rows})+'\n');
   console.log(`${rows.length} people.`);
-  for(const [k,name] of SCORES)console.log(`  ${name.padEnd(24)} ${k==='unbought'?'counted by npm run bmi:why':`${totals[k].graded} graded, ${totals[k].not} not yet`}`);
+  // Big Money Independence: the counts npm run bmi:why -- --save last saved on the computer that runs npm start (since Dec. 10, 2026).
+  const bmi=readIf('data/bmi-coverage.json'),bmiLine=bmi?`${bmi.ready} of ${bmi.members} members have what their disclosures need, ${bmi.waiting} wait (npm run bmi:why, ${bmi.built})`:'counted by npm run bmi:why (not saved yet)';
+  for(const [k,name] of SCORES)console.log(`  ${name.padEnd(24)} ${k==='unbought'?bmiLine:`${totals[k].graded} graded, ${totals[k].not} not yet`}`);
   const reasons=k=>{const m=new Map();for(const r of rows){const s=r.scores[k];if(s.graded===false){const w=String(s.why||'no reason given').replace(/\(\d+ so far\)|\d+(\.\d+)?/g,'#');m.set(w,(m.get(w)||0)+1);}}return [...m].sort((a,b)=>b[1]-a[1]).slice(0,4);};
   for(const [k,name] of SCORES)if(k!=='unbought'){console.log(`\n${name}: why not graded`);for(const [w,c] of reasons(k))console.log(`  ${String(c).padStart(4)}  ${w.slice(0,150)}`);}
 }
