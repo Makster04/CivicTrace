@@ -20,15 +20,16 @@ const FILE='public/research.json';
 const LABELS={kept:'Promise Kept',compromise:'Compromise',broken:'Promise Broken',stalled:'Stalled',inTheWorks:'In the Works'};
 const text=html=>String(html||'').replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ');
 
-// The five counts from a tracker page's text: each label followed (or preceded) by its number, e.g. "Promise Kept 15" or
-// "15 Promise Kept". null for a label not found.
+// The five counts from a tracker page's text. PolitiFact's scorecard puts each label, then its share, then its count:
+// "Promise Kept 0% 15 Promises" (Dec. 10, 2026: reading the first number took the 0 of "0%" and saw 0 promises). So the
+// count is the number before "Promise(s)" within a few words after the label; the same label in the list of updates
+// below has no such count and isn't taken. null for a label not found.
 export function trackerCounts(html){
   const t=text(html),out={};
   for(const [k,label] of Object.entries(LABELS)){
     const esc=label.replace(/ /g,'\\s+');
-    // "Compromise" must not match inside "Promise Kept"-style labels, and "Promise Broken" must not count as "Broken" alone.
-    const after=new RegExp(`(?:^|[^A-Za-z])${esc}\\s*\\(?\\s*(\\d{1,4})\\b`,'i').exec(t),before=new RegExp(`\\b(\\d{1,4})\\s*\\)?\\s*${esc}(?![A-Za-z])`,'i').exec(t);
-    const m=after||before;out[k]=m?Number(m[1]):null;
+    const m=new RegExp(`(?:^|[^A-Za-z])${esc}\\s+(?:\\d{1,3}(?:\\.\\d+)?\\s*%\\s*)?\\(?(\\d{1,4})\\s+Promises?\\b`,'i').exec(t);
+    out[k]=m?Number(m[1]):null;
   }
   return out;
 }

@@ -33,16 +33,19 @@ export function namesPresident(caseName,name){
 }
 export const leadRows=(results,name)=>(results||[]).map(r=>({docket:r.docketNumber||null,caseName:r.caseName||'',court:r.court||r.court_id||null,filed:r.dateFiled||null,
   nature:r.suitNature||r.cause||null,url:r.docket_absolute_url?`https://www.courtlistener.com${r.docket_absolute_url}`:null,named:namesPresident(r.caseName,name)?'named':'other'})).filter(r=>r.url);
-// Report links on OGE's search results page: [{url, title}] for PDFs whose link text has the surname.
-export function ogeLinks(html,surname){
-  const out=[];
+// The president's report links on the White House's Public Disclosures page: [{url, title, form: '278e'|'278-T'}] for each
+// PDF whose link text names them ("President Donald J. Trump 2025 Annual Report", "President Donald J. Trump Periodic
+// Transaction Report 11.01.26"). The Vice President's and staff's reports name someone else and are left out.
+export function ogeLinks(html,name){
+  const out=[],parts=fold(name).split(' '),first=parts[0],last=parts.at(-1),who=new RegExp(` ${first} (\\w+ )?${last} `);
   for(const m of String(html||'').matchAll(/<a[^>]+href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gi)){
-    const t=m[2].replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim(),u=m[1];
-    if(new RegExp(surname,'i').test(t)&&/\.pdf|\$FILE|OpenDocument/i.test(u))out.push({url:u.startsWith('http')?u:new URL(u,'https://extapps2.oge.gov').href,title:t});
+    const t=m[2].replace(/<[^>]+>/g,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim(),u=m[1];
+    if(!/\.pdf(\?|$)/i.test(u)||!who.test(` ${fold(t)} `)||/\bvice\b/i.test(t))continue;
+    const url=u.startsWith('http')?u:new URL(u,'https://www.whitehouse.gov').href;
+    if(!out.some(x=>x.url===url))out.push({url,title:t,form:/transaction|278-?t\b/i.test(t)?'278-T':'278e'});
   }
   return out;
 }
-
 export async function run({fetchImpl=fetch,env=process.env,log=console.log,today=new Date().toISOString().slice(0,10)}={}){
   const problems=[];
   const leads=readIf(LEADS)||{about:'Court dockets naming a president, from CourtListener, for review. Nothing here counts until a reviewer adds a case to the legal record (scripts/president-legal.mjs).',people:{}};
@@ -68,13 +71,13 @@ export async function run({fetchImpl=fetch,env=process.env,log=console.log,today
     // The 278e is filed once a year, due May 15: looked for every day in May and June, and once a month otherwise.
     const m=Number(today.slice(5,7)),ogeDue=m===5||m===6||!o.checked||Date.parse(today)-Date.parse(o.checked)>=30*864e5;
     if(ogeDue)try{
-      const r=await fetchImpl(`https://extapps2.oge.gov/web/OGE.nsf/Officials%20Individual%20Disclosures%20Search%20Collection?SearchView&Query=${encodeURIComponent(surname)}`);
-      if(!r.ok)throw new Error(`OGE answered ${r.status}`);
-      const links=ogeLinks(await r.text(),surname),have=new Set(o.reports.map(x=>x.url)),fresh=links.filter(l=>!have.has(l.url)).map(l=>({...l,found:today}));
+      const r=await fetchImpl('https://www.whitehouse.gov/disclosures/',{headers:{'user-agent':'Mozilla/5.0 (Public Ledger disclosure check)'}});
+      if(!r.ok)throw new Error(`whitehouse.gov/disclosures answered ${r.status}`);
+      const links=ogeLinks(await r.text(),p.name),have=new Set(o.reports.map(x=>x.url)),fresh=links.filter(l=>!have.has(l.url)).map(l=>({...l,found:today}));
       o.reports=[...fresh,...o.reports];o.checked=today;
-      log(`${p.name}: ${fresh.length} new OGE report links (${o.reports.length} saved)${links.length?'':'; none found on the page, so its layout may have changed'}`);
-      if(!links.length)problems.push('OGE: no report links found on its search page; download the 278e from https://www.oge.gov by hand and tell Claude in a session');
-    }catch(e){problems.push(`OGE: ${e.message}`);}
+      log(`${p.name}: ${fresh.length} new disclosure report links (${links.filter(l=>l.form==='278e').length} annual, ${links.filter(l=>l.form==='278-T').length} transaction on the page; ${o.reports.length} saved)`);
+      if(!links.length)problems.push('Disclosures: no report naming them on whitehouse.gov/disclosures, so its layout may have changed');
+    }catch(e){problems.push(`Disclosures: ${e.message}`);}
   }
   writeJSON(LEADS,leads);writeJSON(OGE,oge);
   if(problems.length)throw new Error(problems.join(' · '));
