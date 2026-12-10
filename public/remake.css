@@ -2514,3 +2514,49 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 :root[data-theme=light] { --cg-inc: #9a7212; }
 .cg-party.inc { background: color-mix(in srgb, var(--cg-inc) 13%, transparent); border: 1px solid color-mix(in srgb, var(--cg-inc) 60%, transparent); border-radius: 12px; padding: 12px 14px 8px; margin: 8px -6px 4px; }
 .cg-party.inc::before { content: "INCUMBENT'S SEAT"; display: block; font-size: .66rem; letter-spacing: .1em; font-weight: 800; color: var(--cg-inc); margin-bottom: 4px; }
+
+/* Summary: Stance on Mainstream Issues, on the Ideology tab (Dec. 10, 2026). Full marks darker, leans lighter. */
+.mi { margin: 4px 0 22px; }
+.mi > summary { gap: 14px; flex-wrap: wrap; position: relative; padding-right: 46px; }
+.mi > summary::after { position: absolute; right: 18px; top: 14px; }
+.mi-t { flex: 1 1 auto; }
+.mi-tally { display: flex; gap: 12px; flex-wrap: wrap; font-family: var(--font-body, inherit); font-weight: 500; font-size: .85rem; color: var(--muted); }
+.mi-tally b { color: var(--ink); }
+.mi-tally .y b { color: #34c27c; } .mi-tally .n b { color: #ef5a64; }
+.mi-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: .8rem; color: var(--muted); margin: 2px 0 14px; align-items: center; }
+.mi-legend span { display: inline-flex; gap: 6px; align-items: center; }
+.mi-legend i { font-style: normal; }
+.mi-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+@media (max-width: 820px) { .mi-cols { grid-template-columns: 1fr; } }
+.mi-col { min-width: 0; }
+.mi-col h5 { margin: 0 0 6px; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); display: flex; justify-content: space-between; gap: 8px; }
+.mi-col h5 small { letter-spacing: 0; text-transform: none; font-weight: 500; }
+.mi-row { border-top: 1px solid var(--line); }
+.mi-row > summary, .mi-h { list-style: none; display: grid; grid-template-columns: 28px 1fr auto; gap: 10px; align-items: center; padding: 9px 2px; }
+.mi-row > summary { cursor: pointer; }
+.mi-row > summary::-webkit-details-marker { display: none; }
+.mi-row > summary .mi-w::after { content: " ⌄"; color: var(--muted); }
+.mi-row[open] > summary .mi-w::after { content: " ⌃"; }
+.mi-l { font-weight: 600; color: var(--ink); line-height: 1.25; min-width: 0; }
+.mi-l small { display: block; font-weight: 400; color: var(--muted); font-size: .78rem; margin-top: 2px; }
+.mi-w { font-size: .78rem; color: var(--muted); white-space: nowrap; text-align: right; }
+.mi-w b { font-weight: 600; }
+.mi-w.yes b { color: #34c27c; } .mi-w.lean-yes b { color: #a9eac6; }
+.mi-w.no b { color: #ef5a64; } .mi-w.lean-no b { color: #f9b5ba; }
+.mi-w.mixed b { color: var(--warn); }
+.mi-ic { width: 24px; height: 24px; border-radius: 50%; display: inline-grid; place-items: center; font-size: 13px; font-weight: 800; line-height: 1; box-sizing: border-box; flex: none; }
+.mi-ic.yes { background: #1e9e5e; color: #fff; }
+.mi-ic.lean-yes { background: #9fe6bd; color: #0f3a24; }
+.mi-ic.no { background: #d93a45; color: #fff; }
+.mi-ic.lean-no { background: #f7aab0; color: #4a1218; }
+.mi-ic.mixed { border: 2px solid var(--warn); color: var(--warn); }
+.mi-ic.none { border: 2px dashed var(--line-2); color: var(--muted); }
+.mi-ic.untracked { border: 2px dotted var(--line-2); color: var(--line-2); }
+.mi-src { margin: 0 0 10px 38px; padding: 8px 12px; background: var(--surface-2); border-radius: 8px; font-size: .82rem; }
+.mi-src ul { margin: 0; padding-left: 16px; }
+.mi-src li { margin: 4px 0; color: var(--ink-2); }
+.mi-src li.mi-ag { color: var(--muted); }
+.mi-src a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line-2); }
+.mi-src p { margin: 6px 0 0; color: var(--muted); }
+.mi-foot { font-size: .78rem; color: var(--muted); margin-top: 12px; }
+:root[data-theme=light] .mi-w.yes b, :root[data-theme=light] .mi-tally .y b { color: #157a47; } :root[data-theme=light] .mi-w.lean-yes b { color: #3f9a6a; } :root[data-theme=light] .mi-w.no b, :root[data-theme=light] .mi-tally .n b { color: #b8252f; } :root[data-theme=light] .mi-w.lean-no b { color: #d0646c; }
