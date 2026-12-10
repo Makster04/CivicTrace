@@ -27,6 +27,7 @@ export const MAINSTREAM_ISSUES={
     {label:'Recognize Gaza Genocide',none:true},
     {label:'Federally legalize Marijuana',q:'marijuana',support:0,approx:'From the question "Should marijuana be legal?", which also counts medical-marijuana and decriminalization bills'},
     {label:'Expand the Court',q:'court-reform',support:0,why:'from 9 to 13|nine justices|adding seats',approx:'Only the bills on the number of Supreme Court seats coded to "Should the Supreme Court get more seats and term limits for justices?" (the term-limit bills don\'t count)'},
+    {label:'Ban on Semi-Automatic Weapons',q:'assault-weapons',support:0,why:'semiautomatic|bans new assault weapons',approx:'Only the bans on semiautomatic or assault weapons coded to "Should the federal government ban assault weapons or buy them back?" (magazine limits, buybacks and taxes don\'t count)'},
   ],
   conservative:[
     {label:'Ban Transgenderism in Sports',none:true},
@@ -40,14 +41,16 @@ export const MAINSTREAM_ISSUES={
     {label:'End Birth Right Citizenship',q:'birthright-citizenship',support:1},
     {label:'More Drilling and "Energy Dominance"',q:'offshore-drilling',support:0,approx:'From the question "Should the U.S. expand offshore oil drilling?", the drilling question with the most coded bills'},
     {label:'Eliminate Tax on Tips and Overtime',none:true},
+    {label:'National concealed carry',q:'gun-purchase-limits',support:1,why:'concealed',approx:'Only the concealed-carry reciprocity bills coded to "Should buying a gun come with more restrictions than it does now?"'},
   ]};
 export const issueKey=it=>it.label;
 const ALL=()=>[...MAINSTREAM_ISSUES.liberal,...MAINSTREAM_ISSUES.conservative];
 
-// The bill ids that count for each narrowed issue, from the question meta ({question: {bill: [side, why, title]}}).
+// The bills that count for each narrowed issue, from the question meta ({question: {bill: [side, why, title]}}):
+// {issue: {bill id: title}}, the title so a bill reintroduced in a later Congress counts once (familyOf).
 export function issueBills(meta){
   const out={};
-  for(const it of ALL())if(it.bills||it.why){const re=new RegExp(it.bills||it.why,'i'),col=it.bills?2:1;out[issueKey(it)]=Object.keys(meta?.[it.q]||{}).filter(b=>re.test(String(meta[it.q][b]?.[col]||''))).sort();}
+  for(const it of ALL())if(it.bills||it.why){const re=new RegExp(it.bills||it.why,'i'),col=it.bills?2:1;out[issueKey(it)]=Object.fromEntries(Object.keys(meta?.[it.q]||{}).filter(b=>re.test(String(meta[it.q][b]?.[col]||''))).sort().map(b=>[b,String(meta[it.q][b]?.[2]||'')]));}
   return out;
 }
 
@@ -58,8 +61,8 @@ export function issueMark(it,{st=null,ev=[],bills=null,metaQ=null}={}){
   if(it.none)return {mark:'untracked',pts:0,against:0,n:0};
   let a,b,n;
   if(it.bills||it.why){
-    const keep=new Set(bills||[]),raw=(ev||[]).filter(([ref])=>keep.has(billOf(ref))).map(([ref,kind,date,side])=>({ref,kind,date,side}));
-    const family=metaQ?id=>familyOf(id,metaQ[id]?.[2]):null,r=recordPoints(raw,{family});a=r.a;b=r.b;n=creditItems(raw,{family}).length;
+    const B=bills||{},raw=(ev||[]).filter(([ref])=>billOf(ref) in B).map(([ref,kind,date,side])=>({ref,kind,date,side}));
+    const family=id=>familyOf(id,B[id]??metaQ?.[id]?.[2]),r=recordPoints(raw,{family});a=r.a;b=r.b;n=creditItems(raw,{family}).length;
   }else{a=st?.a||0;b=st?.b||0;n=null;}
   const pts=Math.round((it.support===0?a:b)*10)/10,against=Math.round((it.support===0?b:a)*10)/10,x=stanceOf(a,b);
   let mark;
@@ -78,8 +81,8 @@ export function issueMarks({stances={},evidence={},bills={}}={}){
 const KIND={s:'Sponsored',c:'Cosponsored',y:'Voted yes on',n:'Voted no on',vote:'Voted on',state:'State vote on',act:'Official act'};
 export function issueSources(it,{st=null,ev=[],bills=null,metaQ={}}={}){
   if(it.none)return [];
-  const keep=it.bills||it.why?new Set(bills||[]):null,family=id=>familyOf(id,metaQ?.[id]?.[2]);
-  const raw=(ev||[]).filter(([ref])=>!keep||keep.has(billOf(ref))).map(([ref,kind,date,side])=>({ref,kind,date,side}));
+  const keep=it.bills||it.why?(bills||{}):null,family=id=>familyOf(id,metaQ?.[id]?.[2]);
+  const raw=(ev||[]).filter(([ref])=>!keep||billOf(ref) in keep).map(([ref,kind,date,side])=>({ref,kind,date,side}));
   const rank={s:0,y:1,n:1,vote:1,c:2};
   const items=creditItems(raw,{family}).sort((x,y)=>(rank[x.kind]??3)-(rank[y.kind]??3)||String(y.date).localeCompare(String(x.date))).map(c=>{
     const bill=billOf(c.ref),m=metaQ?.[bill]||[],L=billLink(bill),roll=String(c.ref).split('#')[1];

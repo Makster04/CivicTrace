@@ -161,7 +161,7 @@ function writePublic({built,questions,people,read}){
   fs.writeFileSync(path.join(ROOT,'public','question-meta.json'),JSON.stringify({about:'Each coded bill, amendment or roll call on each alignment question: [side, why, title]. Written by scripts/build-question-record.mjs.',built,questions:meta}));
   // The bills that count for each narrowed mainstream issue on the Ideology tab (public/mainstream-issues.js), so the page
   // can count them without loading question-meta.json.
-  fs.writeFileSync(path.join(ROOT,'public','mainstream-issues.json'),JSON.stringify({about:'The coded bills that count for each narrowed mainstream issue (public/mainstream-issues.js). Written by scripts/build-question-record.mjs.',built,bills:issueBills(meta)}));
+  fs.writeFileSync(path.join(ROOT,'public','mainstream-issues.json'),JSON.stringify({about:'The coded bills that count for each narrowed mainstream issue, with their titles so a reintroduced bill counts once (public/mainstream-issues.js). Written by scripts/build-question-record.mjs.',built,bills:issueBills(meta)}));
   console.log(`Site files: stances for ${Object.keys(stances).length} people, ${files} evidence files, ${Object.keys(coded).length} coded questions.`);
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url))main().catch(e=>{console.error(e.message);process.exit(1);});
