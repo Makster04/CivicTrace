@@ -48,7 +48,7 @@ test('the new-legislation scan runs once a week, from Monday at 7 AM (Dec. 9, 20
 test('the first start runs nothing: everything counts as just done until its next date',()=>{
   const now=d('2026-11-29'),st=seed(now);
   assert.deepEqual(dueJobs(st,now),[]);
-  assert.deepEqual(dueJobs(st,d('2026-12-01')).map(j=>j.key).slice(0,5),['new-legislation','corporate-pacs','groups-lean','superpac-races','outside'],'in the list\'s order (the weekly scan\'s Monday, Nov. 30, came after the start)');
+  assert.deepEqual(dueJobs(st,d('2026-12-01')).map(j=>j.key).slice(0,10),['new-legislation','exec-actions','exec-statements','exec-trades','trackers','president-legal','corporate-pacs','groups-lean','superpac-races','outside'],'in the list\'s order (the weekly scan\'s Monday, Nov. 30, came after the start; the president\'s daily jobs since Dec. 10, 2026)');
   assert.ok(dueJobs(st,d('2026-12-15')).some(j=>j.key==='pac-lines'));
   assert.ok(dueJobs(st,d('2027-01-03')).some(j=>j.key==='new-congress'));
 });
