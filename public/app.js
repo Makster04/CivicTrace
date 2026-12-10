@@ -1301,7 +1301,7 @@ function sectionSwitch(s,items,active){
 // Each tab: the score's tag, name and definition; the person; the score card with its breakdown; the sources and what
 // grading needs; the evidence it counts; what's shown but not counted; how it's calculated; the documented assumptions.
 // The same context the monthly recalculation scores with (public/scoring.js sixContext).
-const SIX_CTX=sixContext({attendance:window.ATTENDANCE,getItDone:window.GET_IT_DONE,across:window.ACROSS,conflicts:window.CONFLICTS,ratings:window.GROUP_RATINGS,questions:QCTX,promises:window.PROMISES,lobbying:window.LOBBIED,truth:window.TRUTH});
+const SIX_CTX=sixContext({attendance:window.ATTENDANCE,getItDone:window.GET_IT_DONE,across:window.ACROSS,conflicts:window.CONFLICTS,ratings:window.GROUP_RATINGS,questions:QCTX,promises:window.PROMISES,lobbying:window.LOBBIED,businessDonors:window.BUSINESS_DONORS,truth:window.TRUTH});
 const GROUP_RATINGS=window.GROUP_RATINGS||{groups:{},people:{}};
 const sixCache=new Map();
 const sixOf=s=>{if(!sixCache.has(s.id))sixCache.set(s.id,SCORER.six(withQ(s),SIX_CTX));return sixCache.get(s.id);};
@@ -2688,6 +2688,18 @@ function lobbiedHTML(s,lob){
   return `<h4 class="st-sub">Bills their business donors lobbied on</h4><p class="small">${lob.n} bill${lob.n===1?'':'s'}; they took the profit side on ${lob.profit}${lob.n<PEOPLE_FIRST.minLobbied?` (it takes ${PEOPLE_FIRST.minLobbied} to count)`:''}.</p>
     <div class="tablewrap"><table><thead><tr><th>Bill</th><th>${esc(s.short)}</th><th>Donors that lobbied on it</th></tr></thead><tbody>${lob.bills.map(b=>`<tr><td>${esc(title(b.bill))}<div class="small muted">${esc(billLabel(b.bill))}</div></td><td>${b.took==='profit'?'Profit side':'Worker side'}</td><td class="small">${who(b)}</td></tr>`).join('')}</tbody></table></div>`;
 }
+// Corporation Compromised's two parts inside its breakdown row: each one's number, or what it still needs, and where a basic
+// profile's business donors come from (public/business-donors.json).
+function cciPartsHTML(s,c){
+  if(s.office||!c||c.unread)return '';
+  const W=PEOPLE_FIRST.cciWeights,used=c.used||[],w=k=>used.length>1?` <span class="muted">(${Math.round(W[k]*100)}%)</span>`:used.includes(k)?' <span class="muted">(the only part so far)</span>':'';
+  const lob=c.lobbied,bv=c.parts?.businessVotes,lb=c.parts?.lobbiedBills;
+  const rows=[`<li><b>Voting with business funders beyond their party:</b> ${bv!=null?`${ix1(bv)} of 100${w('businessVotes')}`:'<span class="muted">not counted: under 5 votes where a business funder that gave to them took a side</span>'}</li>`,
+    `<li><b>Donor-lobbied bills on the profit side:</b> ${lb!=null?`${pct1(lb)} of ${lob.n} bills${w('lobbiedBills')}`:`<span class="muted">not counted: ${lob?.n||0} bill${lob?.n===1?'':'s'}, under the ${PEOPLE_FIRST.minLobbied} it takes</span>`}</li>`];
+  const bd=window.BUSINESS_DONORS;
+  const src=s.basic&&bd?`<p class="small muted">Business donors: the FEC's ${bd.cycle-1}–${bd.cycle} PAC records through ${esc(bd.through)} (business PACs and the business groups on the list), not reviewed by hand.</p>`:'';
+  return `<ul class="small">${rows.join('')}</ul>${src}`;
+}
 function panePeopleFirst(s,pane){
   const x=sixOf(s).peoplefirst,v=x.v,c=x.cci;
   const old=personPvp(s);
@@ -2695,7 +2707,7 @@ function panePeopleFirst(s,pane){
   const pfGrid=partRows([
     {label:pa.label,tip:PM.action,value:pa.value==null?'waiting':`${pct1(pa.value)}${pa.weight&&pa.weight<1?` <small>× ${pa.weight}</small>`:''}`,cls:gradeCls(pa.value),body:`<p>${esc(pa.note||'')}.</p>`},
     {label:pc2.label,tip:PM.cci,value:pc2.value==null?'waiting':`${ix1(pc2.value)} <small>of 100${pc2.weight?` · × ${pc2.weight}`:''}</small>`,cls:pc2.value==null?'muted':gradeCls(100-pc2.value),
-      body:`<p>${esc(pc2.note||'')}.</p><p class="small muted">Higher is worse, so 100 minus it counts.</p>`}]);
+      body:`${cciPartsHTML(s,c)}<p>${esc(pc2.note||'')}.</p>${c?.index!=null?'<p class="small muted">Higher is worse, so 100 minus it counts.</p>':''}`}]);
   pane.innerHTML=stFrame(s,'peoplefirst',{
     res:x,formula:'0.75 × Legislative Action + 0.25 × (100 − Corporation Compromised)',breakdownNote:'Each part scores 0 to 100, then counts by its weight.',
     breakdown:pfGrid+((x.pct??x.provisional?.pct)!=null?`<p class="small">${x.blended?`0.75 × ${pct1(x.bills)} + 0.25 × (100 − ${ix1(c.index)}) = ${pct1(x.pct??x.provisional.pct)}`:`Legislative Action alone: ${pct1(x.bills)}`}.${x.provisional?` <b>Provisional:</b> ${x.provisional.n} scored action${x.provisional.n===1?'':'s'} on ${x.provisional.bills} bill${x.provisional.bills===1?'':'s'}, under the ${PEOPLE_FIRST.firm.actions} actions on ${PEOPLE_FIRST.firm.bills} bills a grade needs, so it has no letter and isn't ranked.`:''}</p>`:''),

@@ -108,6 +108,23 @@ export function businessLoyalty(funders,party,tallies){
   return donorLoyalty((funders||[]).filter(f=>set.has(f.key)).map(f=>({...f,for:0})),party,tallies);
 }
 
+// A member's business funders when they have no reviewed donors (the basic profiles), in the shape of research.json
+// funderPos, from public/business-donors.json (scripts/build-business-donors.mjs): each business funder that gave to the
+// campaign this cycle (entry.groups {key: [PAC dollars, checks, routed dollars]}), with the saved roll calls it took a side
+// on next to their vote. groups: research.json groupPos; votes: research.json votes and hvotes.
+const CAST_YES=/^(Yea|Aye|Yes|Guilty)$/,CAST_NO=/^(Nay|No|Not Guilty)$/;
+export function bulkFunders(id,entry,groups,votes){
+  const byId=new Map((votes||[]).map(v=>[v.id,v])),out=[];
+  for(const g of groups||[]){
+    const m=entry?.groups?.[g.key];if(!m||!BUSINESS_FUNDERS.includes(g.key)||!((m[0]||0)+(m[2]||0)>0))continue;
+    const compared=[];
+    for(const q of g.positions||[]){const v=byId.get(q.voteId),cast=v?.pos?.[id];if(!cast||cast==='Not in office')continue;
+      compared.push({voteId:q.voteId,short:v.short,date:v.date,wanted:q.wanted,cast,match:CAST_YES.test(cast)?q.wanted==='Yea':CAST_NO.test(cast)?q.wanted==='Nay':null});}
+    out.push({key:g.key,org:g.org,pac:m[0]||0,pacN:m[1]||0,...(m[2]?{routed:m[2]}:{}),compared,bulk:true});
+  }
+  return out;
+}
+
 // Months: "2026-03" arithmetic.
 export const addMonths=(m,k)=>{let y=+m.slice(0,4),mo=+m.slice(5,7)-1+k;y+=Math.floor(mo/12);mo=((mo%12)+12)%12;return `${y}-${String(mo+1).padStart(2,'0')}`;};
 const sumMonths=(series,from,to)=>Object.entries(series).reduce((t,[m,v])=>m>=from&&m<=to?t+v:t,0);

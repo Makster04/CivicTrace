@@ -49,6 +49,8 @@ try {
   const nonprofits=fetch('/nonprofits.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Who lobbied on each scored Working Families First bill (scripts/build-lobbied-bills.mjs), for Lobbied Bills.
   const lobbied=fetch('/lobbied-bills.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  // The basic profiles' business donors (scripts/build-business-donors.mjs), for Corporation Compromised.
+  const businessDonors=fetch('/business-donors.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Who lobbied on each bill and how its sponsor was funded (scripts/bill-influence.mjs, since Dec. 6, 2026).
   const billInfluence=fetch('/bill-influence.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Whose legal record was checked automatically with no case found (scripts/legal-check.mjs, since Dec. 3, 2026).
@@ -81,6 +83,7 @@ try {
   window.LEGAL_CHECKS=await legalChecks;
   window.TOP_ISSUES=await topIssues;
   window.LOBBIED=await lobbied;
+  window.BUSINESS_DONORS=await businessDonors;
   window.BILL_INFLUENCE=await billInfluence;
   window.QUESTIONS=(await questions)||{questions:[],categories:[]};
   window.QSTANCES=(await questionStances)||{people:{},coded:{}};
