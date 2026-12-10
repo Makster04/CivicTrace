@@ -227,6 +227,15 @@ export function writeFailures(root,state,logs={},{now=new Date()}={}){
   if(!Object.keys(jobs).length&&!fs.existsSync(file))return false;
   writeJSON(file,{...next,updated:now.toISOString()});return true;
 }
+// A restart is how a fix arrives (git pull, then npm start again), so it lifts the 6-hour wait (since Dec. 10, 2026): each
+// failing job runs again at the first check after the start, and its reminder goes away when it works. Its count of
+// failures stays, so a job that still fails reminds again at once. Returns the keys of the jobs that will be tried again.
+export function retryAfterRestart(root){
+  const file=path.join(root,STATE),state=readJSON(file,null);if(!state)return [];
+  const keys=Object.keys(state).filter(k=>state[k]?.failedAt);
+  if(keys.length){for(const k of keys){const {failedAt,...rest}=state[k];state[k]={...rest,lastFailedAt:failedAt};}writeJSON(file,state);}
+  return keys;
+}
 export function clearReminder(root,key){const file=path.join(root,REMINDERS),all=readJSON(file,{});if(all[key]){delete all[key];writeJSON(file,all);}}
 
 // One run: every job that's due, in order. run(step, hours) is runStep unless a test gives its own.

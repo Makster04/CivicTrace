@@ -9,7 +9,7 @@ import {openDatabase} from './sqlite.mjs';
 import {execFile} from 'node:child_process';
 import {newestNews} from './news-file.mjs';
 import {applyFixes,REPORT as LINK_REPORT} from './check-links.mjs';
-import {runDue,liveSite,REMINDERS} from './autopilot.mjs';
+import {runDue,liveSite,REMINDERS,retryAfterRestart} from './autopilot.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 await fs.mkdir(path.join(root,'.local'),{recursive:true});
 const db=openDatabase(path.join(root,'.local','records.sqlite'));
@@ -140,8 +140,12 @@ async function autopilot(){
   catch(e){console.error('Autopilot failed:',e.message);}
   finally{autoRunning=false;}
 }
+// A failing job is tried again at the first upkeep check after a restart (retryAfterRestart), so its reminder says so
+// instead of "Waiting on you"; it goes away when the job works.
 async function printReminders(){
-  try{const all=JSON.parse(await fs.readFile(path.join(root,REMINDERS),'utf8'));for(const r of Object.values(all))console.log(`Waiting on you: ${r.text}`);}catch{}
+  const retry=new Set(retryAfterRestart(root).map(k=>`job:${k}`));
+  try{const all=JSON.parse(await fs.readFile(path.join(root,REMINDERS),'utf8'));
+    for(const [k,r] of Object.entries(all))console.log(retry.has(k)?`Trying again within 30 minutes (after the restart): ${r.text}`:`Waiting on you: ${r.text}`);}catch{}
 }
 server.on('error',error=>{console.error(error.code==='EADDRINUSE'?`Port ${port} is already in use. If Public Ledger is already running, open http://127.0.0.1:${port}. Otherwise choose another PORT in .dev.vars.`:error.message);db.close();process.exit(1);});
 server.listen(port,'127.0.0.1',()=>{
