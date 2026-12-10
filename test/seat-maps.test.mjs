@@ -19,7 +19,7 @@ test('seat maps: Senate, each state split into its two seats, Democrats on the l
   const list=[{id:'a',name:'Ann A',party:'R',state:'MI'},{id:'b',name:'Bo B',party:'D',state:'MI'},{id:'c',name:'Cy C',party:'I',state:'VT'},{id:'d',name:'Di D',party:'D',state:'VT'}];
   const statusOf=m=>({a:'took',b:'none',c:'waiting',d:'took'})[m.id];
   const svg=senateMap(geo,list,{statusOf});
-  assert.match(svg,/<a href="#b"><path d="[^"]+" clip-path="url\(#sl-MI\)" fill="#ffffff"/,'the Democrat on the left half');
+  assert.match(svg,/<a href="#b"><path d="[^"]+" clip-path="url\(#sl-MI\)" fill="transparent"/,'the Democrat on the left half');
   assert.match(svg,/<a href="#a"><path d="[^"]+" clip-path="url\(#sr-MI\)" fill="#C04000"/,'the Republican on the right half');
   assert.match(svg,/<a href="#d"><path d="[^"]+" clip-path="url\(#sl-VT\)"/,'a Democrat left of an independent');
   assert.match(svg,/<title>Cy C \(I-VT\): not read yet<\/title>/,'not read is not none');
@@ -68,7 +68,7 @@ test('how much: round bands, the most always darkest, none and not read kept apa
   const {svg}=seatChart(list,{total:5,rows:1,r0:40,r1:40,dot:4,label:'T',statusOf:m=>st[m.id],fillOf,amountOf:m=>amt[m.id]});
   const order=[...svg.matchAll(/href="#(\w)"/g)].map(m=>m[1]);
   assert.ok(order.indexOf('b')<order.indexOf('a'),'less on the outside, more toward the middle');
-  assert.match(svg,/fill="#ffffff"><title>C/);assert.match(svg,/fill="#3b4452"><title>D/);
+  assert.match(svg,/fill="transparent"><title>C/);assert.match(svg,/fill="#3b4452"><title>D/);
   assert.match(svg,/fill="url\(#seat-unk\)"><title>E[^<]*amount not read yet/);
   assert.match(svg,/<title>A[^<]*\$900,000/);
 });

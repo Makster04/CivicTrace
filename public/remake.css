@@ -2618,6 +2618,10 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
   .seats-scale::after { content: "More"; font-size: 11px; order: 1; }
   .seats-scale ol { order: 2; }
 }
-/* None is white: on the light theme, give white seats and the white legend dot an outline so they don't vanish. */
-:root[data-theme=light] .seats-svg circle[fill="#ffffff"], :root[data-theme=light] .seats-map [fill="#ffffff"] { stroke: #8b95a5; stroke-width: .8; }
-:root[data-theme=light] .seats-dot[style*="#ffffff"] { box-shadow: inset 0 0 0 1px #8b95a5; }
+/* None is blank: an empty ring on the seat charts and in the legends; on the maps a district or half-state with only the
+   faintest tint, so its shape still shows against the page. */
+.seats-svg circle[fill="transparent"] { stroke: var(--ink-2); stroke-width: 1; }
+.seats-dot[style*="transparent"] { box-shadow: inset 0 0 0 1.2px var(--ink-2); }
+.seats-map [fill="transparent"] { fill: rgba(255,255,255,.05); }
+:root[data-theme=light] .seats-map [fill="transparent"] { fill: rgba(0,0,0,.04); }
+.seats-map rect[fill="transparent"] { stroke: var(--ink-2); stroke-width: 1; }
