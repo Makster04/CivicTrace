@@ -214,3 +214,44 @@ test('failing jobs go into data/autopilot-failures.json with their log, secrets 
   assert.equal(scrub('key sk-ant-xyz987654 used',{ANTHROPIC_API_KEY:'sk-ant-xyz987654'}),'key [hidden] used','a .dev.vars secret is hidden wherever it shows');
   assert.equal(scrub('Authorization: Bearer abc.def-123',{}),'Authorization: Bearer [hidden]');
 });
+
+test('the jobs that waited for someone to type them (Dec. 10, 2026)',async()=>{
+  const when=Object.fromEntries(JOBS.map(j=>[j.key,j.when]));
+  assert.deepEqual({fr:when['floor-record'],vp:when['vote-positions'],me:when['members-elect'],co:when.cosponsors,pt:when['pac-types'],bw:when['bmi-why'],bs:when.bluesky,sh:when['superpacs-history'],rp:when['ratings-pages'],cs:when.consistency},
+    {fr:'day',vp:'day',me:'day',co:'week',pt:'month',bw:'month',bs:'quarter',sh:'year',rp:'month',cs:'week'});
+  const order=JOBS.map(j=>j.key);
+  assert.ok(order.indexOf('bmi-why')<order.indexOf('scores-monthly'),'the BMI counts are saved before the coverage count reads them');
+  assert.deepEqual(job('bluesky').steps[0],['scripts/find-bluesky.mjs','--write','--linked-only'],'a verified badge alone is never saved');
+  assert.deepEqual(job('bmi-why').steps[0],['scripts/bmi-coverage.mjs','--save']);
+  // members-elect: daily until the new House sits on Jan. 3, 2027, then never again.
+  const me=job('members-elect');
+  assert.ok(isDue(me,{at:d('2027-01-01').toISOString()},d('2027-01-02')));
+  assert.ok(!isDue(me,{at:d('2027-01-01').toISOString()},new Date(2027,0,3,0,1)),'not from Jan. 3');
+  assert.ok(!isDue(me,{},d('2027-02-01')));
+  assert.equal(job('pac-types').wait,60,'pac-types waits out the FEC hour');
+});
+
+test('a job whose key isn\'t set is skipped, not failed, and said once a day',async()=>{
+  const root=tmp(),ran=[],logs=[];let clock=d('2026-11-29');const saved=process.env.OPENAI_API_KEY;delete process.env.OPENAI_API_KEY;
+  try{
+    const opts={now:()=>clock,sleep:async()=>{},log:m=>logs.push(m),notify:false,running:async()=>false,run:async step=>{ran.push(step.join(' '));return {out:'ok'};},only:'consistency'};
+    await runDue(root,opts);clock=d('2026-12-20');
+    assert.deepEqual(await runDue(root,opts),[]);await runDue(root,opts);
+    assert.deepEqual(ran,[]);
+    assert.equal(logs.filter(l=>/consistency skipped: it needs OPENAI_API_KEY/.test(l)).length,1);
+    const st=JSON.parse(fs.readFileSync(path.join(root,STATE),'utf8'));assert.ok(!st.consistency.failures);
+    process.env.OPENAI_API_KEY='sk-test-123456';
+    assert.deepEqual(await runDue(root,opts),['consistency']);
+    assert.deepEqual(ran,['scripts/consistency.mjs prepare','scripts/consistency.mjs run','scripts/consistency.mjs export']);
+  }finally{if(saved===undefined)delete process.env.OPENAI_API_KEY;else process.env.OPENAI_API_KEY=saved;}
+});
+
+test('bmi:why counts who waits on what, by chamber, with their ids for the saved file',async()=>{
+  const {summarize}=await import('../scripts/bmi-coverage.mjs');
+  const fin={people:{},sourceCoverage:{}};
+  const s=summarize([{id:'a',chamber:'S',pac:0,holdings:{status:'blind-trust'}},{id:'b',chamber:'H',pac:5}],fin,{bulkKinds:{}});
+  assert.equal(s.members,2);assert.equal(s.senators,1);assert.equal(s.house,1);assert.equal(s.ready+s.waiting,2);
+  const pac=s.waits.find(w=>/PAC money/.test(w.why));
+  assert.deepEqual([pac.count,pac.senators,pac.house,pac.who],[1,0,1,['b']],'no PAC money at all needs no sorting');
+  assert.ok(s.waits.every((w,i,a)=>!i||a[i-1].count>=w.count),'most common first');
+});
