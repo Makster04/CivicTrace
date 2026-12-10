@@ -10,8 +10,18 @@ import {ideology,trustworthy,showsUp,aboveBoard,peopleFirst,behaviorCci} from '.
 
 export const voteBill=v=>billKeyFromText((v.bill||{}).measure);
 // A president's record entries on bills and orders ({bill: "119-hr-1" or "eo-14251", position: "Signed" or "Vetoed"}).
+// A president's signatures, vetoes and orders: the reviewed record, then the scored bills the weekly job found them
+// signing or vetoing (public/exec-actions.json "scored", put on the person as execActions; since Dec. 10, 2026), each
+// bill once.
 export function executiveActions(s){
-  return (s.record||[]).map((r,i)=>r.bill&&/^(Signed|Vetoed)/.test(r.position||'')?{bill:r.bill,kind:r.position==='Vetoed'?'vetoed':/^eo-/.test(r.bill)?'order':'signed',ref:`${s.id}:rec:${i}`}:null).filter(Boolean);
+  const out=(s.record||[]).map((r,i)=>r.bill&&/^(Signed|Vetoed)/.test(r.position||'')?{bill:r.bill,kind:r.position==='Vetoed'?'vetoed':/^eo-/.test(r.bill)?'order':'signed',ref:`${s.id}:rec:${i}`}:null).filter(Boolean);
+  const have=new Set(out.map(a=>a.bill));
+  for(const a of s.execActions||[])if(a?.bill&&(a.kind==='signed'||a.kind==='vetoed')&&!have.has(a.bill)){have.add(a.bill);out.push({bill:a.bill,kind:a.kind,ref:`${s.id}:exec:${a.bill}`});}
+  return out;
+}
+// Puts each president's weekly-found actions (public/exec-actions.json) on their profile.
+export function attachExecActions(people,file){
+  for(const p of people||[])if(file?.people?.[p.id])p.execActions=file.people[p.id].scored||[];
 }
 // Business PACs for the Corporation Compromised Index: the FEC's sponsor type when matched, otherwise this app's sector.
 const BUSINESS_KINDS=new Set(['corporate','trade','cooperative']),NOT_BUSINESS_SECTOR=new Set(['lead','labor','ideo','tribal','other']);

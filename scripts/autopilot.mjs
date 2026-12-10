@@ -59,6 +59,20 @@ export const JOBS=[
   // replaced (like BAAJA), wait in data/legislation-queue.json for review (npm run bills:scan -- --list). No key needed.
   {key:'new-legislation',when:'day',what:'Legislation: new laws and roll calls not on the Legislation tab, queued for review',hours:2,
     steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/scan-legislation.mjs']];}},
+  // The president's record, as often as each source publishes (since Dec. 10, 2026, the owner's call: daily wherever the
+  // source allows). Laws, vetoes and orders: GovInfo's bill files and the Federal Register both update every weekday;
+  // signed or vetoed scored bills count for Working Families First, the rest is saved for review (scripts/exec-actions.mjs).
+  {key:'exec-actions',when:'days:1',what:'President: laws signed, vetoes and executive orders',hours:2,
+    steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/exec-actions.mjs']];}},
+  // The White House's formal positions on bills (Statements of Administration Policy), saved only until their weight is approved.
+  {key:'exec-statements',when:'days:1',what:'President: the White House\'s formal positions on bills (saved, not scored yet)',steps:[['scripts/exec-statements.mjs']]},
+  // The president's trades: Disclosed Capitol's dataset of OGE reports is rebuilt nightly.
+  {key:'exec-trades',when:'days:1',what:'President: stock trades from OGE reports',steps:[['scripts/build-exec-trades.mjs']]},
+  // PolitiFact's promise trackers change whenever a promise is re-rated; two pages a day.
+  {key:'trackers',when:'days:1',what:'Trustworthy: the president\'s PolitiFact promise-tracker counts',steps:[['scripts/refresh-trackers.mjs']]},
+  // Court dockets naming the president (CourtListener, daily; needs COURTLISTENER_API_TOKEN) and the yearly OGE 278e
+  // (looked for daily in May and June, monthly otherwise). Saved as leads for review.
+  {key:'president-legal',when:'days:1',what:'President: new court dockets and OGE reports, saved for review',steps:[['scripts/president-legal.mjs']]},
   {key:'race-2028-scan',when:'day',what:'2028 race: new launches, exploratory committees, retirements and challengers, queued for review',steps:[['scripts/scan-2028.mjs']]},
   // The Senate's disclosure site can't be read by the refresh: a batch of 30 pages a day, imported after.
   {key:'senate-reports',when:'day',what:'Senate annual and trade reports',hours:3,steps:[['scripts/efd-browser.mjs','--batch','30','--import']]},
