@@ -2,7 +2,7 @@
 // every hour and runs whatever is due, one job after another, in the order the README's upkeep list gives. Grades are
 // figured from the files these write each time a profile opens, so they follow on their own. The conflicts (daily) and
 // the promise finder (weekly) run apart, in scripts/local.mjs.
-//   when    month: once each calendar month, from the 1st · quarter: once after each lobbying deadline (from Jan. 21,
+//   when    day: once each calendar day (the Mac's clock) · month: once each calendar month, from the 1st · quarter: once after each lobbying deadline (from Jan. 21,
 //           Apr. 21, Jul. 21, Oct. 21) · year: once each January · election-december: from Dec. 1 or 15 of an
 //           election year · new-congress: from Jan. 3 of an odd year · days:N: every N days · week: each week from
 //           its weekday (day, 1 = Monday) at its hour (hour, default 7 AM)
@@ -25,33 +25,39 @@ export const STATE='.local/autopilot.json',REMINDERS='.local/reminders.json',TIM
 export const FAILURES='data/autopilot-failures.json';
 const FEC=new Set(['corporate-pacs','superpac-races','outside','money','campaign-sites','legal']);
 export const JOBS=[
-  // Every few days first (score-critical, cheap), so a long monthly FEC job never holds them up; then monthly, quarterly, yearly.
-  // Monthly, in this order.
-  {key:'attendance',when:'days:7',what:'Effectiveness: missed votes',steps:[['scripts/build-attendance.mjs']]},
-  {key:'get-it-done',when:'days:7',what:'Effectiveness: bills advanced',steps:[['scripts/build-get-it-done.mjs']]},
+  // How often (since Dec. 10, 2026, the owner's call): daily wherever the source can change daily, otherwise as soon as
+  // the source publishes. Daily: Voteview's roll calls, Congress.gov and GovInfo's bill files, press releases and posts,
+  // fact-checks, Senate reports, the FEC's independent-expenditure file and API totals (about 90 calls), the FEC's
+  // enforcement search and the ethics committees (about one call a last name, under the key's 1,000 an hour), and the
+  // 2028 news. Weekly: the FEC's big bulk files (corporate PACs, group lean; the FEC says its files update "daily to
+  // weekly", and this one runs up to 10 hours) and LegiScan, which rebuilds its datasets on Sunday mornings (so Monday).
+  // Monthly: the IRS's 990 batches, interest-group scorecards (published at different times of year), and the monthly
+  // grade log. Quarterly: lobbying, from the day after each deadline. The daily ones come first, so a long FEC job never
+  // holds them up.
+  {key:'attendance',when:'day',what:'Effectiveness: missed votes',steps:[['scripts/build-attendance.mjs']]},
+  {key:'get-it-done',when:'day',what:'Effectiveness: bills advanced',steps:[['scripts/build-get-it-done.mjs']]},
   // This Congress's bills read again, then who worked across the aisle on them.
-  {key:'across',when:'days:7',what:'Effectiveness: working across the aisle',hours:2,
+  {key:'across',when:'day',what:'Effectiveness: working across the aisle',hours:2,
     steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/build-across.mjs','--congress',c]];}},
   // and since Dec. 3, 2026 the statements the rules make sure are tagged with no one reviewing (npm run statements:auto).
-  // Weekly since Dec. 3, 2026 (the owner's call), as is the truth job: new promises and fact-checks count within days.
-  {key:'statements-export',when:'days:7',what:'press releases and posts, and the campaign promises tagged automatically',steps:[['scripts/export-statements.mjs'],['scripts/auto-statements.mjs'],['scripts/question-statements.mjs'],['scripts/build-promises.mjs']]},
+  {key:'statements-export',when:'day',what:'press releases and posts, and the campaign promises tagged automatically',steps:[['scripts/export-statements.mjs'],['scripts/auto-statements.mjs'],['scripts/question-statements.mjs'],['scripts/build-promises.mjs']]},
   // The Trustworthy tab's Top 3 issues they talk about, from what the refresh read of their speeches and posts (since Dec. 8, 2026).
   // Since Dec. 8, 2026: members' press releases and newsletters from America's Political Pulse (needs PULSE_KEY in .dev.vars),
   // saved as issue counts for the Top 3 just below. Its own job, so the Top 3 is still rebuilt when this one can't run.
-  {key:'pulse-congress',when:'days:7',what:'Trustworthy: press releases and newsletters for the top 3 issues (America\'s Political Pulse)',hours:2,steps:[['scripts/pulse-congress.mjs']]},
-  {key:'top-issues',when:'days:7',what:'Trustworthy: the top 3 issues each person talks about',steps:[['scripts/top-issues.mjs']]},
+  {key:'pulse-congress',when:'day',what:'Trustworthy: press releases and newsletters for the top 3 issues (America\'s Political Pulse)',hours:2,steps:[['scripts/pulse-congress.mjs']]},
+  {key:'top-issues',when:'day',what:'Trustworthy: the top 3 issues each person talks about',steps:[['scripts/top-issues.mjs']]},
   // Claude reads the new speeches, releases and posts for pledges (since Dec. 6, 2026): they wait in data/promise-extractions-queue.json for a person's approval (npm run promises:extract -- --approve). Needs ANTHROPIC_API_KEY in .dev.vars.
-  {key:'promise-finder',when:'days:7',what:'Trustworthy: pledges Claude finds in new speeches and press releases, queued for review',steps:[['scripts/find-promises-ai.mjs']]},
+  {key:'promise-finder',when:'day',what:'Trustworthy: pledges Claude finds in new speeches and press releases, queued for review',steps:[['scripts/find-promises-ai.mjs']]},
   // Fact-checks of what they said, for Trustworthy's Truthful Statements (since Dec. 2, 2026).
-  {key:'truth',when:'days:7',what:'Trustworthy: fact-checked claims, and vote claims decided automatically',steps:[['scripts/export-truth.mjs'],['scripts/find-record-claims.mjs'],['scripts/check-vote-claims.mjs'],['scripts/auto-vote-claims.mjs'],['scripts/build-truth.mjs']]},
+  {key:'truth',when:'day',what:'Trustworthy: fact-checked claims, and vote claims decided automatically',steps:[['scripts/export-truth.mjs'],['scripts/find-record-claims.mjs'],['scripts/check-vote-claims.mjs'],['scripts/auto-vote-claims.mjs'],['scripts/build-truth.mjs']]},
   // Since Dec. 3, 2026 a bill introduced again under the name of one already coded gets its side with no one reviewing.
-  {key:'bills',when:'days:7',what:'Ideology and Working Families First: new bills on the questions, reintroduced ones coded automatically',hours:4,steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/auto-bill-coding.mjs'],['scripts/build-question-record.mjs'],['scripts/build-promises.mjs']];}},
+  {key:'bills',when:'day',what:'Ideology and Working Families First: new bills on the questions, reintroduced ones coded automatically',hours:4,steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/auto-bill-coding.mjs'],['scripts/build-question-record.mjs'],['scripts/build-promises.mjs']];}},
   // New 2028 launches, exploratory committees, retirements and challengers (since Dec. 9, 2026): Claude searches the news
   // (needs ANTHROPIC_API_KEY in .dev.vars) and each item, with its dated link, waits in data/race-2028-queue.json for review.
-  // New legislation (since Dec. 9, 2026): every Monday from 7 AM, this Congress's bills read again, then the bills that
-  // became law or had a roll call last week and aren't on the Legislation tab, including ones renamed when their text was
+  // New legislation (since Dec. 9, 2026; daily since Dec. 10): this Congress's bills read again, then the bills that
+  // became law or had a roll call since the last scan and aren't on the Legislation tab, including ones renamed when their text was
   // replaced (like BAAJA), wait in data/legislation-queue.json for review (npm run bills:scan -- --list). No key needed.
-  {key:'new-legislation',when:'week',day:1,hour:7,what:'Legislation: new laws and roll calls not on the Legislation tab, queued for review',hours:2,
+  {key:'new-legislation',when:'day',what:'Legislation: new laws and roll calls not on the Legislation tab, queued for review',hours:2,
     steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/scan-legislation.mjs']];}},
   // The president's record, as often as each source publishes (since Dec. 10, 2026, the owner's call: daily wherever the
   // source allows). Laws, vetoes and orders: GovInfo's bill files and the Federal Register both update every weekday;
@@ -67,27 +73,27 @@ export const JOBS=[
   // Court dockets naming the president (CourtListener, daily; needs COURTLISTENER_API_TOKEN) and the yearly OGE 278e
   // (looked for daily in May and June, monthly otherwise). Saved as leads for review.
   {key:'president-legal',when:'days:1',what:'President: new court dockets and OGE reports, saved for review',steps:[['scripts/president-legal.mjs']]},
-  {key:'race-2028-scan',when:'days:7',what:'2028 race: new launches, exploratory committees, retirements and challengers, queued for review',steps:[['scripts/scan-2028.mjs']]},
-  // The Senate's disclosure site can't be read by the refresh: a batch of 30 pages every 3 days, imported after.
-  {key:'senate-reports',when:'days:3',what:'Senate annual and trade reports',hours:3,steps:[['scripts/efd-browser.mjs','--batch','30','--import']]},
-  {key:'corporate-pacs',when:'month',what:'PAC checks, trackers and seating charts (FEC bulk files)',hours:10,steps:[['scripts/build-corporate-pacs.mjs']]},
-  {key:'groups-lean',when:'month',what:'which way each group leans',steps:[['scripts/build-group-lean.mjs']]},
-  {key:'superpac-races',when:'month',what:'super PAC spending for and against each candidate',hours:4,steps:[['scripts/build-super-pac-races.mjs']]},
-  {key:'outside',when:'month',what:'outside spending on the profiles',hours:4,steps:[['scripts/build-outside-spending.mjs']]},
-  {key:'state-export',when:'month',what:'who served in a state legislature, and their records, for tagging and the profiles',steps:[['scripts/state-service.mjs','--wikidata'],['scripts/export-state-records.mjs','--legiscan'],['scripts/auto-bill-coding.mjs'],['scripts/state-acts.mjs']]},
-  {key:'money',when:'month',what:'campaign totals and money routed through groups (FEC)',wait:60,hours:12,steps:[['scripts/update-campaign-money.mjs'],['scripts/build-bundled.mjs']]},
+  {key:'race-2028-scan',when:'day',what:'2028 race: new launches, exploratory committees, retirements and challengers, queued for review',steps:[['scripts/scan-2028.mjs']]},
+  // The Senate's disclosure site can't be read by the refresh: a batch of 30 pages a day, imported after.
+  {key:'senate-reports',when:'day',what:'Senate annual and trade reports',hours:3,steps:[['scripts/efd-browser.mjs','--batch','30','--import']]},
+  {key:'corporate-pacs',when:'days:7',what:'PAC checks, trackers and seating charts (FEC bulk files)',hours:10,steps:[['scripts/build-corporate-pacs.mjs']]},
+  {key:'groups-lean',when:'days:7',what:'which way each group leans',steps:[['scripts/build-group-lean.mjs']]},
+  {key:'superpac-races',when:'day',what:'super PAC spending for and against each candidate',hours:4,steps:[['scripts/build-super-pac-races.mjs']]},
+  {key:'outside',when:'day',what:'outside spending on the profiles',hours:4,steps:[['scripts/build-outside-spending.mjs']]},
+  {key:'state-export',when:'week',day:1,hour:7,what:'who served in a state legislature, and their records, for tagging and the profiles',steps:[['scripts/state-service.mjs','--wikidata'],['scripts/export-state-records.mjs','--legiscan'],['scripts/auto-bill-coding.mjs'],['scripts/state-acts.mjs']]},
+  {key:'money',when:'day',what:'campaign totals and money routed through groups (FEC)',wait:60,hours:12,steps:[['scripts/update-campaign-money.mjs'],['scripts/build-bundled.mjs']]},
   // The legal record checked automatically (since Dec. 3, 2026), an hour after the FEC money job: no case in the ethics committees' or the FEC's records.
-  {key:'legal',when:'month',what:'Ethics: legal records checked automatically (ethics committees, FEC enforcement)',hours:2,wait:60,steps:[['scripts/legal-check.mjs']]},
+  {key:'legal',when:'day',what:'Ethics: legal records checked automatically (ethics committees, FEC enforcement)',hours:2,wait:60,steps:[['scripts/legal-check.mjs']]},
   // Blind trusts and stock holdings the annual reports make sure (since Dec. 3, 2026), from the reports the refresh read.
   // The 2028 presidential race page's Filed column, from the FEC's candidate totals (since Dec. 9, 2026; needs FEC_API_KEY).
-  {key:'race-2028',when:'month',what:'2028 race: who has filed to run for president (FEC)',steps:[['scripts/build-race-2028.mjs']]},
-  {key:'holdings',when:'month',what:'Ethics: blind trusts and stock holdings set from the annual reports',steps:[['scripts/review-holdings.mjs','--auto']]},
+  {key:'race-2028',when:'day',what:'2028 race: who has filed to run for president (FEC)',steps:[['scripts/build-race-2028.mjs']]},
+  {key:'holdings',when:'day',what:'Ethics: blind trusts and stock holdings set from the annual reports',steps:[['scripts/review-holdings.mjs','--auto']]},
   {key:'scores-monthly',when:'month',what:'the monthly grade log, and who has each grade yet',steps:[['scripts/scores-monthly.mjs'],['scripts/integrity-preview-monthly.mjs'],['scripts/score-coverage.mjs']]},
-  // Quarterly, after the lobbying deadlines.
+  // Quarterly, after the lobbying deadlines; 990s monthly, as the IRS posts them.
   {key:'lobbying',when:'quarter',what:'Working Families First: bills their donors lobbied on',hours:4,steps:[['scripts/build-lobbied-bills.mjs']]},
-  {key:'nonprofits',when:'quarter',what:'nonprofits\' 990 filings',hours:4,steps:[['scripts/build-990.mjs']]},
-  // Yearly, and around elections and a new Congress.
-  {key:'ratings',when:'year',what:'Ideology: interest-group scorecards',hours:4,steps:[['scripts/collect-ratings.mjs']]},
+  {key:'nonprofits',when:'month',what:'nonprofits\' 990 filings',hours:4,steps:[['scripts/build-990.mjs']]},
+  // Scorecards monthly (each group publishes on its own schedule); yearly, and around elections and a new Congress.
+  {key:'ratings',when:'month',what:'Ideology: interest-group scorecards',hours:4,steps:[['scripts/collect-ratings.mjs']]},
   {key:'labor-pacs',when:'year',what:'the union committees for Pro-Union',steps:[['scripts/build-labor-pacs.mjs']]},
   {key:'pac-lines',when:'election-december',day:15,what:'PAC lines from the post-election reports',hours:4,steps:[['scripts/fill-pac-lines.mjs']]},
   {key:'campaign-sites',when:'election-december',day:1,what:'campaign websites from the Wayback Machine',hours:48,
@@ -101,6 +107,7 @@ const DAY=864e5,RETRY=6*3600e3;
 export function periodStart(when,now,day=1,hour=7){
   const y=now.getFullYear(),m=now.getMonth();
   if(when==='week'){const d=new Date(y,m,now.getDate(),hour);d.setDate(d.getDate()-((now.getDay()-day+7)%7));if(d>now)d.setDate(d.getDate()-7);return d;}
+  if(when==='day')return new Date(y,m,now.getDate());
   if(when==='month')return new Date(y,m,1);
   if(when==='quarter'){const starts=[0,3,6,9].map(q=>new Date(y,q,21)).filter(d=>d<=now);return starts.at(-1)||new Date(y-1,9,21);}
   if(when==='year')return new Date(y,0,1);

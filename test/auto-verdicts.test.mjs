@@ -17,11 +17,11 @@ test('a sure item takes the draft verdict; anything less sure waits, not counted
   assert.equal(autoVerdict(null),null);
 });
 
-test('npm start runs the finder, the automatic verdicts and the rebuild once a week',()=>{
+test('npm start runs the finder, the automatic verdicts and the rebuild once a day (Dec. 10, 2026)',()=>{
   const local=fs.readFileSync(new URL('../scripts/local.mjs',import.meta.url),'utf8'),rev=fs.readFileSync(new URL('../scripts/review-promises.mjs',import.meta.url),'utf8');
   assert.ok(local.includes("const find=await runScript([path.join(root,'scripts','find-promises.mjs')],2*60*60_000);"));
   assert.ok(local.includes("const review=await runScript([path.join(root,'scripts','review-promises.mjs'),'--auto'],10*60_000);"));
   assert.ok(local.includes("const build=await runScript([path.join(root,'scripts','build-promises.mjs')],15*60_000);"));
-  assert.ok(local.includes('/864e5<7)return;')&&local.includes('setTimeout(updatePromises,20*60_000);'));
+  assert.ok(local.includes(".at).toDateString()===new Date().toDateString())return;")&&local.includes('setTimeout(updatePromises,20*60_000);'));
   assert.ok(rev.includes("decisions[item.id]={decision:v,at:today,auto:true};")&&rev.includes('st.found.auto=true;'),'marked as decided automatically');
 });

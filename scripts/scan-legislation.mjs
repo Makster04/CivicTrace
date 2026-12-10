@@ -1,4 +1,4 @@
-// The weekly new-legislation scan (since Dec. 9, 2026): npm run bills:scan, every Monday from 7 AM through scripts/autopilot.mjs.
+// The new-legislation scan (since Dec. 9, 2026; daily since Dec. 10, weekly on Mondays before): npm run bills:scan, through scripts/autopilot.mjs.
 // It finds the bills that moved in Congress since the last scan and aren't on the Legislation tab yet, and the new roll
 // calls and laws on the bills that are. It reads the bill index (scripts/build-bill-index.mjs: GovInfo's BILLSTATUS files,
 // no key), which the job reads again first, so nothing here needs an API key.
