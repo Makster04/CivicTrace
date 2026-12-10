@@ -86,7 +86,132 @@
    "legal_source": "house-ethics",
    "query": "House Ethics Committee investigation December 2026",
    "status": "new"
+  },
+  {
+   "run": "2026-12-10-daily",
+   "found": "2026-12-10",
+   "url": "https://wyomingpublicmedia.org/politics-government/2026-12-02/wyoming-democrats-file-an-ethics-complaint-against-rep-hageman",
+   "title": "Wyoming Democrats file an ethics complaint against Rep. Hageman",
+   "publisher": "Wyoming Public Media",
+   "published": "2026-12-02",
+   "source_type": "news",
+   "access": "open",
+   "license": "all rights reserved",
+   "summary": "The Wyoming Democratic Party filed a complaint with the House Ethics Committee saying Rep. Harriet Hageman, now Wyoming's senator-elect, broke the STOCK Act by disclosing trades late. It follows reports that more than 160 trades by her husband, worth roughly $350,000 to $1.3 million, were left off her filings. Her office says an independently managed account was missed and the filing has been corrected. This is a complaint by a political party, not a committee finding.",
+   "people": [
+    {
+     "id": "hageman",
+     "name": "Harriet M. Hageman",
+     "as_written": "Rep. Harriet Hageman",
+     "state": "WY"
+    }
+   ],
+   "topics": [
+    "ethics",
+    "legal"
+   ],
+   "scores": [
+    "ethics",
+    "bmi"
+   ],
+   "touches": [
+    {
+     "id": "hageman",
+     "score": "ethics",
+     "grade": "graded"
+    },
+    {
+     "id": "hageman",
+     "score": "bmi",
+     "grade": "not graded"
+    }
+   ],
+   "significance": "high",
+   "rationale": "Late periodic transaction reports bear on the Ethics Record's disclosure part and on Big Money Independence's stock trading part; it is an allegation only.",
+   "action": "Check the House Clerk's financial disclosure site for Hageman's late periodic transaction reports and their filing dates, and watch ethics.house.gov for any committee action (a complaint alone is not a record).",
+   "query": "ethics complaint filed against congressman December 2026",
+   "status": "new"
+  },
+  {
+   "run": "2026-12-10-daily",
+   "found": "2026-12-10",
+   "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/10/house-vote-stock-trading-officials",
+   "title": "House passes bill to curb stock trading by government officials",
+   "publisher": "Spectrum News (AP)",
+   "published": "2026-12-09",
+   "source_type": "news",
+   "access": "open",
+   "license": "all rights reserved",
+   "summary": "On Dec. 9 the House passed, 296-126 under a two-thirds fast-track rule, a bill from Rep. Bryan Steil that bars members of Congress, Supreme Court justices, the president and the vice president from buying individual stocks and requires seven days' notice before a sale. A broader ban sponsored by Rep. Anna Paulina Luna got 242-177 and failed to reach two-thirds. Several Democrats, including ranking member Joe Morelle, said neither bill went far enough, and Hakeem Jeffries said Democrats would pass a fuller ban next year.",
+   "people": [
+    {
+     "id": "luna",
+     "name": "Anna Paulina Luna",
+     "as_written": "Rep. Anna Paulina Luna",
+     "state": "FL"
+    },
+    {
+     "id": "morelle",
+     "name": "Joseph D. Morelle",
+     "as_written": "Rep. Joe Morelle",
+     "state": "NY"
+    },
+    {
+     "id": "jeffries",
+     "name": "Hakeem S. Jeffries",
+     "as_written": "Hakeem Jeffries",
+     "state": "NY"
+    }
+   ],
+   "unmatched": [
+    "Rep. Bryan Steil (R-Wis.)"
+   ],
+   "topics": [
+    "vote",
+    "promise"
+   ],
+   "scores": [
+    "trustworthy",
+    "effectiveness"
+   ],
+   "touches": [
+    {
+     "id": "luna",
+     "score": "trustworthy",
+     "grade": "not graded"
+    },
+    {
+     "id": "luna",
+     "score": "effectiveness",
+     "grade": "graded"
+    },
+    {
+     "id": "morelle",
+     "score": "trustworthy",
+     "grade": "not graded"
+    },
+    {
+     "id": "morelle",
+     "score": "effectiveness",
+     "grade": "graded"
+    },
+    {
+     "id": "jeffries",
+     "score": "trustworthy",
+     "grade": "not graded"
+    },
+    {
+     "id": "jeffries",
+     "score": "effectiveness",
+     "grade": "graded"
+    }
+   ],
+   "significance": "medium",
+   "rationale": "A recorded vote on a stock trading ban can decide stock-ban pledges members made, and Luna's bill failing is a floor result for her effectiveness.",
+   "action": "Find the two Dec. 9 roll calls on clerk.house.gov (the Steil bill and the Luna bill) and check members who pledged to ban congressional stock trading against how they voted.",
+   "query": "Steil stock trading ban bill H.R. 296-126",
+   "status": "new"
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-10"
 }
