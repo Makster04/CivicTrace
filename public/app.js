@@ -8,7 +8,7 @@ import {mountLegislation} from './legislation.js';
 import {floorBills,keyVotes,recordCounts,billForItem,waitingNote} from './state-record.js';
 import {openScorecard,fundingParts} from './scorecard.js';
 import {topIssuesCard} from './top-issues.js';
-import {seatChart,corporateStatus,tookShare,TERRITORIES,SEAT_COLORS} from './seats.js';
+import {seatChart,corporateStatus,tookShare,TERRITORIES,SEAT_COLORS,senateMap,houseMap,METROS,STATE_NAMES} from './seats.js';
 import {compassOf,compassSvg,compassWord,signedLean} from './compass.js';
 import {KV_MIN,leanOfVote,whyNotMarked,sideTaken,keyVoteRows,keyVoteScore,positionByCategory,poolIdeo} from './lean.js';
 import {MIN_CHECKS,MIN_PVP_ACTIONS,ETHICS_COST,CASE_KIND,CASE_AGE,INDEX_COST,LATE_DAYS,WEIGHT,ACTION_TYPES,letter,gradeMark,gradeKey,markKey,GRADE_COLOR,GRADE_SCALE,pct1,ix1,num1,billKey,matchScore,promiseScore,promiseStatus,PROMISE_WEIGHT,moneyRatio,GAINS_STEPS,ACCESS_STEPS,BILL_GROUPS,BILL_STATUS,HOLDINGS,CORP_COMPROMISED,INSIDER,DODGER} from './grades.js';
@@ -879,7 +879,9 @@ function chamberChoices(){const all=ALL.concat(BASIC_LIST);return [['','All',all
 // corporate:pacs: every member read from the FEC's bulk files); for a member it doesn't cover, from their profile (the
 // reviewed PAC lines, and for a tracker its Tracking Lobby Money box), else not read yet.
 const SEAT_BY=[['corporate','Corporate PACs'],...LOBBIES.map(t=>[t.key,t.name])];
-let seatBy='corporate';
+// seatView: 'chart' (seating charts) or 'map'; seatZoom: the House map's zoom (a state, or a city in METROS); SEAT_GEO: the
+// state and district shapes, fetched the first time someone picks Map (553 KB, so not on every home page load).
+let seatBy='corporate',seatView='chart',seatZoom='',SEAT_GEO=null;
 function corporateOf(m){
   const e=window.CORP_PACS?.people?.[m.id];if(e)return corporateStatus(e);
   const s=byId[m.id];if(!s?.pac?.rows)return 'waiting';
@@ -924,6 +926,17 @@ function seatCharts(by){
   const said=cp&&t&&bulkUnread(cp,by)?`${counted}, this cycle. The FEC's files on hand were read before Big Pharma and Health Insurers + PBMs became two trackers (Nov. 18, 2026), so only the full profiles are colored until the next npm run corporate:pacs`
     :cp?`${counted}, ${cyc}, from the FEC${thru}${t&&t.routed.length&&!cp.routed?.[by]?`. The gifts ${routedBy(t)} passed on aren't all counted yet (they need the FEC key in .dev.vars, and a run that reads every one of them)`:''}`
     :`${counted}, this cycle. The FEC's files haven't been read yet (npm run corporate:pacs), so only the full profiles are colored`;
+  if(seatView==='map'){
+    if(!SEAT_GEO){Promise.all(['/us-states.json','/us-districts.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json();}))).then(([g,d])=>{SEAT_GEO={g,d};},()=>{SEAT_GEO={failed:true};}).then(()=>{const b=document.getElementById('seats-body');if(b)b.innerHTML=seatCharts(seatBy);});return '<p class="seats-note">Loading the maps…</p>';}
+    if(SEAT_GEO.failed)return '<p class="seats-note">The maps didn\'t load. The seating charts (Seats) show the same seats.</p>';
+    // Who holds each district: house-seats.json from Jan. 3, 2027; without it, the members sitting now.
+    const distSeats=houseSeats()||Object.fromEntries(house.map(m=>[`${m.state}-${Number(m.district)||0}`,{id:m.id}]));
+    const [hc,sc]=[charts.find(x=>x.label==='House'),charts.find(x=>x.label==='Senate')];
+    const zoomSel=`<label class="seats-zoom"><span class="sr-only">Zoom to a state</span><select id="seats-zoom"><option value="">All states</option><optgroup label="Cities">${Object.entries(METROS).map(([k,[n]])=>`<option value="${k}"${k===seatZoom?' selected':''}>${n}</option>`).join('')}</optgroup><optgroup label="States">${Object.keys(SEAT_GEO.d.districts).map(k=>k.split('-')[0]).filter((v,i,a)=>a.indexOf(v)===i).filter(st=>Object.keys(SEAT_GEO.d.districts).filter(k=>k.startsWith(st+'-')).length>1).sort().map(st=>`<option value="${st}"${st===seatZoom?' selected':''}>${esc(STATE_NAMES[st]||st)}</option>`).join('')}</optgroup></select></label>`;
+    const fig=(x,map,extra='')=>`<figure><figcaption><span>${x.label}${tookShare(x.counts)?` <span class="seats-share">(${tookShare(x.counts)})</span>`:''}</span>${extra}</figcaption>${map}<div class="seats-party">${x.parties.map(([p,n])=>`${party[p]} ${n}`).join(' · ')}</div><div class="seats-legend">${legend(x.counts).replace('seats-dot seats-pending','seats-dot seats-hatch')}</div></figure>`;
+    return `<div class="seats-maps">${hc?fig(hc,houseMap(SEAT_GEO.d,SEAT_GEO.g,house,distSeats,{statusOf,says,zoom:seatZoom}),zoomSel):''}${sc?fig(sc,senateMap(SEAT_GEO.g,senate,{statusOf,says})):''}</div>
+    <p class="seats-note">${dot('took')}Took ${esc(what)} · ${dot('none')}None${any?` · ${dot('waiting')}Not read yet`:''}${anyPending?` · <i class="seats-dot seats-hatch"></i>Not called yet (a recount, a runoff or a count still going)`:''}. ${esc(said)}. Senate: each state is split down its middle into its two seats, the Democrat or independent on the left as in the seating chart; the small Northeastern states are repeated as boxes on the right. House: every district as drawn for the 2026 elections; pick a state to zoom in on small districts. Each seat opens its member's profile. Map: US Census Bureau boundaries.</p>`;
+  }
   return `<div class="seats-charts">${charts.map(x=>`<figure><figcaption>${x.label}${tookShare(x.counts)?` <span class="seats-share" title="Of the members read, the share who ${esc(says.took)}">(${tookShare(x.counts)})</span>`:''}</figcaption>${x.svg}<div class="seats-party">${x.parties.map(([p,n])=>`${party[p]} ${n}`).join(' · ')}</div><div class="seats-legend">${legend(x.counts)}</div>
       <p class="sr-only">${x.label}: ${tookShare(x.counts)?`${tookShare(x.counts)} took ${what}; `:''}${x.counts.took} took ${what}, ${x.counts.none} took none, ${x.counts.waiting} not read yet, ${x.counts.pending?`${x.counts.pending} seats not called yet, `:''}${x.counts.lost?`${x.counts.lost} still held by members who lost in 2026, `:''}${x.counts.vacant} vacant seats.</p></figure>`).join('')}</div>
     <p class="seats-note">${dot('took')}Took ${esc(what)} · ${dot('none')}None${any?` · ${dot('waiting')}Not read yet`:''}${anyVacant?` · <i class="seats-dot seats-vacant"></i>Vacant seat`:''}${anyPending?` · <i class="seats-dot seats-pending"></i>Not called yet (a recount, a runoff or a count still going)`:''}${anyLost?` · <i class="seats-dot seats-lost"></i>Still held by a member who lost in 2026, until they leave office (taken off this site, so not read)`:''}. ${esc(said)}.${next?' Each chamber as it sits from Jan. 3, 2027: the newly elected in their seats, the members leaving then left out.':''} Democrats on the left, Republicans on the right; each dot opens their profile.</p>`;
@@ -931,9 +944,12 @@ function seatCharts(by){
 function seatsBlock(){
   if(!SENATE.length&&!HOUSE.length)return '';
   return `<section class="seats" aria-labelledby="seats-h"><div class="seats-head"><div class="page-eyebrow" id="seats-h">WHO TAKES MONEY FROM</div>
-    <label class="seats-filter"><span class="sr-only">Whose money</span><select id="seats-by">${SEAT_BY.map(([k,n])=>`<option value="${k}"${k===seatBy?' selected':''}>${esc(n)}</option>`).join('')}</select></label></div>
+    <label class="seats-filter"><span class="sr-only">Whose money</span><select id="seats-by">${SEAT_BY.map(([k,n])=>`<option value="${k}"${k===seatBy?' selected':''}>${esc(n)}</option>`).join('')}</select></label><div class="cg-seg seats-viewseg" role="group" aria-label="Show as"><button type="button" data-seats-view="chart" aria-pressed="${seatView==='chart'}">Seats</button><button type="button" data-seats-view="map" aria-pressed="${seatView==='map'}">Map</button></div></div>
     <div id="seats-body" aria-live="polite">${seatCharts(seatBy)}</div></section>`;
 }
+// The Seats | Map switch, and the House map's zoom.
+document.addEventListener('click',e=>{const b=e.target.closest?.('[data-seats-view]');if(!b)return;seatView=b.dataset.seatsView;document.querySelectorAll('[data-seats-view]').forEach(x=>x.setAttribute('aria-pressed',x===b));const c=document.getElementById('seats-body');if(c)c.innerHTML=seatCharts(seatBy);});
+document.addEventListener('change',e=>{if(e.target?.id!=='seats-zoom')return;seatZoom=e.target.value;const b=document.getElementById('seats-body');if(b)b.innerHTML=seatCharts(seatBy);});
 document.addEventListener('change',e=>{if(e.target?.id!=='seats-by')return;seatBy=e.target.value;const b=document.getElementById('seats-body');if(b)b.innerHTML=seatCharts(seatBy);});
 
 function renderHome(){

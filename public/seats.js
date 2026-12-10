@@ -81,3 +81,66 @@ export function tookShare(c){
   const p=c.took/read*100,pct=c.took>0&&p<0.5?'<1%':Math.round(p)+'%';
   return c.waiting?`${pct} of ${read} read`:pct;
 }
+
+// ---------- Map view (since Dec. 10, 2026) ----------
+// The same seats on maps: the Senate on the state map (public/us-states.json), each state split down its middle into its
+// two seats, and the House on the district map (public/us-districts.json, the Census Bureau's lines for the 2026
+// elections). Both are Albers USA, 975x610. Small Northeastern states get a pair of boxes in the Atlantic, so each seat is big enough to click.
+// The bounding box and area centroid of an SVG path of M/L/Z commands (absolute, as the shape files are drawn).
+export function shapeStats(d){
+  let x0=Infinity,y0=Infinity,x1=-Infinity,y1=-Infinity,A=0,CX=0,CY=0;
+  for(const ring of String(d).split('M').filter(Boolean)){
+    const pts=ring.replace(/Z/g,'').split('L').map(p=>p.split(',').map(Number));
+    let a=0,cx=0,cy=0;
+    for(let i=0;i<pts.length;i++){const [xa,ya]=pts[i],[xb,yb]=pts[(i+1)%pts.length],c=xa*yb-xb*ya;a+=c;cx+=(xa+xb)*c;cy+=(ya+yb)*c;
+      if(xa<x0)x0=xa;if(xa>x1)x1=xa;if(ya<y0)y0=ya;if(ya>y1)y1=ya;}
+    A+=a/2;CX+=cx/6;CY+=cy/6;
+  }
+  return {x0,y0,x1,y1,cx:A?CX/A:(x0+x1)/2,cy:A?CY/A:(y0+y1)/2};
+}
+const SIDE={D:0,I:1,R:2};
+export const STATE_NAMES={AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming'};
+export const SMALL_STATES=['VT','NH','MA','RI','CT','NJ','DE','MD'];
+const PEND_FILL='url(#seat-pend)';
+const defs=`<defs><pattern id="seat-pend" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#2a303a"/><line x1="0" y1="0" x2="0" y2="5" stroke="#c9d1dc" stroke-width="1.6"/></pattern></defs>`;
+function seatShape(m,statusOf,say,shape,where){
+  if(!m)return `<g class="seat-vacant">${shape('none','#8b95a5')}<title>${esc(where)}: vacant seat</title></g>`;
+  if(m.pending)return `<g>${shape(PEND_FILL)}<title>${esc(where)}: not called yet (${esc(String(m.why||'').replace(/^Not called yet:?\s*/i,''))})</title></g>`;
+  const st=statusOf(m);
+  return `<a href="#${esc(m.id)}">${shape(SEAT_COLORS[st])}<title>${esc(m.name)} (${esc(m.party)}-${esc(where)})${m.newly?', newly elected':''}: ${say[st]}</title></a>`;
+}
+// The Senate map. list: the senators; each state's two seats, Democrats on the left half as in the seating chart.
+export function senateMap(geo,list,{statusOf,says=SAYS}){
+  const say={...SAYS,...says},by={};
+  for(const m of list)(by[m.state]=by[m.state]||[]).push(m);
+  const order=st=>(by[st]||[]).slice().sort((a,b)=>(SIDE[a.party]??1)-(SIDE[b.party]??1)||String(a.name).localeCompare(b.name));
+  let clips='',body='',lines='',boxes='';
+  for(const [st,g] of Object.entries(geo.states)){
+    if(st==='DC'){body+=`<path d="${g.d}" fill="#262b33"><title>District of Columbia: no senators</title></path>`;continue;}
+    const s=shapeStats(g.d),two=order(st);
+    clips+=`<clipPath id="sl-${st}"><rect x="${s.x0-1}" y="${s.y0-1}" width="${(s.cx-s.x0+1).toFixed(1)}" height="${(s.y1-s.y0+2).toFixed(1)}"/></clipPath><clipPath id="sr-${st}"><rect x="${s.cx.toFixed(1)}" y="${s.y0-1}" width="${(s.x1-s.cx+1).toFixed(1)}" height="${(s.y1-s.y0+2).toFixed(1)}"/></clipPath><clipPath id="sa-${st}"><path d="${g.d}"/></clipPath>`;
+    [0,1].forEach(i=>{body+=seatShape(two[i],statusOf,say,(fill,stroke)=>`<path d="${g.d}" clip-path="url(#s${i?'r':'l'}-${st})" fill="${fill}"${stroke?` stroke="${stroke}" stroke-width="1"`:''}/>`,st);});
+    lines+=`<line x1="${s.cx.toFixed(1)}" y1="${s.y0}" x2="${s.cx.toFixed(1)}" y2="${s.y1}" clip-path="url(#sa-${st})"/>`;
+  }
+  // Boxes for the small states, two seats side by side.
+  SMALL_STATES.forEach((st,i)=>{const y=292+i*29,two=order(st);
+    boxes+=`<text x="903" y="${y+16}" class="seat-box-lab">${st}</text>`+[0,1].map(k=>seatShape(two[k],statusOf,say,(fill,stroke)=>`<rect x="${928+k*24}" y="${y}" width="22" height="22" rx="3" fill="${fill}"${stroke?` stroke="${stroke}"`:''}/>`,st)).join('');});
+  const outlines=Object.values(geo.states).map(g=>g.d).join('');
+  return `<svg class="seats-map" viewBox="0 0 975 610" role="group" aria-label="Senate map">${defs}<defs>${clips}</defs>${body}<g class="seat-mid">${lines}</g><path class="seat-borders" d="${outlines}"/>${boxes}</svg>`;
+}
+// The House map: every district, colored by its member. seats: house-seats.json's seats ({"NY-10": {id, pending}}).
+export const METROS={'nyc':['New York City area',['NY-3','NY-4','NY-5','NY-6','NY-7','NY-8','NY-9','NY-10','NY-11','NY-12','NY-13','NY-14','NY-15','NY-16','NJ-8','NJ-9','NJ-10','NJ-11']],
+  'la':['Los Angeles area',['CA-23','CA-26','CA-27','CA-28','CA-29','CA-30','CA-31','CA-32','CA-34','CA-35','CA-36','CA-37','CA-38','CA-39','CA-40','CA-41','CA-42','CA-43','CA-44','CA-45','CA-46','CA-47']],
+  'chi':['Chicago area',['IL-1','IL-2','IL-3','IL-4','IL-5','IL-6','IL-7','IL-8','IL-9','IL-10','IL-11','IL-14']]};
+export function houseMap(dist,geo,list,seats,{statusOf,says=SAYS,zoom=null}){
+  const say={...SAYS,...says},byId=new Map(list.map(m=>[m.id,m]));
+  const box=ds=>ds.map(d=>shapeStats(d)).reduce((a,b)=>({x0:Math.min(a.x0,b.x0),y0:Math.min(a.y0,b.y0),x1:Math.max(a.x1,b.x1),y1:Math.max(a.y1,b.y1)}));
+  const inZoom=k=>!zoom||(METROS[zoom]?METROS[zoom][1].includes(k):k.startsWith(zoom+'-'));
+  const body=Object.entries(dist.districts).map(([k,g])=>{const x=seats[k]||{},where=k.replace(/-0$/,' at large');
+    const m=x.pending?{pending:true,why:x.pending}:byId.get(x.id)||(x.id?{id:x.id,name:x.name,party:x.party,state:k}:null);
+    return seatShape(m,statusOf,say,(fill,stroke)=>`<path d="${g.d}" fill="${fill}"${stroke?` stroke="${stroke}"`:''} vector-effect="non-scaling-stroke"/>`,where).replace(/^<(a|g)/,`<$1${inZoom(k)?'':' class="seat-dim"'}`);}).join('');
+  const outlines=Object.values(geo.states).map(g=>g.d).join('');
+  let vb='0 0 975 610';
+  if(zoom&&(geo.states[zoom]||METROS[zoom])){const s=METROS[zoom]?box(METROS[zoom][1].map(k=>dist.districts[k].d)):shapeStats(geo.states[zoom].d),p=Math.max(s.x1-s.x0,s.y1-s.y0)*.08;vb=`${(s.x0-p).toFixed(1)} ${(s.y0-p).toFixed(1)} ${(s.x1-s.x0+2*p).toFixed(1)} ${(s.y1-s.y0+2*p).toFixed(1)}`;}
+  return `<svg class="seats-map seats-house-map" viewBox="${vb}" role="group" aria-label="House map">${defs}<g class="seat-dists">${body}</g><path class="seat-borders" d="${outlines}" vector-effect="non-scaling-stroke"/></svg>`;
+}
