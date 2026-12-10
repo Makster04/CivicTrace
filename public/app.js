@@ -884,14 +884,17 @@ const SEAT_BY=[['corporate','Corporate PACs'],...LOBBIES.map(t=>[t.key,t.name])]
 let seatBy='corporate',seatView='chart',seatZoom='',SEAT_GEO=null,seatShade='took';
 // How much a member took (dollars), from the FEC bulk files (public/corporate-pacs.json); null when not on file there.
 function seatAmount(m,by){
-  const cp=window.CORP_PACS;if(!cp?.people?.[m.id])return null;
+  const cp=window.CORP_PACS;if(!cp?.people?.[m.id]||noChecksAtAll(cp,m.id))return null;
   if(by==='corporate')return Number(cp.people[m.id][0])||0;
   if(bulkUnread(cp,by))return null;
   const e=cp.trackers[by]?.[m.id];if(!e)return 0;
   return Number(e[0]||0)+(routedFromPayments(cp)?Number(e[2]||0):0)+Number(e[3]||0);
 }
+// Read, but not one PAC check of any kind under their candidate IDs this cycle (no "kinds" line): the ID on file may be
+// an old one (Kathy Castor's was, until Dec. 10, 2026), so it's not read yet rather than none. Unknown is not none.
+const noChecksAtAll=(cp,id)=>!!cp?.people?.[id]&&!!cp.kinds&&!cp.kinds[id];
 function corporateOf(m){
-  const e=window.CORP_PACS?.people?.[m.id];if(e)return corporateStatus(e);
+  const e=window.CORP_PACS?.people?.[m.id];if(e)return noChecksAtAll(window.CORP_PACS,m.id)?'waiting':corporateStatus(e);
   const s=byId[m.id];if(!s?.pac?.rows)return 'waiting';
   return s.pac.rows.some(([i,amt])=>amt>0&&pacTypeOf(DATA,i)?.kind==='corporate')?'took':'none';
 }
@@ -900,6 +903,7 @@ function seatStatus(m,by){
   if(by==='corporate')return corporateOf(m);
   const cp=window.CORP_PACS;
   // (a tracker the bulk file can't answer for yet, bulkUnread, goes by the profiles until the next run)
+  if(noChecksAtAll(cp,m.id))return 'waiting';
   if(cp?.people?.[m.id]&&!bulkUnread(cp,by)){const e=cp.trackers[by][m.id];return e&&(Number(e[0])>0||routedFromPayments(cp)&&Number(e[2]||0)>0||Number(e[3]||0)>0)?'took':'none';}
   const s=byId[m.id];if(!s||s.basic||s.office)return 'waiting';
   if(!seatLookouts.has(s.id))seatLookouts.set(s.id,Object.fromEntries(lookouts(lookoutInputs(s,null,'this')).map(x=>[x.key,x.status])));

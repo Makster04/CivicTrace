@@ -83,3 +83,14 @@ test('hover card: name, party letter and the amount; not read is not $0',async()
   const svg=houseMap(dist,geo,[],houseSeats.seats,{statusOf:()=>'none'});
   assert.match(svg,/<g data-tip-name="AK at large" data-tip-party="" data-tip-amt="Not called yet">/);
 });
+
+test('seats: read, but no PAC check of any kind under their IDs, is not read yet, not none',async()=>{
+  const fs=await import('node:fs');
+  const app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
+  assert.match(app,/const noChecksAtAll=\(cp,id\)=>!!cp\?\.people\?\.\[id\]&&!!cp\.kinds&&!cp\.kinds\[id\];/);
+  assert.match(app,/return noChecksAtAll\(window\.CORP_PACS,m\.id\)\?'waiting':corporateStatus\(e\)/);
+  assert.match(app,/if\(noChecksAtAll\(cp,m\.id\)\)return 'waiting';/);
+  assert.match(app,/if\(!cp\?\.people\?\.\[m\.id\]\|\|noChecksAtAll\(cp,m\.id\)\)return null;/);
+  const cp=JSON.parse(fs.readFileSync(new URL('../public/corporate-pacs.json',import.meta.url),'utf8'));
+  if(cp.people.castor&&!cp.kinds.castor)assert.deepEqual(cp.people.castor,[0,0],'until the next run, Castor reads as no checks at all');
+});
