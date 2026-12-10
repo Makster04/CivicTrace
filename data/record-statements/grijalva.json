@@ -2,12 +2,24 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "grijalva",
  "name": "Adelita S. Grijalva",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 22,
-  "sentences": 77
+  "speeches": 23,
+  "sentences": 80
  },
  "statements": [
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "title": "SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6395-3.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in strong opposition to BAAJA, H.R. 2347, and urge my colleagues to vote ``no.'' This bill represents the same blatant disregard for Tribal sovereignty, the same weakened protections for clean air and water, and the same corporate giveaways that put profits ahead of our public lands and the health of our people.",
+    "BAAJA risks allowing Trump to expand ICE detention centers and to proliferate our communities with mega-data centers.",
+    "Mr. Speaker, I urge my colleagues to oppose BAAJA."
+   ]
+  },
   {
    "date": "2026-09-16",
    "source": "floor",

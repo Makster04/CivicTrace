@@ -2,12 +2,27 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "ddavis",
  "name": "Danny K. Davis",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 26,
-  "sentences": 149
+  "speeches": 27,
+  "sentences": 155
  },
  "statements": [
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: RECRUITING FAMILIES USING DATA ACT OF 2025",
+   "title": "RECRUITING FAMILIES USING DATA ACT OF 2025",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/html/CREC-2026-12-02-pt1-PgH6493.htm",
+   "sentences": [
+    "Federal investments in education, home visiting, childcare, healthcare second chances, and foster care prevention services have all made a difference, but there are still situations where the only safe alternative is to temporarily place a child in foster care.",
+    "The chronic shortage of appropriate foster parents has been used as a justification to place children in institutions and even temporarily house them in motels or have them sleep in caseworkers' offices.",
+    "This bill would require States to do better, not just to find foster parents but to make sure that they can find the right foster parents for each child's needs.",
+    "When my former colleague Dan Kildee first worked with Senator Grassley to craft this bill, fewer than 20 States had an effective plan to recruit and retain quality foster parents, and no State was doing all it should have been doing to make sure that children were placed with family members whenever possible.",
+    "It includes a requirement that States consult with the real experts, current and former foster parents and children, on what foster families need, which would make it even more effective over time.",
+    "Mr. Speaker, I rise in support of S. 162, the Recruiting Families Using Data Act of 2025."
+   ]
+  },
   {
    "date": "2026-07-23",
    "source": "floor",

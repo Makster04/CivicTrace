@@ -2,12 +2,41 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "coons",
  "name": "Christopher A. Coons",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 41,
-  "sentences": 312
+  "speeches": 43,
+  "sentences": 323
  },
  "statements": [
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: WELCOMING THE GUEST CHAPLAIN",
+   "title": "WELCOMING THE GUEST CHAPLAIN",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgS6029-5.htm",
+   "sentences": [
+    "And I will remind you, at the time in my home State there were many enslaved people.",
+    "And so the Reverend Dr. Whitaker, his first lady, and all of his congregation, thank you for blessing us with the prayer this morning and for the blessed assurance that if we would conduct ourselves in humility and faith, we can yet have hope that we will find a path forward for this Senate. ____________________"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Ukraine (Executive Session)",
+   "title": "Ukraine (Executive Session)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgS6030-4.htm",
+   "sentences": [
+    "But I ask the indulgence to speak for a moment on a subject that should unite and does unite Democrats and Republicans in this Chamber, and should unite but does not unite this Congress and our President, and that is the defense of Ukraine.",
+    "I have traveled to Ukraine several times.",
+    "I have seen clearly how the Ukrainian people are on the frontlines of freedom fighting Russian aggression, and I bluntly think it is appalling that we are failing to stand for their defense, failing to provide them with the munitions paid for by Europeans that can and should protect them from nightly Russian attacks, failing to provide reliable intelligence in particular through the Starshield system, and failing to embrace our commitments to our European allies.",
+    "Now, I know there is a whole series of senior Republican Senators who, like me, have worn Ukrainian American flags every day, who have traveled deep into Ukraine recently, who speak privately and publicly about the urgency of this moment.",
+    "But frankly, we also must be on the right side of history and defend Ukraine.",
+    "They have stepped forward and spent tens of billions of dollars on Ukraine's defense by purchasing munitions made by American companies.",
+    "But encouraging Putin and his murderous armed forces, who have kidnapped 35,000 Ukrainian children, who nightly pummel civilian targets in Kyiv, is a horror and is causing a loss of American credibility around the world.",
+    "Ukraine is defending its freedom.",
+    "I intend to continue to fight for this purpose and I hope others in this Congress, both Democrat and Republican, will join me in this urgent and righteous cause."
+   ]
+  },
   {
    "date": "2026-09-30",
    "source": "floor",

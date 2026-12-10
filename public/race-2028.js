@@ -28,7 +28,9 @@ function photo(p,k,linked){
 function head(p,k,ids){
   const linked=!!(p.id&&ids.has(p.id));
   const tag=linked?`<a class="r28-open" href="#${esc(p.id)}">Profile →</a>`:`<span class="r28-wait" title="This person's records haven't been read yet. Unknown, not a clean record.">Waiting</span>`;
-  return `${photo(p,k,linked)}<div class="r28-b"><div class="r28-nm"><h4>${esc(p.name)}</h4>${tag}</div>${p.role?`<div class="r28-role">${esc(p.role)}</div>`:''}`;
+  // A name with a profile page on the site gets a dotted gray underline and links to it; a name without one has no line.
+  const nm=linked?`<a class="r28-pl" href="#${esc(p.id)}">${esc(p.name)}</a>`:esc(p.name);
+  return `${photo(p,k,linked)}<div class="r28-b"><div class="r28-nm"><h4>${nm}</h4>${tag}</div>${p.role?`<div class="r28-role">${esc(p.role)}</div>`:''}`;
 }
 const src=(p)=>`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.source)}</a>`;
 const filedCard=(p,k,ids,d)=>`<article class="r28-card">${head(p,k,ids)}

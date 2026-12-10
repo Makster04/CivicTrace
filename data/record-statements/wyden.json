@@ -2,12 +2,27 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "wyden",
  "name": "Ron Wyden",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 82,
-  "sentences": 866
+  "speeches": 83,
+  "sentences": 872
  },
  "statements": [
+  {
+   "date": "2026-12-03",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR CONGRESSIONAL DISAPPROVAL UNDER CHAPTER 8 OF TITLE 5, UNITED STATES CODE, OF THE RULE SUBMITTED BY THE ENVIRONMENTAL PROTECTION AGENCY RELATING TO \"CA",
+   "title": "PROVIDING FOR CONGRESSIONAL DISAPPROVAL UNDER CHAPTER 8 OF TITLE 5, UNITED STATES CODE, OF THE RULE SUBMITTED BY THE ENVIRONMENTAL PROTECTION AGENCY RELATING TO \"CALIFORNIA STATE NONROAD ENGINE...",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-03/html/CREC-2026-12-03-pt1-PgS5940.htm",
+   "sentences": [
+    "This would prevent China from undermining American export controls by renting access to our most advanced semiconductors.",
+    "I will remind my colleagues that a March 2026 FISA Court ruling found serious violations affecting the rights of the American people.",
+    "For example, I will be pushing for Congress to pass my bipartisan Remote Access Security Act.",
+    "Mr. President, I will not object at this time.",
+    "Mr. President, I will be brief.",
+    "We are going to miss her, and I am sure I will call her in Wyoming when it really gets tough and on the line."
+   ]
+  },
   {
    "date": "2026-11-20",
    "source": "floor",

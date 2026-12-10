@@ -2,12 +2,32 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "whitehouse",
  "name": "Sheldon Whitehouse",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 84,
-  "sentences": 1637
+  "speeches": 86,
+  "sentences": 1639
  },
  "statements": [
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR CONGRESSIONAL DISAPPROVAL UNDER CHAPTER 8 OF TITLE 5, UNITED STATES CODE, OF THE RULE SUBMITTED BY THE ENVIRONMENTAL PROTECTION AGENCY RELATING TO \"CA",
+   "title": "PROVIDING FOR CONGRESSIONAL DISAPPROVAL UNDER CHAPTER 8 OF TITLE 5, UNITED STATES CODE, OF THE RULE SUBMITTED BY THE ENVIRONMENTAL PROTECTION AGENCY RELATING TO \"CALIFORNIA STATE NONROAD ENGINE...",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/html/CREC-2026-12-02-pt1-PgS5908.htm",
+   "sentences": [
+    "So I think Senator Padilla was right about this, and I urge that we support his position."
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Congressional Review Act (Executive Calendar)",
+   "title": "Congressional Review Act (Executive Calendar)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgS5871-3.htm",
+   "sentences": [
+    "We have already seen international student enrollment drop 15 percent because of this dumb and hurtful regulation."
+   ]
+  },
   {
    "date": "2026-11-20",
    "source": "floor",

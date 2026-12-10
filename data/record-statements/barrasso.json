@@ -2,12 +2,50 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "barrasso",
  "name": "John Barrasso",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 224,
-  "sentences": 2106
+  "speeches": 227,
+  "sentences": 2117
  },
  "statements": [
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: ULYSSES S. GRANT POST OFFICE BUILDING",
+   "title": "ULYSSES S. GRANT POST OFFICE BUILDING",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgS6052-17.htm",
+   "sentences": [
+    "Mr. President, I ask unanimous consent that the previous order with respect to the West nomination be modified so that the confirmation occur at a time to be determined by the majority leader in consultation with the Democratic leader notwithstanding rule XXII.",
+    "So tonight, I am moving my legislation and want it understood that I will keep working with Senator Wyden until his bill overcomes opposition and also becomes law.",
+    "Senator Wyden has been consistently productive on the Owyhee bill, and we are going to make this the law of the land.",
+    "It is easy, it is a simple request, and I am going to ask my Senate colleagues once again to pass this important legislation."
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: CHINA",
+   "title": "CHINA",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-03/html/CREC-2026-12-03-pt1-PgS5934.htm",
+   "sentences": [
+    "To the Chinese Communist Party?",
+    "China openly conspires with Russia, with Iran, and with North Korea.",
+    "Russia is already using Chinese drone technology against Ukraine.",
+    "Russia is sharing that technology and experience with North Korea.",
+    "Additionally, the administration pledged to me that they are going to confront China for manipulating markets with regard to soda ash, and I am going to fight to turn those commitments into results for the people of Wyoming.",
+    "America will enforce our trade laws, we will defend our innovations, and we will protect our American workers."
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR CONGRESSIONAL DISAPPROVAL UNDER CHAPTER 8 OF TITLE 5, UNITED STATES CODE, OF THE RULE SUBMITTED BY THE ENVIRONMENTAL PROTECTION AGENCY RELATING TO \"CA",
+   "title": "PROVIDING FOR CONGRESSIONAL DISAPPROVAL UNDER CHAPTER 8 OF TITLE 5, UNITED STATES CODE, OF THE RULE SUBMITTED BY THE ENVIRONMENTAL PROTECTION AGENCY RELATING TO \"CALIFORNIA STATE NONROAD ENGINE...",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/html/CREC-2026-12-02-pt1-PgS5908.htm",
+   "sentences": [
+    "All Senate Republicans previously supported disapproving of three waivers that underpinned California's electric vehicle mandate."
+   ]
+  },
   {
    "date": "2026-11-19",
    "source": "floor",

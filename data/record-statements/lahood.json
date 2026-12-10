@@ -2,12 +2,40 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "lahood",
  "name": "Darin LaHood",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 14,
-  "sentences": 63
+  "speeches": 16,
+  "sentences": 73
  },
  "statements": [
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: ROUTE 66 NATIONAL HISTORIC TRAIL DESIGNATION ACT",
+   "title": "ROUTE 66 NATIONAL HISTORIC TRAIL DESIGNATION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6587.htm",
+   "sentences": [
+    "Madam Speaker, I rise in strong support of S. 2887, the Route 66 National Historic Trail Designation Act.",
+    "Again, I thank Chairman Westerman and my Senate colleagues for championing this legislation, and I urge my colleagues in the House to support this bill and send it to President Trump's desk."
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: RECRUITING FAMILIES USING DATA ACT OF 2025",
+   "title": "RECRUITING FAMILIES USING DATA ACT OF 2025",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/html/CREC-2026-12-02-pt1-PgH6493.htm",
+   "sentences": [
+    "As chairman of the Work and Welfare Subcommittee, I am proud of our bipartisan work this Congress to strengthen and improve support for children in foster care.",
+    "Every foster youth in America deserves to be placed in a safe, stable, and loving home, but we know States struggle to recruit foster and adoptive parents and families, and there is a shortage of licensed foster homes nationwide.",
+    "Additionally, we know that States face challenges in retaining foster and adoptive parents.",
+    "One estimate finds that 30 to 50 percent of foster parents stopped fostering within a year.",
+    "By passing this bill today and sending it to President Trump's desk, States will be able to receive better data to identify, recruit, and retain foster and adoptive families so that every child can find a forever home.",
+    "States will also annually receive feedback from foster and adoptive families about training and support available to them and the reasons they stopped fostering.",
+    "Mr. Speaker, I rise in support of S. 162, the Recruiting Families Using Data Act of 2025.",
+    "I urge my colleagues to vote ``yes.''"
+   ]
+  },
   {
    "date": "2026-11-18",
    "source": "floor",

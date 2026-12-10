@@ -2,12 +2,110 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "subramanyam",
  "name": "Suhas Subramanyam",
- "built": "2026-12-02",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 95,
-  "sentences": 359
+  "speeches": 104,
+  "sentences": 376
  },
  "statements": [
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SORENSEN-ESTRADA POST OFFICE",
+   "title": "SORENSEN-ESTRADA POST OFFICE",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6558-4.htm",
+   "sentences": [
+    "On August 17, 2025, Sergeant Lee Sorenson and Officer Eric Estrada, who both served with the Tremonton-Garland Police Department in Utah made the ultimate sacrifice in the line of duty while answering a call for help.",
+    "Sergeant Sorensen devoted many years to serving his community through law enforcement.",
+    "Officer Eric Estrada dedicated 8 years to law enforcement service.",
+    "In that time, he served with police departments across Utah."
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: GRANTLAND JOHNSON POST OFFICE",
+   "title": "GRANTLAND JOHNSON POST OFFICE",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6559-2.htm",
+   "sentences": [
+    "Mr. Speaker, I encourage my colleagues to join me in honoring Grantland Johnson's life of public service by naming this post office after him, and I urge the passage of H.R. 2488."
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: WALLIE HOWARD JR. POST OFFICE BUILDING",
+   "title": "WALLIE HOWARD JR. POST OFFICE BUILDING",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6559.htm",
+   "sentences": [
+    "I urge the passage of H.R. 6099."
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: DETECTIVE LUIS G. ALVAREZ POST OFFICE",
+   "title": "DETECTIVE LUIS G. ALVAREZ POST OFFICE",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6560.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today in support of H.R. 9026 to designate the post office in Oceanside, New York, as the Detective Luis G. Alvarez Post Office building.",
+    "I urge passage of H.R. 9026 and yield back the balance of my time."
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SPECIALIST JEFFREY L. WHITE, JR. POST OFFICE",
+   "title": "SPECIALIST JEFFREY L. WHITE, JR. POST OFFICE",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6561.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today in support of H.R. 8359 as well to change the address of the Specialist Jeffrey White Post Office building."
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: U.S. REPRESENTATIVE COLLEEN HANABUSA POST OFFICE BUILDING",
+   "title": "U.S. REPRESENTATIVE COLLEEN HANABUSA POST OFFICE BUILDING",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6562.htm",
+   "sentences": [
+    "Mr. Speaker, I urge passage of H.R. 8945 and yield back the balance of my time."
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: ELL THOMAS SIMANTZ POST OFFICE BUILDING",
+   "title": "ELL THOMAS SIMANTZ POST OFFICE BUILDING",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6565.htm",
+   "sentences": [
+    "I also rise today in support of H.R. 8999, to designate a post office in Grand Haven, Michigan, as the Ell Thomas Simantz Post Office Building."
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: AMERICAN PROCUREMENT IMPROVEMENT ACT OF 2026",
+   "title": "AMERICAN PROCUREMENT IMPROVEMENT ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6566-2.htm",
+   "sentences": [
+    "Madam Speaker, I rise in support of the American Procurement Improvement Act."
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR CONSIDERATION OF SENATE AMENDMENT TO H.R. 2347, SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "title": "PROVIDING FOR CONSIDERATION OF SENATE AMENDMENT TO H.R. 2347, SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6379.htm",
+   "sentences": [
+    "I know the costs of unchecked development because my district hosts more data centers than any other part of the country, and my neighbors have felt the pain firsthand: power lines going through properties, higher utility costs, and environmental degradation.",
+    "We were sent here to protect the people, not Big Oil and data center developers.",
+    "Mr. Speaker, I rise today to oppose the BAAJA bill and the underlying rule.",
+    "Local voices will be silenced, and we will be trampling on historic and sacred lands.",
+    "Mr. Speaker, I urge my colleagues to reject this rule."
+   ]
+  },
   {
    "date": "2026-11-30",
    "source": "floor",

@@ -2,12 +2,31 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "moreno",
  "name": "Bernie Moreno",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 30,
-  "sentences": 284
+  "speeches": 31,
+  "sentences": 294
  },
  "statements": [
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EPSTEIN FILES TRANSPARENCY ACT II",
+   "title": "EPSTEIN FILES TRANSPARENCY ACT II",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/html/CREC-2026-12-02-pt1-PgS5902-2.htm",
+   "sentences": [
+    "The idea that rich and powerful men thought they were above the law is grotesque.",
+    "Jeffrey Epstein died before I even thought about running for public office.",
+    "That is question part A. Part B: Jeffrey Epstein personally gave hundreds of thousands of dollars to politicians still serving in this body.",
+    "Will you commit to returning every single dollar from Jeffrey Epstein, from his coconspirators like Reid Hoffman?",
+    "The Democrats had unified control of government many times during the Epstein saga.",
+    "I look forward to working with you to create Epstein 3.0, which is to actually hold people accountable who committed these heinous, heinous crimes.",
+    "But I will ask my Democrat colleagues a very simple question.",
+    "So what I will suggest--I am not going to object.",
+    "I am not going to object to this measure at all.",
+    "What I will put on the record is that what I would like us to do is get to work."
+   ]
+  },
   {
    "date": "2026-11-19",
    "source": "floor",

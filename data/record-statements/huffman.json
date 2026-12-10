@@ -2,12 +2,34 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "huffman",
  "name": "Jared Huffman",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 36,
-  "sentences": 290
+  "speeches": 37,
+  "sentences": 303
  },
  "statements": [
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "title": "SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6395-3.htm",
+   "sentences": [
+    "We absolutely need to modernize our electric grid to accelerate the transmission projects we need to support a clean energy future.",
+    "How will you explain it to communities trying to challenge a data center on nearby public lands, lands that belong to all of us, when you have taken away the pathway to court and to a legal remedy with this bill?",
+    "Section 1204, which modifies the nationwide permits under the Clean Water Act, essentially waives all other environmental protections under other laws, including the Endangered Species Act.",
+    "This bill is full of corrupt giveaways to dirty polluters and AI data centers, right after a wave election where the American people made clear they were fed up with this stuff, fed up with this administration and congressional Republicans ignoring the real affordability crisis and just focusing on special treatment for their industry buddies.",
+    "This bill does real harm to the laws that protect our clean air, clean water, wildlife, and public lands.",
+    "Intertribal organizations including the National Congress of American Indians and the National Association of Tribal Historic Preservation Officers, The Native American Rights Fund, 114 legal scholars, A coalition of scientists, 16 state attorneys general, U.S. Senators, Patagonia, REI, The Outdoor Industry Association, The International Longshore and Warehouse Union, representing over 40,000 workers, and the MAHA Scorecard.",
+    "We want to bring down costs, create good-paying jobs, and protect a liveable climate.",
+    "If a data center is built on nearby public land, Americans could lose access to it for generations.",
+    "Mr. Speaker and colleagues, I rise in strong opposition to H.R. 2347.",
+    "Now, I support responsible permitting reform.",
+    "I don't accept that, and I don't think any of us should accept it.",
+    "I commit to working with all of you on both sides of the aisle on a better deal.",
+    "Mr. Speaker, I urge my colleagues to reject H.R. 2347 and keep working toward what we all want and need: a bipartisan solution that builds things we need faster, without giving away the rights of the people we were elected to serve."
+   ]
+  },
   {
    "date": "2026-09-02",
    "source": "floor",

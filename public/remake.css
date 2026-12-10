@@ -2432,6 +2432,8 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .r28-b { min-width: 0; flex: 1; }
 .r28-nm { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
 .r28-nm h4 { margin: 0; font-size: .95rem; line-height: 1.25; }
+.r28-pl { color: inherit; text-decoration: underline dotted var(--muted); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+.r28-pl:hover { text-decoration-color: currentColor; }
 .r28-role { font-size: .78rem; color: var(--muted); margin-bottom: 3px; }
 .r28-fact { font-size: .85rem; }
 .r28-src, .r28-sub { font-size: .74rem; color: var(--muted); margin-top: 2px; }
@@ -2571,3 +2573,59 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 .mi-src p { margin: 6px 0 0; color: var(--muted); }
 .mi-foot { font-size: .78rem; color: var(--muted); margin-top: 12px; }
 :root[data-theme=light] .mi-w.yes b, :root[data-theme=light] .mi-tally .y b { color: #157a47; } :root[data-theme=light] .mi-w.lean-yes b { color: #3f9a6a; } :root[data-theme=light] .mi-w.no b, :root[data-theme=light] .mi-tally .n b { color: #b8252f; } :root[data-theme=light] .mi-w.lean-no b { color: #d0646c; }
+/* Who takes money from: the Map view (public/seats.js senateMap, houseMap). State borders thicker than the line
+   splitting a state's two Senate seats and the district lines. */
+.seats-viewseg { margin-left: auto; }
+.seats-viewseg button { padding: 6px 14px; font-size: .82rem; }
+.seats-maps { display: flex; gap: 22px; flex-wrap: wrap; margin-top: 12px; align-items: flex-start; }
+.seats-maps figure { margin: 0; flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; align-items: center; }
+.seats-maps figcaption { font: 700 13px ui-monospace, Menlo, Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); margin-bottom: 6px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; justify-content: center; }
+.seats-map { display: block; width: 100%; height: auto; }
+.seats-map .seat-dists path { stroke: var(--bg, #15181d); stroke-width: .5; }
+.seats-map .seat-borders { fill: none; stroke: var(--bg, #15181d); stroke-width: 2.2; pointer-events: none; }
+.seats-map .seat-mid line { stroke: var(--bg, #15181d); stroke-width: 1; pointer-events: none; }
+.seats-map a path, .seats-map a rect { cursor: pointer; }
+.seats-map a:hover path, .seats-map a:hover rect { fill-opacity: .75; }
+.seats-house-map { aspect-ratio: 975 / 610; }
+.seats-house-map .seat-borders { stroke-width: 1.8; }
+.seats-map .seat-dim { opacity: .3; }
+.seat-box-lab { font: 700 13px ui-monospace, Menlo, Consolas, monospace; fill: var(--ink-2); }
+.seats-zoom select { font: 600 12px ui-monospace, Menlo, Consolas, monospace; color: var(--ink); background: var(--bg-2, #1d2128); border: 1px solid var(--line-2); border-radius: 8px; padding: 3px 8px; min-height: 30px; text-transform: none; letter-spacing: 0; }
+.seats-hatch { background: repeating-linear-gradient(45deg, #2a303a 0 2px, #c9d1dc 2px 3.4px); }
+/* Who takes money from: the How much shades and their scale (public/seats.js amountBar). */
+.seats-shadeseg { margin-left: 0; }
+.seats-row { display: flex; gap: 18px; align-items: flex-start; }
+.seats-row > .seats-charts, .seats-row > .seats-maps { flex: 1; min-width: 0; }
+.seats-scale { flex: none; margin-top: 34px; position: sticky; top: 80px; font-size: 11px; color: var(--ink-2); }
+.seats-scale-h { font: 700 11px ui-monospace, Menlo, Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; margin: 2px 0; }
+.seats-scale ol { list-style: none; margin: 0; padding: 0; }
+.seats-scale li { display: flex; align-items: center; gap: 6px; line-height: 1; }
+.seats-scale li i { display: block; width: 16px; height: 26px; }
+.seats-scale li:first-child i { border-radius: 4px 4px 0 0; } .seats-scale li:last-child i { border-radius: 0 0 4px 4px; }
+.seats-scale li span { font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (max-width: 640px) {
+  .seats-row { flex-direction: column-reverse; }
+  .seats-scale { position: static; margin-top: 10px; display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: center; gap: 6px; }
+  .seats-scale ol { display: flex; flex-direction: row-reverse; }
+  .seats-scale li { flex-direction: column; gap: 3px; font-size: 10px; }
+  .seats-scale li i { width: 50px; height: 12px; border-radius: 0 !important; }
+}
+.seats-scale .short { display: none; }
+@media (max-width: 640px) {
+  .seats-scale .long, .seats-scale-h { display: none; }
+  .seats-scale .short { display: inline; }
+  .seats-scale::before { content: "Less"; font-size: 11px; order: 3; }
+  .seats-scale::after { content: "More"; font-size: 11px; order: 1; }
+  .seats-scale ol { order: 2; }
+}
+/* None is blank: an empty ring on the seat charts and in the legends; on the maps a district or half-state with only the
+   faintest tint, so its shape still shows against the page. */
+.seats-svg circle[fill="transparent"] { stroke: var(--ink-2); stroke-width: 1; }
+.seats-dot[style*="transparent"] { box-shadow: inset 0 0 0 1.2px var(--ink-2); }
+.seats-map [fill="transparent"] { fill: rgba(255,255,255,.05); }
+:root[data-theme=light] .seats-map [fill="transparent"] { fill: rgba(0,0,0,.04); }
+.seats-map rect[fill="transparent"] { stroke: var(--ink-2); stroke-width: 1; }
+/* The hover card on a seat in Who takes money from (app.js): name (party), the amount below in smaller text. */
+.seats-tip { position: fixed; z-index: 60; pointer-events: none; background: var(--surface, #1d2128); color: var(--ink); border: 1px solid var(--line-2); border-radius: 8px; padding: 7px 10px; box-shadow: 0 6px 18px rgba(0,0,0,.35); max-width: 260px; }
+.seats-tip b { display: block; font-size: 13px; font-weight: 700; line-height: 1.3; }
+.seats-tip span { display: block; font-size: 11.5px; color: var(--ink-2); margin-top: 2px; font-variant-numeric: tabular-nums; }

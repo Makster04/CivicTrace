@@ -2,12 +2,52 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "grassley",
  "name": "Chuck Grassley",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 215,
-  "sentences": 1297
+  "speeches": 218,
+  "sentences": 1310
  },
  "statements": [
+  {
+   "date": "2026-12-03",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: RECRUITING FAMILIES USING DATA ACT",
+   "title": "RECRUITING FAMILIES USING DATA ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-03/html/CREC-2026-12-03-pt1-PgS5931-7.htm",
+   "sentences": [
+    "The bill is meaningful policy that will help improve recruitment and retention of qualified foster and adoptive parents.",
+    "You may not know this, but the United States struggles with recruiting and retaining qualified foster parents.",
+    "Data from the Administration of Children and Families suggests that nationally, there are only 57 licensed foster homes for every 100 children in foster care.",
+    "So it brings the question: How do you take care of the remaining 43 children that are in foster care?",
+    "I first introduced this legislation in the 117th Congress after seeing data suggesting that turnover rates of foster parents was somewhere between 30 to 50 percent.",
+    "This brings me to many experiences I have had during my years in the U.S. Senate following testimony from the kids themselves who are in foster care.",
+    "So following that through, it has led me to a lot of efforts to help kids in foster care.",
+    "Both the children in foster care and the parents that are willing to open their hearts and homes ought to be well supported.",
+    "As we approach the end of the 119th Congress, I will continue to support foster care improvement and modernization efforts spearheaded by our First Lady Melania Trump, and I want to thank her for her work on this issue."
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Government Funding (Executive Session)",
+   "title": "Government Funding (Executive Session)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/html/CREC-2026-12-02-pt1-PgS5899-7.htm",
+   "sentences": [
+    "I am a cosponsor of legislation entitled ``Prevent Government Shutdowns Act.'' That bill happens to be introduced by Senator Lankford, a Republican, and Senator Hassan, a Democrat."
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Afghan Evacuees (Executive Session)",
+   "title": "Afghan Evacuees (Executive Session)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgS5869-7.htm",
+   "sentences": [
+    "Mr. President, since the Biden administration's disastrous withdrawal from Afghanistan, my oversight work has repeatedly raised concerns about inadequate vetting of Afghan evacuees.",
+    "According to the FBI, it vetted Jaan Shah Safi for Operation Allies Welcome in September 2023; the second time, for the National Vetting Center refugee program, in November 2024; and then twice for the U.S. Citizenship and Immigration Services, in 2023 and 2025.",
+    "So now we have additional transparency and know for sure that the vetting that should take place has fallen short."
+   ]
+  },
   {
    "date": "2026-11-20",
    "source": "floor",

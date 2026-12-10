@@ -2,12 +2,24 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "ansari",
  "name": "Yassamin Ansari",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 31,
-  "sentences": 158
+  "speeches": 32,
+  "sentences": 161
  },
  "statements": [
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR CONSIDERATION OF SENATE AMENDMENT TO H.R. 2347, SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "title": "PROVIDING FOR CONSIDERATION OF SENATE AMENDMENT TO H.R. 2347, SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6379.htm",
+   "sentences": [
+    "We must pass legislation that actually lowers energy costs for hardworking Americans without massive giveaways to Big Oil and data center developers.",
+    "If we defeat the Republican previous question, we will finally have the opportunity to vote on a bill that would lower energy costs for millions of Americans, my Heating and Cooling Relief Act.",
+    "I will be a ``no'' on BAAJA, and I urge a strong ``no'' from my colleagues on the previous question."
+   ]
+  },
   {
    "date": "2026-09-02",
    "source": "floor",

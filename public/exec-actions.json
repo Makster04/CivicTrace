@@ -1,0 +1,88 @@
+{
+ "about": "A president's signed and vetoed bills that Working Families First scores (an approved rule: signing counts for the bill's side, a veto for the other), from the bill index (GovInfo, no key). The profile adds them to the record it scores. Written by scripts/exec-actions.mjs every week.",
+ "built": "2026-12-10",
+ "people": {
+  "trump": {
+   "scored": [
+    {
+     "bill": "119-hr-4",
+     "credit": "119-hr-4",
+     "kind": "signed",
+     "date": "2025-07-24",
+     "law": "119-28",
+     "title": "Rescissions Act of 2025",
+     "side": "profit",
+     "src": {
+      "t": "Congress.gov: Rescissions Act of 2025 (Public Law 119-28)",
+      "u": "https://www.congress.gov/bill/119th-congress/house-bill/4"
+     }
+    },
+    {
+     "bill": "119-s-1582",
+     "credit": "119-s-1582",
+     "kind": "signed",
+     "date": "2025-07-18",
+     "law": "119-27",
+     "title": "GENIUS Act",
+     "side": "profit",
+     "src": {
+      "t": "Congress.gov: GENIUS Act (Public Law 119-27)",
+      "u": "https://www.congress.gov/bill/119th-congress/senate-bill/1582"
+     }
+    },
+    {
+     "bill": "119-hr-1",
+     "credit": "119-hr-1",
+     "kind": "signed",
+     "date": "2025-07-04",
+     "law": "119-21",
+     "title": "FEHB Protection Act of 2025",
+     "side": "profit",
+     "src": {
+      "t": "Congress.gov: FEHB Protection Act of 2025 (Public Law 119-21)",
+      "u": "https://www.congress.gov/bill/119th-congress/house-bill/1"
+     }
+    },
+    {
+     "bill": "119-sjres-18",
+     "credit": "119-sjres-18",
+     "kind": "signed",
+     "date": "2025-05-09",
+     "law": "119-10",
+     "title": "A joint resolution disapproving the rule submitted by the Bureau of Consumer Financial Protection relating to \"Overdraft Lending: Very Large Financial Institutions\".",
+     "side": "profit",
+     "src": {
+      "t": "Congress.gov: A joint resolution disapproving the rule submitted by the Bureau of Consumer Financial Protection relating to \"Overdraft Lending: Very Large Financial Institutions\". (Public Law 119-10)",
+      "u": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/18"
+     }
+    },
+    {
+     "bill": "119-sjres-28",
+     "credit": "119-sjres-28",
+     "kind": "signed",
+     "date": "2025-05-09",
+     "law": "119-11",
+     "title": "A joint resolution disapproving the rule submitted by the Bureau of Consumer Financial Protection relating to \"Defining Larger Participants of a Market for General-Use Digital Consumer Payment Applications\".",
+     "side": "profit",
+     "src": {
+      "t": "Congress.gov: A joint resolution disapproving the rule submitted by the Bureau of Consumer Financial Protection relating to \"Defining Larger Participants of a Market for General-Use Digital Consumer Payment Applications\". (Public Law 119-11)",
+      "u": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/28"
+     }
+    },
+    {
+     "bill": "119-hr-1968",
+     "credit": "119-hr-1968",
+     "kind": "signed",
+     "date": "2025-03-15",
+     "law": "119-4",
+     "title": "Full-Year Continuing Appropriations and Extensions Act, 2025",
+     "side": "profit",
+     "src": {
+      "t": "Congress.gov: Full-Year Continuing Appropriations and Extensions Act, 2025 (Public Law 119-4)",
+      "u": "https://www.congress.gov/bill/119th-congress/house-bill/1968"
+     }
+    }
+   ]
+  }
+ }
+}

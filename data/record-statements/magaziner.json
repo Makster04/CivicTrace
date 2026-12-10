@@ -2,12 +2,32 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "magaziner",
  "name": "Seth Magaziner",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 78,
-  "sentences": 260
+  "speeches": 79,
+  "sentences": 271
  },
  "statements": [
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR CONSIDERATION OF H.R. 11142, STOP INSIDER TRADING ACT; PROVIDING FOR CONSIDERATION OF H.R. 3495, DIRECT SELLER AND REAL ESTATE AGENT HARMONIZATION ACT",
+   "title": "PROVIDING FOR CONSIDERATION OF H.R. 11142, STOP INSIDER TRADING ACT; PROVIDING FOR CONSIDERATION OF H.R. 3495, DIRECT SELLER AND REAL ESTATE AGENT HARMONIZATION ACT; PROVIDING FOR CONSIDERATION OF...",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6388.htm",
+   "sentences": [
+    "They want a real ban on Members of Congress trading stocks, and they want a ban on the President from doing the same.",
+    "It is not a coincidence that the cost of healthcare is too high when Members of Congress can get rich trading pharmaceutical stocks.",
+    "It is not a coincidence that the cost of energy is so high when Members of Congress can get rich trading energy stocks.",
+    "The American people understand this, and that is why it is so disappointing that rather than end congressional stock trading once and for all today, which we could do, the Republican majority is advancing this watered-down bill, a bill that would still allow Members of Congress to own individual stocks in tech, pharmaceuticals, energy, and everything else.",
+    "This is a bill that would still allow Members of Congress to sell those stocks at a profit.",
+    "This is a bill that would still allow Members of Congress to buy stocks with reinvested dividend proceeds.",
+    "I understood before the election why our Republican colleagues refused to do anything about the President's stock trading.",
+    "It defies belief that the Republican majority still refuses to address the issue of Presidential stock trading, which should be ended, as well.",
+    "It will, once and for all, put a real ban on congressional stock trading and stock trading by the President and Vice President.",
+    "It would prevent Members of Congress and the President from owning, buying, and selling individual stocks.",
+    "There is still time today to write and pass a new rule to give us an up-or-down vote on a real stock trading ban."
+   ]
+  },
   {
    "date": "2026-11-10",
    "source": "floor",

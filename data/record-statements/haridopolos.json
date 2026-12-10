@@ -2,12 +2,22 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "haridopolos",
  "name": "Mike Haridopolos",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 32,
-  "sentences": 191
+  "speeches": 33,
+  "sentences": 192
  },
  "statements": [
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR CONSIDERATION OF SENATE AMENDMENT TO H.R. 2347, SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "title": "PROVIDING FOR CONSIDERATION OF SENATE AMENDMENT TO H.R. 2347, SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6379.htm",
+   "sentences": [
+    "It makes data centers pay their share of the grid costs they cause so ratepayers aren't left holding the bag."
+   ]
+  },
   {
    "date": "2026-07-14",
    "source": "floor",

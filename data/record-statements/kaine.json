@@ -2,12 +2,40 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "kaine",
  "name": "Tim Kaine",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 85,
-  "sentences": 1112
+  "speeches": 86,
+  "sentences": 1131
  },
  "statements": [
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR CONGRESSIONAL DISAPPROVAL OF THE AGREEMENT FOR CIVILIAN NUCLEAR COOPERATION BETWEEN THE UNITED STATES AND THE KINGDOM OF SAUDI ARABIA PURSUANT TO SECT",
+   "title": "PROVIDING FOR CONGRESSIONAL DISAPPROVAL OF THE AGREEMENT FOR CIVILIAN NUCLEAR COOPERATION BETWEEN THE UNITED STATES AND THE KINGDOM OF SAUDI ARABIA PURSUANT TO SECTION 123 OF THE ATOMIC ENERGY ACT...",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgS6041-3.htm",
+   "sentences": [
+    "In Virginia, we use it for both nuclear power; we also install nuclear actors in carriers and subs.",
+    "So there are peaceful uses of nuclear power.",
+    "But we all know that the reason the United States takes special care in sharing this technology is once a nation has nuclear power, they can divert it into weapons programs that threaten their own safety, the safety of neighbors, and the safety of the world.",
+    "But North Korea was cheating and was conducting nuclear activities with nuclear material at secret and undisclosed sites.",
+    "And so the IAEA realized that the inspection regime that they were using around the world to promote peaceful nuclear power was not sufficient.",
+    "One of the nations that has cheated a lot is Iran.",
+    "President Trump claims he wants to rid Iran of the threat of a nuclear weapon.",
+    "I find that somewhat hard to believe, given that we had a diplomatic deal that did just that under which Iran swore off a nuclear program and agreed to the inspections under the additional protocol and President Trump tore it up.",
+    "But, nevertheless, the President says he doesn't want Iran to have a nuclear weapon.",
+    "And we are having a debate right now in this body about whether we should be at war with Iran or not, but no one in this Chamber wants Iran to have a nuclear weapon.",
+    "And at the end of the day, it is very likely that the issue with Iran, if it is going to be resolved--and I believe it can be--it will be resolved with some kind of a diplomatic deal where Iran will promise, just as they did in 2015, that they will not seek to purchase, acquire, or develop nuclear weapons.",
+    "That deal that President Trump tore up, Iran had agreed to the additional protocol, agreed to inspections not only of disclosed sites but immediate inspections of secret or undisclosed sites if information came to the fore, suggesting that they needed to be investigated.",
+    "Iran and Saudi Arabia are--I am going to be diplomatic--they are adversaries.",
+    "I spent an awful lot of time on issues with Iran.",
+    "I do not believe Iran will ever agree to an inspection regime that is more intrusive, that is more significant, that is more comprehensive than what Saudi Arabia agrees to.",
+    "And so what Saudi Arabia agrees to in this deal, that will set the ceiling for what Iran will agree to as we try to find a peaceful way to end their nuclear ambitions.",
+    "Mr. President, I rise to support the resolution that my colleague from Oregon is presenting today to bring forward before the body a resolution of disapproval with respect to the nuclear deal that the Trump administration has negotiated with Saudi Arabia.",
+    "Let me point out a couple of things that I don't view as negatives but then get to the nub of the reason why I strongly support this resolution.",
+    "I think a number of the Trump administration officials--and I will give particular credit to Secretary of Energy Wright, Chris Wright--you know, have worked hard to find a deal with Saudi Arabia much as we have deals with other nations with respect to the sharing of civilian nuclear technology."
+   ]
+  },
   {
    "date": "2026-11-19",
    "source": "floor",

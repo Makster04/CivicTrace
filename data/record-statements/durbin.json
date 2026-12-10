@@ -2,12 +2,166 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "durbin",
  "name": "Richard J. Durbin",
- "built": "2026-12-02",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 366,
-  "sentences": 3650
+  "speeches": 375,
+  "sentences": 3723
  },
  "statements": [
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Dream Act (Executive Session)",
+   "title": "Dream Act (Executive Session)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgS6033-2.htm",
+   "sentences": [
+    "Madam President, I come to the Senate floor to discuss an issue that is near and dear to my heart--the Dream Act.",
+    "Nowhere is that truth more apparent than the Dreamers.",
+    "Dreamers are American in every sense of the word except for their immigration status.",
+    "But because our immigration laws are as they are, they lack a pathway to citizenship.",
+    "Despite the fear of deportation that they live with every day, Dreamers have achieved incredible things.",
+    "They are honor roll students, star athletes, teachers, doctors, researchers, police officers, EMTs, artists, journalists, parents, and so many other great things.",
+    "As I have shared many times before, my attention was brought to this issue more than 25 years ago by one of these accomplished Dreamers in Chicago.",
+    "But Tereza was undocumented, and her only option to obtain legal status was to leave the United States for a decade--a decade--and then apply to return.",
+    "Because of Tereza Lee's story, I worked with my staffer to introduce the DREAM Act, legislation that would finally create a path to citizenship for Dreamers like her.",
+    "Since introducing that bill, I have come to the floor 154 times to share the stories of Dreamers, showcasing just why this bill needs to be passed and why it has always maintained bipartisan support.",
+    "These Dreamers are telling their own stories, and they are inspiring stories.",
+    "He now serves as a senior project manager in the office of the mayor of Chicago, spearheading community safety efforts for Chicagoans.",
+    "Omar's story tells us what we might lose if we fail to pass the Dream Act.",
+    "Why would we deny hundreds of thousands of Dreamers like him the chance to build families and futures in the only nation they know and love?",
+    "It has been 25 years since I first introduced the DREAM Act--25 years.",
+    "In those 25 years, I have been inspired time and again by the courage and bravery of the Dreamers.",
+    "They have been through so much and continue to live it every day--from the hope that came with the creation of DACA the program to the fear that President Trump is attempting to sow throughout their communities.",
+    "Through it all, Dreamers have asked just one thing of the U.S. Congress: to have a chance to pursue the American dream.",
+    "It has been the honor of my legislative lifetime to fight alongside and on behalf of the Dreamers.",
+    "It is time for Congress to repay Dreamers' belief in America and the promises we have made.",
+    "On the floor of the Senate, I offered the DREAM Act for consideration.",
+    "At the time I was discouraged--heartbroken in a way--because the Galleries were filled with Dreamers who were wearing caps and gowns, just to let the Senators know who were voting on it.",
+    "It was a heartbreaking day, and I left here from the Capitol to go to a church here on Capitol Hill in the basement where the Dreamers had gathered.",
+    "I told the Dreamers then: I am not giving up on you; don't give up on me.",
+    "Now I have got some good news for the Dreamers.",
+    "There are people waiting in the wings to make the Dream Act a reality, and one of them is here today.",
+    "So to the Dreamers: Count on my colleagues to carry this fight to victory for you and your families.",
+    "I will never forget their bravery, their support, and their unyielding faith in America."
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Nomination of Trevor S. Pemberton (Executive Session)",
+   "title": "Nomination of Trevor S. Pemberton (Executive Session)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgS6035.htm",
+   "sentences": [
+    "I cannot support Judge Pemberton's nomination because of his blatant disregard for Tribal sovereignty and reproductive rights.",
+    "Judge Pemberton also defended the Oklahoma Governor's position that the State should prosecute crimes committed by Tribal members on sovereign land, despite a U.S. Supreme Court ruling stating otherwise.",
+    "And how can any litigant expect Judge Pemberton to respect precedent when he is advocating for disregarding a binding Supreme Court decision?",
+    "Judge Pemberton also publicly condemned an Oklahoma Supreme Court ruling that the State constitution provides women the inherent right to terminate a pregnancy when her life is at risk.",
+    "I urge my colleagues to oppose this nomination. ____________________"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Introductory Statement on S. 5867",
+   "title": "Introductory Statement on S. 5867",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgS6063-2.htm",
+   "sentences": [
+    "TRANSPORTATION AND SUBSISTENCE FOR CRIMINAL JUSTICE ACT DEFENDANTS."
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: STATEMENTS ON INTRODUCED BILLS AND JOINT RESOLUTIONS",
+   "title": "STATEMENTS ON INTRODUCED BILLS AND JOINT RESOLUTIONS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgS6063.htm",
+   "sentences": [
+    "TRANSPORTATION AND SUBSISTENCE FOR CRIMINAL JUSTICE ACT DEFENDANTS.",
+    "A bill to amend the First Step Act of 2018 to permit defendants convicted of certain offenses to be eligible for reduced sentences, and for other purposes; to the Committee on the Judiciary."
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Nomination of Jesus A. Osete (Executive Calendar)",
+   "title": "Nomination of Jesus A. Osete (Executive Calendar)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/html/CREC-2026-12-02-pt1-PgS5904-3.htm",
+   "sentences": [
+    "Over the course of his career, he has attacked voting rights, reproductive rights, and LGBTQ rights.",
+    "In 2016, he rightly criticized the Supreme Court's decision in Shelby County v. Holder that struck a major blow to the Voting Rights Act.",
+    "At one point he wrote: ``We need more diversity in these institutions.'' But while working for the Trump Justice Department, he has frequently attacked diversity initiatives and stated: ``DEI will either die on its own or we will kill it.'' Considering his record, I have my doubts about Mr. Osete's ability to serve as a neutral arbiter.",
+    "I oppose his nomination, and I ask my colleagues to join me."
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR CONGRESSIONAL DISAPPROVAL UNDER CHAPTER 8 OF TITLE 5, UNITED STATES CODE, OF THE RULE SUBMITTED BY U.S. IMMIGRATION AND CUSTOMS ENFORCEMENT OF THE DEP",
+   "title": "PROVIDING FOR CONGRESSIONAL DISAPPROVAL UNDER CHAPTER 8 OF TITLE 5, UNITED STATES CODE, OF THE RULE SUBMITTED BY U.S. IMMIGRATION AND CUSTOMS ENFORCEMENT OF THE DEPARTMENT OF HOMELAND SECURITY...",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/html/CREC-2026-12-02-pt1-PgS5905-6.htm",
+   "sentences": [
+    "Consider the story of one top international student from Marquette University in Wisconsin pursuing a Ph.D. in civil engineering, combining artificial intelligence and innovative construction technology.",
+    "This student's research will help build safer and more affordable housing.",
+    "This fall, international graduate student enrollment in the United States fell by 15 percent.",
+    "I urge my colleagues who believe that this diversity in education and research is a valuable asset for the future of our country to look carefully at this resolution.",
+    "For these reasons, I urge my colleagues to vote yes on this resolution to protect America's leadership in science, research, and medicine.",
+    "We are the leaders in the world, but we are going to lose it with this kind of approach.",
+    "I urge my colleagues to vote with me and support S.J. Res. 213 to disapprove of this regulation."
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Nomination of Daniel Lewis Ballou (Executive Calendar)",
+   "title": "Nomination of Daniel Lewis Ballou (Executive Calendar)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgS5870-2.htm",
+   "sentences": [
+    "For example, he criticized specialty courts, claiming they are ``doing great harm by validating and encouraging excuse making and promoting a lack of accountability.'' In Illinois, I have visited these courts, which are primarily for nonviolent offenders whose criminal behavior is linked to substance abuse, mental illness, or trauma.",
+    "In addition, Judge Ballou has dismissed concerns about prison overcrowding because ``the crime problem is more important.'' I am also troubled by his remarks that people who use government benefits programs ``start acting like animals.'' These comments demonstrate that Judge Ballou has preconceived notions of parties who will come before him."
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Introductory Statement on S. 5832",
+   "title": "Introductory Statement on S. 5832",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgS5884-2.htm",
+   "sentences": [
+    "Every year that I worked for Simon or was involved in political campaigns or served in the House of Representatives or the Senate, I have done detailed disclosures of my income and net worth, including income tax returns, every year.",
+    "There are certain things that are expected beyond disclosure, and one of those things is to make sure that Members of Congress are not investing in stocks, for example, because of knowledge of government policies that might not be available to the rest of America.",
+    "They said individuals cannot purchase individual stocks, and that makes sense to me.",
+    "Bring ethics and honesty not only to the stocks that I can buy but whether or not I can run for reelection and afford to do it with a modest amount of money.",
+    "Under my legislation, qualified candidates would earn grants, matching funds, and television vouchers to run competitive campaigns based on small-dollar contributions rather than relying on funding from lobbying corporations.",
+    "TITLE II--SMALL DOLLAR FINANCING OF SENATE ELECTION CAMPAIGNS Sec. 201.",
+    "It is the sense of the Senate that Congress should take steps to allow more Americans to fully participate in our democracy through authorizing publicly financed small donor incentive programs, including small-dollar voucher programs that broaden and diversify the number of Americans who are able to have their voice heard in the marketplace of ideas.",
+    "TITLE II--SMALL DOLLAR FINANCING OF SENATE ELECTION CAMPAIGNS SEC. 201.",
+    "Section 307(a)(6) of the Federal Election Campaign Act of 1971 (52 U.S.C. 30107(a)(6)) is amended by inserting ``(including a proceeding before the Supreme Court on certiorari)'' after ``appeal''.",
+    "I won't be in Congress to see its fruition.",
+    "I fear that if we fail to do so, we will see our democracy taken over by the elite, the wealthy, the powerful, and those who are owned by them.",
+    "It is not a Democratic or Republican position I support to say that members of our government should be chosen based on their convictions and their character; it is one of the foundational principles of our democracy."
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: STATEMENTS ON INTRODUCED BILLS AND JOINT RESOLUTIONS",
+   "title": "STATEMENTS ON INTRODUCED BILLS AND JOINT RESOLUTIONS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgS5884.htm",
+   "sentences": [
+    "Every year that I worked for Simon or was involved in political campaigns or served in the House of Representatives or the Senate, I have done detailed disclosures of my income and net worth, including income tax returns, every year.",
+    "There are certain things that are expected beyond disclosure, and one of those things is to make sure that Members of Congress are not investing in stocks, for example, because of knowledge of government policies that might not be available to the rest of America.",
+    "They said individuals cannot purchase individual stocks, and that makes sense to me.",
+    "Bring ethics and honesty not only to the stocks that I can buy but whether or not I can run for reelection and afford to do it with a modest amount of money.",
+    "Under my legislation, qualified candidates would earn grants, matching funds, and television vouchers to run competitive campaigns based on small-dollar contributions rather than relying on funding from lobbying corporations.",
+    "TITLE II--SMALL DOLLAR FINANCING OF SENATE ELECTION CAMPAIGNS Sec. 201.",
+    "It is the sense of the Senate that Congress should take steps to allow more Americans to fully participate in our democracy through authorizing publicly financed small donor incentive programs, including small-dollar voucher programs that broaden and diversify the number of Americans who are able to have their voice heard in the marketplace of ideas.",
+    "TITLE II--SMALL DOLLAR FINANCING OF SENATE ELECTION CAMPAIGNS SEC. 201.",
+    "Section 307(a)(6) of the Federal Election Campaign Act of 1971 (52 U.S.C. 30107(a)(6)) is amended by inserting ``(including a proceeding before the Supreme Court on certiorari)'' after ``appeal''.",
+    "I won't be in Congress to see its fruition.",
+    "I fear that if we fail to do so, we will see our democracy taken over by the elite, the wealthy, the powerful, and those who are owned by them.",
+    "It is not a Democratic or Republican position I support to say that members of our government should be chosen based on their convictions and their character; it is one of the foundational principles of our democracy."
+   ]
+  },
   {
    "date": "2026-11-30",
    "source": "floor",

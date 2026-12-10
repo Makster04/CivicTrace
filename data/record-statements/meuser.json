@@ -2,12 +2,35 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "meuser",
  "name": "Daniel Meuser",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 39,
-  "sentences": 140
+  "speeches": 41,
+  "sentences": 145
  },
  "statements": [
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: TERRORISM RISK INSURANCE PROGRAM REAUTHORIZATION ACT OF 2026",
+   "title": "TERRORISM RISK INSURANCE PROGRAM REAUTHORIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6576.htm",
+   "sentences": [
+    "Madam Speaker, I rise in strong support of S. 4395, the Terrorism Risk Insurance Program Reauthorization Act of 2026, introduced by my friend from Pennsylvania, United States Senator Dave McCormick.",
+    "Madam Speaker, I urge my colleagues to support this bill."
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "title": "SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6395-3.htm",
+   "sentences": [
+    "This bill also addresses treaties and eminent domain.",
+    "Mr. Speaker, I rise in support of the Bipartisan American Affordability and Jobs Act.",
+    "The better our infrastructure development, the more clean we will be for our ports, transportation, and transmission."
+   ]
+  },
   {
    "date": "2026-11-18",
    "source": "floor",

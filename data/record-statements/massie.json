@@ -2,12 +2,30 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "massie",
  "name": "Thomas Massie",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 14,
-  "sentences": 101
+  "speeches": 15,
+  "sentences": 110
  },
  "statements": [
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EPSTEIN FILES TRANSPARENCY ACT II",
+   "title": "EPSTEIN FILES TRANSPARENCY ACT II",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6451.htm",
+   "sentences": [
+    "Mr. Speaker, nearly a year ago, in this Chamber, we passed the Epstein Files Transparency Act.",
+    "The Epstein Files Transparency Act II is the bill that we are debating here today.",
+    "I also thank New Mexico Attorney General Raul Torrez, who sat in my office here in Washington, D.C. He has the resolve to prosecute the crimes that were committed in New Mexico and the knowledge to help us craft this bill so that he will be able to bring the coconspirators of Jeffrey Epstein to justice.",
+    "It was Ro Khanna who offered, in the Committee on Rules, an amendment to release the Epstein files, and it was Mr. Ralph Norman who broke with Republicans and voted for that amendment.",
+    "By the way, Jeffrey Epstein's emails are revealing, interesting.",
+    "We want the emails and the memos from 2008 when they decided not to give Jeffrey Epstein a strong sentence.",
+    "Were they victims of Jeffrey Epstein and his co- conspirator?",
+    "They sent a memo to Congress saying: We are not going to give you some of these files.",
+    "Those are the type of files that we will get."
+   ]
+  },
   {
    "date": "2026-11-19",
    "source": "floor",
