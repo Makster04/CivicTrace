@@ -23240,6 +23240,28 @@
       "legiscan": null
     },
     {
+      "id": "tedford",
+      "name": "Mark Tedford",
+      "short": "Tedford",
+      "bioguide": null,
+      "lis": null,
+      "fecCand": null,
+      "fecCmte": null,
+      "chamber": "H",
+      "state": "OK",
+      "district": 1,
+      "race": null,
+      "elect": true,
+      "light": true,
+      "stateLeg": "OK",
+      "stateLegYears": [
+        2022,
+        2026
+      ],
+      "openstates": null,
+      "legiscan": null
+    },
+    {
       "id": "rabb",
       "name": "Chris Rabb",
       "short": "Rabb",

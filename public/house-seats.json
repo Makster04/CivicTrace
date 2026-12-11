@@ -1866,8 +1866,8 @@
   "OK-1": {
    "name": "Mark Tedford",
    "party": "R",
-   "id": null,
-   "via": null
+   "id": "tedford",
+   "via": "elect"
   },
   "OK-2": {
    "name": "Josh Brecheen",
