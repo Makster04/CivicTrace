@@ -1,6 +1,6 @@
 {
  "about": "Pledges Claude read out of saved campaign text, checked word for word, waiting for a person to approve them (npm run promises:extract -- --approve, or one at a time in npm run review:desk). Nothing here counts on the site yet. From scripts/promise-extractions.mjs.",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "items": [
   {
    "person": "larson",
@@ -46,6 +46,24 @@
    "date": "2019-12-11",
    "url": "https://www.govinfo.gov/app/details/CREC-2019-12-11/CREC-2019-12-11-pt1-PgH10033-6",
    "where": "Floor speech, Congressional Record: Providing for Consideration of H.R. 3, Lower Drug Costs Now Act of 2019; Providing for Consideration of H.R. 5038, Farm Workforce Modernization Act of 2019; and Providing for Consideration of the..."
+  },
+  {
+   "person": "kaptur",
+   "question": "va-privatization",
+   "side": 1,
+   "quote": "I also can't support a bill that paves the road to VA privatization.",
+   "date": "2025-06-25",
+   "url": "https://www.govinfo.gov/app/details/CREC-2025-06-25/CREC-2025-06-25-pt1-PgH2937",
+   "where": "Floor speech, Congressional Record: Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2026"
+  },
+  {
+   "person": "brown",
+   "question": "tariffs",
+   "side": 0,
+   "quote": "My colleagues know I strongly oppose the Corker-Toomey legislation, which would undo China's tariffs, let China off the hook, and gut the section 232 status.",
+   "date": "2018-07-11",
+   "url": "https://www.govinfo.gov/app/details/CREC-2018-07-11/CREC-2018-07-11-pt1-PgS4890",
+   "where": "Floor speech, Congressional Record: Legislative Session"
   }
  ]
 }
