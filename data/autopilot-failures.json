@@ -54,7 +54,16 @@
    "error": "TypeError: fetch failed (getaddrinfo ENOTFOUND api.open.fec.gov)",
    "step": "scripts/update-campaign-money.mjs",
    "log": "Asking the FEC for the latest totals. This takes a minute or two; leave it running until the list appears.\nnode:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n[TypeError: fetch failed] {\n  [cause]: Error: getaddrinfo ENOTFOUND api.open.fec.gov\n      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {\n    errno: -3008,\n    code: 'ENOTFOUND',\n    syscall: 'getaddrinfo',\n    hostname: 'api.open.fec.gov'\n  }\n}\nNode.js v26.7.0"
+  },
+  "superpacs-history": {
+   "what": "the Super PACs page's tracker cards for every election since 2018",
+   "failures": 1,
+   "since": "2026-12-11T02:55:32.589Z",
+   "lastFailedAt": "2026-12-11T02:55:32.589Z",
+   "error": "TypeError: terminated (read ETIMEDOUT)",
+   "step": "scripts/build-midterm-trackers.mjs --refresh",
+   "log": "Downloading https://www.fec.gov/files/bulk-downloads/2026/independent_expenditure_2026.csv…\nDownloading https://www.fec.gov/resources/cms-content/documents/federalelections2026.xlsx…\n  2026: no FEC results file yet (Download failed (HTTP 403) for https://www.fec.gov/resources/cms-content/documents/federalelections2026.xlsx); using the site's race calls.\n  2026: 6 trackers with their own super PAC spending, results from the site's race calls, through 2026-11-13.\nDownloading https://www.fec.gov/files/bulk-downloads/2026/cm26.zip…\nDownloading https://www.fec.gov/files/bulk-downloads/2026/webk26.zip…\n  2026: reading oth26.zip from the FEC (gifts to the 774 super PACs that spent; not saved)…\n    10M lines…\n  2026: reading indiv26.zip from the FEC (gifts to the 774 super PACs that spent; several GB, not saved)…\n    10M lines…\n    20M lines…\n    30M lines…\nnode:events:505\n    throw er; // Unhandled 'error' event\n    ^\nTypeError: terminated\n    at Fetch.onAborted (node:internal/deps/undici/undici:14538:53)\n    at Fetch.emit (node:events:514:20)\n    at Fetch.terminate (node:internal/deps/undici/undici:13654:14)\n    at Object.onResponseError (node:internal/deps/undici/undici:14674:40)\n    at Request.onResponseError (node:internal/deps/undici/undici:3070:48)\n    at Object.errorRequest (node:internal/deps/undici/undici:2356:17)\n    at TLSSocket.onHttpSocketClose (node:internal/deps/undici/undici:7832:14)\n    at TLSSocket.emit (node:events:526:24)\n    at node:net:362:12\n    at TCP.done (node:internal/tls/wrap:769:7)\nEmitted 'error' event on Readable instance at:\n    at emitErrorNT (node:internal/streams/destroy:170:8)\n    at emitErrorCloseNT (node:internal/streams/destroy:129:3)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {\n  [cause]: Error: read ETIMEDOUT\n      at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20) {\n    errno: -60,\n    code: 'ETIMEDOUT',\n    syscall: 'read'\n  }\n}\nNode.js v26.7.0"
   }
  },
- "updated": "2026-12-10T23:11:30.187Z"
+ "updated": "2026-12-11T02:55:32.590Z"
 }
