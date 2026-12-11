@@ -2,12 +2,28 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "mccollum",
  "name": "Betty McCollum",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 60,
-  "sentences": 413
+  "speeches": 61,
+  "sentences": 420
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR THE CONCURRENCE BY THE HOUSE IN THE SENATE AMENDMENT TO H.R. 1520, WITH AN AMENDMENT",
+   "title": "PROVIDING FOR THE CONCURRENCE BY THE HOUSE IN THE SENATE AMENDMENT TO H.R. 1520, WITH AN AMENDMENT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6616-6.htm",
+   "sentences": [
+    "A short-term continuing resolution is bad for fiscal responsibility and a waste of money.",
+    "First, it continues the current policy of withholding funding for Immigration and Customs Enforcement (ICE) and Border Protection.",
+    "And we must return to parity between defense and non-defense spending.",
+    "Mr. Speaker, I rise in support of this bipartisan, short-term continuing resolution for two full-year spending bills for military construction, veterans affairs, and related agencies, and for the legislative branch.",
+    "Mr. Speaker, I rise in support of the short-term bipartisan Continuing Resolution and full year funding bills for Military Construction, Veterans Affairs, and Related Agencies and the Legislative Branch that are pending on the House Floor.",
+    "I am supporting this CR to get us to March 19, 2027, to give the new 120th Congress time to finish the job and deliver the full year funding stability that the American people deserve.",
+    "I support this legislation with cautious optimism toward the future and urge my colleagues to do the same."
+   ]
+  },
   {
    "date": "2026-12-01",
    "source": "floor",

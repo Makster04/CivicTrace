@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "gillibrand",
  "name": "Kirsten E. Gillibrand",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "claims": [
   {
    "claim": "“President Trump’s tariffs are costing New York households an estimated $4,200 annually.”",
@@ -109,6 +109,14 @@
    "url": "https://politifact.com/factchecks/2019/may/22/kirsten-gillibrand/gillibrand-points-early-support-medicare-all/"
   },
   {
+   "claim": "“In health care, we have to deal with the fact that if you’re a black woman in America today — in New York City, you’re 12 times more likely to die in childbirth, four times more likely nationwide.”",
+   "claimant": "Kirsten Gillibrand",
+   "date": "2019-04-15",
+   "publisher": "The Washington Post",
+   "rating": "Correct",
+   "url": "https://www.washingtonpost.com/politics/2019/04/15/guide-democratic-talking-points-not-far-off-mark/"
+  },
+  {
    "claim": "April 2 is \"the day actually in the year when a woman has to work all last year and up until today to earn the same as a white man doing the same job.”",
    "claimant": "Kirsten Gillibrand",
    "date": "2019-04-05",
@@ -155,14 +163,6 @@
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2017/dec/22/kirsten-gillibrand/will-republican-tax-law-raise-middle-class-taxes/"
-  },
-  {
-   "claim": "A national paid leave program \"would potentially put into the economy $21 billion dollars annually.\"",
-   "claimant": "Kirsten Gillibrand",
-   "date": "2017-06-15",
-   "publisher": "PolitiFact",
-   "rating": "Mostly False",
-   "url": "https://politifact.com/factchecks/2017/jun/15/kirsten-gillibrand/gillibrand-claim-ignores-cost-paid-leave-program/"
   },
   {
    "claim": "The Keystone XL pipeline \"doesn’t even have any oil for America.\"",

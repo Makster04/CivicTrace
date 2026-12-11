@@ -2,12 +2,35 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "green",
  "name": "Al Green",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 63,
-  "sentences": 651
+  "speeches": 65,
+  "sentences": 656
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: WILL CONGRESS IMPEACH",
+   "title": "WILL CONGRESS IMPEACH",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6608-3.htm",
+   "sentences": [
+    "Now, if we can vote to move the articles forward as it relates to the Secretary of Defense, I cannot in good conscience allow this to persist without having a vote to move these very same articles forward with the President's name contained within them, because it was the President who gave the orders.",
+    "We will discover where the conscience of the Congress is today.",
+    "We will discover whether the Congress of the United States of America will abdicate its power to an authoritarian President.",
+    "If I have to stand alone, I will stand on the Constitution."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: WILL CONGRESS HAVE THE COURAGE AND CONSCIENCE",
+   "title": "WILL CONGRESS HAVE THE COURAGE AND CONSCIENCE",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6615-5.htm",
+   "sentences": [
+    "At 5:00 today, we will vote to impeach Donald John Trump, President of the United States of America."
+   ]
+  },
   {
    "date": "2026-12-08",
    "source": "floor",

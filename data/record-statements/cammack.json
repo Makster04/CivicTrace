@@ -2,12 +2,27 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "cammack",
  "name": "Kat Cammack",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 13,
-  "sentences": 49
+  "speeches": 14,
+  "sentences": 55
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: BANNING CONGRESSIONAL, PRESIDENTIAL AND JUDICIAL STOCK TRADING ACT",
+   "title": "BANNING CONGRESSIONAL, PRESIDENTIAL AND JUDICIAL STOCK TRADING ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6650.htm",
+   "sentences": [
+    "If you are just tuning in to the debate that is raging about this bill, stopping the trading of stocks by Members of Congress, their families, the executive and judicial branches, you are probably hearing about other bills that have been introduced.",
+    "But when it comes to the information of individual corporate stocks, publicly traded companies, of which many of you in this room have met with those CEOs and those boards, you know what is happening with those companies, and you shouldn't be able to trade them.",
+    "I have heard over and over from different colleagues on different sides of the aisle saying: Well, I introduced a bill last year, and 5 years ago I introduced that bill.",
+    "I respect my colleagues, but I just heard, well, just give us 3 weeks because then the Democrats will be in charge, and then we will actually do this and we will do that.",
+    "On an issue where we are fighting for the integrity of this institution that has stood for 250 years, we should be locking arms and putting differences aside and saying we don't care who gets the credit.",
+    "I urge my colleagues to support this bill and vote yes."
+   ]
+  },
   {
    "date": "2026-12-01",
    "source": "floor",

@@ -2,12 +2,63 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "pallone",
  "name": "Frank Pallone, Jr.",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 104,
-  "sentences": 778
+  "speeches": 108,
+  "sentences": 793
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: ACTION FOR DENTAL HEALTH ACT",
+   "title": "ACTION FOR DENTAL HEALTH ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6684-2.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of the Senate amendment to H.R. 2001, the Action for Dental Health Act."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROGRAMS TO PREVENT, DETECT, AND TREAT TRAUMATIC BRAIN INJURIES",
+   "title": "PROGRAMS TO PREVENT, DETECT, AND TREAT TRAUMATIC BRAIN INJURIES",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6685.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of H.R. 1493, the Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act.",
+    "This bipartisan bill, which I introduced here in the House, is very meaningful to me.",
+    "Mr. Speaker, I can't emphasize enough not only the importance of this bill to the traumatic brain injury program and to those who are victims, but also the fact that we are going to name this for my friend Bill Pascrell, who was so involved with this issue for so many years."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EARLY ACT REAUTHORIZATION OF 2025",
+   "title": "EARLY ACT REAUTHORIZATION OF 2025",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6687.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of S. 2339, the EARLY Act Reauthorization.",
+    "Mr. Speaker, again, this is a very important piece of legislation addressing breast cancer concerns, particularly for younger women, and I urge my colleagues on a bipartisan basis to support it."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: MAKING TECHNICAL CHANGES TO THE BIPARTISAN AMERICAN AFFORDABILITY AND JOBS ACT OF 2026 AND THE AMENDMENTS MADE BY THAT ACT, AND FOR OTHER PURPOSES",
+   "title": "MAKING TECHNICAL CHANGES TO THE BIPARTISAN AMERICAN AFFORDABILITY AND JOBS ACT OF 2026 AND THE AMENDMENTS MADE BY THAT ACT, AND FOR OTHER PURPOSES",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6688.htm",
+   "sentences": [
+    "Yet, it does make it better, and I consider this bill to be a small downpayment on work that I will do to further fix the permitting law next Congress.",
+    "The second major alteration is to ratepayer protection provisions meant to protect American families from data centers.",
+    "These are designed to exempt internet and cable providers from being subject to the charges for electricity meant only for data centers.",
+    "If any data center tries to claim this protects them in the future, they are wrong, and Congress will be watching.",
+    "Mr. Speaker, I rise in support of this bill.",
+    "I voted against that bill, and I still oppose it.",
+    "It does not fix everything that was bad with the permitting law, nor does it transform the permitting law into something I now support.",
+    "To be clear, these changes do not alleviate my concerns with the certainty title overall, but they are an improvement, and I support them.",
+    "In closing, I will just say, Mr. Speaker, again, I support this bill, but as the gentlewoman from New Mexico mentioned, we have a long way to go to fix this bill, the original bill that this amends."
+   ]
+  },
   {
    "date": "2026-12-01",
    "source": "floor",

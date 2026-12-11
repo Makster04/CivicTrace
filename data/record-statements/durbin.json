@@ -2,12 +2,36 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "durbin",
  "name": "Richard J. Durbin",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 375,
-  "sentences": 3723
+  "speeches": 377,
+  "sentences": 3729
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: MEDICAL RESEARCH",
+   "title": "MEDICAL RESEARCH",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgS6066-4.htm",
+   "sentences": [
+    "Over the past decade, we have watched our scientists push the boundaries of discovery and innovation, driving down mortality, turning fatal diagnoses into manageable conditions, and building the future of precision medicine.",
+    "He said: If Congress would provide 5 percent real growth in NIH's budget each year, we will light up the scoreboard."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: STATEMENT ON INTRODUCED BILLS AND JOINT RESOLUTIONS",
+   "title": "STATEMENT ON INTRODUCED BILLS AND JOINT RESOLUTIONS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgS6096.htm",
+   "sentences": [
+    "SHORT TITLE; TABLE OF CONTENTS. (a) Short Title.--This Act may be cited as the ``Restricting Solitary Confinement in Immigration Detention Act of 2026''. (b) Table of Contents.--The table of contents for this Act is as follows: Sec. 1.",
+    "(B) Monthly reports.--The Office of Immigration Detention Ombudsman, the Office for Civil Rights and Civil Liberties, or any successor office responsible for providing meaningful oversight, shall-- (i) promptly review any reports received pursuant to subparagraph (A)(ii); (ii) submit monthly reports to the Director of U.S. Immigration and Customs Enforcement and the Commissioner of U.S. Customs and Border Protection that identify areas of concern regarding particular cases or facilities that warrant further examination; and (iii) publish such monthly reports on a publicly accessible website.",
+    "Not later than 180 days after the date of the enactment of this Act, the Secretary shall-- (1) assemble a team of licensed health professionals, which shall include licensed mental health professionals who are not employed by the Department of Homeland Security, to conduct a comprehensive mental health reevaluation for each person held in longer-term separation for more than 7 days (as of the date of enactment of this Act), including a confidential, face-to-face, out-of-cell interview by a licensed mental health professional or a board certified physician; and (2) adjust the placement of each person based on the results of such interview, in accordance with this Act.",
+    "The Secretary, the Director of U.S. Immigration and Customs Enforcement, and the Commissioner of U.S. Customs and Border Protection shall prescribe rules, in accordance with section 553 of title 5, United States Code, to carry out this Act and the amendments made by this Act."
+   ]
+  },
   {
    "date": "2026-12-08",
    "source": "floor",

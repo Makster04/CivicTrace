@@ -2,12 +2,34 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "roy",
  "name": "Chip Roy",
- "built": "2026-11-25",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 49,
-  "sentences": 928
+  "speeches": 51,
+  "sentences": 932
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: BANNING CONGRESSIONAL, PRESIDENTIAL AND JUDICIAL STOCK TRADING ACT",
+   "title": "BANNING CONGRESSIONAL, PRESIDENTIAL AND JUDICIAL STOCK TRADING ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6650.htm",
+   "sentences": [
+    "In 2020, I introduced legislation--legislation the gentlewoman just referred to, for the most part--that my friend from Rhode Island, Mr. Magaziner, is now carrying.",
+    "I introduced it with Abigail Spanberger, who is now the Governor of Virginia."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: STOP INSIDER TRADING ACT",
+   "title": "STOP INSIDER TRADING ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6657.htm",
+   "sentences": [
+    "My first bill and the bill that is right now down here on a discharge at 190-something votes goes farther, and it would actually require people to divest of their holdings when they come into Congress.",
+    "But right now, we have a bill, the Steil-Roy bill, that would completely stop the purchases of stocks, equities, and so forth, right now if we pass it."
+   ]
+  },
   {
    "date": "2026-11-19",
    "source": "floor",

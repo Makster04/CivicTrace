@@ -1,14 +1,14 @@
 {
  "about": "Commitments found in collected statements, linked to the bill each is about and what the person did on it, waiting for review (npm run promises:review). Nothing here counts on the site until it is reviewed. From scripts/find-promises.mjs.",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "since": 2016,
  "counts": {
-  "statements": 141988,
-  "commitments": 14743,
-  "linked": 1217,
+  "statements": 141995,
+  "commitments": 14976,
+  "linked": 1239,
   "onFile": 26,
   "decided": 17,
-  "queued": 1174
+  "queued": 1196
  },
  "items": [
   {
@@ -442,7 +442,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 28,
+    "score": 28.01,
     "words": [
      "honor",
      "adjustment",
@@ -569,7 +569,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 18.51,
+    "score": 18.5,
     "words": [
      "canada",
      "mexico",
@@ -3300,7 +3300,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 17.3,
+    "score": 17.31,
     "words": [
      "funding",
      "forth",
@@ -13760,7 +13760,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 49.89,
+    "score": 49.9,
     "words": [
      "funding",
      "environment",
@@ -15237,7 +15237,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 24.98,
+    "score": 24.99,
     "words": [
      "funding",
      "environment",
@@ -15515,7 +15515,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 33.87,
+    "score": 33.88,
     "words": [
      "reward",
      "trafficking",
@@ -15926,7 +15926,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 64.65,
+    "score": 64.66,
     "words": [
      "medicaid",
      "social security",
@@ -17850,7 +17850,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 34.65,
+    "score": 34.66,
     "words": [
      "funding",
      "blue",
@@ -22194,10 +22194,82 @@
    },
    "flags": [],
    "confidence": "high",
-   "also": [],
+   "also": [
+    {
+     "text": "So, with that, I urge all of my colleagues to support the motion to proceed and final passage.",
+     "date": "2021-03-04",
+     "src": {
+      "t": "Congressional Record, March 4, 2021: American Rescue Plan Act of 2021",
+      "u": "https://www.govinfo.gov/app/details/CREC-2021-03-04/CREC-2021-03-04-pt1-PgS1044"
+     }
+    }
+   ],
    "name": "Gary C. Peters",
    "measure": "H.R. 1319",
    "title": "American Rescue Plan Act of 2021",
+   "noProfile": true
+  },
+  {
+   "id": "banks|116-hr-6395|support",
+   "person": "banks",
+   "bill": "116-hr-6395",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "That is why I urge all of my colleagues to vote in favor of this critical legislation.",
+    "context": "These are just some of the very important provisions in this year's bill, to not just acknowledge the China threat, Mr. Speaker, but to address it head-on. That is why I urge all of my colleagues to vote in favor of this critical legislation.",
+    "date": "2020-12-08",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, December 8, 2020: Conference Report on H.R. 6395, William M. (Mac) Thornberry National Defense Authorization Act for F",
+     "u": "https://www.govinfo.gov/app/details/CREC-2020-12-08/CREC-2020-12-08-pt1-PgH6919-3"
+    }
+   },
+   "link": {
+    "how": "named",
+    "via": "title"
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "116-hr-6395",
+     "date": "2020-12-08",
+     "question": "On Agreeing to the Conference Report",
+     "what": "William M. (Mac) Thornberry National Defense Authorization Act",
+     "measure": "H.R. 6395",
+     "chamber": "H",
+     "congress": 116,
+     "session": 2,
+     "number": 238,
+     "url": "https://clerk.house.gov/Votes/2020238",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "116-hr-6395",
+     "date": "2020-12-28",
+     "question": "On Passage, Objections of the President to the Contrary Notwithstanding",
+     "what": "William M. (Mac) Thornberry National Defense Authorization Act",
+     "measure": "H.R. 6395",
+     "chamber": "H",
+     "congress": 116,
+     "session": 2,
+     "number": 253,
+     "url": "https://clerk.house.gov/Votes/2020253",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (passage, objections of the president to the contrary notwithstanding, Dec 28, 2020), as the statement said they would."
+   },
+   "flags": [],
+   "confidence": "high",
+   "also": [],
+   "name": "Jim Banks",
+   "measure": "H.R. 6395",
+   "title": "William M. (Mac) Thornberry National Defense Authorization Act",
    "noProfile": true
   },
   {
@@ -24655,7 +24727,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 8.86,
+    "score": 8.87,
     "words": [
      "permitting",
      "reform"
@@ -27486,7 +27558,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 18.99,
+    "score": 19,
     "words": [
      "lutnick",
      "howard",
@@ -27806,7 +27878,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 14.4,
+    "score": 14.39,
     "words": [
      "kids",
      "online",
@@ -27876,7 +27948,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 14.4,
+    "score": 14.39,
     "words": [
      "kids",
      "online",
@@ -28019,7 +28091,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 47.37,
+    "score": 47.38,
     "words": [
      "servicemember",
      "life",
@@ -28295,7 +28367,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 9,
+    "score": 8.99,
     "words": [
      "improve",
      "reauthorization"
@@ -29441,7 +29513,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 58.73,
+    "score": 58.74,
     "words": [
      "funding",
      "earmark",
@@ -30489,7 +30561,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 33.25,
+    "score": 33.26,
     "words": [
      "significant",
      "workforce",
@@ -31205,6 +31277,153 @@
    "noProfile": true
   },
   {
+   "id": "cornyn|117-pn-794|oppose",
+   "person": "cornyn",
+   "bill": "117-pn-794",
+   "side": "oppose",
+   "kind": "promise",
+   "said": {
+    "text": "And for that and many other reasons, I will oppose the motion to discharge this nomination.",
+    "context": "But if we want to maintain any sense of legitimacy and respect for the confirmation process, we need to hold people accountable who come here and lie under oath. And for that and many other reasons, I will oppose the motion to discharge this nomination.",
+    "date": "2021-04-15",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, April 15, 2021: Nomination of Vanita Gupta (Executive Session)",
+     "u": "https://www.govinfo.gov/app/details/CREC-2021-04-15/CREC-2021-04-15-pt1-PgS1967"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 10,
+    "words": [
+     "vanita",
+     "gupta"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "117-pn-794",
+     "date": "2021-04-15",
+     "question": "On the Motion to Discharge",
+     "what": "Vanita Gupta, of Virginia, to be Associate Attorney General",
+     "measure": "",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 153,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00153.htm",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "117-pn-794",
+     "date": "2021-04-19",
+     "question": "On the Motion to Proceed",
+     "what": "Vanita Gupta, of Virginia, to be Associate Attorney General",
+     "measure": "",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 155,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00155.htm",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "117-pn-794",
+     "date": "2021-04-21",
+     "question": "On the Cloture Motion",
+     "what": "Vanita Gupta, of Virginia, to be Associate Attorney General",
+     "measure": "",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 159,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00159.htm",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "117-pn-794",
+     "date": "2021-04-21",
+     "question": "On the Nomination",
+     "what": "Vanita Gupta, of Virginia, to be Associate Attorney General",
+     "measure": "",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 160,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00160.htm",
+     "vote": "Nay"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Nay (nomination, Apr 21, 2021), as the statement said they would."
+   },
+   "flags": [
+    "subject"
+   ],
+   "confidence": "medium",
+   "also": [],
+   "name": "John Cornyn",
+   "measure": "",
+   "title": "",
+   "noProfile": true
+  },
+  {
+   "id": "durbin|117-s-1|support",
+   "person": "durbin",
+   "bill": "117-s-1",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "I urge all my colleagues to join in this mission and support the For the People Act.",
+    "context": "After months of the former President and his allies undermining faith in our electoral system with their unjustified claims, we must take immediate, concrete steps to repair our battered democracy. I urge all my colleagues to join in this mission and support the For the People Act. I yield the floor",
+    "date": "2021-03-23",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, March 23, 2021: For the People Act (Executive Calendar)",
+     "u": "https://www.govinfo.gov/app/details/CREC-2021-03-23/CREC-2021-03-23-pt1-PgS1692-2"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "117-s-1",
+     "date": "2021-08-11",
+     "question": "On the Motion to Discharge",
+     "what": "A bill to expand Americans' access to the ballot box, reduce the influence of big money in politics, strengthen ethics rules for public servants, and implement other anti-corruption measures for the p",
+     "measure": "S. 1",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 358,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00358.htm",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "partial",
+    "label": "partly kept",
+    "why": "Only a procedural vote so far, and it matches: Yea (motion to discharge, Aug 11, 2021)."
+   },
+   "flags": [
+    "procedural"
+   ],
+   "confidence": "medium",
+   "also": [],
+   "name": "Richard J. Durbin",
+   "measure": "S. 1",
+   "title": "For the People Act of 2021",
+   "noProfile": true
+  },
+  {
    "id": "rosen|117-pn-7811|support",
    "person": "rosen",
    "bill": "117-pn-7811",
@@ -31272,6 +31491,56 @@
    "name": "Jacky Rosen",
    "measure": "",
    "title": "",
+   "noProfile": true
+  },
+  {
+   "id": "durbin|117-hr-350|support",
+   "person": "durbin",
+   "bill": "117-hr-350",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "That is why I have introduced the Domestic Terrorism Prevention Act in each Congress since 2017.",
+    "context": "One effort that I believe is needed--in fact, it is long overdue--is for Congress to pass legislation aimed at addressing the significant threat of domestic terrorism--domestic, homegrown American terrorism. That is why I have introduced the Domestic Terrorism Prevention Act in each Congress since 2017. I will be reintroducing it soon in this Congress.",
+    "date": "2021-01-27",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, January 27, 2021: Domestic Terrorism Prevention Act (Executive Session)",
+     "u": "https://www.govinfo.gov/app/details/CREC-2021-01-27/CREC-2021-01-27-pt1-PgS174"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "117-hr-350",
+     "date": "2022-05-26",
+     "question": "On the Cloture Motion",
+     "what": "A bill to authorize dedicated domestic terrorism offices within the Department of Homeland Security, the Department of Justice, and the Federal Bureau of Investigation to analyze and monitor domestic ",
+     "measure": "H.R. 350",
+     "chamber": "S",
+     "congress": 117,
+     "session": 2,
+     "number": 210,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00210.htm",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "partial",
+    "label": "partly kept",
+    "why": "Only a procedural vote so far, and it matches: Yea (cloture motion, May 26, 2022)."
+   },
+   "flags": [
+    "procedural"
+   ],
+   "confidence": "medium",
+   "also": [],
+   "name": "Richard J. Durbin",
+   "measure": "H.R. 350",
+   "title": "Domestic Terrorism Prevention Act",
    "noProfile": true
   },
   {
@@ -33818,63 +34087,6 @@
    "noProfile": true
   },
   {
-   "id": "blumenthal|119-sres-979|support",
-   "person": "blumenthal",
-   "bill": "119-sres-979",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "I urge my colleagues to vote yes on this resolution if we want to continue to remain a beacon of opportunity and hope for the world.",
-    "context": "It cannot impose these draconian, arbitrary, disingenuous regulations that discourage the best and the brightest from coming to our country. I urge my colleagues to vote yes on this resolution if we want to continue to remain a beacon of opportunity and hope for the world. I yield the floor. ____________________",
-    "date": "2026-12-01",
-    "source": "floor",
-    "src": {
-     "t": "Congressional Record, December 1, 2026: Congressional Review Act (Executive Calendar)",
-     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgS5871-3"
-    }
-   },
-   "link": {
-    "how": "subject",
-    "score": 9.84,
-    "words": [
-     "calendar",
-     "executive"
-    ]
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "119-sres-979",
-     "date": "2026-12-03",
-     "question": "On the Cloture Motion",
-     "what": "An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
-     "measure": "S.Res. 979",
-     "chamber": "S",
-     "congress": 119,
-     "session": 2,
-     "number": 293,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00293.htm",
-     "vote": "Nay"
-    }
-   ],
-   "draft": {
-    "assessment": "unclear",
-    "label": "needs a closer look",
-    "why": "A procedural vote went the other way: Nay (cloture motion, Dec 3, 2026)."
-   },
-   "flags": [
-    "conditional",
-    "procedural",
-    "subject"
-   ],
-   "confidence": "low",
-   "also": [],
-   "name": "Richard Blumenthal",
-   "measure": "S.Res. 979",
-   "title": "",
-   "noProfile": true
-  },
-  {
    "id": "smith|119-s-5395|oppose",
    "person": "smith",
    "bill": "119-s-5395",
@@ -36098,7 +36310,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 45.24,
+    "score": 45.25,
     "words": [
      "funding",
      "environment",
@@ -36455,7 +36667,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 19.4,
+    "score": 19.39,
     "words": [
      "bell",
      "thoma",
@@ -40243,7 +40455,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 39.46,
+    "score": 39.47,
     "words": [
      "ukraine",
      "israel",
@@ -40499,7 +40711,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 23.16,
+    "score": 23.17,
     "words": [
      "funding",
      "executive",
@@ -43698,6 +43910,160 @@
    "noProfile": true
   },
   {
+   "id": "klobuchar|117-s-1|unclear",
+   "person": "klobuchar",
+   "bill": "117-s-1",
+   "side": "unclear",
+   "kind": "promise",
+   "said": {
+    "text": "They will bring years of experience to bear to take on the challenges we have right now, like hate crimes, on which we are taking action this week in the Senate; like voting rights, on which we just had a hearing today in the Judiciary Committee, and in just a few weeks we will be marking up the For the People Act in the Rules Committee, which I chair.",
+    "context": "And when we confirm Ms. Clarke, she will be the first Senate- confirmed leader of the Civil Rights Division to be a woman of color. They will bring years of experience to bear to take on the challenges we have right now, like hate crimes, on which we are taking action this week in the Senate; like voting rights, on which we just had a hearing today in the Judiciary Committee, and in just a few weeks we will be marking up the For the People Act in the Rules Committee, which I chair. As my State and my country are reeling after the killing of Daunte Wright, and as we await the verdict in the murder of George Floyd, we need Ms. Gupta and Ms. Clarke at the Department of Justice to take on systemic police and criminal justice reform.",
+    "date": "2021-04-20",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, April 20, 2021: Covid-19 Hate Crimes Act--Continued",
+     "u": "https://www.govinfo.gov/app/details/CREC-2021-04-20/CREC-2021-04-20-pt1-PgS2051-6"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "117-s-1",
+     "date": "2021-08-11",
+     "question": "On the Motion to Discharge",
+     "what": "A bill to expand Americans' access to the ballot box, reduce the influence of big money in politics, strengthen ethics rules for public servants, and implement other anti-corruption measures for the p",
+     "measure": "S. 1",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 358,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00358.htm",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "unclear",
+    "label": "needs a closer look",
+    "why": "Voted Yea (motion to discharge, Aug 11, 2021); the statement doesn't say which way they'd vote."
+   },
+   "flags": [
+    "procedural",
+    "side"
+   ],
+   "confidence": "low",
+   "also": [],
+   "name": "Amy Klobuchar",
+   "measure": "S. 1",
+   "title": "For the People Act of 2021",
+   "noProfile": true
+  },
+  {
+   "id": "schumer|117-s-1|unclear",
+   "person": "schumer",
+   "bill": "117-s-1",
+   "side": "unclear",
+   "kind": "promise",
+   "said": {
+    "text": "Make no mistake, democracy reform must be a top priority of this Congress, and I will put S. 1, the For the People Act, on the floor of the Senate.",
+    "context": "Now on S. 1, democracy reform, today Senate Democrats are introducing the No. 1 bill of the 117th Congress, S. 1, to stand up to voter suppression, end dark money in politics, and reinvigorate American democracy in the 21st century. Make no mistake, democracy reform must be a top priority of this Congress, and I will put S. 1, the For the People Act, on the floor of the Senate. For too long, we have let really important parts of our democracy wither.",
+    "date": "2021-03-17",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, March 17, 2021: For the People Act of 2021",
+     "u": "https://www.govinfo.gov/app/details/CREC-2021-03-17/CREC-2021-03-17-pt1-PgS1578-2"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "cosponsored",
+     "key": "117-s-1",
+     "date": "2021-03-17",
+     "what": "For the People Act of 2021",
+     "measure": "S. 1",
+     "url": "https://www.congress.gov/bill/117th-congress/senate-bill/1"
+    },
+    {
+     "kind": "vote",
+     "key": "117-s-1",
+     "date": "2021-08-11",
+     "question": "On the Motion to Discharge",
+     "what": "A bill to expand Americans' access to the ballot box, reduce the influence of big money in politics, strengthen ethics rules for public servants, and implement other anti-corruption measures for the p",
+     "measure": "S. 1",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 358,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00358.htm",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "unclear",
+    "label": "needs a closer look",
+    "why": "Voted Yea (motion to discharge, Aug 11, 2021); the statement doesn't say which way they'd vote."
+   },
+   "flags": [
+    "procedural",
+    "side"
+   ],
+   "confidence": "low",
+   "also": [],
+   "name": "Charles E. Schumer",
+   "measure": "S. 1",
+   "title": "For the People Act of 2021",
+   "noProfile": true
+  },
+  {
+   "id": "thune|117-s-797|support",
+   "person": "thune",
+   "bill": "117-s-797",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "That is why, today, I am introducing the Platform Accountability and Consumer Transparency Act, or the PACT Act, along with my colleague Senator Schatz.",
+    "context": "Currently, Federal law does not require that social media sites be at all accountable to consumers for those content moderation decisions. That is why, today, I am introducing the Platform Accountability and Consumer Transparency Act, or the PACT Act, along with my colleague Senator Schatz. Our bill would preserve the benefits of section 230, like the internet growth and widespread dissemination of free speech it has enabled, while increasing accountability and consumer transparency around content moderation.",
+    "date": "2021-03-17",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, March 17, 2021: Introductory Statement on S. 797",
+     "u": "https://www.govinfo.gov/app/details/CREC-2021-03-17/CREC-2021-03-17-pt1-PgS1615-2"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "cosponsored",
+     "key": "117-s-797",
+     "date": "2021-03-17",
+     "what": "PACT Act",
+     "measure": "S. 797",
+     "url": "https://www.congress.gov/bill/117th-congress/senate-bill/797"
+    }
+   ],
+   "draft": {
+    "assessment": "pending",
+    "label": "no vote on it yet",
+    "why": "No vote on it yet; they cosponsored it on Mar 17, 2021."
+   },
+   "flags": [
+    "sponsor-only"
+   ],
+   "confidence": "low",
+   "also": [],
+   "name": "John Thune",
+   "measure": "S. 797",
+   "title": "PACT Act",
+   "noProfile": true
+  },
+  {
    "id": "schumer|roll:117-1-59|support",
    "person": "schumer",
    "bill": "roll:117-1-59",
@@ -43812,7 +44178,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 8.86,
+    "score": 8.87,
     "words": [
      "police",
      "reform"
@@ -43981,7 +44347,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 27.28,
+    "score": 27.27,
     "words": [
      "funding",
      "real",
@@ -44877,7 +45243,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 8.86,
+    "score": 8.87,
     "words": [
      "nfip",
      "reform"
@@ -45603,7 +45969,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 24.57,
+    "score": 24.58,
     "words": [
      "funding",
      "increase",
@@ -46264,7 +46630,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 26.84,
+    "score": 26.85,
     "words": [
      "funding",
      "affair",
@@ -48748,7 +49114,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 11.68,
+    "score": 11.69,
     "words": [
      "funding",
      "process",
@@ -49891,58 +50257,6 @@
    "confidence": "high",
    "also": [],
    "name": "Bruce Westerman",
-   "measure": "H.R. 9600",
-   "title": "Common Sense 250 Act",
-   "noProfile": true
-  },
-  {
-   "id": "stansbury|119-hr-9600|support",
-   "person": "stansbury",
-   "bill": "119-hr-9600",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Mr. Speaker, I urge my colleagues to support this legislation.",
-    "context": "Mr. Speaker, I yield such time as he may consume to the gentleman from Maryland (Mr. Raskin), who is the sponsor of this bill. Mr. Speaker, I urge my colleagues to support this legislation. I thank the sponsor, Mr. Raskin, who is a true patriot and scholar.",
-    "date": "2026-11-17",
-    "source": "floor",
-    "src": {
-     "t": "Congressional Record, November 17, 2026: Common Sense 250 Act of 2026",
-     "u": "https://www.govinfo.gov/app/details/CREC-2026-11-17/CREC-2026-11-17-pt1-PgH6242"
-    }
-   },
-   "link": {
-    "how": "named",
-    "via": "title"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "119-hr-9600",
-     "date": "2026-11-17",
-     "question": "On Motion to Suspend the Rules and Pass",
-     "what": "Common Sense 250 Act",
-     "measure": "H.R. 9600",
-     "chamber": "H",
-     "congress": 119,
-     "session": 2,
-     "number": 325,
-     "url": "https://clerk.house.gov/Votes/2026325",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (motion to suspend the rules and pass, Nov 17, 2026), as the statement said they would."
-   },
-   "flags": [
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "high",
-   "also": [],
-   "name": "Melanie A. Stansbury",
    "measure": "H.R. 9600",
    "title": "Common Sense 250 Act",
    "noProfile": true
@@ -55841,6 +56155,365 @@
    "noProfile": true
   },
   {
+   "id": "bluntrochester|117-hr-1215|support",
+   "person": "bluntrochester",
+   "bill": "117-hr-1215",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Mr. Speaker, today I rise in support of my bill, H.R. 1215, the Fraud and Scam Reduction Act.",
+    "context": "Mr. Speaker, I thank Chairman Pallone for his tireless work to advance this important legislation. Mr. Speaker, today I rise in support of my bill, H.R. 1215, the Fraud and Scam Reduction Act. Bad actors preying on older Americans is unfortunately nothing new, but in the midst of a global pandemic, cracking down on those scams must be a priority of the Federal Government.",
+    "date": "2021-04-14",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, April 14, 2021: Fraud and Scam Reduction Act",
+     "u": "https://www.govinfo.gov/app/details/CREC-2021-04-14/CREC-2021-04-14-pt1-PgH1756"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "117-hr-1215",
+     "date": "2021-04-15",
+     "question": "On Motion to Suspend the Rules and Pass, as Amended",
+     "what": "Fraud and Scam Reduction Act",
+     "measure": "H.R. 1215",
+     "chamber": "H",
+     "congress": 117,
+     "session": 1,
+     "number": 104,
+     "url": "https://clerk.house.gov/Votes/2021104",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (motion to suspend the rules and pass, as amended, Apr 15, 2021), as the statement said they would."
+   },
+   "flags": [
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "high",
+   "also": [],
+   "name": "Lisa Blunt Rochester",
+   "measure": "H.R. 1215",
+   "title": "Fraud and Scam Reduction Act",
+   "noProfile": true
+  },
+  {
+   "id": "mcconnell|117-hr-1319|support",
+   "person": "mcconnell",
+   "bill": "117-hr-1319",
+   "side": "support",
+   "kind": "promise",
+   "said": {
+    "text": "We are going to come roaring back and mostly not because of this bill--in fact, in some ways, in spite of this bill.",
+    "context": "This is a trend this new Democratic government inherited. We are going to come roaring back and mostly not because of this bill--in fact, in some ways, in spite of this bill. It will be because of the bipartisan foundation we laid last year and the strength and resilience of our people.",
+    "date": "2021-03-05",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, March 5, 2021: American Rescue Plan Act of 2021",
+     "u": "https://www.govinfo.gov/app/details/CREC-2021-03-05/CREC-2021-03-05-pt1-PgS1218-2"
+    }
+   },
+   "link": {
+    "how": "named",
+    "via": "title"
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "117-hr-1319",
+     "date": "2021-03-06",
+     "question": "On the Motion",
+     "what": "A bill to provide for reconciliation pursuant to title II of S. Con. Res. 5.",
+     "measure": "H.R. 1319",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 102,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00102.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "117-hr-1319",
+     "date": "2021-03-06",
+     "question": "On the Amendment",
+     "what": "To ensure that the 2021 Recovery Rebates are not provided to prisoners.",
+     "measure": "H.R. 1319",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 103,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00103.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "117-hr-1319",
+     "date": "2021-03-06",
+     "question": "On the Amendment",
+     "what": "To ensure that the 2021 Recovery Rebates are not provided to illegal immigrants.",
+     "measure": "H.R. 1319",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 104,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00104.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "117-hr-1319",
+     "date": "2021-03-06",
+     "question": "On the Amendment",
+     "what": "To limit the expansion of premium assistance for households above 500 percent of the federal poverty line.",
+     "measure": "H.R. 1319",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 105,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00105.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "117-hr-1319",
+     "date": "2021-03-06",
+     "question": "On the Amendment",
+     "what": "To provide funding for payments for losses of crops due to disasters.",
+     "measure": "H.R. 1319",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 106,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00106.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "117-hr-1319",
+     "date": "2021-03-06",
+     "question": "On the Amendment",
+     "what": "To increase the availability of amounts for the Veterans Community Care Program of the Department of Veterans Affairs.",
+     "measure": "H.R. 1319",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 107,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00107.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "117-hr-1319",
+     "date": "2021-03-06",
+     "question": "On the Motion",
+     "what": "A bill to provide for reconciliation pursuant to title II of S. Con. Res. 5.",
+     "measure": "H.R. 1319",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 108,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00108.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "117-hr-1319",
+     "date": "2021-03-06",
+     "question": "On the Amendment",
+     "what": "To extend the authority for Federal contractors to reimburse employees unable to perform work due to the COVID-19 pandemic from March 31, 2021, to September 30, 2021.",
+     "measure": "H.R. 1319",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 109,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00109.htm",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "contradiction",
+    "label": "broken",
+    "why": "Voted Nay (passage, Mar 6, 2021), the opposite of the statement."
+   },
+   "flags": [
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "high",
+   "also": [],
+   "name": "Mitch McConnell",
+   "measure": "H.R. 1319",
+   "title": "American Rescue Plan Act of 2021",
+   "noProfile": true
+  },
+  {
+   "id": "schiff|117-hr-803|support",
+   "person": "schiff",
+   "bill": "117-hr-803",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Mr. Speaker, I rise in strong support of the Protecting America's Wilderness and Public Lands Act.",
+    "context": "Mr. Speaker, I rise in strong support of the Protecting America's Wilderness and Public Lands Act. Those unfamiliar with Los Angeles may think it is a series of communities interconnected only by freeways.",
+    "date": "2021-02-25",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, February 25, 2021: Colorado Wilderness Act of 2021",
+     "u": "https://www.govinfo.gov/app/details/CREC-2021-02-25/CREC-2021-02-25-pt1-PgH661"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "117-hr-803",
+     "date": "2021-02-26",
+     "question": "On Agreeing to the Amendment",
+     "what": "",
+     "measure": "H.R. 803",
+     "chamber": "H",
+     "congress": 117,
+     "session": 1,
+     "number": 41,
+     "url": "https://clerk.house.gov/Votes/202141",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "117-hr-803",
+     "date": "2021-02-26",
+     "question": "On Agreeing to the Amendment",
+     "what": "",
+     "measure": "H.R. 803",
+     "chamber": "H",
+     "congress": 117,
+     "session": 1,
+     "number": 42,
+     "url": "https://clerk.house.gov/Votes/202142",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "117-hr-803",
+     "date": "2021-02-26",
+     "question": "On Agreeing to the Amendment",
+     "what": "",
+     "measure": "H.R. 803",
+     "chamber": "H",
+     "congress": 117,
+     "session": 1,
+     "number": 43,
+     "url": "https://clerk.house.gov/Votes/202143",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "117-hr-803",
+     "date": "2021-02-26",
+     "question": "On Motion to Recommit",
+     "what": "Colorado Wilderness Act",
+     "measure": "H.R. 803",
+     "chamber": "H",
+     "congress": 117,
+     "session": 1,
+     "number": 44,
+     "url": "https://clerk.house.gov/Votes/202144",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "117-hr-803",
+     "date": "2021-02-26",
+     "question": "On Passage",
+     "what": "Colorado Wilderness Act",
+     "measure": "H.R. 803",
+     "chamber": "H",
+     "congress": 117,
+     "session": 1,
+     "number": 45,
+     "url": "https://clerk.house.gov/Votes/202145",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (passage, Feb 26, 2021), as the statement said they would."
+   },
+   "flags": [
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "high",
+   "also": [],
+   "name": "Adam B. Schiff",
+   "measure": "H.R. 803",
+   "title": "Colorado Wilderness Act",
+   "noProfile": true
+  },
+  {
+   "id": "gallego|116-hr-3250|support",
+   "person": "gallego",
+   "bill": "116-hr-3250",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Madam Speaker, I rise in strong support of H.R. 3250, the Julius Rosenwald and Rosenwald Schools Act, introduced by Representative Danny Davis.",
+    "context": "Madam Speaker, I yield myself such time as I may consume. Madam Speaker, I rise in strong support of H.R. 3250, the Julius Rosenwald and Rosenwald Schools Act, introduced by Representative Danny Davis. This bill directs the National Park Service to conduct a study of sites associated with the life and legacy of Julius Rosenwald.",
+    "date": "2020-12-17",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, December 17, 2020: Julius Rosenwald and the Rosenwald Schools Act of 2020",
+     "u": "https://www.govinfo.gov/app/details/CREC-2020-12-17/CREC-2020-12-17-pt1-PgH7247"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "116-hr-3250",
+     "date": "2020-12-17",
+     "question": "On Motion to Suspend the Rules and Pass, as Amended",
+     "what": "Julius Rosenwald and the Rosenwald Schools Act",
+     "measure": "H.R. 3250",
+     "chamber": "H",
+     "congress": 116,
+     "session": 2,
+     "number": 245,
+     "url": "https://clerk.house.gov/Votes/2020245",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (motion to suspend the rules and pass, as amended, Dec 17, 2020), as the statement said they would."
+   },
+   "flags": [
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "high",
+   "also": [],
+   "name": "Ruben Gallego",
+   "measure": "H.R. 3250",
+   "title": "Julius Rosenwald and the Rosenwald Schools Act",
+   "noProfile": true
+  },
+  {
    "id": "bluntrochester|116-hr-2|support",
    "person": "bluntrochester",
    "bill": "116-hr-2",
@@ -59122,7 +59795,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 29.53,
+    "score": 29.54,
     "words": [
      "border",
      "custom",
@@ -59284,6 +59957,63 @@
    "noProfile": true
   },
   {
+   "id": "stansbury|119-hr-9600|support",
+   "person": "stansbury",
+   "bill": "119-hr-9600",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Mr. Speaker, I urge my colleagues to support this legislation.",
+    "context": "Mr. Speaker, I yield such time as he may consume to the gentleman from Maryland (Mr. Raskin), who is the sponsor of this bill. Mr. Speaker, I urge my colleagues to support this legislation. I thank the sponsor, Mr. Raskin, who is a true patriot and scholar.",
+    "date": "2026-11-17",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, November 17, 2026: Common Sense 250 Act of 2026",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-11-17/CREC-2026-11-17-pt1-PgH6242"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 10,
+    "words": [
+     "common",
+     "sense"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "119-hr-9600",
+     "date": "2026-11-17",
+     "question": "On Motion to Suspend the Rules and Pass",
+     "what": "Common Sense 250 Act",
+     "measure": "H.R. 9600",
+     "chamber": "H",
+     "congress": 119,
+     "session": 2,
+     "number": 325,
+     "url": "https://clerk.house.gov/Votes/2026325",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (motion to suspend the rules and pass, Nov 17, 2026), as the statement said they would."
+   },
+   "flags": [
+    "subject",
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "medium",
+   "also": [],
+   "name": "Melanie A. Stansbury",
+   "measure": "H.R. 9600",
+   "title": "Common Sense 250 Act",
+   "noProfile": true
+  },
+  {
    "id": "meuser|119-hr-1013|support",
    "person": "meuser",
    "bill": "119-hr-1013",
@@ -59361,7 +60091,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 42.5,
+    "score": 42.51,
     "words": [
      "refuel",
      "recycling",
@@ -60623,7 +61353,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 21.84,
+    "score": 21.83,
     "words": [
      "powell",
      "anthony",
@@ -60753,7 +61483,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 21.84,
+    "score": 21.83,
     "words": [
      "kuhlman",
      "jeffrey",
@@ -65782,7 +66512,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 26.6,
+    "score": 26.59,
     "words": [
      "vought",
      "russell",
@@ -66555,7 +67285,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 24.79,
+    "score": 24.78,
     "words": [
      "ukraine",
      "indebtedness",
@@ -66615,7 +67345,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 24.79,
+    "score": 24.78,
     "words": [
      "ukraine",
      "indebtedness",
@@ -66674,7 +67404,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 13.3,
+    "score": 13.29,
     "words": [
      "mustafa",
      "kasubhai",
@@ -67405,7 +68135,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 22.43,
+    "score": 22.42,
     "words": [
      "advance",
      "fire",
@@ -68106,7 +68836,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 26.84,
+    "score": 26.83,
     "words": [
      "mciff",
      "utah",
@@ -68327,7 +69057,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 23.3,
+    "score": 23.29,
     "words": [
      "dubose",
      "melissa",
@@ -68550,7 +69280,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 26.84,
+    "score": 26.83,
     "words": [
      "lund",
      "gretchen",
@@ -68611,7 +69341,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 26.84,
+    "score": 26.83,
     "words": [
      "jacquelyn",
      "austin",
@@ -68869,7 +69599,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 42.61,
+    "score": 42.62,
     "words": [
      "ukraine",
      "israel",
@@ -69045,7 +69775,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 31.78,
+    "score": 31.77,
     "words": [
      "kenly",
      "kiya",
@@ -69121,7 +69851,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 16.84,
+    "score": 16.83,
     "words": [
      "kobick",
      "julia",
@@ -69255,7 +69985,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 20.99,
+    "score": 20.98,
     "words": [
      "delaware",
      "jennifer",
@@ -69522,7 +70252,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 18.3,
+    "score": 18.29,
     "words": [
      "myong",
      "joun",
@@ -69736,7 +70466,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 23.66,
+    "score": 23.65,
     "words": [
      "jacob",
      "joshua",
@@ -69810,7 +70540,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 29.62,
+    "score": 29.63,
     "words": [
      "abortion",
      "reproductive",
@@ -70443,7 +71173,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 23.24,
+    "score": 23.23,
     "words": [
      "schopler",
      "andrew",
@@ -70589,7 +71319,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 31.59,
+    "score": 31.58,
     "words": [
      "ballou",
      "stewart",
@@ -70665,7 +71395,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 21.84,
+    "score": 21.83,
     "words": [
      "guzman",
      "margaret",
@@ -70784,7 +71514,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 18.3,
+    "score": 18.29,
     "words": [
      "adrienne",
      "nelson",
@@ -70959,7 +71689,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 33.09,
+    "score": 33.1,
     "words": [
      "funding",
      "ability",
@@ -71817,7 +72547,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 21.84,
+    "score": 21.83,
     "words": [
      "nina",
      "wang",
@@ -71890,7 +72620,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 9.4,
+    "score": 9.39,
     "words": [
      "guns",
      "safety"
@@ -73377,7 +74107,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 31.84,
+    "score": 31.83,
     "words": [
      "augustin",
      "ruiz",
@@ -74298,8 +75028,8 @@
      "setting",
      "forth",
      "appropriate",
-     "level",
      "businesse",
+     "level",
      "budgetary",
      "family",
      "measure"
@@ -74623,8 +75353,8 @@
      "prohibiting",
      "setting",
      "forth",
-     "appropriate",
-     "illegal"
+     "illegal",
+     "appropriate"
     ]
    },
    "did": [
@@ -75497,7 +76227,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 36.09,
+    "score": 36.1,
     "words": [
      "palm",
      "joan",
@@ -75629,6 +76359,78 @@
    "noProfile": true
   },
   {
+   "id": "schumer|117-pn-794|support",
+   "person": "schumer",
+   "bill": "117-pn-794",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "I urge my colleagues--all of them, and particularly my friends on the other side of the aisle--to vote in favor of Ms. Gupta's nomination today. ____________________",
+    "context": "The effort to elevate highly qualified civil rights attorneys like Ms. Gupta should be bipartisan. I urge my colleagues--all of them, and particularly my friends on the other side of the aisle--to vote in favor of Ms. Gupta's nomination today. ____________________",
+    "date": "2021-04-21",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, April 21, 2021: Nomination of Vanita Gupta",
+     "u": "https://www.govinfo.gov/app/details/CREC-2021-04-21/CREC-2021-04-21-pt1-PgS2090"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 15,
+    "words": [
+     "vanita",
+     "gupta",
+     "attorney"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "117-pn-794",
+     "date": "2021-04-21",
+     "question": "On the Cloture Motion",
+     "what": "Vanita Gupta, of Virginia, to be Associate Attorney General",
+     "measure": "",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 159,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00159.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "117-pn-794",
+     "date": "2021-04-21",
+     "question": "On the Nomination",
+     "what": "Vanita Gupta, of Virginia, to be Associate Attorney General",
+     "measure": "",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 160,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00160.htm",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (nomination, Apr 21, 2021), as the statement said they would."
+   },
+   "flags": [
+    "subject",
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "medium",
+   "also": [],
+   "name": "Charles E. Schumer",
+   "measure": "",
+   "title": "",
+   "noProfile": true
+  },
+  {
    "id": "lee|117-pn-782|oppose",
    "person": "lee",
    "bill": "117-pn-782",
@@ -75699,6 +76501,156 @@
    "noProfile": true
   },
   {
+   "id": "blackburn|117-pn-782|oppose",
+   "person": "blackburn",
+   "bill": "117-pn-782",
+   "side": "oppose",
+   "kind": "promise",
+   "said": {
+    "text": "I voted no, and I will vote no on his confirmation as well, not only because he is unqualified and has no experience in healthcare--Middle Tennessee has more than 100,000 individuals who are employed in the healthcare industry, and all, all are more qualified in healthcare than Xavier Becerra--and not only because his radical views shock just about everyone who speaks to me about him.",
+    "context": "Last week, this body voted to discharge from committee Xavier Becerra's nomination to the Health and Human Services Secretary position. I voted no, and I will vote no on his confirmation as well, not only because he is unqualified and has no experience in healthcare--Middle Tennessee has more than 100,000 individuals who are employed in the healthcare industry, and all, all are more qualified in healthcare than Xavier Becerra--and not only because his radical views shock just about everyone who speaks to me about him. Oh, yes, it was a topic of conversation at church on Sunday but also because, time and again, he has abused his power and weaponized the full force of the government against people whose deeply held, personal, political, and religious views don't align with his own: submit, conform, or else.",
+    "date": "2021-03-17",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, March 17, 2021: Nomination of Xavier Becerra (Executive Calendar)",
+     "u": "https://www.govinfo.gov/app/details/CREC-2021-03-17/CREC-2021-03-17-pt1-PgS1590"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 26.1,
+    "words": [
+     "xavier",
+     "becerra",
+     "human",
+     "health",
+     "secretary",
+     "service"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "117-pn-782",
+     "date": "2021-03-17",
+     "question": "On the Cloture Motion",
+     "what": "Xavier Becerra, of California, to be Secretary of Health and Human Services",
+     "measure": "",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 124,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00124.htm",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "117-pn-782",
+     "date": "2021-03-18",
+     "question": "On the Nomination",
+     "what": "Xavier Becerra, of California, to be Secretary of Health and Human Services",
+     "measure": "",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 125,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00125.htm",
+     "vote": "Nay"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Nay (nomination, Mar 18, 2021), as the statement said they would."
+   },
+   "flags": [
+    "subject",
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "medium",
+   "also": [],
+   "name": "Marsha Blackburn",
+   "measure": "",
+   "title": "",
+   "noProfile": true
+  },
+  {
+   "id": "cruz|117-pn-782|oppose",
+   "person": "cruz",
+   "bill": "117-pn-782",
+   "side": "oppose",
+   "kind": "stance",
+   "said": {
+    "text": "I urge my colleagues on both sides of the aisle to vote against this nomination",
+    "context": "I believe all of us should be united in demanding a Health and Human Services Secretary who is actually qualified to protect our health and defeat this pandemic. I urge my colleagues on both sides of the aisle to vote against this nomination",
+    "date": "2021-03-17",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, March 17, 2021: Nomination of Xavier Becerra (Executive Calendar)",
+     "u": "https://www.govinfo.gov/app/details/CREC-2021-03-17/CREC-2021-03-17-pt1-PgS1590"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 26.1,
+    "words": [
+     "xavier",
+     "becerra",
+     "human",
+     "health",
+     "secretary",
+     "service"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "117-pn-782",
+     "date": "2021-03-17",
+     "question": "On the Cloture Motion",
+     "what": "Xavier Becerra, of California, to be Secretary of Health and Human Services",
+     "measure": "",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 124,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00124.htm",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "117-pn-782",
+     "date": "2021-03-18",
+     "question": "On the Nomination",
+     "what": "Xavier Becerra, of California, to be Secretary of Health and Human Services",
+     "measure": "",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 125,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00125.htm",
+     "vote": "Nay"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Nay (nomination, Mar 18, 2021), as the statement said they would."
+   },
+   "flags": [
+    "subject",
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "medium",
+   "also": [],
+   "name": "Ted Cruz",
+   "measure": "",
+   "title": "",
+   "noProfile": true
+  },
+  {
    "id": "cotton|117-pn-787|oppose",
    "person": "cotton",
    "bill": "117-pn-787",
@@ -75754,6 +76706,64 @@
    "confidence": "medium",
    "also": [],
    "name": "Tom Cotton",
+   "measure": "",
+   "title": "",
+   "noProfile": true
+  },
+  {
+   "id": "blumenthal|117-pn-785|support",
+   "person": "blumenthal",
+   "bill": "117-pn-785",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "I urge my colleagues to vote yes for his confirmation.",
+    "context": "And that is the reason why I am so proud of his success, but also of his vision and his dedication to the future of American education. I urge my colleagues to vote yes for his confirmation. You will be proud you did, just as I am proud to stand here in support of him.",
+    "date": "2021-03-01",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, March 1, 2021: Nomination of Miguel a. Cardona (Executive Session)",
+     "u": "https://www.govinfo.gov/app/details/CREC-2021-03-01/CREC-2021-03-01-pt1-PgS916"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 14.6,
+    "words": [
+     "miguel",
+     "cardona",
+     "education"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "117-pn-785",
+     "date": "2021-03-01",
+     "question": "On the Nomination",
+     "what": "Miguel A. Cardona, of Connecticut, to be Secretary of Education",
+     "measure": "",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 68,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00068.htm",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (nomination, Mar 1, 2021), as the statement said they would."
+   },
+   "flags": [
+    "subject",
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "medium",
+   "also": [],
+   "name": "Richard Blumenthal",
    "measure": "",
    "title": "",
    "noProfile": true
@@ -75815,6 +76825,66 @@
    "noProfile": true
   },
   {
+   "id": "grassley|117-pn-7822|support",
+   "person": "grassley",
+   "bill": "117-pn-7822",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "I fully support this nomination.",
+    "context": "Madam President, tomorrow we are going to be taking up the nomination of former Iowa Governor Tom Vilsack and former Secretary of Agriculture Tom Vilsack and now the nominee to be Secretary of Agriculture again. I fully support this nomination. He has received support from farm and commodity groups across the country, but, more important to this Senator, he received praise from family farmers in Iowa.",
+    "date": "2021-02-22",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, February 22, 2021: Nomination of Thomas J. Vilsack (Executive Calendar)",
+     "u": "https://www.govinfo.gov/app/details/CREC-2021-02-22/CREC-2021-02-22-pt1-PgS758"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 23.56,
+    "words": [
+     "vilsack",
+     "iowa",
+     "thoma",
+     "agriculture",
+     "secretary"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "117-pn-7822",
+     "date": "2021-02-23",
+     "question": "On the Nomination",
+     "what": "Thomas J. Vilsack, of Iowa, to be Secretary of Agriculture",
+     "measure": "",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 63,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00063.htm",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (nomination, Feb 23, 2021), as the statement said they would."
+   },
+   "flags": [
+    "subject",
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "medium",
+   "also": [],
+   "name": "Chuck Grassley",
+   "measure": "",
+   "title": "",
+   "noProfile": true
+  },
+  {
    "id": "warren|roll:117-1-1|oppose",
    "person": "warren",
    "bill": "roll:117-1-1",
@@ -75871,6 +76941,151 @@
    "name": "Elizabeth Warren",
    "measure": "",
    "title": "Objection by Rep. Paul Gosar and Sen. Ted Cruz to Arizona's electoral votes",
+   "noProfile": true
+  },
+  {
+   "id": "blumenthal|116-pn-2239|oppose",
+   "person": "blumenthal",
+   "bill": "116-pn-2239",
+   "side": "oppose",
+   "kind": "stance",
+   "said": {
+    "text": "I urge my colleagues to vote against this nominee for the sake of those 16 million students who are now lacking in having a connection to the internet.",
+    "context": "I hope it is not the result of this nomination if he is confirmed, but my fear is that it will be, and if it is, this body bears a responsibility. I urge my colleagues to vote against this nominee for the sake of those 16 million students who are now lacking in having a connection to the internet. That connectivity is essential to their lives and their educational progress.",
+    "date": "2020-12-08",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, December 8, 2020: Nomination of Nathan a. Simington (Executive Calendar)",
+     "u": "https://www.govinfo.gov/app/details/CREC-2020-12-08/CREC-2020-12-08-pt1-PgS7264-2"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 10,
+    "words": [
+     "simington",
+     "nathan"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "116-pn-2239",
+     "date": "2020-12-08",
+     "question": "On the Cloture Motion",
+     "what": "Nathan A. Simington, of Virginia, to be a Member of the Federal Communications Commission for a term of five years from July 1, 2019",
+     "measure": "",
+     "chamber": "S",
+     "congress": 116,
+     "session": 2,
+     "number": 255,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00255.htm",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "116-pn-2239",
+     "date": "2020-12-08",
+     "question": "On the Nomination",
+     "what": "Nathan A. Simington, of Virginia, to be a Member of the Federal Communications Commission for a term of five years from July 1, 2019",
+     "measure": "",
+     "chamber": "S",
+     "congress": 116,
+     "session": 2,
+     "number": 257,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00257.htm",
+     "vote": "Nay"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Nay (nomination, Dec 8, 2020), as the statement said they would."
+   },
+   "flags": [
+    "subject",
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "medium",
+   "also": [],
+   "name": "Richard Blumenthal",
+   "measure": "",
+   "title": "",
+   "noProfile": true
+  },
+  {
+   "id": "wicker|116-pn-2094|support",
+   "person": "wicker",
+   "bill": "116-pn-2094",
+   "side": "support",
+   "kind": "promise",
+   "said": {
+    "text": "We will vote in a few minutes on the first vote for this outstanding nominee, the cloture vote, and then I have every reason to believe that tomorrow, this outstanding candidate will be confirmed for elevation to the U.S. District Court of the Southern District of Mississippi.",
+    "context": "Mr. President, I rise in strong support of the nomination of Taylor Brantley McNeel for the U.S. District Court for the Southern District of Mississippi. We will vote in a few minutes on the first vote for this outstanding nominee, the cloture vote, and then I have every reason to believe that tomorrow, this outstanding candidate will be confirmed for elevation to the U.S. District Court of the Southern District of Mississippi. Sometimes when we vote, those confirmation votes are party-line votes.",
+    "date": "2020-11-30",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, November 30, 2020: Nomination of Taylor B. Mcneel",
+     "u": "https://www.govinfo.gov/app/details/CREC-2020-11-30/CREC-2020-11-30-pt1-PgS7101"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 23.29,
+    "words": [
+     "mcneel",
+     "taylor",
+     "mississippi",
+     "southern",
+     "district"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "116-pn-2094",
+     "date": "2020-11-30",
+     "question": "On the Cloture Motion",
+     "what": "Taylor B. McNeel, of Mississippi, to be United States District Judge for the Southern District of Mississippi",
+     "measure": "",
+     "chamber": "S",
+     "congress": 116,
+     "session": 2,
+     "number": 240,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00240.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "116-pn-2094",
+     "date": "2020-12-01",
+     "question": "On the Nomination",
+     "what": "Taylor B. McNeel, of Mississippi, to be United States District Judge for the Southern District of Mississippi",
+     "measure": "",
+     "chamber": "S",
+     "congress": 116,
+     "session": 2,
+     "number": 241,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00241.htm",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (nomination, Dec 1, 2020), as the statement said they would."
+   },
+   "flags": [
+    "subject",
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "medium",
+   "also": [],
+   "name": "Roger F. Wicker",
+   "measure": "",
+   "title": "",
    "noProfile": true
   },
   {
@@ -76298,7 +77513,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 59.45,
+    "score": 59.46,
     "words": [
      "lasting",
      "achieve",
@@ -76947,7 +78162,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 39.82,
+    "score": 39.83,
     "words": [
      "commerce",
      "justice",
@@ -77094,7 +78309,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 21.09,
+    "score": 21.1,
     "words": [
      "treasury",
      "human",
@@ -77713,7 +78928,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 11.64,
+    "score": 11.65,
     "words": [
      "improving",
      "procedure",
@@ -81394,7 +82609,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 16.09,
+    "score": 16.1,
     "words": [
      "human",
      "health",
@@ -81467,7 +82682,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 16.09,
+    "score": 16.1,
     "words": [
      "human",
      "health",
@@ -81540,7 +82755,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 16.09,
+    "score": 16.1,
     "words": [
      "human",
      "health",
@@ -81613,7 +82828,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 16.09,
+    "score": 16.1,
     "words": [
      "human",
      "health",
@@ -81686,7 +82901,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 16.09,
+    "score": 16.1,
     "words": [
      "human",
      "health",
@@ -81759,7 +82974,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 16.09,
+    "score": 16.1,
     "words": [
      "human",
      "health",
@@ -82359,7 +83574,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 33.63,
+    "score": 33.64,
     "words": [
      "aeronautic",
      "disapproving",
@@ -83587,7 +84802,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 16.84,
+    "score": 16.83,
     "words": [
      "mattivi",
      "kansa",
@@ -85832,7 +87047,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 25.65,
+    "score": 25.66,
     "words": [
      "terminating",
      "declared",
@@ -86223,7 +87438,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 26.09,
+    "score": 26.1,
     "words": [
      "kennedy",
      "robert",
@@ -86633,7 +87848,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 29.9,
+    "score": 29.91,
     "words": [
      "session",
      "defense",
@@ -87037,7 +88252,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 11.45,
+    "score": 11.44,
     "words": [
      "court",
      "judge",
@@ -88473,7 +89688,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 29.62,
+    "score": 29.63,
     "words": [
      "abortion",
      "reproductive",
@@ -89423,6 +90638,427 @@
    "noProfile": true
   },
   {
+   "id": "duckworth|117-pn-794|support",
+   "person": "duckworth",
+   "bill": "117-pn-794",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "There should be no doubts about these nominees' qualifications for these critical DOJ leadership positions, and I urge my Senate colleagues in joining me to confirm Vanita Gupta and Kristen Clarke.",
+    "context": "Confirming these barrier-breaking women, who would both be the first women of color to formally occupy the positions to which they have been nominated, sends a clear message we are committed to having our Federal Government's leadership look like the country that it serves. There should be no doubts about these nominees' qualifications for these critical DOJ leadership positions, and I urge my Senate colleagues in joining me to confirm Vanita Gupta and Kristen Clarke. I suggest the absence of a quorum.",
+    "date": "2021-04-20",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, April 20, 2021: Covid-19 Hate Crimes Act--Continued",
+     "u": "https://www.govinfo.gov/app/details/CREC-2021-04-20/CREC-2021-04-20-pt1-PgS2051-6"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 10,
+    "words": [
+     "vanita",
+     "gupta"
+    ],
+    "others": [
+     "117-pn-792"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "117-pn-794",
+     "date": "2021-04-21",
+     "question": "On the Cloture Motion",
+     "what": "Vanita Gupta, of Virginia, to be Associate Attorney General",
+     "measure": "",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 159,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00159.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "117-pn-794",
+     "date": "2021-04-21",
+     "question": "On the Nomination",
+     "what": "Vanita Gupta, of Virginia, to be Associate Attorney General",
+     "measure": "",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 160,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00160.htm",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (nomination, Apr 21, 2021), as the statement said they would."
+   },
+   "flags": [
+    "subject",
+    "others",
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "low",
+   "also": [],
+   "name": "Tammy Duckworth",
+   "measure": "",
+   "title": "",
+   "noProfile": true
+  },
+  {
+   "id": "gallego|117-hr-1319|unclear",
+   "person": "gallego",
+   "bill": "117-hr-1319",
+   "side": "unclear",
+   "kind": "stance",
+   "said": {
+    "text": "I have been very encouraged by this administration's renewed commitment to Tribal consultation, and I urge the administration to continue to make good on that commitment by consulting with and deferring to Tribes on the fairest and most accurate way to determine Tribal enrollment population for the purposes of the American Rescue Plan.",
+    "context": "The decision to solely rely on Indian Housing Block Grant formula for the calculation of tribal population resulted in dramatically inaccurate counts for many Tribes. I have been very encouraged by this administration's renewed commitment to Tribal consultation, and I urge the administration to continue to make good on that commitment by consulting with and deferring to Tribes on the fairest and most accurate way to determine Tribal enrollment population for the purposes of the American Rescue Plan. Finally, in order to maximize the effectiveness of this historic investment in Native communities, the American Rescue Plan relief funding must be distributed on an equitable basis.",
+    "date": "2021-03-10",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, March 10, 2021: American Rescue Plan Act of 2021",
+     "u": "https://www.govinfo.gov/app/details/CREC-2021-03-10/CREC-2021-03-10-pt1-PgH1196"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "117-hr-1319",
+     "date": "2021-03-10",
+     "question": "On Motion to Concur in the Senate Amendment",
+     "what": "American Rescue Plan Act",
+     "measure": "H.R. 1319",
+     "chamber": "H",
+     "congress": 117,
+     "session": 1,
+     "number": 72,
+     "url": "https://clerk.house.gov/Votes/202172",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "unclear",
+    "label": "needs a closer look",
+    "why": "Voted Yea (motion to concur in the senate amendment, Mar 10, 2021); the statement doesn't say which way they'd vote."
+   },
+   "flags": [
+    "side",
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "low",
+   "also": [],
+   "name": "Ruben Gallego",
+   "measure": "H.R. 1319",
+   "title": "American Rescue Plan Act of 2021",
+   "noProfile": true
+  },
+  {
+   "id": "schumer|117-hr-1319|unclear",
+   "person": "schumer",
+   "bill": "117-hr-1319",
+   "side": "unclear",
+   "kind": "promise",
+   "said": {
+    "text": "The Senate is going to take a lot of votes, but we are going to power through and finish this bill however long it takes.",
+    "context": "There will be a lengthy amendment process, as the rules of the Senate require. The Senate is going to take a lot of votes, but we are going to power through and finish this bill however long it takes. The American people are counting on us, and our Nation depends on it.",
+    "date": "2021-03-05",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, March 5, 2021: American Rescue Plan Act of 2021",
+     "u": "https://www.govinfo.gov/app/details/CREC-2021-03-05/CREC-2021-03-05-pt1-PgS1217-8"
+    }
+   },
+   "link": {
+    "how": "named",
+    "via": "title"
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "117-hr-1319",
+     "date": "2021-03-06",
+     "question": "On the Motion",
+     "what": "A bill to provide for reconciliation pursuant to title II of S. Con. Res. 5.",
+     "measure": "H.R. 1319",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 102,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00102.htm",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "117-hr-1319",
+     "date": "2021-03-06",
+     "question": "On the Amendment",
+     "what": "To ensure that the 2021 Recovery Rebates are not provided to prisoners.",
+     "measure": "H.R. 1319",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 103,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00103.htm",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "117-hr-1319",
+     "date": "2021-03-06",
+     "question": "On the Amendment",
+     "what": "To ensure that the 2021 Recovery Rebates are not provided to illegal immigrants.",
+     "measure": "H.R. 1319",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 104,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00104.htm",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "117-hr-1319",
+     "date": "2021-03-06",
+     "question": "On the Amendment",
+     "what": "To limit the expansion of premium assistance for households above 500 percent of the federal poverty line.",
+     "measure": "H.R. 1319",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 105,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00105.htm",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "117-hr-1319",
+     "date": "2021-03-06",
+     "question": "On the Amendment",
+     "what": "To provide funding for payments for losses of crops due to disasters.",
+     "measure": "H.R. 1319",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 106,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00106.htm",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "117-hr-1319",
+     "date": "2021-03-06",
+     "question": "On the Amendment",
+     "what": "To increase the availability of amounts for the Veterans Community Care Program of the Department of Veterans Affairs.",
+     "measure": "H.R. 1319",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 107,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00107.htm",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "117-hr-1319",
+     "date": "2021-03-06",
+     "question": "On the Motion",
+     "what": "A bill to provide for reconciliation pursuant to title II of S. Con. Res. 5.",
+     "measure": "H.R. 1319",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 108,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00108.htm",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "117-hr-1319",
+     "date": "2021-03-06",
+     "question": "On the Amendment",
+     "what": "To extend the authority for Federal contractors to reimburse employees unable to perform work due to the COVID-19 pandemic from March 31, 2021, to September 30, 2021.",
+     "measure": "H.R. 1319",
+     "chamber": "S",
+     "congress": 117,
+     "session": 1,
+     "number": 109,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00109.htm",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "unclear",
+    "label": "needs a closer look",
+    "why": "Voted Yea (passage, Mar 6, 2021); the statement doesn't say which way they'd vote."
+   },
+   "flags": [
+    "side",
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "low",
+   "also": [],
+   "name": "Charles E. Schumer",
+   "measure": "H.R. 1319",
+   "title": "American Rescue Plan Act of 2021",
+   "noProfile": true
+  },
+  {
+   "id": "mcconnell|116-sjres-77|oppose",
+   "person": "mcconnell",
+   "bill": "116-sjres-77",
+   "side": "oppose",
+   "kind": "stance",
+   "said": {
+    "text": "If our colleagues make the Senate vote on this measure, I urge all my colleagues to vote against it. ____________________",
+    "context": "A significant competition for influence in the Middle East is underway, and China and Russia will be more than happy to meet the demand for advanced capabilities if the United States simply takes our ball and goes home. If our colleagues make the Senate vote on this measure, I urge all my colleagues to vote against it. ____________________",
+    "date": "2020-12-08",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, December 8, 2020: United Arab Emirates",
+     "u": "https://www.govinfo.gov/app/details/CREC-2020-12-08/CREC-2020-12-08-pt1-PgS7247-6"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 19.51,
+    "words": [
+     "emirate",
+     "arab",
+     "east",
+     "middle"
+    ],
+    "others": [
+     "116-hr-6395"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "116-sjres-77",
+     "date": "2020-12-09",
+     "question": "On the Motion to Discharge",
+     "what": "A joint resolution providing for congressional disapproval of the proposed foreign military sale to the United Arab Emirates of certain defense articles and services.",
+     "measure": "S.J.Res. 77",
+     "chamber": "S",
+     "congress": 116,
+     "session": 2,
+     "number": 261,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00261.htm",
+     "vote": "Nay"
+    }
+   ],
+   "draft": {
+    "assessment": "partial",
+    "label": "partly kept",
+    "why": "Only a procedural vote so far, and it matches: Nay (motion to discharge, Dec 9, 2020)."
+   },
+   "flags": [
+    "conditional",
+    "procedural",
+    "subject",
+    "others",
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "low",
+   "also": [],
+   "name": "Mitch McConnell",
+   "measure": "S.J.Res. 77",
+   "title": "A joint resolution providing for congressional disapproval of the proposed foreign military sale to the United Arab Emirates of certain defense articles and services.",
+   "noProfile": true
+  },
+  {
+   "id": "cotton|116-s-578|support",
+   "person": "cotton",
+   "bill": "116-s-578",
+   "side": "support",
+   "kind": "promise",
+   "said": {
+    "text": "I will support Senator Grassley's language in future legislation, but to pass this bill in the final days of the 116th Congress, the Senate-- and especially in the days ahead in the House--it was vital that we send the unamended bill to the House.",
+    "context": "I support the amendment in concept, but I opposed the amendment today because the original purpose of this bill has always been to address ALS specifically. I will support Senator Grassley's language in future legislation, but to pass this bill in the final days of the 116th Congress, the Senate-- and especially in the days ahead in the House--it was vital that we send the unamended bill to the House. I look forward to working with Senator Grassley in the next Congress to ensure the sustainability of both the Social Security Disability and the ALS trust fund.",
+    "date": "2020-12-02",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, December 2, 2020: Als Disability Insurance Access Act (Executive Session)",
+     "u": "https://www.govinfo.gov/app/details/CREC-2020-12-02/CREC-2020-12-02-pt1-PgS7164-2"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 21.77,
+    "words": [
+     "social security",
+     "disability",
+     "insurance",
+     "social",
+     "security"
+    ],
+    "others": [
+     "116-hr-133"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "116-s-578",
+     "date": "2020-12-02",
+     "question": "On the Amendment",
+     "what": "To increase the overpayment collection threshold for old-age, survivors, and disability insurance benefits.",
+     "measure": "S. 578",
+     "chamber": "S",
+     "congress": 116,
+     "session": 2,
+     "number": 249,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00249.htm",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "116-s-578",
+     "date": "2020-12-02",
+     "question": "On Passage of the Bill",
+     "what": "A bill to amend title II of the Social Security Act to eliminate the five-month waiting period for disability insurance benefits under such title for individuals with amyotrophic lateral sclerosis.",
+     "measure": "S. 578",
+     "chamber": "S",
+     "congress": 116,
+     "session": 2,
+     "number": 250,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00250.htm",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (passage of the bill, Dec 2, 2020), as the statement said they would."
+   },
+   "flags": [
+    "subject",
+    "others",
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "low",
+   "also": [],
+   "name": "Tom Cotton",
+   "measure": "S. 578",
+   "title": "ALS Disability Insurance Access Act of 2019",
+   "noProfile": true
+  },
+  {
    "id": "slotkin|116-hr-266|support",
    "person": "slotkin",
    "bill": "116-hr-266",
@@ -89440,7 +91076,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 24.98,
+    "score": 24.99,
     "words": [
      "funding",
      "environment",
@@ -89667,7 +91303,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 23.3,
+    "score": 23.29,
     "words": [
      "kness",
      "illinoi",
@@ -89745,7 +91381,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 18.05,
+    "score": 18.06,
     "words": [
      "war powers",
      "iran",
@@ -90111,7 +91747,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 21.09,
+    "score": 21.1,
     "words": [
      "treasury",
      "human",
@@ -90228,7 +91864,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 18.3,
+    "score": 18.29,
     "words": [
      "buescher",
      "nebraska",
@@ -91006,7 +92642,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 26.84,
+    "score": 26.85,
     "words": [
      "funding",
      "affair",
@@ -92100,7 +93736,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 16.09,
+    "score": 16.1,
     "words": [
      "human",
      "health",
@@ -92177,7 +93813,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 16.09,
+    "score": 16.1,
     "words": [
      "human",
      "health",

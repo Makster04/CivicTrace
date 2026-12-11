@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "tscott",
  "name": "Tim Scott",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "claims": [
   {
    "claim": "“Secret Service remains unpaid” during the partial government shutdown.",
@@ -61,11 +61,11 @@
    "url": "https://www.washingtonpost.com/politics/2023/08/24/fact-checking-first-republican-primary-debate/"
   },
   {
-   "claim": "\"Let’s fire the 87,000 IRS agents, and hire or double the number of border patrol agents.\"",
+   "claim": "\"Parents who show up at school board meetings, they’re called, under this DOJ, they’re called domestic terrorists.\"",
    "claimant": "Tim Scott",
    "date": "2023-08-24",
    "publisher": "PolitiFact",
-   "rating": "Misleading",
+   "rating": "False",
    "url": "https://politifact.com/article/2023/aug/24/fact-checks-first-republican-presidential-debate/"
   },
   {
@@ -117,11 +117,11 @@
    "url": "https://politifact.com/factchecks/2023/may/19/tim-scott/sen-tim-scott-said-black-homeownership-has-been-st/"
   },
   {
-   "claim": "\"Just before COVID, we had … the lowest unemployment ever recorded for African Americans, Hispanics, and Asian Americans. The lowest for women in nearly 70 years.\"",
+   "claim": "\"It will be easier to vote early in Georgia than in Democrat-run New York.\"",
    "claimant": "Tim Scott",
    "date": "2021-04-29",
    "publisher": "PolitiFact",
-   "rating": "Exaggerated",
+   "rating": "Accurate as to days",
    "url": "https://politifact.com/article/2021/apr/29/fact-checking-sen-tim-scotts-gop-response-presiden/"
   },
   {

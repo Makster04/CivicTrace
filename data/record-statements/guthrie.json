@@ -2,12 +2,36 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "guthrie",
  "name": "Brett Guthrie",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 61,
-  "sentences": 311
+  "speeches": 63,
+  "sentences": 317
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: CONNECTED VEHICLE SECURITY ACT OF 2026",
+   "title": "CONNECTED VEHICLE SECURITY ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6670.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today in strong support of H.R. 8730, the Connected Vehicle Security Act.",
+    "The Connected Vehicle Security Act addresses these important challenges, ensuring the U.S. automotive industry continues its ability to grow, innovate, and provide safe and affordable vehicles for its consumers.",
+    "This bipartisan bill has broad support from a diverse coalition of stakeholders, including the automotive industry, trucking sector, and labor organizations.",
+    "I will tell you, without just the persistence of working through all the traps there are to bring this kind of complicated legislation to the floor--because it does deal with world trade, world economy, and national security."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: MAMMOTH CAVE NATIONAL PARK BOUNDARY ADJUSTMENT ACT OF 2026",
+   "title": "MAMMOTH CAVE NATIONAL PARK BOUNDARY ADJUSTMENT ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6704.htm",
+   "sentences": [
+    "This acquisition notably includes no private property, is on a conservation easement that restricts any development, and because of its current nonprofit ownership status, the local tax base will not be impacted.",
+    "Mr. Speaker, I urge support for this bill."
+   ]
+  },
   {
    "date": "2026-12-01",
    "source": "floor",

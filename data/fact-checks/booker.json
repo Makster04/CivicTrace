@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "booker",
  "name": "Cory A. Booker",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "claims": [
   {
    "claim": "\"The consumer confidence in this country has gone way down.\"",
@@ -101,7 +101,7 @@
    "url": "https://politifact.com/article/2019/jun/27/fact-checking-democratic-debate-miami-night-1/"
   },
   {
-   "claim": "\"In states like Connecticut that [enacted a permit-to-purchase gun law], they saw 40 percent drops in gun violence and 15 percent drops in suicides.\"",
+   "claim": "Insurance companies' overhead cost \"15 percent, while Medicare’s overhead is only at 2 percent.\"",
    "claimant": "Sen. Cory Booker",
    "date": "2019-06-27",
    "publisher": "FactCheck.org",
@@ -117,7 +117,7 @@
    "url": "https://politifact.com/factchecks/2019/may/20/cory-booker/fact-checking-cory-bookers-statistic-about-connect/"
   },
   {
-   "claim": "“Most people don’t know that consumer product safety literally — one industry that’s been exempted is the gun lobby. So we have different regulations for toy guns and no regulations for the weapons on our streets that are killing so many people.”",
+   "claim": "“In the US we have more federal regulation over toy guns than real ones”",
    "claimant": "Cory Booker",
    "date": "2019-05-13",
    "publisher": "The Washington Post",
@@ -131,6 +131,14 @@
    "publisher": "PolitiFact",
    "rating": "Mostly False",
    "url": "https://politifact.com/factchecks/2019/may/10/cory-booker/cory-bookers-claim-about-no-regulations-firearms-m/"
+  },
+  {
+   "claim": "“In 2017, there were more marijuana arrests in this country than all violent crime arrests combined.”",
+   "claimant": "Cory Booker",
+   "date": "2019-04-15",
+   "publisher": "The Washington Post",
+   "rating": "True",
+   "url": "https://www.washingtonpost.com/politics/2019/04/15/guide-democratic-talking-points-not-far-off-mark/"
   },
   {
    "claim": "Says President Donald Trump \"cut funding from the Justice Department to investigate these domestic terrorist groups, these white supremacist groups.\"",

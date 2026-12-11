@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "warren",
  "name": "Elizabeth Warren",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "claims": [
   {
    "claim": "“If every one of the 340 million people in America paid a new $35 copay to visit the doctor, that still wouldn’t be enough to cover how much Meta would get from just one tax break in Donald Trump's ‘Big Beautiful Bill.’\"",
@@ -85,11 +85,11 @@
    "url": "https://politifact.com/factchecks/2020/jan/29/elizabeth-warren/warren-right-presidents-have-power-address-drug-pr/"
   },
   {
-   "claim": "Wealth tax will cover \"Universal child care ... Universal pre-K ... $800 billion in our public K-12 schools ... Universal tuition-free technical school, 2-year college, 4-year college.\"",
+   "claim": "The Warren wealth tax would fall on \"the top 1/10 of 1%.\"",
    "claimant": "Elizabeth Warren",
    "date": "2020-01-23",
    "publisher": "PolitiFact",
-   "rating": "Revenues might fall short",
+   "rating": "Largely correct",
    "url": "https://politifact.com/article/2020/jan/23/stump-speech-analyzer-elizabeth-warren/"
   },
   {
@@ -139,6 +139,14 @@
    "publisher": "FactCheck.org",
    "rating": "Misleading",
    "url": "https://www.factcheck.org/2019/11/warren-misleads-on-her-kids-schooling/"
+  },
+  {
+   "claim": "\"Today in America — a new study came out — 20 years out, whites who borrowed money, 94% of them have paid off their student loan debt; 5% of African-Americans have paid it off.\"",
+   "claimant": "Elizabeth Warren",
+   "date": "2019-11-20",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2019/nov/21/elizabeth-warren/elizabeth-warren-misstates-findings-racial-dispari/"
   },
   {
    "claim": "“It’s time for a wealth tax in America. I have heard there are some billionaires who don’t support this plan… All we are saying is when you make it big, pitch in two cents so everyone else gets a chance to make it.”",
@@ -205,7 +213,7 @@
    "url": "https://www.washingtonpost.com/politics/2019/09/30/are-sanders-warren-grassroots-funded/"
   },
   {
-   "claim": "\"I was in the United States Senate when 54 senators said let’s do background checks, let’s get rid of assault weapons, and with 54 senators, it failed because of the filibuster.”",
+   "claim": "\"I was in the United States Senate when 54 senators said let’s do background checks, let’s get rid of assault weapons, and with 54 senators, it failed because of the filibuster.\"",
    "claimant": "Elizabeth Warren",
    "date": "2019-09-13",
    "publisher": "FactCheck.org",
@@ -213,7 +221,7 @@
    "url": "https://www.factcheck.org/2019/09/factchecking-the-september-democratic-debate/"
   },
   {
-   "claim": "\"I was in the United States Senate when 54 senators said let’s do background checks, let’s get rid of assault weapons, and with 54 senators, it failed because of the filibuster.”",
+   "claim": "\"I was in the United States Senate when 54 senators said let’s do background checks, let’s get rid of assault weapons, and with 54 senators, it failed because of the filibuster.\"",
    "claimant": "Elizabeth Warren",
    "date": "2019-09-13",
    "publisher": "The Washington Post",
@@ -227,14 +235,6 @@
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2019/sep/13/elizabeth-warren/sen-elizabeth-warren-conflated-votes-assault-weapo/"
-  },
-  {
-   "claim": "\"70% of the pollution of the carbon that we're throwing into the air comes from three industries.\"",
-   "claimant": "Elizabeth Warren",
-   "date": "2019-09-04",
-   "publisher": "PolitiFact",
-   "rating": "Half True",
-   "url": "https://politifact.com/factchecks/2019/sep/06/elizabeth-warren/elizabeth-warren-blamed-3-industries-70-greenhouse/"
   },
   {
    "claim": "\"We lag behind many other developed nations in connectivity and speed, while also paying more for that service.\"",
@@ -285,14 +285,6 @@
    "url": "https://politifact.com/factchecks/2019/aug/20/elizabeth-warren/warren-makes-point-disparities-insurance-coverage/"
   },
   {
-   "claim": "\"I spent a big chunk of my life studying why families go broke, and one of the No. 1 reasons is the cost of health care, medical bills. And that’s not just for people who don't have insurance. It's for people who have insurance.\"",
-   "claimant": "Elizabeth Warren",
-   "date": "2019-06-27",
-   "publisher": "PolitiFact",
-   "rating": "Needs context",
-   "url": "https://politifact.com/article/2019/jun/27/fact-checking-democratic-debate-miami-night-1/"
-  },
-  {
    "claim": "“I spent a big chunk of my life studying why families go broke. And one of the number-one reasons is the cost of health care, medical bills. And that’s not just for people who don’t have insurance. It’s for people who have insurance.”",
    "claimant": "Elizabeth Warren",
    "date": "2019-06-27",
@@ -339,6 +331,14 @@
    "publisher": "PolitiFact",
    "rating": "True",
    "url": "https://politifact.com/factchecks/2019/apr/30/elizabeth-warren/elizabeth-warren-says-she-warned-about-financial-c/"
+  },
+  {
+   "claim": "\"A generation ago, 37 cents out of every food dollar went into a farmer’s pocket. Today, it’s 15 cents.”",
+   "claimant": "Elizabeth Warren",
+   "date": "2019-04-15",
+   "publisher": "The Washington Post",
+   "rating": "Depends on math",
+   "url": "https://www.washingtonpost.com/politics/2019/04/15/guide-democratic-talking-points-not-far-off-mark/"
   },
   {
    "claim": "Mergers and integration in agribusiness \"squeeze\" family farms, and \"the result is that farmers are getting a record-low amount of every dollar Americans spend on food.\"",
@@ -411,6 +411,14 @@
    "publisher": "The Washington Post",
    "rating": "Wrong",
    "url": "https://www.washingtonpost.com/news/fact-checker/wp/2018/06/29/elizabeth-warrens-faulty-claim-about-marijuana-arrests/"
+  },
+  {
+   "claim": "The facts behind Elizabeth Warren, her claimed Native American ties and Trump's 'Pocahontas' insult",
+   "claimant": "Elizabeth Warren",
+   "date": "2017-12-01",
+   "publisher": "PolitiFact",
+   "rating": "She told law schools",
+   "url": "https://politifact.com/article/2017/dec/01/facts-behind-elizabeth-warren-and-her-native-ameri/"
   },
   {
    "claim": "\"Donald Trump said he was excited for the 2008 housing crash that devastated millions of American families, because he thought it would help him scoop up more real estate on the cheap.\"",

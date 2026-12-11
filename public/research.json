@@ -1871,7 +1871,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -5496,7 +5496,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -8560,7 +8560,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -15529,7 +15529,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -21318,7 +21318,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -28036,7 +28036,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -33137,7 +33137,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -60916,7 +60916,7 @@
       }
     }
   ],
-  "ie_asof": "2026-12-09",
+  "ie_asof": "2026-12-10",
   "cands": [
     {
       "id": "talarico",
@@ -61149,7 +61149,7 @@
         "asof": "2026-06-30"
       },
       "fecNotes": "Coverage 2025-09-08..2026-06-30. Committee page totals used; candidate page shows receipts 68,555,930.42 and disbursements 47,007,775.34 (both $5,000 lower; cash identical). Committee receipts reconcile exactly: indiv+PAC+transfers+other receipts 32,496.68+offsets 63.62. No pre-runoff report filed. APR Q 2026 (F3A 2011132) 11C fetched in a later pass: 40/40 rows = 151108.24 (matches subtotal).",
-      "cycleLabel": "Sep 2025 – Oct 2026",
+      "cycleLabel": "Sep 2025 – Nov 2026",
       "cycleNote": "two-year cycle (2025–26)",
       "ideo": null,
       "ideoKind": "none",
@@ -61167,26 +61167,26 @@
         "Texas House of Representatives, District 52, 2018–2023"
       ],
       "camp": {
-        "receipts": 146349912.38,
-        "indiv": 139776602.82,
-        "itemized": 64476670.08,
-        "unitemized": 75299932.74,
+        "receipts": 173348831.8,
+        "indiv": 164091704.16,
+        "itemized": 75827227.69,
+        "unitemized": 88264476.47,
         "party": 62000,
-        "pac": 468805.64,
-        "transfers": 5983937.57,
+        "pac": 548763.02,
+        "transfers": 8568396.93,
         "candidate": 0,
         "loans": 0,
-        "disbursements": 136427054.98,
-        "cash": 9922857.4,
+        "disbursements": 169341178.08,
+        "cash": 4007653.72,
         "debts": 0,
         "cmte": "Talarico For Texas",
         "cmteId": "C00919084",
         "start": "2025-09-08",
-        "end": "2026-10-14",
+        "end": "2026-11-23",
         "missing": false,
         "src": "https://www.fec.gov/data/committee/C00919084/?cycle=2026",
-        "note": "Figures from the FEC's committee totals through 2026-10-14 (npm run money:update).",
-        "other": 58566.35,
+        "note": "Figures from the FEC's committee totals through 2026-11-23 (npm run money:update).",
+        "other": 77967.69,
         "loansKnown": true,
         "self": 0,
         "selfShare": 0,
@@ -62195,7 +62195,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -63124,20 +63124,20 @@
           ]
         ],
         "same": {
-          "end": "2026-10-14",
-          "receipts": 146349912.38,
+          "end": "2026-11-23",
+          "receipts": 173348831.8,
           "forBy": {
-            "super_pac": 45855127.37,
-            "other": 61934.39,
+            "super_pac": 103593010.46,
+            "other": 173702.09,
             "party": 0
           },
           "forAfter": {
-            "super_pac": 57737883.09,
-            "other": 111767.7,
+            "super_pac": 0,
+            "other": 0,
             "party": 0
           },
-          "for": 45917061.76,
-          "after": 57849650.79
+          "for": 103766712.55,
+          "after": 0
         },
         "dupRemoved": {
           "n": 1,
@@ -63893,7 +63893,7 @@
         "asof": "2026-07-15"
       },
       "fecNotes": "Coverage 2025-01-01..2026-07-15 (latest report is the Michigan pre-primary, 07/01-07/15, outside the Jan-Jun itemization window). Committee receipts reconcile exactly (indiv+PAC+offsets 34,427.99+other 4.65). Other authorized committee: INDEPENDENTS FOR ABDUL (C00961805), not included. JUL Q 2026 (F3A 2005720) 11C fetched in a later pass: 10/10 rows = 29020.23 (matches subtotal).",
-      "cycleLabel": "Jan 2025 – Oct 2026",
+      "cycleLabel": "Jan 2025 – Nov 2026",
       "cycleNote": "two-year cycle (2025–26)",
       "ideo": null,
       "ideoKind": "none",
@@ -63908,26 +63908,26 @@
       },
       "stateLeg": [],
       "camp": {
-        "receipts": 53830872.19,
-        "indiv": 47199664.7,
-        "itemized": 27959392.14,
-        "unitemized": 19240272.56,
-        "party": 65850,
-        "pac": 404657.71,
-        "transfers": 6030960.32,
+        "receipts": 71769165.03,
+        "indiv": 64240377.95,
+        "itemized": 35327378.9,
+        "unitemized": 28912999.05,
+        "party": 72992,
+        "pac": 555244.36,
+        "transfers": 6762809.06,
         "candidate": 0,
         "loans": 0,
-        "disbursements": 51096843.3,
-        "cash": 2734028.89,
+        "disbursements": 70410683.53,
+        "cash": 1358481.5,
         "debts": 0,
         "cmte": "Abdul For U.S. Senate",
         "cmteId": "C00902668",
         "start": "2025-01-01",
-        "end": "2026-10-14",
+        "end": "2026-11-23",
         "missing": false,
         "src": "https://www.fec.gov/data/committee/C00902668/?cycle=2026",
-        "note": "Figures from the FEC's committee totals through 2026-10-14 (npm run money:update).",
-        "other": 129739.46,
+        "note": "Figures from the FEC's committee totals through 2026-11-23 (npm run money:update).",
+        "other": 137741.66,
         "loansKnown": true,
         "self": 0,
         "selfShare": 0,
@@ -64201,7 +64201,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -65370,20 +65370,20 @@
           ]
         ],
         "same": {
-          "end": "2026-10-14",
-          "receipts": 53830872.19,
+          "end": "2026-11-23",
+          "receipts": 71769165.03,
           "forBy": {
-            "super_pac": 44310619.78,
-            "other": 1229782.72,
+            "super_pac": 82023220.62,
+            "other": 2465005.37,
             "party": 0
           },
           "forAfter": {
-            "super_pac": 37712600.84,
-            "other": 1235222.65,
+            "super_pac": 0,
+            "other": 0,
             "party": 0
           },
-          "for": 45540402.5,
-          "after": 38947823.49
+          "for": 84488225.99,
+          "after": 0
         },
         "dupRemoved": {
           "n": 0,
@@ -67612,7 +67612,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -70225,7 +70225,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -74441,7 +74441,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -77447,7 +77447,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -79457,7 +79457,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -84711,7 +84711,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -88016,7 +88016,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -90720,7 +90720,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": true,
         "incomplete": [
           "Independent expenditures for or against independent candidate Seth Bodnar are not in the compiled data set used here (it leaves out spending on third-party and independent candidates), so outside spending in this race is undercounted for all three candidates."
@@ -92972,7 +92972,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -96481,7 +96481,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -99696,7 +99696,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -101484,7 +101484,7 @@
         "asof": "2026-06-30"
       },
       "fecNotes": "New principal committee registered 2025-08-18; committee page coverage 2025-08-11..2026-06-30 (only one authorized committee; candidate page totals identical). Candidate page notes the earlier Brown Senate committee was converted to a PAC, DIGNITY OF WORK PAC (C00264697). Receipts reconcile exactly: indiv+party 200+PAC+transfers+offsets 20,882.90+other receipts 237,933.15; total loans 0 (candidate loans not separately shown, so 0). Disbursements = operating 22,086,346.77 + refunds 243,146.01 + other 7,000.00; cash = receipts - disbursements. No amendments to any 2026 F3 report (F3L lobbyist-bundling reports filed alongside each, not itemized here). 11C itemization, all matching page subtotals and non-memo counts: APR Q 35/35 = 101,396.31 (2 ActBlue conduit memo rows 3,500 + 5,000 skipped; the earmarked non-memo rows NO SURRENDER FUND 3,500 and SEIU COPE 5,000 kept; first extraction missed SEIU COPE, recovered on re-read); PRE-PRIMARY 6/6 = 11,500.00; JUL Q 37/37 = 148,000.00 (2 ActBlue memo rows 1,000 + 5,000 skipped; earmarked non-memo rows Muskingum County Democratic Party 1,000 and SEIU COPE 5,000 kept). 11C includes Ohio county/local Democratic party committees and state/local candidate committees (e.g. Allen County Democratic Party 1,000; Kent Smith Committee 1,000). Jan-Jun 2026 itemized PAC total 260,896.31 vs 861,022.72 cycle PAC summary.",
-      "cycleLabel": "Aug 2025 – Oct 2026",
+      "cycleLabel": "Aug 2025 – Nov 2026",
       "cycleNote": "two-year cycle (2025–26)",
       "ideo": null,
       "ideoKind": "former_noscore",
@@ -101504,26 +101504,26 @@
         "Ohio House of Representatives, 1975–1982"
       ],
       "camp": {
-        "receipts": 68409199.85,
-        "indiv": 57861942.19,
-        "itemized": 35423801.47,
-        "unitemized": 22438140.72,
+        "receipts": 77242027.47,
+        "indiv": 65389459.58,
+        "itemized": 39775634.46,
+        "unitemized": 25613825.12,
         "party": 200,
-        "pac": 1055782.73,
-        "transfers": 9159247.44,
+        "pac": 1142950.6,
+        "transfers": 10371140.53,
         "candidate": 0,
         "loans": 0,
-        "disbursements": 63956396.53,
-        "cash": 4452803.32,
+        "disbursements": 74823606.35,
+        "cash": 2418421.12,
         "debts": 0,
         "cmte": "Friends Of Sherrod Brown",
         "cmteId": "C00916288",
         "start": "2025-08-11",
-        "end": "2026-10-14",
+        "end": "2026-11-23",
         "missing": false,
         "src": "https://www.fec.gov/data/committee/C00916288/?cycle=2026",
-        "note": "Figures from the FEC's committee totals through 2026-10-14 (npm run money:update).",
-        "other": 332027.49,
+        "note": "Figures from the FEC's committee totals through 2026-11-23 (npm run money:update).",
+        "other": 338276.76,
         "loansKnown": true,
         "self": 0,
         "selfShare": 0,
@@ -103362,7 +103362,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -104151,20 +104151,20 @@
           ]
         ],
         "same": {
-          "end": "2026-10-14",
-          "receipts": 68409199.85,
+          "end": "2026-11-23",
+          "receipts": 77242027.47,
           "forBy": {
-            "super_pac": 65168045.82,
-            "other": 1173639.04,
+            "super_pac": 131017450.14,
+            "other": 2872329,
             "party": 0
           },
           "forAfter": {
-            "super_pac": 65849404.32,
-            "other": 1698689.96,
+            "super_pac": 0,
+            "other": 0,
             "party": 0
           },
-          "for": 66341684.86,
-          "after": 67548094.28
+          "for": 133889779.14,
+          "after": 0
         },
         "dupRemoved": {
           "n": 0,
@@ -109695,7 +109695,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [
           "Independent expenditures for or against independent candidate Dan Osborn are not in the compiled data set used here (it leaves out spending on third-party and independent candidates), so outside spending in this race is undercounted for both candidates."
@@ -112569,7 +112569,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -115250,7 +115250,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -116599,7 +116599,7 @@
         "asof": "2026-07-15"
       },
       "fecNotes": "Committee page coverage 2026-02-26..2026-07-15 (latest report is PRE-PRIMARY F3N 2001752, 2026-07-01..07-15, outside the Jan-Jun window so not itemized); summary figures run through 2026-07-15, not 06-30. Receipts reconcile exactly: indiv+PAC+candidate 50+loans 50,000+other receipts 3,038.54+offsets 660.72. Debts = $50,000 candidate loan. Only one Jan-Jun report (JUL Q 2026, no amendment); 11C 3/3 rows = 15,000.00 matches subtotal. Summary PAC total 17,500 vs 15,000 itemized Jan-Jun implies 2,500 received in the 07/01-07/15 pre-primary period (not fetched).",
-      "cycleLabel": "Feb 2026 – Oct 2026",
+      "cycleLabel": "Feb 2026 – Nov 2026",
       "cycleNote": "two-year cycle (2025–26)",
       "ideo": null,
       "ideoKind": "none",
@@ -116614,29 +116614,29 @@
       },
       "stateLeg": [],
       "camp": {
-        "receipts": 19175044.34,
-        "indiv": 16526007.87,
-        "itemized": 11851871.79,
-        "unitemized": 4674136.08,
-        "party": 600,
-        "pac": 245500,
-        "transfers": 2313000,
+        "receipts": 24935817.98,
+        "indiv": 20778430.84,
+        "itemized": 14366827.63,
+        "unitemized": 6411603.21,
+        "party": 5600,
+        "pac": 334150,
+        "transfers": 3719628.27,
         "candidate": 205.93,
         "loans": 50000,
-        "disbursements": 16300680.6,
-        "cash": 2874363.74,
-        "debts": 50000,
+        "disbursements": 24434327.6,
+        "cash": 501490.38,
+        "debts": 573944.42,
         "cmte": "Hamilton For Kansas",
         "cmteId": "C00948901",
         "start": "2026-02-26",
-        "end": "2026-10-14",
+        "end": "2026-11-23",
         "missing": false,
         "src": "https://www.fec.gov/data/committee/C00948901/?cycle=2026",
-        "note": "Figures from the FEC's committee totals through 2026-10-14 (npm run money:update).",
-        "other": 39730.54,
+        "note": "Figures from the FEC's committee totals through 2026-11-23 (npm run money:update).",
+        "other": 47802.94,
         "loansKnown": true,
         "self": 50205.93,
-        "selfShare": 0.3,
+        "selfShare": 0.2,
         "researchNote": {
           "through": "2026-07-15",
           "text": "Committee page coverage 2026-02-26..2026-07-15 (latest report is PRE-PRIMARY F3N 2001752, 2026-07-01..07-15, outside the Jan-Jun window so not itemized); summary figures run through 2026-07-15, not 06-30. Receipts reconcile exactly: indiv+PAC+candidate 50+loans 50,000+other receipts 3,038.54+offsets 660.72. Debts = $50,000 candidate loan. Only one Jan-Jun report (JUL Q 2026, no amendment); 11C 3/3 rows = 15,000.00 matches subtotal. Summary PAC total 17,500 vs 15,000 itemized Jan-Jun implies 2,500 received in the 07/01-07/15 pre-primary period (not fetched)."
@@ -116981,7 +116981,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -117455,20 +117455,20 @@
           ]
         ],
         "same": {
-          "end": "2026-10-14",
-          "receipts": 19175044.34,
+          "end": "2026-11-23",
+          "receipts": 24935817.98,
           "forBy": {
-            "super_pac": 15507388.94,
-            "other": 500,
+            "super_pac": 55832006.08,
+            "other": 210048,
             "party": 0
           },
           "forAfter": {
-            "super_pac": 40324617.14,
-            "other": 209548,
+            "super_pac": 0,
+            "other": 0,
             "party": 0
           },
-          "for": 15507888.94,
-          "after": 40534165.14
+          "for": 56042054.08,
+          "after": 0
         },
         "dupRemoved": {
           "n": 0,
@@ -119878,7 +119878,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -121294,7 +121294,7 @@
         "asof": "2026-06-30"
       },
       "fecNotes": "House candidate (NY-17, D). Committee page coverage 2025-01-01..2026-06-30. Receipts: indiv+PAC+candidate 7,000+transfers 178,517 = 4,314,667.68; remaining 2,789.64 is offsets/other receipts (not separately shown). APR Q uses F3A 1984896 (original F3N 1966643). 11C: APR Q 19/19 = 46,050.00 (matches); JUL Q 36/36 = 248,174.76 (matches; includes two non-memo transfers from nominee funds: H-NY-17-D NOMINEE FUND 2026 53,068.37 and NY17 2026 DEMOCRATIC NOMINEE FUND 100,106.39, which are counted in the page subtotal). PRE-PRIMARY: page shows 14 non-memo rows / 61,765.67; one non-memo ACTBLUE row of 44,065.66 skipped per spec (ActBlue rule), so 13 rows / 17,700.01 itemized; 3 EQUALITY PAC redesignation memo rows excluded. Jan-Jun 2026 page subtotals total 355,990.43 of the 422,990.43 summary PAC figure (rest received in 2025).",
-      "cycleLabel": "Jan 2025 – Oct 2026",
+      "cycleLabel": "Jan 2025 – Nov 2026",
       "cycleNote": "two-year cycle (2025–26)",
       "ideo": null,
       "ideoKind": "none",
@@ -121309,26 +121309,26 @@
       },
       "stateLeg": [],
       "camp": {
-        "receipts": 10706692.07,
-        "indiv": 9386799.09,
-        "itemized": 7279353.62,
-        "unitemized": 2107445.47,
-        "party": 10983.11,
-        "pac": 523403.94,
-        "transfers": 764334.55,
+        "receipts": 12062498.6,
+        "indiv": 10458194.32,
+        "itemized": 8013790.26,
+        "unitemized": 2444404.06,
+        "party": 23700,
+        "pac": 662312.7,
+        "transfers": 889750.98,
         "candidate": 7000,
         "loans": 0,
-        "disbursements": 9758152.57,
-        "cash": 948539.5,
+        "disbursements": 11921772.92,
+        "cash": 140725.68,
         "debts": 0,
         "cmte": "Cait For New York",
         "cmteId": "C00900431",
         "start": "2025-01-01",
-        "end": "2026-10-14",
+        "end": "2026-11-23",
         "missing": false,
         "src": "https://www.fec.gov/data/committee/C00900431/?cycle=2026",
-        "note": "Figures from the FEC's committee totals through 2026-10-14 (npm run money:update).",
-        "other": 14171.38,
+        "note": "Figures from the FEC's committee totals through 2026-11-23 (npm run money:update).",
+        "other": 21540.6,
         "loansKnown": true,
         "self": 7000,
         "selfShare": 0.1,
@@ -121814,7 +121814,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -122297,20 +122297,20 @@
           ]
         ],
         "same": {
-          "end": "2026-10-14",
-          "receipts": 10706692.07,
+          "end": "2026-11-23",
+          "receipts": 12062498.6,
           "forBy": {
-            "super_pac": 3281526.6,
-            "other": 25088.66,
+            "super_pac": 6671413.33,
+            "other": 178834.42,
             "party": 238215
           },
           "forAfter": {
-            "super_pac": 3389886.73,
-            "other": 153745.76,
+            "super_pac": 0,
+            "other": 0,
             "party": 0
           },
-          "for": 3544830.26,
-          "after": 3543632.49
+          "for": 7088462.75,
+          "after": 0
         },
         "dupRemoved": {
           "n": 0,
@@ -122904,7 +122904,7 @@
         "asof": "2026-06-30"
       },
       "fecNotes": "House candidate (CO-08, D). Committee page coverage 2025-01-27..2026-06-30; candidate page totals identical (receipts, disbursements, cash, debts). Receipts reconcile exactly: indiv+PAC+transfers+offsets 3,768.41+other 1,800.42. Candidate page also lists leadership PAC AMERICAN DREAM FOR ALL PAC (C00946483), which gave 3,500 on JUL Q 11C. No amendments for 2026 reports. 11C itemization all match subtotals: APR Q 6/6=12,500.00; PRE-PRIMARY 10/10=34,500.00; JUL Q 8/8=22,500.00 (includes SEIU COPE 5,000 labeled 'Earmarked Contribution: See Below', non-memo; paired ActBlue memo row excluded). Jan-Jun 2026 total 69,500.00 of the 92,650.00 summary PAC figure (rest received in 2025).",
-      "cycleLabel": "Jan 2025 – Oct 2026",
+      "cycleLabel": "Jan 2025 – Nov 2026",
       "cycleNote": "two-year cycle (2025–26)",
       "ideo": null,
       "ideoKind": "none",
@@ -122921,26 +122921,26 @@
         "Colorado House of Representatives, District 32, October 2023–September 2026 (appointed by vacancy committee in 2023"
       ],
       "camp": {
-        "receipts": 9459070.43,
-        "indiv": 8269828.34,
-        "itemized": 4794790.09,
-        "unitemized": 3475038.25,
-        "party": 0,
-        "pac": 472826.51,
-        "transfers": 710671.52,
+        "receipts": 10578523.49,
+        "indiv": 9145713.99,
+        "itemized": 5230005.07,
+        "unitemized": 3915708.92,
+        "party": 100,
+        "pac": 620747.23,
+        "transfers": 805143.21,
         "candidate": 0,
         "loans": 0,
-        "disbursements": 8456428.08,
-        "cash": 1002642.35,
+        "disbursements": 10385832.83,
+        "cash": 192690.66,
         "debts": 0,
         "cmte": "Manny Rutinel For Congress",
         "cmteId": "C00896670",
         "start": "2025-01-27",
-        "end": "2026-10-14",
+        "end": "2026-11-23",
         "missing": false,
         "src": "https://www.fec.gov/data/committee/C00896670/?cycle=2026",
-        "note": "Figures from the FEC's committee totals through 2026-10-14 (npm run money:update).",
-        "other": 5744.06,
+        "note": "Figures from the FEC's committee totals through 2026-11-23 (npm run money:update).",
+        "other": 6819.06,
         "loansKnown": true,
         "self": 0,
         "selfShare": 0,
@@ -124177,7 +124177,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -124680,20 +124680,20 @@
           ]
         ],
         "same": {
-          "end": "2026-10-14",
-          "receipts": 9459070.43,
+          "end": "2026-11-23",
+          "receipts": 10578523.49,
           "forBy": {
-            "super_pac": 6441264.03,
-            "other": 459644.34,
+            "super_pac": 13404764.2,
+            "other": 944673.04,
             "party": 0
           },
           "forAfter": {
-            "super_pac": 6963500.17,
-            "other": 485028.7,
+            "super_pac": 0,
+            "other": 0,
             "party": 0
           },
-          "for": 6900908.37,
-          "after": 7448528.87
+          "for": 14349437.24,
+          "after": 0
         },
         "dupRemoved": {
           "n": 2,
@@ -127091,7 +127091,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -128362,7 +128362,7 @@
         "asof": "2026-10-14"
       },
       "fecNotes": "From the FEC's committee summary file for Scott Colom For Senate (C00918359), 2025-08-21 to 2026-10-14. Outside spending from the FEC's independent-expenditure file, general election, through Sept. 30, 2026, like every profile.",
-      "cycleLabel": "Aug 2025 – Oct 2026",
+      "cycleLabel": "Aug 2025 – Nov 2026",
       "cycleNote": "two-year cycle (2025–26)",
       "ideo": null,
       "ideoKind": "none",
@@ -128377,29 +128377,33 @@
       },
       "stateLeg": [],
       "camp": {
-        "receipts": 4400889.53,
-        "indiv": 3591840.45,
-        "itemized": 2605683.74,
-        "unitemized": 986156.71,
-        "party": 600,
-        "pac": 418385,
-        "transfers": 364100,
+        "receipts": 15515992.38,
+        "indiv": 6347946.53,
+        "itemized": 3729024.06,
+        "unitemized": 2618922.47,
+        "party": 1800,
+        "pac": 480938,
+        "transfers": 429154.98,
         "candidate": 293.29,
         "loans": 25000,
-        "disbursements": 3382172.58,
-        "cash": 1018716.95,
-        "debts": 175987.95,
+        "disbursements": 8821636.14,
+        "cash": 6694356.24,
+        "debts": 64092.35,
         "cmte": "Scott Colom For Senate",
         "cmteId": "C00918359",
         "start": "2025-08-21",
-        "end": "2026-10-14",
+        "end": "2026-11-23",
         "missing": false,
         "src": "https://www.fec.gov/data/committee/C00918359/?cycle=2026",
-        "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14; npm run money:update keeps them current.",
-        "other": 670.79,
+        "note": "Figures from the FEC's committee totals through 2026-11-23 (npm run money:update).",
+        "other": 8230859.58,
         "loansKnown": true,
         "self": 25293.29,
-        "selfShare": 0.6
+        "selfShare": 0.2,
+        "researchNote": {
+          "through": "2026-10-14",
+          "text": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14; npm run money:update keeps them current."
+        }
       },
       "pac": {
         "window": "Aug 2025 – Oct 2026",
@@ -129253,7 +129257,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -129304,20 +129308,20 @@
         "n": 194,
         "uncertain": 0,
         "same": {
-          "end": "2026-10-14",
-          "receipts": 4400889.53,
+          "end": "2026-11-23",
+          "receipts": 15515992.38,
           "forBy": {
-            "super_pac": 5458971.07,
-            "other": 750,
-            "party": 10500
+            "super_pac": 15918492.27,
+            "other": 153921.59,
+            "party": 15280
           },
           "forAfter": {
-            "super_pac": 10459521.2,
-            "other": 153171.59,
-            "party": 4780
+            "super_pac": 0,
+            "other": 0,
+            "party": 0
           },
-          "for": 5470221.07,
-          "after": 10617472.79
+          "for": 16087693.86,
+          "after": 0
         },
         "dupRemoved": {
           "n": 0,
@@ -129836,7 +129840,7 @@
         "asof": "2026-10-14"
       },
       "fecNotes": "From the FEC's committee summary file for Dr. Annie Andrews For Senate (C00906024), 2025-05-22 to 2026-10-14. Outside spending from the FEC's independent-expenditure file, general election, through Sept. 30, 2026, like every profile.",
-      "cycleLabel": "May 2025 – Oct 2026",
+      "cycleLabel": "May 2025 – Nov 2026",
       "cycleNote": "two-year cycle (2025–26)",
       "ideo": null,
       "ideoKind": "none",
@@ -129851,29 +129855,33 @@
       },
       "stateLeg": [],
       "camp": {
-        "receipts": 24216840.67,
-        "indiv": 23563373.64,
-        "itemized": 11062893.34,
-        "unitemized": 12500480.3,
+        "receipts": 30420493.68,
+        "indiv": 29382040.17,
+        "itemized": 14112612.24,
+        "unitemized": 15269427.93,
         "party": 0,
-        "pac": 249688,
-        "transfers": 396100.9,
-        "candidate": 0,
+        "pac": 378238,
+        "transfers": 652282.75,
+        "candidate": 130.3,
         "loans": 0,
-        "disbursements": 22507375.14,
-        "cash": 1709465.53,
-        "debts": 0,
+        "disbursements": 30227256.14,
+        "cash": 193237.54,
+        "debts": 50035.54,
         "cmte": "Dr. Annie Andrews For Senate",
         "cmteId": "C00906024",
         "start": "2025-05-22",
-        "end": "2026-10-14",
+        "end": "2026-11-23",
         "missing": false,
         "src": "https://www.fec.gov/data/committee/C00906024/?cycle=2026",
-        "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14; npm run money:update keeps them current.",
-        "other": 7678.13,
+        "note": "Figures from the FEC's committee totals through 2026-11-23 (npm run money:update).",
+        "other": 7802.46,
         "loansKnown": true,
-        "self": 0,
-        "selfShare": 0
+        "self": 130.3,
+        "selfShare": 0,
+        "researchNote": {
+          "through": "2026-10-14",
+          "text": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14; npm run money:update keeps them current."
+        }
       },
       "pac": {
         "window": "May 2025 – Oct 2026",
@@ -130360,7 +130368,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -130417,20 +130425,20 @@
         "n": 328,
         "uncertain": 0,
         "same": {
-          "end": "2026-10-14",
-          "receipts": 24216840.67,
+          "end": "2026-11-23",
+          "receipts": 30420493.68,
           "forBy": {
-            "super_pac": 5997370.93,
+            "super_pac": 24697356.41,
             "other": 0,
             "party": 0
           },
           "forAfter": {
-            "super_pac": 18699985.48,
+            "super_pac": 0,
             "other": 0,
             "party": 0
           },
-          "for": 5997370.93,
-          "after": 18699985.48
+          "for": 24697356.41,
+          "after": 0
         },
         "dupRemoved": {
           "n": 0,
@@ -130935,7 +130943,7 @@
         "asof": "2026-10-14"
       },
       "fecNotes": "From the FEC's committee summary file for Mendoza For Congress (C00897090), 2025-01-01 to 2026-10-14. Outside spending from the FEC's independent-expenditure file, general election, through Sept. 30, 2026, like every profile.",
-      "cycleLabel": "Jan 2025 – Oct 2026",
+      "cycleLabel": "Jan 2025 – Nov 2026",
       "cycleNote": "two-year cycle (2025–26)",
       "ideo": null,
       "ideoKind": "none",
@@ -130950,29 +130958,33 @@
       },
       "stateLeg": [],
       "camp": {
-        "receipts": 11242473.21,
-        "indiv": 9269440.83,
-        "itemized": 5401861.49,
-        "unitemized": 3867579.34,
-        "party": 5872.24,
-        "pac": 797608.85,
-        "transfers": 1168700.99,
+        "receipts": 12049211.1,
+        "indiv": 9869249.19,
+        "itemized": 5725300.87,
+        "unitemized": 4143948.32,
+        "party": 9464.72,
+        "pac": 914899.13,
+        "transfers": 1254747.76,
         "candidate": 0,
         "loans": 0,
-        "disbursements": 10434573.97,
-        "cash": 807899.24,
-        "debts": 0,
+        "disbursements": 11973062.47,
+        "cash": 76148.63,
+        "debts": 387879.77,
         "cmte": "Mendoza For Congress",
         "cmteId": "C00897090",
         "start": "2025-01-01",
-        "end": "2026-10-14",
+        "end": "2026-11-23",
         "missing": false,
         "src": "https://www.fec.gov/data/committee/C00897090/?cycle=2026",
-        "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14; npm run money:update keeps them current.",
+        "note": "Figures from the FEC's committee totals through 2026-11-23 (npm run money:update).",
         "other": 850.3,
         "loansKnown": true,
         "self": 0,
-        "selfShare": 0
+        "selfShare": 0,
+        "researchNote": {
+          "through": "2026-10-14",
+          "text": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14; npm run money:update keeps them current."
+        }
       },
       "pac": {
         "window": "Jan 2025 – Oct 2026",
@@ -133071,7 +133083,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -133128,20 +133140,20 @@
         "n": 477,
         "uncertain": 4,
         "same": {
-          "end": "2026-10-14",
-          "receipts": 11242473.21,
+          "end": "2026-11-23",
+          "receipts": 12049211.1,
           "forBy": {
-            "super_pac": 4574798.43,
-            "other": 576461.48,
+            "super_pac": 8924719.12,
+            "other": 778879.23,
             "party": 0
           },
           "forAfter": {
-            "super_pac": 4349920.69,
-            "other": 202417.75,
+            "super_pac": 0,
+            "other": 0,
             "party": 0
           },
-          "for": 5151259.91,
-          "after": 4552338.44
+          "for": 9703598.35,
+          "after": 0
         },
         "dupRemoved": {
           "n": 0,
@@ -134047,7 +134059,7 @@
         "asof": "2026-10-14"
       },
       "fecNotes": "From the FEC's committee summary file for Villegas For Congress (C00902379), 2025-04-14 to 2026-10-14. Outside spending from the FEC's independent-expenditure file, general election, through Sept. 30, 2026, like every profile.",
-      "cycleLabel": "Apr 2025 – Oct 2026",
+      "cycleLabel": "Apr 2025 – Nov 2026",
       "cycleNote": "two-year cycle (2025–26)",
       "ideo": null,
       "ideoKind": "none",
@@ -134062,29 +134074,33 @@
       },
       "stateLeg": [],
       "camp": {
-        "receipts": 5942030.17,
-        "indiv": 5082726,
-        "itemized": 3585337.3,
-        "unitemized": 1497388.7,
-        "party": 8148.53,
-        "pac": 518758.54,
-        "transfers": 329934.22,
+        "receipts": 6731076.27,
+        "indiv": 5691094.37,
+        "itemized": 3919018.18,
+        "unitemized": 1772076.19,
+        "party": 9968.08,
+        "pac": 660808.54,
+        "transfers": 366742.4,
         "candidate": 0,
         "loans": 0,
-        "disbursements": 4979678.4,
-        "cash": 962351.77,
+        "disbursements": 6492379.32,
+        "cash": 238696.95,
         "debts": 0,
         "cmte": "Villegas For Congress",
         "cmteId": "C00902379",
         "start": "2025-04-14",
-        "end": "2026-10-14",
+        "end": "2026-11-23",
         "missing": false,
         "src": "https://www.fec.gov/data/committee/C00902379/?cycle=2026",
-        "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14; npm run money:update keeps them current.",
+        "note": "Figures from the FEC's committee totals through 2026-11-23 (npm run money:update).",
         "other": 2462.88,
         "loansKnown": true,
         "self": 0,
-        "selfShare": 0
+        "selfShare": 0,
+        "researchNote": {
+          "through": "2026-10-14",
+          "text": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14; npm run money:update keeps them current."
+        }
       },
       "pac": {
         "window": "Apr 2025 – Oct 2026",
@@ -135429,7 +135445,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -135491,20 +135507,20 @@
         "n": 442,
         "uncertain": 0,
         "same": {
-          "end": "2026-10-14",
-          "receipts": 5942030.17,
+          "end": "2026-11-23",
+          "receipts": 6731076.27,
           "forBy": {
-            "super_pac": 8428596.36,
-            "other": 695625.74,
+            "super_pac": 14277602.77,
+            "other": 1024557.75,
             "party": 0
           },
           "forAfter": {
-            "super_pac": 5849006.41,
-            "other": 328932.01,
+            "super_pac": 0,
+            "other": 0,
             "party": 0
           },
-          "for": 9124222.1,
-          "after": 6177938.42
+          "for": 15302160.52,
+          "after": 0
         },
         "dupRemoved": {
           "n": 0,
@@ -137239,7 +137255,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -139375,7 +139391,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -140466,7 +140482,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -142486,7 +142502,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -144364,7 +144380,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -146167,7 +146183,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -148414,7 +148430,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -151132,7 +151148,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -151985,7 +152001,7 @@
         "asof": "2026-10-14"
       },
       "fecNotes": "From the FEC's committee summary file for Bobby Pulido For Texas (C00919985), 2025-07-01 to 2026-10-14. Outside spending from the FEC's independent-expenditure file, general election, through Sept. 30, 2026, like every profile.",
-      "cycleLabel": "Jul 2025 – Oct 2026",
+      "cycleLabel": "Jul 2025 – Nov 2026",
       "cycleNote": "two-year cycle (2025–26)",
       "ideo": null,
       "ideoKind": "none",
@@ -152000,29 +152016,33 @@
       },
       "stateLeg": [],
       "camp": {
-        "receipts": 6819246.79,
-        "indiv": 4891187.48,
-        "itemized": 3646290.78,
-        "unitemized": 1244896.7,
-        "party": 3110.74,
-        "pac": 421500.01,
-        "transfers": 1336918.87,
+        "receipts": 7619833.9,
+        "indiv": 5463198.57,
+        "itemized": 3981232.46,
+        "unitemized": 1481966.11,
+        "party": 7000,
+        "pac": 485450.01,
+        "transfers": 1484065.97,
         "candidate": 150300,
         "loans": 0,
-        "disbursements": 5549792.34,
-        "cash": 1269454.45,
+        "disbursements": 7005879.08,
+        "cash": 613954.82,
         "debts": 0,
         "cmte": "Bobby Pulido For Texas",
         "cmteId": "C00919985",
         "start": "2025-07-01",
-        "end": "2026-10-14",
+        "end": "2026-11-23",
         "missing": false,
         "src": "https://www.fec.gov/data/committee/C00919985/?cycle=2026",
-        "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14; npm run money:update keeps them current.",
-        "other": 16229.69,
+        "note": "Figures from the FEC's committee totals through 2026-11-23 (npm run money:update).",
+        "other": 29819.35,
         "loansKnown": true,
         "self": 150300,
-        "selfShare": 2.2
+        "selfShare": 2,
+        "researchNote": {
+          "through": "2026-10-14",
+          "text": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14; npm run money:update keeps them current."
+        }
       },
       "pac": {
         "window": "Jul 2025 – Oct 2026",
@@ -153230,7 +153250,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -153281,20 +153301,20 @@
         "n": 372,
         "uncertain": 0,
         "same": {
-          "end": "2026-10-14",
-          "receipts": 6819246.79,
+          "end": "2026-11-23",
+          "receipts": 7619833.9,
           "forBy": {
-            "super_pac": 6940798.25,
+            "super_pac": 12207868.01,
             "other": 0,
             "party": 0
           },
           "forAfter": {
-            "super_pac": 5267069.76,
+            "super_pac": 0,
             "other": 0,
             "party": 0
           },
-          "for": 6940798.25,
-          "after": 5267069.76
+          "for": 12207868.01,
+          "after": 0
         },
         "dupRemoved": {
           "n": 0,
@@ -155455,7 +155475,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -158367,7 +158387,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -159321,7 +159341,7 @@
         "asof": "2026-10-14"
       },
       "fecNotes": "From the FEC's committee summary file for Ojeda For Nc (C00896357), 2025-01-01 to 2026-10-14. Outside spending from the FEC's independent-expenditure file, general election, through Sept. 30, 2026, like every profile.",
-      "cycleLabel": "Jan 2025 – Oct 2026",
+      "cycleLabel": "Jan 2025 – Nov 2026",
       "cycleNote": "two-year cycle (2025–26)",
       "ideo": null,
       "ideoKind": "none",
@@ -159338,29 +159358,33 @@
         "West Virginia Senate, District 7, December 2016–January 2019 (resigned)"
       ],
       "camp": {
-        "receipts": 2930069.22,
-        "indiv": 2895423.47,
-        "itemized": 846549.99,
-        "unitemized": 2048873.48,
-        "party": 1003.53,
-        "pac": 33342.22,
+        "receipts": 3198828.99,
+        "indiv": 3114074.24,
+        "itemized": 953078.86,
+        "unitemized": 2160995.38,
+        "party": 2003.53,
+        "pac": 82451.22,
         "transfers": 0,
         "candidate": 0,
         "loans": 0,
-        "disbursements": 2941847.53,
-        "cash": 45572.22,
-        "debts": 0,
+        "disbursements": 3185186.47,
+        "cash": 13642.52,
+        "debts": 121063.1,
         "cmte": "Ojeda For NC",
         "cmteId": "C00896357",
         "start": "2025-01-01",
-        "end": "2026-10-14",
+        "end": "2026-11-23",
         "missing": false,
         "src": "https://www.fec.gov/data/committee/C00896357/?cycle=2026",
-        "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14; npm run money:update keeps them current.",
+        "note": "Figures from the FEC's committee totals through 2026-11-23 (npm run money:update).",
         "other": 300,
         "loansKnown": true,
         "self": 0,
-        "selfShare": 0
+        "selfShare": 0,
+        "researchNote": {
+          "through": "2026-10-14",
+          "text": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14; npm run money:update keeps them current."
+        }
       },
       "pac": {
         "window": "Jan 2025 – Oct 2026",
@@ -159550,7 +159574,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-09",
+        "end": "2026-12-10",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -159601,8 +159625,8 @@
         "n": 19,
         "uncertain": 0,
         "same": {
-          "end": "2026-10-14",
-          "receipts": 2930069.22,
+          "end": "2026-11-23",
+          "receipts": 3198828.99,
           "forBy": {
             "super_pac": 365945.4,
             "other": 0,
@@ -159690,7 +159714,7 @@
     }
   ],
   "ie": {
-    "asof": "2026-12-09",
+    "asof": "2026-12-10",
     "start": "2025-01-01",
     "cm": [
       [
@@ -393239,7 +393263,7 @@
       "S-SC": 48884735.49,
       "H-NC-09": 372241.72
     },
-    "source": "FEC Schedule E independent expenditures: through Sept. 30, 2026 as compiled by the Follow the Money 2026 project (bulk file plus processed and e-filed data), each row matched to its FEC transaction ID where the bulk file has it; after that, the FEC bulk file (independent_expenditure_2026.csv), each transaction once in its latest version, filed through 2026-12-09. General-election designations only."
+    "source": "FEC Schedule E independent expenditures: through Sept. 30, 2026 as compiled by the Follow the Money 2026 project (bulk file plus processed and e-filed data), each row matched to its FEC transaction ID where the bulk file has it; after that, the FEC bulk file (independent_expenditure_2026.csv), each transaction once in its latest version, filed through 2026-12-10. General-election designations only."
   },
   "pacNames": [
     "Oorah! PAC",
@@ -397506,9 +397530,9 @@
             "t": "KJZZ - Juan Ciscomani to face JoAnna Mendoza in Arizona CD6 race (July 21, 2026)",
             "u": "https://www.kjzz.org/elections/2026-07-21/juan-ciscomani-to-face-joanna-mendoza-in-arizona-cd6-race"
           },
-          "receipts": 11242473.21,
-          "cash": 807899.24,
-          "through": "2026-10-14",
+          "receipts": 12049211.1,
+          "cash": 76148.63,
+          "through": "2026-11-23",
           "campNote": "",
           "out": {
             "for": {
@@ -397595,9 +397619,9 @@
             "t": "Ballotpedia News - Valadao (R) and Randy Villegas (D) advanced from the top-two primary for CA-22 (June 12, 2026)",
             "u": "https://news.ballotpedia.org/2026/06/12/incumbent-david-valadao-r-and-randy-villegas-d-advanced-from-the-top-two-primary-for-californias-22nd-congressional-district-on-june-2-2026/"
           },
-          "receipts": 6325324.07,
-          "cash": 1711651.27,
-          "through": "2026-10-14",
+          "receipts": 6827666.36,
+          "cash": 186637.35,
+          "through": "2026-11-23",
           "campNote": "",
           "out": {
             "for": {
@@ -397647,9 +397671,9 @@
             "t": "Ballotpedia News - Valadao (R) and Randy Villegas (D) advanced from the top-two primary for CA-22 (June 12, 2026)",
             "u": "https://news.ballotpedia.org/2026/06/12/incumbent-david-valadao-r-and-randy-villegas-d-advanced-from-the-top-two-primary-for-californias-22nd-congressional-district-on-june-2-2026/"
           },
-          "receipts": 5942030.17,
-          "cash": 962351.77,
-          "through": "2026-10-14",
+          "receipts": 6731076.27,
+          "cash": 238696.95,
+          "through": "2026-11-23",
           "campNote": "",
           "out": {
             "for": {
@@ -398036,9 +398060,9 @@
             "t": "270toWin - 2026 Iowa Primary (race preview: 'neither primary is contested')",
             "u": "https://www.270towin.com/2026-election-results-live/state/iowa/primary/"
           },
-          "receipts": 6123740.03,
-          "cash": 620758.9,
-          "through": "2026-10-14",
+          "receipts": 6455507.03,
+          "cash": 20286.58,
+          "through": "2026-11-23",
           "campNote": "",
           "out": {
             "for": {
@@ -398295,9 +398319,9 @@
             "t": "FOX 2 Detroit - Michigan primary results: Bouchard takes on Hines for open John James House seat (Aug 2026)",
             "u": "https://www.fox2detroit.com/news/michigan-primary-results-bouchard-takes-hines-open-john-james-house-seat"
           },
-          "receipts": 2884259.39,
-          "cash": 1573469.64,
-          "through": "2026-10-14",
+          "receipts": 3317914.41,
+          "cash": 143207.71,
+          "through": "2026-11-23",
           "campNote": "",
           "out": {
             "for": {
@@ -398989,9 +399013,9 @@
             "t": "ABC13 / AP - Latin Grammy winner Bobby Pulido wins Democratic primary for Texas' 15th Congressional District (Mar 2026)",
             "u": "https://abc13.com/post/tejano-singer-bobby-pulido-wins-democratic-nomination-us-house-texas-15th-congressional-district/18676665/"
           },
-          "receipts": 6814266.73,
-          "cash": 393811.86,
-          "through": "2026-10-14",
+          "receipts": 7285235.85,
+          "cash": 150416.54,
+          "through": "2026-11-23",
           "campNote": "",
           "out": {
             "for": {
@@ -399030,9 +399054,9 @@
             "t": "ABC13 / AP - Latin Grammy winner Bobby Pulido wins Democratic primary for Texas' 15th Congressional District (Mar 2026)",
             "u": "https://abc13.com/post/tejano-singer-bobby-pulido-wins-democratic-nomination-us-house-texas-15th-congressional-district/18676665/"
           },
-          "receipts": 6819246.79,
-          "cash": 1269454.45,
-          "through": "2026-10-14",
+          "receipts": 7619833.9,
+          "cash": 613954.82,
+          "through": "2026-11-23",
           "campNote": "",
           "out": {
             "for": {
@@ -399707,9 +399731,9 @@
           "party": "D",
           "fecCand": "S6MS00133",
           "profile": "colom",
-          "receipts": 4400889.53,
-          "cash": 1018716.95,
-          "through": "2026-10-14",
+          "receipts": 15515992.38,
+          "cash": 6694356.24,
+          "through": "2026-11-23",
           "campNote": ""
         }
       ],
@@ -399923,9 +399947,9 @@
           "party": "D",
           "fecCand": "S6SC04239",
           "profile": "andrews",
-          "receipts": 24216840.67,
-          "cash": 1709465.53,
-          "through": "2026-10-14",
+          "receipts": 30420493.68,
+          "cash": 193237.54,
+          "through": "2026-11-23",
           "campNote": ""
         }
       ],
@@ -405924,7 +405948,7 @@
     }
   ],
   "bundled": {
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-11",
     "conduits": {
       "cfg": [
         "C00432260"
@@ -405984,7 +406008,6 @@
       "letlow": true,
       "jackson": true,
       "peltola": true,
-      "hamilton": true,
       "conley": true,
       "rutinel": true,
       "trump": true,
@@ -406709,9 +406732,9 @@
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00000935&recipient_committee_id=C00592659&two_year_transaction_period=2026"
         },
         "fec:C00409730": {
-          "routed": 59000,
-          "n": 39,
-          "direct": 7500,
+          "routed": 65000,
+          "n": 45,
+          "direct": 10000,
           "byMonth": {
             "2025-03": 3500,
             "2025-05": 4000,
@@ -406725,7 +406748,8 @@
             "2026-03": 4500,
             "2026-05": 3500,
             "2026-06": 11000,
-            "2026-08": 6000
+            "2026-08": 6000,
+            "2026-09": 6000
           },
           "cycles": [
             2026
@@ -406736,8 +406760,8 @@
               "n": 23
             },
             "2026": {
-              "routed": 59000,
-              "n": 39
+              "routed": 65000,
+              "n": 45
             }
           },
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00409730&recipient_committee_id=C00592659&two_year_transaction_period=2026"
@@ -406805,19 +406829,20 @@
       },
       "talarico": {
         "fec:C00422774": {
-          "routed": 7000,
-          "n": 2,
+          "routed": 10500,
+          "n": 3,
           "direct": 5000,
           "byMonth": {
-            "2026-04": 7000
+            "2026-04": 7000,
+            "2026-09": 3500
           },
           "cycles": [
             2026
           ],
           "byCycle": {
             "2026": {
-              "routed": 7000,
-              "n": 2
+              "routed": 10500,
+              "n": 3
             }
           },
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00422774&recipient_committee_id=C00919084&two_year_transaction_period=2026"
@@ -406905,6 +406930,24 @@
             }
           },
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00441949&recipient_committee_id=C00915645&two_year_transaction_period=2026"
+        },
+        "fec:C00422774": {
+          "routed": 10500,
+          "n": 3,
+          "direct": 5000,
+          "byMonth": {
+            "2026-09": 10500
+          },
+          "cycles": [
+            2026
+          ],
+          "byCycle": {
+            "2026": {
+              "routed": 10500,
+              "n": 3
+            }
+          },
+          "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00422774&recipient_committee_id=C00915645&two_year_transaction_period=2026"
         }
       },
       "pappas": {
@@ -407693,19 +407736,20 @@
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00441949&recipient_committee_id=C00933978&two_year_transaction_period=2026"
         },
         "fec:C00422774": {
-          "routed": 14000,
-          "n": 2,
+          "routed": 17500,
+          "n": 3,
           "direct": 10000,
           "byMonth": {
-            "2026-04": 14000
+            "2026-04": 14000,
+            "2026-09": 3500
           },
           "cycles": [
             2026
           ],
           "byCycle": {
             "2026": {
-              "routed": 14000,
-              "n": 2
+              "routed": 17500,
+              "n": 3
             }
           },
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00422774&recipient_committee_id=C00933978&two_year_transaction_period=2026"
@@ -408007,8 +408051,8 @@
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00837021&recipient_committee_id=C00787820&two_year_transaction_period=2026"
         },
         "fec:C00409730": {
-          "routed": 40500,
-          "n": 22,
+          "routed": 44500,
+          "n": 23,
           "direct": 10000,
           "byMonth": {
             "2025-09": 9000,
@@ -408018,7 +408062,8 @@
             "2026-03": 13500,
             "2026-05": 1000,
             "2026-06": 10000,
-            "2026-08": 3000
+            "2026-08": 3000,
+            "2026-09": 4000
           },
           "cycles": [
             2026
@@ -408033,8 +408078,8 @@
               "n": 7
             },
             "2026": {
-              "routed": 40500,
-              "n": 22
+              "routed": 44500,
+              "n": 23
             }
           },
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00409730&recipient_committee_id=C00787820&two_year_transaction_period=2026"

@@ -2,12 +2,26 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "jwilson",
  "name": "Joe Wilson",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 159,
-  "sentences": 517
+  "speeches": 160,
+  "sentences": 522
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROTECTING WORKER RIGHTS",
+   "title": "PROTECTING WORKER RIGHTS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6615-6.htm",
+   "sentences": [
+    "Mr. Speaker, I am grateful that last week, Subcommittee on Health, Employment, Labor, and Pensions Chairman Rick Allen held a hearing on the dangers of the PRO Act undermining worker freedom, threatening flexible work, and destroying jobs.",
+    "During the hearing, Mark Mix, President of the National Right-to-Work Committee stood strong for the freedom of choice for employees.",
+    "Supporting workers' rights, I am grateful to have reintroduced the National Right-to-Work Act, ensuring that workers cannot be forced to join a union or pay union dues.",
+    "The success of the National Right-to-Work Act is South Carolina, as the leading exporter of tires and cars in the Nation and by creating jobs.",
+    "Trump is reinstituting peace through strength revealing that war criminal Putin lies, insulting Trump, mocking Trump, providing the regime in Tehran Russian targeting information to murder Americans."
+   ]
+  },
   {
    "date": "2026-12-08",
    "source": "floor",

@@ -2,12 +2,22 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "panetta",
  "name": "Jimmy Panetta",
- "built": "2026-11-25",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 25,
-  "sentences": 93
+  "speeches": 26,
+  "sentences": 94
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: AMERICAN SOVEREIGNTY AND MONTEREY HISTORIC MILITARY SITE STUDY ACT",
+   "title": "AMERICAN SOVEREIGNTY AND MONTEREY HISTORIC MILITARY SITE STUDY ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6720.htm",
+   "sentences": [
+    "I rise today in support of the American Sovereignty and Monterey Historic Military Site Study Act."
+   ]
+  },
   {
    "date": "2026-09-15",
    "source": "floor",

@@ -2,12 +2,37 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "latimer",
  "name": "George Latimer",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 96,
-  "sentences": 295
+  "speeches": 98,
+  "sentences": 302
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: MEDICAID WAIVER EXPIRING",
+   "title": "MEDICAID WAIVER EXPIRING",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6604.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today to bring attention to New York's section 1115 Medicaid waiver, which is currently expected to expire within 4 months.",
+    "This waiver allows New York to deliver healthcare to our neighbors in new ways, outside standard Medicaid rules.",
+    "This commonsense policy connects Medicaid members to housing, nutrition, clothing, and transportation through social care networks, addressing underlying issues before they escalate into medical emergencies.",
+    "This holiday season, I also want to recognize and thank everyone working to keep our communities safe and healthy: our first responders, police officers, military servicemembers, and nurses, many of whom will spend their holiday season away from loved ones, doing work on our behalf.",
+    "Mr. Speaker, I urge my colleagues to address the critical needs of their constituents and extend these waivers, deliver urgently needed support, and create a more sensible healthcare system for everyone."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: HEALTHCARE CRISIS",
+   "title": "HEALTHCARE CRISIS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6615-3.htm",
+   "sentences": [
+    "We are now approaching a full year since the Affordable Care Act enhanced subsidies were cut as part of President Trump's agenda, and the consequences have become clear.",
+    "On top of current cuts, new Medicaid requirements are estimated to eliminate coverage for nearly 12 million people over the next 10 years, continuing a cycle of healthcare uncertainty."
+   ]
+  },
   {
    "date": "2026-12-08",
    "source": "floor",

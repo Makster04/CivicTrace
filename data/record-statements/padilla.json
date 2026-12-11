@@ -2,12 +2,26 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "padilla",
  "name": "Alex Padilla",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 170,
-  "sentences": 1357
+  "speeches": 171,
+  "sentences": 1362
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: STATEMENT ON INTRODUCED BILLS AND JOINT RESOLUTIONS",
+   "title": "STATEMENT ON INTRODUCED BILLS AND JOINT RESOLUTIONS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgS6096.htm",
+   "sentences": [
+    "While I support eliminating the restrictive work requirements that limit access to critical nutrition benefits for millions of low-income college students, this bill works to tackle barriers students face with the eligibility requirements currently in place.",
+    "A bill to limit the use of solitary confinement and other forms of restrictive housing in immigration detention, and for other purposes; to the Committee on the Judiciary.",
+    "Mr. President, I rise to speak in support of the Opportunity to Address College Hunger Act, which I introduced today.",
+    "That is why I am introducing this bill--to increase awareness of SNAP for potentially eligible college students and to continue the fight to tackle student hunger.",
+    "I urge my colleagues to support this common sense legislation to help improve student food security, health, and learning. ______ By Mr. DURBIN: S. 5891."
+   ]
+  },
   {
    "date": "2026-12-03",
    "source": "floor",

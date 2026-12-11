@@ -2,12 +2,27 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "subramanyam",
  "name": "Suhas Subramanyam",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 104,
-  "sentences": 376
+  "speeches": 105,
+  "sentences": 382
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: BANNING CONGRESSIONAL, PRESIDENTIAL AND JUDICIAL STOCK TRADING ACT",
+   "title": "BANNING CONGRESSIONAL, PRESIDENTIAL AND JUDICIAL STOCK TRADING ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6650.htm",
+   "sentences": [
+    "Mr. Speaker, the reason we are here is to talk about a stock trading ban because the American people don't trust Congress, the White House, or any other branch of government to not use their positions to enrich themselves.",
+    "Under this bill, Members of Congress, members of the courts, and the administration are still allowed to hold stocks in individual companies.",
+    "While this bill does ban stock trading, which is good, it doesn't have the teeth and enforcement that we need.",
+    "What do the American people want out of a stock trading bill?",
+    "They want one with real teeth and one where we don't have individual stock ownership.",
+    "I will be honest: This kind of reads like something that was a compromise with the White House, frankly."
+   ]
+  },
   {
    "date": "2026-12-08",
    "source": "floor",

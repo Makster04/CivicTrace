@@ -2,12 +2,27 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "thune",
  "name": "John Thune",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 324,
-  "sentences": 2261
+  "speeches": 325,
+  "sentences": 2267
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: GOVERNMENT FUNDING",
+   "title": "GOVERNMENT FUNDING",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgS6088-3.htm",
+   "sentences": [
+    "Now, there are conversations that continue to go on about military funding, funding for defense, which I happen to believe we desperately need to do, and then language around how those dollars could be roped off or fenced off and not be spent offensively in Iran.",
+    "But between now and then, if we can get on this bill, we can sit down and have that conversation, much of which has already started and been underway for some time, and that is, is there an amount that we can do that addresses our important national security considerations, with language dealing with Iran and probably with some other things.",
+    "I have made it clear that we are going to follow through on our commitment to confirm the remaining judges.",
+    "I want to keep the government open, and I believe we will.",
+    "In the meantime, we are going to leave a whole bunch of stuff that needs to be done for the good of this country on the cutting-room floor.",
+    "All I know is we are going to be missing a huge opportunity to do some really good things for the people of this country, all of which everybody here says they want to do."
+   ]
+  },
   {
    "date": "2026-12-08",
    "source": "floor",

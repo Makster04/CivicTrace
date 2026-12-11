@@ -2,12 +2,22 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "walkinshaw",
  "name": "James R. Walkinshaw",
- "built": "2026-11-25",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 30,
-  "sentences": 123
+  "speeches": 31,
+  "sentences": 124
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FAILING FEDERAL WORKERS",
+   "title": "FAILING FEDERAL WORKERS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6616-3.htm",
+   "sentences": [
+    "Mr. Speaker, next year, in the 120th Congress, we will put a real pay raise for Federal workers on President Trump's desk. ____________________"
+   ]
+  },
   {
    "date": "2026-11-10",
    "source": "floor",
