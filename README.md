@@ -1,7 +1,7 @@
 # CivicTrace
 ### Follow the money. Follow the records.
 
-<<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/97150c8a-9d7d-4d4d-8e32-950c22a6c465" />
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/97150c8a-9d7d-4d4d-8e32-950c22a6c465" />
 
 CivicTrace helps voters understand **who funds their elected officials, how they vote, and whether their actions match their promises**.
 
