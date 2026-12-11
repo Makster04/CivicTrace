@@ -23151,28 +23151,6 @@
       "legiscan": null
     },
     {
-      "id": "tedford",
-      "name": "Mark Tedford",
-      "short": "Tedford",
-      "bioguide": null,
-      "lis": null,
-      "fecCand": null,
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "OK",
-      "district": 1,
-      "race": null,
-      "elect": true,
-      "light": true,
-      "stateLeg": "OK",
-      "stateLegYears": [
-        2022,
-        2026
-      ],
-      "openstates": null,
-      "legiscan": null
-    },
-    {
       "id": "rabb",
       "name": "Chris Rabb",
       "short": "Rabb",
@@ -23188,7 +23166,7 @@
       "light": true,
       "stateLeg": "PA",
       "stateLegYears": [
-        2017,
+        2016,
         2026
       ],
       "openstates": null,
@@ -23300,6 +23278,28 @@
       "stateLegYears": [
         2009,
         2012
+      ],
+      "openstates": null,
+      "legiscan": null
+    },
+    {
+      "id": "graywy",
+      "name": "Chuck Gray",
+      "short": "Gray",
+      "bioguide": null,
+      "lis": null,
+      "fecCand": null,
+      "fecCmte": null,
+      "chamber": "H",
+      "state": "WY",
+      "district": 0,
+      "race": null,
+      "elect": true,
+      "light": true,
+      "stateLeg": "WY",
+      "stateLegYears": [
+        2017,
+        2023
       ],
       "openstates": null,
       "legiscan": null

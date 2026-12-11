@@ -1,51 +1,60 @@
 {
  "note": "Autopilot jobs failing on the computer that runs npm start, written by scripts/autopilot.mjs. Empty when every job is working.",
  "jobs": {
-  "members-elect": {
-   "what": "House members-elect and who won each seat",
-   "failures": 1,
-   "since": "2026-12-10T11:58:51.391Z",
-   "lastFailedAt": "2026-12-10T11:58:51.391Z",
-   "error": "Command failed: /opt/homebrew/Cellar/node/26.7.0/bin/node --no-warnings=ExperimentalWarning ~/Documents/GitHub/Public-Ledger/scripts/build-members-elect.mjs",
-   "step": "scripts/build-members-elect.mjs",
-   "log": "Command failed: /opt/homebrew/Cellar/node/26.7.0/bin/node --no-warnings=ExperimentalWarning /Users/maktrnka/Documents/GitHub/Public-Ledger/scripts/build-members-elect.mjs\n"
-  },
   "exec-actions": {
    "what": "President: laws signed, vetoes and executive orders",
-   "failures": 2,
+   "failures": 3,
    "since": "2026-12-10T05:37:05.655Z",
-   "lastFailedAt": "2026-12-10T15:16:23.923Z",
-   "error": "Error: Federal Register answered 400 for donald-trump (2017-01-20 to 2021-01-20)",
+   "lastFailedAt": "2026-12-10T21:53:16.476Z",
+   "error": "TypeError: fetch failed (getaddrinfo ENOTFOUND www.federalregister.gov)",
    "step": "scripts/exec-actions.mjs",
-   "log": "file://~/Documents/GitHub/Public-Ledger/scripts/exec-actions.mjs:102\n      if(!r.ok)throw new Error(`Federal Register answered ${r.status} for ${slug} (${from} to ${to})`);\n                     ^\nError: Federal Register answered 400 for donald-trump (2017-01-20 to 2021-01-20)\n    at fetchOrders (file://~/Documents/GitHub/Public-Ledger/scripts/exec-actions.mjs:102:22)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async run (file://~/Documents/GitHub/Public-Ledger/scripts/exec-actions.mjs:129:24)\n    at async file://~/Documents/GitHub/Public-Ledger/scripts/exec-actions.mjs:159:9\nNode.js v26.7.0"
+   "log": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n[TypeError: fetch failed] {\n  [cause]: Error: getaddrinfo ENOTFOUND www.federalregister.gov\n      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {\n    errno: -3008,\n    code: 'ENOTFOUND',\n    syscall: 'getaddrinfo',\n    hostname: 'www.federalregister.gov'\n  }\n}\nNode.js v26.7.0"
   },
   "exec-statements": {
    "what": "President: the White House's formal positions on bills (saved, not scored yet)",
-   "failures": 2,
+   "failures": 3,
    "since": "2026-12-10T05:37:06.326Z",
-   "lastFailedAt": "2026-12-10T15:16:24.163Z",
-   "error": "Error: American Presidency Project answered 404",
+   "lastFailedAt": "2026-12-10T21:53:16.646Z",
+   "error": "TypeError: fetch failed (getaddrinfo ENOTFOUND www.presidency.ucsb.edu)",
    "step": "scripts/exec-statements.mjs",
-   "log": "file://~/Documents/GitHub/Public-Ledger/scripts/exec-statements.mjs:62\n    const r=await fetchImpl(`${LIST}?page=${p}`);if(!r.ok)throw new Error(`American Presidency Project answered ${r.status}`);\n                                                                ^\nError: American Presidency Project answered 404\n    at run (file://~/Documents/GitHub/Public-Ledger/scripts/exec-statements.mjs:62:65)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file://~/Documents/GitHub/Public-Ledger/scripts/exec-statements.mjs:81:43\nNode.js v26.7.0"
+   "log": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n[TypeError: fetch failed] {\n  [cause]: Error: getaddrinfo ENOTFOUND www.presidency.ucsb.edu\n      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {\n    errno: -3008,\n    code: 'ENOTFOUND',\n    syscall: 'getaddrinfo',\n    hostname: 'www.presidency.ucsb.edu'\n  }\n}\nNode.js v26.7.0"
   },
   "trackers": {
    "what": "Trustworthy: the president's PolitiFact promise-tracker counts",
-   "failures": 2,
+   "failures": 3,
    "since": "2026-12-10T05:37:07.897Z",
-   "lastFailedAt": "2026-12-10T15:16:24.710Z",
-   "error": "Error: Promise trackers not refreshed: MAGA-Meter: the total went from 75 to 0 promises; kept the counts as of October 2026",
+   "lastFailedAt": "2026-12-10T21:53:16.823Z",
+   "error": "TypeError: fetch failed (getaddrinfo ENOTFOUND www.politifact.com)",
    "step": "scripts/refresh-trackers.mjs",
-   "log": "file://~/Documents/GitHub/Public-Ledger/scripts/refresh-trackers.mjs:62\n  if(problems.length)throw new Error(`Promise trackers not refreshed: ${problems.join(' · ')}`);\n                           ^\nError: Promise trackers not refreshed: MAGA-Meter: the total went from 75 to 0 promises; kept the counts as of October 2026\n    at run (file://~/Documents/GitHub/Public-Ledger/scripts/refresh-trackers.mjs:62:28)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file://~/Documents/GitHub/Public-Ledger/scripts/refresh-trackers.mjs:66:75\nNode.js v26.7.0"
+   "log": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n[TypeError: fetch failed] {\n  [cause]: Error: getaddrinfo ENOTFOUND www.politifact.com\n      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {\n    errno: -3008,\n    code: 'ENOTFOUND',\n    syscall: 'getaddrinfo',\n    hostname: 'www.politifact.com'\n  }\n}\nNode.js v26.7.0"
   },
   "president-legal": {
    "what": "President: new court dockets and OGE reports, saved for review",
-   "failures": 2,
+   "failures": 3,
    "since": "2026-12-10T05:37:57.080Z",
-   "lastFailedAt": "2026-12-10T15:16:28.318Z",
-   "error": "Error: OGE: OGE answered 404",
+   "lastFailedAt": "2026-12-10T21:53:16.897Z",
+   "error": "TypeError: fetch failed (getaddrinfo ENOTFOUND www.courtlistener.com)",
    "step": "scripts/president-legal.mjs",
-   "log": "Donald J. Trump: 0 new dockets (0 with the full name), 100 leads saved for review\nfile://~/Documents/GitHub/Public-Ledger/scripts/president-legal.mjs:80\n  if(problems.length)throw new Error(problems.join(' · '));\n                           ^\nError: OGE: OGE answered 404\n    at run (file://~/Documents/GitHub/Public-Ledger/scripts/president-legal.mjs:80:28)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file://~/Documents/GitHub/Public-Ledger/scripts/president-legal.mjs:83:75\nNode.js v26.7.0"
+   "log": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n[TypeError: fetch failed] {\n  [cause]: Error: getaddrinfo ENOTFOUND www.courtlistener.com\n      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {\n    errno: -3008,\n    code: 'ENOTFOUND',\n    syscall: 'getaddrinfo',\n    hostname: 'www.courtlistener.com'\n  }\n}\nNode.js v26.7.0"
+  },
+  "state-export": {
+   "what": "who served in a state legislature, and their records, for tagging and the profiles",
+   "failures": 2,
+   "since": "2026-12-10T19:48:32.284Z",
+   "lastFailedAt": "2026-12-10T23:11:30.046Z",
+   "error": "TypeError: fetch failed (read EADDRNOTAVAIL)",
+   "step": "scripts/export-state-records.mjs --legiscan",
+   "log": "  abiggs: their votes on other AZ bills on the issue questions…\n  AZ Fifty-second Legislature - Second Regular Session (2016): 3215 roll calls, they voted in 597; 51 bills on the issue questions\n  AZ Fifty-second Legislature - First Special Session (2015): 24 roll calls, they voted in 10; 0 bills on the issue questions\n  AZ Fifty-second Legislature - First Regular Session (2015): 2865 roll calls, they voted in 523; 48 bills on the issue questions\n  AZ Fifty-first Legislature - Second Special Session (2014): 11 roll calls, they voted in 3; 0 bills on the issue questions\n  AZ Fifty-first Legislature - Second Regular Session (2014): 2610 roll calls, they voted in 510; 34 bills on the issue questions\n  AZ Fifty-first Legislature - First Special Session (2013): 32 roll calls, they voted in 10; 0 bills on the issue questions\n  AZ Fifty-first Legislature - First Regular Session (2013): 2467 roll calls, they voted in 473; 38 bills on the issue questions\n  AZ Fiftieth Legislature - Second Regular Session (2012): 3185 roll calls, they voted in 854; 55 bills on the issue questions\n  AZ Fiftieth Legislature - Fourth Special Session (2011): 2 roll calls, they voted in 1; 0 bills on the issue questions\n  AZ Fiftieth Legislature - Third Special Session (2011): 0 roll calls, they voted in 0; 0 bills on the issue questions\n  AZ Fiftieth Legislature - Second Special Session (2011): 6 roll calls, they voted in 1; 0 bills on the issue questions\n  AZ Fiftieth Legislature - First Special Session (2011): 5 roll calls, they voted in 2; 0 bills on the issue questions\n  AZ Fiftieth Legislature - First Regular Session (2011): 2849 roll calls, they voted in 892; 47 bills on the issue questions\n  AZ Forty-ninth Legislature - Ninth Special Session (2010): 5 roll calls, they voted in 1; 0 bills on the issue questions\n  AZ Forty-ninth Legislature - Eighth Special Session (2010): 11 roll calls, they voted in 5; 0 bills on the issue questions\n  AZ Forty-ninth Legislature - Seventh Special Session (2010): 82 roll calls, they voted in 28; 0 bills on the issue questions\n  AZ Forty-ninth Legislature - Sixth Special Session (2010): 19 roll calls, they voted in 6; 0 bills on the issue questions\n  AZ Forty-ninth Legislature - Second Regular Session (2010): 0 roll calls, they voted in 0; 0 bills on the issue questions\n  added 236 bills on the issue questions they voted on\n  adams: filling in 309 bills from LegiScan's datasets…\n  adams: their votes on other NC bills on the issue questions…\n  NC 2013-2014 Session: 3098 roll calls, they voted in 1856; 35 bills on the issue questions\n  NC 2011-2012 Session: 3131 roll calls, they voted in 1792; 41 bills on the issue questions\n  NC 2010 Session: 476 roll calls, they voted in 0; 0 bills on the issue questions (none: check their LegiScan ID for this session)\n  NC 2009 Session: 0 roll calls, they voted in 0; 0 bills on the issue questions\n  added 75 bills on the issue questions they voted on\n  aharris: filling in 31 bills from LegiScan's datasets…\nnode:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n[TypeError: fetch failed] {\n  [cause]: Error: read EADDRNOTAVAIL\n      at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20) {\n    errno: -49,\n    code: 'EADDRNOTAVAIL',\n    syscall: 'read'\n  }\n}\nNode.js v26.7.0"
+  },
+  "money": {
+   "what": "campaign totals and money routed through groups (FEC)",
+   "failures": 2,
+   "since": "2026-12-10T19:48:32.440Z",
+   "lastFailedAt": "2026-12-10T23:11:30.186Z",
+   "error": "TypeError: fetch failed (getaddrinfo ENOTFOUND api.open.fec.gov)",
+   "step": "scripts/update-campaign-money.mjs",
+   "log": "Asking the FEC for the latest totals. This takes a minute or two; leave it running until the list appears.\nnode:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n[TypeError: fetch failed] {\n  [cause]: Error: getaddrinfo ENOTFOUND api.open.fec.gov\n      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {\n    errno: -3008,\n    code: 'ENOTFOUND',\n    syscall: 'getaddrinfo',\n    hostname: 'api.open.fec.gov'\n  }\n}\nNode.js v26.7.0"
   }
  },
- "updated": "2026-12-10T16:56:00.953Z"
+ "updated": "2026-12-10T23:11:30.187Z"
 }
