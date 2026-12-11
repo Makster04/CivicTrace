@@ -14,10 +14,14 @@ const job=key=>JOBS.find(j=>j.key===key);
 const tmp=()=>fs.mkdtempSync(path.join(os.tmpdir(),'autopilot-'));
 
 test('when each kind of job is due',()=>{
-  assert.ok(isDue(job('groups-lean'),{at:d('2026-11-03').toISOString()},d('2026-12-01')),'a new month');
-  assert.ok(!isDue(job('groups-lean'),{at:d('2026-12-01').toISOString()},d('2026-12-20')),'once a month');
-  assert.ok(isDue(job('attendance'),{at:d('2026-12-01').toISOString()},d('2026-12-09')),'every 7 days (Dec. 6, 2026)');
-  assert.ok(!isDue(job('attendance'),{at:d('2026-12-01').toISOString()},d('2026-12-05')));
+  assert.ok(isDue(job('scores-monthly'),{at:d('2026-11-03').toISOString()},d('2026-12-01')),'a new month');
+  assert.ok(!isDue(job('scores-monthly'),{at:d('2026-12-01').toISOString()},d('2026-12-20')),'once a month');
+  const at=s=>new Date(s);
+  assert.ok(isDue(job('attendance'),{at:at('2026-12-09T23:00:00').toISOString()},at('2026-12-10T01:00:00')),'once each calendar day (Dec. 10, 2026)');
+  assert.ok(!isDue(job('attendance'),{at:at('2026-12-10T01:00:00').toISOString()},at('2026-12-10T23:00:00')),'not twice in a day');
+  assert.ok(isDue(job('corporate-pacs'),{at:d('2026-12-01').toISOString()},d('2026-12-08')),'the big FEC bulk files weekly');
+  assert.ok(!isDue(job('corporate-pacs'),{at:d('2026-12-01').toISOString()},d('2026-12-06')));
+  assert.ok(isDue(job('nonprofits'),{at:d('2026-11-29').toISOString()},d('2026-12-01')),'990s monthly, as the IRS posts them');
   assert.deepEqual(periodStart('quarter',d('2027-01-20')).toDateString(),new Date(2026,9,21).toDateString(),'before Jan. 21 the October window still holds');
   assert.ok(isDue(job('lobbying'),{at:d('2026-11-29').toISOString()},d('2027-01-21')),'after the January lobbying deadline');
   assert.ok(!isDue(job('lobbying'),{at:d('2026-11-29').toISOString()},d('2027-01-20')));
@@ -25,21 +29,23 @@ test('when each kind of job is due',()=>{
   assert.ok(!isDue(job('new-congress'),{at:d('2027-01-03').toISOString()},d('2028-06-01')),'not again until 2029');
   assert.ok(isDue(job('pac-lines'),{at:d('2026-11-29').toISOString()},d('2026-12-15')),'mid-December of an election year');
   assert.ok(!isDue(job('pac-lines'),{at:d('2026-12-15').toISOString()},d('2027-12-20')),'not in an odd year');
-  assert.ok(isDue(job('ratings'),{at:d('2026-11-29').toISOString()},d('2027-01-02')),'each January');
-  assert.ok(isDue(job('senate-reports'),{at:d('2026-11-26').toISOString()},d('2026-11-29')),'every 3 days');
+  assert.ok(isDue(job('ratings'),{at:d('2026-11-29').toISOString()},d('2026-12-01')),'scorecards each month');
+  assert.ok(isDue(job('senate-reports'),{at:d('2026-11-26').toISOString()},d('2026-11-27')),'every day');
   assert.ok(!isDue(job('attendance'),{at:d('2026-11-01').toISOString(),failedAt:new Date(d('2026-12-01')-3600e3).toISOString()},d('2026-12-01')),'a failed job waits 6 hours');
 });
 
-test('the new-legislation scan runs once a week, from Monday at 7 AM (Dec. 9, 2026)',()=>{
+test('a weekly job runs from its weekday and hour; the new-legislation scan is daily since Dec. 10, 2026',()=>{
   const at=s=>new Date(s);
   assert.equal(periodStart('week',at('2026-12-09T09:00:00'),1,7).toString(),at('2026-12-07T07:00:00').toString(),'a Wednesday: from that Monday');
   assert.equal(periodStart('week',at('2026-12-14T06:59:00'),1,7).toString(),at('2026-12-07T07:00:00').toString(),'Monday before 7: still last week');
   assert.equal(periodStart('week',at('2026-12-14T07:00:00'),1,7).toString(),at('2026-12-14T07:00:00').toString());
+  const w=job('state-export');
+  assert.ok(!isDue(w,{at:at('2026-12-07T07:10:00').toISOString()},at('2026-12-13T23:00:00')),'LegiScan once a week');
+  assert.ok(!isDue(w,{at:at('2026-12-07T07:10:00').toISOString()},at('2026-12-14T06:00:00')));
+  assert.ok(isDue(w,{at:at('2026-12-07T07:10:00').toISOString()},at('2026-12-14T07:05:00')),'Monday morning, after the Sunday datasets');
+  assert.ok(isDue(w,{at:at('2026-12-07T07:10:00').toISOString()},at('2026-12-16T10:00:00')),'a Mac that was asleep Monday catches up');
   const j=job('new-legislation');
-  assert.ok(!isDue(j,{at:at('2026-12-07T07:10:00').toISOString()},at('2026-12-13T23:00:00')),'once a week');
-  assert.ok(!isDue(j,{at:at('2026-12-07T07:10:00').toISOString()},at('2026-12-14T06:00:00')));
-  assert.ok(isDue(j,{at:at('2026-12-07T07:10:00').toISOString()},at('2026-12-14T07:05:00')),'Monday morning');
-  assert.ok(isDue(j,{at:at('2026-12-07T07:10:00').toISOString()},at('2026-12-16T10:00:00')),'a Mac that was asleep Monday catches up');
+  assert.equal(j.when,'day');
   const steps=j.steps(at('2026-12-14T07:05:00'));
   assert.deepEqual(steps.map(s=>s[0]),['scripts/build-bill-index.mjs','scripts/scan-legislation.mjs'],'the bills are read again first');
   assert.deepEqual(steps[0].slice(1),['--from','119','--to','119']);
@@ -48,7 +54,7 @@ test('the new-legislation scan runs once a week, from Monday at 7 AM (Dec. 9, 20
 test('the first start runs nothing: everything counts as just done until its next date',()=>{
   const now=d('2026-11-29'),st=seed(now);
   assert.deepEqual(dueJobs(st,now),[]);
-  assert.deepEqual(dueJobs(st,d('2026-12-01')).map(j=>j.key).slice(0,5),['new-legislation','corporate-pacs','groups-lean','superpac-races','outside'],'in the list\'s order (the weekly scan\'s Monday, Nov. 30, came after the start)');
+  assert.deepEqual(dueJobs(st,d('2026-12-01')).map(j=>j.key).slice(0,5),['attendance','get-it-done','across','statements-export','pulse-congress'],'the daily ones first, in the list\'s order');
   assert.ok(dueJobs(st,d('2026-12-15')).some(j=>j.key==='pac-lines'));
   assert.ok(dueJobs(st,d('2027-01-03')).some(j=>j.key==='new-congress'));
 });
@@ -58,14 +64,14 @@ test('a run: due jobs in order, the FEC wait, a failure waits a day and reminds 
   const opts={now:()=>clock,sleep:async ms=>{slept.push(ms);},log:m=>logs.push(m),notify:false,running:async()=>false,
     run:async step=>{ran.push(step[0]);return step[0].includes('build-group-lean')?{error:new Error('x'),out:'',err:'boom'}:{out:'ok'};}};
   assert.deepEqual(await runDue(root,opts),[],'the first start only turns it on');
-  clock=d('2026-12-01');
+  clock=d('2026-12-07');
   const did=await runDue(root,opts);
   assert.ok(did.includes('corporate-pacs')&&did.includes('money')&&!did.includes('lobbying'));
   assert.ok(ran.indexOf('scripts/build-attendance.mjs')<ran.indexOf('scripts/build-corporate-pacs.mjs'));
   const st=JSON.parse(fs.readFileSync(path.join(root,STATE),'utf8'));
-  assert.equal(st['groups-lean'].failures,1);assert.ok(st['corporate-pacs'].at.startsWith('2026-12-01'));
+  assert.equal(st['groups-lean'].failures,1);assert.ok(st['corporate-pacs'].at.startsWith('2026-12-07'));
   assert.deepEqual(await runDue(root,opts),[],'nothing again the same day');
-  clock=d('2026-12-02');await runDue(root,opts);
+  clock=d('2026-12-08');await runDue(root,opts);
   const rem=JSON.parse(fs.readFileSync(path.join(root,REMINDERS),'utf8'));
   assert.match(rem['job:groups-lean'].text,/failed 2 times in a row: boom/);
   assert.ok(logs.some(l=>/Autopilot: corporate-pacs done in/.test(l)));
@@ -76,7 +82,7 @@ test('the FEC wait comes only right after an FEC job',async()=>{
   const opts={now:()=>clock,sleep:async ms=>{slept.push(ms);},log:()=>{},notify:false,running:async()=>false,run:async()=>({out:'ok'})};
   await runDue(root,opts);
   const st=JSON.parse(fs.readFileSync(path.join(root,STATE),'utf8'));
-  for(const k of Object.keys(st))if(!['state-export','money'].includes(k))st[k].at=d('2026-12-01').toISOString();
+  for(const k of Object.keys(st))if(!['state-export','money'].includes(k))st[k].at=d('2026-12-02').toISOString();
   fs.writeFileSync(path.join(root,STATE),JSON.stringify(st));
   clock=d('2026-12-02');await runDue(root,opts);
   assert.deepEqual(slept,[],'state-export isn\'t an FEC job, so money doesn\'t wait');
@@ -92,9 +98,9 @@ test('a reminder is shown at most once a day unless it changes',()=>{
 
 test('npm start runs it every hour, and prints what\'s waiting when it starts',()=>{
   const local=fs.readFileSync(new URL('../scripts/local.mjs',import.meta.url),'utf8');
-  assert.ok(local.includes("import {runDue,liveSite,REMINDERS} from './autopilot.mjs';"));
+  assert.ok(local.includes("import {runDue,liveSite,REMINDERS,retryAfterRestart} from './autopilot.mjs';"));
   assert.ok(local.includes('updateConflicts();updatePromises();autopilot();},60*60_000);')&&local.includes('setTimeout(autopilot,30*60_000);'));
-  assert.ok(local.includes('console.log(`Waiting on you: ${r.text}`)'));
+  assert.ok(local.includes('`Waiting on you: ${r.text}`')&&local.includes('retryAfterRestart(root)'),'a failing job is tried again after a restart, and says so');
 });
 
 test('the live site: a reminder of what\'s waiting, or with AUTO_PUSH=true a commit, pull and push of data and public',async()=>{
@@ -155,14 +161,14 @@ test('the FEC money job has time to wait out the key\'s hourly limit',()=>{
   assert.equal(JOBS.find(j=>j.key==='money').hours,12);
 });
 
-test('score-critical jobs run every few days and ahead of the long monthly FEC jobs (Dec. 6, 2026)',()=>{
-  for(const k of ['attendance','get-it-done','across','bills','truth','statements-export'])assert.match(job(k).when,/^days:[1-7]$/,`${k} is weekly or faster`);
+test('score-critical jobs run daily and ahead of the long FEC jobs (Dec. 10, 2026)',()=>{
+  for(const k of ['attendance','get-it-done','across','bills','truth','statements-export','senate-reports','legal','money'])assert.equal(job(k).when,'day',`${k} is daily`);
   const order=JOBS.map(j=>j.key),i=k=>order.indexOf(k);
   for(const k of ['bills','across','truth','senate-reports'])assert.ok(i(k)<i('corporate-pacs'),`${k} comes before the FEC chain`);
   const now=d('2026-12-20'),st=seed(d('2026-12-01'));
-  assert.deepEqual(dueJobs(st,now).map(j=>j.key).slice(0,3),['attendance','get-it-done','across'],'weekly ones due first');
+  assert.deepEqual(dueJobs(st,now).map(j=>j.key).slice(0,3),['attendance','get-it-done','across'],'daily ones due first');
   const steps=job('bills').steps(d('2026-12-20'));
-  assert.deepEqual(steps[0],['scripts/build-bill-index.mjs','--from','119','--to','119'],'only the current Congress is read again each week');
+  assert.deepEqual(steps[0],['scripts/build-bill-index.mjs','--from','119','--to','119'],'only the current Congress is read again each day');
 });
 
 test('a failed job is tried again after 6 hours, not a day',()=>{
@@ -174,7 +180,7 @@ test('a failed job is tried again after 6 hours, not a day',()=>{
 test('each step\'s time is logged and summarized',async()=>{
   const root=tmp();let clock=d('2026-11-29');
   const opts={now:()=>clock,sleep:async()=>{},log:()=>{},notify:false,running:async()=>false,run:async()=>{clock=new Date(clock.getTime()+60e3);return {out:'ok'};}};
-  await runDue(root,opts);clock=d('2026-12-01');await runDue(root,opts);
+  await runDue(root,opts);clock=d('2026-12-07');await runDue(root,opts);
   const lines=fs.readFileSync(path.join(root,TIMES),'utf8').trim().split('\n').map(l=>JSON.parse(l));
   const a=lines.find(l=>l.job==='groups-lean');
   assert.ok(a&&a.ok&&a.steps[0][1]===60000);
@@ -207,4 +213,64 @@ test('failing jobs go into data/autopilot-failures.json with their log, secrets 
   assert.deepEqual(JSON.parse(fs.readFileSync(path.join(root,FAILURES),'utf8')).jobs,{},'off the list once it works');
   assert.equal(scrub('key sk-ant-xyz987654 used',{ANTHROPIC_API_KEY:'sk-ant-xyz987654'}),'key [hidden] used','a .dev.vars secret is hidden wherever it shows');
   assert.equal(scrub('Authorization: Bearer abc.def-123',{}),'Authorization: Bearer [hidden]');
+});
+
+test('the jobs that waited for someone to type them (Dec. 10, 2026)',async()=>{
+  const when=Object.fromEntries(JOBS.map(j=>[j.key,j.when]));
+  assert.deepEqual({fr:when['floor-record'],vp:when['vote-positions'],me:when['members-elect'],co:when.cosponsors,pt:when['pac-types'],bw:when['bmi-why'],bs:when.bluesky,sh:when['superpacs-history'],rp:when['ratings-pages'],cs:when.consistency},
+    {fr:'day',vp:'day',me:'day',co:'week',pt:'month',bw:'month',bs:'quarter',sh:'year',rp:'month',cs:'week'});
+  const order=JOBS.map(j=>j.key);
+  assert.ok(order.indexOf('bmi-why')<order.indexOf('scores-monthly'),'the BMI counts are saved before the coverage count reads them');
+  assert.deepEqual(job('bluesky').steps[0],['scripts/find-bluesky.mjs','--write','--linked-only'],'a verified badge alone is never saved');
+  assert.deepEqual(job('bmi-why').steps[0],['scripts/bmi-coverage.mjs','--save']);
+  // members-elect: daily until the new House sits on Jan. 3, 2027, then never again.
+  const me=job('members-elect');
+  assert.ok(isDue(me,{at:d('2027-01-01').toISOString()},d('2027-01-02')));
+  assert.ok(!isDue(me,{at:d('2027-01-01').toISOString()},new Date(2027,0,3,0,1)),'not from Jan. 3');
+  assert.ok(!isDue(me,{},d('2027-02-01')));
+  assert.equal(job('pac-types').wait,60,'pac-types waits out the FEC hour');
+});
+
+test('a job whose key isn\'t set is skipped, not failed, and said once a day',async()=>{
+  const root=tmp(),ran=[],logs=[];let clock=d('2026-11-29');const saved=process.env.OPENAI_API_KEY;delete process.env.OPENAI_API_KEY;
+  try{
+    const opts={now:()=>clock,sleep:async()=>{},log:m=>logs.push(m),notify:false,running:async()=>false,run:async step=>{ran.push(step.join(' '));return {out:'ok'};},only:'consistency'};
+    await runDue(root,opts);clock=d('2026-12-20');
+    assert.deepEqual(await runDue(root,opts),[]);await runDue(root,opts);
+    assert.deepEqual(ran,[]);
+    assert.equal(logs.filter(l=>/consistency skipped: it needs OPENAI_API_KEY/.test(l)).length,1);
+    const st=JSON.parse(fs.readFileSync(path.join(root,STATE),'utf8'));assert.ok(!st.consistency.failures);
+    process.env.OPENAI_API_KEY='sk-test-123456';
+    assert.deepEqual(await runDue(root,opts),['consistency']);
+    assert.deepEqual(ran,['scripts/consistency.mjs prepare','scripts/consistency.mjs run','scripts/consistency.mjs export']);
+  }finally{if(saved===undefined)delete process.env.OPENAI_API_KEY;else process.env.OPENAI_API_KEY=saved;}
+});
+
+test('bmi:why counts who waits on what, by chamber, with their ids for the saved file',async()=>{
+  const {summarize}=await import('../scripts/bmi-coverage.mjs');
+  const fin={people:{},sourceCoverage:{}};
+  const s=summarize([{id:'a',chamber:'S',pac:0,holdings:{status:'blind-trust'}},{id:'b',chamber:'H',pac:5}],fin,{bulkKinds:{}});
+  assert.equal(s.members,2);assert.equal(s.senators,1);assert.equal(s.house,1);assert.equal(s.ready+s.waiting,2);
+  const pac=s.waits.find(w=>/PAC money/.test(w.why));
+  assert.deepEqual([pac.count,pac.senators,pac.house,pac.who],[1,0,1,['b']],'no PAC money at all needs no sorting');
+  assert.ok(s.waits.every((w,i,a)=>!i||a[i-1].count>=w.count),'most common first');
+});
+
+test('a restart lifts the 6-hour wait, so a job fixed by a pull runs at the first check and its reminder clears (Dec. 10, 2026)',async()=>{
+  const {retryAfterRestart}=await import('../scripts/autopilot.mjs');
+  const root=tmp(),failedAt=d('2026-12-10');
+  fs.mkdirSync(path.join(root,'.local'),{recursive:true});
+  const st=seed(d('2026-12-01'));st['exec-statements']={at:d('2026-12-01').toISOString(),failedAt:failedAt.toISOString(),failures:2,error:'404'};
+  fs.writeFileSync(path.join(root,STATE),JSON.stringify(st));
+  remind(root,'job:exec-statements','failed 2 times',{notify:false,now:failedAt});
+  const soon=new Date(failedAt.getTime()+3600e3);
+  assert.ok(!isDue(job('exec-statements'),st['exec-statements'],soon),'before: waits 6 hours');
+  assert.deepEqual(retryAfterRestart(root),['exec-statements']);
+  const after=JSON.parse(fs.readFileSync(path.join(root,STATE),'utf8'))['exec-statements'];
+  assert.ok(isDue(job('exec-statements'),after,soon),'after a restart: due at the next check');
+  assert.equal(after.failures,2,'the count stays, so a job still broken reminds again at once');
+  const ran=await runDue(root,{now:()=>soon,run:async()=>({out:'ok'}),running:async()=>false,sleep:async()=>{},log:()=>{},notify:false,only:'exec-statements'});
+  assert.deepEqual(ran.map(j=>j.key??j),['exec-statements']);
+  assert.ok(!JSON.parse(fs.readFileSync(path.join(root,REMINDERS),'utf8'))['job:exec-statements'],'the reminder is gone once it works');
+  assert.deepEqual(retryAfterRestart(root),[],'nothing failing, nothing to retry');
 });

@@ -2,12 +2,93 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "raskin",
  "name": "Jamie Raskin",
- "built": "2026-12-02",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 73,
-  "sentences": 928
+  "speeches": 78,
+  "sentences": 964
  },
  "statements": [
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROTECTING AMERICANS FROM RUSSIAN LITIGATION ACT OF 2025",
+   "title": "PROTECTING AMERICANS FROM RUSSIAN LITIGATION ACT OF 2025",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6572.htm",
+   "sentences": [
+    "If a company adheres to U.S. sanctions and cuts off business with rogue nations, like Putin's Russia, Russian oligarchs are then free to retaliate against these companies by bringing punitive, reprisal lawsuits in our own courts.",
+    "They were imposed in the wake of Russia's savage, illegal, and imperialist invasion of Ukraine to try to overthrow their democracy and steal their land.",
+    "These sanctions are a necessary tool in the global fight to preserve Ukrainian democracy, sovereignty, and independence.",
+    "Since Putin launched his lawless, land-grabbing invasion against Ukraine in 2022, conservative estimates suggest that at least 17,000 innocent Ukrainian civilians have lost their lives, including more than 700 children, on top of the at least 60,000 soldiers who have died in the war.",
+    "In the meantime, more than 600,000 Russians have been slaughtered as cannon fodder in Putin's fascist war machine.",
+    "Ukrainian officials have documented hundreds of thousands of war crimes committed by Russian forces, including executions, rape, torture, and the mass kidnapping of tens of thousands of Ukrainian children.",
+    "This bill is an excellent bicameral and bipartisan project, so we will not dwell today on President Trump's humiliating infatuation and subservience to Vladimir Putin.",
+    "Gratefully, although President Trump has tried to please Putin by easing restrictions on Russian oil and diesel, most of our sanctions regime remain in effect today.",
+    "This effort has largely been successful, freezing some $300 billion in Russian money that cannot be used to prop up Putin's kleptocracy or to fund his ongoing assault on the people of Ukraine.",
+    "Madam Speaker, in closing, I hope that this excellent bipartisan, bicameral legislation will be the beginning of a renewed consensus within Congress, that we should not be on the side of the autocrats of the world, and that we should leave Vladimir Putin in the dustbin of history with all of the other dictators and strongmen of the world who mean nothing but harm to democratic institutions and democratic peoples all over the world.",
+    "While these sanctions remain necessary and in force, we cannot allow corrupt Russian entities to sue our businesses in our courts simply for following our laws.",
+    "I urge all of our colleagues across the aisle and throughout the Chamber to support this critical measure and protect American businesses against Russian manipulation and interference."
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: OFFICER JOHN BARNES AND CHIEF MICHAEL ANSBRO PUBLIC SAFETY OFFICERS' BENEFIT PROGRAM EXPANSION ACT OF 2026",
+   "title": "OFFICER JOHN BARNES AND CHIEF MICHAEL ANSBRO PUBLIC SAFETY OFFICERS' BENEFIT PROGRAM EXPANSION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6574.htm",
+   "sentences": [
+    "The bill is named in part for Chief Michael Ansbro who served within the New York City Police Department for 37 years and was chief of the New York City Transit Police.",
+    "Madam Speaker, I rise in support of S. 3897, the Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026.",
+    "The John Barnes and Chief Michael Ansbro PSOB Program Expansion Act, which I am proud to cosponsor, will take several steps to address these delays."
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: CALLING FOR THE RELEASE OF UMAR KHALID",
+   "title": "CALLING FOR THE RELEASE OF UMAR KHALID",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-03/html/CREC-2026-12-03-pt1-PgH6528.htm",
+   "sentences": [
+    "Mr. Speaker, in recognition of International Human Rights Day, which comes up on December 10, I am rising to call for the release of Umar Khalid, who is a student human rights activist in India who has been held behind bars for over 6 years without trial and without any due process.",
+    "His work advances the pluralist democratic values that have long underpinned the relationship between the United States, the world's first constitutional democracy, and India, the world's largest constitutional democracy.",
+    "Many of the charges against him are based on completely insufficient evidence according to the U.S. Commission on International Religious Freedom, the Human Rights Foundation, and Amnesty International.",
+    "Today, I join people all over the world in calling on our friends in India to release this young man for the duration of his judicial proceedings. ____________________"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: OFFICER LESLIE COFFELT U.S. SECRET SERVICE POLICE ACT",
+   "title": "OFFICER LESLIE COFFELT U.S. SECRET SERVICE POLICE ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6449-3.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in strong support of H.R. 9503, the Officer Leslie Coffelt U.S. Secret Service Police Act of 2026, bipartisan legislation introduced by our colleagues Moskowitz, Rutherford, Guest, and Case.",
+    "The bill does something profoundly important to a set of courageous public servants: It changes the name of the U.S. Secret Service Uniformed Division to the United States Secret Service Police.",
+    "The men and women of the Uniformed Division, described in statute as a permanent police force, are sworn officers who carry firearms, make arrests, conduct investigations, and put their lives on the line each and every day to protect the White House, the Vice President's residence, foreign diplomatic missions, and our Nation's highest officers.",
+    "They deserve a title that commands the same respect as every other police force.",
+    "Officer Coffelt died while engaging the attackers, becoming the first and only member of the White House Police Force, as it was then known, to be killed in the line of duty.",
+    "We honor his sacrifice and the commitment of all the officers who serve and have served in the ranks of the agency, by whatever name it has been known: The White House Police Force, the Executive Protective Service, or the U.S. Secret Service Uniformed Division.",
+    "Mr. Speaker, H.R. 9503 is bipartisan legislation that enjoys the support of the Fraternal Order of Police."
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EPSTEIN FILES TRANSPARENCY ACT II",
+   "title": "EPSTEIN FILES TRANSPARENCY ACT II",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6451.htm",
+   "sentences": [
+    "I also salute the courage and resiliency of the survivors whose perseverance shattered the silence around the Epstein trafficking conspiracy and created the possibility of justice here.",
+    "Just over a year ago, as Mr. Massie was saying, we passed overwhelmingly--I think there was only one ``no'' vote in the House-- the Epstein Files Transparency Act.",
+    "That is why we need the Epstein Files Transparency Act II.",
+    "This provision is intended to target and dissuade delay tactics that DOJ attorneys have employed against independent journalist Katie Phang, who has been seeking release of certain Epstein files.",
+    "Mr. Speaker, I yield 2 minutes to the very distinguished gentlewoman from New Mexico (Ms. Stansbury), who has been a passionate proponent for the victims and the survivors of the Epstein trafficking regime.",
+    "Then we finally raised the conscience of the Congress so that even people who are trying to sweep everything under the rug voted for it because there was such a public clamor across the country that we passed this legislation, and the President who had tried to sabotage it, signed it.",
+    "We are going to insist that the meaning, that the purpose, the intent of the first Epstein Files Transparency Act is actually enforced this time.",
+    "Now, we come back again, and now we are going to give the right to sue to State attorneys general who are doing their job like the attorney general of New Mexico to district attorneys and to the victims themselves because in America, if you are not getting satisfaction in one part of the government--and clearly we are not from the executive branch--you can go to other parts of the government.",
+    "So we are going to the States, and we are going to the district attorneys at the local level.",
+    "The whole country, again, is watching to see if we are going to take the side of now more than a thousand women who are survivors, who were victimized by this but who are now active citizens demanding justice."
+   ]
+  },
   {
    "date": "2026-11-30",
    "source": "floor",

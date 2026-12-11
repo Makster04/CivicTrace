@@ -7,7 +7,7 @@
 // Writes public/group-ratings.json:
 //   {checked, groups: {key: {org, lean, issue, url, year, read, why?}},
 //    people: {id: [{group, org, lean, issue, score?, grade?, year, url, name}]}}
-// It asks as Public Ledger, a page at a time with a pause between. A site that answers with a bot check is left out
+// It asks as CivicTrace, a page at a time with a pause between. A site that answers with a bot check is left out
 // and said so; nothing is typed in by hand.
 import fs from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';

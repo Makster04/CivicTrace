@@ -1,13 +1,14 @@
 import {mountRankings,mountStocks,officialData} from './explore-finance.js';
 import {rankingsHTML} from './rankings.js';
 import {coverageRow,coverageHTML} from './coverage.js';
+import {newlyGraded,showDot} from './first-graded.js';
 import {mountConsistency} from './consistency.js';
 import {moneyMapBlock,bundledBox} from './money-map.js';
 import {mountLegislation} from './legislation.js';
 import {floorBills,keyVotes,recordCounts,billForItem,waitingNote} from './state-record.js';
 import {openScorecard,fundingParts} from './scorecard.js';
 import {topIssuesCard} from './top-issues.js';
-import {seatChart,corporateStatus,tookShare,TERRITORIES,SEAT_COLORS} from './seats.js';
+import {seatChart,corporateStatus,tookShare,TERRITORIES,SEAT_COLORS,senateMap,houseMap,METROS,STATE_NAMES,amountBreaks,shadeOf,amountBar,AMOUNT_SHADES} from './seats.js';
 import {compassOf,compassSvg,compassWord,signedLean} from './compass.js';
 import {KV_MIN,leanOfVote,whyNotMarked,sideTaken,keyVoteRows,keyVoteScore,positionByCategory,poolIdeo} from './lean.js';
 import {MIN_CHECKS,MIN_PVP_ACTIONS,ETHICS_COST,CASE_KIND,CASE_AGE,INDEX_COST,LATE_DAYS,WEIGHT,ACTION_TYPES,letter,gradeMark,gradeKey,markKey,GRADE_COLOR,GRADE_SCALE,pct1,ix1,num1,billKey,matchScore,promiseScore,promiseStatus,PROMISE_WEIGHT,moneyRatio,GAINS_STEPS,ACCESS_STEPS,BILL_GROUPS,BILL_STATUS,HOLDINGS,CORP_COMPROMISED,INSIDER,DODGER} from './grades.js';
@@ -18,6 +19,7 @@ import {makeOrgs,SMALL_DOLLAR_ABOUT,EMPLOYER_ABOUT} from './orgs.js';
 import {billFamilies,groupInfo,issueEvidence} from './bills.js';
 import {npOf,npLine,npDetails,npChip} from './nonprofits.js';
 import BILL_QUESTIONS from './bill-questions.js';
+import {MAINSTREAM_ISSUES,issueMarks,issueSources,issueTally,hasEvidence,MARK_ICON,MARK_WORD,issueKey} from './mainstream-issues.js';
 import {billInfluenceHTML} from './bill-influence.js';
 import {legislationModel,gridHTML,cardHTML as lgCardHTML,issueChips,filterBills,helpedVoted,pfText,money as lgMoney,ordinal,normVote,leanTag as groupLeanTag,leanLegendHTML} from './legislation-page.js';
 import {sizeParts,sizeShare} from './donor-sizes.js';
@@ -38,7 +40,7 @@ import {METHOD_TREE,BUILT_SECTIONS,topicOf,blurbOf} from './method-tree.js';
 import {keyQuestions,QPOINTS,IMPORTANCE,MIN_POINTS,IDEOLOGY_MIN_CATEGORIES,QFORMULA,LEGACY_ISSUES,personStances,matchFrom,stanceWord,recordRows,stanceNet,questionLean,billLink,rollUrl} from './question-scores.js';
 import {OUTCOME,raceResult,outcomeOf,seatNote,resultCounts,termAfter,tallyOf,sharePct,nomineeKey,seatChange} from './results.js';
 import {integrityPreview,previewCci,workersPreview,fundraisingPledgePoints,coversPeriod,HILL_POWER} from './integrity.js';
-import {ALIGN_LABEL,SECTOR_LABEL_EXTRA,categoryAlign,outsideBySector,topDonors,tradesInDonors,corp,addMonths} from './influence.js';
+import {ALIGN_LABEL,SECTOR_LABEL_EXTRA,categoryAlign,outsideBySector,topDonors,tradesInDonors,tradeDonors,markDonorTrades,corp,addMonths} from './influence.js';
 (function(){
 const $=s=>document.querySelector(s);
 const app=$('#app'), tip=$('#tip');
@@ -557,9 +559,10 @@ function route(){
   document.body.dataset.page=current?'profile':(m[1]||'home');
   document.body.dataset.tab=current?profileLocation(TAB_ALIAS[m[2]]?.[0]||m[2]||'overview').primary:'';
   document.body.dataset.view=current?(TAB_ALIAS[m[2]]?.[0]||m[2]||'overview'):'';
-  document.title=current?`${current.name} · Public Ledger`:'Public Ledger · Follow the record';
+  document.title=current?`${current.name} · CivicTrace`:'CivicTrace · Follow the money. Follow the records.';
   document.querySelectorAll('.nav-more[open]').forEach(el=>el.open=false);
   document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('active',a.dataset.route===m[1]||(a.dataset.route==='trackers'&&(m[1]==='superpacs'||m[1]==='career'||m[1]==='tiers'))||(a.dataset.route==='rankings'&&m[1]==='graded')||(a.dataset.route==='race2028'&&m[1]==='race2028congress')||(a.dataset.route==='latest'&&m[1]==='latest')||(a.dataset.route==='home'&&!!byId[m[1]])||(a.dataset.route==='senate'&&BASIC[m[1]]?.chamber==='S')||(a.dataset.route==='house'&&BASIC[m[1]]?.chamber==='H')));
+  newGradeDots(m[1]);
   if(!h||m[1]==='home'){homeCh=m[2]==='senate'?'S':m[2]==='house'?'H':m[2]==='candidates'?'C':homeCh;renderHome();}
   else if(m[1]==='updates'){window.RecordLive.dashboard(app);}
   else if(m[1]==='websites'){window.RecordLive.sites(app);}
@@ -568,8 +571,8 @@ function route(){
   else if(m[1]==='stocks'){mountStocks(app,financeExplorerModel());}
   // The Races page was taken down on Nov. 19, 2026, the midterms over: its old links open the home page.
   else if(m[1]==='races'){location.replace('#home');}
-  else if(m[1]==='race2028congress'){document.title='The 2028 Congressional races · Public Ledger';import('./race-2028-congress.js').then(r=>r.renderCongress(app,new Set([...Object.keys(byId),...Object.keys(BASIC)])));}
-  else if(m[1]==='race2028'){document.title='The 2028 presidential race · Public Ledger';import('./race-2028.js').then(r=>r.renderRace(app,new Set([...Object.keys(byId),...Object.keys(BASIC)])));}
+  else if(m[1]==='race2028congress'){document.title='The 2028 Congressional races · CivicTrace';import('./race-2028-congress.js').then(r=>r.renderCongress(app,new Set([...Object.keys(byId),...Object.keys(BASIC)])));}
+  else if(m[1]==='race2028'){document.title='The 2028 presidential race · CivicTrace';import('./race-2028.js').then(r=>r.renderRace(app,new Set([...Object.keys(byId),...Object.keys(BASIC)])));}
   else if(m[1]==='legislation'){if(m[2])renderBill(m[2]);else renderLegislation();}
   // The old Bills page became Legislation: its links open it (#bills-law with Became law picked).
   else if(m[1]==='bills'){history.replaceState(null,'','#legislation');renderLegislation({status:m[2]==='law'?'law':''});}
@@ -876,9 +879,22 @@ function chamberChoices(){const all=ALL.concat(BASIC_LIST);return [['','All',all
 // corporate:pacs: every member read from the FEC's bulk files); for a member it doesn't cover, from their profile (the
 // reviewed PAC lines, and for a tracker its Tracking Lobby Money box), else not read yet.
 const SEAT_BY=[['corporate','Corporate PACs'],...LOBBIES.map(t=>[t.key,t.name])];
-let seatBy='corporate';
+// seatView: 'chart' (seating charts) or 'map'; seatZoom: the House map's zoom (a state, or a city in METROS); SEAT_GEO: the
+// state and district shapes, fetched the first time someone picks Map (553 KB, so not on every home page load).
+let seatBy='corporate',seatView='chart',seatZoom='',SEAT_GEO=null,seatShade='took';
+// How much a member took (dollars), from the FEC bulk files (public/corporate-pacs.json); null when not on file there.
+function seatAmount(m,by){
+  const cp=window.CORP_PACS;if(!cp?.people?.[m.id]||noChecksAtAll(cp,m.id))return null;
+  if(by==='corporate')return Number(cp.people[m.id][0])||0;
+  if(bulkUnread(cp,by))return null;
+  const e=cp.trackers[by]?.[m.id];if(!e)return 0;
+  return Number(e[0]||0)+(routedFromPayments(cp)?Number(e[2]||0):0)+Number(e[3]||0);
+}
+// Read, but not one PAC check of any kind under their candidate IDs this cycle (no "kinds" line): the ID on file may be
+// an old one (Kathy Castor's was, until Dec. 10, 2026), so it's not read yet rather than none. Unknown is not none.
+const noChecksAtAll=(cp,id)=>!!cp?.people?.[id]&&!!cp.kinds&&!cp.kinds[id];
 function corporateOf(m){
-  const e=window.CORP_PACS?.people?.[m.id];if(e)return corporateStatus(e);
+  const e=window.CORP_PACS?.people?.[m.id];if(e)return noChecksAtAll(window.CORP_PACS,m.id)?'waiting':corporateStatus(e);
   const s=byId[m.id];if(!s?.pac?.rows)return 'waiting';
   return s.pac.rows.some(([i,amt])=>amt>0&&pacTypeOf(DATA,i)?.kind==='corporate')?'took':'none';
 }
@@ -887,6 +903,7 @@ function seatStatus(m,by){
   if(by==='corporate')return corporateOf(m);
   const cp=window.CORP_PACS;
   // (a tracker the bulk file can't answer for yet, bulkUnread, goes by the profiles until the next run)
+  if(noChecksAtAll(cp,m.id))return 'waiting';
   if(cp?.people?.[m.id]&&!bulkUnread(cp,by)){const e=cp.trackers[by][m.id];return e&&(Number(e[0])>0||routedFromPayments(cp)&&Number(e[2]||0)>0||Number(e[3]||0)>0)?'took':'none';}
   const s=byId[m.id];if(!s||s.basic||s.office)return 'waiting';
   if(!seatLookouts.has(s.id))seatLookouts.set(s.id,Object.fromEntries(lookouts(lookoutInputs(s,null,'this')).map(x=>[x.key,x.status])));
@@ -910,10 +927,19 @@ function seatCharts(by){
   const what=t?`money from ${t.name}`:'corporate PAC money';
   const says={took:`took ${what} this cycle`,none:`took no ${what} this cycle`};
   const statusOf=m=>seatStatus(m,by);
-  const charts=[house.length&&seatChart(house,{total:435,rows:12,r0:66,r1:168,dot:4.3,label:'House',statusOf,says,lost:houseLost,pending}),
-    senate.length&&seatChart(senate,{total:100,rows:5,r0:44,r1:100,dot:5.6,label:'Senate',statusOf,says,lost:senateLost})].filter(Boolean);
+  // How much: the seats who took, in shades of red by amount (bands from everyone seated who took some).
+  const amountOf=seatShade==='amount'?m=>seatAmount(m,by):null;
+  const amts=amountOf?[...house,...senate].filter(m=>statusOf(m)==='took').map(amountOf).filter(x=>x>0):[];
+  const breaks=amountBreaks(amts),maxAmt=Math.max(0,...amts);
+  const fillOf=amountOf?(m,st)=>{if(st!=='took')return null;const x=amountOf(m);return x>0?shadeOf(x,breaks):'url(#seat-unk)';}:null;
+  // The hover card always shows the amount, in either view.
+  const shadeOpts={amountFor:m=>seatAmount(m,by),...(amountOf?{fillOf,amountOf}:{})};
+  const scale=amountOf&&breaks.length?amountBar(breaks,maxAmt):'';
+  const charts=[house.length&&seatChart(house,{total:435,rows:12,r0:66,r1:168,dot:4.3,label:'House',statusOf,says,lost:houseLost,pending,...shadeOpts}),
+    senate.length&&seatChart(senate,{total:100,rows:5,r0:44,r1:100,dot:5.6,label:'Senate',statusOf,says,lost:senateLost,...shadeOpts})].filter(Boolean);
   const dot=k=>`<i class="seats-dot" style="background:${SEAT_COLORS[k]}"></i>`,party={D:'Democrats',I:'Independents',R:'Republicans'};
-  const legend=c=>[c.took&&`<span>${dot('took')}${c.took} took</span>`,c.none&&`<span>${dot('none')}${c.none} none</span>`,c.waiting&&`<span>${dot('waiting')}${c.waiting} not read yet</span>`,c.pending&&`<span><i class="seats-dot seats-pending"></i>${c.pending} not called yet</span>`,c.lost&&`<span><i class="seats-dot seats-lost"></i>${c.lost} lost in 2026</span>`,c.vacant&&`<span><i class="seats-dot seats-vacant"></i>${c.vacant} vacant</span>`].filter(Boolean).join('');
+  const tookDot=amountOf?`<i class="seats-dot" style="background:linear-gradient(90deg,${AMOUNT_SHADES[0]},${AMOUNT_SHADES[5]})"></i>`:dot('took');
+  const legend=c=>[c.took&&`<span>${tookDot}${c.took} took</span>`,c.none&&`<span>${dot('none')}${c.none} none</span>`,c.waiting&&`<span>${dot('waiting')}${c.waiting} not read yet</span>`,c.pending&&`<span><i class="seats-dot seats-pending"></i>${c.pending} not called yet</span>`,c.lost&&`<span><i class="seats-dot seats-lost"></i>${c.lost} lost in 2026</span>`,c.vacant&&`<span><i class="seats-dot seats-vacant"></i>${c.vacant} vacant</span>`].filter(Boolean).join('');
   const any=charts.some(x=>x.counts.waiting),anyLost=charts.some(x=>x.counts.lost),anyPending=charts.some(x=>x.counts.pending),anyVacant=charts.some(x=>x.counts.vacant),cyc=cp?`${cp.cycle-1}–${cp.cycle}`:'this cycle',thru=cp?.through?` (through ${fmtDate(cp.through)})`:'';
   const counted=!t?'PAC checks from groups a corporation sponsors'
     :t.routed.length?`Checks from ${pacsOf(t)}${cp&&!(routedFromPayments(cp)&&cp.routed?.[by])?'':`, the gifts ${routedBy(t)} collected from donors and passed on to the campaign`}${t.donors?.length?`, and the ${t.donors.length} named donors' own checks`:''}`
@@ -921,16 +947,46 @@ function seatCharts(by){
   const said=cp&&t&&bulkUnread(cp,by)?`${counted}, this cycle. The FEC's files on hand were read before Big Pharma and Health Insurers + PBMs became two trackers (Nov. 18, 2026), so only the full profiles are colored until the next npm run corporate:pacs`
     :cp?`${counted}, ${cyc}, from the FEC${thru}${t&&t.routed.length&&!cp.routed?.[by]?`. The gifts ${routedBy(t)} passed on aren't all counted yet (they need the FEC key in .dev.vars, and a run that reads every one of them)`:''}`
     :`${counted}, this cycle. The FEC's files haven't been read yet (npm run corporate:pacs), so only the full profiles are colored`;
-  return `<div class="seats-charts">${charts.map(x=>`<figure><figcaption>${x.label}${tookShare(x.counts)?` <span class="seats-share" title="Of the members read, the share who ${esc(says.took)}">(${tookShare(x.counts)})</span>`:''}</figcaption>${x.svg}<div class="seats-party">${x.parties.map(([p,n])=>`${party[p]} ${n}`).join(' · ')}</div><div class="seats-legend">${legend(x.counts)}</div>
-      <p class="sr-only">${x.label}: ${tookShare(x.counts)?`${tookShare(x.counts)} took ${what}; `:''}${x.counts.took} took ${what}, ${x.counts.none} took none, ${x.counts.waiting} not read yet, ${x.counts.pending?`${x.counts.pending} seats not called yet, `:''}${x.counts.lost?`${x.counts.lost} still held by members who lost in 2026, `:''}${x.counts.vacant} vacant seats.</p></figure>`).join('')}</div>
-    <p class="seats-note">${dot('took')}Took ${esc(what)} · ${dot('none')}None${any?` · ${dot('waiting')}Not read yet`:''}${anyVacant?` · <i class="seats-dot seats-vacant"></i>Vacant seat`:''}${anyPending?` · <i class="seats-dot seats-pending"></i>Not called yet (a recount, a runoff or a count still going)`:''}${anyLost?` · <i class="seats-dot seats-lost"></i>Still held by a member who lost in 2026, until they leave office (taken off this site, so not read)`:''}. ${esc(said)}.${next?' Each chamber as it sits from Jan. 3, 2027: the newly elected in their seats, the members leaving then left out.':''} Democrats on the left, Republicans on the right; each dot opens their profile.</p>`;
+  if(seatView==='map'){
+    if(!SEAT_GEO){Promise.all(['/us-states.json','/us-districts.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json();}))).then(([g,d])=>{SEAT_GEO={g,d};},()=>{SEAT_GEO={failed:true};}).then(()=>{const b=document.getElementById('seats-body');if(b)b.innerHTML=seatCharts(seatBy);});return '<p class="seats-note">Loading the maps…</p>';}
+    if(SEAT_GEO.failed)return '<p class="seats-note">The maps didn\'t load. The seating charts (Seats) show the same seats.</p>';
+    // Who holds each district: house-seats.json from Jan. 3, 2027; without it, the members sitting now.
+    const distSeats=houseSeats()||Object.fromEntries(house.map(m=>[`${m.state}-${Number(m.district)||0}`,{id:m.id}]));
+    const [hc,sc]=[charts.find(x=>x.label==='House'),charts.find(x=>x.label==='Senate')];
+    const zoomSel=`<label class="seats-zoom"><span class="sr-only">Zoom to a state</span><select id="seats-zoom"><option value="">All states</option><optgroup label="Cities">${Object.entries(METROS).map(([k,[n]])=>`<option value="${k}"${k===seatZoom?' selected':''}>${n}</option>`).join('')}</optgroup><optgroup label="States">${Object.keys(SEAT_GEO.d.districts).map(k=>k.split('-')[0]).filter((v,i,a)=>a.indexOf(v)===i).filter(st=>Object.keys(SEAT_GEO.d.districts).filter(k=>k.startsWith(st+'-')).length>1).sort().map(st=>`<option value="${st}"${st===seatZoom?' selected':''}>${esc(STATE_NAMES[st]||st)}</option>`).join('')}</optgroup></select></label>`;
+    const fig=(x,map,extra='')=>`<figure><figcaption><span>${x.label}${tookShare(x.counts)?` <span class="seats-share">(${tookShare(x.counts)})</span>`:''}</span>${extra}</figcaption>${map}<div class="seats-party">${x.parties.map(([p,n])=>`${party[p]} ${n}`).join(' · ')}</div><div class="seats-legend">${legend(x.counts).replace('seats-dot seats-pending','seats-dot seats-hatch')}</div></figure>`;
+    return `<div class="seats-row"><div class="seats-maps">${hc?fig(hc,houseMap(SEAT_GEO.d,SEAT_GEO.g,house,distSeats,{statusOf,says,zoom:seatZoom,...shadeOpts}),zoomSel):''}${sc?fig(sc,senateMap(SEAT_GEO.g,senate,{statusOf,says,...shadeOpts})):''}</div>${scale}</div>
+    <p class="seats-note">${tookDot}Took ${esc(what)}${amountOf?' (darker means more; striped: took some, amount not on file yet)':''} · ${dot('none')}None${any?` · ${dot('waiting')}Not read yet`:''}${anyPending?` · <i class="seats-dot seats-hatch"></i>Not called yet (a recount, a runoff or a count still going)`:''}. ${esc(said)}. Senate: each state is split down its middle into its two seats, the Democrat or independent on the left as in the seating chart; the small Northeastern states are repeated as boxes on the right. House: every district as drawn for the 2026 elections; pick a state to zoom in on small districts. Each seat opens its member's profile. Map: US Census Bureau boundaries.</p>`;
+  }
+  return `<div class="seats-row"><div class="seats-charts">${charts.map(x=>`<figure><figcaption>${x.label}${tookShare(x.counts)?` <span class="seats-share" title="Of the members read, the share who ${esc(says.took)}">(${tookShare(x.counts)})</span>`:''}</figcaption>${x.svg}<div class="seats-party">${x.parties.map(([p,n])=>`${party[p]} ${n}`).join(' · ')}</div><div class="seats-legend">${legend(x.counts)}</div>
+      <p class="sr-only">${x.label}: ${tookShare(x.counts)?`${tookShare(x.counts)} took ${what}; `:''}${x.counts.took} took ${what}, ${x.counts.none} took none, ${x.counts.waiting} not read yet, ${x.counts.pending?`${x.counts.pending} seats not called yet, `:''}${x.counts.lost?`${x.counts.lost} still held by members who lost in 2026, `:''}${x.counts.vacant} vacant seats.</p></figure>`).join('')}</div>${scale}</div>
+    <p class="seats-note">${tookDot}Took ${esc(what)}${amountOf?' (darker means more; striped: took some, amount not on file yet)':''} · ${dot('none')}None${any?` · ${dot('waiting')}Not read yet`:''}${anyVacant?` · <i class="seats-dot seats-vacant"></i>Vacant seat`:''}${anyPending?` · <i class="seats-dot seats-pending"></i>Not called yet (a recount, a runoff or a count still going)`:''}${anyLost?` · <i class="seats-dot seats-lost"></i>Still held by a member who lost in 2026, until they leave office (taken off this site, so not read)`:''}. ${esc(said)}.${next?' Each chamber as it sits from Jan. 3, 2027: the newly elected in their seats, the members leaving then left out.':''} Democrats on the left, Republicans on the right; each dot opens their profile.</p>`;
 }
 function seatsBlock(){
   if(!SENATE.length&&!HOUSE.length)return '';
   return `<section class="seats" aria-labelledby="seats-h"><div class="seats-head"><div class="page-eyebrow" id="seats-h">WHO TAKES MONEY FROM</div>
-    <label class="seats-filter"><span class="sr-only">Whose money</span><select id="seats-by">${SEAT_BY.map(([k,n])=>`<option value="${k}"${k===seatBy?' selected':''}>${esc(n)}</option>`).join('')}</select></label></div>
+    <label class="seats-filter"><span class="sr-only">Whose money</span><select id="seats-by">${SEAT_BY.map(([k,n])=>`<option value="${k}"${k===seatBy?' selected':''}>${esc(n)}</option>`).join('')}</select></label><div class="cg-seg seats-viewseg" role="group" aria-label="Show as"><button type="button" data-seats-view="chart" aria-pressed="${seatView==='chart'}">Seats</button><button type="button" data-seats-view="map" aria-pressed="${seatView==='map'}">Map</button></div><div class="cg-seg seats-viewseg seats-shadeseg" role="group" aria-label="Color by"><button type="button" data-seats-shade="took" aria-pressed="${seatShade==='took'}">Took or not</button><button type="button" data-seats-shade="amount" aria-pressed="${seatShade==='amount'}">How much</button></div></div>
     <div id="seats-body" aria-live="polite">${seatCharts(seatBy)}</div></section>`;
 }
+// The Seats | Map switch, the Took or not | How much switch, and the House map's zoom.
+// The hover card on a seat (charts and maps): their name and party letter, the amount below. The seat's own <title> is
+// set aside while the card shows, so the browser's tooltip doesn't show too; a click opens the profile as before.
+(()=>{
+  let tip=null,on=null,held=null;
+  const hide=()=>{if(tip)tip.hidden=true;if(on&&held)on.prepend(held);on=null;held=null;};
+  document.addEventListener('mouseover',e=>{
+    const el=e.target.closest?.('.seats [data-tip-name]');if(!el){if(on)hide();return;}if(el===on)return;hide();
+    if(!tip){tip=document.createElement('div');tip.className='seats-tip';tip.setAttribute('role','tooltip');document.body.append(tip);}
+    const t=el.querySelector('title');if(t){held=t;t.parentNode.removeChild(t);}on=el;
+    const p=el.dataset.tipParty;tip.innerHTML=`<b>${esc(el.dataset.tipName)}${p?` (${esc(p)})`:''}</b>${el.dataset.tipAmt?`<span>${esc(el.dataset.tipAmt)}</span>`:''}`;tip.hidden=false;
+  });
+  document.addEventListener('mousemove',e=>{if(!on||!tip)return;const w=tip.offsetWidth,h=tip.offsetHeight;
+    tip.style.left=Math.min(e.clientX+14,window.innerWidth-w-8)+'px';tip.style.top=(e.clientY-h-12<4?e.clientY+18:e.clientY-h-12)+'px';});
+  window.addEventListener('scroll',hide,{passive:true});
+})();
+document.addEventListener('click',e=>{const b=e.target.closest?.('[data-seats-shade]');if(!b)return;seatShade=b.dataset.seatsShade;document.querySelectorAll('[data-seats-shade]').forEach(x=>x.setAttribute('aria-pressed',x===b));const c=document.getElementById('seats-body');if(c)c.innerHTML=seatCharts(seatBy);});
+document.addEventListener('click',e=>{const b=e.target.closest?.('[data-seats-view]');if(!b)return;seatView=b.dataset.seatsView;document.querySelectorAll('[data-seats-view]').forEach(x=>x.setAttribute('aria-pressed',x===b));const c=document.getElementById('seats-body');if(c)c.innerHTML=seatCharts(seatBy);});
+document.addEventListener('change',e=>{if(e.target?.id!=='seats-zoom')return;seatZoom=e.target.value;const b=document.getElementById('seats-body');if(b)b.innerHTML=seatCharts(seatBy);});
 document.addEventListener('change',e=>{if(e.target?.id!=='seats-by')return;seatBy=e.target.value;const b=document.getElementById('seats-body');if(b)b.innerHTML=seatCharts(seatBy);});
 
 function renderHome(){
@@ -1227,15 +1283,42 @@ function rankRows(fin,cards=null){
 let rankState={key:'ideology',state:'',who:'',open:{}};
 // The Rankings page's two views (since Dec. 3, 2026, approved from the mockup): Rankings, and Who's graded (#graded:
 // public/coverage.js), worked out from the same rows, so it's as current as the grades.
-const rankViews=v=>`<nav class="seg tr-page-tabs tr-views" aria-label="Rankings">${[['rankings','Rankings'],['graded','Who\'s graded']].map(([k,l])=>`<a href="#${k}"${k===v?' class="active" aria-current="page"':''}>${l}</a>`).join('')}</nav>`;
+// New grades (since Dec. 10, 2026, approved from the mockup; public/first-graded.js): a dot on the Rankings tab and the
+// Who's graded tab when someone got a grade on a score for the first time. Each browser keeps the newest first grade it
+// has seen: opening Rankings clears the menu's dot, opening Who's graded clears both.
+const NEW_SEEN={rankings:'pl-new-grades-rankings',graded:'pl-new-grades-graded'};
+const seenGet=k=>{try{return localStorage.getItem(NEW_SEEN[k]);}catch{return null;}},seenSet=(k,v)=>{try{if(v)localStorage.setItem(NEW_SEEN[k],v);}catch{}};
+const localToday=()=>new Date().toLocaleDateString('en-CA');
+let FIRST_GRADED=null;const firstGraded=()=>FIRST_GRADED||=fetch('/first-graded.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null).then(f=>newlyGraded(f,localToday()));
+let newDots={rankings:false,graded:false};
+const dotHTML='<span class="nav-dot" role="img" aria-label="New grades"></span>';
+const dotted=(label,on)=>on?`<span class="has-dot">${label}${dotHTML}</span>`:label;
+function paintDots(){
+  const set=(a,on)=>{if(!a)return;const w=a.querySelector('.has-dot');if(on&&!w)a.innerHTML=dotted(a.innerHTML,true);else if(!on&&w)w.replaceWith(...[...w.childNodes].filter(n=>!n.classList?.contains('nav-dot')));};
+  set(document.querySelector('#nav a[data-route="rankings"]'),newDots.rankings);
+  set(document.querySelector('.tr-views a[href="#graded"]'),newDots.graded);
+}
+function newGradeDots(route){
+  firstGraded().then(({latest})=>{
+    if(route==='rankings'||route==='graded')seenSet('rankings',latest);
+    if(route==='graded')seenSet('graded',latest);
+    newDots={rankings:showDot(latest,seenGet('rankings')),graded:showDot(latest,seenGet('graded'))};paintDots();
+  });
+}
+const rankViews=v=>`<nav class="seg tr-page-tabs tr-views" aria-label="Rankings">${[['rankings','Rankings'],['graded','Who\'s graded']].map(([k,l])=>`<a href="#${k}"${k===v?' class="active" aria-current="page"':''}>${dotted(l,k==='graded'&&v!=='graded'&&newDots.graded)}</a>`).join('')}</nav>`;
 let coverState={key:'word',show:'not',state:'',who:'',q:'',reason:'',all:false};
 function renderGraded(){
   app.innerHTML=`<section class="rk cv" id="cv"></section>`;
   const host=$('#cv'),hash=location.hash,states=[...new Map(ALL.concat(BASIC_LIST).filter(s=>s.state&&s.state!=='US').map(s=>[s.state,s.stateName||s.state])).entries()].sort((a,b)=>a[1].localeCompare(b[1]));
-  let loading=true,rows=rankRows(null);
-  const draw=focus=>{host.innerHTML=coverageHTML(rows,{...coverState,views:rankViews('graded')},{states,loading});if(focus)host.querySelector(focus)?.focus();};
+  let loading=true,rows=rankRows(null),fresh=null;const seenBefore=seenGet('graded');
+  const draw=focus=>{host.innerHTML=coverageHTML(rows,{...coverState,views:rankViews('graded')},{states,loading,fresh});if(focus)host.querySelector(focus)?.focus();};
+  // Opened with first grades this browser hasn't seen: start on the score with the newest one, showing who's new.
+  firstGraded().then(({byKey,latest})=>{if(!host.isConnected||location.hash!==hash)return;fresh={byKey,seen:seenBefore};
+    if(showDot(latest,seenBefore)){const key=Object.keys(byKey).find(k=>[...byKey[k].values()].includes(latest));if(key)coverState={...coverState,key,show:'new',reason:'',all:false};}
+    draw();});
   host.addEventListener('click',e=>{
     const t=e.target.closest('[data-cover]');if(t){coverState={...coverState,key:t.dataset.cover,reason:'',all:false};draw(`[data-cover="${t.dataset.cover}"]`);return;}
+    const nk=e.target.closest('[data-newkey]');if(nk){coverState={...coverState,key:nk.dataset.newkey,show:'new',reason:'',all:false};draw(`[data-cover="${nk.dataset.newkey}"]`);return;}
     const r=e.target.closest('[data-reason]');if(r){coverState={...coverState,reason:coverState.reason===r.dataset.reason?'':r.dataset.reason,show:'not',all:false};draw();return;}
     if(e.target.closest('[data-call]')){coverState={...coverState,all:true};draw();}
   });
@@ -1271,7 +1354,7 @@ function sectionSwitch(s,items,active){
 // Each tab: the score's tag, name and definition; the person; the score card with its breakdown; the sources and what
 // grading needs; the evidence it counts; what's shown but not counted; how it's calculated; the documented assumptions.
 // The same context the monthly recalculation scores with (public/scoring.js sixContext).
-const SIX_CTX=sixContext({attendance:window.ATTENDANCE,getItDone:window.GET_IT_DONE,across:window.ACROSS,conflicts:window.CONFLICTS,ratings:window.GROUP_RATINGS,questions:QCTX,promises:window.PROMISES,lobbying:window.LOBBIED,truth:window.TRUTH});
+const SIX_CTX=sixContext({attendance:window.ATTENDANCE,getItDone:window.GET_IT_DONE,across:window.ACROSS,conflicts:window.CONFLICTS,ratings:window.GROUP_RATINGS,questions:QCTX,promises:window.PROMISES,lobbying:window.LOBBIED,businessDonors:window.BUSINESS_DONORS,truth:window.TRUTH});
 const GROUP_RATINGS=window.GROUP_RATINGS||{groups:{},people:{}};
 const sixCache=new Map();
 const sixOf=s=>{if(!sixCache.has(s.id))sixCache.set(s.id,SCORER.six(withQ(s),SIX_CTX));return sixCache.get(s.id);};
@@ -1402,7 +1485,7 @@ function stFrame(s,key,{res,breakdown='',rows=false,formula='',breakdownTitle='S
         <details class="st2-acc"><summary>Sources</summary><ul class="st-src">${sources.map(t=>`<li>${t}</li>`).join('')}</ul></details>
         ${notes.length?`<details class="st2-acc"><summary>Notes</summary>${notes.map(([h,t])=>`<p class="st-note"><span aria-hidden="true">ⓘ</span><span><b>${h}</b> ${t}</span></p>`).join('')}</details>`:''}
         ${assumptions.length?`<details class="st2-acc"><summary>Documented assumptions</summary><ol class="st-assume">${assumptions.map(a=>`<li>${a}</li>`).join('')}</ol></details>`:''}
-        <p class="st2-method"><a href="#method-${method}">Public Ledger methodology</a>${key==='unbought'?'<br><span class="muted">The formula is adapted from IntegrityIndex.us\'s published formula.</span>':''}</p>`,'','st2-needs')}
+        <p class="st2-method"><a href="#method-${method}">CivicTrace methodology</a>${key==='unbought'?'<br><span class="muted">The formula is adapted from IntegrityIndex.us\'s published formula.</span>':''}</p>`,'','st2-needs')}
       ${side}</div></div>${afterGrid}</div>`;
   return `<div class="st st2" data-score="${key}" data-party="${esc(s.party||'')}">${top}
     <h3 class="st-evh">${evidenceTitle}</h3><div class="st-evidence">${evidence}</div>
@@ -1584,6 +1667,36 @@ function mountQCats(s,host,x){
     bindTips(d);};
   host.querySelectorAll('details.q-cat').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)fill(d);}));
 }
+// "Summary: Stance on Mainstream Issues" (Dec. 10, 2026): the owner's list of widely debated proposals, each read from
+// the question record below (public/mainstream-issues.js). Shown, not scored. A row opens to the record behind it.
+let MI_BILLS=null;
+const miBills=()=>MI_BILLS||=fetch('/mainstream-issues.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>j?.bills||{}).catch(()=>({}));
+function miRowHTML(x,i,grp){
+  const open=hasEvidence(x),sub=x.mark==='untracked'?'No question on the site covers this yet':x.mark==='none'?'No vote, bill or statement of theirs on it in the records read':`${x.pts} pt${x.pts===1?'':'s'} for, ${x.against} against`;
+  const head=`<span class="mi-ic ${x.mark}" aria-hidden="true">${MARK_ICON[x.mark]}</span><span class="mi-l">${esc(x.label)}<small>${esc(sub)}</small></span><span class="mi-w ${x.mark}"><b>${MARK_WORD[x.mark]}</b></span>`;
+  return open?`<details class="mi-row" data-mi="${grp}${i}"><summary>${head}</summary><div class="mi-src"><p class="small muted">Loading the record…</p></div></details>`:`<div class="mi-row mi-static"><div class="mi-h">${head}</div></div>`;
+}
+function miColHTML(title,list,grp){
+  return `<div class="mi-col"><h5>${title}<small>${list.filter(hasEvidence).length} of ${list.length} with evidence</small></h5>${list.map((x,i)=>miRowHTML(x,i,grp)).join('')}</div>`;
+}
+async function mountMainstream(s,host){
+  if(!host)return;
+  const [ev,bills]=await Promise.all([qEvidence(s),miBills()]),stances=qstOf(s),marks=issueMarks({stances,evidence:ev||{},bills});
+  const t=issueTally(marks),name=s.short||s.name;
+  host.innerHTML=`<details class="st-more mi" id="mi-sum"><summary><span class="mi-t">Summary: Stance on Mainstream Issues</span><span class="mi-tally"><span class="y"><b>${t.supports}</b> supports</span><span class="n"><b>${t.opposes}</b> opposes</span><span><b>${t.mixed}</b> mixed</span><span><b>${t.none}</b> no evidence yet</span></span></summary><div class="st-more-b">
+    <p class="small muted">Where ${esc(name)} stands on ${marks.liberal.length+marks.conservative.length} widely debated proposals, from their votes, the bills they sponsored or cosponsored, and statements tagged with a quote and link. Open a row for the record behind it. This summarizes the question record below; it isn't scored.</p>
+    <div class="mi-legend">${['yes','no','lean-yes','lean-no','mixed','none','untracked'].map(k=>`<span><i class="mi-ic ${k}" aria-hidden="true">${MARK_ICON[k]}</i>${MARK_WORD[k]}</span>`).join('')}<span class="muted">(Leans: under 3 points of record)</span></div>
+    <div class="mi-cols">${miColHTML('Liberal mainstream issues',marks.liberal,'l')}${miColHTML('Conservative mainstream issues',marks.conservative,'c')}</div>
+    <p class="mi-foot">Same points as the questions below: a vote or cosponsorship 1, a sponsored bill 1.5, a group rating on the topic up to 3, a statement 1 beside a record of votes or bills (3 without one); a bill reintroduced counts once. Supports or Opposes needs at least 3 points, as a question's stance does; under 3 it leans. No evidence is never shown as opposition.</p></div></details>`;
+  host.querySelectorAll('details.mi-row').forEach(d=>d.addEventListener('toggle',async()=>{
+    if(!d.open||d.dataset.done)return;d.dataset.done='1';
+    const grp=d.dataset.mi[0]==='l'?'liberal':'conservative',it=MAINSTREAM_ISSUES[grp][+d.dataset.mi.slice(1)],meta=await qMeta(),metaQ=meta?.[it.q]||{};
+    const src=issueSources(it,{st:stances[it.q],ev:ev?.[it.q]||[],bills:bills[issueKey(it)],metaQ}),shown=4,q=QUESTIONS.questions.find(x=>x.id===it.q);
+    const lead=!marks[grp][+d.dataset.mi.slice(1)].mark.endsWith('no');
+    const li=x=>`<li${x.forIssue===lead?'':' class="mi-ag"'}>${x.said?`Said: <i>“${esc(x.text)}”</i>`:esc(x.text)}${x.date?` · ${esc(fmtDate(String(x.date).slice(0,10)))}`:''}${x.url?` <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.link)} ↗</a>`:''}${x.forIssue===lead?'':' <span class="muted">(the other way)</span>'}</li>`;
+    d.querySelector('.mi-src').innerHTML=`<ul>${src.slice(0,shown).map(li).join('')}</ul>${src.length>shown?`<p>+ ${src.length-shown} more in the question record below.</p>`:''}<p>${it.approx?`${esc(it.approx)}.`:q?`From the question “${esc(q.ask||q.q)}”`:''}</p>`;
+  }));
+}
 function paneIdeology(s,pane){
   const x=sixOf(s).ideology,max=100;
   const byIssue=ratingGroups(s),cells=list=>list.length?list.map(x=>ratingCell(s,x.g.org)).join('<br>'):'<span class="muted">None tracked</span>';
@@ -1603,7 +1716,7 @@ function paneIdeology(s,pane){
     needs:x.needs,
     notes:[['A position, not a grade.','Liberal and conservative are shown neutrally. Trustworthy, Effectiveness, Big Money Independence, Ethics Record and Working Families First are the grades.'],['When the measures disagree,','the gap is shown, not averaged away.']],
     evidenceTitle:'Evidence: positions and outside ratings',
-    evidence:`<h4 class="st-sub">Lean on each category <span class="muted small">(−100 liberal to +100 conservative)</span></h4><div class="q-cats" id="q-cats"><p class="small muted">Open a category for its questions and the record behind each.</p></div>${checks}<h4 class="st-sub">Interest-group ratings</h4><p class="small muted">Published ratings, shown in opposing pairs, with the year and a link. A group that scores in percent is shown as a letter on this site's scale (A 90 and up, B 80, C 70, D 60, F below 60), with its percent beside it; a group that gives letter grades is shown with its own. The color is how highly that group rates them, green high to red low, not a judgment of the group or the person.${GROUP_RATINGS.checked?` Read ${esc(fmtDate(GROUP_RATINGS.checked))}.`:''} A group without a rating says why; groups with no current ratings of members of Congress aren't listed. A group whose scorecard is about one topic also counts on that topic's question, up to 3 points; it's listed with the question's record.</p>${ratings}
+    evidence:`<div id="mi-host"></div><h4 class="st-sub">Lean on each category <span class="muted small">(−100 liberal to +100 conservative)</span></h4><div class="q-cats" id="q-cats"><p class="small muted">Open a category for its questions and the record behind each.</p></div>${checks}<h4 class="st-sub">Interest-group ratings</h4><p class="small muted">Published ratings, shown in opposing pairs, with the year and a link. A group that scores in percent is shown as a letter on this site's scale (A 90 and up, B 80, C 70, D 60, F below 60), with its percent beside it; a group that gives letter grades is shown with its own. The color is how highly that group rates them, green high to red low, not a judgment of the group or the person.${GROUP_RATINGS.checked?` Read ${esc(fmtDate(GROUP_RATINGS.checked))}.`:''} A group without a rating says why; groups with no current ratings of members of Congress aren't listed. A group whose scorecard is about one topic also counts on that topic's question, up to 3 points; it's listed with the question's record.</p>${ratings}
       <section class="st-match" id="i-match"><h4 class="st-sub">Your Match</h4><p class="small muted">Compare your positions on each question with ${esc(s.short||s.name)}'s record. Saved only in this browser.</p><details class="st-more st-match-b"><summary>Set your positions</summary><div class="st-more-b"><div id="m-al"></div></div></details></section>`,
     lead:`${compassBlock(s)}${ideoBlock(s,'ideo2',{compact:true})}`,
     shown:`<div id="rec-ideo"><div class="chart">${kvBlock(s,'kv2',true)}</div></div>${positionBlock(s)}<p class="small">The bills ${esc(s.short||s.name)} sponsored and cosponsored are on the <a href="#${s.id}-showsup">Effectiveness</a> tab.</p><div id="legislation-record"></div>`,
@@ -1615,6 +1728,7 @@ function paneIdeology(s,pane){
   mountIdeo('ideo2',s);mountKV('kv2',s);mountCompass(pane,s);
   recordInto(s,pane.querySelector('#legislation-record'));
   mountQCats(s,pane.querySelector('#q-cats'),x);
+  mountMainstream(s,pane.querySelector('#mi-host'));
   bindTips(pane);
 }
 
@@ -2494,9 +2608,10 @@ function aboveBoardInputs(s,d){
   const reviewed=SCORER.reviewedTrades(s);
   if(reviewed.covered)return {...reviewed,known:{nearVotes:true,donors:true}};
   const t=d?.trades;if(!t)return reviewed;
-  const donors=[...(s.pac?.rows||[]).map(r=>({org:(DATA.pacNames||[])[r[0]]})),...(s.funderPos||[]).map(g=>({org:g.org}))].filter(x=>x.org);
-  const rows=t.rows.map(r=>({...r,company:r.asset,asset:r.assetType||'stock'}));
-  return {rows,covered:t.covered,why:t.why,overseen:overseenSectors(s),inDonors:new Set(tradesInDonors(rows,donors).map(x=>x.trade)).size,known:{nearVotes:false,donors:true}};
+  // Their donors: a basic profile's from the FEC's bulk files, or unknown when not read (influence.js tradeDonors).
+  const D=tradeDonors(s,{pacNames:DATA.pacNames,bulk:window.BUSINESS_DONORS,groups:DATA.groupPos});
+  const m=markDonorTrades(t.rows.map(r=>({...r,company:r.asset,asset:r.assetType||'stock'})),D.donors);
+  return {rows:m.rows,covered:t.covered,why:t.why,overseen:overseenSectors(s),inDonors:m.inDonors,donorSource:D.source,donorWhy:D.why||null,known:{nearVotes:false,donors:D.known}};
 }
 // The Ethics Record's breakdown (examples in each row, as in Trustworthy, since Dec. 4, 2026): each part's row opens to its
 // own rows, each with what it counts, a card for each example (the first TW_SHOW, then "Show all N").
@@ -2528,6 +2643,8 @@ function aboveBoardBreakdown(x,s){
   const orgs=rec?[...(rec.income||[]).map(i=>[i,'Income']),...(rec.positions||[]).map(i=>[i,'Position']),...(rec.agreements||[]).map(i=>[i,'Agreement'])]:[];
   const gifts=rec?[...(rec.gifts||[]).map(i=>[i,'Gift']),...(rec.travel||[]).map(i=>[i,'Paid trip'])]:[];
   const rows=x.checked?.rows||[],ethics=s?.ethics||[],legalRows=x.legal?.rows||[];
+  // Trade Conflicts' parts the records can't tell yet (null) read "not matched yet", not "None" (since Dec. 10, 2026).
+  const tcp=x.tradeConflicts?.parts||{},tcPending=!x.tradeConflicts?.parts;
   const notMatched=label=>({label,value:'<span class="muted">not matched yet</span>',cls:'muted',body:'<p class="small muted tw-rule">Not matched against their records yet, so it drops out of the part.</p>'});
   const sub={
     outside:()=>rec?partRows([
@@ -2539,8 +2656,8 @@ function aboveBoardBreakdown(x,s){
       abRow('From others',gifts.filter(([i])=>!i.interested).length,['gift or trip','gifts or trips'],'On the report, from organizations with no business before their committees: these don\'t count.',gifts.filter(([i])=>!i.interested).map(([i,k])=>abOrgCard(i,k)),'None.','muted')]):'',
     tradeConflicts:()=>rows.length?partRows([
       abRow('In their committees\' sectors',rows.filter(r=>r.conflict).length,['trade','trades'],'The share of their stock trades in an industry their committees oversee: 45% of the part.',rows.filter(r=>r.conflict).map(r=>abTradeCard(r,'Committee sector')),'None.'),
-      abRow('Within 30 days of a related vote',rows.filter(r=>r.flag||r.nearVote).length,['trade','trades'],'The share made within 30 days of a vote on their industry: 30% of the part.',rows.filter(r=>r.flag||r.nearVote).map(r=>abTradeCard(r,'Near a vote')),'None.'),
-      abRow('In donor companies',rows.filter(r=>r.inDonor).length,['trade','trades'],'The share in companies whose PACs or employees gave to them: 25% of the part.',rows.filter(r=>r.inDonor).map(r=>abTradeCard(r,'Donor company')),'None.')]):'',
+      tcp.nearVotes==null&&!tcPending?notMatched('Within 30 days of a related vote'):abRow('Within 30 days of a related vote',rows.filter(r=>r.flag||r.nearVote).length,['trade','trades'],'The share made within 30 days of a vote on their industry: 30% of the part.',rows.filter(r=>r.flag||r.nearVote).map(r=>abTradeCard(r,'Near a vote')),'None.'),
+      tcp.donors==null&&!tcPending?notMatched('In donor companies'):abRow('In donor companies',rows.filter(r=>r.inDonor).length,['trade','trades'],'The share in companies whose PACs or employees gave to them: 25% of the part.',rows.filter(r=>r.inDonor).map(r=>abTradeCard(r,'Donor company')),'None.')]):'',
     dodger:()=>rows.length||(s?.annualDisclosures||[]).length?partRows([
       abRow('Trade reports late or missing',rows.filter(r=>r.late).length,['trade','trades'],`Due within ${LATE_DAYS} days of the trade: 70% of the part.`,rows.filter(r=>r.late).map(r=>abTradeCard(r,r.missing?'Never reported':`${r.days} days to report`)),'None: every trade was reported on time.'),
       abRow('Annual reports late',(s?.annualDisclosures||[]).filter(a=>!a.filed||(a.due&&a.filed>a.due)).length,['report','reports'],'30% of the part.',(s?.annualDisclosures||[]).filter(a=>!a.filed||(a.due&&a.filed>a.due)).map(a=>`<div class="tw-claim ab-ex"><span class="kw-pill kw-b">Late</span><div><p class="tw-cq">${esc(String(a.year||''))} annual report</p><p class="kw-meta">${esc([a.due?`due ${fmtDate(a.due)}`:null,a.filed?`filed ${fmtDate(a.filed)}`:'not filed'].filter(Boolean).join(' · '))}</p></div></div>`),'None.')]):'',
@@ -2627,6 +2744,18 @@ function lobbiedHTML(s,lob){
   return `<h4 class="st-sub">Bills their business donors lobbied on</h4><p class="small">${lob.n} bill${lob.n===1?'':'s'}; they took the profit side on ${lob.profit}${lob.n<PEOPLE_FIRST.minLobbied?` (it takes ${PEOPLE_FIRST.minLobbied} to count)`:''}.</p>
     <div class="tablewrap"><table><thead><tr><th>Bill</th><th>${esc(s.short)}</th><th>Donors that lobbied on it</th></tr></thead><tbody>${lob.bills.map(b=>`<tr><td>${esc(title(b.bill))}<div class="small muted">${esc(billLabel(b.bill))}</div></td><td>${b.took==='profit'?'Profit side':'Worker side'}</td><td class="small">${who(b)}</td></tr>`).join('')}</tbody></table></div>`;
 }
+// Corporation Compromised's two parts inside its breakdown row: each one's number, or what it still needs, and where a basic
+// profile's business donors come from (public/business-donors.json).
+function cciPartsHTML(s,c){
+  if(s.office||!c||c.unread)return '';
+  const W=PEOPLE_FIRST.cciWeights,used=c.used||[],w=k=>used.length>1?` <span class="muted">(${Math.round(W[k]*100)}%)</span>`:used.includes(k)?' <span class="muted">(the only part so far)</span>':'';
+  const lob=c.lobbied,bv=c.parts?.businessVotes,lb=c.parts?.lobbiedBills;
+  const rows=[`<li><b>Voting with business funders beyond their party:</b> ${bv!=null?`${ix1(bv)} of 100${w('businessVotes')}`:'<span class="muted">not counted: under 5 votes where a business funder that gave to them took a side</span>'}</li>`,
+    `<li><b>Donor-lobbied bills on the profit side:</b> ${lb!=null?`${pct1(lb)} of ${lob.n} bills${w('lobbiedBills')}`:`<span class="muted">not counted: ${lob?.n||0} bill${lob?.n===1?'':'s'}, under the ${PEOPLE_FIRST.minLobbied} it takes</span>`}</li>`];
+  const bd=window.BUSINESS_DONORS;
+  const src=s.basic&&bd?`<p class="small muted">Business donors: the FEC's ${bd.cycle-1}–${bd.cycle} PAC records through ${esc(bd.through)} (business PACs and the business groups on the list), not reviewed by hand.</p>`:'';
+  return `<ul class="small">${rows.join('')}</ul>${src}`;
+}
 function panePeopleFirst(s,pane){
   const x=sixOf(s).peoplefirst,v=x.v,c=x.cci;
   const old=personPvp(s);
@@ -2634,7 +2763,7 @@ function panePeopleFirst(s,pane){
   const pfGrid=partRows([
     {label:pa.label,tip:PM.action,value:pa.value==null?'waiting':`${pct1(pa.value)}${pa.weight&&pa.weight<1?` <small>× ${pa.weight}</small>`:''}`,cls:gradeCls(pa.value),body:`<p>${esc(pa.note||'')}.</p>`},
     {label:pc2.label,tip:PM.cci,value:pc2.value==null?'waiting':`${ix1(pc2.value)} <small>of 100${pc2.weight?` · × ${pc2.weight}`:''}</small>`,cls:pc2.value==null?'muted':gradeCls(100-pc2.value),
-      body:`<p>${esc(pc2.note||'')}.</p><p class="small muted">Higher is worse, so 100 minus it counts.</p>`}]);
+      body:`${cciPartsHTML(s,c)}<p>${esc(pc2.note||'')}.</p>${c?.index!=null?'<p class="small muted">Higher is worse, so 100 minus it counts.</p>':''}`}]);
   pane.innerHTML=stFrame(s,'peoplefirst',{
     res:x,formula:'0.75 × Legislative Action + 0.25 × (100 − Corporation Compromised)',breakdownNote:'Each part scores 0 to 100, then counts by its weight.',
     breakdown:pfGrid+((x.pct??x.provisional?.pct)!=null?`<p class="small">${x.blended?`0.75 × ${pct1(x.bills)} + 0.25 × (100 − ${ix1(c.index)}) = ${pct1(x.pct??x.provisional.pct)}`:`Legislative Action alone: ${pct1(x.bills)}`}.${x.provisional?` <b>Provisional:</b> ${x.provisional.n} scored action${x.provisional.n===1?'':'s'} on ${x.provisional.bills} bill${x.provisional.bills===1?'':'s'}, under the ${PEOPLE_FIRST.firm.actions} actions on ${PEOPLE_FIRST.firm.bills} bills a grade needs, so it has no letter and isn't ranked.`:''}</p>`:''),
@@ -4667,7 +4796,7 @@ async function paintLean(root){
 function renderBill(id){
   const bills=lgBills(),b=bills.find(x=>x.id===id||(x.keys||[]).includes(id));
   if(!b){app.innerHTML=`<section class="lg-bill"><a class="small" href="#legislation">← All legislation</a><h1 class="lg-h1">Bill not found</h1><p class="muted">No bill on file has the number ${esc(id)}.</p></section>`;return;}
-  document.title=`${b.title} · Public Ledger`;
+  document.title=`${b.title} · CivicTrace`;
   const PN={R:'Republicans',D:'Democrats',I:'Independents'};
   const voteBlock=v=>{
     const t=v.party||{},bars=['R','D','I'].filter(p=>t[p]&&((t[p].Yea||0)+(t[p].Nay||0))).map(p=>{const y=t[p].Yea||0,n=t[p].Nay||0;

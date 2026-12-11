@@ -2,12 +2,35 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "mejia",
  "name": "Analilia Mejia",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 9,
-  "sentences": 29
+  "speeches": 11,
+  "sentences": 34
  },
  "statements": [
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: END CUTS TO EAST ORANGE VA MEDICAL CENTER",
+   "title": "END CUTS TO EAST ORANGE VA MEDICAL CENTER",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6551-2.htm",
+   "sentences": [
+    "The circumstances in this facility are absolutely unacceptable, and I refuse to allow this mistreatment of our veterans to carry on.",
+    "I will not stop fighting to ensure that no one is ever made to feel afraid to pray, to gather, or simply be who they are. ____________________"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SNAP CUTS",
+   "title": "SNAP CUTS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/html/CREC-2026-12-02-pt1-PgH6483-2.htm",
+   "sentences": [
+    "SNAP enrollment rates have dropped substantially in nearly every State, and SNAP participation is at its lowest levels in 17 years.",
+    "All the while, the Trump administration is looking for ways to cut free school meals and food stamps.",
+    "Kaitlyn spent 5 years in foster care in Arizona and New Jersey before being adopted by her aunt at the age of 17."
+   ]
+  },
   {
    "date": "2026-11-11",
    "source": "floor",

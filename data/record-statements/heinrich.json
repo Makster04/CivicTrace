@@ -2,12 +2,22 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "heinrich",
  "name": "Martin Heinrich",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 23,
-  "sentences": 233
+  "speeches": 24,
+  "sentences": 234
  },
  "statements": [
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: ULYSSES S. GRANT POST OFFICE BUILDING",
+   "title": "ULYSSES S. GRANT POST OFFICE BUILDING",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgS6052-17.htm",
+   "sentences": [
+    "I am more disappointed than anyone about the public lands bills left languishing on the shelf in this Congress, and I am determined to lead a new course next Congress."
+   ]
+  },
   {
    "date": "2026-11-19",
    "source": "floor",

@@ -46,7 +46,7 @@ test('the monthly log records the grades the profiles show, for every reviewed a
 test('the page scores the same way: its scorer, context and basic profiles come from public/scoring.js',async()=>{
   const app=await fs.readFile(new URL('../public/app.js',import.meta.url),'utf8'),boot=await fs.readFile(new URL('../public/boot.js',import.meta.url),'utf8');
   assert.match(app,/const SCORER=makeScorer\(DATA,COMMITTEES,COMMITTEE_SECTORS,window\.VOTE_PARTY,\{statePvp:window\.STATE_PVP\}\);/);
-  assert.match(app,/const SIX_CTX=sixContext\(\{attendance:window\.ATTENDANCE,getItDone:window\.GET_IT_DONE,across:window\.ACROSS,conflicts:window\.CONFLICTS,ratings:window\.GROUP_RATINGS,questions:QCTX,promises:window\.PROMISES,lobbying:window\.LOBBIED,truth:window\.TRUTH\}\);/);
+  assert.match(app,/const SIX_CTX=sixContext\(\{attendance:window\.ATTENDANCE,getItDone:window\.GET_IT_DONE,across:window\.ACROSS,conflicts:window\.CONFLICTS,ratings:window\.GROUP_RATINGS,questions:QCTX,promises:window\.PROMISES,lobbying:window\.LOBBIED,businessDonors:window\.BUSINESS_DONORS,truth:window\.TRUTH\}\);/);
   // (the Ideology lean comes from the alignment questions: each person's stances are worked out once, before scoring)
   assert.match(app,/const QCTX=\{list:QUESTIONS\.questions,categories:QUESTIONS\.categories\};/);
   assert.match(app,/const sixOf=s=>\{if\(!sixCache\.has\(s\.id\)\)sixCache\.set\(s\.id,SCORER\.six\(withQ\(s\),SIX_CTX\)\)/);
@@ -55,7 +55,7 @@ test('the page scores the same way: its scorer, context and basic profiles come 
   assert.match(app,/,window\.LEGAL_CHECKS\)\]\)\);/);
   // (basicShape only adds empty money parts, so the full design's tabs can draw; it changes no scored input)
   assert.match(app,/function basicShape\(x\)\{/);
-  for(const f of ['research','committees','committee-sectors','vote-party','senate','house','attendance','get-it-done','across','conflicts','group-ratings','questions','question-stances','promises','lobbied-bills','truth'])assert.ok(boot.includes(`'/${f}.json'`),f);
+  for(const f of ['research','committees','committee-sectors','vote-party','senate','house','attendance','get-it-done','across','conflicts','group-ratings','questions','question-stances','promises','lobbied-bills','business-donors','truth'])assert.ok(boot.includes(`'/${f}.json'`),f);
   assert.match(boot,/window\.COMMITTEE_SECTORS=\(await sectors\)\?\.committees/);assert.match(boot,/window\.VOTE_PARTY=\(await voteParty\)\?\.votes/);
   assert.match(boot,/window\.SENATE=sen\?\.senators/);assert.match(boot,/window\.HOUSE=hs\?\.members/);
 });

@@ -2,12 +2,32 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "correa",
  "name": "J. Luis Correa",
- "built": "2026-12-02",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 26,
-  "sentences": 99
+  "speeches": 28,
+  "sentences": 101
  },
  "statements": [
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: AMERICA'S OLYMPIC AND PARALYMPIC GAMES COMMEMORATIVE COINS ACT",
+   "title": "AMERICA'S OLYMPIC AND PARALYMPIC GAMES COMMEMORATIVE COINS ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/html/CREC-2026-12-02-pt1-PgH6511.htm",
+   "sentences": [
+    "Had I been present, I would have voted accordingly: YEA on Roll Call No. 334, S. 162--Recruiting Families Using Data Act of 2025; NAY on Roll Call No. 335, Motion on Ordering the Previous Question on H. Res. 1679; NO on Roll Call No. 336, H. Res. 1679--Rule providing for consideration of H.R. 5267--American Franchise Act; H.R. 3495--Direct Seller and Real Estate Agent Harmonization Act; and H.R. 11142--Stop Insider Trading Act; YEA on Roll Call No. 337, Passage of H.R. 5267--American Franchise Act; and YEA on Roll Call No. 338, H.R. 4382--America's Olympic and Paralympic Games Commemorative Coins Act."
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EPSTEIN FILES TRANSPARENCY ACT II",
+   "title": "EPSTEIN FILES TRANSPARENCY ACT II",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6458.htm",
+   "sentences": [
+    "I cannot support this bill unless amended; and YEA on Roll Call No. 333, H.R. 185--Epstein Files Transparency Act II, as amended. ____________________"
+   ]
+  },
   {
    "date": "2026-11-30",
    "source": "floor",

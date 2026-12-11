@@ -36,7 +36,7 @@ Working Across the Aisle = ½ × 100% × min(1, their share of bills with an oth
 - **Minimums:** 50 roll-call votes for Attendance, 10 sponsored bills for Get It Done.
 - **Not graded:** delegates (D.C., Guam, the Virgin Islands, American Samoa, the Northern Mariana Islands) and Puerto Rico's Resident Commissioner, who can't vote on most House roll calls, such as final passage.
 
-**How often it refreshes:** since Dec. 6, 2026 the upkeep (`scripts/autopilot.mjs`) re-reads missed votes, bills advanced and working across the aisle every 7 days (they were monthly), so a vote shows in the score within about a week. No rule or minimum changed.
+**How often it refreshes:** since Dec. 6, 2026 the upkeep (`scripts/autopilot.mjs`) re-reads missed votes, bills advanced and working across the aisle every day (since Dec. 10, 2026; every 7 days from Dec. 6, monthly before), so a vote shows in the score within about a day. No rule or minimum changed.
 
 **Rebuilding it:** `npm run attendance:build`, `npm run getitdone:build`, and `npm run bills:index -- --from 119 --to 119` then `npm run across:build` (writes `public/across.json`). The autopilot in `npm start` runs all of these monthly.
 

@@ -2,12 +2,30 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "hill",
  "name": "J. French Hill",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 73,
-  "sentences": 358
+  "speeches": 74,
+  "sentences": 367
  },
  "statements": [
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: TERRORISM RISK INSURANCE PROGRAM REAUTHORIZATION ACT OF 2026",
+   "title": "TERRORISM RISK INSURANCE PROGRAM REAUTHORIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6576.htm",
+   "sentences": [
+    "Terrorism Risk Increase by at Least Increase by at Least Would increase direct https:// Insurance Program $500K. $500K. spending and www.congress.gov/119/ Reauthorization Act revenues by several bills/s4395/BILLS- of 2026. billion dollars and 119s4395es.pdf reduce the deficit by more than $1 billion. -------------------------------------------------------------------------------------------------------------------------------------------------------- Madam Speaker, I yield myself such time as I may consume.",
+    "NAR, RER, BOMA, CIAT, VCIA, CREFC, Nareit, Aerospace Industries Association, Airlines for America, American Bankers Association, American Council of Engineering Companies, American Gaming Association, American Hotel and Lodging Association, American Land Title Association, American Property Casualty Insurance Association, American Public Power Association, American Resort Development Association, American Society of Association Executives (ASAE).",
+    "For nearly 25 years, TRIA has helped ensure that commercial and multifamily properties have access to terrorism risk insurance, which is critical to securing debt financing.",
+    "Since its initial enactment in 2002, TRIA has served as a vital public-private risk-sharing mechanism, ensuring that private terrorism risk insurance coverage remains available to commercial businesses, educational institutions, and non- profit organizations at virtually no cost to the taxpayer.",
+    "Sincerely, Aerospace Industries Association, Airlines for America, American Bankers Association, American Council of Engineering Companies, American Gaming Association, American Hotel and Lodging Association, American Land Title Association, American Property Casualty Insurance Association, American Public Power Association, American Resort Development Association, American Society of Association Executives (ASAE), Associated General Contractors, Association of American Railroads, Building Owners and Managers Association (BOMA) International, Coalition to Insure Against Terrorism.",
+    "But it was such an honor to work with her during this Congress to find common ground in community banking reforms and capital formation that gives our citizens more choice in how they invest and save for their retirement, for college savings or another major life event, or tackling emerging innovation in our society, like we are seeing in financial technology, emerging use of blockchain operating systems in financial services, and obviously the work we did today on TRIA, things where we come together for the things that are so important to our country, like terrorist insurance, our work on the EXIM Bank reauthorization, something not known to every American taxpayer or voter.",
+    "Madam Speaker, I rise in support of S. 4395, the Terrorism Risk Insurance Program Reauthorization Act of 2026.",
+    "By moving forward on the extension today and the necessary improvements to the program, we will give American businesses the confidence to invest, build, and put people to work.",
+    "I also urge people on both sides of the aisle being concerned about this program, and whether it is important or not, to take into consideration and think about this past summer with FIFA in America."
+   ]
+  },
   {
    "date": "2026-11-11",
    "source": "floor",

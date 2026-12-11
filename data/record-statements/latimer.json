@@ -2,12 +2,53 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "latimer",
  "name": "George Latimer",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 93,
-  "sentences": 281
+  "speeches": 96,
+  "sentences": 295
  },
  "statements": [
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SUPPORTING AMERICA'S WORKERS",
+   "title": "SUPPORTING AMERICA'S WORKERS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6596-2.htm",
+   "sentences": [
+    "Our Nation is powered by union men and women working to establish, revitalize, and improve our communities.",
+    "That is why I am a proud cosponsor of the PRO Act, which would expand employees' rights to organize and collectively bargain in the workplace, critical legislation that eliminates the many barriers that labor faces.",
+    "I am also a proud cosponsor of the Raise the Wage Act, the Public Service Freedom to Negotiate Act, and the Tax Fairness for Workers Act.",
+    "Mr. Speaker, I rise today in support of America's workers.",
+    "I will continue to fight tirelessly for workers' rights, and I call on all of my colleagues to join me in doing the same. ____________________"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SUPPORTING STUDENT-PARENTS",
+   "title": "SUPPORTING STUDENT-PARENTS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/html/CREC-2026-12-02-pt1-PgH6480-2.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today to congratulate State University of New York Westchester Community College on securing $2 million in Federal grant funding for its vital Child Care Access Means Parents in School program.",
+    "For many student-parents, the decision to pursue higher education is delayed due to challenges in finding safe, reliable, and affordable childcare.",
+    "Thanks to this Federal support, the Virginia Marx Children's Center at SUNY Westchester is providing students in need of childcare with an option that fits their schedules by delivering high-quality care on campus to families who need it the most.",
+    "Around the world, millions of Jewish people will gather to light their menorahs, celebrate the rededication of the Second Temple in Jerusalem, and remember the story of resilience, faith, and defeat of an aggressor against overwhelming odds.",
+    "Restore Trust in Public Institutions Mr. Speaker, despite frequently having access to insider information about major corporations, as well as the means to enact industry-shifting legislation, lawmakers in Congress and members of the executive branch are allowed to freely trade stocks as they please.",
+    "The bill includes public stocks but does not include private transactions.",
+    "When we support student parents, we help build families, and they have stronger, more prosperous futures."
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: END THE WAR OF CHOICE IN IRAN",
+   "title": "END THE WAR OF CHOICE IN IRAN",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6377-9.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today on the first of December, more than 8 months since the American people were forced into a war of choice in Iran.",
+    "Instead, in just 1 month, that same $3 billion could pay for over 1.4 million Social Security retirement checks, or 937 million free school lunches, or over 49,000 teachers' salaries, or 26,000 4-year college degrees, or 85,000 semitruck loads of food for Americans facing hunger."
+   ]
+  },
   {
    "date": "2026-11-17",
    "source": "floor",

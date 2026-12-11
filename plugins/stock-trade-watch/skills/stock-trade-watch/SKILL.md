@@ -1,6 +1,6 @@
 ---
 name: stock-trade-watch
-description: Find new congressional stock trades through the Disclosed connector and queue them for review in Public Ledger. Use when asked to run or check the stock-trade watch, or for new member or spouse trades.
+description: Find new congressional stock trades through the Disclosed connector and queue them for review in CivicTrace. Use when asked to run or check the stock-trade watch, or for new member or spouse trades.
 ---
 
 # Stock-trade watch
@@ -9,7 +9,7 @@ Disclosed's connector only works inside a Claude session, so this skill fetches 
 
 ## Run it
 
-1. In the Public Ledger folder, merge origin/main first.
+1. In the CivicTrace folder, merge origin/main first.
 2. Call the Disclosed tool `get_recent_disclosures` with `days` 7 (use 30 for a first run or after a gap) and `limit` 50. Call it once per chamber (`house`, `senate`, `executive`) so one busy chamber can't crowd out the others. If a chamber returns 50, say the list may be cut off and rerun with a shorter `days`.
 3. Save the replies, combined, as `.local/disclosed-trades.json` in the form `{"days":7,"trades":[ ...every trade object exactly as returned... ]}`. Do not edit, add or fill in any field. If a call failed, do not save a file for it, and say that chamber was not checked.
 4. Run `npm run trades:watch`. It writes `data/trade-watch-queue.json` and `.local/trade-watch-report.md`.

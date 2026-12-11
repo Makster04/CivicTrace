@@ -13,6 +13,8 @@ try {
   const elect=fetch('/members-elect.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Who won each House seat in 2026 (public/house-seats.json, npm run house:seats), for the home page's House from Jan. 3.
   const houseSeats=fetch('/house-seats.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  // A president's scored bills signed or vetoed, found each week (scripts/exec-actions.mjs, since Dec. 10, 2026).
+  const execActions=fetch('/exec-actions.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const execTrades=fetch('/exec-trades.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const voteParty=fetch('/vote-party.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const attendance=fetch('/attendance.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
@@ -47,6 +49,8 @@ try {
   const nonprofits=fetch('/nonprofits.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Who lobbied on each scored Working Families First bill (scripts/build-lobbied-bills.mjs), for Lobbied Bills.
   const lobbied=fetch('/lobbied-bills.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  // The basic profiles' business donors (scripts/build-business-donors.mjs), for Corporation Compromised.
+  const businessDonors=fetch('/business-donors.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Who lobbied on each bill and how its sponsor was funded (scripts/bill-influence.mjs, since Dec. 6, 2026).
   const billInfluence=fetch('/bill-influence.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Whose legal record was checked automatically with no case found (scripts/legal-check.mjs, since Dec. 3, 2026).
@@ -63,6 +67,7 @@ try {
   window.INTEGRITYLOG=(await integrityLog)?.entries||[];
   window.SCOREMIGRATIONS=(await presentationLog)?.entries||[];
   window.EXEC_TRADES=await execTrades;
+  {const ea=await execActions;if(ea){const {attachExecActions}=await import('./scoring.js');attachExecActions(DATA.featured,ea);}}
   window.VOTE_PARTY=(await voteParty)?.votes||null;
   window.ATTENDANCE=await attendance;
   window.GET_IT_DONE=await getItDone;
@@ -78,6 +83,7 @@ try {
   window.LEGAL_CHECKS=await legalChecks;
   window.TOP_ISSUES=await topIssues;
   window.LOBBIED=await lobbied;
+  window.BUSINESS_DONORS=await businessDonors;
   window.BILL_INFLUENCE=await billInfluence;
   window.QUESTIONS=(await questions)||{questions:[],categories:[]};
   window.QSTANCES=(await questionStances)||{people:{},coded:{}};

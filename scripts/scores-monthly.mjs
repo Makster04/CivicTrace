@@ -86,7 +86,7 @@ export function buildEntry(research,committees,sectors,history,config,date,talli
 }
 // The files the page scores with, as buildEntry takes them (a missing one is null, as on the page).
 export const sixFiles=()=>({statePvp:readIf('public/state-pvp.json'),senate:readIf('public/senate.json'),house:readIf('public/house.json'),attendance:readIf('public/attendance.json'),
-  getItDone:readIf('public/get-it-done.json'),across:readIf('public/across.json'),truth:readIf('public/truth.json'),conflicts:readIf('public/conflicts.json'),ratings:readIf('public/group-ratings.json'),promises:readIf('public/promises.json'),lobbying:readIf('public/lobbied-bills.json')});
+  getItDone:readIf('public/get-it-done.json'),across:readIf('public/across.json'),truth:readIf('public/truth.json'),conflicts:readIf('public/conflicts.json'),ratings:readIf('public/group-ratings.json'),promises:readIf('public/promises.json'),lobbying:readIf('public/lobbied-bills.json'),businessDonors:readIf('public/business-donors.json')});
 // The entry before this one to compare with: the latest of the same formula, not from today.
 export const previousOf=(entries,entry)=>entries.filter(e=>e.date!==entry.date&&formulaOf(e)===formulaOf(entry)).at(-1)||null;
 export const ABOUT='Monthly recalculations, after review, of the grades the profiles show from the site\'s own files (Trustworthy, Effectiveness and Working Families First), for the reviewed profiles and every senator\'s and House member\'s basic profile, with every change and why. Entries marked "retired" logged the grades the six scores replaced (Promises delivered, Ethics and the earlier People First formula) and are kept as they were. Written by scripts/scores-monthly.mjs; newest last.';

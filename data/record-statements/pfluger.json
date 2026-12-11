@@ -2,12 +2,36 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "pfluger",
  "name": "August Pfluger",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 16,
-  "sentences": 78
+  "speeches": 18,
+  "sentences": 84
  },
  "statements": [
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: AMERICAN FRANCHISE ACT",
+   "title": "AMERICAN FRANCHISE ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/html/CREC-2026-12-02-pt1-PgH6506.htm",
+   "sentences": [
+    "Yet, the joint employer standard has changed five times in the past 11 years, creating uncertainty for these entrepreneurs.",
+    "The American Franchise Act establishes a clear, permanent joint employer standard that preserves the independence of franchise owners while allowing national brands to provide resources like employee training and operational support.",
+    "Mr. Speaker, I rise today in support of the bipartisan American Franchise Act, legislation that provides much-needed certainty to hundreds of thousands of small business owners across the country."
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "title": "SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6395-3.htm",
+   "sentences": [
+    "With broad support from energy producers of all types, organized labor, and the business community, we have a historic opportunity in front of us to get this done.",
+    "Mr. Speaker, I rise today in support of the Bipartisan American Affordability and Jobs Act of 2026.",
+    "Mr. Speaker, I urge my colleagues to vote ``yes'' on this legislation."
+   ]
+  },
   {
    "date": "2026-09-16",
    "source": "floor",

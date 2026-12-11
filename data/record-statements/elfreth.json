@@ -2,12 +2,52 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "elfreth",
  "name": "Sarah Elfreth",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 44,
-  "sentences": 110
+  "speeches": 48,
+  "sentences": 114
  },
  "statements": [
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: TECHNICAL CORRECTION TO THE SHOSHONE-PAIUTE TRIBES OF THE DUCK VALLEY RESERVATION WATER RIGHTS SETTLEMENT ACT OF 2025",
+   "title": "TECHNICAL CORRECTION TO THE SHOSHONE-PAIUTE TRIBES OF THE DUCK VALLEY RESERVATION WATER RIGHTS SETTLEMENT ACT OF 2025",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6583.htm",
+   "sentences": [
+    "Madam Speaker, I rise in support of S. 546 introduced by our colleague from Nevada, Senator Cortez Masto."
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: AAMODT LITIGATION SETTLEMENT PROTECTION",
+   "title": "AAMODT LITIGATION SETTLEMENT PROTECTION",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6584.htm",
+   "sentences": [
+    "Madam Speaker, I rise in support of H.R. 6869 introduced by my good friend from New Mexico, Ms. Leger Fernandez."
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: HISTORIC GREENWOOD DISTRICT BLACK WALL STREET NATIONAL MONUMENT ESTABLISHMENT ACT",
+   "title": "HISTORIC GREENWOOD DISTRICT BLACK WALL STREET NATIONAL MONUMENT ESTABLISHMENT ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6585.htm",
+   "sentences": [
+    "Madam Speaker, I rise in strong support of S. 1051, a bill to establish the Historic Greenwood District-Black Wall Street National Monument in Tulsa, Oklahoma."
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: ROUTE 66 NATIONAL HISTORIC TRAIL DESIGNATION ACT",
+   "title": "ROUTE 66 NATIONAL HISTORIC TRAIL DESIGNATION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6587.htm",
+   "sentences": [
+    "Members of Congress representing districts along the route have been working on this permanent designation for decades, and we will finally be able to send this bill to the White House for the President's signature."
+   ]
+  },
   {
    "date": "2026-11-12",
    "source": "floor",

@@ -2,12 +2,23 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "mccollum",
  "name": "Betty McCollum",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 59,
-  "sentences": 411
+  "speeches": 60,
+  "sentences": 413
  },
  "statements": [
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR CONSIDERATION OF SENATE AMENDMENT TO H.R. 2347, SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "title": "PROVIDING FOR CONSIDERATION OF SENATE AMENDMENT TO H.R. 2347, SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6379.htm",
+   "sentences": [
+    "The strengthening of the grid is essential to tackling climate change, but it cannot come at the cost of our most treasured public lands or Tribal sovereignty.",
+    "Mr. Speaker, I rise in strong opposition to the Senate permitting bill."
+   ]
+  },
   {
    "date": "2026-11-10",
    "source": "floor",

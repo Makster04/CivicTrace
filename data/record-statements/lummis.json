@@ -2,12 +2,22 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "lummis",
  "name": "Cynthia M. Lummis",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 22,
-  "sentences": 167
+  "speeches": 23,
+  "sentences": 168
  },
  "statements": [
+  {
+   "date": "2026-12-03",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR CONGRESSIONAL DISAPPROVAL UNDER CHAPTER 8 OF TITLE 5, UNITED STATES CODE, OF THE RULE SUBMITTED BY THE ENVIRONMENTAL PROTECTION AGENCY RELATING TO \"CA",
+   "title": "PROVIDING FOR CONGRESSIONAL DISAPPROVAL UNDER CHAPTER 8 OF TITLE 5, UNITED STATES CODE, OF THE RULE SUBMITTED BY THE ENVIRONMENTAL PROTECTION AGENCY RELATING TO \"CALIFORNIA STATE NONROAD ENGINE...",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-03/html/CREC-2026-12-03-pt1-PgS5940.htm",
+   "sentences": [
+    "I have long been an advocate for requiring a warrant for section 702 queries under the Foreign Intelligence Surveillance Act, and I will not support any extension of FISA--or it being attached to any other piece of legislation--without a warrant requirement that conforms to the Fourth Amendment of the U.S. Constitution."
+   ]
+  },
   {
    "date": "2026-09-30",
    "source": "floor",

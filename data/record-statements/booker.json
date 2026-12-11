@@ -2,12 +2,35 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "booker",
  "name": "Cory A. Booker",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 40,
-  "sentences": 1246
+  "speeches": 41,
+  "sentences": 1260
  },
  "statements": [
+  {
+   "date": "2026-12-03",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: HOME SCHOOL GRADUATION RECOGNITION ACT",
+   "title": "HOME SCHOOL GRADUATION RECOGNITION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-03/html/CREC-2026-12-03-pt1-PgS5944.htm",
+   "sentences": [
+    "Artificial Intelligence Madam President, I am so grateful for the generosity and grace of the Presiding Officer, and I am going to jump into my remarks.",
+    "In September, I stood here and called for something unusual but that has happened multiple times in our history--a special session of the U.S. Congress--it would be the first special session of Congress since 1948--to address the risks posed by the advance of artificial intelligence systems.",
+    "We are heading toward a period where encryption could imaginably be a thing of the past.",
+    "These systems today are solving complex math problems that have vexed human beings for generations, and they are discovering algorithms that could, at least in principle, threaten an encrypted system that our modern society relies upon.",
+    "The batteries in the cell phones you are holding in your hand must meet Federal safety requirements before they can be shipped.",
+    "And I will tell you this: I traveled the whole State in campaigning as well as for my job.",
+    "We formed ourselves as a nation of laws, as a nation that said: You don't have to pray the same way, you don't have to look the same way; that we are going to be different.",
+    "Our DNA will span the entire planet, but we are committed to ideals, principles, values, in fact, that are bigger than any individual, bigger than any difference; that we have things that unite us in the call of what this country is.",
+    "Generations have spoken of it as if it is the idea of the American dream; that here we can see human flourishing better than anyplace else on the planet; that here, if we are committed to each other in this ideal, that here in this country we can create an American dream that shows the world that in this Nation you can work hard, your family can find security, your family can retire with dignity, your children can do better than you.",
+    "We commit to ourselves to be something bigger than just a nation where we have a government; we committed ourselves to be a nation that has that higher calling.",
+    "I will always be, when it comes to America, a prisoner of hope.",
+    "I will not surrender to cynicism or fatalism about it, though.",
+    "We are going to get something done.",
+    "By hell or high water, we are going to get something done here--because we have to."
+   ]
+  },
   {
    "date": "2026-09-28",
    "source": "floor",

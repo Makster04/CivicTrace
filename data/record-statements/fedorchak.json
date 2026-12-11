@@ -2,12 +2,22 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "fedorchak",
  "name": "Julie Fedorchak",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 27,
-  "sentences": 139
+  "speeches": 28,
+  "sentences": 140
  },
  "statements": [
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "title": "SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6395-3.htm",
+   "sentences": [
+    "Mr. Speaker, I urge my colleagues to vote ``yes.'' Let's get our Nation building again."
+   ]
+  },
   {
    "date": "2026-09-16",
    "source": "floor",

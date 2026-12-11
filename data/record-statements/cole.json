@@ -2,12 +2,26 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "cole",
  "name": "Tom Cole",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 22,
-  "sentences": 133
+  "speeches": 23,
+  "sentences": 138
  },
  "statements": [
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR CONSIDERATION OF SENATE AMENDMENT TO H.R. 2347, SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "title": "PROVIDING FOR CONSIDERATION OF SENATE AMENDMENT TO H.R. 2347, SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6379.htm",
+   "sentences": [
+    "I know how important pipelines and infrastructure are in the creation of energy, both wind energy--which we get half of our power from in Oklahoma, our electricity--and our natural resources, like oil, gas and coal.",
+    "I think the same thing is true with the people, to be fair, in the Senate that tried to make this better from an Indian Country standpoint.",
+    "Mr. Speaker, I rise in support of the rule and the underlying legislation.",
+    "I intend to reintroduce legislation to protect and expand Tribal rights.",
+    "I suspect it is something we will be able to work on together."
+   ]
+  },
   {
    "date": "2026-09-16",
    "source": "floor",

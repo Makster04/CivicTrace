@@ -2,12 +2,72 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "thune",
  "name": "John Thune",
- "built": "2026-12-02",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 319,
-  "sentences": 2246
+  "speeches": 324,
+  "sentences": 2261
  },
  "statements": [
+  {
+   "date": "2026-12-08",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Nominations (Executive Session)",
+   "title": "Nominations (Executive Session)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgS6030-7.htm",
+   "sentences": [
+    "Last Monday, the senior Senator from Connecticut said that if the Supreme Court didn't rule his preferred way in a gun control case, he would ``fuel . . . the effort to reform the U.S. Supreme Court by adding justices or imposing staggered terms or other fundamental changes.'' Then he continued: This decision . . . is not just legal.",
+    "In fact, the Senator from Connecticut's comments echo remarks by the Democrat leader several years ago when he called out Supreme Court Justices by name and said: You won't know what hit you if you go forward with these awful decisions.",
+    "If Democrats have the slightest appreciation for the rule of law and the independence of our judiciary, they need to stop it with this threatening rhetoric--stop the threatening rhetoric and drop their court-packing schemes.",
+    "This morning, the Judiciary Committee will send another 11 judicial nominees to the floor, and we will confirm each of them before the end of the year.",
+    "Democrats may not take the rule of law seriously, but Republicans do, and we will continue to do everything we can to put well-qualified, independent judges on the Federal bench."
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: BUSINESS BEFORE THE SENATE",
+   "title": "BUSINESS BEFORE THE SENATE",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-07/html/CREC-2026-12-07-pt1-PgS6008-3.htm",
+   "sentences": [
+    "There are a ton of other wins in this bill for American farmers and ranchers, from increasing Farm Service Agency loan limits to better reflect today's cost of doing business, to my Conservation Reserve Program Improvement and Flexibility Act, which will improve access to grazing, maximize enrollment options for producers, and expedite emergency haying in response to drought and other weather-related disasters.",
+    "The 119th Congress has seen some big bipartisan wins--like permitting reform, the ROAD to Housing Act, the GENIUS Act--but we don't have to stop there."
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: UKRAINE SUPPORT ACT--Motion to Proceed",
+   "title": "UKRAINE SUPPORT ACT--Motion to Proceed",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-03/html/CREC-2026-12-03-pt1-PgS5932-2.htm",
+   "sentences": [
+    "The senior assistant legislative clerk read as follows: Motion to proceed to Calendar No. 462, H.R. 2913, a bill to authorize support for Ukraine, and for other purposes."
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Nominations (Executive Session)",
+   "title": "Nominations (Executive Session)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/html/CREC-2026-12-02-pt1-PgS5900-2.htm",
+   "sentences": [
+    "We will continue to add to it for the rest of this Congress."
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: WFTC Charitable Giving (Executive Session)",
+   "title": "WFTC Charitable Giving (Executive Session)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgS5869-9.htm",
+   "sentences": [
+    "That is because the Working Families Tax Cuts includes a new charitable-giving deduction to recognize and support Americans giving back.",
+    "There is another pro-giving provision in the Working Families Tax Cuts, and that is the education freedom tax credit.",
+    "This provision is similar to the charitable deduction in that it recognizes and supports Americans who give to charity--in this case, to scholarship-granting organizations.",
+    "So far, more than 30 States have opted into the education freedom tax credit, meaning students in those States will be able to utilize scholarships funded through EFTC donations.",
+    "And that brings me to another part of the Working Families Tax Cuts, and that is the Trump Accounts.",
+    "I am proud of what we have done in the Working Families Tax Cuts to support giving."
+   ]
+  },
   {
    "date": "2026-11-30",
    "source": "floor",

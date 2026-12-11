@@ -2,12 +2,35 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "tlaib",
  "name": "Rashida Tlaib",
- "built": "2026-11-25",
+ "built": "2026-12-10",
  "counts": {
-  "speeches": 62,
-  "sentences": 418
+  "speeches": 64,
+  "sentences": 423
  },
  "statements": [
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: IRAN WAR FUNDING",
+   "title": "IRAN WAR FUNDING",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/html/CREC-2026-12-02-pt1-PgH6512-7.htm",
+   "sentences": [
+    "President Trump and Pete Hegseth want to pour more money into violence and death for a war in Iran that has bled into surrounding countries.",
+    "Last year, Republicans gutted Medicaid and SNAP by nearly a trillion dollars and then funneled that money toward Hegseth's Department of Defense."
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "title": "SURVIVOR JUSTICE TAX PREVENTION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6395-3.htm",
+   "sentences": [
+    "AI data centers and fossil fuel power plants will be built in your backyard, and you are going to have no power to stop them.",
+    "BAAJA is a betrayal, and we will be paying for it for the rest of our lives.",
+    "Mr. Speaker, I urge my colleagues to vote ``no.''"
+   ]
+  },
   {
    "date": "2026-11-19",
    "source": "floor",
