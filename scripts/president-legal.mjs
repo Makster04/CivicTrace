@@ -71,7 +71,7 @@ export async function run({fetchImpl=fetch,env=process.env,log=console.log,today
     // The 278e is filed once a year, due May 15: looked for every day in May and June, and once a month otherwise.
     const m=Number(today.slice(5,7)),ogeDue=m===5||m===6||!o.checked||Date.parse(today)-Date.parse(o.checked)>=30*864e5;
     if(ogeDue)try{
-      const r=await fetchImpl('https://www.whitehouse.gov/disclosures/',{headers:{'user-agent':'Mozilla/5.0 (Public Ledger disclosure check)'}});
+      const r=await fetchImpl('https://www.whitehouse.gov/disclosures/',{headers:{'user-agent':'Mozilla/5.0 (CivicTrace disclosure check)'}});
       if(!r.ok)throw new Error(`whitehouse.gov/disclosures answered ${r.status}`);
       const links=ogeLinks(await r.text(),p.name),have=new Set(o.reports.map(x=>x.url)),fresh=links.filter(l=>!have.has(l.url)).map(l=>({...l,found:today}));
       o.reports=[...fresh,...o.reports];o.checked=today;

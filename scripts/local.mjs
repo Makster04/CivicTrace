@@ -14,7 +14,7 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 await fs.mkdir(path.join(root,'.local'),{recursive:true});
 const db=openDatabase(path.join(root,'.local','records.sqlite'));
 db.exec(await fs.readFile(path.join(root,'migrations','0001_initial.sql'),'utf8'));
-const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.webp':'image/webp'};
+const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.webp':'image/webp'};
 // Every key and contact line named in sources.mjs, read from .dev.vars (or the environment).
 const keys=Object.fromEntries([...new Set(Object.values(HOSTS).flatMap(h=>[...(h.keys||[]),...(h.agent?[h.agent]:[])]))].filter(k=>process.env[k]).map(k=>[k,process.env[k]]));
 // Keys that only npm scripts read (not the refresh): just whether each is set, for the API updates key table.
@@ -147,9 +147,9 @@ async function printReminders(){
   try{const all=JSON.parse(await fs.readFile(path.join(root,REMINDERS),'utf8'));
     for(const [k,r] of Object.entries(all))console.log(retry.has(k)?`Trying again within 30 minutes (after the restart): ${r.text}`:`Waiting on you: ${r.text}`);}catch{}
 }
-server.on('error',error=>{console.error(error.code==='EADDRINUSE'?`Port ${port} is already in use. If Public Ledger is already running, open http://127.0.0.1:${port}. Otherwise choose another PORT in .dev.vars.`:error.message);db.close();process.exit(1);});
+server.on('error',error=>{console.error(error.code==='EADDRINUSE'?`Port ${port} is already in use. If CivicTrace is already running, open http://127.0.0.1:${port}. Otherwise choose another PORT in .dev.vars.`:error.message);db.close();process.exit(1);});
 server.listen(port,'127.0.0.1',()=>{
-  console.log(`Public Ledger is ready at http://127.0.0.1:${port}\nOfficial records refresh while this process is running. Stop with Ctrl+C.`);
+  console.log(`CivicTrace is ready at http://127.0.0.1:${port}\nOfficial records refresh while this process is running. Stop with Ctrl+C.`);
   if(process.env.LOCAL_AUTORUN!=='false'){void tick();timer=setInterval(tick,60_000);buildNews();newsTimer=setInterval(()=>{buildNews();checkLinks();updateConflicts();updatePromises();autopilot();},60*60_000);setTimeout(checkLinks,5*60_000);setTimeout(updateConflicts,10*60_000);setTimeout(updatePromises,20*60_000);void printReminders();setTimeout(autopilot,30*60_000);}
 });
 process.on('SIGINT',()=>{clearInterval(timer);clearInterval(newsTimer);server.close(()=>{db.close();process.exit(0);});});

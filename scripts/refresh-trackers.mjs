@@ -51,7 +51,7 @@ export async function run({fetchImpl=fetch,dry=false,log=console.log,now=new Dat
   const file=path.join(ROOT,FILE),R=JSON.parse(fs.readFileSync(file,'utf8'));let changed=0;const problems=[];
   for(const p of R.featured||[])for(const tr of p.promiseTrackers||[]){
     if(tr.final||!tr.url)continue;
-    const r=await fetchImpl(tr.url,{headers:{'user-agent':'Mozilla/5.0 (Public Ledger tracker refresh)'}});
+    const r=await fetchImpl(tr.url,{headers:{'user-agent':'Mozilla/5.0 (CivicTrace tracker refresh)'}});
     if(!r.ok){problems.push(`${tr.name}: PolitiFact answered ${r.status}`);continue;}
     const fresh=trackerCounts(await r.text()),why=checkCounts(fresh,tr.counts);
     if(why){problems.push(`${tr.name}: ${why}; kept the counts as of ${tr.asOf}`);continue;}

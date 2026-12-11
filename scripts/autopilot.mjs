@@ -197,7 +197,7 @@ export function remind(root,key,text,{notify=process.platform==='darwin',now=new
   writeJSON(file,all);
   if(!fresh)return false;
   console.log(`Reminder: ${text}`);
-  if(notify)execFile('osascript',['-e',`display notification ${JSON.stringify(text.slice(0,220))} with title "Public Ledger"`],()=>{});
+  if(notify)execFile('osascript',['-e',`display notification ${JSON.stringify(text.slice(0,220))} with title "CivicTrace"`],()=>{});
   return true;
 }
 // Keys, tokens and passwords never leave the Mac: the values of .dev.vars' secrets, api_key=… in a link, a Bearer token
