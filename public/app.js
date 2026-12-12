@@ -8,7 +8,7 @@ import {mountLegislation} from './legislation.js';
 import {floorBills,keyVotes,recordCounts,billForItem,waitingNote} from './state-record.js';
 import {openScorecard,fundingParts} from './scorecard.js';
 import {topIssuesCard} from './top-issues.js';
-import {seatChart,corporateStatus,tookShare,TERRITORIES,SEAT_COLORS,senateMap,houseMap,METROS,STATE_NAMES,amountBreaks,shadeOf,amountBar,AMOUNT_SHADES} from './seats.js';
+import {seatChart,corporateStatus,tookShare,TERRITORIES,SEAT_COLORS,senateMap,houseMap,METROS,STATE_NAMES,amountRange,amountColor,amountInk,amountGradientBar,AMOUNT_LOW,AMOUNT_HIGH} from './seats.js';
 import {compassOf,compassSvg,compassWord,signedLean} from './compass.js';
 import {KV_MIN,leanOfVote,whyNotMarked,sideTaken,keyVoteRows,keyVoteScore,positionByCategory,poolIdeo} from './lean.js';
 import {MIN_CHECKS,MIN_PVP_ACTIONS,ETHICS_COST,CASE_KIND,CASE_AGE,INDEX_COST,LATE_DAYS,WEIGHT,ACTION_TYPES,letter,gradeMark,gradeKey,markKey,GRADE_COLOR,GRADE_SCALE,pct1,ix1,num1,billKey,matchScore,promiseScore,promiseStatus,PROMISE_WEIGHT,moneyRatio,GAINS_STEPS,ACCESS_STEPS,BILL_GROUPS,BILL_STATUS,HOLDINGS,CORP_COMPROMISED,INSIDER,DODGER} from './grades.js';
@@ -927,18 +927,18 @@ function seatCharts(by){
   const what=t?`money from ${t.name}`:'corporate PAC money';
   const says={took:`took ${what} this cycle`,none:`took no ${what} this cycle`};
   const statusOf=m=>seatStatus(m,by);
-  // How much: the seats who took, in shades of red by amount (bands from everyone seated who took some).
+  // How much: a continuous scale from light pink for less to dark reddish brown for more.
   const amountOf=seatShade==='amount'?m=>seatAmount(m,by):null;
   const amts=amountOf?[...house,...senate].filter(m=>statusOf(m)==='took').map(amountOf).filter(x=>x>0):[];
-  const breaks=amountBreaks(amts),maxAmt=Math.max(0,...amts);
-  const fillOf=amountOf?(m,st)=>{if(st!=='took')return null;const x=amountOf(m);return x>0?shadeOf(x,breaks):'url(#seat-unk)';}:null;
+  const range=amountRange(amts);
+  const fillOf=amountOf?(m,st)=>{if(st!=='took')return null;const x=amountOf(m);return x>0?amountColor(x,range):'url(#seat-unk)';}:null;
   // The hover card always shows the amount, in either view.
   const shadeOpts={amountFor:m=>seatAmount(m,by),...(amountOf?{fillOf,amountOf}:{})};
-  const scale=amountOf&&breaks.length?amountBar(breaks,maxAmt):'';
+  const scale=amountOf&&range?amountGradientBar(range):'';
   const charts=[house.length&&seatChart(house,{total:435,rows:12,r0:66,r1:168,dot:4.3,label:'House',statusOf,says,lost:houseLost,pending,...shadeOpts}),
     senate.length&&seatChart(senate,{total:100,rows:5,r0:44,r1:100,dot:5.6,label:'Senate',statusOf,says,lost:senateLost,...shadeOpts})].filter(Boolean);
   const dot=k=>`<i class="seats-dot" style="background:${SEAT_COLORS[k]}"></i>`,party={D:'Democrats',I:'Independents',R:'Republicans'};
-  const tookDot=amountOf?`<i class="seats-dot" style="background:linear-gradient(90deg,${AMOUNT_SHADES[0]},${AMOUNT_SHADES[5]})"></i>`:dot('took');
+  const tookDot=amountOf?`<i class="seats-dot" style="background:linear-gradient(90deg in oklab,${AMOUNT_LOW},${AMOUNT_HIGH})"></i>`:dot('took');
   const legend=c=>[c.took&&`<span>${tookDot}${c.took} took</span>`,c.none&&`<span>${dot('none')}${c.none} none</span>`,c.waiting&&`<span>${dot('waiting')}${c.waiting} not read yet</span>`,c.pending&&`<span><i class="seats-dot seats-pending"></i>${c.pending} not called yet</span>`,c.lost&&`<span><i class="seats-dot seats-lost"></i>${c.lost} lost in 2026</span>`,c.vacant&&`<span><i class="seats-dot seats-vacant"></i>${c.vacant} vacant</span>`].filter(Boolean).join('');
   const any=charts.some(x=>x.counts.waiting),anyLost=charts.some(x=>x.counts.lost),anyPending=charts.some(x=>x.counts.pending),anyVacant=charts.some(x=>x.counts.vacant),cyc=cp?`${cp.cycle-1}–${cp.cycle}`:'this cycle',thru=cp?.through?` (through ${fmtDate(cp.through)})`:'';
   const counted=!t?'PAC checks from groups a corporation sponsors'
@@ -956,11 +956,11 @@ function seatCharts(by){
     const zoomSel=`<label class="seats-zoom"><span class="sr-only">Zoom to a state</span><select id="seats-zoom"><option value="">All states</option><optgroup label="Cities">${Object.entries(METROS).map(([k,[n]])=>`<option value="${k}"${k===seatZoom?' selected':''}>${n}</option>`).join('')}</optgroup><optgroup label="States">${Object.keys(SEAT_GEO.d.districts).map(k=>k.split('-')[0]).filter((v,i,a)=>a.indexOf(v)===i).filter(st=>Object.keys(SEAT_GEO.d.districts).filter(k=>k.startsWith(st+'-')).length>1).sort().map(st=>`<option value="${st}"${st===seatZoom?' selected':''}>${esc(STATE_NAMES[st]||st)}</option>`).join('')}</optgroup></select></label>`;
     const fig=(x,map,extra='')=>`<figure><figcaption><span>${x.label}${tookShare(x.counts)?` <span class="seats-share">(${tookShare(x.counts)})</span>`:''}</span>${extra}</figcaption>${map}<div class="seats-party">${x.parties.map(([p,n])=>`${party[p]} ${n}`).join(' · ')}</div><div class="seats-legend">${legend(x.counts).replace('seats-dot seats-pending','seats-dot seats-hatch')}</div></figure>`;
     return `<div class="seats-row"><div class="seats-maps">${hc?fig(hc,houseMap(SEAT_GEO.d,SEAT_GEO.g,house,distSeats,{statusOf,says,zoom:seatZoom,...shadeOpts}),zoomSel):''}${sc?fig(sc,senateMap(SEAT_GEO.g,senate,{statusOf,says,...shadeOpts})):''}</div>${scale}</div>
-    <p class="seats-note">${tookDot}Took ${esc(what)}${amountOf?' (darker means more; striped: took some, amount not on file yet)':''} · ${dot('none')}None${any?` · ${dot('waiting')}Not read yet`:''}${anyPending?` · <i class="seats-dot seats-hatch"></i>Not called yet (a recount, a runoff or a count still going)`:''}. ${esc(said)}. Senate: each state is split down its middle into its two seats, the Democrat or independent on the left as in the seating chart; the small Northeastern states are repeated as boxes on the right. House: every district as drawn for the 2026 elections; pick a state to zoom in on small districts. Each seat opens its member's profile. Map: US Census Bureau boundaries.</p>`;
+    <p class="seats-note">${tookDot}Took ${esc(what)}${amountOf?' (darker red means more; striped: took some, amount not on file yet)':''} · ${dot('none')}None${any?` · ${dot('waiting')}Not read yet`:''}${anyPending?` · <i class="seats-dot seats-hatch"></i>Not called yet (a recount, a runoff or a count still going)`:''}. ${esc(said)}. Senate: each state is split down its middle into its two seats, the Democrat or independent on the left as in the seating chart; the small Northeastern states are repeated as boxes on the right. House: every district as drawn for the 2026 elections; pick a state to zoom in on small districts. Each seat opens its member's profile. Map: US Census Bureau boundaries.</p>`;
   }
   return `<div class="seats-row"><div class="seats-charts">${charts.map(x=>`<figure><figcaption>${x.label}${tookShare(x.counts)?` <span class="seats-share" title="Of the members read, the share who ${esc(says.took)}">(${tookShare(x.counts)})</span>`:''}</figcaption>${x.svg}<div class="seats-party">${x.parties.map(([p,n])=>`${party[p]} ${n}`).join(' · ')}</div><div class="seats-legend">${legend(x.counts)}</div>
       <p class="sr-only">${x.label}: ${tookShare(x.counts)?`${tookShare(x.counts)} took ${what}; `:''}${x.counts.took} took ${what}, ${x.counts.none} took none, ${x.counts.waiting} not read yet, ${x.counts.pending?`${x.counts.pending} seats not called yet, `:''}${x.counts.lost?`${x.counts.lost} still held by members who lost in 2026, `:''}${x.counts.vacant} vacant seats.</p></figure>`).join('')}</div>${scale}</div>
-    <p class="seats-note">${tookDot}Took ${esc(what)}${amountOf?' (darker means more; striped: took some, amount not on file yet)':''} · ${dot('none')}None${any?` · ${dot('waiting')}Not read yet`:''}${anyVacant?` · <i class="seats-dot seats-vacant"></i>Vacant seat`:''}${anyPending?` · <i class="seats-dot seats-pending"></i>Not called yet (a recount, a runoff or a count still going)`:''}${anyLost?` · <i class="seats-dot seats-lost"></i>Still held by a member who lost in 2026, until they leave office (taken off this site, so not read)`:''}. ${esc(said)}.${next?' Each chamber as it sits from Jan. 3, 2027: the newly elected in their seats, the members leaving then left out.':''} Democrats on the left, Republicans on the right; each dot opens their profile.</p>`;
+    <p class="seats-note">${tookDot}Took ${esc(what)}${amountOf?' (darker red means more; striped: took some, amount not on file yet)':''} · ${dot('none')}None${any?` · ${dot('waiting')}Not read yet`:''}${anyVacant?` · <i class="seats-dot seats-vacant"></i>Vacant seat`:''}${anyPending?` · <i class="seats-dot seats-pending"></i>Not called yet (a recount, a runoff or a count still going)`:''}${anyLost?` · <i class="seats-dot seats-lost"></i>Still held by a member who lost in 2026, until they leave office (taken off this site, so not read)`:''}. ${esc(said)}.${next?' Each chamber as it sits from Jan. 3, 2027: the newly elected in their seats, the members leaving then left out.':''} Democrats on the left, Republicans on the right; each dot opens their profile.</p>`;
 }
 function seatsBlock(){
   if(!SENATE.length&&!HOUSE.length)return '';
@@ -2976,7 +2976,7 @@ function renderCareer(key){
   // (a cause group's heading is neutral, like its gray marks)
   app.innerHTML=`${head}<h1 class="ti-h">${t.cause?'Career totals from':'How highly bought &amp; paid for by'} ${pick}</h1>
     <div class="ti-ctl" id="ti-ctl"></div>${aipacNote}
-    <p class="ti-note" id="ti-note"></p><div id="ti-body"></div><p class="small muted" id="ti-foot"></p></section>`;
+    <p class="ti-note" id="ti-note"></p><div id="ti-scale"></div><div id="ti-body"></div><p class="small muted" id="ti-foot"></p></section>`;
   const host=$('#career');
   if(careerStale(t.key)){
     $('#ti-body').innerHTML=`<div class="note">Career totals for ${esc(t.name)} come with the next <code>npm run corporate:pacs</code>.${['pharma','insurers'].includes(t.key)?' Big Pharma and Health Insurers + PBMs were one tracker until November 18, 2026, and the file on hand still adds the two together.':t.cause?' The cause groups were added on November 28, 2026, after the file on hand was built.':''}</div>`;
@@ -2984,6 +2984,7 @@ function renderCareer(key){
   }
   const draw=()=>{
     const T=careerOf(t.key,tierCh),CH=tierCh==='S'?'senator':'House member',CHS=tierCh==='S'?'senators':'House members';
+    const colorRange=amountRange(T.rows.map(r=>r.total));
     const keep=r=>(!tierParty||r.m.party===tierParty)&&(!tierStatus||statusOf(tierWho(r.m)).has(tierStatus));
     const cnt=(p,st)=>T.rows.filter(r=>(!p||r.m.party===p)&&(!st||statusOf(tierWho(r.m)).has(st))).length;
     $('#ti-ctl').innerHTML=`<div class="seg ti-ch" role="group" aria-label="Chamber">${[['H','House'],['S','Senate']].map(([c,l])=>`<button type="button" data-ch="${c}" class="${c===tierCh?'active':''}" aria-pressed="${c===tierCh}">${l} <span class="seg-n">${careerOf(t.key,c).read}</span></button>`).join('')}</div>
@@ -2991,9 +2992,11 @@ function renderCareer(key){
     const aip=t.key==='aipac';
     $('#ti-note').innerHTML=`Every dollar each ${CH}'s campaigns have taken from ${esc(t.name)}, across their whole career, ranked. ${aip?`That's the pro-Israel PACs' checks since ${h.cycles[0]-1} (AIPAC's, NORPAC, JACPAC, the RJC's and the rest of its list), under every candidate ID they've used, plus checks from the Adelsons and AIPAC's 20 biggest super PAC donors and the gifts AIPAC bundled since 2022. Not J Street.`:`The FEC's files go back to ${h.cycles[0]-1}, and every candidate ID they've used counts, so a senator's House races count too.`} Super PAC money isn't counted, since campaigns never touch it. FEC data${h.through?` through ${esc(fmtDate(h.through))}`:''}; filters narrow the list, and ranks stay among all ${T.read} ${CHS}. <b>Taking money isn't proof a vote was bought.</b>`;
     const short=n=>n>=1e6?`$${(n/1e6).toFixed(2)}M`:n>=1e3?`$${Math.round(n/1e3)}K`:`$${Math.round(n)}`;
+    $('#ti-scale').innerHTML=colorRange?`<div class="cc-scale" role="img" aria-label="Continuous amount scale from ${short(colorRange.max)} in dark reddish brown to ${short(colorRange.min)} in pink"><span>Dark reddish brown · ${short(colorRange.max)}</span><i aria-hidden="true"></i><span>Pink · ${short(colorRange.min)}</span></div>`:'';
     const row=(r,k)=>{const s=tierWho(r.m),years=r.first?(r.first===r.last?cycleSpan(r.first):`${r.first-1}–${r.last}`):'';
       const how=r.total>0?(aip?`PACs ${short(r.pac)}${r.routed>0?` + gifts passed on ${short(r.routed)}`:''}${r.donors>0?` + named donors ${short(r.donors)}`:''}`:`${years} · ${r.pacs} of its PAC${r.pacs===1?'':'s'}`):'';
-      return `<a class="cc-row ${k}" href="#${esc(r.m.id)}-unbought">${r.total>0?`<span class="cc-rk num">${r.rank}</span>`:''}<span class="ti-ph">${portrait(s)}</span>
+      const colorStyle=r.total>0&&colorRange?` style="--cc-amount-color:${amountColor(r.total,colorRange)};--cc-amount-ink:${amountInk(r.total,colorRange)}"`:'';
+      return `<a class="cc-row ${k}" href="#${esc(r.m.id)}-unbought"${colorStyle}>${r.total>0?`<span class="cc-rk num">${r.rank}</span>`:''}<span class="ti-ph">${portrait(s)}</span>
         <span class="cc-nm"><b>${esc(r.m.name)}</b><small>${esc(r.m.party)} · ${esc(r.m.seat||r.m.state)}${how?` · ${esc(how)}`:''}</small></span>
         <span class="cc-amt num" title="${esc(fmtFull(r.total))}">${k==='club'||k==='half'?short(r.total):fmtFull(r.total)}</span></a>`;};
     $('#ti-body').innerHTML=CLUB_KEYS.map(k=>{

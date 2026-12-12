@@ -1,13 +1,13 @@
 // The House and the Senate as seating charts on the home page: Democrats on the left, Republicans on the right,
 // independents between them, each seat a dot colored by whether the member's campaign took corporate PAC money this
-// cycle (public/corporate-pacs.json, from scripts/build-corporate-pacs.mjs): mahogany took some, blank (an empty ring) took none, gray not
+// cycle (public/corporate-pacs.json, from scripts/build-corporate-pacs.mjs): rose took some, blank (an empty ring) took none, gray not
 // read yet; a vacant seat is a hollow ring. A seat whose member lost in 2026 and was taken off the site (they serve until
 // Jan. 3, 2027) is a small gray dot in their party's place, without a name or a link. A seat whose 2026 race isn't
 // called yet (pending) is a dashed ring between the parties. Within each party the dots are
 // grouped by color, so each side's share shows as wedges. Each dot links to the member's profile, with their name and
 // status on hover.
 
-export const SEAT_COLORS={took:'#C04000',none:'transparent',waiting:'#3b4452',lost:'#8b95a5'};
+export const SEAT_COLORS={took:'#B94B70',none:'transparent',waiting:'#3b4452',lost:'#8b95a5'};
 // The House's delegates and resident commissioner (no floor vote), left off its 435 seats.
 export const TERRITORIES=new Set(['DC','PR','GU','VI','AS','MP']);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -103,7 +103,7 @@ export function shapeStats(d){
 const SIDE={D:0,I:1,R:2};
 export const STATE_NAMES={AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming'};
 export const SMALL_STATES=['VT','NH','MA','RI','CT','NJ','DE','MD'];
-const HATCH='<pattern id="seat-unk" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="4" fill="#b33a25"/><line x1="0" y1="0" x2="0" y2="4" stroke="#14171c" stroke-width="1.5"/></pattern>';
+const HATCH='<pattern id="seat-unk" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="4" fill="#983554"/><line x1="0" y1="0" x2="0" y2="4" stroke="#14171c" stroke-width="1.5"/></pattern>';
 const PEND_FILL='url(#seat-pend)';
 const defs=`<defs>${HATCH}<pattern id="seat-pend" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#2a303a"/><line x1="0" y1="0" x2="0" y2="5" stroke="#c9d1dc" stroke-width="1.6"/></pattern></defs>`;
 // The hover card's facts on a seat (app.js shows them): name, party letter, and the amount (amountFor: dollars, or null
@@ -154,13 +154,30 @@ export function houseMap(dist,geo,list,seats,{statusOf,says=SAYS,zoom=null,fillO
   return `<svg class="seats-map seats-house-map" viewBox="${vb}" role="group" aria-label="House map">${defs}<g class="seat-dists">${body}</g><path class="seat-borders" d="${outlines}" vector-effect="non-scaling-stroke"/></svg>`;
 }
 
-// ---------- How much (since Dec. 10, 2026) ----------
-// Shades of red for how much a seat's member took, lightest (least) to darkest (most), in bands whose edges are round
-// dollar amounts near the sixths of everyone who took some (so each shade holds about as many seats). Took none stays
-// blank and not read stays gray, so a small amount never looks like none. Took, with no amount on file (read from a
-// full profile, not the FEC's bulk files): striped.
-export const AMOUNT_SHADES=['#f6b48f','#ea8a63','#d6603f','#b33a25','#862014','#560c08'];
+// ---------- How much ----------
+// Amount views rise from light pink to dark reddish brown. None stays blank and not read stays gray, so a small amount never
+// looks like none. Took, with no amount on file (read from a full profile, not the FEC's bulk files): striped.
+export const AMOUNT_SHADES=['#f1a8c2','#dc829d','#bd6178','#983554','#713040','#4b1d1d'];
+export const AMOUNT_LOW=AMOUNT_SHADES[0],AMOUNT_HIGH=AMOUNT_SHADES.at(-1);
+export function amountRange(values){
+  const v=(values||[]).map(Number).filter(x=>Number.isFinite(x)&&x>0);
+  return v.length?{min:Math.min(...v),max:Math.max(...v)}:null;
+}
+export function amountPosition(amount,range){
+  const value=Number(amount);if(!Number.isFinite(value)||value<=0||!range)return 0;
+  const min=Number(range.min),max=Number(range.max);
+  if(!(max>min))return .5;
+  if(!(min>0))return Math.max(0,Math.min(1,value/max));
+  // Log spacing keeps smaller contributions legible when one unusually large total sets the maximum.
+  return Math.max(0,Math.min(1,Math.log(value/min)/Math.log(max/min)));
+}
+export function amountColor(amount,range){
+  const brown=Math.round(amountPosition(amount,range)*100);
+  return `color-mix(in oklab, ${AMOUNT_LOW} ${100-brown}%, ${AMOUNT_HIGH})`;
+}
+export const amountInk=(amount,range)=>amountPosition(amount,range)>=.5?'#fff8fa':'#1a0710';
 const nice=x=>{if(x<=0)return 0;const p=10**Math.floor(Math.log10(x)),f=x/p;return (f<1.5?1:f<3.5?2:f<7.5?5:10)*p;};
+// Kept for discrete callers; the homepage maps and rankings use the continuous scale above.
 export function amountBreaks(values){
   const v=values.filter(x=>x>0).sort((a,b)=>a-b);if(!v.length)return [];
   const out=[];for(let i=1;i<AMOUNT_SHADES.length;i++){const b=nice(v[Math.floor(i*v.length/AMOUNT_SHADES.length)]);if(!out.length||b>out[out.length-1])out.push(b);}
@@ -172,10 +189,15 @@ export const shadeOf=(amount,breaks)=>shades(breaks.length+1)[breaks.filter(b=>a
 export const money=n=>n>=1e6?`$${(n/1e6).toFixed(1).replace(/\.0$/,'')}M`:n>=1e3?`$${Math.round(n/1e3)}K`:`$${Math.round(n)}`;
 function dollars(amountOf,m,st){if(!amountOf||st!=='took')return '';const a=amountOf(m);return a>0?`, $${Math.round(a).toLocaleString('en-US')}`:', amount not read yet';}
 export const HATCH_DEF=`<defs>${HATCH}</defs>`;
-// The scale beside the charts: the darkest shade on top (the most), each band with its range.
+// Legacy discrete scale for callers that still render amount bands.
 export function amountBar(breaks,max){
   const edges=[0,...breaks],n=edges.length;
   const rows=shades(n).map((c,i)=>{const lo=edges[i],hi=i+1<n?edges[i+1]:max;
     return `<li><i style="background:${c}"></i><span class="long">${i===0?`Under ${money(hi)}`:`${money(lo)}–${money(hi)}`}</span><span class="short">${i===0?`&lt;${money(hi)}`:`${money(lo)}+`}</span></li>`;}).reverse().join('');
   return `<div class="seats-scale" aria-hidden="true"><div class="seats-scale-h">Most</div><ol>${rows}</ol><div class="seats-scale-h">Least</div></div>`;
+}
+export function amountGradientBar(range){
+  if(!range)return '';
+  const least=money(range.min),most=money(range.max);
+  return `<div class="seats-scale seats-scale-gradient" role="img" aria-label="Continuous amount scale from ${least} in pink to ${most} in dark reddish brown"><span class="seats-scale-label">More · ${most}</span><i aria-hidden="true"></i><span class="seats-scale-label">Less · ${least}</span></div>`;
 }
